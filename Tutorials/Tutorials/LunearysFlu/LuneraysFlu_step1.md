@@ -277,7 +277,7 @@ experiment main type: gui {
 }
 ```
 
-![images/Luneray.jpg](resources/images/tutorials/Luneray.jpg)
+![images/Luneray.jpg](resources/images/tutorials/luneray1.png)
 
 
 [Next step: Definition of monitors and chart outputs](LuneraysFlu_step2)
