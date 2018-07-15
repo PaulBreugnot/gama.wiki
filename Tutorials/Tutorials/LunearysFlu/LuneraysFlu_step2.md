@@ -2,7 +2,7 @@
 This second step illustrates how to create monitors and charts to follows the evolution of variables and to add an ending condition to the simulation.
 
 
-![images/Luneray.jpg](resources/images/tutorials/luneray1.tiff)
+![images/Luneray.jpg](resources/images/tutorials/luneray2.png)
 
 
 
