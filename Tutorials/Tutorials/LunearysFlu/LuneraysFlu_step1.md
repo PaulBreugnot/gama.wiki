@@ -1,7 +1,7 @@
 # 1. Creation of a first basic disease spreading model
 This first step illustrates how to create simple agents and make them move in their environment.
 
-![Luneray1.tiff](resources/images/tutorials/luneray1.tiff)
+![Luneray1.tiff](https://github.com/gama/wiki/resources/images/tutorials/luneray1.tiff)
 
 ## Formulation
   * Set the time duration of a time step to 5 minutes
