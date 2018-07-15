@@ -40,5 +40,3 @@ This tutorial is composed of 5 steps corresponding to 5 models. For each step we
   1. [Importation of GIS data](LuneraysFlu_step3)
   1. [Use of a graph to constraint the movements of people](LuneraysFlu_step4)
   1. [Definition of 3D displays](LuneraysFlu_step5)
-
-![images/Luneray.jpg](resources/images/tutorials/Luneray.jpg)
