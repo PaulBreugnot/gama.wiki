@@ -171,7 +171,4 @@ experiment main type: gui {
 
 ```
 
-![images/Luneray.jpg](resources/images/tutorials/luneray1.tiff)
-
-
 [Next step: Importation of GIS data](LuneraysFlu_step3)
