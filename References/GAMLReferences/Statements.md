@@ -191,7 +191,8 @@ Allows to implement an equation in the form function(n, t) = expression. The lef
 * The syntax of the = statement is a bit different from the other statements. It has to be used as follows (in an equation):
 
 ```
-float t; float S; float I; equation SI {     diff(S,t) = (- 0.3 * S * I / 100);    diff(I,t) = (0.3 * S * I / 100); }  ```
+float t; float S; float I; equation SI {     diff(S,t) = (- 0.3 * S * I / 100);    diff(I,t) = (0.3 * S * I / 100); }  
+```
 
     
 * See also: [equation](#equation), [solve](#solve), 
