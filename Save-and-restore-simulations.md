@@ -1,7 +1,14 @@
+[//]: # (startConcept|use_saveSimulation)
+[//]: # (keyword|concept_save)
+[//]: # (keyword|concept_simulation)
+# Save and Restore simulations
+
 Last version of GAMA has introduced new features to save the state of a simulation at a given simulation cycle. This has two main applications:
   * The possibility to step forward and backward in a simulation,
   * The possibility to save the state of a simulation in a file and to restore a simulation from this file.
 
+
+## Save a simulation
 
 
 ```
@@ -21,3 +28,25 @@ experiment saveSimu type: gui {
 	}	
 }
 ```
+
+## Restore a simulation
+
+```
+experiment reloadSavedSimuOnly type: gui {
+	
+	action _init_ {
+		create simulation from: saved_simulation_file("saveSimu.gsim");	
+	}
+
+	output {
+		display main_display {
+			species road aspect: geom;
+			species people aspect: base;						
+		}
+	}	
+}
+```
+
+## Saved simulation file type: gsim
+
+## Other serialization operators
