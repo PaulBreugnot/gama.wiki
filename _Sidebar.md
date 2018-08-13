@@ -79,6 +79,7 @@
 11. [Headless mode](Headless-mode-for-dummies)
 12. [FAQ](FAQ)
 13. [Known Issues](KnownIssues)
+14. [](Simulations: save, restore and backward/forward)
 
 ## [GAML References](GamlReference)
 1. [Built-in Species](BuiltInSpecies)
