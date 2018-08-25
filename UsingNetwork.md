@@ -5,14 +5,14 @@
 
 GAMA provides features to allow agents to communicate with other agents through network and to exchange messages of various types (from simple number to agents). To this purpose, the `network` skill should be used on agents intending to use these capabilities.
 
-Notice in this communication, roles are asymetric: the simulations should contain a server and some clients to communicate. Message exchanges are made between through this server. 3 protocols are supported (TCP, UDP and MQTT):
+Notice that in this communication, roles are asymetric: the simulations should contain a server and some clients to communicate. Message exchanges are made between agents through this server. 3 protocols are supported (TCP, UDP and MQTT):
 * **when TCP or UDP protocols are used:** one agent of the simulation is the server and the other ones are the clients.
 * **when the MQTT protocol is used:** all the agents are clients and the server is an external software. A free solution (ActiveMQ) can be freely downloaded from: http://activemq.apache.org.
 
 
 ## Disclaimer
 
-**In all the model using network communication, the server should be launched before the clients.**
+**In all the models using any network communication, the server should be launched before the clients.**
 As a consequence, when TCP or UDP protocols are used, a model creating a server agent should always be run first. Using MQTT protocol, the external software server should be launched before running any model using it.
 
 
