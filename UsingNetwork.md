@@ -63,3 +63,16 @@ The messages sent by other agents are received in the `mailbox` attribute of eac
 		write name + " fecth this message: " + mess.contents;	
 	}
 ```
+
+## Broadcasting a message to all the agents members of a given group
+
+Each time an agent create 
+
+	reflex send
+	{
+		
+		loop id over: network_groups
+		{
+			do send to: id contents: "I am Server " + name + " I give order to " + id;
+		}
+	}
