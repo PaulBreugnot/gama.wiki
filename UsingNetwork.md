@@ -1,16 +1,20 @@
+[//]: # (keyword|concept_network)
+[//]: # (startConcept|network)
+
 # Using network
 
 GAMA provides features to allow agents to communicate with other agents through network and to exchange messages of various types (from simple number to agents). To this purpose, the `network` skill should be used on agents intending to use these capabilities.
 
 Notice in this communication, roles are asymetric: the simulations should contain a server and some clients to communicate. Message exchanges are made between through this server. 3 protocols are supported (TCP, UDP and MQTT):
-* when we use the TCP or UDP protocol: one agent of the simulation is the server and the other ones are the clients.
-* when we use the MQTT protocol: all the agents are clients and the server is an external software. A free solution (ActiveMQ) can be freely downloaded from: http://activemq.apache.org.
+* **when TCP or UDP protocols are used:** one agent of the simulation is the server and the other ones are the clients.
+* **when the MQTT protocol is used:** all the agents are clients and the server is an external software. A free solution (ActiveMQ) can be freely downloaded from: http://activemq.apache.org.
 
 
 ## Disclaimer
 
 **In all the model using network communication, the server should be launched before the clients.**
 As a consequence, when TCP or UDP protocols are used, a model creating a server agent should always be run first. Using MQTT protocol, the external software server should be launched before running any model using it.
+
 
 ## Declaring a network species
 
@@ -22,7 +26,7 @@ species Networking_Client skills: [network] {
 ```
 
 A list exhaustive of the additional attributes and available actions provided by this skill are described here:
-[network skill peference page](https://github.com/gama-platform/gama/wiki/BuiltInSkills#network).
+[network skill preference page](https://github.com/gama-platform/gama/wiki/BuiltInSkills#network).
 
 
 ## Creation of a network agent
@@ -57,22 +61,35 @@ To send any message, the agent has to use the `send` action:
 
 The messages sent by other agents are received in the `mailbox` attribute of each agent. So to get its new message, the agent has simply to check whether it has new messages (with action `has_more_message()` ) and fetch it (that is get it and remove it from the mailing box) with the action `fetch_message()`.
 ```
-	reflex fetch when:has_more_message()
-	{	
-		message mess <- fetch_message();
-		write name + " fecth this message: " + mess.contents;	
-	}
+reflex fetch when: has_more_message() {	
+    message mess <- fetch_message();
+    write name + " fecth this message: " + mess.contents;	
+}
 ```
+
+Alternatively, the `mailbox` attribute can be directly accessed (notice that the `mailbox` is a list of messages):
+```
+reflex receive {  
+    if (length(mailbox) > 0) {
+        write mailbox;
+    }
+}
+```
+
 
 ## Broadcasting a message to all the agents members of a given group
 
-Each time an agent create 
+Each time an agent create a connection to another agent as a client, a way to communicate with it is stored in the `network_groups` attribute. 
+So an agent can use this attribute to broadcast messages to all the agents with whose it can communicate: 
+```
+reflex broad {
+    loop id over: network_groups {
+        do send to: id contents: "I am Server " + name + " I give order to " + id;
+    }
+}
+```
 
-	reflex send
-	{
-		
-		loop id over: network_groups
-		{
-			do send to: id contents: "I am Server " + name + " I give order to " + id;
-		}
-	}
+To go further:
+* [network skill peference page](https://github.com/gama-platform/gama/wiki/BuiltInSkills#network).
+* examples model can be found in the GAMA model library, in: `Plugin models > Network`.
+
