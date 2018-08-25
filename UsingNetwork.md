@@ -51,8 +51,15 @@ Each protocol has its specificities regarding the connection:
 To send any message, the agent has to use the `send` action:
 ```		
     do send to: "send" contents: name + " " + cycle + " sent to server";
-``
+```
 
 ## Receiving messages
 
-The messages sent by other agents are received in the `mailbox` attribute of each agent.
+The messages sent by other agents are received in the `mailbox` attribute of each agent. So to get its new message, the agent has simply to check whether it has new messages (with action `has_more_message()` ) and fetch it (that is get it and remove it from the mailing box) with the action `fetch_message()`.
+```
+	reflex fetch when:has_more_message()
+	{	
+		message mess <- fetch_message();
+		write name + " fecth this message: " + mess.contents;	
+	}
+```
