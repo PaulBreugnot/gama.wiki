@@ -4,7 +4,7 @@ GAMA provides features to allow agents to communicate with other agents through 
 
 Notice in this communication, roles are asymetric: the simulations should contain a server and some clients to communicate. Message exchanges are made between through this server. 3 protocols are supported (TCP, UDP and MQTT):
 * when we use the TCP or UDP protocol: one agent of the simulation is the server and the other ones are the clients.
-* when we use the MQTT protocol: all the agents are clients and the server is an external software.
+* when we use the MQTT protocol: all the agents are clients and the server is an external software. A free solution (ActiveMQ) can be freely downloaded from: http://activemq.apache.org.
 
 
 ## Disclaimer
@@ -21,8 +21,38 @@ species Networking_Client skills: [network] {
 }
 ```
 
+A list exhaustive of the additional attributes and available actions provided by this skill are described here:
+[network skill peference page](https://github.com/gama-platform/gama/wiki/BuiltInSkills#network).
+
+
 ## Creation of a network agent
 
-The network agents 
+The network agents are created as any other agents, but (in general) at the creation of the agents, the connection is also created, using the `connect` built-in action:
+
+```
+create Networking_Client {
+    do connect to: "localhost" protocol: "tcp_client" port: 3001 with_name: "Client";
+}
+```
+
+Each protocol has its specificities regarding the connection:
+* **TCP**: 
+  * **protocol**: the 2 possibles keywords are `tcp_server` or `tcp_client`, depending on the wanted role of the agent in the communication.
+  * **port**: traditionally the port `3001` is used.
+* **UDP**: 
+  * **protocol**: the 2 possibles keywords are `udp_server` or `udp_client`, depending on the wanted role of the agent in the communication.
+  * **port**: traditionally the port `9876` is used.
+* **MQTT**: 
+  * **protocol**: MQTT is the default protocol value (if no value is given, MQTT will be used)
 
 
+## Sending messages
+
+To send any message, the agent has to use the `send` action:
+```		
+    do send to: "send" contents: name + " " + cycle + " sent to server";
+``
+
+## Receiving messages
+
+The messages sent by other agents are received in the `mailbox` attribute of each agent.
