@@ -26,11 +26,11 @@ Since GAMA is an open-source software that continues to grow, if you have any pa
 
 ## High level and intuitive language
 
-Thanks to its high-level and intuitive language, GAMA has been developed to be used by non-computer scientists. You can declare your species, giving them some special behaviors, create them in your world, and display them in [less than 10 minutes](TODO_URL).
+Thanks to its high-level and intuitive language, GAMA has been developed to be used by non-computer scientists. You can declare your species, giving them some special behaviors, create them in your world, and display them in [less than 10 minutes](https://www.youtube.com/watch?v=YGHw1LSzd-E).
 
 GAML is the language used in GAMA, coded in Java. It is an agent-based language, that provides you the possibility to build your model with [several paradigms of modeling](MultiParadigmModeling). Once your model is ready, some features allow you to [explore and calibrate it](ExploringModels), using the parameters you defined as input of your simulation.
 
-We provide you a continual support through the [active mailing list](https://groups.google.com/forum/#!forum/gama-platform) where the team will answer your questions. Besides, you can learn GAML on your own, following the [step by step tutorial](LearnGAMLStepByStep), or [personal learning path](TODO_URL) in order reach the point you are interested in.
+We provide you a continual support through the [active mailing list](https://groups.google.com/forum/#!forum/gama-platform) where the team will answer your questions. Besides, you can learn GAML on your own, following the [step by step tutorial](LearnGAMLStepByStep), or [personal learning path](Tutorials) in order reach the point you are interested in.
 
 <div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/high_level_language.png" width="800"/></div>
 
