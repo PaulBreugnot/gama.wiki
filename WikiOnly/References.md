@@ -7,8 +7,7 @@ This page contains a subset of the scientific papers that have been written eith
 If you happen to publish a paper that uses or discusses GAMA, please let us know, so that we can include it in this list.
 
 As stated in [the first page](Overview), if you need to cite GAMA in a paper, we kindly ask you to use this reference:
-  * [Taillandier, Patrick, Benoit Gaudou, Arnaud Grignard, Quang-Nghi Huynh, Nicolas Marilleau, Philippe Caillou, Damien Philippon, and Alexis Drogoul. “Building, Composing and Experimenting Complex Spatial Models with the GAMA Platform.” GeoInformatica, December 2018. https://doi.org/10.1007/s10707-018-00339-6.]
-(https://link.springer.com/article/10.1007/s10707-018-00339-6)
+  * [Taillandier, Patrick, Benoit Gaudou, Arnaud Grignard, Quang-Nghi Huynh, Nicolas Marilleau, Philippe Caillou, Damien Philippon, and Alexis Drogoul. “Building, Composing and Experimenting Complex Spatial Models with the GAMA Platform.” GeoInformatica, December 2018. https://doi.org/10.1007/s10707-018-00339-6.](https://link.springer.com/article/10.1007/s10707-018-00339-6)
 
 
 ## Papers about GAMA
