@@ -252,7 +252,7 @@ As `user_panel` is a specialization of `state`, the modeler has the possibility 
 
 This ensures a great flexibility for the design of the user interface proposed to the user, as it can be adapted to the different stages of the simulation, etc...
 
-Follows a simple example, where, every 10 steps, and depending on the value of an attribute called "advanced", either the basic or the advanced panel is proposed.
+Follows a simple example, where, every 10 steps, and depending on the value of an attribute called "advanced", either the basic or the advanced panel is proposed. (The full model is provided in the GAMA model library.)
 
 ```
 species user control:user_only {
