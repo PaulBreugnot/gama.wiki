@@ -126,14 +126,14 @@
 7. [Developing a Type](DevelopingTypes)
 8. [Developing a Species](DevelopingSpecies)
 9. [Developing a Control Architecture](DevelopingControlArchitectures)
+10. [Index of annotations](DevelopingIndexAnnotations)
 
 ## [Developing GAMA](developingGAMA)
 1. [Introduction to GAMA Java API](IntroductionToGamaJavaAPI)
-3. [Index of annotations](DevelopingIndexAnnotations)
-3. [IScope](DevelopingIScope)
-4. [Creating a release of GAMA](CreatingAReleaseOfGama)
-5. [Documentation generation](Documentation)
-6. [Website generation](WebsiteGeneration)
+2. [IScope](DevelopingIScope)
+3. [Creating a release of GAMA](CreatingAReleaseOfGama)
+4. [Documentation generation](Documentation)
+5. [Website generation](WebsiteGeneration)
 
 ## [Scientific References](References)
 
