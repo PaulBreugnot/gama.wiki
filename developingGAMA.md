@@ -4,5 +4,5 @@ GAMA is written in Java and made of tens of Eclipse plugins and projects, thousa
 
  * 1. [Introduction to GAMA Java API](IntroductionToGamaJavaAPI)
  * 2. [Create a release of Gama](CreatingAReleaseOfGama)
- * 3. [Generate the documentation](Documentation)
- * 4.
+ * 3. [Generation of the documentation](Documentation)
+ * 4. [Generation of the website](WebsiteGeneration)
