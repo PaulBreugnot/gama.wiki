@@ -2,6 +2,17 @@
 
 This introduction to the Java API is dedicated to programmers that want to participate to the java code of GAMA. The main purpose is to describe the main packages and classes of the API to makes it simple to find such crucial information such as: how GAMA create containers, agent and geometries, how exceptions and log are manage, how java code maintain Type safety, etc. 
 
+* Concepts
+ * 1.[Factories](Factories)
+ * 2.Spatial
+ * 3.Type
+ * 4.IScope
+ * 5.Exception
+ * 6.Debug
+ * 7.Test
+* Packages
+ * 1.Core
+
 ##  Factories
 
 ### Container factories
@@ -28,11 +39,32 @@ Transpositions : enlarge, transpose, rotate, reduce and other specific transposi
 
 IType : The main class to manipulate GamaType (main implementation of IType) is Types, that provide access to most common type manipulated in Gama
 
-Opérateur de cast: Types.get(class)
+Opérateur de cast: 
+```
+Types.get(IType.class)
+```
 
-## Scope
+## IScope interface
 
-One of the main concept of Gama. It encapsulate the current agent you are working on. It enable to pass through computational chain, the agent and the context it is in from one operation to another. See [IScope](DevelopingIScope) dedicated page.
+An object of type IScope represents the context of execution of an agent (including experiments, simulations, and "regular" agents). Everywhere it is accessible (either passed as a parameter or available as an instance variable in some objects), it provides an easy access to a number of features: the current active agent, the shared random number generator, the global clock, the current simulation and experiment agents, the local variables declared in the current block, etc.
+
+It also allows modifying this context, like changing values of local variables, adding new variables, although these functions should be reserved to very specific usages. Ordinarily, the scope is simply passed to core methods that allow to evaluate expressions, cast values, and so on.
+
+### Use of an IScope
+
+A variable `scope` of type `IScope` can be used to:
+  * get the current agent with: `scope.getAgentScope()`
+```
+IAgent agent = scope.getAgentScope();
+```
+  * evaluate an expression in the current scope:
+```
+String mes = Cast.asString(scope, message.value(scope));
+```
+  * know whether the scope has been interrupted:
+```
+boolean b = scope.interrupted();
+```
 
 ## Exception
 
