@@ -12,6 +12,10 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ## Papers about GAMA
 
+  * P Taillandier, A Grignard, N Marilleau, D Philippon, QN Huynh, B Gaudou et al. (2019) "Participatory Modeling and Simulation with the GAMA Platform". Journal of Artificial Societies and Social Simulation 22 (2), 1-3.
+
+  * P Taillandier, B Gaudou, A Grignard, QN Huynh, N Marilleau, P Caillou et al. (2018) "Building, composing and experimenting complex spatial models with the GAMA platform". GeoInformatica, 1-24.  doi:https://doi.org/10.1007/s10707-018-00339-6
+
   * Caillou, P., Gaudou, B., Grignard, A., Truong, C.Q., Taillandier, P., 2017. A Simple-to-Use BDI Architecture for Agent-Based Modeling and Simulation, in: Advances in Social Simulation 2015. Springer, Cham, pp. 15–28. doi:10.1007/978-3-319-47253-9_2
 
   * [Taillandier, Patrick, Arnaud Grignard, Benoit Gaudou, and Alexis Drogoul. "Des données géographiques à la simulation à base d’agents: application de la plate-forme GAMA." Cybergeo: European Journal of Geography (2014).](http://spi.cybergeo.revues.org/26263)
@@ -59,6 +63,10 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ## Research papers that use GAMA as modeling/simulation support
 
+**2019**
+
+
+
 **2018**
 
 * J. Humann and E. Spero. (2018) "Modeling and Simulation of multi-UAV, multi-Operator Surveillance Systems", 2018 Annual IEEE International Systems Conference (SysCon), Vancouver, BC.
@@ -69,13 +77,13 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 **2016**
 
-* Taillandier, P., Banos, A., Drogoul, A., Gaudou, B., Marilleau, N., Truong, Q.C., 2016. Simulating Urban Growth with Raster and Vector models: A case study for the city of Can Tho, Vietnam, in: Osman, N., Sierra, C. (Eds.), Autonomous Agents and Multiagent Systems, Lecture Notes in Computer Science. Springer International Publishing, pp. 154–171. Doi: 10.1007/978-3-319-46840-2_10.
+* Taillandier, P., Banos, A., Drogoul, A., Gaudou, B., Marilleau, N., Truong, Q.C. (2016) Simulating Urban Growth with Raster and Vector models: A case study for the city of Can Tho, Vietnam, in: Osman, N., Sierra, C. (Eds.), Autonomous Agents and Multiagent Systems, Lecture Notes in Computer Science. Springer International Publishing, pp. 154–171. Doi: 10.1007/978-3-319-46840-2_10.
 
 * Bhamidipati, S., van der Lei, T., & Herder, P. (2016). A layered approach to model interconnected infrastructure and its significance for asset management. EJTIR, 16(1), 254-272.
 
 * Drogoul A., Huynh N.Q. and Truong Q.C. (2016) Coupling environmental, social and economic models to understand land-use change dynamics in the Mekong Delta. Front. Environ. Sci. 4:19. doi:10.3389/fenvs.2016.00019.
 
-* Truong, Q.C., Taillandier, P., Gaudou, B., Vo, M.Q., Nguyen, T.H., Drogoul, A., 2016. Exploring Agent Architectures for Farmer Behavior in Land-Use Change. A Case Study in Coastal Area of the Vietnamese Mekong Delta, in: Gaudou, B., Sichman, J.S. (Eds.), Multi-Agent Based Simulation XVI, Lecture Notes in Computer Science. Springer International Publishing, pp. 146–158. doi: 10.1007/978-3-319-31447-1_10.
+* Truong, Q.C., Taillandier, P., Gaudou, B., Vo, M.Q., Nguyen, T.H., Drogoul, A. (2016) Exploring Agent Architectures for Farmer Behavior in Land-Use Change. A Case Study in Coastal Area of the Vietnamese Mekong Delta, in: Gaudou, B., Sichman, J.S. (Eds.), Multi-Agent Based Simulation XVI, Lecture Notes in Computer Science. Springer International Publishing, pp. 146–158. doi: 10.1007/978-3-319-31447-1_10.
 
 **2014**
 
