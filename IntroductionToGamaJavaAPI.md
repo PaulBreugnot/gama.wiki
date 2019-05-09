@@ -19,7 +19,7 @@ Packages
 ##  Factories
 
 ### Container factories
-1. GamaListFactory : factory to create list of different type (see https://github.com/gama-platform/gama/blob/master/msi.gama.core/src/msi/gama/util/GamaListFactory.java) 
+1. GamaListFactory : factory to create list of different type (see [Java class](https://github.com/gama-platform/gama/blob/master/msi.gama.core/src/msi/gama/util/GamaListFactory.java)) 
 2.
 
 ### Geometry factory
