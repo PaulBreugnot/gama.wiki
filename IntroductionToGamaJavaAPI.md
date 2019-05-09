@@ -31,12 +31,21 @@ Gama geometry is based on the well established Jstor geometric library, while ge
 
 The Spatial class provide several static access to the main methods to create, query, manipulate and transform geometries
 
-### Operators : union, intersection, minus and other cross geometry operations
+### Operators 
 
-### Queries : closest, distance, overlapping and other relative spatial relationship
-Transpositions : enlarge, transpose, rotate, reduce and other specific transposition (like triangulation, squarification, etc.)
+union, intersection, minus and other cross geometry operations
 
-### Punctal : operations relative to point
+### Queries 
+
+closest, distance, overlapping and other relative spatial relationship
+
+### Transpositions 
+
+enlarge, transpose, rotate, reduce and other specific transposition (like triangulation, squarification, etc.)
+
+### Punctal 
+
+operations relative to points
 
 ## Type
 
