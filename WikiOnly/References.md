@@ -12,9 +12,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ## Papers about GAMA
 
-  * P Taillandier, A Grignard, N Marilleau, D Philippon, QN Huynh, B Gaudou et al. (2019) "Participatory Modeling and Simulation with the GAMA Platform". Journal of Artificial Societies and Social Simulation 22 (2), 1-3.
-
-  * P Taillandier, B Gaudou, A Grignard, QN Huynh, N Marilleau, P Caillou et al. (2018) "Building, composing and experimenting complex spatial models with the GAMA platform". GeoInformatica, 1-24.  doi:https://doi.org/10.1007/s10707-018-00339-6
+  * P Taillandier, A Grignard, N Marilleau, D Philippon, QN Huynh, B Gaudou et al. (2019) "[Participatory Modeling and Simulation with the GAMA Platform](http://jasss.soc.surrey.ac.uk/22/2/3.html)". Journal of Artificial Societies and Social Simulation 22 (2), 1-3. DOI: 10.18564/jasss.3964
 
   * Caillou, P., Gaudou, B., Grignard, A., Truong, C.Q., Taillandier, P., 2017. A Simple-to-Use BDI Architecture for Agent-Based Modeling and Simulation, in: Advances in Social Simulation 2015. Springer, Cham, pp. 15–28. doi:10.1007/978-3-319-47253-9_2
 
