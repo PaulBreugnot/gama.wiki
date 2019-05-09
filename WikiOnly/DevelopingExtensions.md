@@ -20,3 +20,7 @@ The following sections describe this extension process.
   * 9. [Developing a Control Architecture](DevelopingControlArchitectures)
   * 10. [Index of annotations](DevelopingIndexAnnotations)
   * 11. [IScope](DevelopingIScope)
+
+The following section describe the Java API and related
+
+  * 1. [Introduction to GAMA Java API](Introduction to GAMA Java API)
