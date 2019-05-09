@@ -39,6 +39,8 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ## PhD theses
 
+* **Mathieu Bourgais**, ["Vers des agents cognitifs, affectifs et sociaux dans la simulation"](https://tel.archives-ouvertes.fr/tel-01959903), Normandie Université, defended November 30th, 2018.
+
 * **Huynh Quang Nghi**, ["CoModels, engineering dynamic compositions of coupled models to support the simulation of complex systems"](https://tel.archives-ouvertes.fr/tel-01544874/document), University of Paris 6, defended December 5th, 2016.
 
 * **Truong Chi Quang**, ["Integrating cognitive models of human decision-makingin agent-based models : an application to land useplanning under climate change in the Mekong river delta"](https://tel.archives-ouvertes.fr/tel-01543066/document), University of Paris 6 & Can Tho University, defended December 7th, 2016.
