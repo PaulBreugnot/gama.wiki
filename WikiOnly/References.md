@@ -65,8 +65,9 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 **2019**
 
 
-
 **2018**
+
+* Chapuis K., Taillandier P., Gaudou B., Drogoul A., Daudé E. (2018) A Multi-modal Urban Traffic Agent-Based Framework to Study Individual Response to Catastrophic Events. In: Miller T., Oren N., Sakurai Y., Noda I., Savarimuthu B., Cao Son T. (eds) PRIMA 2018: Principles and Practice of Multi-Agent Systems. PRIMA 2018. Lecture Notes in Computer Science, vol 11224. Springer, Cham
 
 * J. Humann and E. Spero. (2018) "Modeling and Simulation of multi-UAV, multi-Operator Surveillance Systems", 2018 Annual IEEE International Systems Conference (SysCon), Vancouver, BC.
 
@@ -77,6 +78,8 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 **2016**
 
 * Taillandier, P., Banos, A., Drogoul, A., Gaudou, B., Marilleau, N., Truong, Q.C. (2016) Simulating Urban Growth with Raster and Vector models: A case study for the city of Can Tho, Vietnam, in: Osman, N., Sierra, C. (Eds.), Autonomous Agents and Multiagent Systems, Lecture Notes in Computer Science. Springer International Publishing, pp. 154–171. Doi: 10.1007/978-3-319-46840-2_10.
+
+* Nghi, H.Q, Nguyen-Huu, T., Grignard, A., Huynh, X.H., Drogoul, A. (2016) "Toward an Agent-Based and Equation-Based Coupling Framework". International Conference on Nature of Computation and Communication, 311-324
 
 * Bhamidipati, S., van der Lei, T., & Herder, P. (2016). A layered approach to model interconnected infrastructure and its significance for asset management. EJTIR, 16(1), 254-272.
 
