@@ -1,4 +1,8 @@
-#  Factories
+# Introduction to GAMA Java API
+
+This introduction to the Java API is dedicated to programmers that want to participate to the java code of GAMA. The main purpose is to describe the main packages and classes of the API to makes it simple to find such crucial information such as: how GAMA create containers, agent and geometries, how exceptions and log are manage, how java code maintain Type safety, etc. 
+
+##  Factories
 
 ## Container factories
 1. GamaListFactory : factory to create list of different type (see https://github.com/gama-platform/gama/blob/master/msi.gama.core/src/msi/gama/util/GamaListFactory.java) 
