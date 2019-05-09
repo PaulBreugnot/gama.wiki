@@ -35,7 +35,9 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
   * [Amouroux, E., Chu, T.Q., Boucher, A. and Drogoul, A. (2007) GAMA: an environment for implementing and running spatially explicit multi-agent simulations. In ‘Pacific Rim International Workshop on Multi-Agents', Bangkok, Thailand, pp. 359--371.](http://www.springerlink.com/content/88006131542n1204/)
 
 ## HDR theses
-* **Nicolas Marilleau**, "Approches distribuées à base d'agents pour modéliser et simuler les systèmes complexes spatialisés. (Distributed Approaches based on Agent Based Systems to model and simulate complex systems with a space)". Pierre and Marie Curie University, Paris, France 2016](https://tel.archives-ouvertes.fr/tel-01428319/)
+* **Nicolas Marilleau**, ["Vers des agents cognitifs, affectifs et sociaux dans la simulation"](https://tel.archives-ouvertes.fr/tel-01959903), Normandie Université, defended November 30th, 2018.
+
+* **Nicolas Marilleau**, "Approches distribuées à base d'agents pour modéliser et simuler les systèmes complexes spatialisés. \(Distributed Approaches based on Agent Based Systems to model and simulate complex systems with a space\)". Pierre and Marie Curie University, Paris, France 2016](https://tel.archives-ouvertes.fr/tel-01428319/)
 
 ## PhD theses
 
