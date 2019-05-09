@@ -4,7 +4,7 @@ This introduction to the Java API is dedicated to programmers that want to parti
 
 Concepts
 
- * 1.[Factories](Factories)
+ * 1.Factories
  * 2.Spatial
  * 3.Type
  * 4.IScope
