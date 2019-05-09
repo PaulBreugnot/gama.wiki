@@ -16,7 +16,11 @@ Concepts
 
 Packages
 
- * 1.[Core](#Core package: msi.gama.core)
+ * 1.[Core](#Core package)
+
+
+***
+
 
 ##  Factories
 
