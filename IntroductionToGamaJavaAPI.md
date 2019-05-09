@@ -16,7 +16,7 @@ Concepts
 
 Packages
 
- * 1.[Core](#Core package)
+ * 1.[Core](#Core)
 
 
 ***
