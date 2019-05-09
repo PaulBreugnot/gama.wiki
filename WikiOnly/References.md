@@ -14,7 +14,9 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
   * Taillandier, P., Grignard, A., Marilleau, N., Philippon, D., Huynh Q.N., Gaudou, B., Drogoul, A. (2019) "[Participatory Modeling and Simulation with the GAMA Platform](http://jasss.soc.surrey.ac.uk/22/2/3.html)". Journal of Artificial Societies and Social Simulation 22 (2), 1-3. DOI: 10.18564/jasss.3964
 
-  * Caillou, P., Gaudou, B., Grignard, A., Truong, C.Q., Taillandier, P., 2017. A Simple-to-Use BDI Architecture for Agent-Based Modeling and Simulation, in: Advances in Social Simulation 2015. Springer, Cham, pp. 15–28. doi:10.1007/978-3-319-47253-9_2
+  * Caillou, P., Gaudou, B., Grignard, A., Truong, C.Q., Taillandier, P. (2017) "A Simple-to-Use BDI Architecture for Agent-Based Modeling and Simulation", in: Advances in Social Simulation 2015. Springer, Cham, pp. 15–28. doi:10.1007/978-3-319-47253-9_2
+
+  * K. Chapuis, P. Taillandier, M. Renaud, A. Drogoul (2018) "[Gen*: a generic toolkit to generate spatially explicit synthetic populations](https://www.tandfonline.com/doi/full/10.1080/13658816.2018.1440563)". International Journal of Geographical Information Science 32 (6), 1194-1210
 
   * [Taillandier, Patrick, Arnaud Grignard, Benoit Gaudou, and Alexis Drogoul. "Des données géographiques à la simulation à base d’agents: application de la plate-forme GAMA." Cybergeo: European Journal of Geography (2014).](http://spi.cybergeo.revues.org/26263)
 
@@ -53,8 +55,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 * **Chu Thanh Quang**, ["Using agent-based models and machine learning to enhance spatial decision support systems: Application to resource allocation in situations of urban catastrophes"](https://www.dropbox.com/s/i5ifnigqv7qltc9/CHU-Thanh-Quang_manuscrit.pdf), University of Paris 6, defended July 1st, 2011.
 
-* **Nguyen Ngoc Doanh**, ["Coupling Equation-Based and Individual-Based Models in the Study of Complex Systems: A Case Study in Theoretical Population Ecology"](https://docs.google.com/file/d/0B5s1B4Qq19ycMDg4MTNhMmUtMDNlMC00NzQyLWFlZjEtMjZhOGY5YjRhNWU5/edit?hl=fr), University of Paris 6, defended Dec. 14th, 
-2010.
+* **Nguyen Ngoc Doanh**, ["Coupling Equation-Based and Individual-Based Models in the Study of Complex Systems: A Case Study in Theoretical Population Ecology"](https://docs.google.com/file/d/0B5s1B4Qq19ycMDg4MTNhMmUtMDNlMC00NzQyLWFlZjEtMjZhOGY5YjRhNWU5/edit?hl=fr), University of Paris 6, defended Dec. 14th, 2010.
 
 
 
