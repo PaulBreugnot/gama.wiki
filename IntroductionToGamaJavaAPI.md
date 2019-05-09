@@ -4,7 +4,7 @@ This introduction to the Java API is dedicated to programmers that want to parti
 
 ## Table of content
 
-Concepts
+[Concepts](#Concept)
 
  * 1.[Factories](#Factories)
  * 2.[Spatial](#Spatial)
@@ -14,13 +14,14 @@ Concepts
  * 6.[Debug](#Debug)
  * 7.[Test](#Test)
 
-Packages
+[Packages](#Packages)
 
  * 1.[Core](#Core)
 
 
 ***
-
+# Concepts
+***
 
 ##  Factories
 
@@ -106,7 +107,11 @@ Everything can be made using Java Annotation (translated to Gaml test) :
 examples = { @example (value="...",equals="..." )  }
 test = {« ..."} / don’t forget to turn test arg of examples to false
 
-# Core package: msi.gama.core
+***
+# Packages
+***
+
+## Core 
 
 Main plugin of the GAMA Platform that define the core functionalities together with most Gaml operators
 
