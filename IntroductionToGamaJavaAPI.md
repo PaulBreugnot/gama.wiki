@@ -2,19 +2,21 @@
 
 This introduction to the Java API is dedicated to programmers that want to participate to the java code of GAMA. The main purpose is to describe the main packages and classes of the API to makes it simple to find such crucial information such as: how GAMA create containers, agent and geometries, how exceptions and log are manage, how java code maintain Type safety, etc. 
 
+## Table of content
+
 Concepts
 
- * 1.Factories
- * 2.Spatial
- * 3.Type
- * 4.IScope
- * 5.Exception
- * 6.Debug
- * 7.Test
+ * 1.[Factories](#Factories)
+ * 2.[Spatial](#Spatial)
+ * 3.[Type](#Type)
+ * 4.[IScope](#IScope)
+ * 5.[Exception](#Exception)
+ * 6.[Debug](#Debug)
+ * 7.[Test](#Test)
 
 Packages
 
- * 1.Core
+ * 1.[Core](#Core package: msi.gama.core)
 
 ##  Factories
 
