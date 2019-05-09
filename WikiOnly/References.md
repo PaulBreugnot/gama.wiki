@@ -28,7 +28,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
   * [Taillandier, P., Drogoul, A. (2011) From Grid Environment to Geographic Vector Agents, Modeling with the GAMA simulation platform. In ‘25th Conference of the International Cartographic Association’, Paris, France.](https://icaci.org/files/documents/ICC_proceedings/ICC2011/Oral%20Presentations%20PDF/C4-Simulation,%20spatio-temporal%20modelling,%20visualisation/CO-288.pdf)
 
-  * [Taillandier, P., Drogoul A., Vo D.A., Amouroux, E. (2010) GAMA : bringing GIS and multi-level capabilities to multi-agent simulation, in ‘the 8th European Workshop on Multi-Agent Systems', Paris, France.] (http://www.documentation.ird.fr/hor/fdi:010055255)
+  * [Taillandier, P., Drogoul A., Vo D.A., Amouroux, E. (2010) GAMA : bringing GIS and multi-level capabilities to multi-agent simulation, in 'the 8th European Workshop on Multi-Agent Systems', Paris, France.](http://www.documentation.ird.fr/hor/fdi:010055255)
 
   * [Amouroux, E., Taillandier, P. &  Drogoul, A. (2010) Complex environment representation in epidemiology ABM: application on `H5N1` propagation. In ‘the 3rd International Conference on Theories and Applications of Computer Science’ (ICTACS'10).](vjs.ac.vn/index.php/jst/article/download/1154/1464)
 
