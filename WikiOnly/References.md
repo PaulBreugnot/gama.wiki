@@ -14,11 +14,11 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
   * Taillandier, P., Grignard, A., Marilleau, N., Philippon, D., Huynh Q.N., Gaudou, B., Drogoul, A. (2019) "[Participatory Modeling and Simulation with the GAMA Platform](http://jasss.soc.surrey.ac.uk/22/2/3.html)". Journal of Artificial Societies and Social Simulation 22 (2), 1-3. DOI: 10.18564/jasss.3964
 
-  * Caillou, P., Gaudou, B., Grignard, A., Truong, C.Q., Taillandier, P. (2017) "A Simple-to-Use BDI Architecture for Agent-Based Modeling and Simulation", in: Advances in Social Simulation 2015. Springer, Cham, pp. 15–28. doi:10.1007/978-3-319-47253-9_2
+  * Caillou, P., Gaudou, B., Grignard, A., Truong, C.Q., Taillandier, P. (2017) [A Simple-to-Use BDI Architecture for Agent-Based Modeling and Simulation](https://link.springer.com/chapter/10.1007/978-3-319-47253-9_2), in: Advances in Social Simulation 2015. Springer, Cham, pp. 15–28. doi:10.1007/978-3-319-47253-9_2
 
   * K. Chapuis, P. Taillandier, M. Renaud, A. Drogoul (2018) "[Gen*: a generic toolkit to generate spatially explicit synthetic populations](https://www.tandfonline.com/doi/full/10.1080/13658816.2018.1440563)". International Journal of Geographical Information Science 32 (6), 1194-1210
 
-  * [Taillandier, Patrick, Arnaud Grignard, Benoit Gaudou, and Alexis Drogoul. "Des données géographiques à la simulation à base d’agents: application de la plate-forme GAMA." Cybergeo: European Journal of Geography (2014).](http://spi.cybergeo.revues.org/26263)
+  * [Taillandier, Patrick, Arnaud Grignard, Benoit Gaudou, and Alexis Drogoul. "Des données géographiques à la simulation à base d’agents: application de la plate-forme GAMA." Cybergeo: European Journal of Geography (2014).](https://journals.openedition.org/cybergeo/26263)
 
   * [A. Grignard, P. Taillandier, B. Gaudou, D-A. Vo, N-Q. Huynh, A. Drogoul (2013), GAMA 1.6: Advancing the Art of Complex Agent-Based Modeling and Simulation. In ‘PRIMA 2013: Principles and Practice of Multi-Agent Systems', Lecture Notes in Computer Science, Vol. 8291, Springer, pp. 117-131.](http://link.springer.com/chapter/10.1007/978-3-642-44927-7_9)
 
