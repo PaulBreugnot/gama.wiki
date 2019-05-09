@@ -47,6 +47,8 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 * **Arnaud Grignard**, ["Modèles de visualisation à base d'agents"](https://tel.archives-ouvertes.fr/tel-01544874/document), University of Paris 6, defended October 2nd, 2015.
 
+* **Truong Minh Thai**, ["To Develop a Database Management Tool for Multi-Agent Simulation Platform"](http://www.theses.fr/2015TOU10003), 'Université Toulouse 1 Capitole, defended February 11th, 2015.
+
 * **Truong Xuan Viet**, ["Optimization by Simulation of an Environmental Surveillance Network: Application to the Fight against Rice Pests in the Mekong Delta (Vietnam)"](https://drive.google.com/a/ctu.edu.vn/file/d/0B7ArAu2_CEjCaTVzZURNUGlfWmc/edit?usp=sharing), University of Paris 6 & Ho Chi Minh University of Technology, defended June 24th, 2014.
 
 * **Nguyen Nhi Gia Vinh**, ["Designing multi-scale models to support environmental decision: application to the control of Brown Plant Hopper invasions in the Mekong Delta (Vietnam)"](https://drive.google.com/file/d/0BwzSY8KTNM0nLUVMVXR3WDVJSjQ/edit?usp=sharing), University of Paris 6, defended Oct. 31st, 2013.
