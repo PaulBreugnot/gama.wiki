@@ -18,3 +18,4 @@ The following sections describe this extension process.
   * 7. [Developing a Type](DevelopingTypes)
   * 8. [Developing a Species](DevelopingSpecies)
   * 9. [Developing a Control Architecture](DevelopingControlArchitectures)
+  * 10. [Index of annotations](DevelopingIndexAnnotations)
