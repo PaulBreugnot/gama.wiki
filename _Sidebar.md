@@ -128,7 +128,7 @@
 9. [Developing a Control Architecture](DevelopingControlArchitectures)
 
 ## [Developing GAMA](developingGAMA)
-1. [Introduction to GAMA Java API](GamaJavaAPI)
+1. [Introduction to GAMA Java API](IntroductionToGamaJavaAPI)
 3. [Index of annotations](DevelopingIndexAnnotations)
 3. [IScope](DevelopingIScope)
 4. [Creating a release of GAMA](CreatingAReleaseOfGama)
