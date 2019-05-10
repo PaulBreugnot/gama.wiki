@@ -95,7 +95,7 @@ In particular, it can be useful to catch the Java Exception and to throw a GAMA 
 try {
         ...
 } catch(Exception e) {
-	GamaRuntimeException.error("informative message", scope);
+	throw GamaRuntimeException.error("informative message", scope);
 }
 ```
 
