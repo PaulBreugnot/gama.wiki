@@ -71,6 +71,10 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 ## Research papers that use GAMA as modeling/simulation support
 
 **2019**
+* [Rodrique, K., Tuong, H., Manh, N., 2019. An Agent-based Simulation for Studying Air Pollution from Traffic in Urban Areas: The Case of Hanoi City. Int. J. Adv. Comput. Sci. Appl. 10. https://doi.org/10.14569/IJACSA.2019.0100376](https://thesai.org/Publications/ViewPaper?Volume=10&Issue=3&Code=IJACSA&SerialNo=76)
+
+* [Micolier, A., Taillandier, F., Taillandier, P., Bos, F., 2019. Li-BIM, an agent-based approach to simulate occupant-building interaction from the Building-Information Modelling. Eng. Appl. Artif. Intell. 82, 44–59. https://doi.org/10.1016/j.engappai.2019.03.008](https://www.sciencedirect.com/science/article/pii/S0952197619300582?fbclid=IwAR197vrRbRq5BOKJqOZRRqHtnOfRxvZ2yJfvvQWQSXLL-p5y1akuDehR4jg)
+
 * [Houssou, N.L.J., Cordero, J.D., Bouadjio-Boulic, A., Morin, L., Maestripieri, N., Ferrant, S., Belem, M., Pelaez Sanchez, J.I., Saenz, M., Lerigoleur, E., Elger, A., Gaudou, B., Maurice, L., Saqalli, M., 2019. Synchronizing Histories of Exposure and Demography: The Construction of an Agent-Based Model of the Ecuadorian Amazon Colonization and Exposure to Oil Pollution Hazards. J. Artif. Soc. Soc. Simul. 22, 1. https://doi.org/10.18564/jasss.3957](http://jasss.soc.surrey.ac.uk/22/2/1.html)
 
 **2018**
