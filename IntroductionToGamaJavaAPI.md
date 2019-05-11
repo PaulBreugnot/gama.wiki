@@ -133,7 +133,7 @@ test = {« ..."} / don’t forget to turn test arg of examples to false
 # Packages
 ***
 
-## Core 
+## Core
 
 Main plugin of the GAMA Platform that define the core functionalities: most Gaml operators, statements, skills, types, etc.
 
