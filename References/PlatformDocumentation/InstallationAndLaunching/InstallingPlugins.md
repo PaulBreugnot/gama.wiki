@@ -69,7 +69,7 @@ In addition to the RSS reader described above, below is a list of plugins that h
 
 ### Git
   * Git is a version control system (like CVS or SVN, extensively used in GAMA) http://git-scm.com/. Free sharing space are provided on [GitHub](https://github.com/) among others. Installing Git allows to share or gather models that are available in Git repositories.
-  * Update site (general): `http://download.eclipse.org/releases/mars/` (Alternatively, you can use `http://download.eclipse.org/egit/updates`)
+  * Update site (general): [http://download.eclipse.org/releases/mars/](http://download.eclipse.org/releases/mars/) (Alternatively, you can use [http://download.eclipse.org/egit/updates](http://download.eclipse.org/egit/updates))
   * Select the two following plugins:
     * Eclipse EGit
     * Git Team Provider Core
