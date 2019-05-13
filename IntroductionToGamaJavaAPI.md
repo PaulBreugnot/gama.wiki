@@ -16,7 +16,7 @@ This introduction to the Java API is dedicated to programmers that want to parti
 
 [Packages](#Packages)
 
- * 1.[Core](#Core)
+ * 1.[Core](#Core)
 
 
 ***
