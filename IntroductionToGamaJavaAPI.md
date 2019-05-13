@@ -40,7 +40,9 @@ The Spatial class provide several static access to the main methods to create, q
 
 ### Operators 
 
-union, intersection, minus and other cross geometry operations
+Use as `Spatial.Operators` follow by the operator, usually one of Gaml language:
+
+[union](https://roiarthurb.github.io/BC2019-Gama-Site/wiki/OperatorsSZ#union), intersection, minus and other cross geometry operations
 
 ### Queries 
 
