@@ -2333,6 +2333,7 @@ overlay "Cycle: " + (cycle) center: "Duration: " + total_duration + "ms" right: 
   * `name` (a label), (omissible) : The message displayed in the interface
   * `among` (list): the list of possible values
   * `category` (a label): a category label, used to group parameters in the interface
+  * `colors` (list): The colors of the control in the UI. An empty list has no effects. Only used for sliders and switches so far. For sliders, 3 colors will allow to specify the color of the left section, the thumb and the right section (in this order); 2 colors will define the left and right sections only (thumb will be dark green); 1 color will define the left section and the thumb. For switches, 2 colors will define the background for respectively the left 'true' and right 'false' sections. 1 color will define both backgrounds
   * `disables` (list): a list of global variables whose parameter editors will be disabled when this parameter value is set to true (they are otherwise enabled)
   * `enables` (list): a list of global variables whose parameter editors will be enabled when this parameter value is set to true (they are otherwise disabled)
   * `init` (any type): the init value
