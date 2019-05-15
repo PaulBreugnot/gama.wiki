@@ -71,7 +71,7 @@ if speed = 5 {
   * **`final_target`** (`point`): the final target of the agent   
   * **`max_acceleration`** (`float`): maximum acceleration of the car for a cycle   
   * **`max_speed`** (`float`): maximal speed of the vehicle   
-  * **`min_security_distance`** (`float`): the minimal distance to another driver   
+  * **`min_safety_distance`** (`float`): the minimal distance to another driver   
   * **`on_linked_road`** (`boolean`): is the agent on the linked road?   
   * **`proba_block_node`** (`float`): probability to block a node (do not let other driver cross the crossroad)   
   * **`proba_lane_change_down`** (`float`): probability to change lane to a lower lane (right lane if right side driving) if necessary   
@@ -81,7 +81,7 @@ if speed = 5 {
   * **`proba_use_linked_road`** (`float`): probability to change lane to a linked road lane if necessary   
   * **`real_speed`** (`float`): the actual speed of the agent (in meter/second)   
   * **`right_side_driving`** (`boolean`): are drivers driving on the right size of the road?   
-  * **`security_distance_coeff`** (`float`): the coefficient for the computation of the the min distance between two drivers (according to the vehicle speed - security_distance =max(min_security_distance, security_distance_coeff `*` min(self.real_speed, other.real_speed) )   
+  * **`safety_distance_coeff`** (`float`): the coefficient for the computation of the the min distance between two drivers (according to the vehicle speed - safety_distance =max(min_safety_distance, safety_distance_coeff `*` min(self.real_speed, other.real_speed) )   
   * **`segment_index_on_road`** (`int`): current segment index of the agent on the current road   
   * **`speed`** (`float`): the speed of the agent (in meter/second)   
   * **`speed_coeff`** (`float`): speed coefficient for the speed that the driver want to reach (according to the max speed of the road)   
