@@ -133,4 +133,4 @@ gives examples
  * Serialize simulations and replay them
  * Serialization and deserialization of agents between simulations
 
-## Allow TCP, UDP and MQQT communications between agents in different simulations
+## Allow TCP, UDP and MQTT communications between agents in different simulations
