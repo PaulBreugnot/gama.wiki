@@ -2186,16 +2186,16 @@ get_agent(social_link1)
 ### `get_agent_cause`
 
 #### Possible use: 
-  *  **`get_agent_cause`** (`emotion`) --->  `agent`
-  *  **`get_agent_cause`** (`predicate`) --->  `agent` 
+  *  **`get_agent_cause`** (`predicate`) --->  `agent`
+  *  **`get_agent_cause`** (`emotion`) --->  `agent` 
 
 #### Result: 
-get the agent cause value of the given emotion
 evaluate the agent_cause value of a predicate
+get the agent cause value of the given emotion
 
 #### Examples: 
 ```
-get_agent_cause(emotion) get_agent_cause(pred1) 
+get_agent_cause(pred1) get_agent_cause(emotion) 
 
 ```
   
@@ -2607,16 +2607,16 @@ get_intentions_with_name_op(self,"has_water")
 ### `get_lifetime`
 
 #### Possible use: 
-  *  **`get_lifetime`** (`mental_state`) --->  `int`
-  *  **`get_lifetime`** (`predicate`) --->  `int` 
+  *  **`get_lifetime`** (`predicate`) --->  `int`
+  *  **`get_lifetime`** (`mental_state`) --->  `int` 
 
 #### Result: 
-get the lifetime value of the given mental state
 evaluate the lifetime value of a predicate
+get the lifetime value of the given mental state
 
 #### Examples: 
 ```
-get_lifetime(mental_state1) get_agent_cause(pred1) 
+get_agent_cause(pred1) get_lifetime(mental_state1) 
 
 ```
   
