@@ -52,12 +52,12 @@ if speed = 5 {
 ## Table of Contents
 <wiki:toc max_depth="3" />
 
-[driving](#driving), [fipa](#fipa), [GAMASQL](#gamasql), [MDXSKILL](#mdxskill), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [old_driving](#old_driving), [physics](#physics), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), 
+[advanced_driving](#advanced_driving), [driving](#driving), [fipa](#fipa), [GAMASQL](#gamasql), [MDXSKILL](#mdxskill), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [physics](#physics), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), 
     	
 ----
 
-[//]: # (keyword|skill_driving)
-## driving
+[//]: # (keyword|skill_advanced_driving)
+## advanced_driving
 
  
 ### Variables
@@ -71,6 +71,7 @@ if speed = 5 {
   * **`final_target`** (`point`): the final target of the agent   
   * **`max_acceleration`** (`float`): maximum acceleration of the car for a cycle   
   * **`max_speed`** (`float`): maximal speed of the vehicle   
+  * **`min_safety_distance`** (`float`): the minimal distance to another driver   
   * **`min_security_distance`** (`float`): the minimal distance to another driver   
   * **`on_linked_road`** (`boolean`): is the agent on the linked road?   
   * **`proba_block_node`** (`float`): probability to block a node (do not let other driver cross the crossroad)   
@@ -81,7 +82,8 @@ if speed = 5 {
   * **`proba_use_linked_road`** (`float`): probability to change lane to a linked road lane if necessary   
   * **`real_speed`** (`float`): the actual speed of the agent (in meter/second)   
   * **`right_side_driving`** (`boolean`): are drivers driving on the right size of the road?   
-  * **`security_distance_coeff`** (`float`): the coefficient for the computation of the the min distance between two drivers (according to the vehicle speed - security_distance =max(min_security_distance, security_distance_coeff `*` min(self.real_speed, other.real_speed) )   
+  * **`safety_distance_coeff`** (`float`): the coefficient for the computation of the the min distance between two drivers (according to the vehicle speed - security_distance =max(min_security_distance, security_distance_coeff `*` min(self.real_speed, other.real_speed) )   
+  * **`security_distance_coeff`** (`float`): the coefficient for the computation of the the min distance between two drivers (according to the vehicle speed - safety_distance =max(min_safety_distance, safety_distance_coeff `*` min(self.real_speed, other.real_speed) )   
   * **`segment_index_on_road`** (`int`): current segment index of the agent on the current road   
   * **`speed`** (`float`): the speed of the agent (in meter/second)   
   * **`speed_coeff`** (`float`): speed coefficient for the speed that the driver want to reach (according to the max speed of the road)   
@@ -158,6 +160,48 @@ action to test if the driver can take the given road
 
 * returns: bool 			
 * **`new_road`** (agent): the road to test
+    	
+----
+
+[//]: # (keyword|skill_driving)
+## driving
+
+ 
+### Variables
+	   
+  * **`lanes_attribute`** (`string`): the name of the attribut of the road agent that determine the number of road lanes   
+  * **`living_space`** (`float`): the min distance between the agent and an obstacle (in meter)   
+  * **`obstacle_species`** (`list`): the list of species that are considered as obstacles   
+  * **`speed`** (`float`): the speed of the agent (in meter/second)   
+  * **`tolerance`** (`float`): the tolerance distance used for the computation (in meter) 
+ 	
+### Actions
+	  
+	 
+#### **`follow_driving`**
+moves the agent along a given path passed in the arguments while considering the other agents in the network.
+
+* returns: path 			
+* **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
+* **`path`** (path): a path to be followed. 			
+* **`return_path`** (boolean): if true, return the path followed (by default: false) 			
+* **`move_weights`** (map): Weigths used for the moving. 			
+* **`living_space`** (float): min distance between the agent and an obstacle (replaces the current value of living_space) 			
+* **`tolerance`** (float): tolerance distance used for the computation (replaces the current value of tolerance) 			
+* **`lanes_attribute`** (string): the name of the attribut of the road agent that determine the number of road lanes (replaces the current value of lanes_attribute)  
+	 
+#### **`goto_driving`**
+moves the agent towards the target passed in the arguments while considering the other agents in the network (only for graph topology)
+
+* returns: path 			
+* **`target`** (geometry): the location or entity towards which to move. 			
+* **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
+* **`on`** (any type): list, agent, graph, geometry that restrains this move (the agent moves inside this geometry) 			
+* **`return_path`** (boolean): if true, return the path followed (by default: false) 			
+* **`move_weights`** (map): Weigths used for the moving. 			
+* **`living_space`** (float): min distance between the agent and an obstacle (replaces the current value of living_space) 			
+* **`tolerance`** (float): tolerance distance used for the computation (replaces the current value of tolerance) 			
+* **`lanes_attribute`** (string): the name of the attribut of the road agent that determine the number of road lanes (replaces the current value of lanes_attribute)
     	
 ----
 
@@ -533,48 +577,6 @@ leave a group of agents. The leaving agent will not receive any message from the
 Simulate a step to test the skill. It must be used for Gama-platform test only
 
 * returns: void
-    	
-----
-
-[//]: # (keyword|skill_old_driving)
-## old_driving
-
- 
-### Variables
-	   
-  * **`lanes_attribute`** (`string`): the name of the attribut of the road agent that determine the number of road lanes   
-  * **`living_space`** (`float`): the min distance between the agent and an obstacle (in meter)   
-  * **`obstacle_species`** (`list`): the list of species that are considered as obstacles   
-  * **`speed`** (`float`): the speed of the agent (in meter/second)   
-  * **`tolerance`** (`float`): the tolerance distance used for the computation (in meter) 
- 	
-### Actions
-	  
-	 
-#### **`follow_driving`**
-moves the agent along a given path passed in the arguments while considering the other agents in the network.
-
-* returns: path 			
-* **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
-* **`path`** (path): a path to be followed. 			
-* **`return_path`** (boolean): if true, return the path followed (by default: false) 			
-* **`move_weights`** (map): Weigths used for the moving. 			
-* **`living_space`** (float): min distance between the agent and an obstacle (replaces the current value of living_space) 			
-* **`tolerance`** (float): tolerance distance used for the computation (replaces the current value of tolerance) 			
-* **`lanes_attribute`** (string): the name of the attribut of the road agent that determine the number of road lanes (replaces the current value of lanes_attribute)  
-	 
-#### **`goto_driving`**
-moves the agent towards the target passed in the arguments while considering the other agents in the network (only for graph topology)
-
-* returns: path 			
-* **`target`** (geometry): the location or entity towards which to move. 			
-* **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
-* **`on`** (any type): list, agent, graph, geometry that restrains this move (the agent moves inside this geometry) 			
-* **`return_path`** (boolean): if true, return the path followed (by default: false) 			
-* **`move_weights`** (map): Weigths used for the moving. 			
-* **`living_space`** (float): min distance between the agent and an obstacle (replaces the current value of living_space) 			
-* **`tolerance`** (float): tolerance distance used for the computation (replaces the current value of tolerance) 			
-* **`lanes_attribute`** (string): the name of the attribut of the road agent that determine the number of road lanes (replaces the current value of lanes_attribute)
     	
 ----
 
