@@ -50,20 +50,50 @@ float one_cubic_inch <- 1 °sqin * 1 °inch;
 
 ## Constants
 
+[//]: # (keyword|constant_#AdamsBashforth)
+* **`#AdamsBashforth`**, value= AdamsBashforth, Comment: AdamsBashforth solver
+
+[//]: # (keyword|constant_#AdamsMoulton)
+* **`#AdamsMoulton`**, value= AdamsMoulton, Comment: AdamsMoulton solver
+
 [//]: # (keyword|constant_#current_error)
 * **`#current_error`**, value= , Comment: The text of the last error thrown during the current execution
+
+[//]: # (keyword|constant_#DormandPrince54)
+* **`#DormandPrince54`**, value= DormandPrince54, Comment: DormandPrince54 solver
+
+[//]: # (keyword|constant_#dp853)
+* **`#dp853`**, value= dp853, Comment: dp853 solver
 
 [//]: # (keyword|constant_#e)
 * **`#e`**, value= 2.718281828459045, Comment: The e constant
 
+[//]: # (keyword|constant_#Euler)
+* **`#Euler`**, value= Euler, Comment: Euler solver
+
+[//]: # (keyword|constant_#Gill)
+* **`#Gill`**, value= Gill, Comment: Gill solver
+
+[//]: # (keyword|constant_#GraggBulirschStoer)
+* **`#GraggBulirschStoer`**, value= GraggBulirschStoer, Comment: GraggBulirschStoer solver
+
+[//]: # (keyword|constant_#HighamHall54)
+* **`#HighamHall54`**, value= HighamHall54, Comment: HighamHall54 solver
+
 [//]: # (keyword|constant_#infinity)
 * **`#infinity`**, value= Infinity, Comment: A constant holding the positive infinity of type float (Java Double.POSITIVE_INFINITY)
+
+[//]: # (keyword|constant_#Luther)
+* **`#Luther`**, value= Luther, Comment: Luther solver
 
 [//]: # (keyword|constant_#max_float)
 * **`#max_float`**, value= 1.7976931348623157E308, Comment: A constant holding the largest positive finite value of type float (Java Double.MAX_VALUE)
 
 [//]: # (keyword|constant_#max_int)
 * **`#max_int`**, value= 2.147483647E9, Comment: A constant holding the maximum value an int can have (Java Integer.MAX_VALUE)
+
+[//]: # (keyword|constant_#Midpoint)
+* **`#Midpoint`**, value= Midpoint, Comment: Midpoint solver
 
 [//]: # (keyword|constant_#min_float)
 * **`#min_float`**, value= 4.9E-324, Comment: A constant holding the smallest positive nonzero value of type float (Java Double.MIN_VALUE)
@@ -76,6 +106,12 @@ float one_cubic_inch <- 1 °sqin * 1 °inch;
 
 [//]: # (keyword|constant_#pi)
 * **`#pi`**, value= 3.141592653589793, Comment: The PI constant
+
+[//]: # (keyword|constant_#rk4)
+* **`#rk4`**, value= rk4, Comment: rk4 solver
+
+[//]: # (keyword|constant_#ThreeEighthes)
+* **`#ThreeEighthes`**, value= ThreeEighthes, Comment: ThreeEighthes solver
 
 [//]: # (keyword|constant_#to_deg)
 * **`#to_deg`**, value= 57.29577951308232, Comment: A constant holding the value to convert radians into degrees
