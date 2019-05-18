@@ -79,6 +79,9 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 * [Knapps, V., Zimmermann, K.-H., 2019. Distributed Monitoring of Topological Events via Homology. ArXiv190104146 Cs Math.](https://arxiv.org/pdf/1901.04146.pdf?fbclid=IwAR2HitGdAVByVBjr8z5AYu9Rxl16fzge8P4vYbXCoxLtoVGDDmk1ZjZw_vg)
 
+* [Galimberti, A., Alyokhin, A., Qu, H., Rose, J., 2019. Simulation modelling of Potato virus Y spread in relation to initial inoculum and vector activity. Journal of Integrative Agriculture](http://www.chinaagrisci.com/Jwk_zgnykxen/EN/article/downloadArticleFile.do?attachType=PDF&id=12288)
+
+
 **2018**
 * [Marilleau, N., Lang, C., Giraudoux, P., 2018. Coupling agent-based with equation-based models to study spatially explicit megapopulation dynamics. Ecol. Model. 384, 34–42. https://doi.org/10.1016/j.ecolmodel.2018.06.011](https://www.sciencedirect.com/science/article/pii/S0304380018302163)
 
