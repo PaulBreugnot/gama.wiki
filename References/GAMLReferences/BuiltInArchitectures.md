@@ -16,7 +16,7 @@
 
 ----
 
-[//]: # (keyword|architecture_fsm)
+	[//]: # (keyword|architecture_fsm)
 ## fsm
  
 ### Variables
@@ -29,7 +29,7 @@
 
 ----
 
-[//]: # (keyword|architecture_parallel_bdi)
+	[//]: # (keyword|architecture_parallel_bdi)
 ## parallel_bdi
 compute the bdi architecture in parallel 
 ### Variables
@@ -40,7 +40,7 @@ compute the bdi architecture in parallel
 
 ----
 
-[//]: # (keyword|architecture_probabilistic_tasks)
+	[//]: # (keyword|architecture_probabilistic_tasks)
 ## probabilistic_tasks
  
 ### Variables
@@ -51,7 +51,7 @@ compute the bdi architecture in parallel
 
 ----
 
-[//]: # (keyword|architecture_reflex)
+	[//]: # (keyword|architecture_reflex)
 ## reflex
  
 ### Variables
@@ -62,7 +62,7 @@ compute the bdi architecture in parallel
 
 ----
 
-[//]: # (keyword|architecture_simple_bdi)
+	[//]: # (keyword|architecture_simple_bdi)
 ## simple_bdi
 this architecture enables to define a behaviour using BDI. It is an implementation of the BEN architecture (Behaviour with Emotions and Norms) 
 ### Variables
@@ -663,7 +663,7 @@ replace the old predicate by the new one.
 
 ----
 
-[//]: # (keyword|architecture_sorted_tasks)
+	[//]: # (keyword|architecture_sorted_tasks)
 ## sorted_tasks
  
 ### Variables
@@ -674,7 +674,7 @@ replace the old predicate by the new one.
 
 ----
 
-[//]: # (keyword|architecture_user_first)
+	[//]: # (keyword|architecture_user_first)
 ## user_first
  
 ### Variables
@@ -685,7 +685,7 @@ replace the old predicate by the new one.
 
 ----
 
-[//]: # (keyword|architecture_user_last)
+	[//]: # (keyword|architecture_user_last)
 ## user_last
  
 ### Variables
@@ -696,7 +696,7 @@ replace the old predicate by the new one.
 
 ----
 
-[//]: # (keyword|architecture_user_only)
+	[//]: # (keyword|architecture_user_only)
 ## user_only
  
 ### Variables
@@ -707,7 +707,7 @@ replace the old predicate by the new one.
 
 ----
 
-[//]: # (keyword|architecture_weighted_tasks)
+	[//]: # (keyword|architecture_weighted_tasks)
 ## weighted_tasks
  
 ### Variables

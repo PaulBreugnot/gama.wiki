@@ -316,7 +316,7 @@ Note that due to the fact that actions are written by modelers, the general func
     	
 ----
 
-[//]: # (keyword|operator_IDW)
+	[//]: # (keyword|operator_IDW)
 ### `IDW`
 
 #### Possible use: 
@@ -328,14 +328,14 @@ Inverse Distance Weighting (IDW) is a type of deterministic method for multivari
 #### Examples: 
 ```
  
-map<geometry,float> var0 <- IDW([ag1, ag2, ag3, ag4, ag5],[{10,10}::25.0, {10,80}::10.0, {100,10}::15.0], 2); // var0 equals for example, can return [ag1::12.0, ag2::23.0,ag3::12.0,ag4::14.0,ag5::17.0]
+			map<geometry,float> var0 <- IDW([ag1, ag2, ag3, ag4, ag5],[{10,10}::25.0, {10,80}::10.0, {100,10}::15.0], 2); // var0 equals for example, can return [ag1::12.0, ag2::23.0,ag3::12.0,ag4::14.0,ag5::17.0]
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_image_file)
+	[//]: # (keyword|operator_image_file)
 ### `image_file`
 
 #### Possible use: 
@@ -369,7 +369,7 @@ file f <-image_file("file.png");
     	
 ----
 
-[//]: # (keyword|operator_in)
+	[//]: # (keyword|operator_in)
 ### `in`
 
 #### Possible use: 
@@ -391,11 +391,11 @@ the definition of in depends on the container
 #### Examples: 
 ```
  
-bool var0 <- 2 in [1,2,3,4,5,6]; // var0 equals true 
-bool var1 <- 7 in [1,2,3,4,5,6]; // var1 equals false 
-bool var2 <- 3 in [1::2, 3::4, 5::6]; // var2 equals false 
-bool var3 <- 6 in [1::2, 3::4, 5::6]; // var3 equals true 
-bool var4 <-  'bc' in 'abcded'; // var4 equals true
+			bool var0 <- 2 in [1,2,3,4,5,6]; // var0 equals true 
+			bool var1 <- 7 in [1,2,3,4,5,6]; // var1 equals false 
+			bool var2 <- 3 in [1::2, 3::4, 5::6]; // var2 equals false 
+			bool var3 <- 6 in [1::2, 3::4, 5::6]; // var3 equals true 
+			bool var4 <-  'bc' in 'abcded'; // var4 equals true
 
 ```
       
@@ -407,7 +407,7 @@ bool var4 <-  'bc' in 'abcded'; // var4 equals true
     	
 ----
 
-[//]: # (keyword|operator_in_degree_of)
+	[//]: # (keyword|operator_in_degree_of)
 ### `in_degree_of`
 
 #### Possible use: 
@@ -420,7 +420,7 @@ returns the in degree of a vertex (right-hand operand) in the graph given as lef
 #### Examples: 
 ```
  
-int var1 <- graphFromMap in_degree_of (node(3)); // var1 equals 2
+			int var1 <- graphFromMap in_degree_of (node(3)); // var1 equals 2
 
 ```
       
@@ -432,7 +432,7 @@ int var1 <- graphFromMap in_degree_of (node(3)); // var1 equals 2
     	
 ----
 
-[//]: # (keyword|operator_in_edges_of)
+	[//]: # (keyword|operator_in_edges_of)
 ### `in_edges_of`
 
 #### Possible use: 
@@ -445,7 +445,7 @@ returns the list of the in-edges of a vertex (right-hand operand) in the graph g
 #### Examples: 
 ```
  
-list var1 <- graphFromMap in_edges_of node({12,45}); // var1 equals [LineString]
+			list var1 <- graphFromMap in_edges_of node({12,45}); // var1 equals [LineString]
 
 ```
       
@@ -457,7 +457,7 @@ list var1 <- graphFromMap in_edges_of node({12,45}); // var1 equals [LineString]
     	
 ----
 
-[//]: # (keyword|operator_incomplete_beta)
+	[//]: # (keyword|operator_incomplete_beta)
 ### `incomplete_beta`
 
 #### Possible use: 
@@ -469,14 +469,14 @@ Returns the regularized integral of the beta function with arguments a and b, fr
 #### Examples: 
 ```
  
-float var0 <- incomplete_beta(2,3,0.9) with_precision(3); // var0 equals 0.996
+			float var0 <- incomplete_beta(2,3,0.9) with_precision(3); // var0 equals 0.996
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_incomplete_gamma)
+	[//]: # (keyword|operator_incomplete_gamma)
 ### `incomplete_gamma`
 
 #### Possible use: 
@@ -489,14 +489,14 @@ Returns the regularized integral of the Gamma function with argument a to the in
 #### Examples: 
 ```
  
-float var0 <- incomplete_gamma(1,5.3) with_precision(3); // var0 equals 0.995
+			float var0 <- incomplete_gamma(1,5.3) with_precision(3); // var0 equals 0.995
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_incomplete_gamma_complement)
+	[//]: # (keyword|operator_incomplete_gamma_complement)
 ### `incomplete_gamma_complement`
 
 #### Possible use: 
@@ -512,14 +512,14 @@ Is the complement to 1 of incomplete_gamma.
 #### Examples: 
 ```
  
-float var0 <- incomplete_gamma_complement(1,5.3) with_precision(3); // var0 equals 0.005
+			float var0 <- incomplete_gamma_complement(1,5.3) with_precision(3); // var0 equals 0.005
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_indented_by)
+	[//]: # (keyword|operator_indented_by)
 ### `indented_by`
 
 #### Possible use: 
@@ -532,14 +532,14 @@ Converts a (possibly multiline) string by indenting it by a number -- specified 
 #### Examples: 
 ```
  
-string var0 <- "my" + indented_by("text", 1); // var0 equals "my	text"
+			string var0 <- "my" + indented_by("text", 1); // var0 equals "my	text"
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_index_by)
+	[//]: # (keyword|operator_index_by)
 ### `index_by`
 
 #### Possible use: 
@@ -555,27 +555,27 @@ produces a new map from the evaluation of the right-hand operand for each elemen
 #### Examples: 
 ```
  
-map var0 <- [1,2,3,4,5,6,7,8] index_by (each - 1); // var0 equals [0::1, 1::2, 2::3, 3::4, 4::5, 5::6, 6::7, 7::8]
+			map var0 <- [1,2,3,4,5,6,7,8] index_by (each - 1); // var0 equals [0::1, 1::2, 2::3, 3::4, 4::5, 5::6, 6::7, 7::8]
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_index_of)
+	[//]: # (keyword|operator_index_of)
 ### `index_of`
 
 #### Possible use: 
-  * `matrix` **`index_of`** `unknown` --->  `point`
-  *  **`index_of`** (`matrix` , `unknown`) --->  `point`
-  * `string` **`index_of`** `string` --->  `int`
-  *  **`index_of`** (`string` , `string`) --->  `int`
+  * `map<unknown,unknown>` **`index_of`** `unknown` --->  `unknown`
+  *  **`index_of`** (`map<unknown,unknown>` , `unknown`) --->  `unknown`
   * `species` **`index_of`** `unknown` --->  `int`
   *  **`index_of`** (`species` , `unknown`) --->  `int`
+  * `matrix` **`index_of`** `unknown` --->  `point`
+  *  **`index_of`** (`matrix` , `unknown`) --->  `point`
   * `list` **`index_of`** `unknown` --->  `int`
   *  **`index_of`** (`list` , `unknown`) --->  `int`
-  * `map<unknown,unknown>` **`index_of`** `unknown` --->  `unknown`
-  *  **`index_of`** (`map<unknown,unknown>` , `unknown`) --->  `unknown` 
+  * `string` **`index_of`** `string` --->  `int`
+  *  **`index_of`** (`string` , `string`) --->  `int` 
 
 #### Result: 
 the index of the first occurence of the right operand in the left operand container
@@ -585,21 +585,13 @@ the index of the first occurence of the right operand in the left operand contai
 The definition of index_of and the type of the index depend on the container
 
 #### Special cases:     
-  * if the left operator is a species, returns the index of an agent in a species. If the argument is not an agent of this species, returns -1. Use int(agent) instead    
   * if the left operand is a map, index_of returns the index of a value or nil if the value is not mapped    
+  * if the left operator is a species, returns the index of an agent in a species. If the argument is not an agent of this species, returns -1. Use int(agent) instead    
   * if the left operand is a matrix, index_of returns the index as a point 
   
 ```
  
-point var0 <- matrix([[1,2,3],[4,5,6]]) index_of 4; // var0 equals {1.0,0.0}
-``` 
-
-    
-  * if both operands are strings, returns the index within the left-hand string of the first occurrence of the given right-hand string 
-  
-```
- 
-int var1 <-  "abcabcabc" index_of "ca"; // var1 equals 2
+			point var1 <- matrix([[1,2,3],[4,5,6]]) index_of 4; // var1 equals {1.0,0.0}
 ``` 
 
     
@@ -607,8 +599,16 @@ int var1 <-  "abcabcabc" index_of "ca"; // var1 equals 2
   
 ```
  
-int var2 <- [1,2,3,4,5,6] index_of 4; // var2 equals 3 
-int var3 <- [4,2,3,4,5,4] index_of 4; // var3 equals 0
+			int var2 <- [1,2,3,4,5,6] index_of 4; // var2 equals 3 
+			int var3 <- [4,2,3,4,5,4] index_of 4; // var3 equals 0
+``` 
+
+    
+  * if both operands are strings, returns the index within the left-hand string of the first occurrence of the given right-hand string 
+  
+```
+ 
+			int var4 <-  "abcabcabc" index_of "ca"; // var4 equals 2
 ``` 
 
 
@@ -616,7 +616,7 @@ int var3 <- [4,2,3,4,5,4] index_of 4; // var3 equals 0
 #### Examples: 
 ```
  
-unknown var4 <- [1::2, 3::4, 5::6] index_of 4; // var4 equals 3
+			unknown var0 <- [1::2, 3::4, 5::6] index_of 4; // var0 equals 3
 
 ```
       
@@ -628,7 +628,7 @@ unknown var4 <- [1::2, 3::4, 5::6] index_of 4; // var4 equals 3
     	
 ----
 
-[//]: # (keyword|operator_inside)
+	[//]: # (keyword|operator_inside)
 ### `inside`
 
 #### Possible use: 
@@ -641,8 +641,8 @@ A list of agents or geometries among the left-operand list, species or meta-popu
 #### Examples: 
 ```
  
-list<geometry> var0 <- [ag1, ag2, ag3] inside(self); // var0 equals the agents among ag1, ag2 and ag3 that are covered by the shape of the right-hand argument. 
-list<geometry> var1 <- (species1 + species2) inside (self); // var1 equals the agents among species species1 and species2 that are covered by the shape of the right-hand argument.
+			list<geometry> var0 <- [ag1, ag2, ag3] inside(self); // var0 equals the agents among ag1, ag2 and ag3 that are covered by the shape of the right-hand argument. 
+			list<geometry> var1 <- (species1 + species2) inside (self); // var1 equals the agents among species species1 and species2 that are covered by the shape of the right-hand argument.
 
 ```
       
@@ -654,7 +654,7 @@ list<geometry> var1 <- (species1 + species2) inside (self); // var1 equals the a
     	
 ----
 
-[//]: # (keyword|operator_int)
+	[//]: # (keyword|operator_int)
 ### `int`
 
 #### Possible use: 
@@ -662,31 +662,31 @@ list<geometry> var1 <- (species1 + species2) inside (self); // var1 equals the a
     	
 ----
 
-[//]: # (keyword|operator_inter)
+	[//]: # (keyword|operator_inter)
 ### `inter`
 
 #### Possible use: 
-  * `geometry` **`inter`** `geometry` --->  `geometry`
-  *  **`inter`** (`geometry` , `geometry`) --->  `geometry`
   * `container` **`inter`** `container` --->  `list`
-  *  **`inter`** (`container` , `container`) --->  `list` 
+  *  **`inter`** (`container` , `container`) --->  `list`
+  * `geometry` **`inter`** `geometry` --->  `geometry`
+  *  **`inter`** (`geometry` , `geometry`) --->  `geometry` 
 
 #### Result: 
-A geometry resulting from the intersection between the two geometries
-the intersection of the two operands  
+the intersection of the two operands
+A geometry resulting from the intersection between the two geometries  
 
 #### Comment: 
 both containers are transformed into sets (so without duplicated element, cf. remove_deplicates operator) before the set intersection is computed.
 
 #### Special cases:     
-  * returns nil if one of the operands is nil    
   * if an operand is a graph, it will be transformed into the set of its nodes    
+  * returns nil if one of the operands is nil    
   * if an operand is a map, it will be transformed into the set of its values 
   
 ```
  
-list var3 <- [1::2, 3::4, 5::6] inter [2,4]; // var3 equals [2,4] 
-list var4 <- [1::2, 3::4, 5::6] inter [1,3]; // var4 equals []
+			list var0 <- [1::2, 3::4, 5::6] inter [2,4]; // var0 equals [2,4] 
+			list var1 <- [1::2, 3::4, 5::6] inter [1,3]; // var1 equals []
 ``` 
 
     
@@ -694,7 +694,7 @@ list var4 <- [1::2, 3::4, 5::6] inter [1,3]; // var4 equals []
   
 ```
  
-list var5 <- matrix([[3,2,1],[4,5,4]]) inter [3,4]; // var5 equals [3,4]
+			list var2 <- matrix([[3,2,1],[4,5,4]]) inter [3,4]; // var2 equals [3,4]
 ``` 
 
 
@@ -702,9 +702,9 @@ list var5 <- matrix([[3,2,1],[4,5,4]]) inter [3,4]; // var5 equals [3,4]
 #### Examples: 
 ```
  
-geometry var0 <- square(10) inter circle(5); // var0 equals circle(5) 
-list var1 <- [1,2,3,4,5,6] inter [2,4]; // var1 equals [2,4] 
-list var2 <- [1,2,3,4,5,6] inter [0,8]; // var2 equals []
+			list var3 <- [1,2,3,4,5,6] inter [2,4]; // var3 equals [2,4] 
+			list var4 <- [1,2,3,4,5,6] inter [0,8]; // var4 equals [] 
+			geometry var5 <- square(10) inter circle(5); // var5 equals circle(5)
 
 ```
       
@@ -712,11 +712,11 @@ list var2 <- [1,2,3,4,5,6] inter [0,8]; // var2 equals []
 
 #### See also: 
 
-[union](OperatorsSZ#union), [+](OperatorsAA#+), [-](OperatorsAA#-), [remove_duplicates](OperatorsNR#remove_duplicates), 
+[remove_duplicates](OperatorsNR#remove_duplicates), [union](OperatorsSZ#union), [+](OperatorsAA#+), [-](OperatorsAA#-), 
     	
 ----
 
-[//]: # (keyword|operator_interleave)
+	[//]: # (keyword|operator_interleave)
 ### `interleave`
 
 #### Possible use: 
@@ -731,29 +731,29 @@ the operand should be a list of lists of elements. The result is a list of eleme
 #### Examples: 
 ```
  
-list var0 <- interleave([1,2,4,3,5,7,6,8]); // var0 equals [1,2,4,3,5,7,6,8] 
-list var1 <- interleave([['e11','e12','e13'],['e21','e22','e23'],['e31','e32','e33']]); // var1 equals ['e11','e21','e31','e12','e22','e32','e13','e23','e33']
+			list var0 <- interleave([1,2,4,3,5,7,6,8]); // var0 equals [1,2,4,3,5,7,6,8] 
+			list var1 <- interleave([['e11','e12','e13'],['e21','e22','e23'],['e31','e32','e33']]); // var1 equals ['e11','e21','e31','e12','e22','e32','e13','e23','e33']
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_internal_at)
+	[//]: # (keyword|operator_internal_at)
 ### `internal_at`
 
 #### Possible use: 
   * `geometry` **`internal_at`** `list` --->  `unknown`
   *  **`internal_at`** (`geometry` , `list`) --->  `unknown`
-  * `agent` **`internal_at`** `list` --->  `unknown`
-  *  **`internal_at`** (`agent` , `list`) --->  `unknown`
   * `container<KeyType,ValueType>` **`internal_at`** `list<KeyType>` --->  `ValueType`
-  *  **`internal_at`** (`container<KeyType,ValueType>` , `list<KeyType>`) --->  `ValueType` 
+  *  **`internal_at`** (`container<KeyType,ValueType>` , `list<KeyType>`) --->  `ValueType`
+  * `agent` **`internal_at`** `list` --->  `unknown`
+  *  **`internal_at`** (`agent` , `list`) --->  `unknown` 
 
 #### Result: 
 For internal use only. Corresponds to the implementation, for geometries, of the access to containers with [index]
-For internal use only. Corresponds to the implementation, for agents, of the access to containers with [index]
-For internal use only. Corresponds to the implementation of the access to containers with [index]    
+For internal use only. Corresponds to the implementation of the access to containers with [index]
+For internal use only. Corresponds to the implementation, for agents, of the access to containers with [index]    
 
 
 #### See also: 
@@ -762,7 +762,7 @@ For internal use only. Corresponds to the implementation of the access to contai
     	
 ----
 
-[//]: # (keyword|operator_internal_integrated_value)
+	[//]: # (keyword|operator_internal_integrated_value)
 ### `internal_integrated_value`
 
 #### Possible use: 
@@ -774,13 +774,13 @@ For internal use only. Corresponds to the implementation, for agents, of the acc
     	
 ----
 
-[//]: # (keyword|operator_intersection)
+	[//]: # (keyword|operator_intersection)
 ### `intersection`
    Same signification as [inter](OperatorsIM#inter)
     	
 ----
 
-[//]: # (keyword|operator_intersects)
+	[//]: # (keyword|operator_intersects)
 ### `intersects`
 
 #### Possible use: 
@@ -796,7 +796,7 @@ A boolean, equal to true if the left-geometry (or agent/point) intersects the ri
 #### Examples: 
 ```
  
-bool var0 <- square(5) intersects {10,10}; // var0 equals false
+			bool var0 <- square(5) intersects {10,10}; // var0 equals false
 
 ```
       
@@ -808,7 +808,7 @@ bool var0 <- square(5) intersects {10,10}; // var0 equals false
     	
 ----
 
-[//]: # (keyword|operator_inverse)
+	[//]: # (keyword|operator_inverse)
 ### `inverse`
 
 #### Possible use: 
@@ -820,20 +820,20 @@ The inverse matrix of the given matrix. If no inverse exists, returns a matrix t
 #### Examples: 
 ```
  
-matrix<float> var0 <- inverse(matrix([[4,3],[3,2]])); // var0 equals matrix([[-2.0,3.0],[3.0,-4.0]])
+			matrix<float> var0 <- inverse(matrix([[4,3],[3,2]])); // var0 equals matrix([[-2.0,3.0],[3.0,-4.0]])
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_inverse_distance_weighting)
+	[//]: # (keyword|operator_inverse_distance_weighting)
 ### `inverse_distance_weighting`
    Same signification as [IDW](OperatorsIM#IDW)
     	
 ----
 
-[//]: # (keyword|operator_inverse_rotation)
+	[//]: # (keyword|operator_inverse_rotation)
 ### `inverse_rotation`
 
 #### Possible use: 
@@ -845,7 +845,7 @@ The inverse rotation. It is a rotation around the same axis with the opposite an
 #### Examples: 
 ```
  
-pair<float,point> var0 <- inverse_rotation(38.0::{1,1,1}); // var0 equals -38.0::{1,1,1}
+			pair<float,point> var0 <- inverse_rotation(38.0::{1,1,1}); // var0 equals -38.0::{1,1,1}
 
 ```
       
@@ -857,7 +857,7 @@ pair<float,point> var0 <- inverse_rotation(38.0::{1,1,1}); // var0 equals -38.0:
     	
 ----
 
-[//]: # (keyword|operator_is)
+	[//]: # (keyword|operator_is)
 ### `is`
 
 #### Possible use: 
@@ -870,16 +870,16 @@ returns true if the left operand is of the right operand type, false otherwise
 #### Examples: 
 ```
  
-bool var0 <- 0 is int; // var0 equals true 
-bool var1 <- an_agent is node; // var1 equals true 
-bool var2 <- 1 is float; // var2 equals false
+			bool var0 <- 0 is int; // var0 equals true 
+			bool var1 <- an_agent is node; // var1 equals true 
+			bool var2 <- 1 is float; // var2 equals false
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_is_csv)
+	[//]: # (keyword|operator_is_csv)
 ### `is_csv`
 
 #### Possible use: 
@@ -895,7 +895,7 @@ Tests whether the operand is a csv file.
     	
 ----
 
-[//]: # (keyword|operator_is_dxf)
+	[//]: # (keyword|operator_is_dxf)
 ### `is_dxf`
 
 #### Possible use: 
@@ -911,7 +911,7 @@ Tests whether the operand is a dxf file.
     	
 ----
 
-[//]: # (keyword|operator_is_error)
+	[//]: # (keyword|operator_is_error)
 ### `is_error`
 
 #### Possible use: 
@@ -922,7 +922,7 @@ Returns whether or not the argument raises an error when evaluated
     	
 ----
 
-[//]: # (keyword|operator_is_finite)
+	[//]: # (keyword|operator_is_finite)
 ### `is_finite`
 
 #### Possible use: 
@@ -934,15 +934,15 @@ Returns whether the argument is a finite number or not
 #### Examples: 
 ```
  
-bool var0 <- is_finite(4.66); // var0 equals true 
-bool var1 <- is_finite(#infinity); // var1 equals false
+			bool var0 <- is_finite(4.66); // var0 equals true 
+			bool var1 <- is_finite(#infinity); // var1 equals false
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_is_gaml)
+	[//]: # (keyword|operator_is_gaml)
 ### `is_gaml`
 
 #### Possible use: 
@@ -958,7 +958,7 @@ Tests whether the operand is a gaml file.
     	
 ----
 
-[//]: # (keyword|operator_is_geojson)
+	[//]: # (keyword|operator_is_geojson)
 ### `is_geojson`
 
 #### Possible use: 
@@ -974,7 +974,7 @@ Tests whether the operand is a geojson file.
     	
 ----
 
-[//]: # (keyword|operator_is_gif)
+	[//]: # (keyword|operator_is_gif)
 ### `is_gif`
 
 #### Possible use: 
@@ -990,7 +990,7 @@ Tests whether the operand is a gif file.
     	
 ----
 
-[//]: # (keyword|operator_is_gml)
+	[//]: # (keyword|operator_is_gml)
 ### `is_gml`
 
 #### Possible use: 
@@ -1006,7 +1006,7 @@ Tests whether the operand is a gml file.
     	
 ----
 
-[//]: # (keyword|operator_is_grid)
+	[//]: # (keyword|operator_is_grid)
 ### `is_grid`
 
 #### Possible use: 
@@ -1022,7 +1022,7 @@ Tests whether the operand is a grid file.
     	
 ----
 
-[//]: # (keyword|operator_is_image)
+	[//]: # (keyword|operator_is_image)
 ### `is_image`
 
 #### Possible use: 
@@ -1038,7 +1038,7 @@ Tests whether the operand is a image file.
     	
 ----
 
-[//]: # (keyword|operator_is_json)
+	[//]: # (keyword|operator_is_json)
 ### `is_json`
 
 #### Possible use: 
@@ -1054,16 +1054,16 @@ Tests whether the operand is a json file.
     	
 ----
 
-[//]: # (keyword|operator_is_number)
+	[//]: # (keyword|operator_is_number)
 ### `is_number`
 
 #### Possible use: 
-  *  **`is_number`** (`float`) --->  `bool`
-  *  **`is_number`** (`string`) --->  `bool` 
+  *  **`is_number`** (`string`) --->  `bool`
+  *  **`is_number`** (`float`) --->  `bool` 
 
 #### Result: 
-Returns whether the argument is a real number or not
-tests whether the operand represents a numerical value  
+tests whether the operand represents a numerical value
+Returns whether the argument is a real number or not  
 
 #### Comment: 
 Note that the symbol . should be used for a float value (a string with , will not be considered as a numeric value). Symbols e and E are also accepted. A hexadecimal value should begin with #.
@@ -1071,21 +1071,21 @@ Note that the symbol . should be used for a float value (a string with , will no
 #### Examples: 
 ```
  
-bool var0 <- is_number(4.66); // var0 equals true 
-bool var1 <- is_number(#infinity); // var1 equals true 
-bool var2 <- is_number(#nan); // var2 equals false 
-bool var3 <- is_number("test"); // var3 equals false 
-bool var4 <- is_number("123.56"); // var4 equals true 
-bool var5 <- is_number("-1.2e5"); // var5 equals true 
-bool var6 <- is_number("1,2"); // var6 equals false 
-bool var7 <- is_number("#12FA"); // var7 equals true
+			bool var0 <- is_number("test"); // var0 equals false 
+			bool var1 <- is_number("123.56"); // var1 equals true 
+			bool var2 <- is_number("-1.2e5"); // var2 equals true 
+			bool var3 <- is_number("1,2"); // var3 equals false 
+			bool var4 <- is_number("#12FA"); // var4 equals true 
+			bool var5 <- is_number(4.66); // var5 equals true 
+			bool var6 <- is_number(#infinity); // var6 equals true 
+			bool var7 <- is_number(#nan); // var7 equals false
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_is_obj)
+	[//]: # (keyword|operator_is_obj)
 ### `is_obj`
 
 #### Possible use: 
@@ -1101,7 +1101,7 @@ Tests whether the operand is a obj file.
     	
 ----
 
-[//]: # (keyword|operator_is_osm)
+	[//]: # (keyword|operator_is_osm)
 ### `is_osm`
 
 #### Possible use: 
@@ -1117,7 +1117,7 @@ Tests whether the operand is a osm file.
     	
 ----
 
-[//]: # (keyword|operator_is_pgm)
+	[//]: # (keyword|operator_is_pgm)
 ### `is_pgm`
 
 #### Possible use: 
@@ -1133,7 +1133,7 @@ Tests whether the operand is a pgm file.
     	
 ----
 
-[//]: # (keyword|operator_is_property)
+	[//]: # (keyword|operator_is_property)
 ### `is_property`
 
 #### Possible use: 
@@ -1149,7 +1149,7 @@ Tests whether the operand is a property file.
     	
 ----
 
-[//]: # (keyword|operator_is_R)
+	[//]: # (keyword|operator_is_R)
 ### `is_R`
 
 #### Possible use: 
@@ -1165,7 +1165,7 @@ Tests whether the operand is a R file.
     	
 ----
 
-[//]: # (keyword|operator_is_saved_simulation)
+	[//]: # (keyword|operator_is_saved_simulation)
 ### `is_saved_simulation`
 
 #### Possible use: 
@@ -1181,7 +1181,7 @@ Tests whether the operand is a saved_simulation file.
     	
 ----
 
-[//]: # (keyword|operator_is_shape)
+	[//]: # (keyword|operator_is_shape)
 ### `is_shape`
 
 #### Possible use: 
@@ -1197,7 +1197,7 @@ Tests whether the operand is a shape file.
     	
 ----
 
-[//]: # (keyword|operator_is_skill)
+	[//]: # (keyword|operator_is_skill)
 ### `is_skill`
 
 #### Possible use: 
@@ -1210,14 +1210,14 @@ returns true if the left operand is an agent whose species implements the right-
 #### Examples: 
 ```
  
-bool var0 <- agentA is_skill 'moving'; // var0 equals true
+			bool var0 <- agentA is_skill 'moving'; // var0 equals true
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_is_svg)
+	[//]: # (keyword|operator_is_svg)
 ### `is_svg`
 
 #### Possible use: 
@@ -1233,7 +1233,7 @@ Tests whether the operand is a svg file.
     	
 ----
 
-[//]: # (keyword|operator_is_text)
+	[//]: # (keyword|operator_is_text)
 ### `is_text`
 
 #### Possible use: 
@@ -1249,7 +1249,7 @@ Tests whether the operand is a text file.
     	
 ----
 
-[//]: # (keyword|operator_is_threeds)
+	[//]: # (keyword|operator_is_threeds)
 ### `is_threeds`
 
 #### Possible use: 
@@ -1265,7 +1265,7 @@ Tests whether the operand is a threeds file.
     	
 ----
 
-[//]: # (keyword|operator_is_warning)
+	[//]: # (keyword|operator_is_warning)
 ### `is_warning`
 
 #### Possible use: 
@@ -1276,7 +1276,7 @@ Returns whether or not the argument raises a warning when evaluated
     	
 ----
 
-[//]: # (keyword|operator_is_xml)
+	[//]: # (keyword|operator_is_xml)
 ### `is_xml`
 
 #### Possible use: 
@@ -1292,7 +1292,7 @@ Tests whether the operand is a xml file.
     	
 ----
 
-[//]: # (keyword|operator_json_file)
+	[//]: # (keyword|operator_json_file)
 ### `json_file`
 
 #### Possible use: 
@@ -1326,7 +1326,7 @@ file f <-json_file("file.json", map(["var1"::1.0, "var2"::3.0]));
     	
 ----
 
-[//]: # (keyword|operator_kappa)
+	[//]: # (keyword|operator_kappa)
 ### `kappa`
 
 #### Possible use: 
@@ -1334,22 +1334,22 @@ file f <-json_file("file.json", map(["var1"::1.0, "var2"::3.0]));
   *  **`kappa`** (`list<unknown>`, `list<unknown>`, `list<unknown>`, `list<unknown>`) --->  `float` 
 
 #### Result: 
+kappa indicator for 2 map comparisons: kappa(list_vals1,list_vals2,categories, weights). Reference: Cohen, J. A coefficient of agreement for nominal scales. Educ. Psychol. Meas. 1960, 20. 
 kappa indicator for 2 map comparisons: kappa(list_vals1,list_vals2,categories). Reference: Cohen, J. A coefficient of agreement for nominal scales. Educ. Psychol. Meas. 1960, 20.
-kappa indicator for 2 map comparisons: kappa(list_vals1,list_vals2,categories, weights). Reference: Cohen, J. A coefficient of agreement for nominal scales. Educ. Psychol. Meas. 1960, 20.
 
 #### Examples: 
 ```
-kappa([cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2,cat1,cat2],[cat1,cat2,cat3])  
-float var1 <- kappa([1,3,5,1,5],[1,1,1,1,5],[1,3,5]); // var1 equals 0.3333333333333334 
-float var2 <- kappa([1,1,1,1,5],[1,1,1,1,5],[1,3,5]); // var2 equals 1.0 
-float var3 <- kappa(["cat1","cat3","cat2","cat1","cat3"],["cat1","cat3","cat2","cat3","cat1"],["cat1","cat2","cat3"], [1.0, 2.0, 3.0, 1.0, 5.0]); // var3 equals 0.29411764705882354
+ 
+			float var0 <- kappa(["cat1","cat3","cat2","cat1","cat3"],["cat1","cat3","cat2","cat3","cat1"],["cat1","cat2","cat3"], [1.0, 2.0, 3.0, 1.0, 5.0]); // var0 equals 0.29411764705882354kappa([cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2,cat1,cat2],[cat1,cat2,cat3])  
+			float var2 <- kappa([1,3,5,1,5],[1,1,1,1,5],[1,3,5]); // var2 equals 0.3333333333333334 
+			float var3 <- kappa([1,1,1,1,5],[1,1,1,1,5],[1,3,5]); // var3 equals 1.0
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_kappa_sim)
+	[//]: # (keyword|operator_kappa_sim)
 ### `kappa_sim`
 
 #### Possible use: 
@@ -1357,21 +1357,21 @@ float var3 <- kappa(["cat1","cat3","cat2","cat1","cat3"],["cat1","cat3","cat2","
   *  **`kappa_sim`** (`list<unknown>`, `list<unknown>`, `list<unknown>`, `list<unknown>`, `list<unknown>`) --->  `float` 
 
 #### Result: 
-kappa simulation indicator for 2 map comparisons: kappa(list_valsInits,list_valsObs,list_valsSim, categories, weights). Reference: van Vliet, J., Bregt, A.K. & Hagen-Zanker, A. (2011). Revisiting Kappa to account for change in the accuracy assessment of land-use change models, Ecological Modelling 222(8)
 kappa simulation indicator for 2 map comparisons: kappa(list_valsInits,list_valsObs,list_valsSim, categories). Reference: van Vliet, J., Bregt, A.K. & Hagen-Zanker, A. (2011). Revisiting Kappa to account for change in the accuracy assessment of land-use change models, Ecological Modelling 222(8).
+kappa simulation indicator for 2 map comparisons: kappa(list_valsInits,list_valsObs,list_valsSim, categories, weights). Reference: van Vliet, J., Bregt, A.K. & Hagen-Zanker, A. (2011). Revisiting Kappa to account for change in the accuracy assessment of land-use change models, Ecological Modelling 222(8)
 
 #### Examples: 
 ```
  
-float var0 <- kappa_sim(["cat1","cat1","cat2","cat2","cat2"],["cat1","cat3","cat2","cat1","cat3"],["cat1","cat3","cat2","cat3","cat1"],["cat1","cat2","cat3"], [1.0, 2.0, 3.0, 1.0, 5.0]); // var0 equals 0.2702702702702703 
-float var1 <- kappa_sim(["cat1","cat1","cat2","cat2","cat2"],["cat1","cat3","cat2","cat1","cat3"],["cat1","cat3","cat2","cat3","cat1"],["cat1","cat2","cat3"]); // var1 equals 0.3333333333333335
+			float var0 <- kappa_sim(["cat1","cat1","cat2","cat2","cat2"],["cat1","cat3","cat2","cat1","cat3"],["cat1","cat3","cat2","cat3","cat1"],["cat1","cat2","cat3"]); // var0 equals 0.3333333333333335 
+			float var1 <- kappa_sim(["cat1","cat1","cat2","cat2","cat2"],["cat1","cat3","cat2","cat1","cat3"],["cat1","cat3","cat2","cat3","cat1"],["cat1","cat2","cat3"], [1.0, 2.0, 3.0, 1.0, 5.0]); // var1 equals 0.2702702702702703
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_kmeans)
+	[//]: # (keyword|operator_kmeans)
 ### `kmeans`
 
 #### Possible use: 
@@ -1380,8 +1380,8 @@ float var1 <- kappa_sim(["cat1","cat1","cat2","cat2","cat2"],["cat1","cat3","cat
   *  **`kmeans`** (`list`, `int`, `int`) --->  `list<list>` 
 
 #### Result: 
-returns the list of clusters (list of instance indices) computed with the kmeans++ algorithm from the first operand data according to the number of clusters to split the data into (k). Usage: kmeans(data,k)
 returns the list of clusters (list of instance indices) computed with the kmeans++ algorithm from the first operand data according to the number of clusters to split the data into (k) and the maximum number of iterations to run the algorithm for (If negative, no maximum will be used) (maxIt). Usage: kmeans(data,k,maxit)
+returns the list of clusters (list of instance indices) computed with the kmeans++ algorithm from the first operand data according to the number of clusters to split the data into (k). Usage: kmeans(data,k)
 
 #### Special cases:     
   * if the lengths of two vectors in the right-hand aren't equal, returns 0    
@@ -1390,15 +1390,15 @@ returns the list of clusters (list of instance indices) computed with the kmeans
 #### Examples: 
 ```
  
-list<list> var0 <- kmeans ([[2,4,5], [3,8,2], [1,1,3], [4,3,4]],2); // var0 equals [[0,2,3],[1]] 
-list<list> var1 <- kmeans ([[2,4,5], [3,8,2], [1,1,3], [4,3,4]],2,10); // var1 equals [[0,2,3],[1]]
+			list<list> var0 <- kmeans ([[2,4,5], [3,8,2], [1,1,3], [4,3,4]],2,10); // var0 equals [[0,2,3],[1]] 
+			list<list> var1 <- kmeans ([[2,4,5], [3,8,2], [1,1,3], [4,3,4]],2); // var1 equals [[0,2,3],[1]]
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_kml)
+	[//]: # (keyword|operator_kml)
 ### `kml`
 
 #### Possible use: 
@@ -1406,7 +1406,7 @@ list<list> var1 <- kmeans ([[2,4,5], [3,8,2], [1,1,3], [4,3,4]],2,10); // var1 e
     	
 ----
 
-[//]: # (keyword|operator_kurtosis)
+	[//]: # (keyword|operator_kurtosis)
 ### `kurtosis`
 
 #### Possible use: 
@@ -1421,14 +1421,14 @@ returns kurtosis value computed from the operand list of values (kurtosis = { [n
 #### Examples: 
 ```
  
-float var0 <- kurtosis ([1,2,3,4,5]); // var0 equals -1.200000000000002
+			float var0 <- kurtosis ([1,2,3,4,5]); // var0 equals -1.200000000000002
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_kurtosis)
+	[//]: # (keyword|operator_kurtosis)
 ### `kurtosis`
 
 #### Possible use: 
@@ -1443,20 +1443,20 @@ Returns the kurtosis (aka excess) of a data sequence
 #### Examples: 
 ```
  
-float var0 <- kurtosis([13,2,1,4,1,2]) with_precision(4); // var0 equals 4.8083 
-float var1 <- kurtosis(3,12) with_precision(4); // var1 equals -2.9999
+			float var0 <- kurtosis(3,12) with_precision(4); // var0 equals -2.9999 
+			float var1 <- kurtosis([13,2,1,4,1,2]) with_precision(4); // var1 equals 4.8083
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_last)
+	[//]: # (keyword|operator_last)
 ### `last`
 
 #### Possible use: 
-  *  **`last`** (`container<KeyType,ValueType>`) --->  `ValueType`
   *  **`last`** (`string`) --->  `string`
+  *  **`last`** (`container<KeyType,ValueType>`) --->  `ValueType`
   * `int` **`last`** `container` --->  `list`
   *  **`last`** (`int` , `container`) --->  `list` 
 
@@ -1474,19 +1474,19 @@ the last operator behavior depends on the nature of the operand
   * if it is a matrix, last returns the element at {length-1,length-1} in the matrix    
   * for a matrix of int or float, it will return 0 if the matrix is empty    
   * for a matrix of object or geometry, it will return nil if the matrix is empty    
-  * if it is a list, last returns the last element of the list, or nil if the list is empty 
-  
-```
- 
-int var0 <- last ([1, 2, 3]); // var0 equals 3
-``` 
-
-    
   * if it is a string, last returns a string composed of its last character, or an empty string if the operand is empty 
   
 ```
  
-string var1 <- last ('abce'); // var1 equals 'e'
+			string var0 <- last ('abce'); // var0 equals 'e'
+``` 
+
+    
+  * if it is a list, last returns the last element of the list, or nil if the list is empty 
+  
+```
+ 
+			int var1 <- last ([1, 2, 3]); // var1 equals 3
 ``` 
 
     
@@ -1498,20 +1498,20 @@ string var1 <- last ('abce'); // var1 equals 'e'
     	
 ----
 
-[//]: # (keyword|operator_last_index_of)
+	[//]: # (keyword|operator_last_index_of)
 ### `last_index_of`
 
 #### Possible use: 
-  * `list` **`last_index_of`** `unknown` --->  `int`
-  *  **`last_index_of`** (`list` , `unknown`) --->  `int`
   * `species` **`last_index_of`** `unknown` --->  `int`
   *  **`last_index_of`** (`species` , `unknown`) --->  `int`
-  * `matrix` **`last_index_of`** `unknown` --->  `point`
-  *  **`last_index_of`** (`matrix` , `unknown`) --->  `point`
+  * `list` **`last_index_of`** `unknown` --->  `int`
+  *  **`last_index_of`** (`list` , `unknown`) --->  `int`
   * `string` **`last_index_of`** `string` --->  `int`
   *  **`last_index_of`** (`string` , `string`) --->  `int`
   * `map<unknown,unknown>` **`last_index_of`** `unknown` --->  `unknown`
-  *  **`last_index_of`** (`map<unknown,unknown>` , `unknown`) --->  `unknown` 
+  *  **`last_index_of`** (`map<unknown,unknown>` , `unknown`) --->  `unknown`
+  * `matrix` **`last_index_of`** `unknown` --->  `point`
+  *  **`last_index_of`** (`matrix` , `unknown`) --->  `point` 
 
 #### Result: 
 the index of the last occurence of the right operand in the left operand container  
@@ -1525,16 +1525,8 @@ The definition of last_index_of and the type of the index depend on the containe
   
 ```
  
-int var0 <- [1,2,3,4,5,6] last_index_of 4; // var0 equals 3 
-int var1 <- [4,2,3,4,5,4] last_index_of 4; // var1 equals 5
-``` 
-
-    
-  * if the left operand is a matrix, last_index_of returns the index as a point 
-  
-```
- 
-point var2 <- matrix([[1,2,3],[4,5,4]]) last_index_of 4; // var2 equals {1.0,2.0}
+			int var0 <- [1,2,3,4,5,6] last_index_of 4; // var0 equals 3 
+			int var1 <- [4,2,3,4,5,4] last_index_of 4; // var1 equals 5
 ``` 
 
     
@@ -1542,7 +1534,7 @@ point var2 <- matrix([[1,2,3],[4,5,4]]) last_index_of 4; // var2 equals {1.0,2.0
   
 ```
  
-int var3 <- "abcabcabc" last_index_of "ca"; // var3 equals 5
+			int var2 <- "abcabcabc" last_index_of "ca"; // var2 equals 5
 ``` 
 
     
@@ -1550,7 +1542,15 @@ int var3 <- "abcabcabc" last_index_of "ca"; // var3 equals 5
   
 ```
  
-unknown var4 <- [1::2, 3::4, 5::4] last_index_of 4; // var4 equals 5
+			unknown var3 <- [1::2, 3::4, 5::4] last_index_of 4; // var3 equals 5
+``` 
+
+    
+  * if the left operand is a matrix, last_index_of returns the index as a point 
+  
+```
+ 
+			point var4 <- matrix([[1,2,3],[4,5,4]]) last_index_of 4; // var4 equals {1.0,2.0}
 ``` 
 
     
@@ -1558,17 +1558,17 @@ unknown var4 <- [1::2, 3::4, 5::4] last_index_of 4; // var4 equals 5
 
 #### See also: 
 
-[at](OperatorsAA#at), [last_index_of](OperatorsIM#last_index_of), [index_of](OperatorsIM#index_of), 
+[at](OperatorsAA#at), [index_of](OperatorsIM#index_of), [last_index_of](OperatorsIM#last_index_of), 
     	
 ----
 
-[//]: # (keyword|operator_last_of)
+	[//]: # (keyword|operator_last_of)
 ### `last_of`
    Same signification as [last](OperatorsIM#last)
     	
 ----
 
-[//]: # (keyword|operator_last_with)
+	[//]: # (keyword|operator_last_with)
 ### `last_with`
 
 #### Possible use: 
@@ -1588,8 +1588,8 @@ in the right-hand operand, the keyword each can be used to represent, in turn, e
   
 ```
  
-unknown var4 <- [1::2, 3::4, 5::6] last_with (each >= 4); // var4 equals 6 
-unknown var5 <- [1::2, 3::4, 5::6].pairs last_with (each.value >= 4); // var5 equals (5::6)
+			unknown var4 <- [1::2, 3::4, 5::6] last_with (each >= 4); // var4 equals 6 
+			unknown var5 <- [1::2, 3::4, 5::6].pairs last_with (each.value >= 4); // var5 equals (5::6)
 ``` 
 
 
@@ -1597,9 +1597,9 @@ unknown var5 <- [1::2, 3::4, 5::6].pairs last_with (each.value >= 4); // var5 eq
 #### Examples: 
 ```
  
-unknown var0 <- [1,2,3,4,5,6,7,8] last_with (each > 3); // var0 equals 8 
-unknown var2 <- g2 last_with (length(g2 out_edges_of each) = 0 ); // var2 equals node11 
-unknown var3 <- (list(node) last_with (round(node(each).location.x) > 32); // var3 equals node3
+			unknown var0 <- [1,2,3,4,5,6,7,8] last_with (each > 3); // var0 equals 8 
+			unknown var2 <- g2 last_with (length(g2 out_edges_of each) = 0 ); // var2 equals node11 
+			unknown var3 <- (list(node) last_with (round(node(each).location.x) > 32); // var3 equals node3
 
 ```
       
@@ -1611,7 +1611,7 @@ unknown var3 <- (list(node) last_with (round(node(each).location.x) > 32); // va
     	
 ----
 
-[//]: # (keyword|operator_layout_circle)
+	[//]: # (keyword|operator_layout_circle)
 ### `layout_circle`
 
 #### Possible use: 
@@ -1630,7 +1630,7 @@ layout_circle(graph, world.shape, false);
     	
 ----
 
-[//]: # (keyword|operator_layout_force)
+	[//]: # (keyword|operator_layout_force)
 ### `layout_force`
 
 #### Possible use: 
@@ -1638,12 +1638,12 @@ layout_circle(graph, world.shape, false);
   *  **`layout_force`** (`graph`, `geometry`, `float`, `float`, `int`, `float`) --->  `graph` 
 
 #### Result: 
-layouts a GAMA graph using Force model. usage: layoutForce(graph, bounds, coeff_force, cooling_rate, max_iteration, equilibirum criterion). graph is the graph to which applied the layout;  bounds is the shape (geometry) in which the graph should be located; coeff_force is the coefficien use to compute the force, typical value is 0.4; cooling rate is the decreasing coefficient of the temperature, typical value is 0.01;  max_iteration is the maximal number of iterations; equilibirum criterion is the maximaldistance of displacement for a vertice to be considered as in equilibrium
 layouts a GAMA graph using Force model. usage: layoutForce(graph, bounds, coeff_force, cooling_rate, max_iteration). graph is the graph to which applied the layout;  bounds is the shape (geometry) in which the graph should be located; coeff_force is the coefficient used to compute the force, typical value is 0.4; cooling rate is the decreasing coefficient of the temperature, typical value is 0.01;  max_iteration is the maximal number of iterationsdistance of displacement for a vertice to be considered as in equilibrium
+layouts a GAMA graph using Force model. usage: layoutForce(graph, bounds, coeff_force, cooling_rate, max_iteration, equilibirum criterion). graph is the graph to which applied the layout;  bounds is the shape (geometry) in which the graph should be located; coeff_force is the coefficien use to compute the force, typical value is 0.4; cooling rate is the decreasing coefficient of the temperature, typical value is 0.01;  max_iteration is the maximal number of iterations; equilibirum criterion is the maximaldistance of displacement for a vertice to be considered as in equilibrium
     	
 ----
 
-[//]: # (keyword|operator_layout_grid)
+	[//]: # (keyword|operator_layout_grid)
 ### `layout_grid`
 
 #### Possible use: 
@@ -1662,7 +1662,7 @@ layout_grid(graph, world.shape);
     	
 ----
 
-[//]: # (keyword|operator_length)
+	[//]: # (keyword|operator_length)
 ### `length`
 
 #### Possible use: 
@@ -1682,8 +1682,8 @@ the length operator behavior depends on the nature of the operand
   
 ```
  
-int var0 <- length([12,13]); // var0 equals 2 
-int var1 <- length([]); // var1 equals 0
+			int var0 <- length([12,13]); // var0 equals 2 
+			int var1 <- length([]); // var1 equals 0
 ``` 
 
     
@@ -1691,7 +1691,7 @@ int var1 <- length([]); // var1 equals 0
   
 ```
  
-int var2 <- length(matrix([["c11","c12","c13"],["c21","c22","c23"]])); // var2 equals 6
+			int var2 <- length(matrix([["c11","c12","c13"],["c21","c22","c23"]])); // var2 equals 6
 ``` 
 
     
@@ -1699,20 +1699,20 @@ int var2 <- length(matrix([["c11","c12","c13"],["c21","c22","c23"]])); // var2 e
   
 ```
  
-int var3 <- length ('I am an agent'); // var3 equals 13
+			int var3 <- length ('I am an agent'); // var3 equals 13
 ``` 
 
 
     	
 ----
 
-[//]: # (keyword|operator_lgamma)
+	[//]: # (keyword|operator_lgamma)
 ### `lgamma`
    Same signification as [log_gamma](OperatorsIM#log_gamma)
     	
 ----
 
-[//]: # (keyword|operator_line)
+	[//]: # (keyword|operator_line)
 ### `line`
 
 #### Possible use: 
@@ -1733,7 +1733,7 @@ A polyline geometry from the given list of points.
   
 ```
  
-geometry var0 <- polyline([{0,0}, {0,10}, {10,10}, {10,0}],0.2); // var0 equals a polyline geometry composed of the 4 points.
+			geometry var0 <- polyline([{0,0}, {0,10}, {10,10}, {10,0}],0.2); // var0 equals a polyline geometry composed of the 4 points.
 ``` 
 
 
@@ -1741,9 +1741,9 @@ geometry var0 <- polyline([{0,0}, {0,10}, {10,10}, {10,0}],0.2); // var0 equals 
 #### Examples: 
 ```
  
-geometry var1 <- polyline([{0,0}, {0,10}, {10,10}]); // var1 equals a polyline geometry composed of the 3 points. 
-geometry var2 <- line([{10,10}, {10,0}]); // var2 equals a line from 2 points. 
-string var3 <- string(polyline([{0,0}, {0,10}, {10,10}])+line([{10,10}, {10,0}])); // var3 equals "MULTILINESTRING ((0 0, 0 10, 10 10), (10 10, 10 0))"
+			geometry var1 <- polyline([{0,0}, {0,10}, {10,10}]); // var1 equals a polyline geometry composed of the 3 points. 
+			geometry var2 <- line([{10,10}, {10,0}]); // var2 equals a line from 2 points. 
+			string var3 <- string(polyline([{0,0}, {0,10}, {10,10}])+line([{10,10}, {10,0}])); // var3 equals "MULTILINESTRING ((0 0, 0 10, 10 10), (10 10, 10 0))"
 
 ```
       
@@ -1755,7 +1755,7 @@ string var3 <- string(polyline([{0,0}, {0,10}, {10,10}])+line([{10,10}, {10,0}])
     	
 ----
 
-[//]: # (keyword|operator_link)
+	[//]: # (keyword|operator_link)
 ### `link`
 
 #### Possible use: 
@@ -1774,7 +1774,7 @@ The geometry of the link is a line between the locations of the two operands, wh
 #### Examples: 
 ```
  
-geometry var0 <- link (geom1,geom2); // var0 equals a link geometry between geom1 and geom2.
+			geometry var0 <- link (geom1,geom2); // var0 equals a link geometry between geom1 and geom2.
 
 ```
       
@@ -1786,7 +1786,7 @@ geometry var0 <- link (geom1,geom2); // var0 equals a link geometry between geom
     	
 ----
 
-[//]: # (keyword|operator_list)
+	[//]: # (keyword|operator_list)
 ### `list`
 
 #### Possible use: 
@@ -1794,7 +1794,7 @@ geometry var0 <- link (geom1,geom2); // var0 equals a link geometry between geom
     	
 ----
 
-[//]: # (keyword|operator_list_with)
+	[//]: # (keyword|operator_list_with)
 ### `list_with`
 
 #### Possible use: 
@@ -1810,7 +1810,7 @@ Note that the first operand  should be positive, and that the second one is eval
 #### Examples: 
 ```
  
-list var0 <- list_with(5,2); // var0 equals [2,2,2,2,2]
+			list var0 <- list_with(5,2); // var0 equals [2,2,2,2,2]
 
 ```
       
@@ -1822,12 +1822,12 @@ list var0 <- list_with(5,2); // var0 equals [2,2,2,2,2]
     	
 ----
 
-[//]: # (keyword|operator_ln)
+	[//]: # (keyword|operator_ln)
 ### `ln`
 
 #### Possible use: 
-  *  **`ln`** (`float`) --->  `float`
-  *  **`ln`** (`int`) --->  `float` 
+  *  **`ln`** (`int`) --->  `float`
+  *  **`ln`** (`float`) --->  `float` 
 
 #### Result: 
 Returns the natural logarithm (base e) of the operand.
@@ -1838,8 +1838,8 @@ Returns the natural logarithm (base e) of the operand.
 #### Examples: 
 ```
  
-float var0 <- ln(exp(1)); // var0 equals 1.0 
-float var1 <- ln(1); // var1 equals 0.0
+			float var0 <- ln(1); // var0 equals 0.0 
+			float var1 <- ln(exp(1)); // var1 equals 1.0
 
 ```
       
@@ -1851,7 +1851,7 @@ float var1 <- ln(1); // var1 equals 0.0
     	
 ----
 
-[//]: # (keyword|operator_load_graph_from_file)
+	[//]: # (keyword|operator_load_graph_from_file)
 ### `load_graph_from_file`
 
 #### Possible use: 
@@ -1866,8 +1866,8 @@ float var1 <- ln(1); // var1 equals 0.0
   *  **`load_graph_from_file`** (`string`, `string`, `species`, `species`, `bool`) --->  `graph` 
 
 #### Result: 
-returns a graph loaded from a given file encoded into a given format. The last boolean parameter indicates whether the resulting graph will be considered as spatial or not by GAMA
-loads a graph from a file  
+loads a graph from a file
+returns a graph loaded from a given file encoded into a given format. The last boolean parameter indicates whether the resulting graph will be considered as spatial or not by GAMA  
 
 #### Comment: 
 Available formats: "pajek": Pajek (Slovene word for Spider) is a program, for Windows, for analysis and visualization of large networks. See: http://pajek.imfm.si/doku.php?id=pajek for more details."lgl": LGL is a compendium of applications for making the visualization of large networks and trees tractable. See: http://lgl.sourceforge.net/ for more details."dot": DOT is a plain text graph description language. It is a simple way of describing graphs that both humans and computer programs can use. See: http://en.wikipedia.org/wiki/DOT_language for more details."edge": This format is a simple text file with numeric vertex ids defining the edges."gexf": GEXF (Graph Exchange XML Format) is a language for describing complex networks structures, their associated data and dynamics. Started in 2007 at Gephi project by different actors, deeply involved in graph exchange issues, the gexf specifications are mature enough to claim being both extensible and open, and suitable for real specific applications. See: http://gexf.net/format/ for more details."graphml": GraphML is a comprehensive and easy-to-use file format for graphs based on XML. See: http://graphml.graphdrawing.org/ for more details."tlp" or "tulip": TLP is the Tulip software graph format. See: http://tulip.labri.fr/TulipDrupal/?q=tlp-file-format for more details. "ncol": This format is used by the Large Graph Layout progra. It is simply a symbolic weighted edge list. It is a simple text file with one edge per line. An edge is defined by two symbolic vertex names separated by whitespace. (The symbolic vertex names themselves cannot contain whitespace.) They might followed by an optional number, this will be the weight of the edge. See: http://bioinformatics.icmb.utexas.edu/lgl for more details.The map operand should includes following elements:Available formats: "pajek": Pajek (Slovene word for Spider) is a program, for Windows, for analysis and visualization of large networks. See: http://pajek.imfm.si/doku.php?id=pajek for more details."lgl": LGL is a compendium of applications for making the visualization of large networks and trees tractable. See: http://lgl.sourceforge.net/ for more details."dot": DOT is a plain text graph description language. It is a simple way of describing graphs that both humans and computer programs can use. See: http://en.wikipedia.org/wiki/DOT_language for more details."edge": This format is a simple text file with numeric vertex ids defining the edges."gexf": GEXF (Graph Exchange XML Format) is a language for describing complex networks structures, their associated data and dynamics. Started in 2007 at Gephi project by different actors, deeply involved in graph exchange issues, the gexf specifications are mature enough to claim being both extensible and open, and suitable for real specific applications. See: http://gexf.net/format/ for more details."graphml": GraphML is a comprehensive and easy-to-use file format for graphs based on XML. See: http://graphml.graphdrawing.org/ for more details."tlp" or "tulip": TLP is the Tulip software graph format. See: http://tulip.labri.fr/TulipDrupal/?q=tlp-file-format for more details. "ncol": This format is used by the Large Graph Layout progra. It is simply a symbolic weighted edge list. It is a simple text file with one edge per line. An edge is defined by two symbolic vertex names separated by whitespace. (The symbolic vertex names themselves cannot contain whitespace.) They might followed by an optional number, this will be the weight of the edge. See: http://bioinformatics.icmb.utexas.edu/lgl for more details.The map operand should includes following elements:
@@ -1895,13 +1895,6 @@ graph<myVertexSpecy,myEdgeSpecy> myGraph <- load_graph_from_file( 			"pajek", 		
 ``` 
 
     
-  * "format": the format of the file, "file": the file containing the network, "edges_species": the species of edges, "vertices_specy": the species of vertices 
-  
-```
-graph<myVertexSpecy,myEdgeSpecy> myGraph <- load_graph_from_file( 			"pajek", 			"example_of_Pajek_file", 			myVertexSpecy, 			myEdgeSpecy ); 
-``` 
-
-    
   * "format": the format of the file, "filename": the filename of the file containing the network 
   
 ```
@@ -1915,6 +1908,13 @@ graph<myVertexSpecy,myEdgeSpecy> myGraph <- load_graph_from_file( 			"pajek", 		
 graph<myVertexSpecy,myEdgeSpecy> myGraph <- load_graph_from_file( 			"pajek", 			"./example_of_Pajek_file", 			myVertexSpecy, 			myEdgeSpecy ); 
 ``` 
 
+    
+  * "format": the format of the file, "file": the file containing the network, "edges_species": the species of edges, "vertices_specy": the species of vertices 
+  
+```
+graph<myVertexSpecy,myEdgeSpecy> myGraph <- load_graph_from_file( 			"pajek", 			"example_of_Pajek_file", 			myVertexSpecy, 			myEdgeSpecy ); 
+``` 
+
 
 
 #### Examples: 
@@ -1926,7 +1926,7 @@ graph<myVertexSpecy,myEdgeSpecy> myGraph <- load_graph_from_file( 			"pajek", 		
     	
 ----
 
-[//]: # (keyword|operator_load_shortest_paths)
+	[//]: # (keyword|operator_load_shortest_paths)
 ### `load_shortest_paths`
 
 #### Possible use: 
@@ -1939,14 +1939,14 @@ put in the graph cache the computed shortest paths contained in the matrix (rows
 #### Examples: 
 ```
  
-graph var0 <- load_shortest_paths(shortest_paths_matrix); // var0 equals return my_graph with all the shortest paths computed
+			graph var0 <- load_shortest_paths(shortest_paths_matrix); // var0 equals return my_graph with all the shortest paths computed
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_load_sub_model)
+	[//]: # (keyword|operator_load_sub_model)
 ### `load_sub_model`
 
 #### Possible use: 
@@ -1961,7 +1961,7 @@ loaded submodel
     	
 ----
 
-[//]: # (keyword|operator_log)
+	[//]: # (keyword|operator_log)
 ### `log`
 
 #### Possible use: 
@@ -1977,8 +1977,8 @@ Returns the logarithm (base 10) of the operand.
 #### Examples: 
 ```
  
-float var0 <- log(1); // var0 equals 0.0 
-float var1 <- log(10); // var1 equals 1.0
+			float var0 <- log(1); // var0 equals 0.0 
+			float var1 <- log(10); // var1 equals 1.0
 
 ```
       
@@ -1990,7 +1990,7 @@ float var1 <- log(10); // var1 equals 1.0
     	
 ----
 
-[//]: # (keyword|operator_log_gamma)
+	[//]: # (keyword|operator_log_gamma)
 ### `log_gamma`
 
 #### Possible use: 
@@ -2002,14 +2002,14 @@ Returns the log of the value of the Gamma function at x.
 #### Examples: 
 ```
  
-float var0 <- log_gamma(0.6) with_precision(4); // var0 equals 0.3982
+			float var0 <- log_gamma(0.6) with_precision(4); // var0 equals 0.3982
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_lower_case)
+	[//]: # (keyword|operator_lower_case)
 ### `lower_case`
 
 #### Possible use: 
@@ -2021,7 +2021,7 @@ Converts all of the characters in the string operand to lower case
 #### Examples: 
 ```
  
-string var0 <- lower_case("Abc"); // var0 equals 'abc'
+			string var0 <- lower_case("Abc"); // var0 equals 'abc'
 
 ```
       
@@ -2033,7 +2033,7 @@ string var0 <- lower_case("Abc"); // var0 equals 'abc'
     	
 ----
 
-[//]: # (keyword|operator_main_connected_component)
+	[//]: # (keyword|operator_main_connected_component)
 ### `main_connected_component`
 
 #### Possible use: 
@@ -2045,7 +2045,7 @@ returns the sub-graph corresponding to the main connected components of the grap
 #### Examples: 
 ```
  
-graph var0 <- main_connected_component(my_graph); // var0 equals the sub-graph corresponding to the main connected components of the graph
+			graph var0 <- main_connected_component(my_graph); // var0 equals the sub-graph corresponding to the main connected components of the graph
 
 ```
       
@@ -2057,7 +2057,7 @@ graph var0 <- main_connected_component(my_graph); // var0 equals the sub-graph c
     	
 ----
 
-[//]: # (keyword|operator_map)
+	[//]: # (keyword|operator_map)
 ### `map`
 
 #### Possible use: 
@@ -2065,7 +2065,7 @@ graph var0 <- main_connected_component(my_graph); // var0 equals the sub-graph c
     	
 ----
 
-[//]: # (keyword|operator_masked_by)
+	[//]: # (keyword|operator_masked_by)
 ### `masked_by`
 
 #### Possible use: 
@@ -2076,15 +2076,15 @@ graph var0 <- main_connected_component(my_graph); // var0 equals the sub-graph c
 #### Examples: 
 ```
  
-geometry var0 <- perception_geom masked_by obstacle_list; // var0 equals the geometry representing the part of perception_geom visible from the agent position considering the list of obstacles obstacle_list. 
-geometry var1 <- perception_geom masked_by obstacle_list; // var1 equals the geometry representing the part of perception_geom visible from the agent position considering the list of obstacles obstacle_list.
+			geometry var0 <- perception_geom masked_by obstacle_list; // var0 equals the geometry representing the part of perception_geom visible from the agent position considering the list of obstacles obstacle_list. 
+			geometry var1 <- perception_geom masked_by obstacle_list; // var1 equals the geometry representing the part of perception_geom visible from the agent position considering the list of obstacles obstacle_list.
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_material)
+	[//]: # (keyword|operator_material)
 ### `material`
 
 #### Possible use: 
@@ -2108,7 +2108,7 @@ Returns
     	
 ----
 
-[//]: # (keyword|operator_material)
+	[//]: # (keyword|operator_material)
 ### `material`
 
 #### Possible use: 
@@ -2116,7 +2116,7 @@ Returns
     	
 ----
 
-[//]: # (keyword|operator_matrix)
+	[//]: # (keyword|operator_matrix)
 ### `matrix`
 
 #### Possible use: 
@@ -2124,7 +2124,7 @@ Returns
     	
 ----
 
-[//]: # (keyword|operator_matrix_with)
+	[//]: # (keyword|operator_matrix_with)
 ### `matrix_with`
 
 #### Possible use: 
@@ -2144,7 +2144,7 @@ Note that both components of the right operand point should be positive, otherwi
     	
 ----
 
-[//]: # (keyword|operator_max)
+	[//]: # (keyword|operator_max)
 ### `max`
 
 #### Possible use: 
@@ -2168,7 +2168,7 @@ the max operator behavior depends on the nature of the operand
   
 ```
  
-unknown var0 <- max ([100, 23.2, 34.5]); // var0 equals 100.0
+			unknown var0 <- max ([100, 23.2, 34.5]); // var0 equals 100.0
 ``` 
 
     
@@ -2176,7 +2176,7 @@ unknown var0 <- max ([100, 23.2, 34.5]); // var0 equals 100.0
   
 ```
  
-unknown var1 <- max([{1.0,3.0},{3.0,5.0},{9.0,1.0},{7.0,8.0}]); // var1 equals {9.0,1.0}
+			unknown var1 <- max([{1.0,3.0},{3.0,5.0},{9.0,1.0},{7.0,8.0}]); // var1 equals {9.0,1.0}
 ``` 
 
     
@@ -2188,7 +2188,7 @@ unknown var1 <- max([{1.0,3.0},{3.0,5.0},{9.0,1.0},{7.0,8.0}]); // var1 equals {
     	
 ----
 
-[//]: # (keyword|operator_max_flow_between)
+	[//]: # (keyword|operator_max_flow_between)
 ### `max_flow_between`
 
 #### Possible use: 
@@ -2206,7 +2206,7 @@ max_flow_between(my_graph, vertice1, vertice2)
     	
 ----
 
-[//]: # (keyword|operator_max_of)
+	[//]: # (keyword|operator_max_of)
 ### `max_of`
 
 #### Possible use: 
@@ -2225,7 +2225,7 @@ in the right-hand operand, the keyword each can be used to represent, in turn, e
   
 ```
  
-unknown var4 <- [1::2, 3::4, 5::6] max_of (each + 3); // var4 equals 9
+			unknown var4 <- [1::2, 3::4, 5::6] max_of (each + 3); // var4 equals 9
 ``` 
 
 
@@ -2233,9 +2233,9 @@ unknown var4 <- [1::2, 3::4, 5::6] max_of (each + 3); // var4 equals 9
 #### Examples: 
 ```
  
-unknown var0 <- [1,2,4,3,5,7,6,8] max_of (each * 100 ); // var0 equals 800graph g2 <- as_edge_graph([{1,5}::{12,45},{12,45}::{34,56}]);  
-unknown var2 <- g2.vertices max_of (g2 degree_of( each )); // var2 equals 2 
-unknown var3 <- (list(node) max_of (round(node(each).location.x)); // var3 equals 96
+			unknown var0 <- [1,2,4,3,5,7,6,8] max_of (each * 100 ); // var0 equals 800graph g2 <- as_edge_graph([{1,5}::{12,45},{12,45}::{34,56}]);  
+			unknown var2 <- g2.vertices max_of (g2 degree_of( each )); // var2 equals 2 
+			unknown var3 <- (list(node) max_of (round(node(each).location.x)); // var3 equals 96
 
 ```
       
@@ -2247,7 +2247,7 @@ unknown var3 <- (list(node) max_of (round(node(each).location.x)); // var3 equal
     	
 ----
 
-[//]: # (keyword|operator_maximal_cliques_of)
+	[//]: # (keyword|operator_maximal_cliques_of)
 ### `maximal_cliques_of`
 
 #### Possible use: 
@@ -2259,7 +2259,7 @@ returns the maximal cliques of a graph using the Bron-Kerbosch clique detection 
 #### Examples: 
 ```
 graph my_graph <- graph([]);  
-list<list> var1 <- maximal_cliques_of (my_graph); // var1 equals the list of all the maximal cliques as list
+			list<list> var1 <- maximal_cliques_of (my_graph); // var1 equals the list of all the maximal cliques as list
 
 ```
       
@@ -2271,7 +2271,7 @@ list<list> var1 <- maximal_cliques_of (my_graph); // var1 equals the list of all
     	
 ----
 
-[//]: # (keyword|operator_mean)
+	[//]: # (keyword|operator_mean)
 ### `mean`
 
 #### Possible use: 
@@ -2289,7 +2289,7 @@ the elements of the operand are summed (see sum for more details about the sum o
 #### Examples: 
 ```
  
-unknown var0 <- mean ([4.5, 3.5, 5.5, 7.0]); // var0 equals 5.125 
+			unknown var0 <- mean ([4.5, 3.5, 5.5, 7.0]); // var0 equals 5.125 
 
 ```
       
@@ -2301,7 +2301,7 @@ unknown var0 <- mean ([4.5, 3.5, 5.5, 7.0]); // var0 equals 5.125
     	
 ----
 
-[//]: # (keyword|operator_mean_deviation)
+	[//]: # (keyword|operator_mean_deviation)
 ### `mean_deviation`
 
 #### Possible use: 
@@ -2316,7 +2316,7 @@ The operator casts all the numerical element of the list into float. The element
 #### Examples: 
 ```
  
-float var0 <- mean_deviation ([4.5, 3.5, 5.5, 7.0]); // var0 equals 1.125
+			float var0 <- mean_deviation ([4.5, 3.5, 5.5, 7.0]); // var0 equals 1.125
 
 ```
       
@@ -2328,7 +2328,7 @@ float var0 <- mean_deviation ([4.5, 3.5, 5.5, 7.0]); // var0 equals 1.125
     	
 ----
 
-[//]: # (keyword|operator_mean_of)
+	[//]: # (keyword|operator_mean_of)
 ### `mean_of`
 
 #### Possible use: 
@@ -2346,7 +2346,7 @@ in the right-hand operand, the keyword each can be used to represent, in turn, e
   
 ```
  
-unknown var1 <- [1::2, 3::4, 5::6] mean_of (each); // var1 equals 4
+			unknown var1 <- [1::2, 3::4, 5::6] mean_of (each); // var1 equals 4
 ``` 
 
 
@@ -2354,7 +2354,7 @@ unknown var1 <- [1::2, 3::4, 5::6] mean_of (each); // var1 equals 4
 #### Examples: 
 ```
  
-unknown var0 <- [1,2] mean_of (each * 10 ); // var0 equals 15
+			unknown var0 <- [1,2] mean_of (each * 10 ); // var0 equals 15
 
 ```
       
@@ -2366,7 +2366,7 @@ unknown var0 <- [1,2] mean_of (each * 10 ); // var0 equals 15
     	
 ----
 
-[//]: # (keyword|operator_meanR)
+	[//]: # (keyword|operator_meanR)
 ### `meanR`
 
 #### Possible use: 
@@ -2378,15 +2378,15 @@ returns the mean value of given vector (right-hand operand) in given variable  (
 #### Examples: 
 ```
 list<int> X <- [2, 3, 1];  
-int var1 <- meanR(X); // var1 equals 2 
-unknown var2 <- meanR([2, 3, 1]); // var2 equals 2
+			int var1 <- meanR(X); // var1 equals 2 
+			unknown var2 <- meanR([2, 3, 1]); // var2 equals 2
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_median)
+	[//]: # (keyword|operator_median)
 ### `median`
 
 #### Possible use: 
@@ -2401,7 +2401,7 @@ the median of all the elements of the operand.
 #### Examples: 
 ```
  
-unknown var0 <- median ([4.5, 3.5, 5.5, 3.4, 7.0]); // var0 equals 4.5
+			unknown var0 <- median ([4.5, 3.5, 5.5, 3.4, 7.0]); // var0 equals 4.5
 
 ```
       
@@ -2413,7 +2413,7 @@ unknown var0 <- median ([4.5, 3.5, 5.5, 3.4, 7.0]); // var0 equals 4.5
     	
 ----
 
-[//]: # (keyword|operator_mental_state)
+	[//]: # (keyword|operator_mental_state)
 ### `mental_state`
 
 #### Possible use: 
@@ -2424,7 +2424,7 @@ unknown var0 <- median ([4.5, 3.5, 5.5, 3.4, 7.0]); // var0 equals 4.5
     	
 ----
 
-[//]: # (keyword|operator_message)
+	[//]: # (keyword|operator_message)
 ### `message`
 
 #### Possible use: 
@@ -2435,7 +2435,7 @@ to be added
     	
 ----
 
-[//]: # (keyword|operator_milliseconds_between)
+	[//]: # (keyword|operator_milliseconds_between)
 ### `milliseconds_between`
 
 #### Possible use: 
@@ -2448,14 +2448,14 @@ Provide the exact number of milliseconds between two dates. This number can be p
 #### Examples: 
 ```
  
-float var0 <- milliseconds_between(date('2000-01-01'), date('2000-02-01')); // var0 equals 2.6784E9
+			float var0 <- milliseconds_between(date('2000-01-01'), date('2000-02-01')); // var0 equals 2.6784E9
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_min)
+	[//]: # (keyword|operator_min)
 ### `min`
 
 #### Possible use: 
@@ -2480,7 +2480,7 @@ the min operator behavior depends on the nature of the operand
   
 ```
  
-unknown var0 <- min ([100, 23.2, 34.5]); // var0 equals 23.2
+			unknown var0 <- min ([100, 23.2, 34.5]); // var0 equals 23.2
 ``` 
 
     
@@ -2492,7 +2492,7 @@ unknown var0 <- min ([100, 23.2, 34.5]); // var0 equals 23.2
     	
 ----
 
-[//]: # (keyword|operator_min_of)
+	[//]: # (keyword|operator_min_of)
 ### `min_of`
 
 #### Possible use: 
@@ -2511,7 +2511,7 @@ in the right-hand operand, the keyword each can be used to represent, in turn, e
   
 ```
  
-unknown var4 <- [1::2, 3::4, 5::6] min_of (each + 3); // var4 equals 5
+			unknown var4 <- [1::2, 3::4, 5::6] min_of (each + 3); // var4 equals 5
 ``` 
 
 
@@ -2519,9 +2519,9 @@ unknown var4 <- [1::2, 3::4, 5::6] min_of (each + 3); // var4 equals 5
 #### Examples: 
 ```
  
-unknown var0 <- [1,2,4,3,5,7,6,8] min_of (each * 100 ); // var0 equals 100graph g2 <- as_edge_graph([{1,5}::{12,45},{12,45}::{34,56}]);  
-unknown var2 <- g2 min_of (length(g2 out_edges_of each) ); // var2 equals 0 
-unknown var3 <- (list(node) min_of (round(node(each).location.x)); // var3 equals 4
+			unknown var0 <- [1,2,4,3,5,7,6,8] min_of (each * 100 ); // var0 equals 100graph g2 <- as_edge_graph([{1,5}::{12,45},{12,45}::{34,56}]);  
+			unknown var2 <- g2 min_of (length(g2 out_edges_of each) ); // var2 equals 0 
+			unknown var3 <- (list(node) min_of (round(node(each).location.x)); // var3 equals 4
 
 ```
       
@@ -2533,7 +2533,7 @@ unknown var3 <- (list(node) min_of (round(node(each).location.x)); // var3 equal
     	
 ----
 
-[//]: # (keyword|operator_minus_days)
+	[//]: # (keyword|operator_minus_days)
 ### `minus_days`
 
 #### Possible use: 
@@ -2546,14 +2546,14 @@ Subtract a given number of days from a date
 #### Examples: 
 ```
  
-date var0 <- date('2000-01-01') minus_days 20; // var0 equals date('1999-12-12')
+			date var0 <- date('2000-01-01') minus_days 20; // var0 equals date('1999-12-12')
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_minus_hours)
+	[//]: # (keyword|operator_minus_hours)
 ### `minus_hours`
 
 #### Possible use: 
@@ -2566,14 +2566,14 @@ Remove a given number of hours from a date
 #### Examples: 
 ```
 // equivalent to date1 - 15 #h  
-date var1 <- date('2000-01-01') minus_hours 15 ; // var1 equals date('1999-12-31 09:00:00')
+			date var1 <- date('2000-01-01') minus_hours 15 ; // var1 equals date('1999-12-31 09:00:00')
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_minus_minutes)
+	[//]: # (keyword|operator_minus_minutes)
 ### `minus_minutes`
 
 #### Possible use: 
@@ -2586,14 +2586,14 @@ Subtract a given number of minutes from a date
 #### Examples: 
 ```
 // date('2000-01-01') to date1 - 5#mn  
-date var1 <- date('2000-01-01') minus_minutes 5 ; // var1 equals date('1999-12-31 23:55:00')
+			date var1 <- date('2000-01-01') minus_minutes 5 ; // var1 equals date('1999-12-31 23:55:00')
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_minus_months)
+	[//]: # (keyword|operator_minus_months)
 ### `minus_months`
 
 #### Possible use: 
@@ -2606,14 +2606,14 @@ Subtract a given number of months from a date
 #### Examples: 
 ```
  
-date var0 <- date('2000-01-01') minus_months 5; // var0 equals date('1999-08-01')
+			date var0 <- date('2000-01-01') minus_months 5; // var0 equals date('1999-08-01')
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_minus_ms)
+	[//]: # (keyword|operator_minus_ms)
 ### `minus_ms`
 
 #### Possible use: 
@@ -2626,20 +2626,20 @@ Remove a given number of milliseconds from a date
 #### Examples: 
 ```
 // equivalent to date1 - 15 #ms  
-date var1 <- date('2000-01-01') minus_ms 1000 ; // var1 equals date('1999-12-31 23:59:59')
+			date var1 <- date('2000-01-01') minus_ms 1000 ; // var1 equals date('1999-12-31 23:59:59')
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_minus_seconds)
+	[//]: # (keyword|operator_minus_seconds)
 ### `minus_seconds`
    Same signification as [-](OperatorsAA#-)
     	
 ----
 
-[//]: # (keyword|operator_minus_weeks)
+	[//]: # (keyword|operator_minus_weeks)
 ### `minus_weeks`
 
 #### Possible use: 
@@ -2652,14 +2652,14 @@ Subtract a given number of weeks from a date
 #### Examples: 
 ```
  
-date var0 <- date('2000-01-01') minus_weeks 15; // var0 equals date('1999-09-18')
+			date var0 <- date('2000-01-01') minus_weeks 15; // var0 equals date('1999-09-18')
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_minus_years)
+	[//]: # (keyword|operator_minus_years)
 ### `minus_years`
 
 #### Possible use: 
@@ -2672,14 +2672,14 @@ Subtract a given number of year from a date
 #### Examples: 
 ```
  
-date var0 <- date('2000-01-01') minus_years 3; // var0 equals date('1997-01-01')
+			date var0 <- date('2000-01-01') minus_years 3; // var0 equals date('1997-01-01')
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_mod)
+	[//]: # (keyword|operator_mod)
 ### `mod`
 
 #### Possible use: 
@@ -2696,7 +2696,7 @@ Returns the remainder of the integer division of the left-hand operand by the ri
 #### Examples: 
 ```
  
-int var0 <- 40 mod 3; // var0 equals 1
+			int var0 <- 40 mod 3; // var0 equals 1
 
 ```
       
@@ -2708,7 +2708,7 @@ int var0 <- 40 mod 3; // var0 equals 1
     	
 ----
 
-[//]: # (keyword|operator_moment)
+	[//]: # (keyword|operator_moment)
 ### `moment`
 
 #### Possible use: 
@@ -2720,14 +2720,14 @@ Returns the moment of k-th order with constant c of a data sequence
 #### Examples: 
 ```
  
-float var0 <- moment([13,2,1,4,1,2], 2, 1.2) with_precision(4); // var0 equals 24.74
+			float var0 <- moment([13,2,1,4,1,2], 2, 1.2) with_precision(4); // var0 equals 24.74
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_months_between)
+	[//]: # (keyword|operator_months_between)
 ### `months_between`
 
 #### Possible use: 
@@ -2740,14 +2740,14 @@ Provide the exact number of months between two dates. This number can be positiv
 #### Examples: 
 ```
  
-int var0 <- months_between(date('2000-01-01'), date('2000-02-01')); // var0 equals 1
+			int var0 <- months_between(date('2000-01-01'), date('2000-02-01')); // var0 equals 1
 
 ```
   
     	
 ----
 
-[//]: # (keyword|operator_moran)
+	[//]: # (keyword|operator_moran)
 ### `moran`
 
 #### Possible use: 
@@ -2759,14 +2759,14 @@ int var0 <- months_between(date('2000-01-01'), date('2000-02-01')); // var0 equa
   
 ```
  
-float var0 <- moran([1.0, 0.5, 2.0], weight_matrix); // var0 equals the Moran index is computed
+			float var0 <- moran([1.0, 0.5, 2.0], weight_matrix); // var0 equals the Moran index is computed
 ``` 
 
 
     	
 ----
 
-[//]: # (keyword|operator_mul)
+	[//]: # (keyword|operator_mul)
 ### `mul`
 
 #### Possible use: 
@@ -2791,7 +2791,7 @@ the mul operator behavior depends on the nature of the operand
   
 ```
  
-unknown var0 <- mul ([100, 23.2, 34.5]); // var0 equals 80040.0
+			unknown var0 <- mul ([100, 23.2, 34.5]); // var0 equals 80040.0
 ``` 
 
     

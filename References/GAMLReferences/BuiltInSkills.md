@@ -56,8 +56,8 @@ if speed = 5 {
     	
 ----
 
-[//]: # (keyword|skill_advanced_driving)
-## advanced_driving
+	[//]: # (keyword|skill_advanced_driving)
+## `advanced_driving`
 
  
 ### Variables
@@ -94,8 +94,8 @@ if speed = 5 {
 	  
 	 
 #### **`advanced_follow_driving`**
-moves the agent towards along the path passed in the arguments while considering the other agents in the network (only for graph topology)
-
+	moves the agent towards along the path passed in the arguments while considering the other agents in the network (only for graph topology)
+	
 * returns: float 			
 * **`path`** (path): a path to be followed. 			
 * **`target`** (point): the target to reach 			
@@ -103,8 +103,8 @@ moves the agent towards along the path passed in the arguments while considering
 * **`time`** (float): time to travel  
 	 
 #### **`compute_path`**
-action to compute a path to a target location according to a given graph
-
+	action to compute a path to a target location according to a given graph
+	
 * returns: path 			
 * **`graph`** (graph): the graph on wich compute the path 			
 * **`target`** (agent): the target node to reach 			
@@ -112,59 +112,59 @@ action to compute a path to a target location according to a given graph
 * **`on_road`** (agent): the road on which the agent is located (optional)  
 	 
 #### **`drive`**
-action to drive toward the final target
-
+	action to drive toward the final target
+	
 * returns: void  
 	 
 #### **`drive_random`**
-action to drive by chosen randomly the next road
-
+	action to drive by chosen randomly the next road
+	
 * returns: void 			
 * **`proba_roads`** (map): a map containing for each road (key), the probability to be selected as next road (value)  
 	 
 #### **`external_factor_impact`**
-action that allows to define how the remaining time is impacted by external factor
-
+	action that allows to define how the remaining time is impacted by external factor
+	
 * returns: float 			
 * **`new_road`** (agent): the road on which to the driver wants to go 			
 * **`remaining_time`** (float): the remaining time  
 	 
 #### **`is_ready_next_road`**
-action to test if the driver can take the given road at the given lane
-
+	action to test if the driver can take the given road at the given lane
+	
 * returns: bool 			
 * **`new_road`** (agent): the road to test 			
 * **`lane`** (int): the lane to test  
 	 
 #### **`lane_choice`**
-action to choose a lane
-
+	action to choose a lane
+	
 * returns: int 			
 * **`new_road`** (agent): the road on which to choose the lane  
 	 
 #### **`path_from_nodes`**
-action to compute a path from a list of nodes according to a given graph
-
+	action to compute a path from a list of nodes according to a given graph
+	
 * returns: path 			
 * **`graph`** (graph): the graph on wich compute the path 			
 * **`nodes`** (list): the list of nodes composing the path  
 	 
 #### **`speed_choice`**
-action to choose a speed
-
+	action to choose a speed
+	
 * returns: float 			
 * **`new_road`** (agent): the road on which to choose the speed  
 	 
 #### **`test_next_road`**
-action to test if the driver can take the given road
-
+	action to test if the driver can take the given road
+	
 * returns: bool 			
 * **`new_road`** (agent): the road to test
     	
 ----
 
-[//]: # (keyword|skill_driving)
-## driving
+	[//]: # (keyword|skill_driving)
+## `driving`
 
  
 ### Variables
@@ -179,8 +179,8 @@ action to test if the driver can take the given road
 	  
 	 
 #### **`follow_driving`**
-moves the agent along a given path passed in the arguments while considering the other agents in the network.
-
+	moves the agent along a given path passed in the arguments while considering the other agents in the network.
+	
 * returns: path 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`path`** (path): a path to be followed. 			
@@ -191,8 +191,8 @@ moves the agent along a given path passed in the arguments while considering the
 * **`lanes_attribute`** (string): the name of the attribut of the road agent that determine the number of road lanes (replaces the current value of lanes_attribute)  
 	 
 #### **`goto_driving`**
-moves the agent towards the target passed in the arguments while considering the other agents in the network (only for graph topology)
-
+	moves the agent towards the target passed in the arguments while considering the other agents in the network (only for graph topology)
+	
 * returns: path 			
 * **`target`** (geometry): the location or entity towards which to move. 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
@@ -205,8 +205,8 @@ moves the agent towards the target passed in the arguments while considering the
     	
 ----
 
-[//]: # (keyword|skill_fipa)
-## fipa
+	[//]: # (keyword|skill_fipa)
+## `fipa`
 The fipa skill offers some primitives and built-in variables which enable agent to communicate with each other using the FIPA interaction protocol.
  
 ### Variables
@@ -230,100 +230,100 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 	  
 	 
 #### **`accept_proposal`**
-Replies a message with an 'accept_proposal' performative message.
-
+	Replies a message with an 'accept_proposal' performative message.
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`agree`**
-Replies a message with an 'agree' performative message.
-
+	Replies a message with an 'agree' performative message.
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`cancel`**
-Replies a message with a 'cancel' peformative message.
-
+	Replies a message with a 'cancel' peformative message.
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`cfp`**
-Replies a message with a 'cfp' performative message.
-
+	Replies a message with a 'cfp' performative message.
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`end_conversation`**
-Reply a message with an 'end_conversation' peprformative message. This message marks the end of a conversation. In a 'no-protocol' conversation, it is the responsible of the modeler to explicitly send this message to mark the end of a conversation/interaction protocol.
-
+	Reply a message with an 'end_conversation' peprformative message. This message marks the end of a conversation. In a 'no-protocol' conversation, it is the responsible of the modeler to explicitly send this message to mark the end of a conversation/interaction protocol.
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`failure`**
-Replies a message with a 'failure' performative message.
-
+	Replies a message with a 'failure' performative message.
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`inform`**
-Replies a message with an 'inform' performative message.
-
+	Replies a message with an 'inform' performative message.
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`propose`**
-Replies a message with a 'propose' performative message.
-
+	Replies a message with a 'propose' performative message.
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`query`**
-Replies a message with a 'query' performative message.
-
+	Replies a message with a 'query' performative message.
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`refuse`**
-Replies a message with a 'refuse' performative message.
-
+	Replies a message with a 'refuse' performative message.
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The contents of the replying message  
 	 
 #### **`reject_proposal`**
-Replies a message with a 'reject_proposal' performative message.
-
+	Replies a message with a 'reject_proposal' performative message.
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`reply`**
-Replies a message. This action should be only used to reply a message in a 'no-protocol' conversation and with a 'user defined performative'. For performatives supported by GAMA (i.e., standard FIPA performatives), please use the 'action' with the same name of 'performative'. For example, to reply a message with a 'request' performative message, the modeller should use the 'request' action.
-
+	Replies a message. This action should be only used to reply a message in a 'no-protocol' conversation and with a 'user defined performative'. For performatives supported by GAMA (i.e., standard FIPA performatives), please use the 'action' with the same name of 'performative'. For example, to reply a message with a 'request' performative message, the modeller should use the 'request' action.
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`performative`** (string): The performative of the replying message 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`request`**
-Replies a message with a 'request' performative message.
-
+	Replies a message with a 'request' performative message.
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`send`**
-Starts a conversation/interaction protocol.
-
+	Starts a conversation/interaction protocol.
+	
 * returns: msi.gaml.extensions.fipa.FIPAMessage 			
 * **`to`** (list): A list of receiver agents 			
 * **`contents`** (list): The content of the message. A list of any GAML type 			
@@ -331,8 +331,8 @@ Starts a conversation/interaction protocol.
 * **`protocol`** (string): A string representing the name of interaction protocol  
 	 
 #### **`start_conversation`**
-Starts a conversation/interaction protocol.
-
+	Starts a conversation/interaction protocol.
+	
 * returns: msi.gaml.extensions.fipa.FIPAMessage 			
 * **`to`** (list): A list of receiver agents 			
 * **`contents`** (list): The content of the message. A list of any GAML type 			
@@ -340,16 +340,16 @@ Starts a conversation/interaction protocol.
 * **`protocol`** (string): A string representing the name of interaction protocol  
 	 
 #### **`subscribe`**
-Replies a message with a 'subscribe' performative message.
-
+	Replies a message with a 'subscribe' performative message.
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message
     	
 ----
 
-[//]: # (keyword|skill_GAMASQL)
-## GAMASQL
+	[//]: # (keyword|skill_GAMASQL)
+## `GAMASQL`
 
  
 ### Variables
@@ -359,31 +359,31 @@ Replies a message with a 'subscribe' performative message.
 	  
 	 
 #### **`read`**
-
-
+	
+	
 * returns: void 			
 * **`params`** (map): Connection parameters 			
 * **`table`** (string): select string with question marks 			
 * **`filter`** (list): List of values that are used to replace question marks  
 	 
 #### **`SqlObject`**
-
-
+	
+	
 * returns: msi.gama.database.geosql.GamaSqlConnection 			
 * **`params`** (map): Connection parameters 			
 * **`table`** (string): select string with question marks 			
 * **`filter`** (string): Filter for select  
 	 
 #### **`testConnection`**
-
-
+	
+	
 * returns: bool 			
 * **`params`** (map): Connection parameters
     	
 ----
 
-[//]: # (keyword|skill_MDXSKILL)
-## MDXSKILL
+	[//]: # (keyword|skill_MDXSKILL)
+## `MDXSKILL`
 
  
 ### Variables
@@ -393,8 +393,8 @@ Replies a message with a 'subscribe' performative message.
 	  
 	 
 #### **`select`**
-
-
+	
+	
 * returns: list<unknown> 			
 * **`params`** (map): Connection parameters 			
 * **`onColumns`** (string): select string with question marks 			
@@ -404,20 +404,20 @@ Replies a message with a 'subscribe' performative message.
 * **`values`** (list): List of values that are used to replace question marks  
 	 
 #### **`testConnection`**
-
-
+	
+	
 * returns: bool 			
 * **`params`** (map): Connection parameters  
 	 
 #### **`timeStamp`**
-
-
+	
+	
 * returns: float
     	
 ----
 
-[//]: # (keyword|skill_messaging)
-## messaging
+	[//]: # (keyword|skill_messaging)
+## `messaging`
 A simple skill that provides agents with a mailbox than can be filled with messages
  
 ### Variables
@@ -428,16 +428,16 @@ A simple skill that provides agents with a mailbox than can be filled with messa
 	  
 	 
 #### **`send`**
-
-
+	
+	
 * returns: msi.gama.extensions.messaging.GamaMessage 			
 * **`to`** (any type): The agent, or server, to which this message will be sent to 			
 * **`contents`** (any type): The contents of the message, an arbitrary object
     	
 ----
 
-[//]: # (keyword|skill_moving)
-## moving
+	[//]: # (keyword|skill_moving)
+## `moving`
 The moving skill is intended to define the minimal set of behaviours required for agents that are able to move on different topologies
  
 ### Variables
@@ -454,8 +454,8 @@ The moving skill is intended to define the minimal set of behaviours required fo
 	  
 	 
 #### **`follow`**
-moves the agent along a given path passed in the arguments.
-
+	moves the agent along a given path passed in the arguments.
+	
 * returns: path 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`path`** (path): a path to be followed. 			
@@ -463,8 +463,8 @@ moves the agent along a given path passed in the arguments.
 * **`return_path`** (boolean): if true, return the path followed (by default: false)  
 	 
 #### **`goto`**
-moves the agent towards the target passed in the arguments.
-
+	moves the agent towards the target passed in the arguments.
+	
 * returns: path 			
 * **`target`** (geometry): the location or entity towards which to move. 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
@@ -474,16 +474,16 @@ moves the agent towards the target passed in the arguments.
 * **`move_weights`** (map): Weights used for the moving.  
 	 
 #### **`move`**
-moves the agent forward, the distance being computed with respect to its speed and heading. The value of the corresponding variables are used unless arguments are passed.
-
+	moves the agent forward, the distance being computed with respect to its speed and heading. The value of the corresponding variables are used unless arguments are passed.
+	
 * returns: path 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`heading`** (float): the angle (in degree) of the target direction. 			
 * **`bounds`** (geometry): the geometry (the localized entity geometry) that restrains this move (the agent moves inside this geometry  
 	 
 #### **`wander`**
-Moves the agent towards a random location at the maximum distance (with respect to its speed). The heading of the agent is chosen randomly if no amplitude is specified. This action changes the value of heading.
-
+	Moves the agent towards a random location at the maximum distance (with respect to its speed). The heading of the agent is chosen randomly if no amplitude is specified. This action changes the value of heading.
+	
 * returns: void 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`amplitude`** (float): a restriction placed on the random heading choice. The new heading is chosen in the range (heading - amplitude/2, heading+amplitude/2) 			
@@ -493,8 +493,8 @@ Moves the agent towards a random location at the maximum distance (with respect 
     	
 ----
 
-[//]: # (keyword|skill_moving3D)
-## moving3D
+	[//]: # (keyword|skill_moving3D)
+## `moving3D`
 The moving skill 3D is intended to define the minimal set of behaviours required for agents that are able to move on different topologies
  
 ### Variables
@@ -509,8 +509,8 @@ The moving skill 3D is intended to define the minimal set of behaviours required
 	  
 	 
 #### **`move`**
-moves the agent forward, the distance being computed with respect to its speed and heading. The value of the corresponding variables are used unless arguments are passed.
-
+	moves the agent forward, the distance being computed with respect to its speed and heading. The value of the corresponding variables are used unless arguments are passed.
+	
 * returns: path 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`heading`** (int): int, optional, the direction to take for this move (replaces the current value of heading) 			
@@ -520,8 +520,8 @@ moves the agent forward, the distance being computed with respect to its speed a
     	
 ----
 
-[//]: # (keyword|skill_network)
-## network
+	[//]: # (keyword|skill_network)
+## `network`
 The network skill provides new features to let agents exchange message through network.
  
 ### Variables
@@ -534,8 +534,8 @@ The network skill provides new features to let agents exchange message through n
 	  
 	 
 #### **`connect`**
-Action used by a networking agent to connect to a server or as a server.
-
+	Action used by a networking agent to connect to a server or as a server.
+	
 * returns: void 			
 * **`protocol`** (string): protocol type (MQTT (by default), TCP, UDP): the possible value ares 'udp_server', 'udp_emitter', 'tcp_server', 'tcp_client', otherwise the MQTT protocol is used. 			
 * **`port`** (int): Port number 			
@@ -546,42 +546,42 @@ Action used by a networking agent to connect to a server or as a server.
 * **`to`** (string): server URL (localhost or a server URL)  
 	 
 #### **`execute`**
-
-
+	
+	
 * returns: string 			
 * **`command`** (string): command to execute  
 	 
 #### **`fetch_message`**
-
-
+	
+	
 * returns: msi.gama.extensions.messaging.GamaMessage  
 	 
 #### **`has_more_message`**
-
-
+	
+	
 * returns: bool  
 	 
 #### **`join_group`**
-allow an agent to join a group of agents in order to broadcast messages to other membersor to receive messages sent by other members. Note that all members of the group called : "ALL".
-
+	allow an agent to join a group of agents in order to broadcast messages to other membersor to receive messages sent by other members. Note that all members of the group called : "ALL".
+	
 * returns: void 			
 * **`with_name`** (string): name of the group  
 	 
 #### **`leave_group`**
-leave a group of agents. The leaving agent will not receive any message from the group. Overwhise, it can send messages to the left group
-
+	leave a group of agents. The leaving agent will not receive any message from the group. Overwhise, it can send messages to the left group
+	
 * returns: void 			
 * **`with_name`** (string): name of the group the agent wants to leave  
 	 
 #### **`simulate_step`**
-Simulate a step to test the skill. It must be used for Gama-platform test only
-
+	Simulate a step to test the skill. It must be used for Gama-platform test only
+	
 * returns: void
     	
 ----
 
-[//]: # (keyword|skill_physics)
-## physics
+	[//]: # (keyword|skill_physics)
+## `physics`
 
  
 ### Variables
@@ -599,8 +599,8 @@ Simulate a step to test the skill. It must be used for Gama-platform test only
     	
 ----
 
-[//]: # (keyword|skill_skill_road)
-## skill_road
+	[//]: # (keyword|skill_skill_road)
+## `skill_road`
 
  
 ### Variables
@@ -617,22 +617,22 @@ Simulate a step to test the skill. It must be used for Gama-platform test only
 	  
 	 
 #### **`register`**
-register the agent on the road at the given lane
-
+	register the agent on the road at the given lane
+	
 * returns: void 			
 * **`agent`** (agent): the agent to register on the road. 			
 * **`lane`** (int): the lane index on which to register; if lane index >= number of lanes, then register on the linked road  
 	 
 #### **`unregister`**
-unregister the agent on the road
-
+	unregister the agent on the road
+	
 * returns: void 			
 * **`agent`** (agent): the agent to unregister on the road.
     	
 ----
 
-[//]: # (keyword|skill_skill_road_node)
-## skill_road_node
+	[//]: # (keyword|skill_skill_road_node)
+## `skill_road_node`
 
  
 ### Variables
@@ -648,8 +648,8 @@ unregister the agent on the road
     	
 ----
 
-[//]: # (keyword|skill_SQLSKILL)
-## SQLSKILL
+	[//]: # (keyword|skill_SQLSKILL)
+## `SQLSKILL`
 
  
 ### Variables
@@ -659,30 +659,30 @@ unregister the agent on the road
 	  
 	 
 #### **`executeUpdate`**
-
-
+	
+	
 * returns: int 			
 * **`params`** (map): Connection parameters 			
 * **`updateComm`** (string): SQL commands such as Create, Update, Delete, Drop with question mark 			
 * **`values`** (list): List of values that are used to replace question mark  
 	 
 #### **`getCurrentDateTime`**
-
-
+	
+	
 * returns: string 			
 * **`dateFormat`** (string): date format examples: 'yyyy-MM-dd' , 'yyyy-MM-dd HH:mm:ss'  
 	 
 #### **`getDateOffset`**
-
-
+	
+	
 * returns: string 			
 * **`dateFormat`** (string): date format examples: 'yyyy-MM-dd' , 'yyyy-MM-dd HH:mm:ss' 			
 * **`dateStr`** (string): Start date 			
 * **`offset`** (string): number on day to increase or decrease  
 	 
 #### **`insert`**
-
-
+	
+	
 * returns: int 			
 * **`params`** (map): Connection parameters 			
 * **`into`** (string): Table name 			
@@ -690,28 +690,28 @@ unregister the agent on the road
 * **`values`** (list): List of values that are used to insert into table. Columns and values must have same size  
 	 
 #### **`list2Matrix`**
-
-
+	
+	
 * returns: matrix 			
 * **`param`** (list): Param: a list of records and metadata 			
 * **`getName`** (boolean): getType: a boolean value, optional parameter 			
 * **`getType`** (boolean): getType: a boolean value, optional parameter  
 	 
 #### **`select`**
-
-
+	
+	
 * returns: list 			
 * **`params`** (map): Connection parameters 			
 * **`select`** (string): select string with question marks 			
 * **`values`** (list): List of values that are used to replace question marks  
 	 
 #### **`testConnection`**
-
-
+	
+	
 * returns: bool 			
 * **`params`** (map): Connection parameters  
 	 
 #### **`timeStamp`**
-
-
+	
+	
 * returns: float

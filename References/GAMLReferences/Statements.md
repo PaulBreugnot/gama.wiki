@@ -140,7 +140,7 @@ statement_keyword1 expression1 facet2: expression2... { // a sequence statement
 
 ----
 
-[//]: # (keyword|statement_=)
+	[//]: # (keyword|statement_=)
 ### = 
 #### Facets 
   
@@ -169,7 +169,7 @@ float t; float S; float I; equation SI {     diff(S,t) = (- 0.3 * S * I / 100); 
 
 ----
 
-[//]: # (keyword|statement_action)
+	[//]: # (keyword|statement_action)
 ### action 
 #### Facets 
   
@@ -222,18 +222,14 @@ species parent_species {    int virtual_action(int i, string s); }  species chil
 
 ----
 
-[//]: # (keyword|statement_add)
+	[//]: # (keyword|statement_add)
 ### add 
 #### Facets 
   
   * **`to`** (any type in [container, species, agent, geometry]): an expression that evaluates to a container
   * `item` (any type), (omissible) : any expression to add in the container
   * `all` (any type): Allows to either pass a container so as to add all its element, or 'true', if the item to add is already a container.
-  * `at` (any type): position in the container of added element
-  * `edge` (any type): a pair that will be added to a graph as an edge (if nodes do not exist, they are also added)
-  * `node` (any type): an expression that will be added to a graph as a node.
-  * `vertex` (any type): 
-  * `weight` (float): An optional float value representing the weight to attach to this element in case the container is a graph 
+  * `at` (any type): position in the container of added element 
  	
 #### Definition
 
@@ -287,10 +283,10 @@ add ["val4","val5"] all: true at: "x" to: workingMap;//workingMap equals ["x"::"
 
 ```
 graph g <- as_edge_graph([{1,5}::{12,45}]); add edge: {1,5}::{2,3} to: g;  
-list var <- g.vertices; // var equals [{1,5},{12,45},{2,3}] 
-list var <- g.edges; // var equals [polyline({1.0,5.0}::{12.0,45.0}),polyline({1.0,5.0}::{2.0,3.0})]add node: {5,5} to: g;  
-list var <- g.vertices; // var equals [{1.0,5.0},{12.0,45.0},{2.0,3.0},{5.0,5.0}] 
-list var <- g.edges; // var equals [polyline({1.0,5.0}::{12.0,45.0}),polyline({1.0,5.0}::{2.0,3.0})]
+			list var <- g.vertices; // var equals [{1,5},{12,45},{2,3}] 
+			list var <- g.edges; // var equals [polyline({1.0,5.0}::{12.0,45.0}),polyline({1.0,5.0}::{2.0,3.0})]add node: {5,5} to: g;  
+			list var <- g.vertices; // var equals [{1.0,5.0},{12.0,45.0},{2.0,3.0},{5.0,5.0}] 
+			list var <- g.edges; // var equals [polyline({1.0,5.0}::{12.0,45.0}),polyline({1.0,5.0}::{2.0,3.0})]
 ```
 
 
@@ -304,7 +300,7 @@ list var <- g.edges; // var equals [polyline({1.0,5.0}::{12.0,45.0}),polyline({1
 
 ----
 
-[//]: # (keyword|statement_agents)
+	[//]: # (keyword|statement_agents)
 ### agents 
 #### Facets 
   
@@ -349,7 +345,7 @@ display Segregation {    agents agentDisappear value: people as list where (each
 
 ----
 
-[//]: # (keyword|statement_annealing)
+	[//]: # (keyword|statement_annealing)
 ### annealing 
 #### Facets 
   
@@ -390,7 +386,7 @@ method annealing temp_init: 100  temp_end: 1 temp_decrease: 0.5 nb_iter_cst_temp
 
 ----
 
-[//]: # (keyword|statement_ask)
+	[//]: # (keyword|statement_ask)
 ### ask 
 #### Facets 
   
@@ -448,7 +444,7 @@ species animal {     float energy <- rnd (1000) min: 0.0 {     reflex when: ener
 
 ----
 
-[//]: # (keyword|statement_aspect)
+	[//]: # (keyword|statement_aspect)
 ### aspect 
 #### Facets 
 
@@ -475,7 +471,7 @@ species one_species { 	int a <- rnd(10); 	aspect aspect1 { 		if(a mod 2 = 0) { d
 
 ----
 
-[//]: # (keyword|statement_assert)
+	[//]: # (keyword|statement_assert)
 ### assert 
 #### Facets 
   
@@ -511,7 +507,7 @@ assert 'abc' is string warning: true
 
 ----
 
-[//]: # (keyword|statement_benchmark)
+	[//]: # (keyword|statement_benchmark)
 ### benchmark 
 #### Facets 
 
@@ -532,7 +528,7 @@ Displays in the console the duration in ms of the execution of the statements in
 
 ----
 
-[//]: # (keyword|statement_break)
+	[//]: # (keyword|statement_break)
 ### break 
 #### Facets 
  
@@ -551,7 +547,7 @@ Displays in the console the duration in ms of the execution of the statements in
 
 ----
 
-[//]: # (keyword|statement_camera)
+	[//]: # (keyword|statement_camera)
 ### camera 
 #### Facets 
   
@@ -575,7 +571,7 @@ Displays in the console the duration in ms of the execution of the statements in
 
 ----
 
-[//]: # (keyword|statement_capture)
+	[//]: # (keyword|statement_capture)
 ### capture 
 #### Facets 
   
@@ -619,7 +615,7 @@ capture target: list (B) as: C;
 
 ----
 
-[//]: # (keyword|statement_catch)
+	[//]: # (keyword|statement_catch)
 ### catch 
 #### Facets 
  
@@ -639,7 +635,7 @@ This statement cannot be used alone
 
 ----
 
-[//]: # (keyword|statement_chart)
+	[//]: # (keyword|statement_chart)
 ### chart 
 #### Facets 
   
@@ -711,7 +707,7 @@ display chart_display {    chart "chart name" type: series [additional options] 
 
 ----
 
-[//]: # (keyword|statement_conscious_contagion)
+	[//]: # (keyword|statement_conscious_contagion)
 ### conscious_contagion 
 #### Facets 
   
@@ -744,14 +740,13 @@ conscious_contagion emotion_detected:fear emotion_created:fearConfirmed; conscio
 
 ----
 
-[//]: # (keyword|statement_create)
+	[//]: # (keyword|statement_create)
 ### create 
 #### Facets 
 
   * `species` (any type in [species, agent]), (omissible) : an expression that evaluates to a species, the species of the agents to be created. In the case of simulations, the name 'simulation', which represents the current instance of simulation, can also be used as a proxy to their species
   * `as` (species): 
   * `from` (any type): an expression that evaluates to a localized entity, a list of localized entities, a string (the path of a file), a file (shapefile, a .csv, a .asc or a OSM file) or a container returned by a request to a database
-  * `header` (boolean): an expression that evaluates to a boolean, when creating agents from csv file, specify whether the file header is loaded
   * `number` (int): an expression that evaluates to an int, the number of created agents
   * `returns` (a new identifier): a new temporary variable name containing the list of created agents (a list, even if only one agent has been created)
   * `with` (map): an expression that evaluates to a map, for each pair the key is a species attribute and the value the assigned value 
@@ -827,7 +822,7 @@ create species(self) number: rnd (4) returns: children {      set location <- my
 
 ----
 
-[//]: # (keyword|statement_data)
+	[//]: # (keyword|statement_data)
 ### data 
 #### Facets 
   
@@ -861,7 +856,7 @@ This statement allows to describe the values that will be displayed on the chart
 
 ----
 
-[//]: # (keyword|statement_datalist)
+	[//]: # (keyword|statement_datalist)
 ### datalist 
 #### Facets 
   
@@ -895,7 +890,7 @@ add a list of series to a chart. The number of series can be dynamic (the size o
 
 ----
 
-[//]: # (keyword|statement_default)
+	[//]: # (keyword|statement_default)
 ### default 
 #### Facets 
 
@@ -916,7 +911,7 @@ Used in a switch match structure, the block prefixed by default is executed only
 
 ----
 
-[//]: # (keyword|statement_diffuse)
+	[//]: # (keyword|statement_diffuse)
 ### diffuse 
 #### Facets 
   
@@ -925,7 +920,6 @@ Used in a switch match structure, the block prefixed by default is executed only
   * `avoid_mask` (boolean): if true, the value will not be diffused in the masked cells, but will be restitute to the neighboring cells, multiplied by the proportion value (no signal lost). If false, the value will be diffused in the masked cells, but masked cells won't diffuse the value afterward (lost of signal). (default value : false)
   * `cycle_length` (int): the number of diffusion operation applied in one simulation step
   * `mask` (matrix): a matrix masking the diffusion (matrix created from a image for example). The cells corresponding to the values smaller than "-1" in the mask matrix will not diffuse, and the other will diffuse.
-  * `mat_diffu` (matrix): the diffusion matrix (can have any size)
   * `matrix` (matrix): the diffusion matrix ("kernel" or "filter" in image processing). Can have any size, as long as dimensions are odd values.
   * `method` (an identifier), takes values in: {convolution, dot_product}: the diffusion method
   * `min_value` (float): if a value is smaller than this value, it will not be diffused. By default, this value is equal to 0.0. This value cannot be smaller than 0.
@@ -969,7 +963,7 @@ diffuse var: phero on: cells proportion: 1/9 radius: 1;
 
 ----
 
-[//]: # (keyword|statement_display)
+	[//]: # (keyword|statement_display)
 ### display 
 #### Facets 
   
@@ -982,8 +976,6 @@ diffuse var: phero on: cells proportion: 1/9 radius: 1;
   * `camera_look_pos` (point): Allows to define the direction of the camera
   * `camera_pos` (any type in [point, agent]): Allows to define the position of the camera
   * `camera_up_vector` (point): Allows to define the orientation of the camera
-  * `diffuse_light` (any type in [int, rgb]): Allows to define the value of the diffuse light either using an int (diffuse_light:(125)) or a rgb color ((diffuse_light:rgb(255,255,255)). default is (127,127,127,255)
-  * `diffuse_light_pos` (point): Allows to define the position of the diffuse light either using an point (diffuse_light_pos:{x,y,z}). default is {world.shape.width/2,world.shape.height/2,world.shape.width`*`2}
   * `draw_diffuse_light` (boolean): Allows to show/hide a representation of the lights. Default is false.
   * `draw_env` (boolean): Allows to enable/disable the drawing of the world shape and the ordinate axes. Default can be configured in Preferences
   * `focus` (geometry): the geometry (or agent) on which the display will (dynamically) focus
@@ -993,16 +985,12 @@ diffuse var: phero on: cells proportion: 1/9 radius: 1;
   * `orthographic_projection` (boolean): Allows to enable/disable the orthographic projection. Default can be configured in Preferences
   * `parent` (an identifier): Declares that this display inherits its layers and attributes from the parent display named as the argument. Expects the identifier of the parent display or a string if the name of the parent contains spaces
   * `refresh` (boolean): Indicates the condition under which this output should be refreshed (default is true)
-  * `refresh_every` (int): Allows to refresh the display every n time steps (default is 1)
   * `rotate` (float): Set the angle for the rotation around the Z axis
-  * `scale` (any type in [boolean, float]): Allows to display a scale bar in the overlay. Accepts true/false or an unit name
   * `show_fps` (boolean): Allows to enable/disable the drawing of the number of frames per second
   * `synchronized` (boolean): Indicates whether the display should be directly synchronized with the simulation
   * `toolbar` (boolean): Indicates whether the top toolbar of the display view should be initially visible or not
   * `type` (a label): Allows to use either Java2D (for planar models) or OpenGL (for 3D models) as the rendering subsystem
-  * `use_shader` (boolean): Used to invoke the new OpenGL architecture
-  * `virtual` (boolean): Declaring a display as virtual makes it invisible on screen, and only usable for display inheritance
-  * `z_fighting` (boolean): Allows to alleviate a problem where agents at the same z would overlap each other in random ways 
+  * `virtual` (boolean): Declaring a display as virtual makes it invisible on screen, and only usable for display inheritance 
  	
 #### Definition
 
@@ -1032,13 +1020,11 @@ display gridWithElevationTriangulated type: opengl ambient_light: 100 { 	grid ce
 
 ----
 
-[//]: # (keyword|statement_display_grid)
+	[//]: # (keyword|statement_display_grid)
 ### display_grid 
 #### Facets 
   
   * **`species`** (species), (omissible) : the species of the agents in the grid
-  * `dem` (matrix): 
-  * `draw_as_dem` (boolean): 
   * `elevation` (any type in [matrix, float, int, boolean]): Allows to specify the elevation of each cell, if any. Can be a matrix of float (provided it has the same size than the grid), an int or float variable of the grid species, or simply true (in which case, the variable called 'grid_value' is used to compute the elevation of each cell)
   * `grayscale` (boolean): if true, givse a grey value to each polygon depending on its elevation (false by default)
   * `hexagonal` (boolean): 
@@ -1081,7 +1067,7 @@ display my_display {     grid cell texture: texture_file text: false triangulati
 
 ----
 
-[//]: # (keyword|statement_display_population)
+	[//]: # (keyword|statement_display_population)
 ### display_population 
 #### Facets 
   
@@ -1131,13 +1117,12 @@ display my_display type: opengl{    species agent1 aspect: base ;    species age
 
 ----
 
-[//]: # (keyword|statement_do)
+	[//]: # (keyword|statement_do)
 ### do 
 #### Facets 
   
   * **`action`** (an identifier), (omissible) : the name of an action or a primitive
   * `internal_function` (any type): 
-  * `returns` (a new identifier): create a new variable and assign to it the result of the action
   * `with` (map): a map expression containing the parameters of the action 
  	
 #### Definition
@@ -1189,15 +1174,14 @@ type_returned_by_action result <- self name_of_action_or_primitive [arg1::expres
 
 ----
 
-[//]: # (keyword|statement_draw)
+	[//]: # (keyword|statement_draw)
 ### draw 
 #### Facets 
 
   * `geometry` (any type), (omissible) : any type of data (it can be geometry, image, text)
-  * `anchor` (point): the anchor point of the location with respect to the envelope of the text to draw, can take one of the following values: #center, #top_left, #left_center, #bottom_left, #bottom_center, #bottom_right, #right_center, #top_right, #top_center; or any point between {0,0} (#bottom_left) and {1,1} (#top_right)
+  * `anchor` (point): Only used when perspective: true in OpenGL. The anchor point of the location with respect to the envelope of the text to draw, can take one of the following values: #center, #top_left, #left_center, #bottom_left, #bottom_center, #bottom_right, #right_center, #top_right, #top_center; or any point between {0,0} (#bottom_left) and {1,1} (#top_right)
   * `at` (point): location where the shape/text/icon is drawn
   * `begin_arrow` (any type in [int, float]): the size of the arrow, located at the beginning of the drawn geometry
-  * `bitmap` (boolean): Whether to render the text in 3D or not
   * `border` (any type in [rgb, boolean]): if used with a color, represents the color of the geometry border. If set to false, expresses that no border should be drawn. If not set, the borders will be drawn using the color of the geometry.
   * `color` (any type in [rgb, container]): the color to use to display the object. In case of images, will try to colorize it. You can also pass a list of colors : in that case, each color will be matched to its corresponding vertex.
   * `depth` (float): (only if the display type is opengl) Add an artificial depth to the geometry previously defined (a line becomes a plan, a circle becomes a cylinder, a square becomes a cube, a polygon becomes a polyhedron with height equal to the depth value). Note: This only works if the geometry is not a point
@@ -1208,7 +1192,6 @@ type_returned_by_action result <- self name_of_action_or_primitive [arg1::expres
   * `material` (25): Set a particular material to the object (only if you use it in an "opengl2" display).
   * `perspective` (boolean): Whether to render the text in perspective or facing the user. Default is true.
   * `rotate` (any type in [float, int, pair]): orientation of the shape/text/icon; can be either an int/float (angle) or a pair float::point (angle::rotation axis). The rotation axis, when expressed as an angle, is by defaut {0,0,1}
-  * `rounded` (boolean): specify whether the geometry have to be rounded (e.g. for squares)
   * `size` (any type in [float, point]): Size of the shape/icon/image to draw, expressed as a bounding box (width, height, depth; if expressed as a float, represents the box as a cube). Does not apply to texts: use a font with the required size instead
   * `texture` (any type in [string, list, file]): the texture(s) that should be applied to the geometry. Either a path to a file or a list of paths
   * `width` (float): The line width to use for drawing this object 
@@ -1248,7 +1231,7 @@ aspect arrowAspect { 	draw line([{20, 20}, {40, 40}]) color: #black begin_arrow:
 
 ----
 
-[//]: # (keyword|statement_else)
+	[//]: # (keyword|statement_else)
 ### else 
 #### Facets 
  
@@ -1268,7 +1251,7 @@ This statement cannot be used alone
 
 ----
 
-[//]: # (keyword|statement_emotional_contagion)
+	[//]: # (keyword|statement_emotional_contagion)
 ### emotional_contagion 
 #### Facets 
   
@@ -1301,7 +1284,7 @@ emotional_contagion emotion_detected:fearConfirmed; emotional_contagion emotion_
 
 ----
 
-[//]: # (keyword|statement_enforcement)
+	[//]: # (keyword|statement_enforcement)
 ### enforcement 
 #### Facets 
 
@@ -1332,7 +1315,7 @@ focus var:speed /*where speed is a variable from a species that is being perceiv
 
 ----
 
-[//]: # (keyword|statement_enter)
+	[//]: # (keyword|statement_enter)
 ### enter 
 #### Facets 
  
@@ -1359,7 +1342,7 @@ In an FSM architecture, `enter` introduces a sequence of statements to execute u
 
 ----
 
-[//]: # (keyword|statement_equation)
+	[//]: # (keyword|statement_equation)
 ### equation 
 #### Facets 
   
@@ -1399,7 +1382,7 @@ equation eqSI type: SI vars: [S,I,t] params: [N,beta]; equation eqSIS type: SIS 
 
 ----
 
-[//]: # (keyword|statement_error)
+	[//]: # (keyword|statement_error)
 ### error 
 #### Facets 
   
@@ -1426,7 +1409,7 @@ error 'This is an error raised by ' + self;
 
 ----
 
-[//]: # (keyword|statement_event)
+	[//]: # (keyword|statement_event)
 ### event 
 #### Facets 
   
@@ -1464,7 +1447,7 @@ global {    // ...     action myAction () {       point loc <- #user_location; /
 
 ----
 
-[//]: # (keyword|statement_exhaustive)
+	[//]: # (keyword|statement_exhaustive)
 ### exhaustive 
 #### Facets 
   
@@ -1501,7 +1484,7 @@ method exhaustive maximize: food_gathered;
 
 ----
 
-[//]: # (keyword|statement_exit)
+	[//]: # (keyword|statement_exit)
 ### exit 
 #### Facets 
  
@@ -1528,7 +1511,7 @@ In an FSM architecture, `exit` introduces a sequence of statements to execute ri
 
 ----
 
-[//]: # (keyword|statement_experiment)
+	[//]: # (keyword|statement_experiment)
 ### experiment 
 #### Facets 
   
@@ -1563,7 +1546,7 @@ Declaration of a particular type of agent that can manage simulations
 
 ----
 
-[//]: # (keyword|statement_focus)
+	[//]: # (keyword|statement_focus)
 ### focus 
 #### Facets 
 
@@ -1601,7 +1584,7 @@ focus var:speed /*where speed is a variable from a species that is being perceiv
 
 ----
 
-[//]: # (keyword|statement_focus_on)
+	[//]: # (keyword|statement_focus_on)
 ### focus_on 
 #### Facets 
   
@@ -1628,7 +1611,7 @@ focus_on my_species(0);
 
 ----
 
-[//]: # (keyword|statement_genetic)
+	[//]: # (keyword|statement_genetic)
 ### genetic 
 #### Facets 
   
@@ -1672,7 +1655,7 @@ method genetic maximize: food_gathered pop_dim: 5 crossover_prob: 0.7 mutation_p
 
 ----
 
-[//]: # (keyword|statement_graphics)
+	[//]: # (keyword|statement_graphics)
 ### graphics 
 #### Facets 
 
@@ -1706,7 +1689,7 @@ display my_display {    graphics "my new layer" {       draw circle(5) at: {10,1
 
 ----
 
-[//]: # (keyword|statement_highlight)
+	[//]: # (keyword|statement_highlight)
 ### highlight 
 #### Facets 
   
@@ -1734,7 +1717,7 @@ highlight my_species(0) color: #blue;
 
 ----
 
-[//]: # (keyword|statement_hill_climbing)
+	[//]: # (keyword|statement_hill_climbing)
 ### hill_climbing 
 #### Facets 
   
@@ -1772,7 +1755,7 @@ method hill_climbing iter_max: 50 maximize : food_gathered;
 
 ----
 
-[//]: # (keyword|statement_if)
+	[//]: # (keyword|statement_if)
 ### if 
 #### Facets 
   
@@ -1813,7 +1796,7 @@ if bool_expr {     [statements] } else if bool_expr2 {     [statements] } else {
 
 ----
 
-[//]: # (keyword|statement_image)
+	[//]: # (keyword|statement_image)
 ### image 
 #### Facets 
 
@@ -1869,14 +1852,13 @@ display my_display {   image image1 file:"../images/image1.jpg";   image image2 
 
 ----
 
-[//]: # (keyword|statement_inspect)
+	[//]: # (keyword|statement_inspect)
 ### inspect 
 #### Facets 
   
   * **`name`** (any type), (omissible) : the identifier of the inspector
   * `attributes` (list): the list of attributes to inspect. A list that can contain strings or pair<string,type>, or a mix of them. These can be variables of the species, but also attributes present in the attributes table of the agent. The type is necessary in that case
   * `refresh` (boolean): Indicates the condition under which this output should be refreshed (default is true)
-  * `refresh_every` (int): Allows to refresh the inspector every n time steps (default is 1)
   * `type` (an identifier), takes values in: {agent, table}: the way to inspect agents: in a table, or a set of inspectors
   * `value` (any type): the set of agents to inspect, could be a species, a list of agents or an agent 
  	
@@ -1901,7 +1883,7 @@ inspect "my_inspector" value: ant attributes: ["name", "location"];
 
 ----
 
-[//]: # (keyword|statement_law)
+	[//]: # (keyword|statement_law)
 ### law 
 #### Facets 
 
@@ -1936,7 +1918,7 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
 
 ----
 
-[//]: # (keyword|statement_layout)
+	[//]: # (keyword|statement_layout)
 ### layout 
 #### Facets 
 
@@ -1966,7 +1948,7 @@ layout horizontal([vertical([0::5000,1::5000])::5000,vertical([2::5000,3::5000])
 
 ----
 
-[//]: # (keyword|statement_let)
+	[//]: # (keyword|statement_let)
 ### let 
 #### Facets 
   
@@ -1990,7 +1972,7 @@ Allows to declare a temporary variable of the specified type and to initialize i
 
 ----
 
-[//]: # (keyword|statement_light)
+	[//]: # (keyword|statement_light)
 ### light 
 #### Facets 
   
@@ -2028,7 +2010,7 @@ light 1 type:point position:{20,20,20} color:255, linear_attenuation:0.01 quadra
 
 ----
 
-[//]: # (keyword|statement_loop)
+	[//]: # (keyword|statement_loop)
 ### loop 
 #### Facets 
 
@@ -2103,7 +2085,7 @@ list the_list <-list (species_of (self)); loop i from: 0 to: length (the_list) -
 
 ----
 
-[//]: # (keyword|statement_match)
+	[//]: # (keyword|statement_match)
 ### match 
 #### Facets 
 
@@ -2145,7 +2127,7 @@ switch 3 {    match_one [0,1,2] {write "Match OK with one of [0,1,2]"; }    matc
 
 ----
 
-[//]: # (keyword|statement_migrate)
+	[//]: # (keyword|statement_migrate)
 ### migrate 
 #### Facets 
   
@@ -2175,15 +2157,14 @@ migrate ball_in_group target: ball_in_cloud;
 
 ----
 
-[//]: # (keyword|statement_monitor)
+	[//]: # (keyword|statement_monitor)
 ### monitor 
 #### Facets 
   
   * **`name`** (a label), (omissible) : identifier of the monitor  
   * **`value`** (any type): expression that will be evaluated to be displayed in the monitor
   * `color` (rgb): Indicates the (possibly dynamic) color of this output (default is a light gray)
-  * `refresh` (boolean): Indicates the condition under which this output should be refreshed (default is true)
-  * `refresh_every` (int): Allows to refresh the monitor every n time steps (default is 1) 
+  * `refresh` (boolean): Indicates the condition under which this output should be refreshed (default is true) 
  	
 #### Definition
 
@@ -2206,7 +2187,7 @@ monitor "nb preys" value: length(prey as list) refresh_every: 5;
 
 ----
 
-[//]: # (keyword|statement_norm)
+	[//]: # (keyword|statement_norm)
 ### norm 
 #### Facets 
 
@@ -2234,7 +2215,7 @@ a norm indicates what action the agent has to do in a certain context and with a
 
 ----
 
-[//]: # (keyword|statement_output)
+	[//]: # (keyword|statement_output)
 ### output 
 #### Facets 
  
@@ -2261,7 +2242,7 @@ experiment exp_name type: gui {    // [inputs]    output {       // [display, fi
 
 ----
 
-[//]: # (keyword|statement_output_file)
+	[//]: # (keyword|statement_output_file)
 ### output_file 
 #### Facets 
   
@@ -2270,7 +2251,6 @@ experiment exp_name type: gui {    // [inputs]    output {       // [display, fi
   * `footer` (string): Define a footer for your export file
   * `header` (string): Define a header for your export file
   * `refresh` (boolean): Indicates the condition under which this file should be saved (default is true)
-  * `refresh_every` (int): Allows to save the file every n time steps (default is 1)
   * `rewrite` (boolean): Rewrite or not the existing file
   * `type` (an identifier), takes values in: {csv, text, xml}: The type of your output data 
  	
@@ -2288,7 +2268,7 @@ Represents an output that writes the result of expressions into a file
 
 ----
 
-[//]: # (keyword|statement_overlay)
+	[//]: # (keyword|statement_overlay)
 ### overlay 
 #### Facets 
 
@@ -2325,7 +2305,7 @@ overlay "Cycle: " + (cycle) center: "Duration: " + total_duration + "ms" right: 
 
 ----
 
-[//]: # (keyword|statement_parameter)
+	[//]: # (keyword|statement_parameter)
 ### parameter 
 #### Facets 
   
@@ -2373,7 +2353,7 @@ parameter 'Value of toto:' var: toto among: [1, 3, 7, 15, 100];  parameter 'Valu
 
 ----
 
-[//]: # (keyword|statement_perceive)
+	[//]: # (keyword|statement_perceive)
 ### perceive 
 #### Facets 
   
@@ -2407,11 +2387,10 @@ perceive name_of-perception target: the_agents_you_want_to_perceive in: a_distan
 
 ----
 
-[//]: # (keyword|statement_permanent)
+	[//]: # (keyword|statement_permanent)
 ### permanent 
 #### Facets 
 
-  * `layout` (any type), (omissible) : Either #none, to indicate that no layout will be imposed, or one of the four possible predefined layouts: #stack, #split, #horizontal or #vertical. This layout will be applied to both experiment and simulation display views. In addition, it is possible to define a custom layout using the horizontal() and vertical() operators
   * `tabs` (boolean): Whether the displays should show their tab or not
   * `toolbars` (boolean): Whether the displays should show their toolbar or not 
  	
@@ -2436,7 +2415,7 @@ permanent { 	display Ants background: rgb('white') refresh_every: 1 { 		chart "F
 
 ----
 
-[//]: # (keyword|statement_plan)
+	[//]: # (keyword|statement_plan)
 ### plan 
 #### Facets 
 
@@ -2463,7 +2442,7 @@ define an action plan performed by an agent using the BDI engine
 
 ----
 
-[//]: # (keyword|statement_put)
+	[//]: # (keyword|statement_put)
 ### put 
 #### Facets 
   
@@ -2471,9 +2450,7 @@ define an action plan performed by an agent using the BDI engine
   * `item` (any type), (omissible) : any expression
   * `all` (any type): any expression
   * `at` (any type): any expression
-  * `edge` (any type): Indicates that the item to put should be considered as an edge of the receiving graph. Soon to be deprecated, use 'put edge(item)...' instead
-  * `key` (any type): any expression
-  * `weight` (float): an expression that evaluates to a float 
+  * `key` (any type): any expression 
  	
 #### Definition
 
@@ -2492,7 +2469,7 @@ put expr at: expr in: expr_container; put all: expr in: expr_container;
 
 ```
 list<int> 
-putList <- [1,2,3,4,5]; //putList equals [1,2,3,4,5]put -10 at: 1 in: putList;//putList equals [1,-10,3,4,5]put 10 all: true in: putList;//putList equals [10,10,10,10,10]
+			putList <- [1,2,3,4,5]; //putList equals [1,2,3,4,5]put -10 at: 1 in: putList;//putList equals [1,-10,3,4,5]put 10 all: true in: putList;//putList equals [10,10,10,10,10]
 ```
 
 
@@ -2500,7 +2477,7 @@ putList <- [1,2,3,4,5]; //putList equals [1,2,3,4,5]put -10 at: 1 in: putList;//
 
 ```
 matrix<int> 
-putMatrix <- matrix([[0,1],[2,3]]); //putMatrix equals matrix([[0,1],[2,3]])put -10 at: {1,1} in: putMatrix;//putMatrix equals matrix([[0,1],[2,-10]])put 10 all: true in: putMatrix;//putMatrix equals matrix([[10,10],[10,10]])
+			putMatrix <- matrix([[0,1],[2,3]]); //putMatrix equals matrix([[0,1],[2,3]])put -10 at: {1,1} in: putMatrix;//putMatrix equals matrix([[0,1],[2,-10]])put 10 all: true in: putMatrix;//putMatrix equals matrix([[10,10],[10,10]])
 ```
 
 
@@ -2508,7 +2485,7 @@ putMatrix <- matrix([[0,1],[2,3]]); //putMatrix equals matrix([[0,1],[2,3]])put 
 
 ```
 map<string,int> 
-putMap <- ["x"::4,"y"::7]; //putMap equals ["x"::4,"y"::7]put -10 key: "y" in: putMap;//putMap equals ["x"::4,"y"::-10]put -20 key: "z" in: putMap;//putMap equals ["x"::4,"y"::-10, "z"::-20]put -30 all: true in: putMap;//putMap equals ["x"::-30,"y"::-30, "z"::-30]
+			putMap <- ["x"::4,"y"::7]; //putMap equals ["x"::4,"y"::7]put -10 key: "y" in: putMap;//putMap equals ["x"::4,"y"::-10]put -20 key: "z" in: putMap;//putMap equals ["x"::4,"y"::-10, "z"::-20]put -30 all: true in: putMap;//putMap equals ["x"::-30,"y"::-30, "z"::-30]
 ```
 
 
@@ -2520,7 +2497,7 @@ putMap <- ["x"::4,"y"::7]; //putMap equals ["x"::4,"y"::7]put -10 key: "y" in: p
 
 ----
 
-[//]: # (keyword|statement_reactive_tabu)
+	[//]: # (keyword|statement_reactive_tabu)
 ### reactive_tabu 
 #### Facets 
   
@@ -2564,7 +2541,7 @@ method reactive_tabu iter_max: 50 tabu_list_size_init: 5 tabu_list_size_min: 2 t
 
 ----
 
-[//]: # (keyword|statement_reflex)
+	[//]: # (keyword|statement_reflex)
 ### reflex 
 #### Facets 
 
@@ -2592,7 +2569,7 @@ reflex my_reflex when: flip (0.5){ 		//Only executed when flip returns true     
 
 ----
 
-[//]: # (keyword|statement_release)
+	[//]: # (keyword|statement_release)
 ### release 
 #### Facets 
   
@@ -2637,18 +2614,15 @@ release list (C) as: new_species in: new host;
 
 ----
 
-[//]: # (keyword|statement_remove)
+	[//]: # (keyword|statement_remove)
 ### remove 
 #### Facets 
   
   * **`from`** (any type in [container, species, agent, geometry]): an expression that evaluates to a container
   * `item` (any type), (omissible) : any expression to remove from the container
   * `all` (any type): an expression that evaluates to a container. If it is true and if the value a list, it removes the first instance of each element of the list. If it is true and the value is not a container, it will remove all instances of this value.
-  * `edge` (any type): Indicates that the item to remove should be considered as an edge of the receiving graph
   * `index` (any type): any expression, the key at which to remove the element from the container
-  * `key` (any type): any expression, the key at which to remove the element from the container
-  * `node` (any type): Indicates that the item to remove should be considered as a node of the receiving graph
-  * `vertex` (any type):  
+  * `key` (any type): any expression, the key at which to remove the element from the container 
  	
 #### Definition
 
@@ -2688,10 +2662,10 @@ map<string,int> removeMapList <- ["x"::5, "y"::7, "z"::7, "t"::5]; remove 7 from
 
 ```
 graph removeGraph <- as_edge_graph([{1,2}::{3,4},{3,4}::{5,6}]); remove node: {1,2} from: removeGraph; remove node(1,2) from: removeGraph;  
-list var <- removeGraph.vertices; // var equals [{3,4},{5,6}] 
-list var <- removeGraph.edges; // var equals [polyline({3,4}::{5,6})]remove edge: {3,4}::{5,6} from: removeGraph; remove edge({3,4},{5,6}) from: removeGraph;  
-list var <- removeGraph.vertices; // var equals [{3,4},{5,6}] 
-list var <- removeGraph.edges; // var equals []
+			list var <- removeGraph.vertices; // var equals [{3,4},{5,6}] 
+			list var <- removeGraph.edges; // var equals [polyline({3,4}::{5,6})]remove edge: {3,4}::{5,6} from: removeGraph; remove edge({3,4},{5,6}) from: removeGraph;  
+			list var <- removeGraph.vertices; // var equals [{3,4},{5,6}] 
+			list var <- removeGraph.edges; // var equals []
 ```
 
 
@@ -2712,7 +2686,7 @@ global {    init {       create speciesRemove;       speciesRemove sR <- species
 
 ----
 
-[//]: # (keyword|statement_return)
+	[//]: # (keyword|statement_return)
 ### return 
 #### Facets 
 
@@ -2746,7 +2720,7 @@ string foo {      return "foo"; }  reflex {     string foo_result <- foo(); 	// 
 
 ----
 
-[//]: # (keyword|statement_rule)
+	[//]: # (keyword|statement_rule)
 ### rule 
 #### Facets 
 
@@ -2812,7 +2786,7 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
 
 ----
 
-[//]: # (keyword|statement_run)
+	[//]: # (keyword|statement_run)
 ### run 
 #### Facets 
   
@@ -2831,7 +2805,7 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
 
 ----
 
-[//]: # (keyword|statement_sanction)
+	[//]: # (keyword|statement_sanction)
 ### sanction 
 #### Facets 
 
@@ -2851,7 +2825,7 @@ declare the actions an agent execute when enforcing norms of others during a per
 
 ----
 
-[//]: # (keyword|statement_save)
+	[//]: # (keyword|statement_save)
 ### save 
 #### Facets 
 
@@ -2861,8 +2835,7 @@ declare the actions an agent execute when enforcing norms of others during a per
   * `header` (boolean): an expression that evaluates to a boolean, specifying whether the save will write a header if the file does not exist
   * `rewrite` (boolean): an expression that evaluates to a boolean, specifying whether the save will ecrase the file or append data at the end of it. Default is true
   * `to` (string): an expression that evaluates to an string, the path to the file, or directly to a file
-  * `type` (an identifier), takes values in: {shp, text, csv, asc, geotiff, image, kml, kmz, json}: an expression that evaluates to an string, the type of the output file (it can be only "shp", "asc", "geotiff", "image", "text" or "csv")
-  * `with` (map): Allows to define the attributes of a shape file. Keys of the map are the attributes of agents to save, values are the names of attributes in the shape file 
+  * `type` (an identifier), takes values in: {shp, text, csv, asc, geotiff, image, kml, kmz, json}: an expression that evaluates to an string, the type of the output file (it can be only "shp", "asc", "geotiff", "image", "text" or "csv") 
  	
 #### Definition
 
@@ -2935,7 +2908,7 @@ save grid to: "save_grid.png" type: "image";
 
 ----
 
-[//]: # (keyword|statement_set)
+	[//]: # (keyword|statement_set)
 ### set 
 #### Facets 
   
@@ -2956,7 +2929,7 @@ Allows to assign a value to the variable or attribute specified
 
 ----
 
-[//]: # (keyword|statement_setup)
+	[//]: # (keyword|statement_setup)
 ### setup 
 #### Facets 
  
@@ -2983,7 +2956,7 @@ species Tester {     int val_to_test;      setup {         val_to_test <- 0;    
 
 ----
 
-[//]: # (keyword|statement_simulate)
+	[//]: # (keyword|statement_simulate)
 ### simulate 
 #### Facets 
   
@@ -3015,7 +2988,7 @@ ask receiver_agent(s) {      // [statements] }
 
 ----
 
-[//]: # (keyword|statement_socialize)
+	[//]: # (keyword|statement_socialize)
 ### socialize 
 #### Facets 
 
@@ -3047,7 +3020,7 @@ socialize;
 
 ----
 
-[//]: # (keyword|statement_solve)
+	[//]: # (keyword|statement_solve)
 ### solve 
 #### Facets 
   
@@ -3084,7 +3057,7 @@ solve SIR method: #rk4 step:0.001;
 
 ----
 
-[//]: # (keyword|statement_species)
+	[//]: # (keyword|statement_species)
 ### species 
 #### Facets 
   
@@ -3101,7 +3074,6 @@ solve SIR method: #rk4 step:0.001;
   * `horizontal_orientation` (boolean): (hexagonal grid only),(true by default). Allows use a hexagonal grid with a horizontal or vertical orientation.
   * `mirrors` (any type in [list, species]): The species this species is mirroring. The population of this current species will be dependent of that of the species mirrored (i.e. agents creation and death are entirely taken in charge by GAMA with respect to the demographics of the species mirrored). In addition, this species is provided with an attribute called 'target', which allows each agent to know which agent of the mirrored species it is representing.
   * `neighbors` (int): (grid only), the chosen neighborhood (4, 6 or 8)
-  * `neighbours` (int): (grid only), the chosen neighborhood (4, 6 or 8)
   * `optimizer` (string): (grid only),("A*" by default). Allows to specify the algorithm for the shortest path computation ("BF", "Dijkstra", "A*" or "JPS*"
   * `parallel` (any type in [boolean, int]): (experimental) setting this facet to 'true' will allow this species to use concurrency when scheduling its agents; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet has a default set in the preferences (Under Performances > Concurrency)
   * `parent` (species): the parent class (inheritance)
@@ -3157,7 +3129,7 @@ grid ant_grid file: grid_file neighbors: 8 use_regular_agents: false {
 
 ----
 
-[//]: # (keyword|statement_start_simulation)
+	[//]: # (keyword|statement_start_simulation)
 ### start_simulation 
 #### Facets 
   
@@ -3173,7 +3145,7 @@ grid ant_grid file: grid_file neighbors: 8 use_regular_agents: false {
 
 ----
 
-[//]: # (keyword|statement_state)
+	[//]: # (keyword|statement_state)
 ### state 
 #### Facets 
   
@@ -3203,7 +3175,7 @@ A state, like a reflex, can contains several statements that can be executed at 
 
 ----
 
-[//]: # (keyword|statement_status)
+	[//]: # (keyword|statement_status)
 ### status 
 #### Facets 
   
@@ -3231,7 +3203,7 @@ status ('This is my status ' + self) color: #yellow;
 
 ----
 
-[//]: # (keyword|statement_switch)
+	[//]: # (keyword|statement_switch)
 ### switch 
 #### Facets 
   
@@ -3266,7 +3238,7 @@ switch 3 {    match 1 {write "Match 1"; }    match 2 {write "Match 2"; }    matc
 
 ----
 
-[//]: # (keyword|statement_tabu)
+	[//]: # (keyword|statement_tabu)
 ### tabu 
 #### Facets 
   
@@ -3305,7 +3277,7 @@ method tabu iter_max: 50 tabu_list_size: 5 maximize: food_gathered;
 
 ----
 
-[//]: # (keyword|statement_task)
+	[//]: # (keyword|statement_task)
 ### task 
 #### Facets 
   
@@ -3326,7 +3298,7 @@ As reflex, a task is a sequence of statements that can be executed, at each time
 
 ----
 
-[//]: # (keyword|statement_test)
+	[//]: # (keyword|statement_test)
 ### test 
 #### Facets 
 
@@ -3354,7 +3326,7 @@ species Tester {     // set of attributes that will be used in test      setup {
 
 ----
 
-[//]: # (keyword|statement_trace)
+	[//]: # (keyword|statement_trace)
 ### trace 
 #### Facets 
  
@@ -3373,7 +3345,7 @@ All the statements executed in the trace statement are displayed in the console.
 
 ----
 
-[//]: # (keyword|statement_transition)
+	[//]: # (keyword|statement_transition)
 ### transition 
 #### Facets 
   
@@ -3402,7 +3374,7 @@ In an FSM architecture, `transition` specifies the next state of the life cycle.
 
 ----
 
-[//]: # (keyword|statement_try)
+	[//]: # (keyword|statement_try)
 ### try 
 #### Facets 
  
@@ -3435,7 +3407,7 @@ try {     [statements] } catch {     [statements] }
 
 ----
 
-[//]: # (keyword|statement_unconscious_contagion)
+	[//]: # (keyword|statement_unconscious_contagion)
 ### unconscious_contagion 
 #### Facets 
   
@@ -3466,7 +3438,7 @@ unconscious_contagion emotion:fearConfirmed;  unconscious_contagion emotion:fear
 
 ----
 
-[//]: # (keyword|statement_user_command)
+	[//]: # (keyword|statement_user_command)
 ### user_command 
 #### Facets 
   
@@ -3500,7 +3472,7 @@ user_command kill_myself action: some_action with: [arg1::val1, arg2::val2, ...]
 
 ----
 
-[//]: # (keyword|statement_user_init)
+	[//]: # (keyword|statement_user_init)
 ### user_init 
 #### Facets 
   
@@ -3522,7 +3494,7 @@ Used in the user control architecture, user_init is executed only once when the 
 
 ----
 
-[//]: # (keyword|statement_user_input)
+	[//]: # (keyword|statement_user_input)
 ### user_input 
 #### Facets 
   
@@ -3555,7 +3527,7 @@ user_panel "Advanced Control" { 	user_input "Location" returns: loc type: point 
 
 ----
 
-[//]: # (keyword|statement_user_panel)
+	[//]: # (keyword|statement_user_panel)
 ### user_panel 
 #### Facets 
   
@@ -3584,7 +3556,7 @@ user_panel default initial: true { 	user_input 'Number' returns: number type: in
 
 ----
 
-[//]: # (keyword|statement_using)
+	[//]: # (keyword|statement_using)
 ### using 
 #### Facets 
   
@@ -3611,24 +3583,21 @@ float dist <- 0.0; using topology(grid_ant) { 	d (self.location distance_to targ
 
 ----
 
-[//]: # (keyword|statement_Variable_container)
+	[//]: # (keyword|statement_Variable_container)
 ### Variable_container 
 #### Facets 
   
   * **`name`** (a new identifier), (omissible) : The name of the attribute
   * `category` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
   * `const` (boolean): Indicates whether this attribute can be subsequently modified or not
-  * `fill_with` (any type): 
   * `function` (any type): Used to specify an expression that will be evaluated each time the attribute is accessed. This facet is incompatible with both 'init:' and 'update:'
   * `index` (a datatype identifier): The type of the key used to retrieve the contents of this attribute
   * `init` (any type): The initial value of the attribute
   * `of` (a datatype identifier): The type of the contents of this container attribute
   * `on_change` (any type): Provides a block of statements that will be executed whenever the value of the attribute changes
   * `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
-  * `size` (any type in [int, point]): 
   * `type` (a datatype identifier): The type of the attribute
-  * `update` (any type): An expression that will be evaluated each cycle to compute a new value for the attribute
-  * `value` (any type):  
+  * `update` (any type): An expression that will be evaluated each cycle to compute a new value for the attribute 
  	
 #### Definition
 
@@ -3644,7 +3613,7 @@ Allows to declare an attribute of a species or an experiment
 
 ----
 
-[//]: # (keyword|statement_Variable_number)
+	[//]: # (keyword|statement_Variable_number)
 ### Variable_number 
 #### Facets 
   
@@ -3660,8 +3629,7 @@ Allows to declare an attribute of a species or an experiment
   * `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
   * `step` (int): A discrete step (used in conjunction with min and max) that constrains the values this variable can take
   * `type` (a datatype identifier): The type of the attribute, either 'int' or 'float'
-  * `update` (any type in [int, float]): An expression that will be evaluated each cycle to compute a new value for the attribute
-  * `value` (any type in [int, float]):  
+  * `update` (any type in [int, float]): An expression that will be evaluated each cycle to compute a new value for the attribute 
  	
 #### Definition
 
@@ -3677,7 +3645,7 @@ Allows to declare an attribute of a species or experiment
 
 ----
 
-[//]: # (keyword|statement_Variable_regular)
+	[//]: # (keyword|statement_Variable_regular)
 ### Variable_regular 
 #### Facets 
   
@@ -3692,8 +3660,7 @@ Allows to declare an attribute of a species or experiment
   * `on_change` (any type): Provides a block of statements that will be executed whenever the value of the attribute changes
   * `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
   * `type` (a datatype identifier): The type of this attribute. Can be combined with facets 'of' and 'index' to describe container types
-  * `update` (any type): An expression that will be evaluated each cycle to compute a new value for the attribute
-  * `value` (any type):  
+  * `update` (any type): An expression that will be evaluated each cycle to compute a new value for the attribute 
  	
 #### Definition
 
@@ -3709,7 +3676,7 @@ Allows to declare an attribute of a species or an experiment
 
 ----
 
-[//]: # (keyword|statement_warn)
+	[//]: # (keyword|statement_warn)
 ### warn 
 #### Facets 
   
@@ -3736,7 +3703,7 @@ warn 'This is a warning from ' + self;
 
 ----
 
-[//]: # (keyword|statement_write)
+	[//]: # (keyword|statement_write)
 ### write 
 #### Facets 
   
