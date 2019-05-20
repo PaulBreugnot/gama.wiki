@@ -140,7 +140,9 @@ statement_keyword1 expression1 facet2: expression2... { // a sequence statement
 
 ----
 
-	[//]: # (keyword|statement_=)
+
+
+
 ### = 
 #### Facets 
   
@@ -169,7 +171,9 @@ float t; float S; float I; equation SI {     diff(S,t) = (- 0.3 * S * I / 100); 
 
 ----
 
-	[//]: # (keyword|statement_action)
+
+
+
 ### action 
 #### Facets 
   
@@ -222,7 +226,9 @@ species parent_species {    int virtual_action(int i, string s); }  species chil
 
 ----
 
-	[//]: # (keyword|statement_add)
+
+
+
 ### add 
 #### Facets 
   
@@ -300,7 +306,9 @@ graph g <- as_edge_graph([{1,5}::{12,45}]); add edge: {1,5}::{2,3} to: g;
 
 ----
 
-	[//]: # (keyword|statement_agents)
+
+
+
 ### agents 
 #### Facets 
   
@@ -345,7 +353,9 @@ display Segregation {    agents agentDisappear value: people as list where (each
 
 ----
 
-	[//]: # (keyword|statement_annealing)
+
+
+
 ### annealing 
 #### Facets 
   
@@ -386,7 +396,9 @@ method annealing temp_init: 100  temp_end: 1 temp_decrease: 0.5 nb_iter_cst_temp
 
 ----
 
-	[//]: # (keyword|statement_ask)
+
+
+
 ### ask 
 #### Facets 
   
@@ -444,7 +456,9 @@ species animal {     float energy <- rnd (1000) min: 0.0 {     reflex when: ener
 
 ----
 
-	[//]: # (keyword|statement_aspect)
+
+
+
 ### aspect 
 #### Facets 
 
@@ -471,7 +485,9 @@ species one_species { 	int a <- rnd(10); 	aspect aspect1 { 		if(a mod 2 = 0) { d
 
 ----
 
-	[//]: # (keyword|statement_assert)
+
+
+
 ### assert 
 #### Facets 
   
@@ -507,7 +523,9 @@ assert 'abc' is string warning: true
 
 ----
 
-	[//]: # (keyword|statement_benchmark)
+
+
+
 ### benchmark 
 #### Facets 
 
@@ -528,7 +546,9 @@ Displays in the console the duration in ms of the execution of the statements in
 
 ----
 
-	[//]: # (keyword|statement_break)
+
+
+
 ### break 
 #### Facets 
  
@@ -547,7 +567,9 @@ Displays in the console the duration in ms of the execution of the statements in
 
 ----
 
-	[//]: # (keyword|statement_camera)
+
+
+
 ### camera 
 #### Facets 
   
@@ -571,7 +593,9 @@ Displays in the console the duration in ms of the execution of the statements in
 
 ----
 
-	[//]: # (keyword|statement_capture)
+
+
+
 ### capture 
 #### Facets 
   
@@ -615,7 +639,9 @@ capture target: list (B) as: C;
 
 ----
 
-	[//]: # (keyword|statement_catch)
+
+
+
 ### catch 
 #### Facets 
  
@@ -635,7 +661,9 @@ This statement cannot be used alone
 
 ----
 
-	[//]: # (keyword|statement_chart)
+
+
+
 ### chart 
 #### Facets 
   
@@ -707,7 +735,9 @@ display chart_display {    chart "chart name" type: series [additional options] 
 
 ----
 
-	[//]: # (keyword|statement_conscious_contagion)
+
+
+
 ### conscious_contagion 
 #### Facets 
   
@@ -740,7 +770,9 @@ conscious_contagion emotion_detected:fear emotion_created:fearConfirmed; conscio
 
 ----
 
-	[//]: # (keyword|statement_create)
+
+
+
 ### create 
 #### Facets 
 
@@ -822,7 +854,9 @@ create species(self) number: rnd (4) returns: children {      set location <- my
 
 ----
 
-	[//]: # (keyword|statement_data)
+
+
+
 ### data 
 #### Facets 
   
@@ -856,7 +890,9 @@ This statement allows to describe the values that will be displayed on the chart
 
 ----
 
-	[//]: # (keyword|statement_datalist)
+
+
+
 ### datalist 
 #### Facets 
   
@@ -890,7 +926,9 @@ add a list of series to a chart. The number of series can be dynamic (the size o
 
 ----
 
-	[//]: # (keyword|statement_default)
+
+
+
 ### default 
 #### Facets 
 
@@ -911,7 +949,9 @@ Used in a switch match structure, the block prefixed by default is executed only
 
 ----
 
-	[//]: # (keyword|statement_diffuse)
+
+
+
 ### diffuse 
 #### Facets 
   
@@ -963,7 +1003,9 @@ diffuse var: phero on: cells proportion: 1/9 radius: 1;
 
 ----
 
-	[//]: # (keyword|statement_display)
+
+
+
 ### display 
 #### Facets 
   
@@ -1020,7 +1062,9 @@ display gridWithElevationTriangulated type: opengl ambient_light: 100 { 	grid ce
 
 ----
 
-	[//]: # (keyword|statement_display_grid)
+
+
+
 ### display_grid 
 #### Facets 
   
@@ -1067,7 +1111,9 @@ display my_display {     grid cell texture: texture_file text: false triangulati
 
 ----
 
-	[//]: # (keyword|statement_display_population)
+
+
+
 ### display_population 
 #### Facets 
   
@@ -1117,7 +1163,9 @@ display my_display type: opengl{    species agent1 aspect: base ;    species age
 
 ----
 
-	[//]: # (keyword|statement_do)
+
+
+
 ### do 
 #### Facets 
   
@@ -1174,7 +1222,9 @@ type_returned_by_action result <- self name_of_action_or_primitive [arg1::expres
 
 ----
 
-	[//]: # (keyword|statement_draw)
+
+
+
 ### draw 
 #### Facets 
 
@@ -1231,7 +1281,9 @@ aspect arrowAspect { 	draw line([{20, 20}, {40, 40}]) color: #black begin_arrow:
 
 ----
 
-	[//]: # (keyword|statement_else)
+
+
+
 ### else 
 #### Facets 
  
@@ -1251,7 +1303,9 @@ This statement cannot be used alone
 
 ----
 
-	[//]: # (keyword|statement_emotional_contagion)
+
+
+
 ### emotional_contagion 
 #### Facets 
   
@@ -1284,7 +1338,9 @@ emotional_contagion emotion_detected:fearConfirmed; emotional_contagion emotion_
 
 ----
 
-	[//]: # (keyword|statement_enforcement)
+
+
+
 ### enforcement 
 #### Facets 
 
@@ -1315,7 +1371,9 @@ focus var:speed /*where speed is a variable from a species that is being perceiv
 
 ----
 
-	[//]: # (keyword|statement_enter)
+
+
+
 ### enter 
 #### Facets 
  
@@ -1342,7 +1400,9 @@ In an FSM architecture, `enter` introduces a sequence of statements to execute u
 
 ----
 
-	[//]: # (keyword|statement_equation)
+
+
+
 ### equation 
 #### Facets 
   
@@ -1382,7 +1442,9 @@ equation eqSI type: SI vars: [S,I,t] params: [N,beta]; equation eqSIS type: SIS 
 
 ----
 
-	[//]: # (keyword|statement_error)
+
+
+
 ### error 
 #### Facets 
   
@@ -1409,7 +1471,9 @@ error 'This is an error raised by ' + self;
 
 ----
 
-	[//]: # (keyword|statement_event)
+
+
+
 ### event 
 #### Facets 
   
@@ -1447,7 +1511,9 @@ global {    // ...     action myAction () {       point loc <- #user_location; /
 
 ----
 
-	[//]: # (keyword|statement_exhaustive)
+
+
+
 ### exhaustive 
 #### Facets 
   
@@ -1484,7 +1550,9 @@ method exhaustive maximize: food_gathered;
 
 ----
 
-	[//]: # (keyword|statement_exit)
+
+
+
 ### exit 
 #### Facets 
  
@@ -1511,7 +1579,9 @@ In an FSM architecture, `exit` introduces a sequence of statements to execute ri
 
 ----
 
-	[//]: # (keyword|statement_experiment)
+
+
+
 ### experiment 
 #### Facets 
   
@@ -1546,7 +1616,9 @@ Declaration of a particular type of agent that can manage simulations
 
 ----
 
-	[//]: # (keyword|statement_focus)
+
+
+
 ### focus 
 #### Facets 
 
@@ -1584,7 +1656,9 @@ focus var:speed /*where speed is a variable from a species that is being perceiv
 
 ----
 
-	[//]: # (keyword|statement_focus_on)
+
+
+
 ### focus_on 
 #### Facets 
   
@@ -1611,7 +1685,9 @@ focus_on my_species(0);
 
 ----
 
-	[//]: # (keyword|statement_genetic)
+
+
+
 ### genetic 
 #### Facets 
   
@@ -1655,7 +1731,9 @@ method genetic maximize: food_gathered pop_dim: 5 crossover_prob: 0.7 mutation_p
 
 ----
 
-	[//]: # (keyword|statement_graphics)
+
+
+
 ### graphics 
 #### Facets 
 
@@ -1689,7 +1767,9 @@ display my_display {    graphics "my new layer" {       draw circle(5) at: {10,1
 
 ----
 
-	[//]: # (keyword|statement_highlight)
+
+
+
 ### highlight 
 #### Facets 
   
@@ -1717,7 +1797,9 @@ highlight my_species(0) color: #blue;
 
 ----
 
-	[//]: # (keyword|statement_hill_climbing)
+
+
+
 ### hill_climbing 
 #### Facets 
   
@@ -1755,7 +1837,9 @@ method hill_climbing iter_max: 50 maximize : food_gathered;
 
 ----
 
-	[//]: # (keyword|statement_if)
+
+
+
 ### if 
 #### Facets 
   
@@ -1796,7 +1880,9 @@ if bool_expr {     [statements] } else if bool_expr2 {     [statements] } else {
 
 ----
 
-	[//]: # (keyword|statement_image)
+
+
+
 ### image 
 #### Facets 
 
@@ -1852,7 +1938,9 @@ display my_display {   image image1 file:"../images/image1.jpg";   image image2 
 
 ----
 
-	[//]: # (keyword|statement_inspect)
+
+
+
 ### inspect 
 #### Facets 
   
@@ -1883,7 +1971,9 @@ inspect "my_inspector" value: ant attributes: ["name", "location"];
 
 ----
 
-	[//]: # (keyword|statement_law)
+
+
+
 ### law 
 #### Facets 
 
@@ -1918,7 +2008,9 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
 
 ----
 
-	[//]: # (keyword|statement_layout)
+
+
+
 ### layout 
 #### Facets 
 
@@ -1948,7 +2040,9 @@ layout horizontal([vertical([0::5000,1::5000])::5000,vertical([2::5000,3::5000])
 
 ----
 
-	[//]: # (keyword|statement_let)
+
+
+
 ### let 
 #### Facets 
   
@@ -1972,7 +2066,9 @@ Allows to declare a temporary variable of the specified type and to initialize i
 
 ----
 
-	[//]: # (keyword|statement_light)
+
+
+
 ### light 
 #### Facets 
   
@@ -2010,7 +2106,9 @@ light 1 type:point position:{20,20,20} color:255, linear_attenuation:0.01 quadra
 
 ----
 
-	[//]: # (keyword|statement_loop)
+
+
+
 ### loop 
 #### Facets 
 
@@ -2085,7 +2183,9 @@ list the_list <-list (species_of (self)); loop i from: 0 to: length (the_list) -
 
 ----
 
-	[//]: # (keyword|statement_match)
+
+
+
 ### match 
 #### Facets 
 
@@ -2127,7 +2227,9 @@ switch 3 {    match_one [0,1,2] {write "Match OK with one of [0,1,2]"; }    matc
 
 ----
 
-	[//]: # (keyword|statement_migrate)
+
+
+
 ### migrate 
 #### Facets 
   
@@ -2157,7 +2259,9 @@ migrate ball_in_group target: ball_in_cloud;
 
 ----
 
-	[//]: # (keyword|statement_monitor)
+
+
+
 ### monitor 
 #### Facets 
   
@@ -2187,7 +2291,9 @@ monitor "nb preys" value: length(prey as list) refresh_every: 5;
 
 ----
 
-	[//]: # (keyword|statement_norm)
+
+
+
 ### norm 
 #### Facets 
 
@@ -2215,7 +2321,9 @@ a norm indicates what action the agent has to do in a certain context and with a
 
 ----
 
-	[//]: # (keyword|statement_output)
+
+
+
 ### output 
 #### Facets 
  
@@ -2242,7 +2350,9 @@ experiment exp_name type: gui {    // [inputs]    output {       // [display, fi
 
 ----
 
-	[//]: # (keyword|statement_output_file)
+
+
+
 ### output_file 
 #### Facets 
   
@@ -2268,7 +2378,9 @@ Represents an output that writes the result of expressions into a file
 
 ----
 
-	[//]: # (keyword|statement_overlay)
+
+
+
 ### overlay 
 #### Facets 
 
@@ -2305,7 +2417,9 @@ overlay "Cycle: " + (cycle) center: "Duration: " + total_duration + "ms" right: 
 
 ----
 
-	[//]: # (keyword|statement_parameter)
+
+
+
 ### parameter 
 #### Facets 
   
@@ -2353,7 +2467,9 @@ parameter 'Value of toto:' var: toto among: [1, 3, 7, 15, 100];  parameter 'Valu
 
 ----
 
-	[//]: # (keyword|statement_perceive)
+
+
+
 ### perceive 
 #### Facets 
   
@@ -2387,7 +2503,9 @@ perceive name_of-perception target: the_agents_you_want_to_perceive in: a_distan
 
 ----
 
-	[//]: # (keyword|statement_permanent)
+
+
+
 ### permanent 
 #### Facets 
 
@@ -2415,7 +2533,9 @@ permanent { 	display Ants background: rgb('white') refresh_every: 1 { 		chart "F
 
 ----
 
-	[//]: # (keyword|statement_plan)
+
+
+
 ### plan 
 #### Facets 
 
@@ -2442,7 +2562,9 @@ define an action plan performed by an agent using the BDI engine
 
 ----
 
-	[//]: # (keyword|statement_put)
+
+
+
 ### put 
 #### Facets 
   
@@ -2497,7 +2619,9 @@ map<string,int>
 
 ----
 
-	[//]: # (keyword|statement_reactive_tabu)
+
+
+
 ### reactive_tabu 
 #### Facets 
   
@@ -2541,7 +2665,9 @@ method reactive_tabu iter_max: 50 tabu_list_size_init: 5 tabu_list_size_min: 2 t
 
 ----
 
-	[//]: # (keyword|statement_reflex)
+
+
+
 ### reflex 
 #### Facets 
 
@@ -2569,7 +2695,9 @@ reflex my_reflex when: flip (0.5){ 		//Only executed when flip returns true     
 
 ----
 
-	[//]: # (keyword|statement_release)
+
+
+
 ### release 
 #### Facets 
   
@@ -2614,7 +2742,9 @@ release list (C) as: new_species in: new host;
 
 ----
 
-	[//]: # (keyword|statement_remove)
+
+
+
 ### remove 
 #### Facets 
   
@@ -2686,7 +2816,9 @@ global {    init {       create speciesRemove;       speciesRemove sR <- species
 
 ----
 
-	[//]: # (keyword|statement_return)
+
+
+
 ### return 
 #### Facets 
 
@@ -2720,7 +2852,9 @@ string foo {      return "foo"; }  reflex {     string foo_result <- foo(); 	// 
 
 ----
 
-	[//]: # (keyword|statement_rule)
+
+
+
 ### rule 
 #### Facets 
 
@@ -2786,7 +2920,9 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
 
 ----
 
-	[//]: # (keyword|statement_run)
+
+
+
 ### run 
 #### Facets 
   
@@ -2805,7 +2941,9 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
 
 ----
 
-	[//]: # (keyword|statement_sanction)
+
+
+
 ### sanction 
 #### Facets 
 
@@ -2825,7 +2963,9 @@ declare the actions an agent execute when enforcing norms of others during a per
 
 ----
 
-	[//]: # (keyword|statement_save)
+
+
+
 ### save 
 #### Facets 
 
@@ -2908,7 +3048,9 @@ save grid to: "save_grid.png" type: "image";
 
 ----
 
-	[//]: # (keyword|statement_set)
+
+
+
 ### set 
 #### Facets 
   
@@ -2929,7 +3071,9 @@ Allows to assign a value to the variable or attribute specified
 
 ----
 
-	[//]: # (keyword|statement_setup)
+
+
+
 ### setup 
 #### Facets 
  
@@ -2956,7 +3100,9 @@ species Tester {     int val_to_test;      setup {         val_to_test <- 0;    
 
 ----
 
-	[//]: # (keyword|statement_simulate)
+
+
+
 ### simulate 
 #### Facets 
   
@@ -2988,7 +3134,9 @@ ask receiver_agent(s) {      // [statements] }
 
 ----
 
-	[//]: # (keyword|statement_socialize)
+
+
+
 ### socialize 
 #### Facets 
 
@@ -3020,7 +3168,9 @@ socialize;
 
 ----
 
-	[//]: # (keyword|statement_solve)
+
+
+
 ### solve 
 #### Facets 
   
@@ -3057,7 +3207,9 @@ solve SIR method: #rk4 step:0.001;
 
 ----
 
-	[//]: # (keyword|statement_species)
+
+
+
 ### species 
 #### Facets 
   
@@ -3129,7 +3281,9 @@ grid ant_grid file: grid_file neighbors: 8 use_regular_agents: false {
 
 ----
 
-	[//]: # (keyword|statement_start_simulation)
+
+
+
 ### start_simulation 
 #### Facets 
   
@@ -3145,7 +3299,9 @@ grid ant_grid file: grid_file neighbors: 8 use_regular_agents: false {
 
 ----
 
-	[//]: # (keyword|statement_state)
+
+
+
 ### state 
 #### Facets 
   
@@ -3175,7 +3331,9 @@ A state, like a reflex, can contains several statements that can be executed at 
 
 ----
 
-	[//]: # (keyword|statement_status)
+
+
+
 ### status 
 #### Facets 
   
@@ -3203,7 +3361,9 @@ status ('This is my status ' + self) color: #yellow;
 
 ----
 
-	[//]: # (keyword|statement_switch)
+
+
+
 ### switch 
 #### Facets 
   
@@ -3238,7 +3398,9 @@ switch 3 {    match 1 {write "Match 1"; }    match 2 {write "Match 2"; }    matc
 
 ----
 
-	[//]: # (keyword|statement_tabu)
+
+
+
 ### tabu 
 #### Facets 
   
@@ -3277,7 +3439,9 @@ method tabu iter_max: 50 tabu_list_size: 5 maximize: food_gathered;
 
 ----
 
-	[//]: # (keyword|statement_task)
+
+
+
 ### task 
 #### Facets 
   
@@ -3298,7 +3462,9 @@ As reflex, a task is a sequence of statements that can be executed, at each time
 
 ----
 
-	[//]: # (keyword|statement_test)
+
+
+
 ### test 
 #### Facets 
 
@@ -3326,7 +3492,9 @@ species Tester {     // set of attributes that will be used in test      setup {
 
 ----
 
-	[//]: # (keyword|statement_trace)
+
+
+
 ### trace 
 #### Facets 
  
@@ -3345,7 +3513,9 @@ All the statements executed in the trace statement are displayed in the console.
 
 ----
 
-	[//]: # (keyword|statement_transition)
+
+
+
 ### transition 
 #### Facets 
   
@@ -3374,7 +3544,9 @@ In an FSM architecture, `transition` specifies the next state of the life cycle.
 
 ----
 
-	[//]: # (keyword|statement_try)
+
+
+
 ### try 
 #### Facets 
  
@@ -3407,7 +3579,9 @@ try {     [statements] } catch {     [statements] }
 
 ----
 
-	[//]: # (keyword|statement_unconscious_contagion)
+
+
+
 ### unconscious_contagion 
 #### Facets 
   
@@ -3438,7 +3612,9 @@ unconscious_contagion emotion:fearConfirmed;  unconscious_contagion emotion:fear
 
 ----
 
-	[//]: # (keyword|statement_user_command)
+
+
+
 ### user_command 
 #### Facets 
   
@@ -3472,7 +3648,9 @@ user_command kill_myself action: some_action with: [arg1::val1, arg2::val2, ...]
 
 ----
 
-	[//]: # (keyword|statement_user_init)
+
+
+
 ### user_init 
 #### Facets 
   
@@ -3494,7 +3672,9 @@ Used in the user control architecture, user_init is executed only once when the 
 
 ----
 
-	[//]: # (keyword|statement_user_input)
+
+
+
 ### user_input 
 #### Facets 
   
@@ -3527,7 +3707,9 @@ user_panel "Advanced Control" { 	user_input "Location" returns: loc type: point 
 
 ----
 
-	[//]: # (keyword|statement_user_panel)
+
+
+
 ### user_panel 
 #### Facets 
   
@@ -3556,7 +3738,9 @@ user_panel default initial: true { 	user_input 'Number' returns: number type: in
 
 ----
 
-	[//]: # (keyword|statement_using)
+
+
+
 ### using 
 #### Facets 
   
@@ -3583,7 +3767,9 @@ float dist <- 0.0; using topology(grid_ant) { 	d (self.location distance_to targ
 
 ----
 
-	[//]: # (keyword|statement_Variable_container)
+
+
+
 ### Variable_container 
 #### Facets 
   
@@ -3613,7 +3799,9 @@ Allows to declare an attribute of a species or an experiment
 
 ----
 
-	[//]: # (keyword|statement_Variable_number)
+
+
+
 ### Variable_number 
 #### Facets 
   
@@ -3645,7 +3833,9 @@ Allows to declare an attribute of a species or experiment
 
 ----
 
-	[//]: # (keyword|statement_Variable_regular)
+
+
+
 ### Variable_regular 
 #### Facets 
   
@@ -3676,7 +3866,9 @@ Allows to declare an attribute of a species or an experiment
 
 ----
 
-	[//]: # (keyword|statement_warn)
+
+
+
 ### warn 
 #### Facets 
   
@@ -3703,7 +3895,9 @@ warn 'This is a warning from ' + self;
 
 ----
 
-	[//]: # (keyword|statement_write)
+
+
+
 ### write 
 #### Facets 
   

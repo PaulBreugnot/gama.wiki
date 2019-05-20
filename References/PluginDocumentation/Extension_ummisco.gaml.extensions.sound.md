@@ -39,7 +39,9 @@
 
 ----
 
-	[//]: # (keyword|statement_pause_sound)
+
+
+
 ### pause_sound 
 #### Facets 
  
@@ -58,7 +60,9 @@ Allows to pause the sound output
 
 ----
 
-	[//]: # (keyword|statement_resume_sound)
+
+
+
 ### resume_sound 
 #### Facets 
  
@@ -77,7 +81,9 @@ Allows to resume the sound output
 
 ----
 
-	[//]: # (keyword|statement_start_sound)
+
+
+
 ### start_sound 
 #### Facets 
   
@@ -99,7 +105,9 @@ Allows to start the sound output
 
 ----
 
-	[//]: # (keyword|statement_stop_sound)
+
+
+
 ### stop_sound 
 #### Facets 
  

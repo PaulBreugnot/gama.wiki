@@ -56,7 +56,9 @@ if speed = 5 {
     	
 ----
 
-	[//]: # (keyword|skill_advanced_driving)
+
+
+
 ## `advanced_driving`
 
  
@@ -163,7 +165,9 @@ if speed = 5 {
     	
 ----
 
-	[//]: # (keyword|skill_driving)
+
+
+
 ## `driving`
 
  
@@ -205,7 +209,9 @@ if speed = 5 {
     	
 ----
 
-	[//]: # (keyword|skill_fipa)
+
+
+
 ## `fipa`
 The fipa skill offers some primitives and built-in variables which enable agent to communicate with each other using the FIPA interaction protocol.
  
@@ -348,7 +354,9 @@ The fipa skill offers some primitives and built-in variables which enable agent 
     	
 ----
 
-	[//]: # (keyword|skill_GAMASQL)
+
+
+
 ## `GAMASQL`
 
  
@@ -382,7 +390,9 @@ The fipa skill offers some primitives and built-in variables which enable agent 
     	
 ----
 
-	[//]: # (keyword|skill_MDXSKILL)
+
+
+
 ## `MDXSKILL`
 
  
@@ -416,7 +426,9 @@ The fipa skill offers some primitives and built-in variables which enable agent 
     	
 ----
 
-	[//]: # (keyword|skill_messaging)
+
+
+
 ## `messaging`
 A simple skill that provides agents with a mailbox than can be filled with messages
  
@@ -436,7 +448,9 @@ A simple skill that provides agents with a mailbox than can be filled with messa
     	
 ----
 
-	[//]: # (keyword|skill_moving)
+
+
+
 ## `moving`
 The moving skill is intended to define the minimal set of behaviours required for agents that are able to move on different topologies
  
@@ -493,7 +507,9 @@ The moving skill is intended to define the minimal set of behaviours required fo
     	
 ----
 
-	[//]: # (keyword|skill_moving3D)
+
+
+
 ## `moving3D`
 The moving skill 3D is intended to define the minimal set of behaviours required for agents that are able to move on different topologies
  
@@ -520,7 +536,9 @@ The moving skill 3D is intended to define the minimal set of behaviours required
     	
 ----
 
-	[//]: # (keyword|skill_network)
+
+
+
 ## `network`
 The network skill provides new features to let agents exchange message through network.
  
@@ -580,7 +598,9 @@ The network skill provides new features to let agents exchange message through n
     	
 ----
 
-	[//]: # (keyword|skill_physics)
+
+
+
 ## `physics`
 
  
@@ -599,7 +619,9 @@ The network skill provides new features to let agents exchange message through n
     	
 ----
 
-	[//]: # (keyword|skill_skill_road)
+
+
+
 ## `skill_road`
 
  
@@ -631,7 +653,9 @@ The network skill provides new features to let agents exchange message through n
     	
 ----
 
-	[//]: # (keyword|skill_skill_road_node)
+
+
+
 ## `skill_road_node`
 
  
@@ -648,7 +672,9 @@ The network skill provides new features to let agents exchange message through n
     	
 ----
 
-	[//]: # (keyword|skill_SQLSKILL)
+
+
+
 ## `SQLSKILL`
 
  
