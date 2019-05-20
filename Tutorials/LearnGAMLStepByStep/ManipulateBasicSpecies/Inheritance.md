@@ -2,7 +2,7 @@
 [//]: # (keyword|concept_inheritance)
 # Inheritance
 
-As for multiple programming language, inheritance can be used in GAML. It is used to structure better your code, when you have some complex models.
+As for multiple programming languages, inheritance can be used in GAML. It is used to structure better your code when you have some complex models.
 
 ## Index
 
@@ -98,7 +98,7 @@ species mother {}
 species child parent:mother {}
 ```
 
-We reminds you that "subspecies" is a built-in attribute of the agent. Using this attribute, you can easily get all the subspecies agents of the mother species by writing the following gaml function : 
+We remind you that "subspecies" is a built-in attribute of the agent. Using this attribute, you can easily get all the subspecies agents of the mother species by writing the following gaml function : 
 
 ```
 global
