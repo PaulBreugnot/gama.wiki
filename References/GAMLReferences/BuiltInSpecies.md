@@ -28,7 +28,9 @@ create cluster_builder returns: clusterer;
     	
 ----
 
-	[//]: # (keyword|species_agent)
+
+
+
 
 ## `agent`	
 
@@ -56,7 +58,9 @@ create cluster_builder returns: clusterer;
     	
 ----
 
-	[//]: # (keyword|species_AgentDB)
+
+
+
 
 ## `AgentDB`	
 
@@ -131,7 +135,9 @@ create cluster_builder returns: clusterer;
     	
 ----
 
-	[//]: # (keyword|species_base_edge)
+
+
+
 
 ## `base_edge`	
 
@@ -146,7 +152,9 @@ create cluster_builder returns: clusterer;
     	
 ----
 
-	[//]: # (keyword|species_experiment)
+
+
+
 
 ## `experiment`	
 
@@ -180,7 +188,9 @@ create cluster_builder returns: clusterer;
     	
 ----
 
-	[//]: # (keyword|species_graph_edge)
+
+
+
 
 ## `graph_edge`	
 
@@ -195,7 +205,9 @@ create cluster_builder returns: clusterer;
     	
 ----
 
-	[//]: # (keyword|species_graph_node)
+
+
+
 
 ## `graph_node`	
 
@@ -215,7 +227,9 @@ create cluster_builder returns: clusterer;
     	
 ----
 
-	[//]: # (keyword|species_physical_world)
+
+
+
 
 ## `physical_world`	
 The base species for agents that act as a 3D physical world
