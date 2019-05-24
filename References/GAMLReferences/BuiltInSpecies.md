@@ -157,7 +157,7 @@ create cluster_builder returns: clusterer;
 
 
 ## `experiment`	
-
+Experiments that declare a graphical user interface
  
 ### Variables
 	   
