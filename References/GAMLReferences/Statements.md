@@ -2021,7 +2021,10 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
 #### Facets 
 
   * `value` (any type), (omissible) : Either #none, to indicate that no layout will be imposed, or one of the four possible predefined layouts: #stack, #split, #horizontal or #vertical. This layout will be applied to both experiment and simulation display views. In addition, it is possible to define a custom layout using the horizontal() and vertical() operators
+  * `consoles` (boolean): Whether the consoles are visible or not (true by default)
   * `editors` (boolean): Whether the editors should initially be visible or not
+  * `navigator` (boolean): Whether the navigator view is visible or not (true by default)
+  * `parameters` (boolean): Whether the parameters view is visible or not (true by default)
   * `tabs` (boolean): Whether the displays should show their tab or not
   * `toolbars` (boolean): Whether the displays should show their toolbar or not 
  	
