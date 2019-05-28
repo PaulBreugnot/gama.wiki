@@ -2914,16 +2914,16 @@ get_intentions_with_name_op(self,"has_water")
 ### `get_lifetime`
 
 #### Possible use: 
-  *  **`get_lifetime`** (`mental_state`) --->  `int`
-  *  **`get_lifetime`** (`predicate`) --->  `int` 
+  *  **`get_lifetime`** (`predicate`) --->  `int`
+  *  **`get_lifetime`** (`mental_state`) --->  `int` 
 
 #### Result: 
-get the lifetime value of the given mental state
 evaluate the lifetime value of a predicate
+get the lifetime value of the given mental state
 
 #### Examples: 
 ```
-get_lifetime(mental_state1) get_agent_cause(pred1) 
+get_agent_cause(pred1) get_lifetime(mental_state1) 
 
 ```
   
