@@ -1036,7 +1036,7 @@ diffuse var: phero on: cells proportion: 1/9 radius: 1;
   * `rotate` (float): Set the angle for the rotation around the Z axis
   * `show_fps` (boolean): Allows to enable/disable the drawing of the number of frames per second
   * `synchronized` (boolean): Indicates whether the display should be directly synchronized with the simulation
-  * `toolbar` (boolean): Indicates whether the top toolbar of the display view should be initially visible or not
+  * `toolbar` (any type in [boolean, rgb]): Indicates whether the top toolbar of the display view should be initially visible or not. If a color is passed, then the background of the toolbar takes this color
   * `type` (a label): Allows to use either Java2D (for planar models) or OpenGL (for 3D models) as the rendering subsystem
   * `virtual` (boolean): Declaring a display as virtual makes it invisible on screen, and only usable for display inheritance 
  	

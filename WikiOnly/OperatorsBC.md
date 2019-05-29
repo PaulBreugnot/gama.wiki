@@ -646,7 +646,10 @@ Blend two colors with an optional ratio (c1 `*` r + c2 `*` (1 - r)) between 0 an
 ### `bool`
 
 #### Possible use: 
-  *  **`bool`** (`any`) --->  `bool`
+  *  **`bool`** (`any`) --->  `bool` 
+
+#### Result: 
+
     	
 ----
 
