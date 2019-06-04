@@ -1608,8 +1608,8 @@ Returns the kurtosis (aka excess) of a data sequence
 #### Examples: 
 ```
  
-			float var0 <- kurtosis([13,2,1,4,1,2]) with_precision(4); // var0 equals 4.8083 
-			float var1 <- kurtosis(3,12) with_precision(4); // var1 equals -2.9999
+			float var0 <- kurtosis(3,12) with_precision(4); // var0 equals -2.9999 
+			float var1 <- kurtosis([13,2,1,4,1,2]) with_precision(4); // var1 equals 4.8083
 
 ```
   

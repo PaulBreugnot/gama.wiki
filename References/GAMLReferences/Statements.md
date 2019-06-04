@@ -1038,7 +1038,9 @@ diffuse var: phero on: cells proportion: 1/9 radius: 1;
   * `synchronized` (boolean): Indicates whether the display should be directly synchronized with the simulation
   * `toolbar` (any type in [boolean, rgb]): Indicates whether the top toolbar of the display view should be initially visible or not. If a color is passed, then the background of the toolbar takes this color
   * `type` (a label): Allows to use either Java2D (for planar models) or OpenGL (for 3D models) as the rendering subsystem
-  * `virtual` (boolean): Declaring a display as virtual makes it invisible on screen, and only usable for display inheritance 
+  * `virtual` (boolean): Declaring a display as virtual makes it invisible on screen, and only usable for display inheritance
+  * `z_far` (float): Set the distances to the far depth clipping planes. Must be positive.
+  * `z_near` (float): Set the distances to the near depth clipping planes. Must be positive. 
  	
 #### Definition
 
