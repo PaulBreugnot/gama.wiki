@@ -779,14 +779,14 @@ Discretize two lists of values into n bins (computes the bins from a numerical v
 ### `div`
 
 #### Possible use: 
-  * `int` **`div`** `int` --->  `int`
-  *  **`div`** (`int` , `int`) --->  `int`
   * `int` **`div`** `float` --->  `int`
   *  **`div`** (`int` , `float`) --->  `int`
+  * `float` **`div`** `int` --->  `int`
+  *  **`div`** (`float` , `int`) --->  `int`
   * `float` **`div`** `float` --->  `int`
   *  **`div`** (`float` , `float`) --->  `int`
-  * `float` **`div`** `int` --->  `int`
-  *  **`div`** (`float` , `int`) --->  `int` 
+  * `int` **`div`** `int` --->  `int`
+  *  **`div`** (`int` , `int`) --->  `int` 
 
 #### Result: 
 Returns the truncation of the division of the left-hand operand by the right-hand operand.
@@ -799,10 +799,10 @@ Returns the truncation of the division of the left-hand operand by the right-han
 #### Examples: 
 ```
  
-			int var0 <- 40 div 3; // var0 equals 13 
-			int var1 <- 40 div 4.1; // var1 equals 9 
+			int var0 <- 40 div 4.1; // var0 equals 9 
+			int var1 <- 40.5 div 3; // var1 equals 13 
 			int var2 <- 40.1 div 4.5; // var2 equals 8 
-			int var3 <- 40.5 div 3; // var3 equals 13
+			int var3 <- 40 div 3; // var3 equals 13
 
 ```
       
@@ -2427,16 +2427,16 @@ get_agent(social_link1)
 ### `get_agent_cause`
 
 #### Possible use: 
-  *  **`get_agent_cause`** (`emotion`) --->  `agent`
-  *  **`get_agent_cause`** (`predicate`) --->  `agent` 
+  *  **`get_agent_cause`** (`predicate`) --->  `agent`
+  *  **`get_agent_cause`** (`emotion`) --->  `agent` 
 
 #### Result: 
-get the agent cause value of the given emotion
 evaluate the agent_cause value of a predicate
+get the agent cause value of the given emotion
 
 #### Examples: 
 ```
-get_agent_cause(emotion) get_agent_cause(pred1) 
+get_agent_cause(pred1) get_agent_cause(emotion) 
 
 ```
   

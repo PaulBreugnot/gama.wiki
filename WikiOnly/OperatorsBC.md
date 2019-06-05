@@ -415,14 +415,15 @@ graph graphEpidemio <- graph([]);
 #### Possible use: 
   * `date` **`between`** `date` --->  `bool`
   *  **`between`** (`date` , `date`) --->  `bool`
+  *  **`between`** (`float`, `float`, `float`) --->  `bool`
   *  **`between`** (`date`, `date`, `date`) --->  `bool`
   *  **`between`** (`int`, `int`, `int`) --->  `bool`
-  *  **`between`** (`any expression`, `date`, `date`) --->  `bool`
-  *  **`between`** (`float`, `float`, `float`) --->  `bool` 
+  *  **`between`** (`any expression`, `date`, `date`) --->  `bool` 
 
 #### Result: 
-returns true the first integer operand is bigger than the second integer operand and smaller than the third integer operand
 returns true if the first float operand is bigger than the second float operand and smaller than the third float operand
+
+returns true the first integer operand is bigger than the second integer operand and smaller than the third integer operand
 
 #### Special cases:     
   * returns true if the first operand is between the two dates passed in arguments (both exclusive). Can be combined with 'every' to express a frequency between two dates 
@@ -445,8 +446,8 @@ returns true if the first float operand is bigger than the second float operand 
 #### Examples: 
 ```
  
-			bool var0 <- between(5, 1, 10); // var0 equals true 
-			bool var1 <- between(5.0, 1.0, 10.0); // var1 equals true
+			bool var0 <- between(5.0, 1.0, 10.0); // var0 equals true 
+			bool var1 <- between(5, 1, 10); // var1 equals true
 
 ```
   
