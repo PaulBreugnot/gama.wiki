@@ -77,10 +77,16 @@ If you want to simplify the process, you can download GAMA with an embarked JDK.
 #### Install the Oracle JDK 8
 
 If you still want to install Oracle JDK 8 on your machine, heres some workaround :
-  * [For Arch based OS](https://aur.archlinux.org/packages/jdk8)
   * [For Debian based OS](https://askubuntu.com/questions/1136401/how-to-install-oracle-java-8-on-ubuntu-19-04)
+  * [For Arch based OS](https://aur.archlinux.org/packages/jdk8)
+
+See [the troubleshooting page](Troubleshooting#Ubuntu) for more information on workaround for problems on Ubuntu.
 
 #### Install the OpenJDK 8
+
+***/!\ WARNING /!\\\
+OpenJDK is not the recommended way to run GAMA and is not (and won't be) supported.\
+We won't help you if you run in any trouble using this JDK.***
 
 Another solution will be to install OpenJDK, the free implementation under GNU General Public License.
 
@@ -105,5 +111,3 @@ You can then switch between java version using:
 ```
 sudo update-alternatives --config java
 ```
-
-See [the troubleshooting page](Troubleshooting#Ubuntu) for more information on workaround for problems on Ubuntu.
