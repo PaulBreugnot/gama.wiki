@@ -107,6 +107,8 @@ try {
 
 Main class for debug is in ummisco.gama.dev.utils : [DEBUG](https://github.com/gama-platform/gama/tree/master/ummisco.gama.annotations/src/ummisco/gama/dev/utils) 
 
+- To turn GAMA Git version to debug mode change variable of the Debug class like : `GLOBAL_OFF = false`
+
 - Turn on or off the debug for one class: `DEBUG.ON()` or `DEBUG.OFF()`
 
 - You can benchmark a method call using : `DEBUG.TIME("Title to log", () -> methodToBenchmark(...))`
