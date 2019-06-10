@@ -80,7 +80,7 @@ If you still want to install Oracle JDK 8 on your machine, heres some workaround
   * [For Debian based OS](https://askubuntu.com/questions/1136401/how-to-install-oracle-java-8-on-ubuntu-19-04)
   * [For Arch based OS](https://aur.archlinux.org/packages/jdk8)
 
-See [the troubleshooting page](Troubleshooting#Ubuntu) for more information on workaround for problems on Ubuntu.
+See [the troubleshooting page](Troubleshooting#on-ubuntu--linux-systems) for more information on workaround for problems on Ubuntu.
 
 #### Install the OpenJDK 8
 
@@ -92,9 +92,7 @@ Another solution will be to install OpenJDK, the free implementation under GNU G
 
 If you use a Debian based OS (Ubuntu, Linux Mint,  ...), you need to do:
 ```
-sudo add-apt-repository ppa:openjdk-r/ppa
-sudo apt-get update
-sudo apt-get install openjdk-8-jre
+sudo apt-get install openjdk-8-jdk
 ```
 
 If you use an Arch based OS (Manjaro, Antergos, ...), you need to do:
