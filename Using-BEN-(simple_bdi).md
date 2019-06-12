@@ -37,9 +37,9 @@ L[R<sub>i,j</sub>]=L[R<sub>i,j</sub>]+|L[R<sub>i,j</sub>]|(1-|L[R<sub>i,j</sub>]
 
 D[R<sub>i,j</sub>]=D[R<sub>i,j</sub>]+ a<sub>D</sub> (1-|D[R<sub>i,j</sub>]|)(mSE-mOE)
 
-S[R<sub>i,j</sub>]=S[R<sub>i,j</sub>]+ S[R<sub>i,j</sub>] * (1-S[R<sub>i,j</sub>]) * (\a<sub>S1</sub>} (sim-opp)/(NbKnow) -\a<sub>S2</sub>} mNeg))
+S[R<sub>i,j</sub>]=S[R<sub>i,j</sub>]+ S[R<sub>i,j</sub>] * (1-S[R<sub>i,j</sub>]) * (a<sub>S1</sub> (sim-opp)/(NbKnow) -a<sub>S2</sub> mNeg))
 
-F[R<sub>i,j</sub>]=F[R<sub>i,j</sub>](1+L[R<sub>i,j</sub>])
+F[R<sub>i,j</sub>]=F[R<sub>i,j</sub>] * (1+L[R<sub>i,j</sub>])
 
 ## Making Decision
 
