@@ -17,3 +17,5 @@ This page features all the descriptions for the running of the BEN architecture.
 Image principale, diagramme d'activité puis explication des prédicats + bases de donnée + perso, puis explication de chaque process dans chaque module (en reprenant thèse et article JAIR). Préciser les modifications entre l'implémentation et la théorie, donner des indications sur le codes quand cela est nécéssaire.
 
 ![activityDiagram](https://github.com/mathieuBourgais/ExampleModels/blob/master/activity%202019.png)
+
+## Predicates, knowledge and personality
