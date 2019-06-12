@@ -6,7 +6,11 @@
 
 BEN (Behavior with Emotions and Norms) is an agent architecture providing social agents with cognition, emotions, emotional contagion, personnality, social relations and norms. This work has been done during he phd of Mathieu Bourgais, funded by the ANR ACTEUR.
 
-This page features all the descriptions for the functionning of the BEN architecture. This page is updated with the version of BEN implemented in GAMA. To get more details on its implementation in GAMA, see operators related to BDI, BDI tutorials or GAML References/build-in architecture/BDI.
+The BEN architecture is accessible in GAMA through the use of the simple_bdi architecture when defining agents. This page indicates the theoretical running of BEN as well as the practicl way it has been implemented in GAMA.
 
+This page features all the descriptions for the running of the BEN architecture. This page is updated with the version of BEN implemented in GAMA. To get more details on its implementation in GAMA, see operators related to BDI, BDI tutorials or GAML References/build-in architecture/BDI.
 
+## The BEN architecture
+
+Image principal, diagramme d'activité puis explication des bases de donnée + perso, puis explication de chaque process dans chaque module (en reprenant thèse et article JAIR). Préciser les modifications entre l'implémentation et la théorie, donner des indications sur le codes quand cela est nécéssaire.
 
