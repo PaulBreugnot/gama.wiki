@@ -20,6 +20,10 @@ Image principale, diagramme d'activité puis explication des prédicats + bases 
 
 ## Predicates, knowledge and personality
 
+For example, the obedience used in the normative processes is computed as follows : 
+
+obedience = ((C+A)/2)<sup>1/2</sup>
+
 ## Perception
 
 ## Managing knowledges
