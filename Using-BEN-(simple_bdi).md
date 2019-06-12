@@ -24,7 +24,7 @@ Image principale, diagramme d'activité puis explication des prédicats + bases 
 
 ## Managing knowledges
 ### Emotional engine
-Joy_{i}(P_{j},j)} = Belief_{i}(P_{j}) \& Desire_{i}(P)
+Joy^(_i)(P^(_j),j) = Belief^(_i)(P^(_j)) \& Desire^(_i)(P)
 
 ## Making Decision
 
