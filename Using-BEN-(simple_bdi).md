@@ -19,3 +19,11 @@ Image principale, diagramme d'activité puis explication des prédicats + bases 
 ![activityDiagram](https://github.com/mathieuBourgais/ExampleModels/blob/master/activity%202019.png)
 
 ## Predicates, knowledge and personality
+
+## Perception
+
+## Managing knowledges
+
+## Making Decision
+
+## Dynamic knowledges
