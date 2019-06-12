@@ -24,9 +24,19 @@ Image principale, diagramme d'activité puis explication des prédicats + bases 
 
 ## Managing knowledges
 ### Emotional engine
+
 **Joy<sub>i</sub>(P<sub>j</sub>,j)** = Belief<sub>i</sub>(P<sub>j</sub>) \& Desire<sub>i</sub>(P)
+
 **Sadness<sub>i</sub>(P<sub>j</sub>,j)** = Belief<sub>i</sub>(P<sub>j</sub>) \& Desire<sub>i</sub>(not P)
 
+I[Em<sub>i</sub>(P)] = V[Belief<sub>i</sub>(P)] * V[Desire<sub>i</sub>(P)] * (1+(0,5-N))
+
+### Social Engine
+
+L[R<sub>i,j</sub>]=L[R<sub>i,j</sub>]+|L[R<sub>i,j</sub>]|(1-|L[R<sub>i,j</sub>]|)S[R<sub>i,j</sub>] +a<sub>L</sub> (1-|L[R<sub>i,j</sub>]|)(mPos-mNeg)
+
 ## Making Decision
+
+![cognitive engine](https://github.com/mathieuBourgais/ExampleModels/blob/master/cognitive%20engine.png)
 
 ## Dynamic knowledges
