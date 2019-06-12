@@ -35,6 +35,12 @@ I[Em<sub>i</sub>(P)] = V[Belief<sub>i</sub>(P)] * V[Desire<sub>i</sub>(P)] * (1+
 
 L[R<sub>i,j</sub>]=L[R<sub>i,j</sub>]+|L[R<sub>i,j</sub>]|(1-|L[R<sub>i,j</sub>]|)S[R<sub>i,j</sub>] +a<sub>L</sub> (1-|L[R<sub>i,j</sub>]|)(mPos-mNeg)
 
+D[R<sub>i,j</sub>]=D[R<sub>i,j</sub>]+ a<sub>D</sub> (1-|D[R<sub>i,j</sub>]|)(mSE-mOE)
+
+S[R_{i,j}]=S[R_{i,j}]+ S[R_{i,j}] \times (1-S[R_{i,j}]) \times (\alpha _{S1} \frac{sim-opp}{NbKnow} -\alpha _{S2} mNeg))
+
+F[R_{i,j}]=F[R_{i,j}](1+L[R_{i,j}])
+
 ## Making Decision
 
 ![cognitive engine](https://github.com/mathieuBourgais/ExampleModels/blob/master/cognitive%20engine.png)
