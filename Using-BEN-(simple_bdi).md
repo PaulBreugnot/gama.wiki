@@ -10,11 +10,17 @@ The BEN architecture is accessible in GAMA through the use of the simple_bdi arc
 
 This page features all the descriptions for the running of the BEN architecture. This page is updated with the version of BEN implemented in GAMA. To get more details on its implementation in GAMA, see operators related to BDI, BDI tutorials or GAML References/build-in architecture/BDI.
 
+_Préciser les modifications entre l'implémentation et la théorie, donner des indications sur le codes quand cela est nécéssaire._
+
 ## The BEN architecture
+
+The BEN Architecture used by agents to make a decision at each time step is represented by the image right bellow: 
 
 ![architectureBEN](https://github.com/mathieuBourgais/ExampleModels/blob/master/BEN%202019%20Angl.png)
 
-Image principale, diagramme d'activité puis explication des prédicats + bases de donnée + perso, puis explication de chaque process dans chaque module (en reprenant thèse et article JAIR). Préciser les modifications entre l'implémentation et la théorie, donner des indications sur le codes quand cela est nécéssaire.
+Each social agent has its own instance of the BEN architecture to make a decision. The architecture is composed of 4 main parts connected to the agent's knowledge bases, seated on the agent's personnality. Each part is made up of processes that are automatically computed (in blue) or which need to be manually defined by the modeler (in pink). Some of these processes are mandatory (in solid line) and some others are optional (in dotted line). This modularity enables each modeler to only use components that seem pertinent with the studied situation without creating heavy and useless computations.
+
+The Activity diagram bellow shows the order in which each module and each process is activated. The rest of this page explains in details how each process from each module works and what is the difference between the theoretical architecture and its implementation.
 
 ![activityDiagram](https://github.com/mathieuBourgais/ExampleModels/blob/master/activity%202019.png)
 
