@@ -23,6 +23,8 @@ Image principale, diagramme d'activité puis explication des prédicats + bases 
 ## Perception
 
 ## Managing knowledges
+### Emotional engine
+$$ Joy_{i}(P_{j},j)} = Belief_{i}(P_{j}) \& Desire_{i}(P)$$
 
 ## Making Decision
 
