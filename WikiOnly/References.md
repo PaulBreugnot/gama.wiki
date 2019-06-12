@@ -71,6 +71,8 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 ## Research papers that use GAMA as modeling/simulation support
 
 **2019**
+* [Mancheva, L., Adam, C., & Dugdale, J., 2019. Multi-agent geospatial simulation of human interactions and behaviour in bushfires. In International Conference on Information Systems for Crisis Reposnse and Management. In ISCRAM 2019 conference, Valencia, Spain.](https://www.researchgate.net/profile/Lyuba_Mancheva2/publication/333429109_Multi-agent_geospatial_simulation_of_human_interactions_and_behaviour_in_bushfires/links/5ced3774299bf109da75498d/Multi-agent-geospatial-simulation-of-human-interactions-and-behaviour-in-bushfires.pdf)
+
 * [Daudé, E., Chapuis, K., Taillandier, P., Tranouez, P., Caron, C., Drogoul, A., Gaudou, B., Rey-Coyrehourq, S., Saval, A., Zucker, J. D., 2019. ESCAPE: Exploring by Simulation Cities Awareness on Population Evacuation. In ISCRAM 2019 conference, Valencia, Spain.](https://hal.archives-ouvertes.fr/hal-02130387/document)
 
 * [Farias, G. P., Leitzke, B. S., Born, M. B., de Aguiar, M. S., Adamatti, D. F., 2019. Modelagem Baseada em Agentes para Analise de Recursos Hidricos. In the Workshop-School on Agents, Environments, and Applications (WESAAC), Florianopolis – Santa Catarina (Brazil).](https://gsigma.ufsc.br/wesaac2019/paper/WESAAC_2019_paper_10.pdf)
