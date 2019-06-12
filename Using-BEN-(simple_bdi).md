@@ -25,6 +25,7 @@ Image principale, diagramme d'activité puis explication des prédicats + bases 
 ## Managing knowledges
 ### Emotional engine
 **Joy<sub>i</sub>(P<sub>j</sub>,j)** = Belief<sub>i</sub>(P<sub>j</sub>) \& Desire<sub>i</sub>(P)
+**Sadness<sub>i</sub>(P<sub>j</sub>,j)** = Belief<sub>i</sub>(P<sub>j</sub>) \& Desire<sub>i</sub>(not P)
 
 ## Making Decision
 
