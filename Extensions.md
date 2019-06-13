@@ -1,6 +1,6 @@
 # Extensions
 
-Here's the community list of existing extensions. Feel free to add your.
+Here's the community list of existing extensions. Feel free to add yours.
 
 If you want to add your extension, please follow this structure : 
 - A title (the name of your extension)
@@ -8,6 +8,6 @@ If you want to add your extension, please follow this structure :
 - An image (optional)
 - A link (to your website, a download page or whatever relevant link)
 
-Thanks !
+Thanks!
 
 ## RAMA
