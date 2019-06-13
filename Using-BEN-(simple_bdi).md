@@ -26,6 +26,38 @@ The Activity diagram bellow shows the order in which each module and each proces
 
 ## Predicates, knowledge and personality
 
+In BEN, an agent represents its environment through the concept of predicates.
+
+A predicate represents information about the world. This means it may represent a situation, an event or an action, depending on the context. As the goal is to create behaviors for agents in a social environment, that is to say taking actions performed by other agents into account with facts from the environment in the decision making process, an information _P_ caused by an agent _j_ with an associated list of value _V_ is represented by **P<sub>j</sub>(V)**. A predicate **P** represents an information caused by any or none agent, with no particular value associated. The opposite of a predicate _P_ is defined as **not P**.
+
+### Cognitive mental states
+
+Through the architecture, an agent manipulates cognitive mental states to make a decision; they constitute the agent's mind. A cognitive mental state possessed by the agent $i$ is represented by **M<sub>i</sub>(PMEm,Val,Li)** with the following meaning: 
+
+* **M**: the modality indicating the type of the cognitive mental state (e.g. a belief).
+* **PMEm**: the object with which the cognitive mental state relates. It can be a predicate, another cognitive mental state, or an emotion.
+* **Val**: a real value which meaning depends on the modality.
+* **Li**: a lifetime value indicating the time before the cognitive mental state is forgotten.
+
+
+A cognitive mental state with no particular value and no particular lifetime is written **M<sub>i</sub>(PMEm)**. **Val[M<sub>i</sub>(PMEm)]** represents the value attached to a particular cognitive mental state and **Li[M<sub>i</sub>(PMEm)]** represents its lifetime.
+
+The cognitive part of BEN is based on the BDI paradigm \cite{bratman1987Intentions} in which agents have a belief base, a desire base and an intention base to store the cognitive mental states about the world. In order to connect cognition with other social features, the architectures outlines a total of 6 different modalities which are defined as follows:
+
+* **Belief**: represents what the agent knows about the world. The value attached to this mental state indicates the strength of the belief.
+* **Uncertainty**: represents an uncertain information about the world. The value attached to this mental state indicates the importance of the uncertainty.
+* **Desire**: represents a state of the world the agent wants to achieve. The value attached to this mental state indicates the priority of the desire.
+* **Intention**: represents a state of the world the agent is committed to achieve. The value attached to this mental state indicates the priority of the intention.
+* **Ideal**: represents an information socially judged by the agent. The value attached to this mental state indicates the praiseworthiness value of the ideal about P. It can be positive (the ideal about P is praiseworthy) or negative (the ideal about P is blameworthy).
+* **Obligation**: represents a state of the world the agent has to achieve. The value attached to this mental state indicates the priority of the obligation.
+
+
+### Emotions
+
+### Social relations
+
+### Personality and additionnal variables
+
 For example, the obedience used in the normative processes is computed as follows : 
 
 obedience = ((C+A)/2)<sup>1/2</sup>
@@ -54,5 +86,9 @@ F[R<sub>i,j</sub>]=F[R<sub>i,j</sub>] * (1+L[R<sub>i,j</sub>])
 ## Making Decision
 
 ![cognitive engine](https://github.com/mathieuBourgais/ExampleModels/blob/master/cognitive%20engine.png)
+
+### Defining plans
+
+### Defining norms
 
 ## Dynamic knowledges
