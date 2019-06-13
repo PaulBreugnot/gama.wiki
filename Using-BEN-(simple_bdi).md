@@ -30,7 +30,9 @@ In BEN, an agent represents its environment through the concept of predicates.
 
 A predicate represents information about the world. This means it may represent a situation, an event or an action, depending on the context. As the goal is to create behaviors for agents in a social environment, that is to say taking actions performed by other agents into account with facts from the environment in the decision making process, an information _P_ caused by an agent _j_ with an associated list of value _V_ is represented by **P<sub>j</sub>(V)**. A predicate **P** represents an information caused by any or none agent, with no particular value associated. The opposite of a predicate _P_ is defined as **not P**.
 
-In GAML, the simple_bdi architecture adds a new type called _predicate_ which is made of a name (mandatory), a map of values (optional) an agent causing it (optional) and a truth value (optional, by default at true). To manipulate these predicates, there are operators like set_agent_cause, set_truth, with_values and add_values to modify the corresponding attribute of a given predicate (with_value chages all the map of values while add_values enables to add a new value without changing the rest of the map).
+In GAML, the simple_bdi architecture adds a new type called _predicate_ which is made of a name (mandatory), a map of values (optional) an agent causing it (optional) and a truth value (optional, by default at true). To manipulate these predicates, there are operators like **set_agent_cause**, **set_truth**, **with_values** and **add_values** to modify the corresponding attribute of a given predicate (with_value chages all the map of values while add_values enables to add a new value without changing the rest of the map). These values can be accessed with operators **get_agent_cause**, **get_truth**, **get_values**. An operator **not** is also edfine for predicates.
+
+Below is an example of how to define predicates in GAML: 
 
 ```
 predicate a <- new_predicate("test");
@@ -61,6 +63,19 @@ The cognitive part of BEN is based on the BDI paradigm \cite{bratman1987Intentio
 * **Ideal**: represents an information socially judged by the agent. The value attached to this mental state indicates the praiseworthiness value of the ideal about P. It can be positive (the ideal about P is praiseworthy) or negative (the ideal about P is blameworthy).
 * **Obligation**: represents a state of the world the agent has to achieve. The value attached to this mental state indicates the priority of the obligation.
 
+In GAML, mental states are manipulated thanks to add, remove and get actions related to each modality: add_belief, remove_belief, get_belief, add_desire, remove_desire ...
+Then, operators enables to acces or modify each attribute of a given mental state: get_predicate, set_predicate, gat_strength, set_strength, get_lifetime, set_lifetimre, etc.
+
+Below is an exemple of code in GAML concerning cognitive mental states: 
+
+```
+reflex testCognition{
+    predicate a <- new_predicate("test");
+    do add_belief(a,strength1,lifetime1);
+    mental_state b <- get_uncertainty(a);
+    int c <- get_lifetime(b);
+}
+```
 
 ### Emotions
 
