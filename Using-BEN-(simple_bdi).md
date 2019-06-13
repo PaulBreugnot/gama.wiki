@@ -63,8 +63,8 @@ The cognitive part of BEN is based on the BDI paradigm \cite{bratman1987Intentio
 * **Ideal**: represents an information socially judged by the agent. The value attached to this mental state indicates the praiseworthiness value of the ideal about P. It can be positive (the ideal about P is praiseworthy) or negative (the ideal about P is blameworthy).
 * **Obligation**: represents a state of the world the agent has to achieve. The value attached to this mental state indicates the priority of the obligation.
 
-In GAML, mental states are manipulated thanks to add, remove and get actions related to each modality: add_belief, remove_belief, get_belief, add_desire, remove_desire ...
-Then, operators enables to acces or modify each attribute of a given mental state: get_predicate, set_predicate, gat_strength, set_strength, get_lifetime, set_lifetimre, etc.
+In GAML, mental states are manipulated thanks to add, remove and get actions related to each modality: **add_belief**, **remove_belief**, **get_belief**, **add_desire**, **remove_desire** ...
+Then, operators enables to acces or modify each attribute of a given mental state: **get_predicate**, **set_predicate**, **get_strength**, **set_strength**, **get_lifetime**, **set_lifetime**, etc.
 
 Below is an exemple of code in GAML concerning cognitive mental states: 
 
@@ -78,6 +78,17 @@ reflex testCognition{
 ```
 
 ### Emotions
+
+In BEN, the definition of emotions is based on the OCC theory of emotions (Ortony, 90). According to this theory, an emotion is a valued answer to the appraisal of a situation. Once again, as the agents are taken into consideration in the context of a society and should act depending on it, the definition of an emotion needs to contain the agent causing it. 
+Thus, an emotion is represented by **Em<sub>i</sub>(P,Ag,I,De)** with the following elements :
+
+* **Em<sub>i</sub>**: the name of the emotion felt by agent _i_.
+* **P**: the predicate representing the fact about which the emotion is expressed.
+* **Ag**: the agent causing the emotion.
+* **I**: the intensity of the emotion.
+* **De**: the decay withdrawn from the emotion's intensity at each time step.
+
+An emotion with any intensity and any decay is represented by \textbf{Em$_{i}$(P,Ag)} and an emotion caused by any agent is written **{Em<sub>i</sub>(P)**. **I[Em<sub>i</sub>(P,Ag)]** stands for the intensity of a particular emotion and **De[Em<sub>i</sub>(P,Ag)]** stands for its decay value.
 
 ### Social relations
 
