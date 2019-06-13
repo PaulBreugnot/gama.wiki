@@ -90,7 +90,31 @@ Thus, an emotion is represented by **Em<sub>i</sub>(P,Ag,I,De)** with the follow
 
 An emotion with any intensity and any decay is represented by \textbf{Em$_{i}$(P,Ag)} and an emotion caused by any agent is written **{Em<sub>i</sub>(P)**. **I[Em<sub>i</sub>(P,Ag)]** stands for the intensity of a particular emotion and **De[Em<sub>i</sub>(P,Ag)]** stands for its decay value.
 
+In GAML, emotions are manipulated thanks to add_emotion, remove_emotion and get_emotion actions and attributes of an emotion are manipulated with set and get operators (set_intensity, set_about, set_decay, set_agent_cause, get_intensity, get_about, get_decay, get_agent_cause)
+
+Below is an exemple of code in GAML concerning cognitive mental states: 
+
+```
+reflex testEmotion{
+    predicate a <- new_predicate("test");
+    do add_emotion("hope",a);
+    do add_emotion("joy",a,intesity1,decay1);
+    float c <- get_intensity(get_emotion(new_emotion("joy",a)));
+}
+```
+
 ### Social relations
+
+As people create social relations when living with other people and change their behavior based on these relationships, the BEN architecture makes it possible to describe social relations in order to use them in agents' behavior. Based on the research carried out by Svennevig (2000), a social relation is described by using a finite set of variables. Svennevig identifies a minimal set of four variables : liking, dominance, solidarity and familiarity. A trust variable is added to interact with the enforcement of social norms. Therefore, in BEN, a social relation between agent _i_ and agent _j_ is expressed as **R<sub>i,j</sub>(L,D,S,F,T)** with the following elements:
+
+* **R**: the identifier of the social relation.
+* **L**: a real value between -1 and 1 representing the degree of liking with the agent concerned by the link. A value of -1 indicates that agent _j_ is hated, a value of 1 indicates that agent _j_ is liked.
+* **D**: a real value between -1 and 1 representing the degree of power exerted on the agent concerned by the link. A value of -1 indicates that agent _j_ is dominating, a value of 1 indicates that agent _j_ is dominated.
+* **S**: a real value between 0 and 1 representing the degree of solidarity with the agent concerned by the link. A value of 0 indicates that there is no solidarity with agent _j_, a value of 1 indicates a complete solidarity with agent _j_.
+* **F**: a real value between 0 and 1 representing the degree of familiarity with the agent concerned by the link. A value of 0 indicates that there is no familiarity with agent _j_, a value of 1 indicates a complete familiarity with agent _j_.
+* **T**: a real value between -1 and 1 representing the degree of trust with the agent _j_. A value of -1 indicates doubts about agent _j_ while a value of 1 indicates complete trust with agent _j_. The trust value does not evolve automatically in accordance with emotions.
+
+With this definition, a social relation is not necessarily symmetric, which means R<sub>i,j</sub>(L,D,S,F,T) is not equal by definition to R<sub>i,j</sub>(L,D,S,F,T). **L[R<sub>i,j</sub>]** stands for the liking value of the social relation between agent _i_ and agent _j_, **D[<sub>i,j</sub>]** stands for its dominance value, **S[R<sub>i,j</sub>]** for its solidarity value, **F[R<sub>i,j</sub>]** represents its familiarity value and **T[R<sub>i,j</sub>]** its trust value.
 
 ### Personality and additionnal variables
 
