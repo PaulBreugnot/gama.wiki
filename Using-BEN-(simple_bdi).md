@@ -30,6 +30,16 @@ In BEN, an agent represents its environment through the concept of predicates.
 
 A predicate represents information about the world. This means it may represent a situation, an event or an action, depending on the context. As the goal is to create behaviors for agents in a social environment, that is to say taking actions performed by other agents into account with facts from the environment in the decision making process, an information _P_ caused by an agent _j_ with an associated list of value _V_ is represented by **P<sub>j</sub>(V)**. A predicate **P** represents an information caused by any or none agent, with no particular value associated. The opposite of a predicate _P_ is defined as **not P**.
 
+In GAML, the simple_bdi architecture adds a new type called _predicate_ which is made of a name (mandatory), a map of values (optional) an agent causing it (optional) and a truth value (optional, by default at true). To manipulate these predicates, there are operators like set_agent_cause, set_truth, with_values and add_values to modify the corresponding attribute of a given predicate (with_value chages all the map of values while add_values enables to add a new value without changing the rest of the map).
+
+```
+predicate a <- new_predicate("test");
+predicate a <- new_predicate("test",["value1"::10]);
+predicate b <- new_predicate("test",agentBob);
+predicate c <- new_predicate("test",false);
+predicate d <- new_predicate("test",agenBob,false);
+```
+
 ### Cognitive mental states
 
 Through the architecture, an agent manipulates cognitive mental states to make a decision; they constitute the agent's mind. A cognitive mental state possessed by the agent $i$ is represented by **M<sub>i</sub>(PMEm,Val,Li)** with the following meaning: 
