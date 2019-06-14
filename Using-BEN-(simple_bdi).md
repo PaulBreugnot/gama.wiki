@@ -168,6 +168,36 @@ With the same idea, all the parameters required by each process are linked to th
 
 ## Perception
 
+The first step of BEN is the perception of the environment. This module is used to connect the environment to the knowledge of the agent, transforming information from the world into cognitive mental states, emotions or social links but also used to apply sanctions during the enforcement of norms from other agents. 
+
+Below is an example of code to define a perception in GAML : 
+
+```
+perceive target:fireArea in: 10{
+	...
+}
+```
+
+The first process in this perception consists in **adding beliefs** about the world. During this phase, information from the environment is transformed into predicates which are included in beliefs or uncertainties and then added to the agent's knowledge bases. This process enables the agent to update its knowledge about the world. From the modeler's point of view, it is only necessary to specify which information is transformed into which predicate. The addition of a belief _Belief<sub>A</sub>(X)_ triggers multiple processes : 
+
+* it removes _Belief<sub>A</sub>(non X)_.
+* it removes _Intention<sub>A</sub>(X)_.
+* it removes _Desire<sub>A</sub>(X)_ if _Intention<sub>A</sub>(X)_ has just been removed.
+* it removes _Uncertainty<sub>A</sub>(X)_ or _Uncertainty<sub>A</sub>(non X)_.
+* it removes _Obligation<sub>A</sub>(X)_.
+\end{itemize}
+
+In GAML, the _focus_ statement ease the use of this process. Below is an example that adds a belief and an uncertainty with the focus statement during a perception: 
+
+```
+perceive target:fireArea in: 10{
+	focus fireLocation var:location priority:10;
+	focus hazardLocation var:location priority:1 is_uncertain:true;
+}
+```
+
+
+
 ## Managing knowledges
 ### Emotional engine
 
