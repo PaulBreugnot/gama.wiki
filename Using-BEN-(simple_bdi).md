@@ -116,6 +116,19 @@ As people create social relations when living with other people and change their
 
 With this definition, a social relation is not necessarily symmetric, which means R<sub>i,j</sub>(L,D,S,F,T) is not equal by definition to R<sub>i,j</sub>(L,D,S,F,T). **L[R<sub>i,j</sub>]** stands for the liking value of the social relation between agent _i_ and agent _j_, **D[<sub>i,j</sub>]** stands for its dominance value, **S[R<sub>i,j</sub>]** for its solidarity value, **F[R<sub>i,j</sub>]** represents its familiarity value and **T[R<sub>i,j</sub>]** its trust value.
 
+In GAML, social relations are manipulated with add_social_link, remove_social_link and get_social_link actions. Each feature of a social link is accessible with set and gt operators (set_agent, get_agent, set_liking, get_liking, set_dominance, etc.)
+
+Below is an exemple of code to manipulates social relations in GAML:
+
+```
+reflex testSocialRelations{
+    do add_social_relation(new_social_relation(agentAlice));
+    do add_social_relation(new_social_relation(agentBob,0.5,-0.3,0.2,0.1,0.8));
+    float a <- get_liking(get_social_relation(new_social_relation(agentBob)));
+    set_dominance(get_social_relation(new_social_relation(agentBob)),0.3);
+}
+```
+
 ### Personality and additionnal variables
 
 For example, the obedience used in the normative processes is computed as follows : 
