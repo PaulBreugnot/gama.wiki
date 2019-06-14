@@ -10,8 +10,6 @@ The BEN architecture is accessible in GAMA through the use of the simple_bdi arc
 
 This page features all the descriptions for the running of the BEN architecture. This page is updated with the version of BEN implemented in GAMA. To get more details on its implementation in GAMA, see operators related to BDI, BDI tutorials or GAML References/build-in architecture/BDI.
 
-_Préciser les modifications entre l'implémentation et la théorie, donner des indications sur le codes quand cela est nécéssaire._
-
 ## The BEN architecture
 
 The BEN Architecture used by agents to make a decision at each time step is represented by the image right bellow: 
@@ -131,9 +129,42 @@ reflex testSocialRelations{
 
 ### Personality and additionnal variables
 
-For example, the obedience used in the normative processes is computed as follows : 
+In order to define personality traits, BEN relies on the OCEAN model (McCrae, 1992), also known as the big five factors model.
+In the BEN architecture, this model is represented through a vector of five values between 0 and 1, with 0.5 as the neutral value. The five personality traits are:
+
+* **O**: represents the openness of someone. A value of 0 stands for someone narrow-minded, a value of 1 stands for someone open-minded.
+* **C**: represents the consciousness of someone. A value of 0 stands for someone impulsive, a value of 1 stands for someone who acts with preparations.
+* **E**: represents the extroversion of someone. A value of 0 stands for someone shy, a value of 1 stands for someone extrovert.
+* **A**: represents the agreeableness of someone. A value of 0 stands for someone hostile, a value of 1 stands for someone friendly.
+* **N**: represents the degree of control someone has on his/her emotions, called neurotism. A value of 0 stands for someones neurotic, a value of 1 stands for someone calm.
+
+In GAML, these variables are build-in attributes of agents using the simple_bdi control architecture. They are called _openness_, _conscientiousness_, _extroversion_, _agreeableness_ and _neurotism_.
+
+With BEN, the agent has variables related to some of the social features. The idea behind the BEN architecture is to connect these variables to the personality module and in particular to the five dimensions of the OCEAN model in order to reduce the number of parameters which need to be entered by the user. These additional variables are : 
+
+* The probability to keep the current plan.
+* The probability to keep the current intention.
+* A charisma value linked to the emotional contagion process.
+* An emotional receptivity value linked to the emotional contagion.
+* An obedience value used by the normative engine.
+
+With the cognition, the agent has two parameters representing the probability to randomly remove the current plan or the current intention in order to check whether there could be a better plan or a better intention in the current context. These two values are connected to the consciousness components of the OCEAN model as it describes the tendency of the agent to prepare its actions (with a high value) or act impulsively (with a low value).
+
+Probability Keeping Plans = C<sup>1/2<sup>
+
+Probability Keeping Intentions = C<sup>1/2<sup>
+
+For the emotional contagion, the process (presented later) requires charisma (Ch) and emotional receptivity (R) to be defined for each agent. In BEN, charisma is related to the capacity of expression, which is related to the extroversion of the OCEAN model, while the emotional receptivity is related to the capacity to control the emotions, which is expressed with the neurotism value of OCEAN.
+
+Ch = E 
+
+R = 1-N
+
+With the concept of norms, the agent has a value of obedience between 0 and 1, which indicates its tendency to follow laws, obligations and norms. According to research in psychology, which tried to explain the behavior of people participating in a recreation of the Milgram's experiment (Begue, 2015), obedience is linked with the notions of consciousness and agreeableness which gives the following equation:
 
 obedience = ((C+A)/2)<sup>1/2</sup>
+
+With the same idea, all the parameters required by each process are linked to the OCEAN model.
 
 ## Perception
 
