@@ -180,7 +180,7 @@ perceive target:fireArea in: 10{
 
 The first process in this perception consists in **adding beliefs** about the world. During this phase, information from the environment is transformed into predicates which are included in beliefs or uncertainties and then added to the agent's knowledge bases. This process enables the agent to update its knowledge about the world. From the modeler's point of view, it is only necessary to specify which information is transformed into which predicate. The addition of a belief _Belief<sub>A</sub>(X)_ triggers multiple processes : 
 
-* it removes _Belief<sub>A</sub>(non X)_.
+* it removes _Belief<sub>A</sub>(not X)_.
 * it removes _Intention<sub>A</sub>(X)_.
 * it removes _Desire<sub>A</sub>(X)_ if _Intention<sub>A</sub>(X)_ has just been removed.
 * it removes _Uncertainty<sub>A</sub>(X)_ or _Uncertainty<sub>A</sub>(non X)_.
