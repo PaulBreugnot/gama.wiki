@@ -275,6 +275,8 @@ species miner skills: [moving] control:simple_bdi {
 
 Using the same idea, modelers can define *laws*. These laws enable the creation of obligations in a given context based on the newest beliefs created by the agent through its perception or its inference rules. The modelers also needs to indicate an obedience threshold and if the agent's obedience value is below that threshold, the law is violated. If the law is activated, the obligation is added to the agent's cognitive mental state bases. The definition of laws makes it possible to create a behavior based on obligations imposed upon the agent.
 
+Below is an example of the definition of a _law_ statement in GAML:
+
 ```
 law belief: new_predicate("testA") new_obligation:new_predicate("testB") threshold:thresholdLaw;
 ```
