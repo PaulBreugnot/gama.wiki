@@ -255,6 +255,30 @@ species miner skills: [moving] control:simple_bdi {
 ```
 
 ## Managing knowledges
+The second step of the architecture, corresponding to the module number 2 , consists in managing the agent's knowledge. This means updating the knowledge bases according to the latest perceptions, adding new desires, new obligations, new emotions or updating social relations, for example.
+
+Modelers have to use *inference rules* for this purpose. Theses rules are triggered by a new belief, a new uncertainty or a new emotion, in a certain context, and may add or remove any cognitive mental state or emotion indicated by the user. Using multiple inference rules helps the agent to adapt its mind to the situation perceived without removing all its older cognitive mental states or emotions, thus enabling the creation of a cognitive behavior. These inference rules enable to link manually the various dimensions of an agent, for example creating desires depending on emotions, social relations and personality.
+
+In GAML, the _rule_ statement enables to define inference rules: 
+
+```
+species miner skills: [moving] control:simple_bdi {
+	...
+    perceive target:miner in:viewdist {
+		...
+    }
+	...
+    rule belief:new_predicate("testA") new_desire:new_predicate("testB");
+	
+}
+```
+
+Using the same idea, modelers can define *laws*. These laws enable the creation of obligations in a given context based on the newest beliefs created by the agent through its perception or its inference rules. The modelers also needs to indicate an obedience threshold and if the agent's obedience value is below that threshold, the law is violated. If the law is activated, the obligation is added to the agent's cognitive mental state bases. The definition of laws makes it possible to create a behavior based on obligations imposed upon the agent.
+
+```
+law belief: new_predicate("testA") new_obligation:new_predicate("testB") threshold:thresholdLaw;
+```
+
 ### Emotional engine
 
 **Joy<sub>i</sub>(P<sub>j</sub>,j)** = Belief<sub>i</sub>(P<sub>j</sub>) \& Desire<sub>i</sub>(P)
