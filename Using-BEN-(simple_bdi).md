@@ -234,7 +234,25 @@ Finally, the agent may *apply sanctions* through the norm enforcement of other a
 
 A norm is considered violated when its context is verified, and yet the agent chose another norm or another plan to execute because it decided to disobey. A law is considered violated when its context is verified, but the agent disobeyed it, not creating the corresponding obligation. Finally, an obligation is considered violated if the agent did not execute the corresponding norm because it chose to disobey.
 
+Below is an example of how to define an enforcement in GAML:
 
+```
+species miner skills: [moving] control:simple_bdi {
+	...
+	perceive target:miner in:viewdist {
+		myself.agent_perceived<-self;
+		enforcement norm:"share_information" sanction:"sanctionToNorm" reward:"rewardToNorm";
+	}
+		
+	sanction sanctionToNorm{
+		do change_liking(agent_perceived,-0.1);
+	}	
+	
+	sanction rewardToNorm{
+		do change_liking(agent_perceived,0.1);
+	}
+}
+```
 
 ## Managing knowledges
 ### Emotional engine
