@@ -191,8 +191,10 @@ In GAML, the _focus_ statement ease the use of this process. Below is an example
 
 ```
 perceive target:fireArea in: 10{
-	focus fireLocation var:location priority:10;
-	focus hazardLocation var:location priority:1 is_uncertain:true;
+	focus id:"fireLocation" var:location strength:10.0;
+        //is equivalent to ask myself {do add_belief(new_predicate("fireLocation",["location_value"::myself.location],10.0);}
+	focus id:"hazardLocation" var:location strength:1.0 is_uncertain:true;
+        //is equivalent to ask myself {do add_uncertainty(new_predicate("hazardLocation",["location_value"::myself.location],1.0);}
 }
 ```
 
