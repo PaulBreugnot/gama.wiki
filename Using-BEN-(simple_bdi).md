@@ -183,7 +183,7 @@ The first process in this perception consists in **adding beliefs** about the wo
 * it removes _Belief<sub>A</sub>(not X)_.
 * it removes _Intention<sub>A</sub>(X)_.
 * it removes _Desire<sub>A</sub>(X)_ if _Intention<sub>A</sub>(X)_ has just been removed.
-* it removes _Uncertainty<sub>A</sub>(X)_ or _Uncertainty<sub>A</sub>(non X)_.
+* it removes _Uncertainty<sub>A</sub>(X)_ or _Uncertainty<sub>A</sub>(not X)_.
 * it removes _Obligation<sub>A</sub>(X)_.
 \end{itemize}
 
@@ -198,7 +198,24 @@ perceive target:fireArea in: 10{
 }
 ```
 
+The *emotional contagion* enables the agent to update its emotions according to the emotions of other agents perceived. The modeler has to indicate the emotion triggering the contagion, the emotion created in the perceiving agent and the threshold of this contagion; the charisma (Ch) and receptivity (R) values are automatically computed as explained previously. The contagion from agent _i_ to agent _j_ occurs only if _Ch<sub>i</sub> x R<sub>j</sub>_ is superior or equal to the threshold, which value is 0.25 by default. Then, the presence of the trigger emotion in the perceived agent is checked in order to create the emotion indicated.
 
+The intensity and decay value of the emotion acquired by contagion are automaticaly computed. 
+
+If Em<sub>j</sub>(P) already exists : _I[Em<sub>j</sub>(P)] = I[Em<sub>j</sub>(P)] + I[Em<sub>i</sub>(P)] x Ch<sub>i</sub> x R<sub>j</sub>_ and _De[Em<sub>j</sub>(P)] = De[Em<sub>i</sub>(P)] if I[Em<sub>i</sub>(P)] > I[Em<sub>j</sub>(P)]_ or _De[Em<sub>j</sub>(P)] = De[Em<sub>j</sub>(P)] if I[Em<sub>j</sub>(P)] > I[Em<sub>i</sub>(P)]_. 
+
+If Em<sub>j</sub>(P) does not already exist : _I[Em<sub>j</sub>(P)] = I[Em<sub>i</sub>(P)] x Ch<sub>i</sub> x R<sub>j</sub>_ and _De[Em<sub>j</sub>(P)] = De[Em<sub>i</sub>(P)]_.
+
+In GAML, _emotional\_contagion_ statement helps defining an emotional contagion during a perception, as shown below: 
+
+```
+perceive target:otherHumanAgents in: 10{
+    emotional_contagion emotion_detected:fearFire threshold:contagionThreshold;
+    //creates the detected emotion, if detected, in the agent doing the perception.
+    emotional_contagion emotion_detected:joyDance emotion_created:joyPartying;
+    //creates the emotion "joyPartying", if emotion "joyDance" is detected in the perceived agent.
+}
+```
 
 ## Managing knowledges
 ### Emotional engine
