@@ -8,7 +8,7 @@ In this mode, GAMA can only be used to run experiments and that editing or manag
 
 * [Headless Mode](#headless-mode)
 	* [Command](#command)
-		* [Shell Script](#shell-script)
+		* [Bash Script](#bash-script)
 		* [Java Command](#java-command)
 	* [Experiment Input File](#experiment-input-file)
 		* [Heading](#heading)
