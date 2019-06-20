@@ -25,11 +25,11 @@ In this mode, GAMA can only be used to run experiments and that editing or manag
 
 There are two ways to run a GAMA experiment in headless mode: using a dedicated shell script (recommended) or directly from the command line. These commands take 2 arguments: an experiment file and an output directory.
 
-### Shell Script
+### Bash Script
 It can be found in the `headless` directory located inside `Gama`. Its name is `gama-headless.sh` on MacOSX and Linux, and `gama-headless.bat` on Windows.
 
 ```
- sh gama-headless.sh [m/c/t/hpc/v] $1 $2
+ bash gama-headless.sh [m/c/t/hpc/v] $1 $2
 ```
 
 * with:
@@ -46,7 +46,7 @@ It can be found in the `headless` directory located inside `Gama`. Its name is `
 * For example (using the provided sample), navigate in your terminal to the `headless` folder inside your GAMA root folder and type:
 
 ```
-sh gama-headless.sh samples/predatorPrey.xml outputHeadLess
+bash gama-headless.sh samples/predatorPrey.xml outputHeadLess
 ```
 
 As specified in **predatorPrey.xml**, this command runs the prey - predator model for 1000 steps and record a screenshot of the main display every 5 steps. The screenshots are recorded in the directory `outputHeadLess` (under the GAMA root folder).
