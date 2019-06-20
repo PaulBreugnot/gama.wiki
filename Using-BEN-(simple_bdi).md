@@ -217,6 +217,25 @@ perceive target:otherHumanAgents in: 10{
 }
 ```
 
+During the perception, the agent has the possibility of *creating social relations* with other perceived agents. The modeler indicates the initial value for each component of the social link, as explained previously. By default, a neutral relation is created, with each value of the link at 0.0. Social relations can also be defined before the start of the simulation, to indicate that an agent has links with other agents at the start of simulation, like links with friends or family members.
+
+In GAML, the _socialize_ statement help creating dynamicaly new social relations, as shown below:
+
+```
+perceive target:otherHumanAgents in: 10{
+    socialize;
+    //creates a neutral relation
+    socialize dominance: -0.8 familiarity:0.2 when: isBoss;
+    //example of a social link with precise values for some of its dimensions in a certain context
+}
+```
+
+Finally, the agent may *apply sanctions* through the norm enforcement of other agents perceived. The modeler needs to indicate which modality is enforced and the sanction and reward used in the process. Then, the agent checks if the norm, the obligation, or the law, is violated, applied or not activated by the perceived agent. Notions of norms laws and obligations and how they work are explained later in this ocument.
+
+A norm is considered violated when its context is verified, and yet the agent chose another norm or another plan to execute because it decided to disobey. A law is considered violated when its context is verified, but the agent disobeyed it, not creating the corresponding obligation. Finally, an obligation is considered violated if the agent did not execute the corresponding norm because it chose to disobey.
+
+
+
 ## Managing knowledges
 ### Emotional engine
 
