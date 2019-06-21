@@ -282,6 +282,15 @@ law belief: new_predicate("testA") new_obligation:new_predicate("testB") thresho
 ```
 
 ### Emotional engine
+BEN enables the agent to get emotions about its cognitive mental states. This *addition of emotions* is based on the OCC model (Ortony, 1990) and its logical formalism (Adam, 2007), which has been proposed to integrate the OCC model in a BDI formalism.
+
+According to the OCC theory, emotions can be split into three groups: emotions linked to events, emotions linked to people and actions performed by people, and emotions linked to objects.
+In BEN, as the focus is on relations between social agents, only the first two groups of emotions (emotions linked to events and people) are considered.
+
+The twenty emotions defined in this paper can be divided into seven groups depending on their relations with mental states: emotions about beliefs, emotions about uncertainties, combined emotions about uncertainties, emotions about other agents with a positive liking value, emotions about other agents with a negative liking value, emotions about ideals and combined emotions about ideals.
+All the initial intensities and decay value are computed using the OCEAN model and the value attached to the concerned mental states.
+
+The emotions about beliefs are joy and sadness and are expressed this way: 
 
 **Joy<sub>i</sub>(P<sub>j</sub>,j)** = Belief<sub>i</sub>(P<sub>j</sub>) \& Desire<sub>i</sub>(P)
 
