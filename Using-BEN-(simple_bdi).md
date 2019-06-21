@@ -312,13 +312,66 @@ I[Em<sub>i</sub>(P)] = V[Uncertainty<sub>i</sub>(P)] x V[Desire<sub>i</sub>(P)] 
 Combined emotions about uncertainties are emotions built upon fear and hope. They appear when an uncertainty is replaced by a belief, transforming fear and hope into satisfaction, disappointment, relief or fear confirmed and they are defined this way:
 
 * **Satisfaction<sub>i</sub>(P<sub>j</sub>,j)** = Hope<sub>i</sub>(P<sub>j</sub>,j) \& Belief<sub>i</sub>(P<sub>j</sub>)
-* **Disappointment<sub>i</sub>(P<sub>j</sub>,j)** = Hope<sub>i</sub>(P<sub>j</sub>,j) \& \mbox{Belief<sub>i</sub>(not P<sub>j</sub>)
+* **Disappointment<sub>i</sub>(P<sub>j</sub>,j)** = Hope<sub>i</sub>(P<sub>j</sub>,j) \& Belief<sub>i</sub>(not P<sub>j</sub>)
 * **Relief<sub>i</sub>(P<sub>j</sub>,j)** = Fear<sub>i</sub>(P<sub>j</sub>,j) \& Belief<sub>i</sub>(not P<sub>j</sub>)
 * **Fear confirmed<sub>i</sub>(P<sub>j</sub>,j)** = Fear<sub>i</sub>(P<sub>j</sub>,j) \& Belief<sub>i</sub>(P<sub>j</sub>)
 
 Their initial intensity is computed according to the following equation with Em'<sub>i</sub>(P) the emotion of fear/hope.
 
-I[Em<sub>i</sub>(P)] = V[Belief<sub>i</sub>(P)] \times I[Em'<sub>i</sub>(P)]
+I[Em<sub>i</sub>(P)] = V[Belief<sub>i</sub>(P)] x I[Em'<sub>i</sub>(P)]
+
+On top of that, according to the logical formalism (Adam, 2007), four inference rules are triggered by these emotions:
+
+* The creation of **fear confirmed** or the creation of **relief** will replace the emotion of **fear**.
+* The creation of **satisfaction** or the creation of **disappointment** will replace a **hope** emotion.
+* The creation of **satisfaction** or **relief** leads to the creation of **joy**.
+* The creation of **disappointment** or **fear confirmed** leads to the creation of **sadness**.
+
+The emotions about other agents with a positive liking value are emotions related to emotions of other agents which are in a the social relation base with a positive liking value on that link. They are the emotions called "happy for" and "sorry for" which are defined this way : 
+
+* **Happy for<sub>i</sub>(P,j)** = L[R<sub>i,j</sub>]>0 \& Joy<sub>j</sub>(P)
+* **Sorry for<sub>i</sub>(P,j)** = L[R<sub>i,j</sub>]>0 \& Sadness<sub>j</sub>(P)
+
+Their initial intensity is computed according to the following equation with A the agreeableness value from the OCEAN model.
+
+I[Em<sub>i</sub>(P)] = I[Em<sub>j</sub>(P)] x L[R<sub>i,j</sub>] x (1-(0,5-A))
+
+Emotions about other agents with a negative liking value are close to the previous definitions, however, they are related to the emotions of other agents which are in the social relation base with a negative liking value. These emotions are resentment and gloating and have the following definition:
+
+* **Resentment<sub>i</sub>(P,j)** = L[R<sub>i,j</sub>]<0 \& Joy<sub>j</sub>(P)
+* **Gloating<sub>i</sub>(P,j)** = L[R<sub>i,j</sub>]<0 \& Sadness<sub>j</sub>(P)
+
+Their initial intensity is computed according to Equation \eqref{eqIntensEmo5}. This equation can be seen as the inverse of Equation \eqref{eqIntensEmo4}, and means that the intensity of resentment or gloating is greater if the agent has a low level of agreeableness contrary to the intensity of "happy for" and "sorry for".
+
+I[Em<sub>i</sub>(P)] = I[Em<sub>j</sub>(P)] x |L[R<sub>i,j</sub>]| x (1+(0,5-A))
+
+Emotions about ideals are related to the agent's ideal base which contains, at the start of the simulation, all the actions about which the agent has a praiseworthiness value to give. These ideals can be praiseworthy (their praiseworthiness value is positive) or blameworthy (their praiseworthiness value is negative). The emotions coming from these ideals are pride, shame, admiration and reproach and have the following definition:
+
+* **Pride<sub>i</sub>(P<sub>i</sub>,i)** = Belief<sub>i</sub>(P<sub>i</sub>) \& Ideal<sub>i</sub>(P<sub>i</sub>) \& V[Ideal<sub>i</sub>(P<sub>i</sub>)]>0
+* **Shame<sub>i</sub>(P<sub>i</sub>,i)** = Belief<sub>i</sub>(P<sub>i</sub>) \& Ideal<sub>i</sub>(P<sub>i</sub>) \& V[Ideal<sub>i</sub>(P<sub>i</sub>)]<0
+* **Admiration<sub>i</sub>(P<sub>j</sub>,j)** = Belief<sub>i</sub>(P<sub>j</sub>) \& Ideal<sub>i</sub>(P<sub>j</sub>) \& V[Ideal<sub>i</sub>(P<sub>j</sub>)]>0
+* **Reproach<sub>i</sub>(P<sub>j</sub>,j)** = Belief<sub>i</sub>(P<sub>j</sub>) \& Ideal<sub>i</sub>(P<sub>j</sub>) \& V[Ideal<sub>i</sub>(P<sub>j</sub>)]<0
+
+Their initial intensity is computed according to the following equation with O the openness value from the OCEAN model:
+
+I[Em<sub>i</sub>(P)] = V[Belief<sub>i</sub>(P)] x |V[Ideal<sub>i</sub>(P)]| x (1+(0,5-O))
+
+Finally, combined emotions about ideals are emotions built upon pride, shame, admiration and reproach. They appear when joy or sadness appear with an emotion about ideals. They are gratification, remorse, gratitude and anger which are defined as follows: 
+
+* **Gratification<sub>i</sub>(P<sub>i</sub>,i)** = Pride<sub>i</sub>(P<sub>i</sub>,i) \& Joy<sub>i</sub>(P<sub>i</sub>)
+* **Remorse<sub>i</sub>(P<sub>i</sub>,i)** = Shame<sub>i</sub>(P<sub>i</sub>,i) \& Sadness<sub>i</sub>(P<sub>i</sub>)
+* **Gratitude<sub>i</sub>(P<sub>j</sub>,j)** = Admiration<sub>i</sub>(P<sub>j</sub>,j) \& Joy<sub>i</sub>(P<sub>j</sub>)
+* **Anger<sub>i</sub>(P<sub>j</sub>,j)** = Reproach<sub>i</sub>(P<sub>j</sub>,j) \& Sadness<sub>i</sub>(P<sub>j</sub>)
+
+Their initial intensity is computed according to the following equation with Em'<sub>i</sub>(P) the emotion about ideals and Em"<sub>i</sub>(P) the emotion about beliefs.
+
+I[Em<sub>i</sub>(P)] = I[Em'<sub>i</sub>(P)] x I[Em"<sub>i</sub>(P)]
+
+In order to keep the initial intensity of each emotion between 0 and 1, each equation is truncated between 0 an 1 if necessary.
+
+The initial decay value for each of these twenty emotions is computed according to the same equation with D<sub>elta</sub>t a time step which enables to define that an emotion does not last more than a given time: 
+
+De[Em<sub>i</sub>(P)] = N x I[Em<sub>i</sub>(P)] x D<sub>elta</sub>t
 
 ### Social Engine
 
@@ -326,9 +379,9 @@ L[R<sub>i,j</sub>]=L[R<sub>i,j</sub>]+|L[R<sub>i,j</sub>]|(1-|L[R<sub>i,j</sub>]
 
 D[R<sub>i,j</sub>]=D[R<sub>i,j</sub>]+ a<sub>D</sub> (1-|D[R<sub>i,j</sub>]|)(mSE-mOE)
 
-S[R<sub>i,j</sub>]=S[R<sub>i,j</sub>]+ S[R<sub>i,j</sub>] * (1-S[R<sub>i,j</sub>]) * (a<sub>S1</sub> (sim-opp)/(NbKnow) -a<sub>S2</sub> mNeg))
+S[R<sub>i,j</sub>]=S[R<sub>i,j</sub>]+ S[R<sub>i,j</sub>] x (1-S[R<sub>i,j</sub>]) x (a<sub>S1</sub> (sim-opp)/(NbKnow) -a<sub>S2</sub> mNeg))
 
-F[R<sub>i,j</sub>]=F[R<sub>i,j</sub>] * (1+L[R<sub>i,j</sub>])
+F[R<sub>i,j</sub>]=F[R<sub>i,j</sub>] x (1+L[R<sub>i,j</sub>])
 
 ## Making Decision
 
