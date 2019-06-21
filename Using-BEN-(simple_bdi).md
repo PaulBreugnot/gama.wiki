@@ -375,11 +375,38 @@ De[Em<sub>i</sub>(P)] = N x I[Em<sub>i</sub>(P)] x D<sub>elta</sub>t
 
 ### Social Engine
 
-L[R<sub>i,j</sub>]=L[R<sub>i,j</sub>]+|L[R<sub>i,j</sub>]|(1-|L[R<sub>i,j</sub>]|)S[R<sub>i,j</sub>] +a<sub>L</sub> (1-|L[R<sub>i,j</sub>]|)(mPos-mNeg)
+When an agent already known is perceived (i.e. there is already a social link with it), the social relation with this agent is updated automatically by BEN. This update is based on the work of (Ochs, 2009) and takes the agent's cognitive mental states and emotions into account. In this section, the automatic update of each variable of a social link R<sub>i,j</sub>(L,D,S,F,T) by the architecture is described in details; the trust variable of the link is however not updated automatically.
 
-D[R<sub>i,j</sub>]=D[R<sub>i,j</sub>]+ a<sub>D</sub> (1-|D[R<sub>i,j</sub>]|)(mSE-mOE)
+* **Liking**: according to (Ortony, 1991), the degree of liking between two agents depends on the valence (positive or negative) of the emotions induced by the corresponding agent. In the emotional model of the architecture, _joy_ and _hope_ are considered as positive emotions (_satisfaction_ and _relief_ automatically raise _joy_ with the emotional engine) while _sadness_ and _fear_ are considered as negative emotions (_fear confirmed_ and _disappointment_ automatically raise _sadness_ with the emotional engine). So, if an agent _i_ has a positive (resp. negative) emotion caused by an agent _j_, this will increase (resp. decrease) the value of appreciation in the social link from _i_ concerning _j_. 
 
-S[R<sub>i,j</sub>]=S[R<sub>i,j</sub>]+ S[R<sub>i,j</sub>] x (1-S[R<sub>i,j</sub>]) x (a<sub>S1</sub> (sim-opp)/(NbKnow) -a<sub>S2</sub> mNeg))
+Moreover, research has shown that the degree of liking is influenced by the solidarity value \cite{smith2014social}. This may be explained by the fact that people tend to appreciate people similar to them. 
+
+The computation formula is described with the following equation with mPos the mean value of all positive emotions caused by agent _j_, mNeg the mean value of all negative emotions caused by agent _j_ and _a<sub>L</sub>_ a coefficient depending of the agent's personality, indicating the importance of emotions in the process, and which is described below.
+
+L[R<sub>i,j</sub>]=L[R<sub>i,j</sub>]+|L[R<sub>i,j</sub>]|(1-|L[R<sub>i,j</sub>]|)S[R<sub>i,j</sub>] + a<sub>L</sub> (1-|L[R<sub>i,j</sub>]|)(mPos-mNeg)
+
+a<sub>L</sub> = 1-N
+
+* **Dominance** :  (Keltner, 2001) and  (Shiota, 2004) explain that an emotion of fear or sadness caused by another agent represent an inferior status. But (Knutson, 1996) explains that perceiving fear and sadness in others increases the sensation of power over those persons. 
+
+The computation formula is described by the following equation with mSE the mean value of all negative emotions caused by agent _i_ to agent _j_, mOE the mean value of all negative emotions caused by agent _j_ to agent _i_ and _a<sub>D</sub>_ a coefficient depending on the agent's personality, indicating the importance of emotions in the process.
+
+D[R<sub>i,j</sub>]=D[R<sub>i,j</sub>] + a<sub>D</sub> (1-|D[R<sub>i,j</sub>]|)(mSE-mOE)
+
+a<sub>D</sub> = 1-N
+
+* **Solidarity**: The solidarity represents the degree of similarity of desires, beliefs and uncertainties between two agents. In BEN, the evolution of the solidarity value depends on the ratio of similarity between the desires, beliefs and uncertainties of agent _i_ and those of agent _j_.
+To compute the similarities and oppositions between agent _i_ and agent _j_, agent _i_ needs to have beliefs about agent _j_'s cognitive mental states. Then it compares these cognitive mental states with its own to detect similar or opposite knowledge.
+
+On top of that, negative emotions tend to decrease the value of solidarity between two people. The computation formula is described by the following equation with sim the number of cognitive mental states similar between agent _i_ and agent _j_, opp the number of opposite cognitive mental states between agent _i_ and agent _j_, NbKnow the number of cognitive mental states in common between agent _i_ and agent _j_, mNeg the mean value of all negative emotions caused by agent _j_, a<sub>S1</sub> a coefficient depending of the agent's personality, indicating the importance of similarities and oppositions in the process, and a<sub>S2</sub> a coefficient depending of the agent's personality, indicating the importance of emotions in the process.
+
+S[R<sub>i,j</sub>]=S[R<sub>i,j</sub>] + S[R<sub>i,j</sub>] x (1-S[R<sub>i,j</sub>]) x (a<sub>S1</sub> (sim-opp)/(NbKnow) - a<sub>S2</sub> mNeg))
+
+a<sub>S1</sub> = 1-O
+
+a<sub>S2</sub> = 1-N
+
+* **Familiarity**: In psychology, emotions and cognition do not seem to impact the familiarity. However, (Collins, 1994) explain that people tend to be more familiar with people whom they appreciate. This notion is modeled by basing the evolution of the familiarity value on the liking value between two agents. The computation formula is defined by the following equation.
 
 F[R<sub>i,j</sub>]=F[R<sub>i,j</sub>] x (1+L[R<sub>i,j</sub>])
 
