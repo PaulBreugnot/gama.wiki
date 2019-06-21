@@ -198,7 +198,7 @@ perceive target:fireArea in: 10{
 }
 ```
 
-The *emotional contagion* enables the agent to update its emotions according to the emotions of other agents perceived. The modeler has to indicate the emotion triggering the contagion, the emotion created in the perceiving agent and the threshold of this contagion; the charisma (Ch) and receptivity (R) values are automatically computed as explained previously. The contagion from agent _i_ to agent _j_ occurs only if _Ch<sub>i</sub> x R<sub>j</sub>_ is superior or equal to the threshold, which value is 0.25 by default. Then, the presence of the trigger emotion in the perceived agent is checked in order to create the emotion indicated.
+The **emotional contagion** enables the agent to update its emotions according to the emotions of other agents perceived. The modeler has to indicate the emotion triggering the contagion, the emotion created in the perceiving agent and the threshold of this contagion; the charisma (Ch) and receptivity (R) values are automatically computed as explained previously. The contagion from agent _i_ to agent _j_ occurs only if _Ch<sub>i</sub> x R<sub>j</sub>_ is superior or equal to the threshold, which value is 0.25 by default. Then, the presence of the trigger emotion in the perceived agent is checked in order to create the emotion indicated.
 
 The intensity and decay value of the emotion acquired by contagion are automaticaly computed. 
 
@@ -217,7 +217,7 @@ perceive target:otherHumanAgents in: 10{
 }
 ```
 
-During the perception, the agent has the possibility of *creating social relations* with other perceived agents. The modeler indicates the initial value for each component of the social link, as explained previously. By default, a neutral relation is created, with each value of the link at 0.0. Social relations can also be defined before the start of the simulation, to indicate that an agent has links with other agents at the start of simulation, like links with friends or family members.
+During the perception, the agent has the possibility of **creating social relations** with other perceived agents. The modeler indicates the initial value for each component of the social link, as explained previously. By default, a neutral relation is created, with each value of the link at 0.0. Social relations can also be defined before the start of the simulation, to indicate that an agent has links with other agents at the start of simulation, like links with friends or family members.
 
 In GAML, the _socialize_ statement help creating dynamicaly new social relations, as shown below:
 
@@ -230,7 +230,7 @@ perceive target:otherHumanAgents in: 10{
 }
 ```
 
-Finally, the agent may *apply sanctions* through the norm enforcement of other agents perceived. The modeler needs to indicate which modality is enforced and the sanction and reward used in the process. Then, the agent checks if the norm, the obligation, or the law, is violated, applied or not activated by the perceived agent. Notions of norms laws and obligations and how they work are explained later in this ocument.
+Finally, the agent may **apply sanctions** through the norm enforcement of other agents perceived. The modeler needs to indicate which modality is enforced and the sanction and reward used in the process. Then, the agent checks if the norm, the obligation, or the law, is violated, applied or not activated by the perceived agent. Notions of norms laws and obligations and how they work are explained later in this ocument.
 
 A norm is considered violated when its context is verified, and yet the agent chose another norm or another plan to execute because it decided to disobey. A law is considered violated when its context is verified, but the agent disobeyed it, not creating the corresponding obligation. Finally, an obligation is considered violated if the agent did not execute the corresponding norm because it chose to disobey.
 
@@ -257,7 +257,7 @@ species miner skills: [moving] control:simple_bdi {
 ## Managing knowledges
 The second step of the architecture, corresponding to the module number 2 , consists in managing the agent's knowledge. This means updating the knowledge bases according to the latest perceptions, adding new desires, new obligations, new emotions or updating social relations, for example.
 
-Modelers have to use *inference rules* for this purpose. Theses rules are triggered by a new belief, a new uncertainty or a new emotion, in a certain context, and may add or remove any cognitive mental state or emotion indicated by the user. Using multiple inference rules helps the agent to adapt its mind to the situation perceived without removing all its older cognitive mental states or emotions, thus enabling the creation of a cognitive behavior. These inference rules enable to link manually the various dimensions of an agent, for example creating desires depending on emotions, social relations and personality.
+Modelers have to use **inference rules** for this purpose. Theses rules are triggered by a new belief, a new uncertainty or a new emotion, in a certain context, and may add or remove any cognitive mental state or emotion indicated by the user. Using multiple inference rules helps the agent to adapt its mind to the situation perceived without removing all its older cognitive mental states or emotions, thus enabling the creation of a cognitive behavior. These inference rules enable to link manually the various dimensions of an agent, for example creating desires depending on emotions, social relations and personality.
 
 In GAML, the _rule_ statement enables to define inference rules: 
 
@@ -273,7 +273,7 @@ species miner skills: [moving] control:simple_bdi {
 }
 ```
 
-Using the same idea, modelers can define *laws*. These laws enable the creation of obligations in a given context based on the newest beliefs created by the agent through its perception or its inference rules. The modelers also needs to indicate an obedience threshold and if the agent's obedience value is below that threshold, the law is violated. If the law is activated, the obligation is added to the agent's cognitive mental state bases. The definition of laws makes it possible to create a behavior based on obligations imposed upon the agent.
+Using the same idea, modelers can define **laws**. These laws enable the creation of obligations in a given context based on the newest beliefs created by the agent through its perception or its inference rules. The modelers also needs to indicate an obedience threshold and if the agent's obedience value is below that threshold, the law is violated. If the law is activated, the obligation is added to the agent's cognitive mental state bases. The definition of laws makes it possible to create a behavior based on obligations imposed upon the agent.
 
 Below is an example of the definition of a _law_ statement in GAML:
 
@@ -282,7 +282,7 @@ law belief: new_predicate("testA") new_obligation:new_predicate("testB") thresho
 ```
 
 ### Emotional engine
-BEN enables the agent to get emotions about its cognitive mental states. This *addition of emotions* is based on the OCC model (Ortony, 1990) and its logical formalism (Adam, 2007), which has been proposed to integrate the OCC model in a BDI formalism.
+BEN enables the agent to get emotions about its cognitive mental states. This **addition of emotions** is based on the OCC model (Ortony, 1990) and its logical formalism (Adam, 2007), which has been proposed to integrate the OCC model in a BDI formalism.
 
 According to the OCC theory, emotions can be split into three groups: emotions linked to events, emotions linked to people and actions performed by people, and emotions linked to objects.
 In BEN, as the focus is on relations between social agents, only the first two groups of emotions (emotions linked to events and people) are considered.
@@ -292,11 +292,33 @@ All the initial intensities and decay value are computed using the OCEAN model a
 
 The emotions about beliefs are joy and sadness and are expressed this way: 
 
-**Joy<sub>i</sub>(P<sub>j</sub>,j)** = Belief<sub>i</sub>(P<sub>j</sub>) \& Desire<sub>i</sub>(P)
+* **Joy<sub>i</sub>(P<sub>j</sub>,j)** = Belief<sub>i</sub>(P<sub>j</sub>) \& Desire<sub>i</sub>(P)
 
-**Sadness<sub>i</sub>(P<sub>j</sub>,j)** = Belief<sub>i</sub>(P<sub>j</sub>) \& Desire<sub>i</sub>(not P)
+* **Sadness<sub>i</sub>(P<sub>j</sub>,j)** = Belief<sub>i</sub>(P<sub>j</sub>) \& Desire<sub>i</sub>(not P)
 
-I[Em<sub>i</sub>(P)] = V[Belief<sub>i</sub>(P)] * V[Desire<sub>i</sub>(P)] * (1+(0,5-N))
+Their initial intensity is computed according to the following equation with N the neurotism component from the OCEAN model:
+
+I[Em<sub>i</sub>(P)] = V[Belief<sub>i</sub>(P)] x V[Desire<sub>i</sub>(P)] x (1+(0,5-N))
+
+The emotions about uncertainties are fear and hope and are defined this way:
+
+* **Hope<sub>i</sub>(P<sub>j</sub>,j)** = Uncertainty<sub>i</sub>(P<sub>j</sub>) \& Desire<sub>i</sub>(P)
+* **Fear<sub>i</sub>(P<sub>j</sub>,j)** = Uncertainty<sub>i</sub>(P<sub>j</sub>) \& Desire<sub>i</sub>(not P)
+
+Their initial intensity is computed according to the following equation:
+
+I[Em<sub>i</sub>(P)] = V[Uncertainty<sub>i</sub>(P)] x V[Desire<sub>i</sub>(P)] x (1+(0,5-N))
+
+Combined emotions about uncertainties are emotions built upon fear and hope. They appear when an uncertainty is replaced by a belief, transforming fear and hope into satisfaction, disappointment, relief or fear confirmed and they are defined this way:
+
+* **Satisfaction<sub>i</sub>(P<sub>j</sub>,j)** = Hope<sub>i</sub>(P<sub>j</sub>,j) \& Belief<sub>i</sub>(P<sub>j</sub>)
+* **Disappointment<sub>i</sub>(P<sub>j</sub>,j)** = Hope<sub>i</sub>(P<sub>j</sub>,j) \& \mbox{Belief<sub>i</sub>(not P<sub>j</sub>)
+* **Relief<sub>i</sub>(P<sub>j</sub>,j)** = Fear<sub>i</sub>(P<sub>j</sub>,j) \& Belief<sub>i</sub>(not P<sub>j</sub>)
+* **Fear confirmed<sub>i</sub>(P<sub>j</sub>,j)** = Fear<sub>i</sub>(P<sub>j</sub>,j) \& Belief<sub>i</sub>(P<sub>j</sub>)
+
+Their initial intensity is computed according to the following equation with Em'<sub>i</sub>(P) the emotion of fear/hope.
+
+I[Em<sub>i</sub>(P)] = V[Belief<sub>i</sub>(P)] \times I[Em'<sub>i</sub>(P)]
 
 ### Social Engine
 
