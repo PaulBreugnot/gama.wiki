@@ -138,9 +138,22 @@ In the BEN architecture, this model is represented through a vector of five valu
 * **A**: represents the agreeableness of someone. A value of 0 stands for someone hostile, a value of 1 stands for someone friendly.
 * **N**: represents the degree of control someone has on his/her emotions, called neurotism. A value of 0 stands for someones neurotic, a value of 1 stands for someone calm.
 
-In GAML, these variables are build-in attributes of agents using the simple_bdi control architecture. They are called _openness_, _conscientiousness_, _extroversion_, _agreeableness_ and _neurotism_.
+In GAML, these variables are build-in attributes of agents using the simple_bdi control architecture. They are called _openness_, _conscientiousness_, _extroversion_, _agreeableness_ and _neurotism_. To use this personality to automaticaly parametrize the other modules, a modeler needs to indicate it as shown in the GAML example below: 
 
-With BEN, the agent has variables related to some of the social features. The idea behind the BEN architecture is to connect these variables to the personality module and in particular to the five dimensions of the OCEAN model in order to reduce the number of parameters which need to be entered by the user. These additional variables are : 
+```
+species miner control:simple_bdi {
+...
+bool use_personality <- true;
+float openness <- 0.1;
+float conscientiousness <- 0.2;
+float extroversion <- 0.3;
+float agreeableness <- 0.4;
+float neurotism <- 0.5;
+...
+}
+```
+
+With BEN, the agent has variables related to some of the social features. The idea behind the BEN architecture is to connect these variables to the personality module and in particular to the five dimensions of the OCEAN model in order to reduce the number of parameters which need to be entered by the user. These additional variables are: 
 
 * The probability to keep the current plan.
 * The probability to keep the current intention.
@@ -165,6 +178,22 @@ With the concept of norms, the agent has a value of obedience between 0 and 1, w
 obedience = ((C+A)/2)<sup>1/2</sup>
 
 With the same idea, all the parameters required by each process are linked to the OCEAN model.
+
+If a modeler wants to put a different value to one of these variables, he/she just need to indicate a new value manualy. For the probability to keep the current plan and the probability to keep the current intention, he/she also has to indicates it with a particular boolean value, as shown in the GAML example below: 
+
+```
+species miner control:simple_bdi {
+...
+bool use_personality <- true;
+bool use_persistence <- true;
+float plan_persistence <- 0.3;
+float intention_persistence <- 0.4;
+float obedience <- 0.2;
+float charisma <- 0.3
+float receptivity <- 0.6;
+...
+}
+```
 
 ## Perception
 
@@ -373,6 +402,16 @@ The initial decay value for each of these twenty emotions is computed according 
 
 De[Em<sub>i</sub>(P)] = N x I[Em<sub>i</sub>(P)] x D<sub>elta</sub>t
 
+To use this automatic computation of emotion, a modeler need to activate it as shown in the GAML example below : 
+
+```
+species miner control:simple_bdi {
+...
+bool use_emotions_architecture <- true;
+...
+}
+```
+
 ### Social Engine
 
 When an agent already known is perceived (i.e. there is already a social link with it), the social relation with this agent is updated automatically by BEN. This update is based on the work of (Ochs, 2009) and takes the agent's cognitive mental states and emotions into account. In this section, the **automatic update of each variable of a social link** R<sub>i,j</sub>(L,D,S,F,T) by the architecture is described in details; the trust variable of the link is however not updated automatically.
@@ -409,6 +448,16 @@ a<sub>S2</sub> = 1-N
 * **Familiarity**: In psychology, emotions and cognition do not seem to impact the familiarity. However, (Collins, 1994) explain that people tend to be more familiar with people whom they appreciate. This notion is modeled by basing the evolution of the familiarity value on the liking value between two agents. The computation formula is defined by the following equation.
 
 F[R<sub>i,j</sub>]=F[R<sub>i,j</sub>] x (1+L[R<sub>i,j</sub>])
+
+To use this automatic update of social relations, a modeler need to activate it as shown in the GAML example below : 
+
+```
+species miner control:simple_bdi {
+...
+bool use_social_architecture <- true;
+...
+}
+```
 
 ## Making Decision
 
