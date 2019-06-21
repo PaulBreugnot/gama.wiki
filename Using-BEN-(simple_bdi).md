@@ -449,6 +449,8 @@ a<sub>S2</sub> = 1-N
 
 F[R<sub>i,j</sub>]=F[R<sub>i,j</sub>] x (1+L[R<sub>i,j</sub>])
 
+The trust value is not evolving automatically in BEN, as there is no clear and automatic link with cognition or emotions. However, this value can evolve manually, especially with sanctions and rewards to social norms where the modeler can indicate a modification of the trust value during the enforcement process.
+
 To use this automatic update of social relations, a modeler need to activate it as shown in the GAML example below : 
 
 ```
