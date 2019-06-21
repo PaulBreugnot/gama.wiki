@@ -132,7 +132,7 @@
   10. [Index of annotations](DevelopingIndexAnnotations)
 
 ## [Developing GAMA](developingGAMA)
-1. [Introduction to GAMA Java API](IntroductionToGamaJavaAPI)
+1. [Introduction to GAMA Java API](Introduction-To-Gama-Java-API)
 2. [IScope](DevelopingIScope)
 3. [Creating a release of GAMA](CreatingAReleaseOfGama)
 4. [Documentation generation](Documentation)
