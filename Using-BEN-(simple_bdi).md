@@ -370,7 +370,7 @@ Emotions about other agents with a negative liking value are close to the previo
 * **Resentment<sub>i</sub>(P,j)** = L[R<sub>i,j</sub>]<0 \& Joy<sub>j</sub>(P)
 * **Gloating<sub>i</sub>(P,j)** = L[R<sub>i,j</sub>]<0 \& Sadness<sub>j</sub>(P)
 
-Their initial intensity is computed according to Equation \eqref{eqIntensEmo5}. This equation can be seen as the inverse of Equation \eqref{eqIntensEmo4}, and means that the intensity of resentment or gloating is greater if the agent has a low level of agreeableness contrary to the intensity of "happy for" and "sorry for".
+Their initial intensity is computed according to the following equation. This equation can be seen as the inverse of Equation \eqref{eqIntensEmo4}, and means that the intensity of resentment or gloating is greater if the agent has a low level of agreeableness contrary to the intensity of "happy for" and "sorry for".
 
 I[Em<sub>i</sub>(P)] = I[Em<sub>j</sub>(P)] x |L[R<sub>i,j</sub>]| x (1+(0,5-A))
 
