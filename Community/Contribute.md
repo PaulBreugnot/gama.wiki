@@ -45,14 +45,3 @@ GAMA is being designed, developed and maintained by an active group of researche
 * **[Truong Xuan Viet](https://www.researchgate.net/profile/Viet_Truong_Xuan)**, software engineering lecturer at [CTU](http://www.ctu.edu.vn) and PhD fellow ([PDI-MSC](http://www.ummisco.ird.fr/pdi/)) at [UPMC](http://www.upmc.fr/). Contributes since 2011 to the development of new features related to R caller, online GIS (OPENGIS: Web Map Service - WMS, Web Feature Services - WMS, Google map, etc).
   * Samuel Thiriot
 
-
-## Citing GAMA
-If you use GAMA in your research and want to cite it (in a paper, presentation, whatever), please use this reference:
-
-> Taillandier, P., Gaudou, B., Grignard, A.,Huynh, Q.-N., Marilleau, N., P. Caillou, P., Philippon, D., & Drogoul, A. (2018). Building, composing and experimenting complex spatial models with the GAMA platform. Geoinformatica, in Press. [doi:10.1007/s10707-018-00339-6]
-
-or you can choose to cite the website instead:
-
-> GAMA Platform website, http://gama-platform.org
-
-A complete list of references (papers and PhD theses on or using GAMA) is available on the [references](References) page.

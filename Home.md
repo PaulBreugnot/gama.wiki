@@ -58,16 +58,29 @@ During the simulations, some advanced features are available to [inspect the pop
 <div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/declarative_UI.png" width="800"/></div>
 
 ______________________________________
-
+## Development Team
 
 GAMA is developed by several teams under the umbrella of the IRD/SU international research unit [UMMISCO](http://www.ummisco.ird.fr/):
 * [UMI 209 UMMISCO](https://www.ummisco.fr/), IRD, 32 Avenue Henri Varagnat, 93143 Bondy Cedex, France.
+* [DREAM Research Team](http://www.cit.ctu.edu.vn), University of Can Tho, Vietnam (2011 - 2019)
+* [UMR 5505 IRIT](http://www.irit.fr), CNRS/University of Toulouse 1, France (2010 - 2019)
+* [UR MIAT](https://mia.toulouse.inra.fr), INRA, 24 Chemin de Borde Rouge, 31326 Castanet Tolosan Cedex, France (2016 - 2019)
+* [UMR 6228 IDEES](http://www.umr-idees.fr), CNRS/University of Rouen, France (2010 - 2019)
+* [UMR 8623 LRI](http://www.lri.fr), CNRS/University Paris-Sud, France (2011 - 2019)
 * [MSI Research Team](http://www.ifi.auf.org/site/content/view/35/46/lang,french/), Vietnam National University, Hanoi, Vietnam (2007 - 2015)
-* [UMR 6228 IDEES](http://www.umr-idees.fr), CNRS/University of Rouen, France (2010 - 2015)
-* [UMR 5505 IRIT](http://www.irit.fr), CNRS/University of Toulouse 1, France (2010 - 2015)
-* [DREAM Research Team](http://www.cit.ctu.edu.vn), University of Can Tho, Vietnam (2011 - 2015)
-* [UMR 8623 LRI](http://www.lri.fr), CNRS/University Paris-Sud, France (2011 - 2015)
 
+
+
+## Citing GAMA
+If you use GAMA in your research and want to cite it (in a paper, presentation, whatever), please use this reference:
+
+> Taillandier, P., Gaudou, B., Grignard, A.,Huynh, Q.-N., Marilleau, N., P. Caillou, P., Philippon, D., & Drogoul, A. (2019). Building, composing and experimenting complex spatial models with the GAMA platform. Geoinformatica, (2019), 23 (2), pp. 299-322, [doi:10.1007/s10707-018-00339-6]
+
+or you can choose to cite the website instead:
+
+> GAMA Platform website, http://gama-platform.org
+
+A complete list of references (papers and PhD theses on or using GAMA) is available on the [references](References) page.
 ---
 
 **Acknowledgement**:  
