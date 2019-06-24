@@ -12,13 +12,15 @@
 ----
 
 ## Table of Contents
-<wiki:toc max_depth="3" />
-	[fsm](#fsm), [parallel_bdi](#parallel_bdi), [probabilistic_tasks](#probabilistic_tasks), [reflex](#reflex), [simple_bdi](#simple_bdi), [sorted_tasks](#sorted_tasks), [user_first](#user_first), [user_last](#user_last), [user_only](#user_only), [weighted_tasks](#weighted_tasks), 
+	[fsm](#fsm), [parallel_bdi](#parallel_bdi), [probabilistic_tasks](#probabilistic_tasks), [reflex](#reflex), [rules](#rules), [simple_bdi](#simple_bdi), [sorted_tasks](#sorted_tasks), [user_first](#user_first), [user_last](#user_last), [user_only](#user_only), [weighted_tasks](#weighted_tasks), 
 
 ----
 
-[//]: # (keyword|architecture_fsm)
-## fsm 
+
+
+
+## fsm
+ 
 ### Variables
 	   
 * **`state`** (string): Returns the current state in which the agent is   
@@ -29,8 +31,11 @@
 
 ----
 
-[//]: # (keyword|architecture_parallel_bdi)
-## parallel_bdicompute the bdi architecture in parallel 
+
+
+
+## parallel_bdi
+compute the bdi architecture in parallel 
 ### Variables
 	 
  	
@@ -39,8 +44,11 @@
 
 ----
 
-[//]: # (keyword|architecture_probabilistic_tasks)
-## probabilistic_tasks 
+
+
+
+## probabilistic_tasks
+ 
 ### Variables
 	 
  	
@@ -49,8 +57,11 @@
 
 ----
 
-[//]: # (keyword|architecture_reflex)
-## reflex 
+
+
+
+## reflex
+ 
 ### Variables
 	 
  	
@@ -59,8 +70,24 @@
 
 ----
 
-[//]: # (keyword|architecture_simple_bdi)
-## simple_bdithis arcitecture enables to define a behaviour using BDI. It is an implementation of the BEN architecture (Behaviour with Emotions and Norms) 
+
+
+
+## rules
+ 
+### Variables
+	 
+ 	
+### Actions 
+	
+
+----
+
+
+
+
+## simple_bdi
+this architecture enables to define a behaviour using BDI. It is an implementation of the BEN architecture (Behaviour with Emotions and Norms) 
 ### Variables
 	   
 * **`agreeableness`** (float): an agreeableness value for the personality   
@@ -659,8 +686,11 @@ replace the old predicate by the new one.
 
 ----
 
-[//]: # (keyword|architecture_sorted_tasks)
-## sorted_tasks 
+
+
+
+## sorted_tasks
+ 
 ### Variables
 	 
  	
@@ -669,8 +699,11 @@ replace the old predicate by the new one.
 
 ----
 
-[//]: # (keyword|architecture_user_first)
-## user_first 
+
+
+
+## user_first
+ 
 ### Variables
 	 
  	
@@ -679,8 +712,11 @@ replace the old predicate by the new one.
 
 ----
 
-[//]: # (keyword|architecture_user_last)
-## user_last 
+
+
+
+## user_last
+ 
 ### Variables
 	 
  	
@@ -689,8 +725,11 @@ replace the old predicate by the new one.
 
 ----
 
-[//]: # (keyword|architecture_user_only)
-## user_only 
+
+
+
+## user_only
+ 
 ### Variables
 	 
  	
@@ -699,8 +738,11 @@ replace the old predicate by the new one.
 
 ----
 
-[//]: # (keyword|architecture_weighted_tasks)
-## weighted_tasks 
+
+
+
+## weighted_tasks
+ 
 ### Variables
 	 
  	

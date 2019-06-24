@@ -130,7 +130,7 @@ gives examples
  * A global search engine is now available in the top-right corner of the GAMA window to look for GAML idioms
 
 ## Serialization
- * Serialize simulations and replay them (to come)
- * Serialization and deserialization of agents between simulations (to come)
+ * Serialize simulations and replay them
+ * Serialization and deserialization of agents between simulations
 
-## Allow TCP, UDP and MQQT communications between agents in different simulations (to come)
+## Allow TCP, UDP and MQTT communications between agents in different simulations

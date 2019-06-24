@@ -2,7 +2,7 @@
 
 GAMA is a modeling and simulation development environment for building spatially explicit agent-based simulations. 
 
-* [**Multiple application domains :**](#multiple-application-domains) Use GAMA for whatever application domain you want.
+* [**Multiple application domains :**](#multiple-application-domains) Use GAMA for whatever application domain you want. 
 * [**High-level and Intuitive Agent-based language :**](high-level-and-intuitive-agent-based-language) Write your models easily using GAML, a high-level and intuitive agent-based language.
 * [**GIS and Data-Driven models :**](#gis-and-data-driven-models) Instantiate agents from any dataset, including GIS data, and execute large-scale simulations (up to millions of agents).
 * [**Declarative user interface :**](#declarative-user-interface) Declare interfaces supporting deep inspections on agents, user-controlled action panels, multi-layer 2D/3D displays & agent aspects.
@@ -60,7 +60,7 @@ During the simulations, some advanced features are available to [inspect the pop
 ______________________________________
 
 
-GAMA is developed by several teams under the umbrella of the IRD/UPMC international research unit [UMMISCO](http://www.ummisco.ird.fr/):
+GAMA is developed by several teams under the umbrella of the IRD/SU international research unit [UMMISCO](http://www.ummisco.ird.fr/):
 * [UMI 209 UMMISCO](https://www.ummisco.fr/), IRD, 32 Avenue Henri Varagnat, 93143 Bondy Cedex, France.
 * [MSI Research Team](http://www.ifi.auf.org/site/content/view/35/46/lang,french/), Vietnam National University, Hanoi, Vietnam (2007 - 2015)
 * [UMR 6228 IDEES](http://www.umr-idees.fr), CNRS/University of Rouen, France (2010 - 2015)

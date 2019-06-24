@@ -10,6 +10,7 @@ This page exposes some of the most common problems a user may encounter when run
 	* [On Ubuntu (& Linux Systems)](#on-ubuntu--linux-systems)
 		* [Workaround if GAMA crashes when displaying web contents](#workaround-if-gama-crashes-when-displaying-web-contents)
 		* [Workaround if GAMA does not display the menus (the 'Edit' menu is the only one working)](#workaround-if-gama-does-not-display-the-menus-the-edit-menu-is-the-only-one-working)
+		* [Workaround if you use a GTK dark theme](#workaround-if-you-use-a-gtk-dark-theme)
 	* [On Windows](#on-windows)
 	* [On MacOS X](#on-macos-x)
 		* [Workaround in case of glitches in the UI](#workaround-in-case-of-glitches-in-the-ui)
@@ -32,8 +33,33 @@ export UBUNTU_MENUPROXY=0
 
 No fix can be provided from the GAMA side for the moment.
 
+### Workaround if you use a GTK dark theme
+
+If your [Desktop Environment](https://en.wikipedia.org/wiki/Desktop_environment) use [GTK](https://en.wikipedia.org/wiki/GTK) (list [here](https://en.wikipedia.org/wiki/Category:Desktop_environments_based_on_GTK)) and you're using a dark theme on your session, GAMA will apply the same theme and look badly.
+
+To solve it, you should change the variable environment on application startup. The easy way to keep that changement is to modify the file *.desktop*
+
+#### If you're running GAMA 1.8 or above
+
+With the official GAMA 1.8 release, the display is based on GTK 3.
+
+To change the display here, you should change the variable *GTK_THEME* to the theme that you prefer using. So the exec line for you desktop file will look like this :
+
+```
+Exec=env GTK_THEME=Matcha-aliz:light /path/to/../GAMA1.8/Gama
+```
+
+#### If you're running GAMA 1.8 - Release Candidate 2 or before
+
+Before the official GAMA 1.8 release, the display is based on GTK 2
 
 
+To change the display here, you should change the variable *GTK2_RC_FILES* to the theme that you prefer using. As the variable suggest, you should point directly to the style file and not just indicate the new theme.
+So the exec line for you desktop file will look like this :
+
+```
+Exec=env GTK2_RC_FILES=/usr/share/themes/Matcha-aliz/gtk-2.0/gtkrc /path/to/../GAMA1.8_RC2/Gama
+```
 
 ## On Windows
 No common trouble...

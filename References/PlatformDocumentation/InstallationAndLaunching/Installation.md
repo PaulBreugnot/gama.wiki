@@ -13,6 +13,8 @@ You can then download the right version from the [Downloads page](http://vps2261
 		* [On MacOS X](#on-macos-x)
 		* [On Windows](#on-windows-7--8-64-bits)
 		* [On Ubuntu & Linux](#on-ubuntu--linux)
+			* [Install the Oracle JDK 8](#install-the-oracle-jdk-8)
+			* [Install the OpenJDK 8](#install-the-openjdk-8)
 
 
 ## System Requirements
@@ -68,16 +70,42 @@ To have a complete overview of java management on Ubuntu, have a look at:
   * [Ubuntu Java documentation](https://help.ubuntu.com/community/Java)
   * for French speaking users: [http://doc.ubuntu-fr.org/java#installations_alternatives](http://doc.ubuntu-fr.org/java#installations_alternatives)
 
-Basically, you need to do:
+The Oracle JDK License has changed for releases starting April 16, 2019. The result is that it's now more complicated to install Oracle JDK on Unix system than before.
+
+If you want to simplify the process, you can download GAMA with an embarked JDK. But keep in mind that this JDK should only be used to run GAMA-Platform.
+
+#### Install the Oracle JDK 8
+
+If you still want to install Oracle JDK 8 on your machine, heres some workaround :
+  * [For Debian based OS](https://askubuntu.com/questions/1136401/how-to-install-oracle-java-8-on-ubuntu-19-04)
+  * [For Arch based OS](https://aur.archlinux.org/packages/jdk8)
+
+See [the troubleshooting page](Troubleshooting#on-ubuntu--linux-systems) for more information on workaround for problems on Ubuntu.
+
+#### Install the OpenJDK 8
+
+***/!\ WARNING /!\\\
+OpenJDK is not the recommended way to run GAMA and is not (and won't be) supported.\
+We won't help you if you run in any trouble using this JDK.***
+
+Another solution will be to install OpenJDK, the free implementation under GNU General Public License.
+
+If you use a Debian based OS (Ubuntu, Linux Mint,  ...), you need to do:
 ```
-sudo add-apt-repository ppa:webupd8team/java
-sudo apt-get update
-sudo apt-get install oracle-java8-installer 
+sudo apt-get install openjdk-8-jdk
+```
+
+If you use an Arch based OS (Manjaro, Antergos, ...), you need to do:
+```
+sudo pacman -S jdk8-openjdk
+```
+
+If you use a Red Hat based OS (CentOS, Fedora, Scientific Linux ...), you need to do:
+```
+su -c "yum install java-1.8.0-openjdk"
 ```
 
 You can then switch between java version using:
 ```
 sudo update-alternatives --config java
 ```
-
-See [the troubleshooting page](Troubleshooting#Ubuntu) for more information on workaround for problems on Unbuntu.

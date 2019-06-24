@@ -16,7 +16,7 @@ This introduction to the Java API is dedicated to programmers that want to parti
 
 [Packages](#Packages)
 
- * 1.[Core](#Core)
+ * 1.[Core](#Core)
 
 
 ***
@@ -40,7 +40,9 @@ The Spatial class provide several static access to the main methods to create, q
 
 ### Operators 
 
-union, intersection, minus and other cross geometry operations
+Use as `Spatial.Operators` follow by the operator, usually one of Gaml language:
+
+[union](OperatorsSZ#union), intersection, minus and other cross geometry operations
 
 ### Queries 
 
@@ -105,6 +107,8 @@ try {
 
 Main class for debug is in ummisco.gama.dev.utils : [DEBUG](https://github.com/gama-platform/gama/tree/master/ummisco.gama.annotations/src/ummisco/gama/dev/utils) 
 
+- To turn GAMA Git version to debug mode change variable of the Debug class like : `GLOBAL_OFF = false`
+
 - Turn on or off the debug for one class: `DEBUG.ON()` or `DEBUG.OFF()`
 
 - You can benchmark a method call using : `DEBUG.TIME("Title to log", () -> methodToBenchmark(...))`
@@ -146,6 +150,13 @@ Main plugin of the GAMA Platform that define the core functionalities: most Gaml
 
 ### Util
 ***
+1. Randomness in Gama: [msi.gama.util.random](https://github.com/gama-platform/gama/tree/master/msi.gama.core/src/msi/gama/util/random)
+
+GamaRND is the main class that implements Random java class. It has several implementation and is mainly used with RandomUtils that define all the Gaml random operators
+
+2. Graph in Gama:
+
+3. File in Gama:
 
 ### Operators
 The packages where you can find all the operators defined in the core of Gama 

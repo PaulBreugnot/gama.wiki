@@ -19,9 +19,9 @@ species B mirrors: A{
 }
 ```
 
-In this case the species B mirrors the species A.
+In this case, the species B mirrors the species A.
 
-By default the location of the species B will be random but in many cases, once want to place the mirror agent at the same location of the reference species. This can be achieve by simply adding the following lines in the mirror species : 
+By default, the location of the species B will be random but in many cases, once want to place the mirror agent at the same location of the reference species. This can be achieved by simply adding the following lines in the mirror species : 
 
 ```
 species B mirrors: A{
@@ -31,7 +31,7 @@ species B mirrors: A{
 
 **`target`** is a built-in attribute of a mirror species. It refers to the instance of the species tracked.
 
-In the same spirit any attribute of a reference species can be reach using the same syntax. For instance if the species A has an attribute called `attribute1` of type `int` is is possible to get this attribute from the mirror species B using the following syntax: 
+In the same spirit any attribute of a reference species can be reached using the same syntax. For instance, if the species A has an attribute called `attribute1` of type `int` it is possible to get this attribute from the mirror species B using the following syntax: 
 
 ```
 int value <- target.attribute1;
@@ -61,11 +61,11 @@ species A skills:[moving]{
         do wander;
     }
     aspect base{
-        draw circle(1) color: #white;
+        draw circle(1) color: #white border: #black;
     }
 }
 species B mirrors: A{
-    point location <- target.location update: point(target.location.x,target.location.y,target.location.z+5);
+    point location <- target.location update: {target.location.x,target.location.y,target.location.z+5};    
     aspect base {
         draw sphere(2) color: #blue;
     }
