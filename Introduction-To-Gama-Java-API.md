@@ -150,6 +150,13 @@ Main plugin of the GAMA Platform that define the core functionalities: most Gaml
 
 ### Util
 ***
+1. Randomness in Gama: [msi.gama.util.random](https://github.com/gama-platform/gama/tree/master/msi.gama.core/src/msi/gama/util/random)
+
+GamaRND is the main class that implements Random java class. It has several implementation and is mainly used with RandomUtils that define all the Gaml random operators
+
+2. Graph in Gama:
+
+3. File in Gama:
 
 ### Operators
 The packages where you can find all the operators defined in the core of Gama 
