@@ -1,7 +1,7 @@
 # BDI Agents
 
 
-This tutorial has for goal to present the use of BDI agents. In particular, this tutorial shows how to define a BDI agents, then to add social relation between BDI agents, to add emotions and a personality to the agents and finally social norms, obligations and enforcements.
+This tutorial aims at presenting the use of BDI agents in GAMA. In particular, this tutorial shows how to define a BDI agents, then to add social relation between BDI agents, to add emotions and a personality to the agents and finally social norms, obligations and enforcements. These notions come from the BEN architecture, described in details [here](https://github.com/gama-platform/gama/wiki/Using-BEN-(simple_bdi)).
 
 If you are not familiar with agent-based models or GAMA we advice you to have a look at the [prey-predator](PredatorPrey) model first.
 
