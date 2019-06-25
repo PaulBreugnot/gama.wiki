@@ -463,9 +463,36 @@ bool use_social_architecture <- true;
 
 ## Making Decision
 
+The third part of the architecture is the only one mandatory as it is where the agent makes a decision. A cognitive engine can be coupled with a normative engine to chose an intention and a plan to execute. The complete engine is summed up in  the figure below:
+
 ![cognitive engine](https://github.com/mathieuBourgais/ExampleModels/blob/master/cognitive%20engine.png)
 
+The decision making process can be divided into seven steps: 
+
+* **Step 1**: the engine checks the current intention. If it is still valid, the intention is kept so the agent may continue to carry out its current plan.
+* **Step 2**: the engine checks if the current plan/norm is still usable or not, depending on its context.
+* **Step 3**: the engine checks if the agent obeys an obligation taken from the obligations corresponding to a norm with a valid context in the current situation and with a threshold level lower than the agent’s obedience value as computed in Section 4.1.
+* **Step 4**: the obligation with the highest priority is taken as the current intention.
+* **Step 5**: the desire with the highest priority is taken as the current intention.
+* **Step 6**: the plan or norm with the highest priority is selected as the current plan/norm, among the plans or norms corresponding to the current intention with a valid context.
+* **Step 7**: the behavior associated with the current plan/norm is executed.
+
+
+Steps 4, 5 and 6 do not have to be deterministic; they may be probabilistic. In this case, the priority value associated to obligations, desires, plans and norms serves as a probability.
+
+In GAML, a modeler may indicate the use of a probabilistic or deterministic cognitive engine with the variable probabilistic\_choice, as shown in the example code below: 
+
+```
+species miner control:simple_bdi {
+...
+bool probabilistic_choice <- true;
+...
+}
+```
+
 ### Defining plans
+
+The modeler needs to define action plans wich are used by the cognitive engne, as explained earlier.
 
 ### Defining norms
 
