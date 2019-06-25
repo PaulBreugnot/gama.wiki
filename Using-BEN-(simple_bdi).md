@@ -601,3 +601,18 @@ norm share_information intention:share_information threshold:thresholdNorm insta
 ```
 
 ## Dynamic knowledges
+The final part of the architecture is used to create a temporal dynamic to the agent's behavior, useful in a simulation context. To do so, this module automatically degrades mental states and emotions and updates the status of each norm.
+
+The **degradation of mental states** consists in reducing their lifetime. When the lifetime is null, the mental state is removed from its base. The **degradation of emotions** consists in reducing the intensity of each emotions stored by its decay value. When the intensity of an emotion is null, the emotion is removed from the emotional base.
+
+In GAML, if a mental state has a lifetime value or if an emotion has an intesity and a decay value, this degradation process is done automatically.
+
+Finally, **the status of each norm is updated** to indicate if the norm was activated or not (if the context was right or wrong) and if it was violated or not (the norm was activated but the agent disobeyed it). Also, a norm can be violated for a certain time which is updated and if it becomes null, the norm is not violated anymore.
+
+These last steps enable agent's behavior's components to automatically evolve through time, leading the agents to forget a piece of knowledge after a certain amount of time, creating dynamics in their behavior.
+
+
+##Conclusion
+The BEN architecture is already implemented in GAMA and may be accessed by adding the simple_bdi control architecture to the definition of a species.
+
+A tutotrial may be found with the [BDI Tutorial](https://github.com/gama-platform/gama/wiki/BDIAgents).
