@@ -492,7 +492,52 @@ bool probabilistic_choice <- true;
 
 ### Defining plans
 
-The modeler needs to define action plans wich are used by the cognitive engne, as explained earlier.
+The modeler needs to define action plans wich are used by the cognitive engne, as explained earlier. These plans are a set of behaviors executed in a certain context in response to an intention. In BEN, a plan owned by agent _i_ is represented by **Pl<sub>i</sub>(Int,Cont,Pr,B)** with:
+
+* **Pl**: the name of the plan.
+* **Int**: the intention triggering this plan.
+* **Cont**: the context in which this plan may be applied.
+* **Pr**: a priority value used to choose between multiple plans relevant at the same time. If two plans are relevant with the same priority, one is chosen at random.
+* **B**: the behavior, as a sequence of instructions, to execute if the plan is chosen by the agent.
+
+The context of a plan is a particular state of the world in which this plan should be considered by the agent making a decision. This feature enables to define multiple plans answering the same intention, but activated in various contexts.
+
+Below is an example for the definition of two plans answering the same intention in different contexts in GAML: 
+
+```
+species miner control:simple_bdi {
+...
+plan evacuationFast intention: in_shelter emotion: fearConfirmed priority:2 {
+		color <- #yellow;
+		speed <- 60 #km/#h;
+		if (target = nil or noTarget) {
+			target <- (shelter with_min_of (each.location distance_to location)).location;
+			noTarget <- false;
+		}
+		else  {
+			do goto target: target on: road_network move_weights: current_weights recompute_path: false;
+			if (target = location)  {
+				do die;
+			}		
+		}
+	}	
+	
+	plan evacuation intention: in_shelter finished_when: has_emotion(fearConfirmed){
+		color <-#darkred;
+		if (target = nil or noTarget) {
+			target <- (shelter with_min_of (each.location distance_to location)).location;
+			noTarget <- false;
+		}
+		else  {
+			do goto target: target on: road_network move_weights: current_weights recompute_path: false;
+			if (target = location)  {
+				do die;
+			}		
+		}
+	}
+...
+}
+```
 
 ### Defining norms
 
