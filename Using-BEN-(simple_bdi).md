@@ -612,7 +612,7 @@ Finally, **the status of each norm is updated** to indicate if the norm was acti
 These last steps enable agent's behavior's components to automatically evolve through time, leading the agents to forget a piece of knowledge after a certain amount of time, creating dynamics in their behavior.
 
 
-##Conclusion
+## Conclusion
 The BEN architecture is already implemented in GAMA and may be accessed by adding the simple_bdi control architecture to the definition of a species.
 
 A tutotrial may be found with the [BDI Tutorial](https://github.com/gama-platform/gama/wiki/BDIAgents).
