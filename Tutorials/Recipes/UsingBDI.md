@@ -1,17 +1,10 @@
 [//]: # (keyword|concept_bdi)
 # Using BDI
 
-## Install
-You need to run the Git version.
-
-The plugin need to be add with Eclipse doing the following:
-
-  * In ummisco.gama.feature.core open the feature.xml file.
-  * In plug-ins click add the msi.gaml.architecture.simplebdi
-
 ## Acteur Projet
 A website (still in construction) of the ACTEUR project can be found here http://acteur-anr.fr/
 
+This project lead to the BEN Architecture wich is a more complete version of the BDI architecture described on this page. A detailed description of BEN may be found [here](https://github.com/gama-platform/gama/wiki/Using-BEN-(simple_bdi)).
 
 ## An introduction to cognitive agent
 
