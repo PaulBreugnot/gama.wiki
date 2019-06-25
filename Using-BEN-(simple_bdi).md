@@ -541,4 +541,63 @@ plan evacuationFast intention: in_shelter emotion: fearConfirmed priority:2 {
 
 ### Defining norms
 
+A normative engine may be used within the cognitive engine, as it has been explained above. This normative engine means choosing an obligation as the current intention and selecting a set of actions to answer this intention. Also, the concept of social norms is modeled as a set of action answering an intention, which an agent could disobey.
+
+In BEN, this concept of a behavior which may be disobeyed is formaly represented by a norm possessed by agent _i_  **No<sub>i</sub>(Int,Cont,Ob,Pr,B,Vi)** with:
+
+* **No**: the name of the norm.
+* **Int**: the intention which triggers this norm.
+* **Cont**: the context in which this norm can be applied.
+* **Ob**: an obedience value that serves as a threshold to determine whether or not the norm is applied depending on the agent's obedience value (if the agent's value is above the threshold, the norm may be executed).
+* **Pr**: a priority value used to choose between multiple norms applicable at the same time.
+* **B**: the behavior, as a sequence of instructions, to execute if the norm is followed by the agent.
+* **Vi**: a violation time indicating how long the norm is considered violated once it has been violated.
+
+In GAML, a norm is defined as follows: 
+
+```
+species miner control:simple_bdi {
+...
+//this first norm answer an intention coming from an obligation
+norm doingJob obligation:has_gold finished_when: has_belief(has_gold) threshold:thresholdObligation{
+		if (target = nil) {
+			do add_subintention(has_gold,choose_goldmine, true);
+			do current_intention_on_hold();
+		} else {
+			do goto target: target ;
+			if (target = location)  {
+				goldmine current_mine<- goldmine first_with (target = each.location);
+				if current_mine.quantity > 0 {
+					gold_transported <- gold_transported+1;
+				 	do add_belief(has_gold);
+					ask current_mine {quantity <- quantity - 1;}	
+				} else {
+					do add_belief(new_predicate(empty_mine_location, ["location_value"::target]));
+					do remove_belief(new_predicate(mine_at_location, ["location_value"::target]));
+				}
+				target <- nil;
+			}
+		}	
+	}
+
+//this norm may be seen as a "social norm" as it answers an intention not coming from an obligation but may be disobeyed
+norm share_information intention:share_information threshold:thresholdNorm instantaneous: true{
+		list<miner> my_friends <- list<miner>((social_link_base where (each.liking > 0)) collect each.agent);
+		loop known_goldmine over: get_beliefs_with_name(mine_at_location) {
+			ask my_friends {
+				do add_belief(known_goldmine);
+			}
+		}
+		loop known_empty_goldmine over: get_beliefs_with_name(empty_mine_location) {
+			ask my_friends {
+				do add_belief(known_empty_goldmine);
+			}
+		}
+		
+		do remove_intention(share_information, true); 
+	}
+...
+}
+```
+
 ## Dynamic knowledges
