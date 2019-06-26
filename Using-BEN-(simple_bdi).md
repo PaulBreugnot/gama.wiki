@@ -1,6 +1,5 @@
 [//]: # (keyword|concept_bdi)
 # Using BEN (simple_bdi)
-(Page under construction)
 
 ## Introduction to BEN
 
