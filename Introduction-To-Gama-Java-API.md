@@ -28,7 +28,7 @@ This introduction to the Java API is dedicated to programmers that want to parti
 ### Container factories
 1. GamaListFactory : factory to create list of different type (see [Java class](https://github.com/gama-platform/gama/blob/master/msi.gama.core/src/msi/gama/util/GamaListFactory.java)) 
 
-If you want to use map or set, try to the best to rely on collection that ensure order, so to avoid unconsistency in container access. Try the most to avoid returning high order hash based (e.g. Set or Map). Rely on:  
+If you want to use map or set, try to the best to rely on collection that ensure order, so to avoid unconsistency in container access. Try the most to avoid returning high order hash based collection, e.g. Set or Map; in this case, rely on standard definition in Gama:  
 
 2. TOrderedHashMap : see [trove api](https://bitbucket.org/trove4j/trove/src/master/core/src/main/java/gnu/trove/map/).
 3. TLinkedHashSet : see [trove api](https://bitbucket.org/trove4j/trove/src/master/core/src/main/java/gnu/trove/set/hash/)
