@@ -35,7 +35,8 @@ If you want to use map or set, try to the best to rely on collection that ensure
 
 ### Geometry factory
 Gama geometry is based on the well established Jstor geometric library, while geographic aspect are handle using GeoTools library
-1.Spatial.Creation : provide several static method to initialize geometries
+
+1. Spatial.Creation : provide several static method to initialize geometries
 2.
 
 ## Spatial
