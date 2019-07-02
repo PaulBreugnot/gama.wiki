@@ -2,14 +2,11 @@
 
 Tested on MacOS X (10.14.4)
 
-_**Important note:** the current Git version is **not** compatible with the **GAMA 1.6.1 release**: if you plan to create plugins for this release, please download the source at revision r11988 (on Google Code) and [Eclipse following this procedure](InstallingSvnOldVersions). It is **neither** compatible with the **GAMA 1.7RC2 release**: if you plan to create plugins for this release, please [download the source on the branch mars on the GitHub and install Eclipse Mars SR2](InstallingGitVersionMars17)._
+_**Important note:** the current Git version is **not** compatible with the **GAMA 1.6.1 release** and  **neither** with the **GAMA 1.7RC2 release**._
 
 ## Install Eclipse **2019-03**
 
-Download the ["Installer of 2019-03"](https://www.eclipse.org/downloads/). This is the latest version under which GAMA is certified to work. Regarding Java, we **strongly** recommend to install the Java Oracle 1.8 JDK [that can be downloaded here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
-
-Unpack the installer and launch it. When asked, choose to install the **Eclipse DSL TOOLS** version. 
-Launch Eclipse.
+Download the ["Installer of 2019-03"](https://www.eclipse.org/downloads/packages/release/2019-03/r) and choose to install the **Eclipse DSL TOOLS** version. This is the latest version under which GAMA is certified to work. Alternatively, you can directly download the ["Eclipse IDE for Java and DSL developers"](https://www.eclipse.org/downloads/packages/release/2019-03/r/eclipse-ide-java-and-dsl-developers) package. Regarding Java, we **strongly** recommend to install the Java Oracle 1.8 JDK [that can be downloaded here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
 
 ## Install GAMA source code
 
