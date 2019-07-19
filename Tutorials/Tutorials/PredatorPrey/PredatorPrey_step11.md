@@ -55,11 +55,11 @@ We use this statement (in a global reflex called **save\_result**) to write:
 ```
 reflex save_result when: (nb_preys > 0) and (nb_predators > 0){
 	save ("cycle: "+ cycle + "; nbPreys: " + nb_preys
-		+ "; minEnergyPreys: " + ((prey as list) min_of each.energy)
-		+ "; maxSizePreys: " + ((prey as list) max_of each.energy) 
+		+ "; minEnergyPreys: " + (prey min_of each.energy)
+		+ "; maxSizePreys: " + (prey max_of each.energy) 
 	   	+ "; nbPredators: " + nb_predators           
-	   	+ "; minEnergyPredators: " + ((predator as list) min_of each.energy)          
-	   	+ "; maxSizePredators: " + ((predator as list) max_of each.energy)) 
+	   	+ "; minEnergyPredators: " + (predator min_of each.energy)          
+	   	+ "; maxSizePredators: " + (predator max_of each.energy)) 
 	   	to: "results.txt" type: "text" ;
 }
 ```
@@ -98,11 +98,11 @@ global {
 	
 	reflex save_result when: (nb_preys > 0) and (nb_predators > 0){
 		save ("cycle: "+ cycle + "; nbPreys: " + nb_preys
-			+ "; minEnergyPreys: " + ((prey as list) min_of each.energy)
-			+ "; maxSizePreys: " + ((prey as list) max_of each.energy) 
+			+ "; minEnergyPreys: " + (prey min_of each.energy)
+			+ "; maxSizePreys: " + (prey max_of each.energy) 
 	   		+ "; nbPredators: " + nb_predators           
-	   		+ "; minEnergyPredators: " + ((predator as list) min_of each.energy)          
-	   		+ "; maxSizePredators: " + ((predator as list) max_of each.energy)) 
+	   		+ "; minEnergyPredators: " + (predator min_of each.energy)          
+	   		+ "; maxSizePredators: " + (predator max_of each.energy)) 
 	   		to: "results.txt" type: "text" rewrite: (cycle = 0) ? true : false;
 	}
 	
