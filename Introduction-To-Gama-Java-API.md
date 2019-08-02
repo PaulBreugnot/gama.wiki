@@ -1,6 +1,6 @@
 # Introduction to GAMA Java API
 
-This introduction to the Java API is dedicated to programmers that want to participate to the java code of GAMA. The main purpose is to describe the main packages and classes of the API to makes it simple to find such crucial information such as: how GAMA create containers, agent and geometries, how exceptions and log are manage, how java code maintain Type safety, etc. 
+This introduction to the Java API is dedicated to programmers that want to participate in the java code of GAMA. The main purpose is to describe the main packages and classes of the API to makes it simple to find such crucial information such as: how GAMA create containers, agent and geometries, how exceptions and log are managed, how java code maintain Type safety, etc. 
 
 ## Table of content
 
@@ -26,12 +26,48 @@ This introduction to the Java API is dedicated to programmers that want to parti
 ##  Factories
 
 ### Container factories
+
+GAMA provides 2 factories for containers: `GamaListFactory` and `GamaMapFactory`. Each of them has `create` methods to create objects of type `IList` and `IMap`. The types of elements in the container can be specified at creation using one of the elements defined in (`Types`)[https://github.com/gama-platform/gama/blob/master/msi.gama.core/src/msi/gaml/types/Types.java]. 
+
+Warning: the `create` method is used to create the container, with elements of a given type, **but it also converts elements added in this type**. To avoid conversion (not recommended), use the method `createWithoutCasting`.
+
 1. GamaListFactory : factory to create list of different type (see [Java class](https://github.com/gama-platform/gama/blob/master/msi.gama.core/src/msi/gama/util/GamaListFactory.java)) 
+
+As an example:
+```
+IList<Double> distribution = GamaListFactory.create(Types.FLOAT);
+```
+
+To create `List` object without specifying the type, use `Types.NO_TYPE`:
+```
+IList<Object> result = GamaListFactory.create(Types.NO_TYPE);
+```
+or only:
+```
+IList<Object> result = GamaListFactory.create();
+```
+
+
+2. GamaMapFactory : factory to create map of different type (see [Java class](https://github.com/gama-platform/gama/blob/master/msi.gama.core/src/msi/gama/util/GamaMapFactory.java)) 
+
+As an example:
+```
+final IMap<String, IList<?>> ncdata = GamaMapFactory.create(Types.STRING, Types.LIST);
+```
+
+To create `Map` object without specifying the type, use `Types.NO_TYPE`:
+```
+IMap<Object, Object> result = GamaMapFactory.create(Types.NO_TYPE, Types.NO_TYPE);
+```
+or only:
+```
+IMap<Object, Object> result = GamaMapFactory.create();
+```
 
 If you want to use map or set, try to the best to rely on collection that ensure order, so to avoid unconsistency in container access. Try the most to avoid returning high order hash based collection, e.g. Set or Map; in this case, rely on standard definition in Gama:  
 
-2. TOrderedHashMap : see [trove api](https://bitbucket.org/trove4j/trove/src/master/core/src/main/java/gnu/trove/map/).
-3. TLinkedHashSet : see [trove api](https://bitbucket.org/trove4j/trove/src/master/core/src/main/java/gnu/trove/set/hash/)
+3. TOrderedHashMap : see [trove api](https://bitbucket.org/trove4j/trove/src/master/core/src/main/java/gnu/trove/map/).
+4. TLinkedHashSet : see [trove api](https://bitbucket.org/trove4j/trove/src/master/core/src/main/java/gnu/trove/set/hash/)
 
 ### Geometry factory
 Gama geometry is based on the well established Jstor geometric library, while geographic aspect are handle using GeoTools library
@@ -63,7 +99,7 @@ operations relative to points
 
 ## Type
 
-IType : The main class to manipulate GamaType (main implementation of IType) is Types, that provide access to most common type manipulated in Gama
+`IType` : The main class to manipulate GamaType (main implementation of IType) is [Types](https://github.com/gama-platform/gama/blob/master/msi.gama.core/src/msi/gaml/types/Types.java), that provide access to most common type manipulated in Gama
 
 Opérateur de cast: 
 ```
