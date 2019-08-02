@@ -69,6 +69,18 @@ If you want to use map or set, try to the best to rely on collection that ensure
 3. TOrderedHashMap : see [trove api](https://bitbucket.org/trove4j/trove/src/master/core/src/main/java/gnu/trove/map/).
 4. TLinkedHashSet : see [trove api](https://bitbucket.org/trove4j/trove/src/master/core/src/main/java/gnu/trove/set/hash/)
 
+5. Stream : you can use java build-in streams but there is a special version in Gama taken from [StreamEx](https://github.com/amaembo/streamex) that should be preferred.
+
+```
+my_container.stream(my_scope)
+```
+
+If you want to get a stream back to a Gama container, you can use the collector in Factories:
+
+```
+my_container.stream(my_scope).collect(GamaListFactory.toGamaList())
+```
+
 ### Geometry factory
 Gama geometry is based on the well established Jstor geometric library, while geographic aspect are handle using GeoTools library
 
