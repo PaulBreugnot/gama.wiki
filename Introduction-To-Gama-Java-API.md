@@ -6,13 +6,13 @@ This introduction to the Java API is dedicated to programmers that want to parti
 
 [Concepts](#Concepts)
 
- * 1.[Factories](#Factories)
- * 2.[Spatial](#Spatial)
- * 3.[Type](#Type)
- * 4.[IScope](#IScope)
- * 5.[Exception](#Exception)
- * 6.[Debug](#Debug)
- * 7.[Test](#Test)
+1.[Factories](#Factories)
+2.[Spatial](#Spatial)
+3.[Type](#Type)
+4.[IScope](#IScope)
+5.[Exception](#Exception)
+6.[Debug](#Debug)
+7.[Test](#Test)
 
 [Packages](#Packages)
 
