@@ -27,7 +27,7 @@ This introduction to the Java API is dedicated to programmers that want to parti
 
 ### Container factories
 
-GAMA provides 2 factories for containers: `GamaListFactory` and `GamaMapFactory`. Each of them has `create` methods to create objects of type `IList` and `IMap`. The types of elements in the container can be specified at creation using one of the elements defined in (`Types`)[https://github.com/gama-platform/gama/blob/master/msi.gama.core/src/msi/gaml/types/Types.java]. 
+GAMA provides 2 factories for containers: `GamaListFactory` and `GamaMapFactory`. Each of them has `create` methods to create objects of type `IList` and `IMap`. The types of elements in the container can be specified at creation using one of the elements defined in [`Types`](https://github.com/gama-platform/gama/blob/master/msi.gama.core/src/msi/gaml/types/Types.java). 
 
 Warning: the `create` method is used to create the container, with elements of a given type, **but it also converts elements added in this type**. To avoid conversion (not recommended), use the method `createWithoutCasting`.
 
