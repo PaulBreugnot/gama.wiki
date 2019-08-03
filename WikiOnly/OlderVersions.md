@@ -6,22 +6,22 @@ GAMA exists since 2007 and has undergone a number of changes since its first rel
 
 
 
-## GAMA 1.8 (May 2019)
+## GAMA 1.8 (July 2019)
 
-Version 1.8 is the current version of GAMA. It improves many features over version 1.7 :
+Version 1.8 is the current version of GAMA. It improves many features over version 1.7:
 
 ![images/splash_1_8.png](resources/images/splashscreens/splash_1_8.png)
 
 ## GAMA 1.7 RC 2 (April 2017)
 
-This version introduced many features over 1.6.1 :
+This version introduced many features over 1.6.1:
 
 
 ![images/splash_1_7.png](resources/images/splashscreens/splash_1_7.png)
 
 ## GAMA 1.6.1 (June 2014)
 
-GAMA 1.6.1 improves many features over version 1.6 :
+GAMA 1.6.1 improves many features over version 1.6:
 
   * OpenGL displays improvements
   * Various enhancements for displays (overlay, focus, light, trace, DEM, colors with alpha, addition of CSS colors..)
@@ -43,6 +43,7 @@ GAMA 1.6.1 improves many features over version 1.6 :
   * Definition of charts (dynamic data lists, marker type, range, etc.)
 
 Documentation:
+
   * Available [online](Overview)
 
 
@@ -51,7 +52,7 @@ Documentation:
 
 
 ## GAMA 1.6 (July 2013)
-This version introduced many features over 1.5.1 :
+This version introduced many features over 1.5.1:
 
   * correction of bugs (in particular, freeze, memory consumption)
   * performance improvement (in particular for "big" models)
@@ -62,6 +63,7 @@ This version introduced many features over 1.5.1 :
   * more user/simulation interaction (event statement)
 
 Documentation:
+
   * [Documentation in PDF](https://github.com/gama-platform/gama/wiki/Content/ressources/pdf/GAMAv16.pdf)
 
 
@@ -70,7 +72,8 @@ Documentation:
 
 
 ## GAMA 1.5 / 1.5.1 (July & November 2012)
-Key points :
+Key points:
+
   * Improvement of the performance and stability
   * Simplification of the modeling language (omissible facets, types as declarations, etc.)
   * Integration of non-spatial graphs
@@ -86,6 +89,7 @@ Version 1.5.1 improved some features of 1.5 :
   * new models (driving\_traffic, Vote, 3D models)
 
 Documentation:
+
   * [Documentation in PDF](https://github.com/gama-platform/gama/wiki/Content/ressources/pdf/GAMAv151.pdf)
 
 
@@ -96,9 +100,10 @@ Documentation:
 
 
 ## GAMA 1.4 (December 2011)
-This versions introduced the new integrated development environment based on XText, as well as a completely revamped modeling language, not based on XML anymore, and much easier to read and write. It also introduced new important types such as geometry, graph, path and topology in order to ease the spatial manipulation of agents.
+This versions introduced the new integrated development environment based on XText, as well as a completely revamped modeling language, not based on XML anymore, and much easier to read and write. It also introduced new important types such as geometry, graph, path, and topology in order to ease the spatial manipulation of agents.
 
-Key points :
+Key points:
+
   * Deep refactoring of the source code
   * New programming language (based on XText)
   * Integration of a true IDE based on Eclipse/Xtext
@@ -109,6 +114,7 @@ Key points :
   * Many more novelties/improvements/enrichments...
 
 Documentation:
+
   * [Documentation in PDF](https://github.com/gama-platform/gama/wiki/Content/ressources/pdf/GAMAv14.pdf)
 
 
@@ -120,7 +126,8 @@ Documentation:
 ## GAMA 1.3 (August 2010)
 Version 1.3 added numerous operators to manipulate GIS data. Moreover, it integrated new features like the possibility to define custom displays and to define multi-level models. It allowed to use clustering and decision-making methods. And it greatly improved the performances of the platform.
 
-Key points :
+Key points:
+
   * Important improvement of the performance of the platform
   * Improvement of the simulation display
   * Enrichment of the spatial operators/actions
@@ -129,6 +136,7 @@ Key points :
   * Integration of decision-making algorithms
 
 Documentation:
+
   * [Documentation in PDF](https://github.com/gama-platform/gama/wiki/Content/ressources/pdf/GAMAv13.pdf)
 
 
@@ -140,13 +148,15 @@ Documentation:
 ## GAMA 1.1 (October 2009)
 The first "real" release of GAMA, which incorporated several changes, including an XML editor coupled with the simulator, the possibility to take snapshots of every graphical window, save parameters and monitors for future reuse, save charts as CSV files, and definitely fixed the memory leaks observed in previous internal versions.
 
-Key points :
+Key points:
+
   * Transformation into a more complete and versatile platform
   * Addition of batch controllers
   * Integration of a true modeling language (based on XML)
   * First release as an open-source project
 
 Documentation:
+
   * [Guidebook of GAMA 1.1](https://github.com/gama-platform/gama/wiki/Content/ressources/pdf/GAMAv11.pdf)
   * [Training session on GAMA 1.1 (Hanoi)](TrainingSessionHanoi2009)
 
