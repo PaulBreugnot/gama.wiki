@@ -83,9 +83,9 @@ or you can choose to cite the website instead:
 > GAMA Platform website, http://gama-platform.org
 
 A complete list of references (papers and PhD theses on or using GAMA) is available on the [references](References) page.
----
 
-**Acknowledgement**:  
+
+## Acknowledgement  
 
 ![](https://www.yourkit.com/images/yklogo.png)  
 
