@@ -95,6 +95,7 @@ Here are detailled steps to create and configure a new feature.
 ## Addition of a feature to the product
 
 In the product, e.g. `gama.product` in the `ummisco.gama.product` project:
+
   * Contents pane
     * Click on Add button
     * In the window select the feature
@@ -112,7 +113,8 @@ Considering a working GAMA plugin named institution.gama.pluginsName
 
 ### Configure plugin to be available for Maven
 
-a/ Add pom.xml for plugin institution.gama.pluginsName :
+a/ Add `pom.xml` for plugin `institution.gama.pluginsName`:
+
 * Right click -> Configure -> Convert to maven project to add pom.xml:
 * Set:
   * Group id: institution.gama.pluginsName
@@ -122,6 +124,7 @@ a/ Add pom.xml for plugin institution.gama.pluginsName :
 * Finish
 
 b/ Configure pom.xml to recognize the parent pom.xml for Maven builds
+
 * Open pom.xml in institution.gama.pluginsName
 * Tab overview, Parent section, type in:
   * Group id: msi.gama
@@ -132,16 +135,18 @@ b/ Configure pom.xml to recognize the parent pom.xml for Maven builds
 
 c/ Update maven cache in eclipse (optional)
 It will fix this compilation error "Project configuration is not up-to-date with pom.xml. Select: Maven->Update Project... from the project context menu or use Quick Fix."
+
 * Right click -> Maven -> Update project
 
 
 ### Create a feature for the plugin
 
 a/ Create new feature
+
 * New -> Project -> type in : feature -> Select "Feature Project"
 * Set:
   * Project name: institution.gama.feature.pluginsName
-  * Uncheck use default location, type in: {current git repository}\aaa.bbb.feature.ccc 
+  * Uncheck use default location, type in: `{current git repository}\aaa.bbb.feature.ccc`
   * Feature Version: 1.0.0.qualifier
   * Update Site URL: http://updates.gama-platform.org/experimental
   * Update Site Name: GAMA 1.7.x Experimental Plugins Update Site
@@ -150,7 +155,7 @@ a/ Create new feature
     institution.gama.pluginsName (1.0.0.qualifier)
 * Finish
 
-b/  Add pom.xml for feature institution.gama.feature.pluginsName :
+b/  Add `pom.xml` for feature `institution.gama.feature.pluginsName`:
 
 * Right click -> Configure -> Convert to maven project (to add pom.xml)
 * Set:
@@ -160,7 +165,8 @@ b/  Add pom.xml for feature institution.gama.feature.pluginsName :
   * Packaging: eclipse-feature
 * Finish
 
-c/ Configure pom.xml to recognize the parent pom.xml for Maven builds
+c/ Configure `pom.xml` to recognize the parent `pom.xml` for Maven builds
+
 * Open pom.xml in institution.gama.pluginsName
 * Tab overview, Parent section, type in:
   * Group id: msi.gama
@@ -171,22 +177,14 @@ c/ Configure pom.xml to recognize the parent pom.xml for Maven builds
 
 d/ Update maven cache in eclipse (optional)
 It will fix this compilation error "Project configuration is not up-to-date with pom.xml. Select: Maven->Update Project... from the project context menu or use Quick Fix."
+
 * Right click -> Maven -> Update project
 
 
 ### Update p2updatesite category.xml (this step will be done automatically by travis, soon)
 Open msi.gama.experimental.p2updatesite
+
 * Tab Managing the Categories -> Add feature -> institution.gama.feature.pluginsName
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -195,6 +193,7 @@ Open msi.gama.experimental.p2updatesite
 Once the plug-in has been tested in the GAMA SVN version, it can be made available for GAMA release users.
 
 First, the `update_site` should be checked out from the SVN repository:
+
   * File > New > Other... > SVN > Project from SVN
   * In Checkout Project from SVN repository
     * Use existing repository location (it is the same location as for the GAMA code)
@@ -207,6 +206,7 @@ First, the `update_site` should be checked out from the SVN repository:
 
 Now the update\_site project is available in the project list (in Package Explorer).
 The sequel describes how to add a new feature to the update site.
+
   * Open the `site.xml` file
   * In update site Map:
     * Click on Extensions
@@ -223,4 +223,4 @@ The sequel describes how to add a new feature to the update site.
     * Richt-click on the project, Team > Commit...
 
 The plug-in is now available as an extension from the GAMA release.
-More details about the update of the GAMA realease are available [on the dedicated page](Updating).
+More details about the update of the GAMA release are available [on the dedicated page](Updating).
