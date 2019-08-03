@@ -26,7 +26,7 @@ Since GAMA is an open-source software that continues to grow, if you have any pa
 
 <div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/multiple_application_domains.png" width="800"/></div>
 
-## High-level and intuitive agent based language
+## High-level and intuitive agent-based language
 
 Thanks to its high-level and intuitive language, GAMA has been developed to be used by non-computer scientists. You can declare your species, giving them some special behaviors, create them in your world, and display them in [less than 10 minutes](https://www.youtube.com/watch?v=YGHw1LSzd-E).
 
