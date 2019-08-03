@@ -1,6 +1,6 @@
 # Defining Batch Experiments
 
-Batch experiments allows to execute numerous successive simulation runs.They are used to explore the parameter space of a model or to optimize a set of model parameters.
+Batch experiments allow to execute numerous successive simulation runs. They are used to explore the parameter space of a model or to optimize a set of model parameters.
 
 A Batch experiment is defined by:
 
@@ -23,8 +23,8 @@ experiment exp_title type: batch {
 
 
 ## The batch experiment facets
-Batch experiment have the following three facets:
-* until: (expression) Specifies when to stop each simulations. Its value is a condition on variables defined in the model. The run will stop when the condition is evaluated to true. If omitted, the first simulation run will go forever, preventing any subsequent run to take place (unless a halt command is used in the model itself).
+Batch experiments have the following three facets:
+* until: (expression) Specifies when to stop each simulation. Its value is a condition on variables defined in the model. The run will stop when the condition is evaluated to true. If omitted, the first simulation run will go forever, preventing any subsequent run to take place (unless a halt command is used in the model itself).
 * repeat: (integer) A parameter configuration corresponds to a set of values assigned to each parameter. The attribute repeat specifies the number of times each configuration will be repeated, meaning that as many simulations will be run with the same parameter values. Different random seeds are given to the pseudo-random number generator. This allows to get some statistical power from the experiments conducted. Default value is 1.
 * keep\_seed: (boolean) If true, the same series of random seeds will be used from one parameter configuration to another. Default value is false.
 
@@ -48,9 +48,10 @@ experiment 'Run 5 simulations' type: batch repeat: 5 keep_seed: true until: ( ti
 		cpt <- cpt + 1;
 	}
 }
+```
 
 A second solution to achieve the same result is to use reflexes (see below).
-```
+
 
 
 ## Reflexes
@@ -63,8 +64,8 @@ reflex info_sim {
 ```
 
 ## Permanent
-The **permanent** section allows to define a output block that will not be re-initialized at the beginning of each simulation but will be filled at the end of each simulation.
-For instance, this **permanent** section will allows to display for each simulation the end value of the _food\_gathered_ variable.
+The **permanent** section allows to define an output block that will not be re-initialized at the beginning of each simulation but will be filled at the end of each simulation.
+For instance, this **permanent** section will allow to display for each simulation the end value of the _food\_gathered_ variable.
 ```
 permanent {
 	display Ants background: rgb('white') refresh:every(1) {
