@@ -25,6 +25,7 @@ The corresponding ODE system contains one equation per stock. For example, the I
 ![SIR-equations.png](resources/images/multiParadigmModeling/SIR-equations.png)
 
 Integrating this system using the Runge-Kutta 4 method provides the evolution of S, I and R over time. The initial values are:
+
 * S = 499
 * I = 1
 * R = 0
@@ -48,12 +49,14 @@ In addition these models have the advantage to not be sensible to population siz
 A stereotypical use of ODE in a GAMA agent-based model is to describe species where some agents attributes evolution is described using an ODE system.
 
 As a consequence, the GAML language has been increased by two main concepts (as two statements):
+
 * equations can be written with the ``equation`` statement. An ``equation`` block is composed of a set of ``diff`` statement describing the evolution of species attributes.
 * an equation can be numerically integrated using the ``solve`` statement
 
 ## ``equation``
 ### Defining an ODE system
-Defining a new ODE system needs to define a new ``equation`` block in a species. As example, the following ``eqSI`` system describes the evolution of a population with 2 compartments (S and I) and the flow from S to I compartment: 
+Defining a new ODE system needs to define a new ``equation`` block in a species. As an example, the following ``eqSI`` system describes the evolution of a population with 2 compartments (S and I) and the flow from S to I compartment: 
+
 ``` 
 species userSI {
 	float t ;
@@ -69,15 +72,18 @@ species userSI {
 	}
 }			
 ```
-This equation has to be defined in a species with ``t``, ``S`` and ``I`` attributes. ``beta`` (and other similar parameters) can be defined either in the specific species (if it is specific to each agents) or in the ``global`` if it is a constant.
 
-Note: the ``t`` attribute will be automatically updated using the ``solve`` statement ; it contains the time elapsed in the equation integration.
+This equation has to be defined in a species with ``t``, ``S`` and ``I`` attributes. ``beta`` (and other similar parameters) can be defined either in the specific species (if it is specific to each agent) or in the ``global`` if it is a constant.
+
+Note: the ``t`` attribute will be automatically updated using the ``solve`` statement; it contains the time elapsed in the equation integration.
 
 ### Using a built-in ODE system
 In order to ease the use of very classical ODE system, some built-in systems have been implemented in GAMA. For example, the previous SI system can be written as follows. Three additional facets are used to define the system:
+
 * `type`: the identifier of the built-in system (here SI) (the list of all built-in systems are described below),
 * `vars`: this facet is expecting a list of variables of the species, that will be matched with the variables of the system,
-* `params`: this facet is expecting a list of variables of the species (of of the global), that will be matched with the parameters of the system.
+* `params`: this facet is expecting a list of variables of the species (of the global), that will be matched with the parameters of the system.
+
 ```
 equation eqBuiltInSI type: SI vars: [S,I,t] params: [N,beta] ;
 ```
@@ -86,7 +92,7 @@ equation eqBuiltInSI type: SI vars: [S,I,t] params: [N,beta] ;
 
 An equation system can be split into several species and each part of the system are synchronized using the `simultaneously` facet of `equation`. The system split into several agents can be integrated using a single call to the `solve` statement. Notice that all the `equation` definition must have the same name.
 
-For example the SI system presented above can be defined in two different species `S_agt` (containing the equation defining the evolution of the S value) and `I_agt` (containing the equation defining the evolution of the I value). These two equations are linked using the `simultaneously` facet of the `equation` statement. This facet expects a set of agents. The integration is called only once in a simulation step, e.g. in the `S_agt` agent.
+For example, the SI system presented above can be defined in two different species `S_agt` (containing the equation defining the evolution of the S value) and `I_agt` (containing the equation defining the evolution of the I value). These two equations are linked using the `simultaneously` facet of the `equation` statement. This facet expects a set of agents. The integration is called only once in a simulation step, e.g. in the `S_agt` agent.
 ```
 species S_agt {
 	float t ;		
@@ -134,6 +140,7 @@ global {
 ``` 
 
 The results are computed using the RK4 method with:
+
 * number_S = 495 
 * number_I = 5  
 * nb_I = 2
@@ -144,7 +151,7 @@ The results are computed using the RK4 method with:
 
 
 ## ``solve`` an equation
-The `solve` statement has been added in order to integrate numerically the equation system. It should be add into a reflex. At each simulation step, a step of the integration is executed, the length of the integration step is defined in the `step` facet. The `solve` statement will update the variables used in the equation system. The chosen integration method (defined in `method`) is Runge-Kutta 4 (which is very often a good choice of integration method in terms of accuracy).
+The `solve` statement has been added in order to integrate numerically the equation system. It should be added into a reflex. At each simulation step, a step of the integration is executed, the length of the integration step is defined in the `step` facet. The `solve` statement will update the variables used in the equation system. The chosen integration method (defined in `method`) is Runge-Kutta 4 (which is very often a good choice of integration method in terms of accuracy).
 ```
 reflex solving {
 	solve eqSI method:rk4 step:h;
@@ -164,15 +171,17 @@ solve eqSI ;
 ```
 
 2 integration methods can be used: 
+
 * `method: rk4` will use [the Runge-Kutta 4 integration method](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods)
 * `method: dp853` will use [the Dorman-Prince 8(5,3) integration method](https://en.wikipedia.org/wiki/Dormand%E2%80%93Prince_method). The advantage of this method compared to Runge-Kutta is that it has an evaluation of the error and can use it to adapt the integration step size.
 
 In order to synchronize the simulation step and the equation integration step, 2 facets can be used:
+
 * `step: number`
 * `cycle_length: number` 
 
 
-cycle_length (int): length of simulation cycle which will be synchronize with step of integrator (default value: 1)
+cycle_length (int): length of simulation cycle which will be synchronized with step of the integrator (default value: 1)
 step (float): integration step, use with most integrator methods (default value: 1)
 
 time_final (float): target time for the integration (can be set to a value smaller than t0 for backward integration)
@@ -199,6 +208,7 @@ The `step` and `cycle_length` facets of the integration method may have a huge i
 
 ### List of built-in ODE systems
 Several built-in equations have been defined.
+
 #### `equation eqBuiltInSI type: SI vars: [S,I,t] params: [N,beta];`
 
 This system is equivalent to:
@@ -214,6 +224,7 @@ equation eqSI {
 ![SI-equations.png](resources/images/multiParadigmModeling/SI-equations.png)
 
 The results are provided using the Runge-Kutta 4 method using following initial values:
+
 * S = 499
 * I = 1
 * beta = 0.4
@@ -235,6 +246,7 @@ equation eqSIS {
 ![SIS-equations.png](resources/images/multiParadigmModeling/SIS-equations.png)
 
 The results are provided using the Runge-Kutta 4 method using following initial values:
+
 * S = 499
 * I = 1
 * beta = 0.4
@@ -259,6 +271,7 @@ equation eqSIR {
 ![SIR-equations.png](resources/images/multiParadigmModeling/SIR-equations.png)
 
 The results are provided using the Runge-Kutta 4 method using following initial values:
+
 * S = 499
 * I = 1
 * R = 0
@@ -285,6 +298,7 @@ equation eqSIRS {
 ![SIRS-equations.png](resources/images/multiParadigmModeling/SIRS-equations.png)
 
 The results are provided using the Runge-Kutta 4 method using following initial values:
+
 * S = 499
 * I = 1
 * R = 0
@@ -314,6 +328,7 @@ equation eqSEIR {
 ![SEIR-equations.png](resources/images/multiParadigmModeling/SEIR-equations.png)
 
 The results are provided using the Runge-Kutta 4 method using following initial values:
+
 * S = 499
 * E = 0
 * I = 1
@@ -340,6 +355,7 @@ equation eqLV {
 ![LV-equations.png](resources/images/multiParadigmModeling/LV-equations.png)
 
 The results are provided using the Runge-Kutta 4 method using following initial values:
+
 * x = 2
 * y = 2
 * alpha = 0.8
