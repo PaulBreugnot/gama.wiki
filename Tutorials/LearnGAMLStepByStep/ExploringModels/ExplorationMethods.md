@@ -22,6 +22,7 @@ The optional method element controls the algorithm which drives the batch.
 If this element is omitted, the batch will run in a classical way, changing one parameter value at each step until all the possible combinations of parameter values have been covered. See the Exhaustive exploration of the parameter space for more details.
 
 When used, this element must contain at least a name attribute to specify the algorithm to use. It has theses facets:
+
 * minimize or a maximize (mandatory for optimization method): a attribute defining the expression to be optimized.
 * aggregation (optional): possible values ("min", "max"). Each combination of parameter values is tested **repeat** times. The aggregated fitness of one combination is by default the average of fitness values obtained with those repetitions. This facet can be used to tune this aggregation function and to choose to compute the aggregated fitness value as the minimum or the maximum of the obtained fitness values.
 * other parameters linked to exploration method (optional) : see below for a description of these parameters.
@@ -51,6 +52,7 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
 ```
 
 The order of the simulations depends on the order of the param. In our example, the first combinations will be the followings:
+
 * evaporation\_rate = 0.1, diffusion\_rate = 0.1, (2 times)
 * evaporation\_rate = 0.1, diffusion\_rate = 0.4, (2 times)
 * evaporation\_rate = 0.1, diffusion\_rate = 0.7, (2 times)
@@ -94,6 +96,7 @@ Algorithm:
 ```
 
 Method parameters:
+
 * iter\_max: number of iterations
 
 Example (models/ants/batch/ant\_hill\_climbing\_batch.xml):
@@ -139,6 +142,7 @@ Algorithm:
 ```
 
 Method parameters:
+
 * temp\_init: Initial temperature
 * temp\_end: Final temperature
 * temp\_decrease: Temperature decrease coefficient
@@ -183,6 +187,7 @@ Algorithm:
 ```
 
 Method parameters:
+
 * iter\_max: number of iterations
 * tabu\_list\_size: size of the tabu list
 
@@ -207,6 +212,7 @@ Parameter type accepted: all.
 This algorithm is a simple implementation of the Reactive Tabu Search algorithm ((Battiti et al., 1993)). This Reactive Tabu Search is an enhance version of the Tabu search. It adds two new elements to the classic Tabu Search. The first one concerns the size of the tabu list: in the Reactive Tabu Search, this one is not constant anymore but it dynamically evolves according to the context. Thus, when the exploration process visits too often the same solutions, the tabu list is extended in order to favor the diversification of the search process. On the other hand, when the process has not visited an already known solution for a high number of iterations, the tabu list is shortened in order to favor the intensification of the search process. The second new element concerns the adding of cycle detection capacities. Thus, when a cycle is detected, the process applies random movements in order to break the cycle.
 
 Method parameters:
+
 * iter\_max: number of iterations
 * tabu\_list\_size\_init: initial size of the tabu list
 * tabu\_list\_size\_min: minimal size of the tabu list
@@ -230,6 +236,7 @@ Parameter definitions accepted: List with step and Explicit List.
 Parameter type accepted: all.
 
 This is a simple implementation of Genetic Algorithms (GA). See the wikipedia article. The principle of GA is to search an optimal solution by applying evolution operators on an initial population of solutions There are three types of evolution operators:
+
 * Crossover: Two solutions are combined in order to produce new solutions
 * Mutation: a solution is modified
 * Selection: only a part of the population is kept. Different techniques can be applied for this selection. Most of them are based on the solution quality (fitness).
@@ -240,13 +247,14 @@ Representation of the solutions:
 
 Initial population building: the system builds nb\_prelim\_gen random initial populations composed of pop\_dim individual solutions. Then, the best pop\_dim solutions are selected to be part of the initial population.
 
-Selection operator: roulette-wheel selection: the probability to choose a solution is equals to: fitness(solution)/ Sum of the population fitness. A solution can be selected several times. Ex: population composed of 3 solutions with fitness (that we want to maximize) 1, 4 and 5. Their probability to be chosen is equals to 0.1, 0.4 and 0.5.
+Selection operator: roulette-wheel selection: the probability to choose a solution is equal to: fitness(solution)/ Sum of the population fitness. A solution can be selected several times. Ex: population composed of 3 solutions with fitness (that we want to maximize) 1, 4 and 5. Their probability to be chosen is equal to 0.1, 0.4 and 0.5.
 
 Mutation operator: The value of one parameter is modified. Ex: The solution {Param1 = 3; Param2 = 2} can mute to {Param1 = 3; Param2 = 4}
 
 Crossover operator: A cut point is randomly selected and two new solutions are built by taking the half of each parent solution. Ex: let {Param1 = 4; Param2 = 1} and {Param1 = 2; Param2 = 3} be two solutions. The crossover operator builds two new solutions: {Param1 = 2; Param2 = 1} and {Param1 = 4; Param2 = 3}.
 
 Method parameters:
+
 * pop\_dim: size of the population (number of individual solutions)
 * crossover\_prob: crossover probability between two individual solutions
 * mutation\_prob: mutation probability for an individual solution
