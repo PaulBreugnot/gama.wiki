@@ -13,7 +13,8 @@ Its latest version, **1.8**, can be freely [downloaded](https://gama-platform.gi
 
 GAMA has been developed with a very general approach and can be used for many application domains. Some [additional plugins](TODO_URL) had been developed to fit with particular needs.
 
-Example of application domains where GAMA is mostly present :
+Example of application domains where GAMA is mostly present:
+
 * Transport
 * Urban planning
 * Epidemiology
@@ -21,7 +22,7 @@ Example of application domains where GAMA is mostly present :
 
 ## Training sessions
 Some [training sessions](TrainingSession) about topics such as "urban management", "epidemiology", "risk management" are also provided by the team.
-Since GAMA is an open-source software that continues to grow, if you have any particular needs for improvement, feel free to [share it to its active community](https://groups.google.com/forum/#!forum/gama-platform) !
+Since GAMA is an open-source software that continues to grow, if you have any particular needs for improvement, feel free to [share it to its active community](https://groups.google.com/forum/#!forum/gama-platform)!
 
 <div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/multiple_application_domains.png" width="800"/></div>
 
@@ -61,6 +62,7 @@ ______________________________________
 ## Development Team
 
 GAMA is developed by several teams under the umbrella of the IRD/SU international research unit [UMMISCO](http://www.ummisco.ird.fr/):
+
 * [UMI 209 UMMISCO](https://www.ummisco.fr/), IRD, 32 Avenue Henri Varagnat, 93143 Bondy Cedex, France.
 * [DREAM Research Team](http://www.cit.ctu.edu.vn), University of Can Tho, Vietnam (2011 - 2019).
 * [UMR 5505 IRIT](http://www.irit.fr), CNRS/University of Toulouse 1, France (2010 - 2019).
