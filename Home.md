@@ -2,10 +2,10 @@
 
 GAMA is a modeling and simulation development environment for building spatially explicit agent-based simulations. 
 
-* [**Multiple application domains :**](#multiple-application-domains) Use GAMA for whatever application domain you want. 
-* [**High-level and Intuitive Agent-based language :**](high-level-and-intuitive-agent-based-language) Write your models easily using GAML, a high-level and intuitive agent-based language.
-* [**GIS and Data-Driven models :**](#gis-and-data-driven-models) Instantiate agents from any dataset, including GIS data, and execute large-scale simulations (up to millions of agents).
-* [**Declarative user interface :**](#declarative-user-interface) Declare interfaces supporting deep inspections on agents, user-controlled action panels, multi-layer 2D/3D displays & agent aspects.
+* [**Multiple application domains:**](#multiple-application-domains) Use GAMA for whatever application domain you want. 
+* [**High-level and Intuitive Agent-based language:**](high-level-and-intuitive-agent-based-language) Write your models easily using GAML, a high-level and intuitive agent-based language.
+* [**GIS and Data-Driven models:**](#gis-and-data-driven-models) Instantiate agents from any dataset, including GIS data, and execute large-scale simulations (up to millions of agents).
+* [**Declarative user interface:**](#declarative-user-interface) Declare interfaces supporting deep inspections on agents, user-controlled action panels, multi-layer 2D/3D displays & agent aspects.
 
 Its latest version, **1.8**, can be freely [downloaded](https://gama-platform.github.io/download) or [built from source](https://github.com/gama-platform/gama/), and comes pre-loaded with several models, [tutorials](Tutorials) and a complete [on-line documentation](Overview).
 
@@ -26,7 +26,7 @@ Since GAMA is an open-source software that continues to grow, if you have any pa
 
 <div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/multiple_application_domains.png" width="800"/></div>
 
-## High level and intuitive language
+## High-level and intuitive agent based language
 
 Thanks to its high-level and intuitive language, GAMA has been developed to be used by non-computer scientists. You can declare your species, giving them some special behaviors, create them in your world, and display them in [less than 10 minutes](https://www.youtube.com/watch?v=YGHw1LSzd-E).
 
