@@ -3,8 +3,10 @@
 # Using Database Access
 
 Database features of GAMA provide a set of actions on Database Management Systems (DBMS) and Multi-Dimensional Database for agents in GAMA. Database features are implemented in the irit.gaml.extensions.database plug-in with these features:
+
   * Agents can execute SQL queries (create, Insert, select, update, drop, delete) to various kinds of DBMS.
-  * Agents can execute MDX (Multidimensional Expressions) queries to select multidimensional objects, such as cubes, and return multidimensional cellsets that contain the cube's data .
+  * Agents can execute MDX (Multidimensional Expressions) queries to select multidimensional objects, such as cubes, and return multidimensional cellsets that contain the cube's data.
+
 These features are implemented in two kinds of component: _skills_ (SQLSKILL, MDXSKILL) and agent (AgentDB)
 
 SQLSKILL and AgentDB provide almost the same features (a same set of actions on DBMS) but with certain slight differences:
@@ -14,6 +16,7 @@ SQLSKILL and AgentDB provide almost the same features (a same set of actions on 
     * Make a database connection.
     * Execute SQL statement.
     * Close database connection.
+
 > An agent with the SQLSKILL spends lot of time to create/close the connection each time it needs to send a query; it saves the database connection (DBMS often limit the number of simultaneous connections). In contrast, an AgentDB agent only needs to establish one database connection and it can be used for any actions. Because it does not need to create and close database connection for each action: therefore, actions of AgentDB agents are executed faster than actions of SQLSKILL ones but we must pay a connection for each agent.
 
   * With an inheritance agent of species AgentDB  or an agent of a species using SQLSKILL, we can query data from relational database for creating species, defining environment or analyzing or storing simulation results into RDBMS. On the other hand, an agent of species with MDXKILL supports the OLAP technology to query data from data marts (multidimensional database).
@@ -37,6 +40,7 @@ The database features help us to have more flexibility in management of simulati
 ## Supported DBMS
 
 The following DBMS are currently supported:
+
   * SQLite
   * MySQL Server
   * PostgreSQL Server
@@ -119,6 +123,7 @@ map <string, string>  MySQL <- [
 **Syntax**:
 > _**testConnection** (params: connection`_`parameter)_
 The action tests the connection to a given database.
+
   * **Return**: boolean. It is:
     * _true_: the agent can connect to the DBMS (to the given Database with given name and password)
     * _false_: the agent cannot connect
@@ -141,6 +146,7 @@ if (self testConnection(params:MySQL)){
 **Syntax**:
 > _**select** (param: connection`_`parameter, select: selection`_`string,values: value`_`list)_
 The action creates a connection to a DBMS and executes the select statement. If the connection or selection fails then it throws a GamaRuntimeException.
+
   * **Return**: list < list >. If the selection succeeds, it returns a list with three elements:
     * The first element is a list of column name.
     * The second element is a list of column type.
@@ -170,6 +176,7 @@ list<list> t <- list<list> (self select(params: PARAMS,
 
 ### Insert data into database
 **Syntax**:
+
 > _**insert** (param: connection`_`parameter,  into:  table`_`name, columns: column`_`list, values: value`_list)_The action creates a connection to a DBMS and executes the insert statement. If the connection or insertion fails then it throws a_GamaRuntimeException_.
   * **Return**: int
 > If the insertion succeeds, it returns a number of records inserted by the insert.
@@ -202,6 +209,7 @@ int n <- insert (params: PARAMS,
 
 ### Execution update commands
 **Syntax**:
+
 > _**executeUpdate** (param: connection`_`parameter,  updateComm:  table`_`name, values: value`_`list)_
 The action executeUpdate executes an update command (create/insert/delete/drop) by using the current database connection of the agent. If the database connection does not exist or the update command fails then it throws a GamaRuntimeException. Otherwise it returns an integer value.
   * **Return**: int. If the insertion succeeds, it returns a number of records inserted by the insert.
