@@ -16,7 +16,8 @@ When you try to display a grid with opengl, the cells have not a regular shape (
 
 ![resources/images/recipes/grid_display_problem.png](resources/images/recipes/grid_display_problem.png)
 
-The reason of this problem is that we can only map a grid of 2^n*2^n cells in the plan. Here are some solutions for this problem :
+The reason of this problem is that we can only map a grid of 2^n x 2^n cells in the plan. Here are some solutions for this problem:
+
 - Choose a grid with 2^n*2^n dimension (such as 16x16, or 32x32)
 - Display the grid in java2D
 - Display the grid as _species_, and not as _grid_ (note that the difference in term of performance between displaying a grid as a _grid_ and as a _species_ is not so important for opengl displays. It has originally been done for java2D displays)
