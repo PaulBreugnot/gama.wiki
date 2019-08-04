@@ -5,6 +5,7 @@ GAML is an _agent-oriented_ language dedicated to the definition of _agent-based
 It is of course very close to _agent\_based_ modeling languages like, e.g., [NetLogo](http://ccl.northwestern.edu/netlogo/), but, in addition to enriching the traditional representation of agents with modern computing notions like inheritance, type safety or multi-level agency, and providing the possibility to use different behavioral architectures for programming agents, GAML extends the agent-based paradigm to eliminate the boundaries between the domain of a model (which, in ABM, is represented with agents) and the experimental processes surrounding its simulations (which are usually not represented with agents), including, for example, _visualization_ processes. This [paper](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.104.7241&rep=rep1&type=pdf) (_Drogoul A., Vanbergue D., Meurisse T., Multi-Agent Based Simulation: Where are the Agents ?, Multi-Agent Based Simulation 3, pp. 1-15, LNCS, Springer-Verlag. 2003_) was in particular foundational in the definition of the concepts on which GAMA (and GAML) are based today.
 
 This orientation has several conceptual consequences among which at least two are of immediate practical interest for modelers:
+
 * Since simulations, or experiments, are represented by agents, GAMA is bound to support high-level _model compositionality_, i.e. the definition of models that can use other models as _inner agents_, leveraging multi-modeling or multi-paradigm modeling as particular cases of composition.
 * The _visualization_ of models can be expressed by _models of visualization_, composed of agents entirely dedicated to visually represent other agents, allowing for a clear _separation of concerns_ between a simulation and its representation and, hence, the possibility to play with multiple representations of the same model at once.
 
@@ -51,7 +52,7 @@ The concepts presented above are expressed in GAML using a syntax which bears re
 
 
 
-## Vocabulary correspondance with the object-oriented paradigm as in Java
+## Vocabulary correspondence with the object-oriented paradigm as in Java
 | GAML | Java |
 |:--|:--|
 | species | class |
@@ -74,7 +75,7 @@ The concepts presented above are expressed in GAML using a syntax which bears re
 
 
 
-## Vocabulary correspondance with the agent-based paradigm as in NetLogo
+## Vocabulary correspondence with the agent-based paradigm as in NetLogo
 | GAML | NetLogo |
 |:--|:--|
 | species | breed   |
