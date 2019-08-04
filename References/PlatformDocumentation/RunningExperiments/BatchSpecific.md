@@ -12,6 +12,7 @@ When an [experiment of type Batch](BatchExperiments) is run, a dedicated UI is d
 ## Information bar
 
 In batch mode, the top information bar displays 3 distinct information (instead of only the cycle number in the GUI experiment):
+
   * The **run** number: One run corresponds to X executions of simulation with one given parameters values (X is an integer given by the facet `repeat` in the definition of the [exploration method](ExplorationMethods));
   * The **simulation** number: the number of replications done (and the number of replications specified with the `repeat` facet);
   * The number of **thread**: the number of threads used for the simulation.
@@ -36,6 +37,7 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
 
 
 The interface summarizes all model parameters and the parameters given to the exploration method:
+
   * **Environment and Population**: displays all the model parameters that should not be explored;
   * **Parameters to explore**: the parameters to explore are the parameters defined in the experiment with a range of values (with `among` facet or `min`, `max` and `step` facets);
   * **Exploration method**: it summarizes the Exploration method and the stop condition. For exhaustive method it also evaluates the parameter space. For other methods, it also displays the method parameters (e.g. mutation or crossover probability...). Finally the best fitness found and the last fitness found are displayed (with the associated parameter set).
