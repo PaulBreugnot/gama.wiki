@@ -1,6 +1,7 @@
 # Displays
 
 GAMA allows modelers to [define several kinds of displays](DefiningDisplaysGeneralities) in a [GUI experiment](DefiningGUIExperiment):
+
   * java 2D displays
   * OpenGL displays
 
@@ -17,6 +18,7 @@ The OpenGL displays offers in addition better performance when zooming in and ou
 ## Classical displays (java2D)
 
 The classical displays displaying any kind of content can be manipulated via the mouse (if no mouse event has been defined):
+
 * the **mouse left** press and move allows to move the camera (in 2D),
 * the **mouse right** click opens a context menu allowing the modeler to inspect displayed agents,
 * the **wheel** allows the modeler to zoom in or out.
@@ -25,6 +27,7 @@ The classical displays displaying any kind of content can be manipulated via the
 
 
 Each display provides several buttons to manipulate the display (from left to right):
+
   * **Show/hide side bar**,
   * **Show/hide overlay**,
   * **Browse through all displayed agents**: open a context menu to inspect agents,
@@ -37,10 +40,12 @@ Each display provides several buttons to manipulate the display (from left to ri
   * **Take a snapshot**: take a snapshot saved as a png image in the `snapshots` folder of the models folder.
 
 The Show/Hide side bar button opens a side panel in the display allowing the modeler to configure:
+
   * **Properties** of the display: background and highlight color, display the scale bar
   * For each layer, we can configure visibility, transparency, position and size of the layer. For grid layers, we can in addition show/hide grids. For species layers, we can also configure the displayed aspect. For text layers, we can the expression displayed with the color and the font.
 
 The bottom overlay bar displays information about the way it is displayed:
+
   * the position of the mouse in the display,
   * the zoom ratio,
   * the scale of the display (depending on the zoom).
@@ -53,6 +58,7 @@ The bottom overlay bar displays information about the way it is displayed:
 ## OpenGL displays
 
 The OpenGL display has an additional button **3D Options** providing 3D features:
+
   * **Use FreeFly camera**/**Use Arcball camera**: switch between cameras, the default camera is the Arcball one,
   * **Use mouse to rotate**/**Use mouse to drag** (only with Arcball camera): use left click for one of the 2 actions, left click + Ctrl for the other of the 2 actions.
   * **Apply inertia** (only with Arcball camera): in inertia mode, when the modeler stops moving the camera, there is no straight halt but a kind of inertia.
