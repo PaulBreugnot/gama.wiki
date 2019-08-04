@@ -55,6 +55,7 @@ Note that the graphical editor is still under development. Updates of the plug-i
 
 A new diagram can be created in a new GAMA project. First, right click on a project, then select "New" on the contextual menu.
 In the New Wizard, select "GAMA -> Model Diagram", then "Next>"
+
 ![images/graphical_editor/newDiagram.png](resources/images/graphicalEditor/newDiagram.png)
 
 In the next Wizard dialog, select the type of diagram (Empty, Skeleton or Example) then the name of the file and the author.
@@ -62,9 +63,6 @@ In the next Wizard dialog, select the type of diagram (Empty, Skeleton or Exampl
 ![images/graphical_editor/modeldiagramNew.png](resources/images/graphicalEditor/modeldiagramNew.png) 
 
 Skeleton and Example diagram types allow to add to the diagram some basic features.
-
-
-
 
 
 ## Status of models in editors
@@ -84,6 +82,7 @@ Experiment buttons are updated in real-time to reflect what's in your code. If m
 ## Diagram definition framework
 
 The following figure presents the editing framework:
+
 ![images/graphical_editor/framework.png](resources/images/graphicalEditor/framework.png)
 
 
@@ -101,6 +100,7 @@ The species feature allows to define a species with a continuous topology. A spe
 
   * **source**: a species (macro-species)
   * **target**: -
+
 ![images/graphical_editor/Frame_Speciesdef1.png](resources/images/graphicalEditor/Frame_species.png)
 
 
@@ -128,13 +128,14 @@ The inheriting link feature allows to define an inheriting link between two spec
 
 ![images/graphical_editor/world.png](resources/images/graphicalEditor/world.png)
 
-When a model is created, a world species is always defined. It represent the global part of the model. The world species, which is unique, is the top level species. All other species are micro-species of the world species.
+When a model is created, a world species is always defined. It represents the global part of the model. The world species, which is unique, is the top level species. All other species are micro-species of the world species.
 
 ![images/graphical_editor/Frame_world.png](resources/images/graphicalEditor/Frame_world.png)
 
 ### agent features
 
 #### action
+
 ![images/graphical_editor/action.png](resources/images/graphicalEditor/action.png)
 
 The action feature allows to define an action for a species.
@@ -145,6 +146,7 @@ The action feature allows to define an action for a species.
 ![images/graphical_editor/Frame_action.png](resources/images/graphicalEditor/Frame_action.png)
 
 #### reflex
+
 ![images/graphical_editor/reflex.png](resources/images/graphicalEditor/reflex.png)
 
 The reflex feature allows to define a reflex for a species.
@@ -155,6 +157,7 @@ The reflex feature allows to define a reflex for a species.
 ![images/graphical_editor/Frame_reflex.png](resources/images/graphicalEditor/Frame_reflex.png)
 
 #### aspect
+
 ![images/graphical_editor/aspect.png](resources/images/graphicalEditor/aspect.png)
 
 The aspect feature allows to define an aspect for a species.
