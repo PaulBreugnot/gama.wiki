@@ -149,6 +149,7 @@ Outputed-directory-path/
           |- ...
 
 ```
+
 * with:
 	* `simulation-output.xml`: containing the results
 	* `snapshot`: containing the snapshots produced during the simulation
