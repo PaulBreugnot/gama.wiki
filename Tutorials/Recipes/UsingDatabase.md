@@ -259,6 +259,7 @@ do executeUpdate (params: PARAMS, updateComm: "DROP TABLE registration");
 
 ## MDXSKILL
 MDXSKILL plays the role of an OLAP tool using select to query data from OLAP server to GAMA environment and then species can use the queried data for any analysis purposes.
+
 ### Define a species that uses the MDXSKILL skill
 Example of declaration:
 
@@ -410,6 +411,7 @@ if (self testConnection(params:MONDRIANXMLA)){
 ## AgentDB
 
 AgentBD is a built-in species, which supports behaviors that look like actions in SQLSKILL but differs slightly with SQLSKILL in that it uses  only one connection for several actions. It means that AgentDB makes a connection to DBMS and keeps that connection for its later operations with DBMS.
+
 ### Define a species that is an inheritance of agentDB
 Example of declaration:
 
