@@ -37,13 +37,13 @@ No fix can be provided from the GAMA side for the moment.
 
 If your [Desktop Environment](https://en.wikipedia.org/wiki/Desktop_environment) use [GTK](https://en.wikipedia.org/wiki/GTK) (list [here](https://en.wikipedia.org/wiki/Category:Desktop_environments_based_on_GTK)) and you're using a dark theme on your session, GAMA will apply the same theme and look badly.
 
-To solve it, you should change the variable environment on application startup. The easy way to keep that changement is to modify the file *.desktop*
+To solve it, you should change the variable environment on application startup. The easy way to keep that change is to modify the file *.desktop*
 
 #### If you're running GAMA 1.8 or above
 
 With the official GAMA 1.8 release, the display is based on GTK 3.
 
-To change the display here, you should change the variable *GTK_THEME* to the theme that you prefer using. So the exec line for you desktop file will look like this :
+To change the display here, you should change the variable *GTK_THEME* to the theme that you prefer using. So the exec line for your desktop file will look like this :
 
 ```
 Exec=env GTK_THEME=Matcha-aliz:light /path/to/../GAMA1.8/Gama
@@ -79,7 +79,7 @@ For some particular configurations (in particular some particular graphic cards)
 [https://bugs.eclipse.org/bugs/show_bug.cgi?id=479590](https://bugs.eclipse.org/bugs/show_bug.cgi?id=479590)
 [https://trac.filezilla-project.org/ticket/10669](https://trac.filezilla-project.org/ticket/10669)
 
-These is nothing we can do now except using the workaround that consists in switching the language of the OS to English (in System Preferences, Language & Region).
+There is nothing we can do now except using the workaround that consists in switching the language of the OS to English (in System Preferences, Language & Region).
 
 
 ## Memory problems
@@ -133,3 +133,4 @@ To provide a complete information about the status of your system at the time of
 
 
 ![images/log_file.png](resources/images/installationAndLaunching/log_file.png)
+
