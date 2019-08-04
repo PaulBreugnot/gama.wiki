@@ -444,7 +444,7 @@ a<sub>S1</sub> = 1-O
 
 a<sub>S2</sub> = 1-N
 
-* **Familiarity**: In psychology, emotions and cognition do not seem to impact the familiarity. However, (Collins, 1994) explain that people tend to be more familiar with people whom they appreciate. This notion is modeled by basing the evolution of the familiarity value on the liking value between two agents. The computation formula is defined by the following equation.
+* **Familiarity**: In psychology, emotions and cognition do not seem to impact the familiarity. However, (Collins, 1994) explains that people tend to be more familiar with people whom they appreciate. This notion is modeled by basing the evolution of the familiarity value on the liking value between two agents. The computation formula is defined by the following equation.
 
 F[R<sub>i,j</sub>]=F[R<sub>i,j</sub>] x (1+L[R<sub>i,j</sub>])
 
@@ -491,7 +491,7 @@ bool probabilistic_choice <- true;
 
 ### Defining plans
 
-The modeler needs to define action plans wich are used by the cognitive engne, as explained earlier. These plans are a set of behaviors executed in a certain context in response to an intention. In BEN, a plan owned by agent _i_ is represented by **Pl<sub>i</sub>(Int,Cont,Pr,B)** with:
+The modeler needs to define action plans wich are used by the cognitive engine, as explained earlier. These plans are a set of behaviors executed in a certain context in response to an intention. In BEN, a plan owned by agent _i_ is represented by **Pl<sub>i</sub>(Int,Cont,Pr,B)** with:
 
 * **Pl**: the name of the plan.
 * **Int**: the intention triggering this plan.
@@ -542,7 +542,7 @@ plan evacuationFast intention: in_shelter emotion: fearConfirmed priority:2 {
 
 A normative engine may be used within the cognitive engine, as it has been explained above. This normative engine means choosing an obligation as the current intention and selecting a set of actions to answer this intention. Also, the concept of social norms is modeled as a set of action answering an intention, which an agent could disobey.
 
-In BEN, this concept of a behavior which may be disobeyed is formaly represented by a norm possessed by agent _i_  **No<sub>i</sub>(Int,Cont,Ob,Pr,B,Vi)** with:
+In BEN, this concept of a behavior which may be disobeyed is formally represented by a norm possessed by agent _i_  **No<sub>i</sub>(Int,Cont,Ob,Pr,B,Vi)** with:
 
 * **No**: the name of the norm.
 * **Int**: the intention which triggers this norm.
@@ -599,19 +599,19 @@ norm share_information intention:share_information threshold:thresholdNorm insta
 }
 ```
 
-## Dynamic knowledges
+## Dynamic knowledge
 The final part of the architecture is used to create a temporal dynamic to the agent's behavior, useful in a simulation context. To do so, this module automatically degrades mental states and emotions and updates the status of each norm.
 
-The **degradation of mental states** consists in reducing their lifetime. When the lifetime is null, the mental state is removed from its base. The **degradation of emotions** consists in reducing the intensity of each emotions stored by its decay value. When the intensity of an emotion is null, the emotion is removed from the emotional base.
+The **degradation of mental states** consists in reducing their lifetime. When the lifetime is null, the mental state is removed from its base. The **degradation of emotions** consists in reducing the intensity of each emotion stored by its decay value. When the intensity of an emotion is null, the emotion is removed from the emotional base.
 
-In GAML, if a mental state has a lifetime value or if an emotion has an intesity and a decay value, this degradation process is done automatically.
+In GAML, if a mental state has a lifetime value or if an emotion has an intensity and a decay value, this degradation process is done automatically.
 
 Finally, **the status of each norm is updated** to indicate if the norm was activated or not (if the context was right or wrong) and if it was violated or not (the norm was activated but the agent disobeyed it). Also, a norm can be violated for a certain time which is updated and if it becomes null, the norm is not violated anymore.
 
-These last steps enable agent's behavior's components to automatically evolve through time, leading the agents to forget a piece of knowledge after a certain amount of time, creating dynamics in their behavior.
+These last steps enable the agent's behavior's components to automatically evolve through time, leading the agents to forget a piece of knowledge after a certain amount of time, creating dynamics in their behavior.
 
 
 ## Conclusion
 The BEN architecture is already implemented in GAMA and may be accessed by adding the simple_bdi control architecture to the definition of a species.
 
-A tutotrial may be found with the [BDI Tutorial](https://github.com/gama-platform/gama/wiki/BDIAgents).
+A tutorial may be found with the [BDI Tutorial](https://github.com/gama-platform/gama/wiki/BDIAgents).
