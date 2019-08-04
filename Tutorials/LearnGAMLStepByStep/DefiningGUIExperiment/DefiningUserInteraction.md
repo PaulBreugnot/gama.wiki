@@ -17,6 +17,7 @@ During the simulation, GAML provides you the possibility to define some function
 
 [//]: # (keyword|statement_event)
 You can catch mouse event during the simulation using the statement `event`. This statement has 2 required facets:
+
 * **`name`** (identifier) : Specify which event do you want to trigger (among the following values : `mouse_down`, `mouse_up`, `mouse_move`, `mouse_enter`, `mouse_exit` or any alphanumeric symbol/key of the keyboard, such as, `'a'`, `'b'`...).
 * **`action`** (identifier) : Specify the name of the global action to call.
 
@@ -147,11 +148,13 @@ experiment expe type:gui {
 }
 ```
 
-During the execution, you have 2 ways to access to the action :
+During the execution, you have 2 ways to access to the action:
+
 * When the agent is inspected, they appear as buttons above the agents' attributes
 
 ![images/user_command_inside_species1.png](resources/images/definingGUIExperiment/user_command_inside_species1.png)
-* When the agent is selected by a right-click in a display, these command appear under the usual "Inspect", "Focus" and "Highlight" commands in the pop-up menu.
+
+* When the agent is selected by a right-click in a display, these commands appear under the usual "Inspect", "Focus" and "Highlight" commands in the pop-up menu.
 
 ![images/user_command_inside_species2.png](resources/images/definingGUIExperiment/user_command_inside_species2.png)
 
@@ -216,4 +219,4 @@ When running this model, you will first have to input a number:
 
 ## User Control Architecture
 
-An other way to define user interaction is to use the user control architecture. Please jump directly to the section [user control architecture](ControlArchitecture#user-control-architecture) if you want to learn more about this point.
+The other way to define user interaction is to use user control architecture. Please jump directly to the section [user control architecture](ControlArchitecture#user-control-architecture) if you want to learn more about this point.
