@@ -1,6 +1,7 @@
 # Inspectors and monitors
 
-GAMA offers some tools to obtain informations about one or several agents. There are two kinds of tools :
+GAMA offers some tools to obtain informations about one or several agents. There are two kinds of tools:
+
 * agent browser
 * agent inspector
 
@@ -52,7 +53,7 @@ To change the color of the highlighted agent, go to Preferences/Display.
 
 
 ## Monitor
-Monitors allow to follow the value of a GAML expression. For instance the following monitor allow to follow the number of infected people agents during the simulation. The monitor is updated at each simulation step.
+Monitors allow to follow the value of a GAML expression. For instance, the following monitor allows to follow the number of infected people agents during the simulation. The monitor is updated at each simulation step.
 
 ![images/monitor.png](resources/images/runningExperiments/monitor.png)
 
