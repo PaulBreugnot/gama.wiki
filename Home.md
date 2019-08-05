@@ -1,6 +1,5 @@
-<div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/GamaPlatform.png" width="100"/></div>
+<div style="text-align:center"><img src ="resources/images/general/GamaPlatform.png" width="100"/></div>
 
-![GAMA logo](resources/images/general/GamaPlatform.png){ width: 200px; }
 
 
 GAMA is a modeling and simulation development environment for building spatially explicit agent-based simulations. 
