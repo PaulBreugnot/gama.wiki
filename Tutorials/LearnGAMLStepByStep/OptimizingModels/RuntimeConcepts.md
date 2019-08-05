@@ -32,6 +32,7 @@ Except [`grid`](GridSpecies) agents, other agents are created using the [`create
 If no explicit initialization exists for an attribute, it will get the default value corresponding to its [type](DataTypes).
 
 The initialization of an attribute can be located at several places in the code; they are executed in the following order (which means that, if several ways are used, the attribute will finally have the value of the last applied one):
+
 * using the `from:` facet of the `create` statement;
 * in the embedded block of the `create` statement;
 * in the attribute declaration, using the `init` facet;
