@@ -13,6 +13,7 @@ The method must have the following signature: ```
 Object methodName(IScope) throws GamaRuntimeException ``` and be contained in a class annotated with [@species](#species) or [@skill](#skill) (or a related class, like a subclass or an interface).
 
 This annotation contains:
+
   * **name** (String): _the name of the variable as it can be used in GAML_.
   * **virtual** (boolean, false by default): _if true the action is virtual, i.e. equivalent to abstract method in java_.
   * **args** (set of [@arg](#arg), empty by default): _the list of arguments passed to this action. Each argument is an instance of arg_.
@@ -26,6 +27,7 @@ This annotation contains:
 This annotations describes an argument passed to an action.
 
 This annotation contains:
+
   * **name** (String, "" by default): _the name of the argument as it can be used in GAML_.
   * **type** (set of ints, empty by default): _An array containing the textual representation of the types that can be taken by the argument (see IType)_.
   * **optional** (boolean, true by default): _whether this argument is optional or not_.
@@ -35,6 +37,7 @@ This annotation contains:
 This annotation is used to annotate fields that are used as constants in GAML.
 
 This annotation contains:
+
   * **category** (set of Strings, empty by default): _an array of strings, each representing a category in which this constant can be classified (for documentation indexes)_.
   * **value** (String): _a string representing the basic keyword for the constant. Does not need to be unique throughout GAML_.
   * **altNames** (set of Strings, empty by default): _an Array of strings, each representing a possible alternative name for the constant. Does not need to be unique throughout GAML_.
@@ -46,6 +49,7 @@ This annotation contains:
 It provides a unified way of attaching documentation to the various GAML elements tagged by the other annotations. The documentation is automatically assembled at compile time and also used at runtime in GAML editors.
 
 This annotation contains:
+
   * **value** (String, "" by default): _a String representing the documentation of a GAML element_.
   * **masterDoc** (boolean, false by default): _a boolean representing the fact that this instance of the operator is the master one, that is whether its value will subsume the value of all other instances of it_.
   * **deprecated** (String, "" by default): _a String indicating (if it is not empty) that the element is deprecated and defining, if possible, what to use instead_.
@@ -61,6 +65,7 @@ This annotation contains:
 This facet describes an example, that can be used either in the documentation, as unit test or as pattern.
 
 This annotation contains:
+
   * **value** (String, "" by default): _a String representing the expression as example_.
   * **var** (String, "" by default): _The variable that will be tested in the equals, if it is omitted a default variable will be used_.
   * **equals** (String, "" by default): _The value to which the value will be compared_.
@@ -77,6 +82,7 @@ This annotation contains:
 This facet describes a facet in a list of facets.
 
 This annotation contains:
+
   * **name** (String): _the name of the facet. Must be unique within a symbol_.
   * **type** (set of int): _the string values of the different types that can be taken by this facet_.
   * **values** (set of Strings, empty by default): _the values that can be taken by this facet. The value of the facet expression will be chosen among the values described here_.
@@ -91,6 +97,7 @@ This annotation contains:
 This annotation describes a list of facets used by a statement in GAML.
 
 This annotation contains:
+
   * **value** (set of [@facet](#facet)): array of @facet, each representing a facet name, type..
   * **ommissible** (string): _the facet that can be safely omitted by the modeler (provided its value is the first following the keyword of the statement)_.
 
@@ -99,6 +106,7 @@ This annotation contains:
 This annotation is used to define a type of file.
 
 This annotation contains:
+
   * **name** (String): _a (human-understandable) string describing this type of files, suitable for use in composed operator names (e.g. "shape", "image"...). This name will be used to generate two operators: name+"_file" and "is_"+name. The first operator may have variants taking one or several arguments, depending on the @builder annotations present on the class_.
   * **extensions** (set of Strings): _an array of extensions (without the '.' delimiter) or an empty array if no specific extensions are associated to this type of files (e.g. ["png","jpg","jpeg"...]). The list of file extensions allowed for this type of files. These extensions will be used to check the validity of the file path, but also to generate the correct type of file when a path is passed to the generic "file" operator_.
   * **buffer\_content** (int, ITypeProvider.NONE by default): _the type of the content of the buffer. Can be directly a type in IType or one of the constants declared in ITypeProvider (in which case, the content type is searched using this provider)_.
@@ -111,6 +119,7 @@ This annotation contains:
 This annotations is used to indicate that a method is to be used as a getter for a variable defined in the class. The variable must be defined on its own (in vars).
 
 This annotation contains:
+
   * **value** (String): the name of the variable for which the annotated method is to be considered as a getter.
   * **initializer** (boolean, false by default): returns whether or not this getter shoud also be used as an initializer
 
@@ -122,6 +131,7 @@ This annotation contains:
 This annotation is used in conjunction with symbol. Provides a way to tell where this symbol should be located in a model (i.e. what its parents should be). Either direct symbol names (in symbols) or generic symbol kinds can be used.
 
 This annotation contains:
+
   * **symbols** (set of Strings, empty by default): _symbol names of the parents_.
   * **kinds** (set of int, empty by default): _generic symbol kinds of the parents (see [ISymbolKind.java](https://github.com/gama-platform/gama/tree/master/msi.gama.processor/src/msi/gama/precompiler/ISymbolKind.java) for more details)_.
 
@@ -133,6 +143,7 @@ This annotation contains:
 This annotation represents an "operator" in GAML, and is used to define its name(s) as well as some meta-data that will be used during the validation process.
 
 This annotation contains:
+
   * **value** (set of Strings, empty by default): _names of the operator_.
   * **category** (set of string, empty by default): _categories to which the operator belong (for documentation purpose)_.
   * **iterator** (boolean, false by default): _true if this operator should be treated as an iterator (i.e.requires initializing the special variable "each" of WorldSkill within the method)_.
@@ -151,6 +162,7 @@ This annotation contains:
 
 ## @serializer
 It allows to declare a custom serializer for Symbols (statements, var declarations, species ,experiments, etc.). This serializer will be called instead of the standard serializer, superseding this last one. Serializers must be subclasses of the SymbolSerializer class.
+
   * **value** (Class): _the serializer class_.
 
 
@@ -162,6 +174,7 @@ It allows to declare a custom serializer for Symbols (statements, var declaratio
 This annotations is used to indicate that a method is to be used as a setter for a variable defined in the class. The variable must be defined on its own (in vars).
 
 This annotation contains:
+
   * **value** (String): the name of the variable for which the annotated method is to be considered as a setter.
 
 
@@ -170,9 +183,10 @@ This annotation contains:
 
 
 ## @skill
-This annotations Allows to define a new skill (class grouping variables and actions that can be used by agents).
+This annotation allows to define a new skill (class grouping variables and actions that can be used by agents).
 
 This annotation contains:
+
   * **name** (String): _a String representing the skill name in GAML (must be unique throughout GAML)_.
   * **attach\_to** (set of strings): _an array of species names to which the skill will be automatically added (complements the "skills" parameter of species)_.
   * **internal** (boolean, false by default): _return whether this skill is for internal use only_.
@@ -186,6 +200,7 @@ This annotation contains:
 This annotation represents a "species" in GAML. The class annotated with this annotation will be the support of a species of agents.
 
 This annotation contains:
+
   * **name** (string): _the name of the species that will be created with this class as base. Must be unique throughout GAML_.
   * **skills** (set of strings, empty by default): _An array of skill names that will be automatically attached to this species._ Example: ```
  @species(value="animal" skills={"moving"}) ```
@@ -201,6 +216,7 @@ This annotation contains:
 This annotation represents a "statement" in GAML, and is used to define its name(s) as well as some meta-data that will be used during the validation process.
 
 This annotation contains:
+
   * **name** (set of string, empty by default): _names of the statement_.
   * **kind** (int): _the kind of the annotated symbol (see [ISymbolKind.java](https://github.com/gama-platform/gama/tree/master/msi.gama.processor/src/msi/gama/precompiler/ISymbolKind.java) for more details)_.
   * **with\_scope** (boolean, true by default): _indicates if the statement (usually a sequence) defines its own scope. Otherwise, all the temporary variables defined in it are actually defined in the super-scope_.
@@ -217,6 +233,7 @@ This annotation contains:
 It provides information necessary to the processor to identify a type.
 
 This annotation contains:
+
   * **name** (String, "" by default): _a String representing the type name in GAML_.
   * **id** (int, 0 by default): _the unique identifier for this type. User-added types can be chosen between IType.AVAILABLE\_TYPE and IType.SPECIES\_TYPE (exclusive) (cf. [IType.java](https://github.com/gama-platform/gama/tree/master/msi.gama.core/src/msi/gaml/types/IType.java))_.
   * **wraps** (tab of Class, null by default): _the list of Java Classes this type is "wrapping" (i.e. representing). The first one is the one that will be used preferentially throughout GAMA. The other ones are to ensure compatibility, in operators, with compatible Java classes (for instance, List and GamaList)_.
@@ -228,6 +245,7 @@ This annotation contains:
 ## @usage
 This replaces @special_cases and @examples, and unifies the doc for operators, statements and others.
 An @usage can also be used for defining a template for a GAML structure, and in that case requires the following to be defined:
+
   * A name (attribute "name"), optional, but better
   * A description (attribute "value"), optional
   * A menu name (attribute "menu"), optional
@@ -235,6 +253,7 @@ An @usage can also be used for defining a template for a GAML structure, and in 
   * A pattern (attribute "pattern" or concatenation of the @example present in "examples" that define "isPattern" as true)
 
 This annotation contains:
+
   * **value** (String): _a String representing one usage of the keyword. Note that for usages aiming at defining templates, the description is displayed on a tooltip in the editor. The use of the path allows to remove unecessary explanations. For instance, instead of writing : description="This template illustrates the use of a complex form of the "create" statement, which reads agents from a shape file and uses the tabular data of the file to initialize their attributes", choose: name="Create agents from shapefile" menu=STATEMENT; path={"Create", "Complex forms"} description="Read agents from a shape file and initialze their attributes". If no description is provided, GAMA will try to grab it from the context where the template is defined (in the documentation, for example)_.
   * **menu** (String, "" by default): _Define the top-level menu where this template should appear. Users are free to use other names than the provided constants if necessary (i.e. "My templates"). When no menu is defined, GAMA tries to guess it from the context where the template is defined_.
   * **path** (set of Strings, empty be default): The path indicates where to put this template in the menu. For instance, the following annotation: " menu = STATEMENT; path = {"Control", "If"} will put the template in a menu called "If", within "Control", within the top menu "Statement". When no path is defined, GAMA will try to guess it from the context where the template is defined (i.e. keyword of the statement, etc.)
@@ -245,6 +264,7 @@ This annotation contains:
 
 ## @validator
 It allows to declare a custom validator for Symbols (statements, var declarations, species ,experiments, etc.). This validator, if declared on subclasses of Symbol, will be called after the standard validation is done. The validator must be subclass of IDescriptionValidator.
+
   * **value** (Class): _the validator class_.
 
 
@@ -255,6 +275,7 @@ It allows to declare a custom validator for Symbols (statements, var declaration
 This annotation is used to describe a single variable or field.
 
 This annotation contains:
+
   * **name** (String): _the name of the variable as it can be used in GAML_.
   * **type** (int): _The textual representation of the type of the variable (see IType)_.
   * **of** (int, 0 by default): _The textual representation of the content type of the variable (see IType#defaultContentType())_.
@@ -274,4 +295,5 @@ This annotation contains:
 This annotation is used to describe a set of variables or fields.
 
 This annotation contains:
+
   * **value** (set of @var): _an Array of var instances, each representing a variable_.
