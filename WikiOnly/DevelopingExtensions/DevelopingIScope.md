@@ -10,6 +10,7 @@ It also allows modifying this context, like changing values of local variables, 
 ## Use of an IScope
 
 A variable `scope` of type `IScope` can be used to:
+
   * get the current agent with: `scope.getAgentScope()`
 ```
 IAgent agent = scope.getAgentScope();
