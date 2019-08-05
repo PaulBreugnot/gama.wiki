@@ -1,4 +1,4 @@
-<div style="text-align:center"><img src ="/resources/images/general/GamaPlatform.png" width="100"/></div>
+<div style="text-align:center"><img src ="./resources/images/general/GamaPlatform.png" width="100"/></div>
 
 
 
