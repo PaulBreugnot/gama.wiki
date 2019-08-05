@@ -14,6 +14,7 @@ The model built in this tutorial concerns the spreading of a flu in the city of 
 Two layers of GIS data are used: a road layer (polylines) and a building layer (polygons). In this model, people agents are moving from building to building using the road network. Each infected people can infect the neighbor people.
 
 Some data collected concerning Luneray and the disease:
+
 * Number of inhabitants: 2147 (source : wikipedia)
 * Mean speed of the inhabitants (while moving on the road) : 2-5 km/h
 * The disease - non lethal - is spreading (by air) from people to people
@@ -22,6 +23,7 @@ Some data collected concerning Luneray and the disease:
 * Infection probability (when two people are at infection distance) : 0.05/ 5 minutes
 
 From the data collected, we made some modeling choice:
+
 * Simulation step: 5 minutes
 * People are moving on the roads from building to building 
 * People use the shortest path to move between buildings
