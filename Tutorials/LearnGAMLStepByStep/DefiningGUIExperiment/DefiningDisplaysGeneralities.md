@@ -34,17 +34,20 @@ experiment my_experiment type: gui {
 
 [//]: # (keyword|concept_background)
 Other facets are available when defining your display:
+
 * Use `background` to define a color for your background
 ```
 display "my_display" background:#red
 ```
 [//]: # (keyword|concept_refresh)
+
 * Use `refresh` if you want to refresh the display when a condition is true (to refresh your display every number of steps, use the operator `every`)
 ```
 display "my_display" refresh:every(10)
 ```
 
 You can choose between two types of displays, by using the facet type:
+
 * java2D displays will be used when you want to have 2D visualization. It is used for example when you manipulate charts. This is the default value for the facet type. 
 * opengl displays allows you to have 3D visualization.
 
@@ -140,7 +143,7 @@ experiment expe type:gui {
 
 ![images/layers_size_position.png](resources/images/definingGUIExperiment/layers_size_position.png)
 
-NB : `displays` can have background, while `graphics` can't. If you want to put a background for your `graphics`, a solution can be to draw the `shape` of the world (which is, by default, a square 100m*100m).
+NB: `displays` can have background, while `graphics` can't. If you want to put a background for your `graphics`, a solution can be to draw the `shape` of the world (which is, by default, a square 100m*100m).
 
 A lot of other facets are available for the different layers. Please read the documentation of [`graphics`](Statements#graphics) for more information.
 
