@@ -18,6 +18,7 @@ In the case of an [experiment](DefiningGUIExperiment), the modeler can [define t
 
 ## Built-in parameters
 Every [GUI experiment](DefiningGUIExperiment) displays a pane named "Parameters" containing at least two built-in parameters related to the random generator:
+
   * the Random Number Generator, with a choice between 3 RNG implementations,
   * the Random Seed
 
