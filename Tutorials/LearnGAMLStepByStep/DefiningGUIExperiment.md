@@ -2,6 +2,7 @@
 # Defining GUI Experiment
 
 When you execute your simulation, you will often need to display some information. For each simulation, you can define some inputs and outputs:
+
 * The inputs will be composed of parameters manipulated by the user for each simulation.
 * The outputs will be composed of displays, monitors or output files. They will be define inside the scope `output`.
 
@@ -17,6 +18,7 @@ experiment exp_name type: gui {
 ```
 
 You can define two types of experiment (through the facet `type`):
+
 * **`gui`** experiments (the default type) are used to play an experiment, and interpret its outputs.
 * **`batch`** experiments are used to play an experiment several times (usually with other input values), used for model exploration. We will come back to this notion a bit further in the tutorial.
 
