@@ -14,6 +14,7 @@ The model built in this tutorial concerns the study of the spreading of a diseas
 Three type of entities are taken into account: the people, the buildings and the roads.
 
 We made the following modeling choice:
+
   * Simulation step: 1 minute
   * People are moving on the roads from building to building
   * People use the shortest path to move between buildings
@@ -39,3 +40,4 @@ This tutorial is composed of 7 steps corresponding to 7 models. For each step we
   1. [Visualizing in 3D](IncrementalModel_step5)
   1. [Multi-Level](IncrementalModel_step6)
   1. [Differential Equations](IncrementalModel_step7)
+
