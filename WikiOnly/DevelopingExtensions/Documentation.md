@@ -27,6 +27,7 @@ The GAMA documentation comes in 2 formats: a set of wiki files availaible from t
 In the wiki files, some are hand-written by the GAMA community and some others are generated automatically from the Java code and the associated java annotations.
 
 The section summarizes:
+
 * how to generate this wiki files,
 * how to generate the PDF documentation,
 * how to generate the unit tests from the java annotations, 
@@ -39,10 +40,12 @@ The section summarizes:
 To generate automatically the documentation, the GAMA Git version is required. See [Install Git version](InstallingGitVersion) for more details. 
 
 Among all the GAMA plugins, the following ones are related to documentation generation:
+
 * `msi.gama.processor`: the java preprocessor is called during java compilation of the various plugins and extract information from the java code and the java annotations. For each plugin it produces the `docGAMA.xml` file in the `gaml` directory.
 * `msi.gama.documentation`: it contains all the java classes needed to gather all the `docGAMA.xml` files and generate wiki, pdf or unit test files.
 
 In addition, the folder containing the wiki files is required. In the GitHub architecture, the wiki documentation is stored in a separate Git repository `https://github.com/gama-platform/gama.wiki.git`. A local clone of this repository should thus be created:
+
 1. Open the Git perspective:
   * Windows > Open Perspective > Other...
   * Choose `Git`
@@ -82,6 +85,7 @@ The use of Pandoc (path to the application and so on) is defined in the file `ms
 
 ### Generated files location
 The generated files are (by default) generated in various locations depending on their type:
+
 * wiki files: they are generated in the plugin `gama.wiki`.
 * pdf file: they are generated in the plugin `msi.gama.documentation`, in the folder `files/gen/pdf`.
 * unit test files: they are generated in the plugin `msi.gama.models`, in the folder `models/Tests`.
@@ -91,6 +95,7 @@ The generated files are (by default) generated in various locations depending on
 ## Workflow to generate wiki files
 
 The typical workflow to generate the wiki files is as follow:
+
 * Clean and Build all the GAMA projects,
 * Run the `MainGenerateWiki.java` file in the `msi.gama.documentation`,
 * The wiki files are generated in the `gama.wiki` plugin.
@@ -98,18 +103,20 @@ The typical workflow to generate the wiki files is as follow:
 ## Workflow to generate PDF files
 
 The typical workflow to generate the wiki files is as follow:
+
 * Clean and Build all the GAMA projects,
 * In the file mytemplate.tex, specify the absolute path to your "gama_style.tex" (it should be just next to this file)
 * Run the `MainGeneratePDF.java` file in the `msi.gama.documentation`, accepting all the packages install of latex,
 * The wiki files are generated in the `msi.gama.documentation` plugin.
 
-Note that generating the PDF takes a lot of time. Please be patient !
+Note that generating the PDF takes a lot of time. Please be patient!
 
 If you want to update the file "gama_style.sty" (for syntax coloration), you have to turn the flag "generateGamaStyle" to "true" (and make sure the file "keywords.xml" is already generated).
 
 ## Workflow to generate unit tests
 
 The typical workflow to generate the wiki files is as follow:
+
 * Clean and Build all the GAMA projects,
 * Run the `MainGenerateUnitTest.java` file in the `msi.gama.documentation`,
 * The wiki files are generated in the `msi.gama.models` plugin.
@@ -134,7 +141,7 @@ After these common main first steps, each generator (wiki, pdf or unit test) per
   * built-in species,
   * constants and units.
   * in addition an index wiki file containing all the GAML keywords is generated.
-* One wiki file is generated for each *extension* plugin, i.e. plugin existing in the Eclipse workspace but not refered in the product.
+* One wiki file is generated for each *extension* plugin, i.e. plugin existing in the Eclipse workspace but not referred in the product.
 
 ### Generate pdf files
 
@@ -155,7 +162,7 @@ The documentation is generate from the Java code thanks to the Java additional p
 Most of the annotations can contain a [`@doc`](DevelopingIndexAnnotations#doc) annotation, that can contain the main part of the documentation.
 
 For example, the `inter` ([inter](Operators#inter)) operator is commented using: 
-```
+```java
 @doc(
   value = "the intersection of the two operands",
   comment = "both containers are transformed into sets (so without duplicated element, cf. remove_deplicates operator) before the set intersection is computed.",
@@ -171,10 +178,12 @@ For example, the `inter` ([inter](Operators#inter)) operator is commented using:
     @example(value = "[1,2,3,4,5,6] inter [0,8]", equals = "[]") },
   see = { "remove_duplicates" })
 ```
+
 This `@doc`annotation contains 5 parts: 
+
 * value: describes the documented element,  
 * comment: a general comment about the documented element,
-* usages: a set of ways to use the documented element, each of them being in a `@usage` annotation. The usage contains mainly a description and and set of examples,
+* usages: a set of ways to use the documented element, each of them being in a `@usage` annotation. The usage contains mainly a description and set of examples,
 * examples: a set of examples that are not related to a particular usage, 
 * see: other related keywords.
 
@@ -188,6 +197,7 @@ The simplest way to use it:
 ```
 
 In this example:
+
 * `value` contains an example of use of the operator,
 * `equals` contains the expected results of expression in value.
 
@@ -200,6 +210,7 @@ When no variable is given in the annotation, an automatic name is generated. The
 This example can also generate a unit test model. In this case, the value in the variable will be compared to the `equals` part.
 
 By default, the `@example` annotation has the following default values:
+
 * `isTestOnly` = `false`, meaning that the example will be added to the documentation too,
 * `isExecutable` = `true`, meaning that content of `value` can be added in a model and can be compiled (it can be useful to switch it to false, in a documentation example containing name of species that have not been defined),
 * `test` = `true`, meaning that the content of value will be tested to the content of equals,
@@ -211,6 +222,7 @@ By default, the `@example` annotation has the following default values:
 A GAML operator is defined by a Java method annoted by the `@operator` annotation (see [the list of all annotations](DevelopingIndexAnnotations) for more details about annotations). In the core of GAMA, most of the operators are defined in the plugin `msi.gama.core` and in the package `msi.gaml.operators`.
 
 The documentation generator will use information from:
+
 * the `@operator` annotation:
   * `value`: it provides the name(s) of the operator (if an operator has several names, the other names will be considered as alternative names)
   * `category`: it is used to classified the operators in categories
@@ -224,6 +236,7 @@ The documentation generator will use information from:
 A GAML statement is defined by a Java class annoted by the `@symbol` annotation (see [the list of all annotations](DevelopingIndexAnnotations) for more details about annotations). In the core of GAMA, most of the statements are defined in the plugin `msi.gama.core` and in the package `msi.gaml.statements`.
 
 The documentation generator will use information from:
+
 * `@symbol` annotation,
 * `@facets` annotation (each facet can contain a documentation in a `@doc` annotation),
 * `@inside` annotation (where the statement can be used),
@@ -234,21 +247,23 @@ The documentation generator will use information from:
 A GAML skill is defined by a Java class annoted by the `@skill` annotation (see [the list of all annotations](DevelopingIndexAnnotations) for more details about annotations). In the core of GAMA, most of the skills are defined in the plugin `msi.gama.core` and in the package `msi.gaml.skills`.
 
 The documentation generator will use information from:
+
 * `@skill` annotation,
 * `@vars` annotation (each var can contain a documentation in a `@doc` annotation),
 * `@doc` annotation
 
 ## How to change the processor
 
-If you make some modifications in the plugin processor, you have to rebuild the .jar file associated to the processor to take in account the changes.
-Here are the several steps you have to do :
-- In the "processor" plugin, open the _plugin.xml_.
-- In exporting (from the _Overview_ tab), click on _Export Wizard_.
-- In the tab "Destination", choose processor/plugins for the directory. In the tab "Options", delete the field _Qualifier replacement_. Click "finish".
-- Right click on the folder "processor" to refresh.
+If you make some modifications in the plugin processor, you have to rebuild the .jar file associated to the processor to take into account the changes.
+Here are the several steps you have to do:
+
+* In the "processor" plugin, open the _plugin.xml_.
+* In exporting (from the _Overview_ tab), click on _Export Wizard_.
+* In the tab "Destination", choose processor/plugins for the directory. In the tab "Options", delete the field _Qualifier replacement_. Click "finish".
+* Right click on the folder "processor" to refresh.
 --> It's ok !
 
 # General workflow of file generation
 
-This following diagram explains roughly the workflow for the generation of the different files : 
+This following diagram explains roughly the workflow for the generation of the different files: 
 ![resources/images/developpingExtension/generationFilesWorkflow.png](resources/images/developpingExtension/generationFilesWorkflow.png)
