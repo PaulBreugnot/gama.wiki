@@ -183,7 +183,7 @@ Everything can be made using Java Annotation (translated to Gaml test) :
 
 ```
 examples = { @example (value="...",equals="..." )  }
-test = {« ..."} / don’t forget to turn test arg of examples to false
+test = { "..." } // don’t forget to turn test arg of examples to false
 ```
 
 ***
@@ -203,9 +203,10 @@ Main plugin of the GAMA Platform that define the core functionalities: most Gaml
 
 ### Util
 ***
+
 1. Randomness in Gama: [msi.gama.util.random](https://github.com/gama-platform/gama/tree/master/msi.gama.core/src/msi/gama/util/random)
 
-GamaRND is the main class that implements Random java class. It has several implementation and is mainly used with RandomUtils that define all the Gaml random operators
+GamaRND is the main class that implements Random java class. It has several implementations and is mainly used with RandomUtils that define all the Gaml random operators
 
 2. Graph in Gama:
 
