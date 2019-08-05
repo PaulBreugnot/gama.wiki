@@ -1,4 +1,4 @@
-![](resources/images/general/GamaPlatform.png){: width=100}
+<p><img src="https://gama-platform.github.io/resources/images/general/GamaPlatform.png" width="100px" alt="GAMA logo" /></p>
 
 GAMA is a modeling and simulation development environment for building spatially explicit agent-based simulations. 
 
