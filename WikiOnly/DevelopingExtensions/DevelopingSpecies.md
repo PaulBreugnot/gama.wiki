@@ -14,6 +14,7 @@ A new built-in species extends the `GamlAgent` class, which defines the basic GA
 ## Implementation
 
 A new species can be **any Java class** that:
+
   * extends the `GamlAgent` class,
   * begins by the [@species](DevelopingIndexAnnotations#@species): `@species(name = "name_of_the_species_gaml")`,
 ```
@@ -26,6 +27,7 @@ public class MulticriteriaAnalyzer extends GamlAgent {
 ### Additional attributes
 
 Defining new attributes needs:
+
   * to add [@vars](DevelopingIndexAnnotations#@vars) (and one embedded [@var](DevelopingIndexAnnotations#@var) per additional attribute) annotation on top of the class,
   * to define [@setter](DevelopingIndexAnnotations#@setter) and [@getter](DevelopingIndexAnnotations#@getter) annotations to the accessors methods.
 
@@ -64,6 +66,7 @@ public Object _step_(final IScope scope) {
 This annotation represents a "species" in GAML. The class annotated with this annotation will be the support of a species of agents.
 
 This annotation contains:
+
   * **name** (string): _the name of the species that will be created with this class as base. Must be unique throughout GAML_.
   * **skills** (set of strings, empty by default): _An array of skill names that will be automatically attached to this species._ Example: ```
  @species(value="animal" skills={"moving"}) ```
