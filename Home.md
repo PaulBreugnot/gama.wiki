@@ -27,8 +27,6 @@ Example of application domains where GAMA is mostly present:
 Some [training sessions](TrainingSession) about topics such as "urban management", "epidemiology", "risk management" are also provided by the team.
 Since GAMA is an open-source software that continues to grow, if you have any particular needs for improvement, feel free to [share it to its active community](https://groups.google.com/forum/#!forum/gama-platform)!
 
-<div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/multiple_application_domains.png" width="800"/></div>
-
 ![Multiple application domains](resources/images/general/multiple_application_domains.png)  
 
 
@@ -39,8 +37,6 @@ Thanks to its high-level and intuitive language, GAMA has been developed to be u
 GAML is the language used in GAMA, coded in Java. It is an agent-based language, that provides you the possibility to build your model with [several paradigms of modeling](MultiParadigmModeling). Once your model is ready, some features allow you to [explore and calibrate it](ExploringModels), using the parameters you defined as input of your simulation.
 
 We provide you a continual support through the [active mailing list](https://groups.google.com/forum/#!forum/gama-platform) where the team will answer your questions. Besides, you can learn GAML on your own, following the [step by step tutorial](LearnGAMLStepByStep), or [personal learning path](Tutorials) in order reach the point you are interested in.
-
-<div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/high_level_language.png" width="800"/></div>
 
 ![High level language](resources/images/general/high_level_language.png)  
 
@@ -55,8 +51,6 @@ Some advanced features provide you the possibility to [connect GAMA to databases
 
 GAMA has been used in [large-scale projects](Projects), using a great number of agents (up to millions of agents).
 
-<div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/data_driven_models.png" width="800"/></div>
-
 ![Data-driven models](resources/images/general/data_driven_models.png)  
 
 
@@ -69,6 +63,8 @@ Advanced [3D displays](Defining3DDisplays) are provided: you can control lights,
 During the simulations, some advanced features are available to [inspect the population of your agents](InspectorsAndMonitors). To make your model more interactive, you can add easily some [user-controlled action panels, or mouse events](DefiningUserInteraction).
 
 <div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/declarative_UI.png" width="800"/></div>
+
+![Declarative User Interface](resources/images/general/declarative_UI.png)  
 
 ______________________________________
 ## Development Team
