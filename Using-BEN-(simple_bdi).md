@@ -3,19 +3,20 @@
 
 ## Introduction to BEN
 
-BEN (Behavior with Emotions and Norms) is an agent architecture providing social agents with cognition, emotions, emotional contagion, personnality, social relations and norms. This work has been done during he phd of Mathieu Bourgais, funded by the ANR ACTEUR.
+BEN (Behavior with Emotions and Norms) is an agent architecture providing social agents with cognition, emotions, emotional contagion, personality, social relations, and norms. This work has been done during the PhD of Mathieu Bourgais, funded by the ANR ACTEUR.
 
-The BEN architecture is accessible in GAMA through the use of the simple_bdi architecture when defining agents. This page indicates the theoretical running of BEN as well as the practicl way it has been implemented in GAMA.
+The BEN architecture is accessible in GAMA through the use of the simple_bdi architecture when defining agents. This page indicates the theoretical running of BEN as well as the practicle way it has been implemented in GAMA.
 
 This page features all the descriptions for the running of the BEN architecture. This page is updated with the version of BEN implemented in GAMA. To get more details on its implementation in GAMA, see operators related to BDI, BDI tutorials or GAML References/build-in architecture/BDI.
 
 ## The BEN architecture
 
-The BEN Architecture used by agents to make a decision at each time step is represented by the image right bellow: 
+The BEN Architecture used by agents to make a decision at each time step is represented by the image right below: 
 
 ![architectureBEN](https://github.com/mathieuBourgais/ExampleModels/blob/master/BEN%202019%20Angl.png)
+![architectureBEN](resources/images/recipes/BEN2019Angl.png)
 
-Each social agent has its own instance of the BEN architecture to make a decision. The architecture is composed of 4 main parts connected to the agent's knowledge bases, seated on the agent's personnality. Each part is made up of processes that are automatically computed (in blue) or which need to be manually defined by the modeler (in pink). Some of these processes are mandatory (in solid line) and some others are optional (in dotted line). This modularity enables each modeler to only use components that seem pertinent with the studied situation without creating heavy and useless computations.
+Each social agent has its own instance of the BEN architecture to make a decision. The architecture is composed of 4 main parts connected to the agent's knowledge bases, seated on the agent's personnality. Each part is made up of processes that are automatically computed (in blue) or which need to be manually defined by the modeler (in pink). Some of these processes are mandatory (in solid line) and some others are optional (in dotted line). This modularity enables each modeler to only use components that seem pertinent to the studied situation without creating heavy and useless computations.
 
 The Activity diagram bellow shows the order in which each module and each process is activated. The rest of this page explains in details how each process from each module works and what is the difference between the theoretical architecture and its implementation.
 
@@ -51,7 +52,7 @@ Through the architecture, an agent manipulates cognitive mental states to make a
 
 A cognitive mental state with no particular value and no particular lifetime is written **M<sub>i</sub>(PMEm)**. **Val[M<sub>i</sub>(PMEm)]** represents the value attached to a particular cognitive mental state and **Li[M<sub>i</sub>(PMEm)]** represents its lifetime.
 
-The cognitive part of BEN is based on the BDI paradigm \cite{bratman1987Intentions} in which agents have a belief base, a desire base and an intention base to store the cognitive mental states about the world. In order to connect cognition with other social features, the architectures outlines a total of 6 different modalities which are defined as follows:
+The cognitive part of BEN is based on the BDI paradigm \cite{bratman1987Intentions} in which agents have a belief base, a desire base and an intention base to store the cognitive mental states about the world. In order to connect cognition with other social features, the architecture outlines a total of 6 different modalities which are defined as follows:
 
 * **Belief**: represents what the agent knows about the world. The value attached to this mental state indicates the strength of the belief.
 * **Uncertainty**: represents an uncertain information about the world. The value attached to this mental state indicates the importance of the uncertainty.
@@ -83,7 +84,7 @@ Thus, an emotion is represented by **Em<sub>i</sub>(P,Ag,I,De)** with the follow
 * **P**: the predicate representing the fact about which the emotion is expressed.
 * **Ag**: the agent causing the emotion.
 * **I**: the intensity of the emotion.
-* **De**: the decay withdrawn from the emotion's intensity at each time step.
+* **De**: the decay withdrawal from the emotion's intensity at each time step.
 
 An emotion with any intensity and any decay is represented by \textbf{Em$_{i}$(P,Ag)} and an emotion caused by any agent is written **{Em<sub>i</sub>(P)**. **I[Em<sub>i</sub>(P,Ag)]** stands for the intensity of a particular emotion and **De[Em<sub>i</sub>(P,Ag)]** stands for its decay value.
 
