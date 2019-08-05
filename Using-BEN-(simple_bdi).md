@@ -13,14 +13,13 @@ This page features all the descriptions for the running of the BEN architecture.
 
 The BEN Architecture used by agents to make a decision at each time step is represented by the image right below: 
 
-![architectureBEN](https://github.com/mathieuBourgais/ExampleModels/blob/master/BEN%202019%20Angl.png)
 ![architectureBEN](resources/images/recipes/BEN2019Angl.png)
 
 Each social agent has its own instance of the BEN architecture to make a decision. The architecture is composed of 4 main parts connected to the agent's knowledge bases, seated on the agent's personnality. Each part is made up of processes that are automatically computed (in blue) or which need to be manually defined by the modeler (in pink). Some of these processes are mandatory (in solid line) and some others are optional (in dotted line). This modularity enables each modeler to only use components that seem pertinent to the studied situation without creating heavy and useless computations.
 
 The Activity diagram bellow shows the order in which each module and each process is activated. The rest of this page explains in details how each process from each module works and what is the difference between the theoretical architecture and its implementation.
 
-![activityDiagram](https://github.com/mathieuBourgais/ExampleModels/blob/master/activity%202019.png)
+![activityDiagram](resources/images/recipes/BENactivity2019.png)
 
 ## Predicates, knowledge and personality
 
@@ -199,7 +198,7 @@ float receptivity <- 0.6;
 
 The first step of BEN is the perception of the environment. This module is used to connect the environment to the knowledge of the agent, transforming information from the world into cognitive mental states, emotions or social links but also used to apply sanctions during the enforcement of norms from other agents. 
 
-Below is an example of code to define a perception in GAML : 
+Below is an example of code to define a perception in GAML: 
 
 ```
 perceive target:fireArea in: 10{
@@ -216,7 +215,7 @@ The first process in this perception consists in **adding beliefs** about the wo
 * it removes _Obligation<sub>A</sub>(X)_.
 \end{itemize}
 
-In GAML, the _focus_ statement ease the use of this process. Below is an example that adds a belief and an uncertainty with the focus statement during a perception: 
+In GAML, the _focus_ statement eases the use of this process. Below is an example that adds a belief and an uncertainty with the focus statement during a perception: 
 
 ```
 perceive target:fireArea in: 10{
@@ -235,7 +234,7 @@ If Em<sub>j</sub>(P) already exists : _I[Em<sub>j</sub>(P)] = I[Em<sub>j</sub>(P
 
 If Em<sub>j</sub>(P) does not already exist : _I[Em<sub>j</sub>(P)] = I[Em<sub>i</sub>(P)] x Ch<sub>i</sub> x R<sub>j</sub>_ and _De[Em<sub>j</sub>(P)] = De[Em<sub>i</sub>(P)]_.
 
-In GAML, _emotional\_contagion_ statement helps defining an emotional contagion during a perception, as shown below: 
+In GAML, _emotional\_contagion_ statement helps to define an emotional contagion during a perception, as shown below: 
 
 ```
 perceive target:otherHumanAgents in: 10{
@@ -246,7 +245,7 @@ perceive target:otherHumanAgents in: 10{
 }
 ```
 
-During the perception, the agent has the possibility of **creating social relations** with other perceived agents. The modeler indicates the initial value for each component of the social link, as explained previously. By default, a neutral relation is created, with each value of the link at 0.0. Social relations can also be defined before the start of the simulation, to indicate that an agent has links with other agents at the start of simulation, like links with friends or family members.
+During the perception, the agent has the possibility of **creating social relations** with other perceived agents. The modeler indicates the initial value for each component of the social link, as explained previously. By default, a neutral relation is created, with each value of the link at 0.0. Social relations can also be defined before the start of the simulation, to indicate that an agent has links with other agents at the start of the simulation, like links with friends or family members.
 
 In GAML, the _socialize_ statement help creating dynamicaly new social relations, as shown below:
 
@@ -284,7 +283,7 @@ species miner skills: [moving] control:simple_bdi {
 ```
 
 ## Managing knowledges
-The second step of the architecture, corresponding to the module number 2 , consists in managing the agent's knowledge. This means updating the knowledge bases according to the latest perceptions, adding new desires, new obligations, new emotions or updating social relations, for example.
+The second step of the architecture, corresponding to the module number 2, consists in managing the agent's knowledge. This means updating the knowledge bases according to the latest perceptions, adding new desires, new obligations, new emotions or updating social relations, for example.
 
 Modelers have to use **inference rules** for this purpose. Theses rules are triggered by a new belief, a new uncertainty or a new emotion, in a certain context, and may add or remove any cognitive mental state or emotion indicated by the user. Using multiple inference rules helps the agent to adapt its mind to the situation perceived without removing all its older cognitive mental states or emotions, thus enabling the creation of a cognitive behavior. These inference rules enable to link manually the various dimensions of an agent, for example creating desires depending on emotions, social relations and personality.
 
@@ -465,9 +464,9 @@ bool use_social_architecture <- true;
 
 The third part of the architecture is the only one mandatory as it is where the agent makes a decision. A cognitive engine can be coupled with a normative engine to chose an intention and a plan to execute. The complete engine is summed up in  the figure below:
 
-![cognitive engine](https://github.com/mathieuBourgais/ExampleModels/blob/master/cognitive%20engine.png)
+![cognitive engine](resources/images/recipes/BENcognitiveengine.png)
 
-The decision making process can be divided into seven steps: 
+The decision-making process can be divided into seven steps: 
 
 * **Step 1**: the engine checks the current intention. If it is still valid, the intention is kept so the agent may continue to carry out its current plan.
 * **Step 2**: the engine checks if the current plan/norm is still usable or not, depending on its context.
