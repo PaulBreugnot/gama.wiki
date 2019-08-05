@@ -242,6 +242,7 @@ This is a simple implementation of Genetic Algorithms (GA). See the wikipedia ar
 * Selection: only a part of the population is kept. Different techniques can be applied for this selection. Most of them are based on the solution quality (fitness).
 
 Representation of the solutions:
+
 * Individual solution: {Param1 = val1; Param2 = val2; ...}
 * Gene: Parami = vali
 
