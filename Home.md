@@ -87,8 +87,7 @@ A complete list of references (papers and PhD theses on or using GAMA) is availa
 
 ## Acknowledgement  
 
-![YourKit logo](https://www.yourkit.com/images/yourkit_logo.png)  
-![Eclipse folder.](resources/images/introduction/0.folder.png)
+![YourKit logo](resources/images/introduction/yourkit_logo.png)  
 
 *YourKit supports open source projects with its full-featured Java Profiler.
 YourKit, LLC is the creator of <a href="https://www.yourkit.com/java/profiler/index.jsp">YourKit Java Profiler</a>
