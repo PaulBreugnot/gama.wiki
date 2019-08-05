@@ -1,6 +1,6 @@
 # Tutorials
 
-This section is composed of the following sub-section :
+This section is composed of the following sub-sections:
 
 * [3D](references#3D)
 
