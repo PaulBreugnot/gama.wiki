@@ -7,6 +7,7 @@
 This page aims at presenting how to use the advanced driving skill in models.
 
 The use of the advanced driving skill requires to use 3 skills:
+
   * **Advanced driving skill**: dedicated to the definition of the driver species. It provides the driver agents with variables and actions allowing to move an agent on a graph network and to tune its behavior.
   * **Road skill**: dedicated to the definition of roads. It provides the road agents with variables and actions allowing to registers agents on the road.
   * **RoadNode skill**: dedicated to the definition of node. It provides the node agents with variables allowing to take into account the intersection of roads and the traffic signals.
@@ -31,6 +32,7 @@ A lane can be composed of several lanes and the vehicles will be able to change 
 [images/roads.PNG](resources/images/recipes/roads.PNG) 
 
 The **road skill** provides the road agents with several variables that will define the road properties:
+
   * **lanes**: integer, number of lanes.
   * **maxspeed**: float; maximal authorized speed on the road.
   * **linked\_road**: road agent; reverse road (if there is one).
@@ -38,11 +40,13 @@ The **road skill** provides the road agents with several variables that will def
   * **target\_node**: node agent; target node of the road.
 
 
-It provides as well the road agents with one read only variable:
+It provides as well the road agents with one read only variable:$
+
   * **agents\_on**: list of list (of driver agents); for each lane, the list of driver agents on the road.
 
 
 The **roadNode skill** provides the road agents with several variables that will define the road properties:
+
   * **roads\_in**: list of road agents; the list of road agents that have this node for target node.
   * **roads\_out**: list of road agents; the list of road agents that have this node for source node.
   * **stop**: list of list of road agents; list of stop signals, and for each stop signal, the list of concerned roads.**
@@ -57,6 +61,7 @@ It provides as well the road agents with one read only variable:
 Each driver agent has a planned trajectory that consists in a succession of edges. When the driver agent enters a new edge, it first chooses its lane according to the traffic density, with a bias for the rightmost lane. The movement on an edge is inspired by the Intelligent Driver Model. The drivers have the possibility to change their lane at any time (and not only when entering a new edge).
 
 The **advanced driving skill** provides the driver agents with several variables that will define the car properties and the personality of the driver:
+
   * **final\_target**: point; final location that the agent wants to reach (its goal).
   * **vehicle\_length**: float; length of the vehicle.
   * **max\_acceleration**: float; maximal acceleration of the vehicle.
@@ -86,6 +91,7 @@ It provides as well the driver agents with several read only variables:
 Of course, the values of these variables can be modified at any time during the simulation. For example, the probability to take a reverse road (**proba\_use\_linked\_road**) can be increased if the driver is stucked for several minutes behind a slow vehicle.
 
 In addition, the advanced driving skill provides the driver agents with several actions:
+
   * **compute\_path**: arguments: a graph and a target node. This action computes from a graph the shortest path to reach a given node.
   * **drive**: no argument. This action moves the driver on its current path according to the traffic condition and the driver properties (vehicle properties and driver personality).
 
@@ -172,6 +178,7 @@ species driver skills: [advanced_driving] {
 ```
 
 In order to use our driving plug-in, we just have to add the **advanced\_driving** to the **driver** species. For this species, we defined two reflexes:
+
   * **time\_to\_go**: activated when the agent has no final target. In this reflex, the agent will randomly choose one of the nodes as its final target, and computed the path to reach this target using the
   * **road\_network** graph. Note that it will have been possible to take into account the knowledge that each agent has concerning the road network by defining a new variable of type map (dictionary) containing for each road a given weight that will reflect the driver knowledge concerning the network (for example, the known traffic jams, its favorite roads....) and to use this map for the path computation.
   * **move**: activated when the agent has a final target. In this reflex, the agent will drive in direction of its final target.
