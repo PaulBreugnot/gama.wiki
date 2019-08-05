@@ -1,5 +1,8 @@
 <div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/GamaPlatform.png" width="100"/></div>
 
+![GAMA logo](resources/images/general/GamaPlatform.png)  
+
+
 GAMA is a modeling and simulation development environment for building spatially explicit agent-based simulations. 
 
 * [**Multiple application domains:**](#multiple-application-domains) Use GAMA for whatever application domain you want. 
@@ -26,6 +29,9 @@ Since GAMA is an open-source software that continues to grow, if you have any pa
 
 <div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/multiple_application_domains.png" width="800"/></div>
 
+![Multiple application domains](resources/images/general/multiple_application_domains.png)  
+
+
 ## High-level and intuitive agent-based language
 
 Thanks to its high-level and intuitive language, GAMA has been developed to be used by non-computer scientists. You can declare your species, giving them some special behaviors, create them in your world, and display them in [less than 10 minutes](https://www.youtube.com/watch?v=YGHw1LSzd-E).
@@ -35,6 +41,9 @@ GAML is the language used in GAMA, coded in Java. It is an agent-based language,
 We provide you a continual support through the [active mailing list](https://groups.google.com/forum/#!forum/gama-platform) where the team will answer your questions. Besides, you can learn GAML on your own, following the [step by step tutorial](LearnGAMLStepByStep), or [personal learning path](Tutorials) in order reach the point you are interested in.
 
 <div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/high_level_language.png" width="800"/></div>
+
+![High level language](resources/images/general/high_level_language.png)  
+
 
 ## GIS and Data-Driven models
 
@@ -47,6 +56,9 @@ Some advanced features provide you the possibility to [connect GAMA to databases
 GAMA has been used in [large-scale projects](Projects), using a great number of agents (up to millions of agents).
 
 <div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/data_driven_models.png" width="800"/></div>
+
+![Data-driven models](resources/images/general/data_driven_models.png)  
+
 
 ## Declarative user interface
 
