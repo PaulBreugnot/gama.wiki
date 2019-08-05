@@ -66,10 +66,12 @@ species dummy control: fsm {
 ### State
 
 #### Attributes
+
 * initial: a boolean expression, indicates the initial state of agent.
 * final: a boolean expression, indicates the final state of agent.
 
 #### Sub Statements
+
 * enter: a sequence of statements to execute upon entering the state.
 * exit: a sequence of statements to execute right before exiting the state. Note that the `exit` statement will be executed even if the fired transition points to the same state (the FSM architecture in GAMA does not implement 'internal transitions' like the ones found in UML state charts: all transitions, even "self-transitions", follow the same rules).
 * transition: allows to define a condition that, when evaluated to true, will designate the next state of the life cycle. Note that the evaluation of transitions is short-circuited: the first one that evaluates to true, in the order in which they have been defined, will be followed. I.e., if two transitions evaluate to true during the same time step, only the first one will be triggered.
@@ -151,8 +153,8 @@ Here a possible result that can be obtained with one dummy agent:
 
 GAMA integrated several **task-based** control architectures. Species can define any number of tasks within their body. At any given time, only one or several tasks are executed according to the architecture chosen:
 
-  * **weighted\_tasks** : in this architecture, only the task with the maximal weight is executed.
-  * **sorted\_tasks** : in this architecture, the tasks are all executed in the order specified by their weights (biggest first)
+  * **weighted\_tasks **: in this architecture, only the task with the maximal weight is executed.
+  * **sorted\_tasks **: in this architecture, the tasks are all executed in the order specified by their weights (biggest first)
   * **probabilistic\_tasks**: this architecture uses the weights as a support for making a weighted probabilistic choice among the different tasks. If all tasks have the same weight, one is randomly chosen each step.
 
 
@@ -187,6 +189,7 @@ species dummy control: probabilistic_tasks {
 
 #### Sub elements
 Besides a sequence of statements like reflex, a task contains the following sub elements:
+
   * weight: Mandatory. The priority level of the task.
 
 #### Definition
