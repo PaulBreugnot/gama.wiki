@@ -1,17 +1,11 @@
 # Developing Operators
 
-
-
 [Operators](Operators) in the GAML language are used to compose complex expressions. An operator performs a function on one, two, or n operands (which are other expressions and thus may be themselves composed of operators) and returns the result of this function. Developing a new operator allows, then, to add a new function to GAML.
-
-
-
-
-
 
 ## Implementation
 
 A new operator can be **any Java method** that:
+
   * begins by the [@operator](DevelopingIndexAnnotations#@operator) (other fields can be added to the annotation): `@operator(value = "name_of_the_operator_gaml")`,
 ```
 @operator(value = "rgb")
@@ -19,6 +13,7 @@ public static GamaColor rgb(final int r, final int g, final int b, final double 
 ```
 
 The method:
+
   * must return a value (that has to be one of the GAMA Type: Integer, Double, Boolean, String, IShape, IList, IGraph, IAgent...),
   * can define any number of parameters, defined using Java type,
   * can be either static or non-static:
@@ -32,10 +27,13 @@ The method:
 
 
 ## Annotations
+
 ### @operator
+
 This annotation represents an "operator" in GAML, and is used to define its name(s) as well as some meta-data that will be used during the validation process.
 
 This annotation contains:
+
   * **value** (set of string, empty by default): _names of the operator_.
   * **content\_type** (integer) : _if the operator returns a container, type of elements contained in the container_
   * **can\_be\_const** (boolean, false by default): _if true: if the operands are constant, returns a constant value_.
@@ -44,6 +42,7 @@ This annotation contains:
 
 ### @doc
 It provides a unified way of attaching documentation to the various GAML elements tagged by the other annotations. The documentation is automatically assembled at compile time and also used at runtime in GAML editors.
+
   * **value** (String, "" by default): _a String representing the documentation of a GAML element_.
   * **deprecated** (String, "" by default): _a String indicating (if it is not empty) that the element is deprecated and defining, if possible, what to use instead_.
   * **returns** (String, "" by default): _the documentation concerning the value(s) returned by this element (if any)._.
