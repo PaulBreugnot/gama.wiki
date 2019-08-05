@@ -1,12 +1,6 @@
 # Developing Statements
 
-
-
 Statements are a fundamental part of GAML, as they represent both commands (imperative programming style) or declarations (declarative programming style). Developing a new statement allows, then, to add a new instruction to GAML.
-
-
-
-
 
 
 ## Defining the class
@@ -87,6 +81,7 @@ public class ActionStatement extends AbstractStatementSequenceWithArgs {
 All the statements inherit from the abstract class `AbstractStatement`. Statements with a sequence of embedded statements inherit from the class `AbstractStatementSequence` (which extends `AbstractStatement`).
 
 The main methods of a statement class are:
+
   * its constructor, that is executed at the compilation of the model.
   * `executeOn(final IScope scope)`, it executes the statement on a given scope. **This method is executed at each call of the statement in the model**,
   * `privateExecuteIn(IScope scope)`: the `executeOn(final IScope scope)` method implemented in `AbstractStatement` does some verification and call the `privateExecuteIn(IScope scope)` method to perform the statement. **The execution of any statement should be redefined in this method.**
@@ -231,13 +226,14 @@ It provides a unified way of attaching documentation to the various GAML element
   * **see** (set of Strings, empty by default): _an array of String representing cross-references to other elements in GAML_.
 
 ### @serializer
-It allows to declare a custom serializer for Symbols (statements, var declarations, species ,experiments, etc.). This serializer will be called instead of the standard serializer, superseding this last one. Serializers must be sublasses of the SymbolSerializer class.
+It allows to declare a custom serializer for Symbols (statements, var declarations, species, experiments, etc.). This serializer will be called instead of the standard serializer, superseding this last one. Serializers must be subclasses of the SymbolSerializer class.
 
   * **value** (Class): _the serializer class_.
 
 ### @validator
-It allows to declare a custom validator for Symbols (statements, var declarations, species ,experiments, etc.). This validator, if declared on subclasses of Symbol, will be called after the standard validation is done. The validator must be subclass of IDescriptionValidator.
+It allows to declare a custom validator for Symbols (statements, var declarations, species, experiments, etc.). This validator, if declared on subclasses of Symbol, will be called after the standard validation is done. The validator must be a subclass of IDescriptionValidator.
 
   * **value** (Class): _the validator class_.
 
 All these annotations are defined in the `GamlAnnotations.java` file of the `msi.gama.processor` plug-in.
+
