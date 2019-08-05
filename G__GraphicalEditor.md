@@ -280,6 +280,7 @@ The Task feature allows the modeler to define a task for a Tasked-based species,
 
 ## Pictogram color modification
 It is possible to change the color of a pictogram.
+
   * Right-click on a pictogram, then select the "Chance the color".
 
 
@@ -288,5 +289,6 @@ It is possible to change the color of a pictogram.
 
 ## GAML Model generation
 It is possible to automatically generate a Gaml model from a diagram.
+
   * Right-click on the graphical framework (where the diagram is defined), then select the "Generate Gaml model".
 A new GAML model with the same name as the diagram is created (and open).
