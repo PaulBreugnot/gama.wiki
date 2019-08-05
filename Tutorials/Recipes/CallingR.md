@@ -31,19 +31,20 @@ RCaller 2.0 package (Website: http://code.google.com/p/rcaller/) is used for GAM
 * [Build the random forest of 50 decision trees:](#build-the-random-forest-of-50-decision-trees)
 * [Predict the acceptance of test set:](#predict-the-acceptance-of-test-set)
 * [Calculate the accuracy:](#calculate-the-accuracy)
-			* [Output](#output)
-		* [Calling R codes from a text file (.R, .txt) WITH the parameters](#calling-r-codes-from-a-text-file-r-txt-with-the-parameters)
-			* [Example 4](#example-4)
-			* [Mean.R file](#meanr-file)
+	* [Output](#output)
+	* [Calling R codes from a text file (.R, .txt) WITH the parameters](#calling-r-codes-from-a-text-file-r-txt-with-the-parameters)
+		* [Example 4](#example-4)
+		* [Mean.R file](#meanr-file)
+	* [Output](#output)
+		* [Example 5](#example-5)
+		* [AddParam.R file](#addparamr-file)
 		* [Output](#output)
-			* [Example 5](#example-5)
-			* [AddParam.R file](#addparamr-file)
-			* [Output](#output)
 
 
 
 
 ## Configuration in GAMA
+
 1) Install R language into your computer.
 
 2) In GAMA, select menu option: **Edit/Preferences**.
