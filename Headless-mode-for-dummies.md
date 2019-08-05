@@ -1,4 +1,7 @@
-# Overview
+# Editing Headless mode for dummies
+
+
+## Overview
 
 This tutorial presents the headless mode usage of GAMA. We will execute the Predator-Prey model, already presented in [this tutorial](PredatorPrey_step1).
 Headless mode is documented [here](Headless), with the same model as an example. Here, we focus on the definition of an experiment plan, where the model is run several times. We only consider the shell script execution, not the java command execution.
@@ -16,20 +19,20 @@ You may have to perform some adjustments (such as paths definition) according to
 
 
 
-# Setup 
+## Setup 
 
-## GAMA version
+### GAMA version
 
 Headless mode is frequently updated by GAMA developers, so you have to get the very latest build version of GAMA. You can download it here  [https://github.com/gama-platform/gama/releases](https://github.com/gama-platform/gama/releases) Be sure to pick the ** Continuous build **  version (The name looks like `GAMA1.7_Linux_64_02.26.17_da33f5b.zip`) and ** not ** the major release, e.g. `GAMA1.7_Linux_64.zip`.
 Big note on Windows OS (maybe on others), GAMA must be placed outside of several sensible folders (Program Files, Program Filesx64, Windows).  RECOMMENED: Place GAMA in Users Folder of windows OS.
 
-## gama-headless.sh script setup
+### gama-headless.sh script setup
 
 
 The `gama-headless.sh` script can be found under the `headless` directory, in GAMA installation directory e.g. : `~/GAMA/headless/
 
 
-## Modifying the script (a little bit)
+### Modifying the script (a little bit)
 
 The original script looks like this : 
 
@@ -64,9 +67,9 @@ The original script looks like this :
 	rm -rf $passWork
 
 
-Notice the final command of the script `rm -rf $passWork`. It is intended to remove the temporary file used during the execution of the script. For now, we should comment this commmand, in order to check the logs if an error appears : `#rm -rf $passWork`
+Notice the final command of the script `rm -rf $passWork`. It is intended to remove the temporary file used during the execution of the script. For now, we should comment this commmand, in order to check the logs if an error appears: `#rm -rf $passWork`
 
-## Setting the experiment file
+### Setting the experiment file
 
 
 Headless mode uses a XML file to describe the execution plan of a model. An example is given in the [headless mode documentation page](Headless).
@@ -92,23 +95,24 @@ The script looks like this :
 	</Experiment_plan>
 
 
-As you can see, you need to define 3 things in this minimal example :
-* Simulation:  its id, path to the model , finalStep (or stop condition), and name of the experiment
-* Parameters name, of the model for * this * simulation (i.e. Simulation of id= 2)
+As you can see, you need to define 3 things in this minimal example:
+
+* Simulation:  its id, path to the model, finalStep (or stop condition), and name of the experiment
+* Parameters name, of the model for *this* simulation (i.e. Simulation of id= 2)
 * Outputs of the model: their id, name, type, and the rate (expressed in cycles) at which they are logged in the results file during the simulation
 
 
 We now describe how to constitute your experiment file.
 
-# Experiment File : Simulation
+## Experiment File: Simulation
 
-## id
+### id
 
 For now, we only consider one single execution of the model, so the simulation `id` is not critical, let it unchanged.
 Later example will include different simulations in the same experiment file.
 Simulation `id` is a string. Don't introduce weird symbols into it. 
 
-## sourcePath 
+### sourcePath 
 
 `sourcePath` is the relative (or absolute) path to the model file you want to execute headlessly.
 
@@ -120,16 +124,17 @@ Depending on the directory you want to run the `gama-headless.sh` script, source
 Another workaround for shell more advanced users is to define a  `$GAMA_PATH`, `$MODEL_PATH` and `$OUPUT_PATH` in `gama-headless.sh` script.
 Don't forget the quotes `"` around your path.
 
-## finalStep
+### finalStep
 
 The duration, in cycles, of the simulation. 
 
-## experiment
+### experiment
 
 This is the name of (one of) the experiment statement at the end of the model code.
 
 In our case there is only one, called `prey_predator` and  it looks like this :
 
+```
 	experiment prey_predator type: gui {
 		parameter "Initial number of preys: " var: nb_preys_init min: 1 max: 1000 category: "Prey" ;
 		parameter "Prey max energy: " var: prey_max_energy category: "Prey" ;
@@ -143,8 +148,9 @@ In our case there is only one, called `prey_predator` and  it looks like this :
 			monitor "Number of preys" value: nb_preys ;
 		}
 	}  
+```
 
-So we are now able to constitute the entire Simulation tag : 
+So we are now able to constitute the entire Simulation tag: 
 
 `<Simulation id="2" sourcePath="~/GAMA/plugins/msi.gama.models_1.7.0.201702260518/models/Tutorials/Predator Prey/models/Model 01.gaml" finalStep="1000" experiment="prey_predator">`
 	
@@ -153,7 +159,7 @@ N.B. the numbers after `msi.gama.models` (the number of your GAMA release actual
 The path to the GAMA installation directory has also to be adapted of course.
 
 
-# Experiment File : Parameters
+## Experiment File: Parameters
 
 The parameters section of the experiment file describes the parameters names, types and values to be passed to the model for its execution.
 
@@ -175,7 +181,7 @@ Any declared parameter can be set this way, yet you don't have to set all of the
 
 
 
-# Experiment File : Outputs
+## Experiment File: Outputs
 
 
 Output section of the experiment file is pretty similar to the previous one, except for the `id` that have to be set for each of the outputs .
@@ -200,7 +206,7 @@ We also save a **display ** output, that is an image of the simulation graphical
 
 
 
-# Execution and results
+## Execution and results
 
 Our new version of the experiment file is ready : 
 
@@ -221,7 +227,7 @@ Our new version of the experiment file is ready :
 
 
 
-## Execution 
+### Execution 
 
 
 We have to launch the `gama-headless.sh` script and provide two arguments : the experiment file we just completed and the path of a directory where the results will be written.
@@ -273,11 +279,11 @@ You should obtain the following output in the terminal :
 
 
 
-## Results 
+### Results 
 
 The results are stored in the output directory you provided as the second argument of the script.
 
-3 items have appeared :
+3 items have appeared:
 
 * A `console_output.txt` file, containing the output of the GAMA console of the model execution if any
 * a XML file `simulation-outputXX.xml`, where XX is the `id` number of your simulation. In our case it should be 2.
@@ -290,7 +296,7 @@ The values of the monitor "Number of preys" are stored in the xml file `simulati
 
 
 
-# Common error messages 
+## Common error messages 
 
 
 `Exception in thread "Thread-7" No parameter named prey_max_energy in experiment prey_predator`
@@ -304,16 +310,16 @@ java.lang.NumberFormatException: For input string: "1.0"
 This may be a problem of type declaration in the parameter section. 
 
 
-# Going further 
+## Going further 
 
-## Experiments of several simulation
+### Experiments of several simulation
 
 You can launch several simulation by replicating the simulation declaration in your ExperimentFile.xml and varying the values of the parameters.
 Since you will have to edit the experiment file by hand, you should do that only for a reasonable number of simulations (e.g. <10 )
 
 
 
-## Design of experiments plans
+### Design of experiments plans
 
 For more systematic parameter values samples, you should turn towards a more adapted tool such as GAMAR, to generate a `ExperimentFile.xml` with a huge number of simulations.
 
