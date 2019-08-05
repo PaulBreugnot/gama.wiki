@@ -92,6 +92,7 @@ write "my_date subtract_minutes 1: " + (my_date subtract_minutes 1);
 write "my_date subtract_seconds 1: " + (my_date subtract_seconds 1);
 ```
 For the modelers, two global date variable are available:
+
 * `starting_date`: date considered as the beginning of the simulation
 * `current_date`: current date of the simulation
 
