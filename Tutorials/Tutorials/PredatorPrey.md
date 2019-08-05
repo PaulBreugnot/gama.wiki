@@ -6,6 +6,7 @@ This tutorial presents the structure of a GAMA model as well as the use of a gri
 
 
 All the files related to this tutorial (images and models) are available in the Models Library (project Tutorials/Predator Prey).
+
 ## Content
 
 
