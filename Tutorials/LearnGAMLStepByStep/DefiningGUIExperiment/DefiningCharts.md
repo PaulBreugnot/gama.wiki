@@ -29,6 +29,7 @@ After declaring your chart, you have to define the data you want to display in y
 ## Data definition
 
 Data can be specified with:
+
 * several data statements to specify each series
 * one datalist statement to give a list of series. It can be useful if the number of series is unknown, variable or too high.
  
