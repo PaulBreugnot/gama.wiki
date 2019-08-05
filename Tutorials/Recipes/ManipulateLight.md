@@ -85,7 +85,7 @@ Positional lights, as they have a position, can also have an attenuation accordi
 diffuse_light = diffuse_light * ( 1 / (1 + constante_attenuation + linear_attenuation * d + quadratic_attenuation * d))
 By changing those 3 values (constante_attenuation, linear_attenuation and quadratic_attenuation), you can control the way light is diffused over your world (if your world is "foggy" for instance, you may turn your linear and quadratic attenuation on). Note that by default, all those attenuation are equal to 0.
 
-Here is an example of our GAML scene using only diffusion light, with a point light with linear attenuation (color red, the light source is displayed as a red sphere) : 
+Here is an example of our GAML scene using only diffusion light, with a point light with linear attenuation (color red, the light source is displayed as a red sphere): 
 
 ![resources/images/lightRecipes/point_light_with_attenuation.png](resources/images/lightRecipes/point_light_with_attenuation.png)
 
@@ -107,13 +107,14 @@ This specular light is not implemented yet in gama, only the two others are.
 
 In your opengl display, without specifying any light, you will have only one light, with those following properties :
 
-Those values have been chosen in order to have the same visual effect in both opengl and java2D displays, when you display 2D objects, and also to have a nice "3D effect" when using the opengl displays. We chose the following setting by default : 
-* The ambient light value : rgb(127,127,127,255)
-* diffuse light value : rgb(127,127,127,255)
-* type of light : direction
-* direction of the light : (0.5,0.5,-1);
+Those values have been chosen in order to have the same visual effect in both opengl and java2D displays, when you display 2D objects, and also to have a nice "3D effect" when using the opengl displays. We chose the following setting by default: 
 
-Here is an example of our GAML scene using the default light : 
+* The ambient light value: rgb(127,127,127,255)
+* diffuse light value: rgb(127,127,127,255)
+* type of light: direction
+* direction of the light: (0.5,0.5,-1);
+
+Here is an example of our GAML scene using the default light: 
 
 ![resources/images/lightRecipes/default_light.png](resources/images/lightRecipes/default_light.png)
 
@@ -134,7 +135,7 @@ experiment my_experiment type:gui {
 }
 ```
 
-_Note for developers_ : Note that this ambient light is set to the GL_LIGHT0. This GL_LIGHT0 only contains an ambient light, and no either diffuse nor specular light.
+_Note for developers _: Note that this ambient light is set to the GL_LIGHT0. This GL_LIGHT0 only contains an ambient light, and no either diffuse nor specular light.
 
 ### Diffuse light
 
@@ -151,16 +152,16 @@ experiment my_experiment type:gui {
 }
 ```
 
-This statement has just one non-optional facet : the facet "id". Through this facet, you can specify which light you want. You can control 7 lights, through an integer value between 1 and 7.
+This statement has just one non-optional facet: the facet "id". Through this facet, you can specify which light you want. You can control 7 lights, through an integer value between 1 and 7.
 Once you are manipulating a light through the `light` statement, the light is turned on. To switch off the light, you have to add the facet `active`, and turn it to `false`.
-The light you are declaring through the `light` statement is in fact a "diffuse" light. You can specify the color of the diffuse light through the facet `color` (by default, the color will be turn to white).
+The light you are declaring through the `light` statement is in fact a "diffuse" light. You can specify the color of the diffuse light through the facet `color` (by default, the color will be turned to white).
 An other very important facet is the `type` facet. This facet accepts a value among `direction`, `point` and `spot`.
 
 #### Declaring direction light
 
 A direction light, as explained in the first part, is a light without any position. Instead of the facet `position`, you will use the facet `direction`, giving a 3D vector.
 
-Example of implementation : 
+Example of implementation: 
 
 ```
 light id:1 type:direction direction:{1,1,1} color:rgb(255,0,0);
@@ -170,7 +171,7 @@ light id:1 type:direction direction:{1,1,1} color:rgb(255,0,0);
 
 A point light will need a facet `position`, in order to give the position of the light source.
 
-Example of implementation of a basic point light : 
+Example of implementation of a basic point light: 
 
 ```
 light id:1 type:point position:{10,20,10} color:rgb(255,0,0);
@@ -188,7 +189,7 @@ light id:1 type:point position:{10,20,10} color:rgb(255,0,0) linear_attenuation:
 
 A spot light will need the facet `position` (a spot light is a positionnal light) and the facet `direction`. A spot light will also need a special facet `spot_angle` to determine the angle of the spot (by default, this value is set to 45 degree).
 
-Example of implementation of a basic spot light : 
+Example of implementation of a basic spot light: 
 
 ```
 light id:1 type:spot position:{0,0,10} direction:{1,1,1} color:rgb(255,0,0) spot_angle:20;
@@ -202,13 +203,14 @@ Example of implementation of a spot light with attenuation :
 light id:1 type:spot position:{0,0,10} direction:{1,1,1} color:rgb(255,0,0) spot_angle:20;
 ```
 
-Note that when you are working with lights, you can display your lights through the facet `draw light` to help you implementing your model. The three types of lights are displayed differently :
-- The **point** light is represented by a sphere with the color of the diffuse light you specified, in the position of your light source.
-- The **spot** light is represented by a cone with the color of the diffuse light you specified, in the position of your light source, the orientation of your light source. The size of the base of the cone will depend of the angle you specified.
-- The **direction** light, as it has no real position, is represented with arrows a bit above the world, with the direction of your direction light, and the color of the diffuse light you specified.
+Note that when you are working with lights, you can display your lights through the facet `draw light` to help you implementing your model. The three types of lights are displayed differently:
+
+* The **point** light is represented by a sphere with the color of the diffuse light you specified, in the position of your light source.
+* The **spot** light is represented by a cone with the color of the diffuse light you specified, in the position of your light source, the orientation of your light source. The size of the base of the cone will depend of the angle you specified.
+* The **direction** light, as it has no real position, is represented with arrows a bit above the world, with the direction of your direction light, and the color of the diffuse light you specified.
 
 ![resources/images/lightRecipes/draw_light.png](resources/images/lightRecipes/draw_light.png)
 
-_Note for developers_ : Note that, since the GL_LIGHT0 is already reserved for the ambient light (only !), all the other lights (from 1 to 7) are the lights from GL_LIGHT1 to GL_LIGHT7.
+_Note for developers_: Note that, since the GL_LIGHT0 is already reserved for the ambient light (only !), all the other lights (from 1 to 7) are the lights from GL_LIGHT1 to GL_LIGHT7.
 
 [//]: # (endConcept|light)
