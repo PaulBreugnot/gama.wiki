@@ -1,6 +1,6 @@
 <div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/GamaPlatform.png" width="100"/></div>
 
-![GAMA logo](resources/images/general/GamaPlatform.png)  
+![GAMA logo](resources/images/general/GamaPlatform.png = 100x)  
 
 
 GAMA is a modeling and simulation development environment for building spatially explicit agent-based simulations. 
@@ -61,8 +61,6 @@ GAMA provides you the possibility to have multiple displays for the same model. 
 Advanced [3D displays](Defining3DDisplays) are provided: you can control lights, cameras, and also adding textures to your 3D objects. On the other hand, dedicated statements allow you to define easily [charts](DefiningCharts), such as series, histogram, or pies.
 
 During the simulations, some advanced features are available to [inspect the population of your agents](InspectorsAndMonitors). To make your model more interactive, you can add easily some [user-controlled action panels, or mouse events](DefiningUserInteraction).
-
-<div style="text-align:center"><img src ="https://github.com/gama-platform/gama/wiki/resources/images/general/declarative_UI.png" width="800"/></div>
 
 ![Declarative User Interface](resources/images/general/declarative_UI.png)  
 
