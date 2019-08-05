@@ -103,6 +103,7 @@ This file typically looks like the following (some options/keywords may vary dep
 
 ## Submitting an Issue
 If you think you have found a new bug/issue in GAMA, it is time to create an issue report [here](https://github.com/gama-platform/gama/issues/new) ! Alternatively, you can click the [Issues](https://github.com/gama-platform/gama/issues) tab on the project site, search if a similar problem has already been reported (and, maybe, solved) and, if not, enter a new issue with as much information as possible:
+
   * A complete description of the problem and how it occurred.
   * The GAMA model or code you are having trouble with. If possible, attach a complete model.
   * Screenshots or other files that help describe the issue.
