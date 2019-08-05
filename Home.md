@@ -1,4 +1,4 @@
-<div style="text-align:center"><img src ="https://gama-platform.github.io/resources/images/general/GamaPlatform.png" width="100"/></div>
+![](resources/images/general/GamaPlatform.png =100x)
 
 
 
