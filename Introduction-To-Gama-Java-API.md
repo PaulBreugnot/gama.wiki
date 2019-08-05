@@ -95,11 +95,11 @@ The Spatial class provide several static access to the main methods to create, q
 
 Use as `Spatial.Operators` follow by the operator, usually one of Gaml language:
 
-[union](OperatorsSZ#union), intersection, minus and other cross geometry operations
+[union](OperatorsSZ#union), intersection, minus, and other cross geometry operations
 
 ### Queries 
 
-closest, distance, overlapping and other relative spatial relationship
+closest, distance, overlapping, and other relative spatial relationship
 
 ### Transpositions 
 
@@ -111,7 +111,7 @@ operations relative to points
 
 ## Type
 
-`IType` : The main class to manipulate GamaType (main implementation of IType) is [Types](https://github.com/gama-platform/gama/blob/master/msi.gama.core/src/msi/gaml/types/Types.java), that provide access to most common type manipulated in Gama
+`IType`: The main class to manipulate GamaType (main implementation of IType) is [Types](https://github.com/gama-platform/gama/blob/master/msi.gama.core/src/msi/gaml/types/Types.java), that provides access to most common type manipulated in Gama
 
 Opérateur de cast: 
 ```
@@ -160,7 +160,7 @@ try {
 
 Main class for debug is in ummisco.gama.dev.utils : [DEBUG](https://github.com/gama-platform/gama/tree/master/ummisco.gama.annotations/src/ummisco/gama/dev/utils) 
 
-- To turn GAMA Git version to debug mode change variable of the Debug class like : `GLOBAL_OFF = false`
+- To turn GAMA Git version to debug mode change variable of the Debug class like: `GLOBAL_OFF = false`
 
 - Turn on or off the debug for one class: `DEBUG.ON()` or `DEBUG.OFF()`
 
@@ -170,7 +170,7 @@ Main class for debug is in ummisco.gama.dev.utils : [DEBUG](https://github.com/g
 
 ## Test
 
-There is Gaml primitives and statement to define test:
+There are Gaml primitives and statement to define test:
 
 ```
 test "Operator + (1)" {
@@ -183,7 +183,7 @@ Everything can be made using Java Annotation (translated to Gaml test) :
 
 ```
 examples = { @example (value="...",equals="..." )  }
-test = { "..." } // don’t forget to turn test arg of examples to false
+test = { "..." } // don't forget to turn test arg of examples to false
 ```
 
 ***
@@ -192,7 +192,7 @@ test = { "..." } // don’t forget to turn test arg of examples to false
 
 ## Core
 
-Main plugin of the GAMA Platform that define the core functionalities: most Gaml operators, statements, skills, types, etc.
+The main plugin of the GAMA Platform that defines the core functionalities: most Gaml operators, statements, skills, types, etc.
 
 ### Metamodel
 ***
