@@ -160,6 +160,7 @@ During the execution, you have 2 ways to access to the action:
 
 
 Remark: The execution of a command obeys the following rules:
+
 * when the command is called from right-click pop-menu, it is executed immediately
 * when the command is called from panels, its execution is postponed until the end of the current step and then executed at that time.
 
