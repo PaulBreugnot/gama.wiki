@@ -12,12 +12,14 @@ Statements are a fundamental part of GAML, as they represent both commands (impe
 ## Defining the class
 
 A new statement must be a Java class that:
+
   * either implements the interface `IStatement` or extends an existing implementation of this interface (like `AbstractStatement` or `AbstractSequenceStatement`).
   * begins by the 2 following mandatory annotations:
     * [@symbol](DevelopingIndexAnnotations#@symbol): `@symbol(name = "name_of_the_statement_gaml", kind = "kind_of_statement", with_sequence = true/false)`,
     * [@inside](DevelopingIndexAnnotations#@inside): `@symbol(kinds = {"kind_of_statement_1","kind_of_statement_2","..."}`
 
 In addition the 4 following optional annotations can be added:
+
   * [@facets](DevelopingIndexAnnotations#@facets): to describe the set of [@facet](DevelopingIndexAnnotations#@facet) annotations,
   * [@doc](DevelopingIndexAnnotations#@doc): to document the statement.
   * [@serializer](DevelopingIndexAnnotations#@serializer): in addition, statements can benefit from a custom serializer, by declaring `@serializer(CustomSerializer.class)`, with a class extending `SymbolSerializer`.
@@ -82,7 +84,7 @@ public class ActionStatement extends AbstractStatementSequenceWithArgs {
 
 ## Implementation
 
-All the statements inherits from the abstract class `AbstractStatement`. Statements with a sequence of embedded statements inherit from the class `AbstractStatementSequence` (which extends `AbstractStatement`).
+All the statements inherit from the abstract class `AbstractStatement`. Statements with a sequence of embedded statements inherit from the class `AbstractStatementSequence` (which extends `AbstractStatement`).
 
 The main methods of a statement class are:
   * its constructor, that is executed at the compilation of the model.
@@ -104,6 +106,7 @@ public class SingleStatementExample extends AbstractStatement {
 ```
 
 The class should at least implement:
+
   * a **constructor**: the constructor is called at the compilation. It is usually used to get the expressions given to the facets (using the `getFacet(String)` method) and to store it into an attribute of the class.
 ```
 final IExpression name;
@@ -129,6 +132,7 @@ protected Object privateExecuteIn(IScope scope) throws GamaRuntimeException {
 }  
 ```
 The variable `scope` of type `IScope` can be used to:
+
   * get the current agent with: `scope.getAgentScope()`
   * evaluate an expression in the current scope: `Cast.asString(scope, message.value(scope))`
 
@@ -149,13 +153,15 @@ public class ReflexStatement extends AbstractStatementSequence {
 ```
 
 This class should only implement a constructor. The class `AbstractStatementSequence` provides a generic implementation for:
+
   * `privateExecuteIn(IScope scope)`: it executes each embedded statement with the scope.
   * `executeOn(final IScope scope)`: it executes the statement with a given scope.
 
 
-### Additional methods that can implemented
+### Additional methods that can be implemented
 
 The following methods have a default implementation, but can be overridden if necessary:
+
   * the **`String getTrace(final IScope scope)` method** is called to trace the execution of statements using [trace statement](Statements#trace).
 ```
 public String getTrace(final IScope scope) {
@@ -170,10 +176,13 @@ public String getTrace(final IScope scope) {
 
 
 ## Annotations
+
 ### @symbol
+
 This annotation represents a "statement" in GAML, and is used to define its name(s) as well as some meta-data that will be used during the validation process.
 
 This annotation contains:
+
   * **name** (set of string, empty by default): _names of the statement_.
   * **kind** (int): _the kind of the annotated symbol (see [ISymbolKind.java](https://github.com/gama-platform/gama/tree/master/msi.gama.processor/src/msi/gama/precompiler/ISymbolKind.java) for more details)_.
   * **with\_scope** (boolean, true by default): _indicates if the statement (usually a sequence) defines its own scope. Otherwise, all the temporary variables defined in it are actually defined in the super-scope_.
@@ -186,6 +195,7 @@ This annotation contains:
 This annotation is used in conjunction with symbol. Provides a way to tell where this symbol should be located in a model (i.e. what its parents should be). Either direct symbol names (in symbols) or generic symbol kinds can be used.
 
 This annotation contains:
+
   * **symbols** (set of Strings, empty by default): _symbol names of the parents_.
   * **kinds** (set of int, empty by default): _generic symbol kinds of the parents (see [ISymbolKind.java](https://github.com/gama-platform/gama/tree/master/msi.gama.processor/src/msi/gama/precompiler/ISymbolKind.java) for more details)_.
 
@@ -193,6 +203,7 @@ This annotation contains:
 This annotation describes a list of facets used by a statement in GAML.
 
 This annotation contains:
+
   * **value** (set of @facet): array of @facet, each representing a facet name, type..
   * **ommissible** (string): _the facet that can be safely omitted by the modeler (provided its value is the first following the keyword of the statement)_.
 
@@ -200,6 +211,7 @@ This annotation contains:
 This facet describes a facet in a list of facets.
 
 This annotation contains:
+
   * **name** (String): _the name of the facet. Must be unique within a symbol_.
   * **type** (set of Strings): _the string values of the different types that can be taken by this facet_.
   * **values** (set of Strings): _the values that can be taken by this facet. The value of the facet expression will be chosen among the values described here_.
@@ -207,7 +219,9 @@ This annotation contains:
   * **doc** (set of @doc, empty by default): _the documentation associated to the facet_.
 
 ### @doc
+
 It provides a unified way of attaching documentation to the various GAML elements tagged by the other annotations. The documentation is automatically assembled at compile time and also used at runtime in GAML editors.
+
   * **value** (String, "" by default): _a String representing the documentation of a GAML element_.
   * **deprecated** (String, "" by default): _a String indicating (if it is not empty) that the element is deprecated and defining, if possible, what to use instead_.
   * **returns** (String, "" by default): _the documentation concerning the value(s) returned by this element (if any)._.
@@ -218,10 +232,12 @@ It provides a unified way of attaching documentation to the various GAML element
 
 ### @serializer
 It allows to declare a custom serializer for Symbols (statements, var declarations, species ,experiments, etc.). This serializer will be called instead of the standard serializer, superseding this last one. Serializers must be sublasses of the SymbolSerializer class.
+
   * **value** (Class): _the serializer class_.
 
 ### @validator
 It allows to declare a custom validator for Symbols (statements, var declarations, species ,experiments, etc.). This validator, if declared on subclasses of Symbol, will be called after the standard validation is done. The validator must be subclass of IDescriptionValidator.
+
   * **value** (Class): _the validator class_.
 
 All these annotations are defined in the `GamlAnnotations.java` file of the `msi.gama.processor` plug-in.
