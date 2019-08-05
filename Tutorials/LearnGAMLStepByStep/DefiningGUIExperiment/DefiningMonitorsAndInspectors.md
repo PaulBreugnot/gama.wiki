@@ -21,6 +21,7 @@ monitor monitor_name value: an_expression refresh:boolean_statement;
 ```
 
 with:
+
 * `value:` mandatory, the expression whose value will be displayed by the monitor.
 * `refresh:` bool statement, optional : the new value is computed if the bool statement returns true.
 
@@ -50,15 +51,16 @@ inspect name:"inspector_name" value:the_value_you_want_to_display;
 
 Note that you can inspect any type of species (regular species, grid species, even the world...).
 
-The optional facet `type` is used to specify the type of your inspector. 2 values are possible : 
+The optional facet `type` is used to specify the type of your inspector. 2 values are possible: 
+
 * _agent_ (default value) if you want to display the information as a regular [agent inspector](InspectorsAndMonitors#agent-inspector). Note that if you want to inspect a large number of agents, this can take a lot of time. In this case, prefer the other type _table_
 * _table_ if you want to display the information as an [agent browser](InspectorsAndMonitors#agent-browser)
 
 The optional facet `attribute` is used to filter the attributes you want to be displayed in your inspector.
 
-**Beware** : only one agent inspector (`type:agent`) can be used for an experiment. Beside, you can add as many agent browser (`type:table`) as you want for your experiment.
+**Beware**: only one agent inspector (`type:agent`) can be used for an experiment. Beside, you can add as many agent browser (`type:table`) as you want for your experiment.
 
-Example of implementation :
+Example of implementation:
 
 ```
 model new
