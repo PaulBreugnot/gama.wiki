@@ -259,7 +259,7 @@ This annotation contains:
   * **path** (set of Strings, empty be default): The path indicates where to put this template in the menu. For instance, the following annotation: " menu = STATEMENT; path = {"Control", "If"} will put the template in a menu called "If", within "Control", within the top menu "Statement". When no path is defined, GAMA will try to guess it from the context where the template is defined (i.e. keyword of the statement, etc.)
   * **name** (String, "" by default): _The name of the template should be both concise (as it will appear in a menu) and precise (to remove ambiguities between templates)_.
   * **examples** (set of [@example](#example), empty by default): _An array of String representing some examples or use-cases about how to use this element, related to the particular usage above_.
-  * **pattern** (String, "" by default): _Alternatively, the contents of the usage can be descried using a @pattern (rather than an array of [@example](#example)). The formatting of this string depends entirely on the user (e.g. including \n and \t for indentation, for instance)_.
+  * **pattern** (String, "" by default): _Alternatively, the contents of the usage can be descried using a @pattern (rather than an array of [@example](#example)). The formatting of this string depends entirely on the user (e.g. including `\n` and `\t` for indentation, for instance)_.
 
 
 ## @validator
