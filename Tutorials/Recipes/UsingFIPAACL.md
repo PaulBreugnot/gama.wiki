@@ -26,72 +26,84 @@ The communicating skill offers some actions and built-in variables which enable 
 ### Actions
 #### accept_proposal
 Replies a message with an 'accept_proposal' performative message
+
 * returns: unknown
 * message (message): The message to be replied
 * content (list): The content of the replying message
 
 #### agree
 Replies a message with an 'agree' performative message.
+
 * returns: unknown
 * message (message): The message to be replied
 * content (list): The content of the replying message
 
 #### cancel
 Replies a message with a 'cancel' peformative message.
+
 * returns: unknown
 * message (message): The message to be replied
 * content (list): The content of the replying message
 
 #### cfp
 Replies a message with a 'cfp' performative message.
+
 * returns: unknown
 * message (message): The message to be replied
 * content (list): The content of the replying message
 
 #### end_conversation
 Replies a message with an 'end_conversation' peprformative message. This message marks the end of a conversation. In a 'no-protocol' conversation, it is the responsible of the modeler to explicitly send this message to mark the end of a conversation/interaction protocol.
+
 * returns: unknown
 * message (message): The message to be replied
 * content (list): The content of the replying message
 
 #### failure
 Replies a message with a 'failure' performative message.
+
 * returns: unknown
 * message (message): The message to be replied
 * content (list): The content of the replying message
 
 #### inform
 Replies a message with an 'inform' performative message.
+
 * returns: unknown
 * message (message): The message to be replied
 * content (list): The content of the replying message
 
 #### propose
 Replies a message with a 'propose' performative message.
+
 * returns: unknown
 * message (message): The message to be replied
 * content (list): The content of the replying message
 
 #### query
 Replies a message with a 'query' performative message.
+
 * returns: unknown
 * message (message): The message to be replied
 * content (list): The content of the replying message
 
 #### refuse
 Replies a message with a 'refuse' performative message.
+
 * returns: unknown
 * message (message): The message to be replied
 * content (list): The content of the replying message
 
 #### reject_proposal
 Replies a message with a 'reject_proposal' performative message.
+
 * returns: unknown
 * message (message): The message to be replied
 * content (list): The content of the replying message
 
 #### reply
 Replies a message. This action should be only used to reply a message in a 'no-protocol' conversation and with a 'user defined performative'. For performatives supported by GAMA (i.e., standard FIPA performatives), please use the 'action' with the same name of 'performative'. For example, to reply a message with a 'request' performative message, the modeller should use the 'request' action.
+
 * returns: unknown
 * message (message): The message to be replied
 * performative (string): The performative of the replying message
@@ -99,12 +111,14 @@ Replies a message. This action should be only used to reply a message in a 'no-p
 
 #### request
 Replies a message with a 'request' performative message.
+
 * returns: unknown
 * message (message): The message to be replied
 * content (list): The content of the replying message
 
 #### send
 Starts a conversation/interaction protocol.
+
 * returns: msi.gaml.extensions.fipa.Message
 * receivers (list): A list of receiver agents
 * content (list): The content of the message. A list of any GAML type
@@ -113,6 +127,7 @@ Starts a conversation/interaction protocol.
 
 #### start_conversation
 Starts a conversation/interaction protocol.
+
 * returns: msi.gaml.extensions.fipa.Message
 * receivers (list): A list of receiver agents
 * content (list): The content of the message. A list of any GAML type
@@ -121,6 +136,7 @@ Starts a conversation/interaction protocol.
 
 #### subscribe
 Replies a message with a 'subscribe' performative message.
+
 * returns: unknown
 * message (message): The message to be replied
 * content (list): The content of the replying message
