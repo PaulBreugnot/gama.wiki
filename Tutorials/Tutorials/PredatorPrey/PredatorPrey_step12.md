@@ -19,7 +19,7 @@ This 12th step illustrates how to load an image file and to use it to initialize
 
 We add a new global variable: the image file:
 ```
-	file map_init <- image_file("../images/predator_prey_raster_map.png");
+file map_init <- image_file("../images/predator_prey_raster_map.png");
 ```
 
 The image file is here: ![images/predator_prey_raster_map.png](resources/images/tutorials/predator_prey_raster_map.png)
@@ -99,7 +99,7 @@ global {
 	}
 	
 	reflex stop_simulation when: (nb_preys = 0) or (nb_predators = 0) {
-		do halt ;
+		do pause ;
 	} 
 }
 
