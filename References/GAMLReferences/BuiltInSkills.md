@@ -50,9 +50,8 @@ if speed = 5 {
 
 
 ## Table of Contents
-<wiki:toc max_depth="3" />
 
-[advanced_driving](#advanced_driving), [driving](#driving), [fipa](#fipa), [GAMASQL](#gamasql), [MDXSKILL](#mdxskill), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [physics](#physics), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), 
+[advanced_driving](#advanced_driving), [driving](#driving), [fipa](#fipa), [MDXSKILL](#mdxskill), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [physics](#physics), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), 
     	
 ----
 
@@ -62,7 +61,9 @@ if speed = 5 {
 ## `advanced_driving`
 
  
+
 ### Variables
+
 	   
   * **`current_index`** (`int`): the current index of the agent target (according to the targets list)   
   * **`current_lane`** (`int`): the current lane on which the agent is   
@@ -98,6 +99,7 @@ if speed = 5 {
 #### **`advanced_follow_driving`**
 	moves the agent towards along the path passed in the arguments while considering the other agents in the network (only for graph topology)
 	
+	
 * returns: float 			
 * **`path`** (path): a path to be followed. 			
 * **`target`** (point): the target to reach 			
@@ -106,6 +108,7 @@ if speed = 5 {
 	 
 #### **`compute_path`**
 	action to compute a path to a target location according to a given graph
+	
 	
 * returns: path 			
 * **`graph`** (graph): the graph on wich compute the path 			
@@ -116,16 +119,19 @@ if speed = 5 {
 #### **`drive`**
 	action to drive toward the final target
 	
+	
 * returns: void  
 	 
 #### **`drive_random`**
 	action to drive by chosen randomly the next road
+	
 	
 * returns: void 			
 * **`proba_roads`** (map): a map containing for each road (key), the probability to be selected as next road (value)  
 	 
 #### **`external_factor_impact`**
 	action that allows to define how the remaining time is impacted by external factor
+	
 	
 * returns: float 			
 * **`new_road`** (agent): the road on which to the driver wants to go 			
@@ -134,6 +140,7 @@ if speed = 5 {
 #### **`is_ready_next_road`**
 	action to test if the driver can take the given road at the given lane
 	
+	
 * returns: bool 			
 * **`new_road`** (agent): the road to test 			
 * **`lane`** (int): the lane to test  
@@ -141,11 +148,13 @@ if speed = 5 {
 #### **`lane_choice`**
 	action to choose a lane
 	
+	
 * returns: int 			
 * **`new_road`** (agent): the road on which to choose the lane  
 	 
 #### **`path_from_nodes`**
 	action to compute a path from a list of nodes according to a given graph
+	
 	
 * returns: path 			
 * **`graph`** (graph): the graph on wich compute the path 			
@@ -154,11 +163,13 @@ if speed = 5 {
 #### **`speed_choice`**
 	action to choose a speed
 	
+	
 * returns: float 			
 * **`new_road`** (agent): the road on which to choose the speed  
 	 
 #### **`test_next_road`**
 	action to test if the driver can take the given road
+	
 	
 * returns: bool 			
 * **`new_road`** (agent): the road to test
@@ -171,7 +182,9 @@ if speed = 5 {
 ## `driving`
 
  
+
 ### Variables
+
 	   
   * **`lanes_attribute`** (`string`): the name of the attribut of the road agent that determine the number of road lanes   
   * **`living_space`** (`float`): the min distance between the agent and an obstacle (in meter)   
@@ -185,6 +198,7 @@ if speed = 5 {
 #### **`follow_driving`**
 	moves the agent along a given path passed in the arguments while considering the other agents in the network.
 	
+	
 * returns: path 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`path`** (path): a path to be followed. 			
@@ -196,6 +210,7 @@ if speed = 5 {
 	 
 #### **`goto_driving`**
 	moves the agent towards the target passed in the arguments while considering the other agents in the network (only for graph topology)
+	
 	
 * returns: path 			
 * **`target`** (geometry): the location or entity towards which to move. 			
@@ -215,7 +230,9 @@ if speed = 5 {
 ## `fipa`
 The fipa skill offers some primitives and built-in variables which enable agent to communicate with each other using the FIPA interaction protocol.
  
+
 ### Variables
+
 	   
   * **`accept_proposals`** (`list`): A list of 'accept_proposal' performative messages in the agent's mailbox   
   * **`agrees`** (`list`): A list of 'agree' performative messages.   
@@ -238,12 +255,14 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 #### **`accept_proposal`**
 	Replies a message with an 'accept_proposal' performative message.
 	
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`agree`**
 	Replies a message with an 'agree' performative message.
+	
 	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
@@ -252,12 +271,14 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 #### **`cancel`**
 	Replies a message with a 'cancel' peformative message.
 	
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`cfp`**
 	Replies a message with a 'cfp' performative message.
+	
 	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
@@ -266,12 +287,14 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 #### **`end_conversation`**
 	Reply a message with an 'end_conversation' peprformative message. This message marks the end of a conversation. In a 'no-protocol' conversation, it is the responsible of the modeler to explicitly send this message to mark the end of a conversation/interaction protocol.
 	
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`failure`**
 	Replies a message with a 'failure' performative message.
+	
 	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
@@ -280,12 +303,14 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 #### **`inform`**
 	Replies a message with an 'inform' performative message.
 	
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`propose`**
 	Replies a message with a 'propose' performative message.
+	
 	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
@@ -294,12 +319,14 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 #### **`query`**
 	Replies a message with a 'query' performative message.
 	
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`refuse`**
 	Replies a message with a 'refuse' performative message.
+	
 	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
@@ -308,12 +335,14 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 #### **`reject_proposal`**
 	Replies a message with a 'reject_proposal' performative message.
 	
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`reply`**
 	Replies a message. This action should be only used to reply a message in a 'no-protocol' conversation and with a 'user defined performative'. For performatives supported by GAMA (i.e., standard FIPA performatives), please use the 'action' with the same name of 'performative'. For example, to reply a message with a 'request' performative message, the modeller should use the 'request' action.
+	
 	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
@@ -323,12 +352,14 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 #### **`request`**
 	Replies a message with a 'request' performative message.
 	
+	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`send`**
 	Starts a conversation/interaction protocol.
+	
 	
 * returns: msi.gaml.extensions.fipa.FIPAMessage 			
 * **`to`** (list): A list of receiver agents 			
@@ -339,6 +370,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 #### **`start_conversation`**
 	Starts a conversation/interaction protocol.
 	
+	
 * returns: msi.gaml.extensions.fipa.FIPAMessage 			
 * **`to`** (list): A list of receiver agents 			
 * **`contents`** (list): The content of the message. A list of any GAML type 			
@@ -347,6 +379,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 	 
 #### **`subscribe`**
 	Replies a message with a 'subscribe' performative message.
+	
 	
 * returns: unknown 			
 * **`message`** (24): The message to be replied 			
@@ -357,52 +390,19 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 
 
 
-## `GAMASQL`
-
- 
-### Variables
-	 
- 	
-### Actions
-	  
-	 
-#### **`read`**
-	
-	
-* returns: void 			
-* **`params`** (map): Connection parameters 			
-* **`table`** (string): select string with question marks 			
-* **`filter`** (list): List of values that are used to replace question marks  
-	 
-#### **`SqlObject`**
-	
-	
-* returns: msi.gama.database.geosql.GamaSqlConnection 			
-* **`params`** (map): Connection parameters 			
-* **`table`** (string): select string with question marks 			
-* **`filter`** (string): Filter for select  
-	 
-#### **`testConnection`**
-	
-	
-* returns: bool 			
-* **`params`** (map): Connection parameters
-    	
-----
-
-
-
-
 ## `MDXSKILL`
-
+This skill allows agents to be provided with actions and attributes in order to connect to MDX databases
  
+
 ### Variables
+
 	 
  	
 ### Actions
 	  
 	 
 #### **`select`**
+	
 	
 	
 * returns: list<unknown> 			
@@ -416,10 +416,12 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 #### **`testConnection`**
 	
 	
+	
 * returns: bool 			
 * **`params`** (map): Connection parameters  
 	 
 #### **`timeStamp`**
+	
 	
 	
 * returns: float
@@ -432,7 +434,9 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 ## `messaging`
 A simple skill that provides agents with a mailbox than can be filled with messages
  
+
 ### Variables
+
 	   
   * **`mailbox`** (`list`): The list of messages that can be consulted by the agent 
  	
@@ -440,6 +444,7 @@ A simple skill that provides agents with a mailbox than can be filled with messa
 	  
 	 
 #### **`send`**
+	
 	
 	
 * returns: msi.gama.extensions.messaging.GamaMessage 			
@@ -454,7 +459,9 @@ A simple skill that provides agents with a mailbox than can be filled with messa
 ## `moving`
 The moving skill is intended to define the minimal set of behaviours required for agents that are able to move on different topologies
  
+
 ### Variables
+
 	   
   * **`current_edge`** (`geometry`): Represents the agent/geometry on which the agent is located (only used with a graph)   
   * **`current_path`** (`path`): Represents the path on which the agent is moving on (goto action on a graph)   
@@ -470,6 +477,7 @@ The moving skill is intended to define the minimal set of behaviours required fo
 #### **`follow`**
 	moves the agent along a given path passed in the arguments.
 	
+	
 * returns: path 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`path`** (path): a path to be followed. 			
@@ -478,6 +486,7 @@ The moving skill is intended to define the minimal set of behaviours required fo
 	 
 #### **`goto`**
 	moves the agent towards the target passed in the arguments.
+	
 	
 * returns: path 			
 * **`target`** (geometry): the location or entity towards which to move. 			
@@ -490,6 +499,7 @@ The moving skill is intended to define the minimal set of behaviours required fo
 #### **`move`**
 	moves the agent forward, the distance being computed with respect to its speed and heading. The value of the corresponding variables are used unless arguments are passed.
 	
+	
 * returns: path 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`heading`** (float): the angle (in degree) of the target direction. 			
@@ -497,6 +507,7 @@ The moving skill is intended to define the minimal set of behaviours required fo
 	 
 #### **`wander`**
 	Moves the agent towards a random location at the maximum distance (with respect to its speed). The heading of the agent is chosen randomly if no amplitude is specified. This action changes the value of heading.
+	
 	
 * returns: void 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
@@ -513,7 +524,9 @@ The moving skill is intended to define the minimal set of behaviours required fo
 ## `moving3D`
 The moving skill 3D is intended to define the minimal set of behaviours required for agents that are able to move on different topologies
  
+
 ### Variables
+
 	   
   * **`destination`** (`point`): continuously updated destination of the agent with respect to its speed and heading (read-only)   
   * **`heading`** (`float`): the absolute heading of the agent in degrees (in the range 0-359)   
@@ -526,6 +539,7 @@ The moving skill 3D is intended to define the minimal set of behaviours required
 	 
 #### **`move`**
 	moves the agent forward, the distance being computed with respect to its speed and heading. The value of the corresponding variables are used unless arguments are passed.
+	
 	
 * returns: path 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
@@ -542,7 +556,9 @@ The moving skill 3D is intended to define the minimal set of behaviours required
 ## `network`
 The network skill provides new features to let agents exchange message through network.
  
+
 ### Variables
+
 	   
   * **`network_groups`** (`list`): The set of groups the agent belongs to   
   * **`network_name`** (`string`): Net ID of the agent   
@@ -553,6 +569,7 @@ The network skill provides new features to let agents exchange message through n
 	 
 #### **`connect`**
 	Action used by a networking agent to connect to a server or as a server.
+	
 	
 * returns: void 			
 * **`protocol`** (string): protocol type (MQTT (by default), TCP, UDP): the possible value ares 'udp_server', 'udp_emitter', 'tcp_server', 'tcp_client', otherwise the MQTT protocol is used. 			
@@ -566,10 +583,12 @@ The network skill provides new features to let agents exchange message through n
 #### **`execute`**
 	
 	
+	
 * returns: string 			
 * **`command`** (string): command to execute  
 	 
 #### **`fetch_message`**
+	
 	
 	
 * returns: msi.gama.extensions.messaging.GamaMessage  
@@ -577,10 +596,12 @@ The network skill provides new features to let agents exchange message through n
 #### **`has_more_message`**
 	
 	
+	
 * returns: bool  
 	 
 #### **`join_group`**
 	allow an agent to join a group of agents in order to broadcast messages to other membersor to receive messages sent by other members. Note that all members of the group called : "ALL".
+	
 	
 * returns: void 			
 * **`with_name`** (string): name of the group  
@@ -588,11 +609,13 @@ The network skill provides new features to let agents exchange message through n
 #### **`leave_group`**
 	leave a group of agents. The leaving agent will not receive any message from the group. Overwhise, it can send messages to the left group
 	
+	
 * returns: void 			
 * **`with_name`** (string): name of the group the agent wants to leave  
 	 
 #### **`simulate_step`**
 	Simulate a step to test the skill. It must be used for Gama-platform test only
+	
 	
 * returns: void
     	
@@ -604,7 +627,9 @@ The network skill provides new features to let agents exchange message through n
 ## `physics`
 
  
+
 ### Variables
+
 	   
   * **`ang_damping`** (`float`): angular dampling   
   * **`collisionBound`** (`map`): map describing the shape of the agent. format for sphere: ['shape'::'sphere', 'radius'::10.0]; for floor: ['shape'::'floor', 'x'::100.0, 'y'::100.0, 'z'::2.0]; if not defined, the shape attribute of the agent is used.   
@@ -625,7 +650,9 @@ The network skill provides new features to let agents exchange message through n
 ## `skill_road`
 
  
+
 ### Variables
+
 	   
   * **`agents_on`** (`list`): for each lane of the road, the list of agents for each segment   
   * **`all_agents`** (`list`): the list of agents on the road   
@@ -641,12 +668,14 @@ The network skill provides new features to let agents exchange message through n
 #### **`register`**
 	register the agent on the road at the given lane
 	
+	
 * returns: void 			
 * **`agent`** (agent): the agent to register on the road. 			
 * **`lane`** (int): the lane index on which to register; if lane index >= number of lanes, then register on the linked road  
 	 
 #### **`unregister`**
 	unregister the agent on the road
+	
 	
 * returns: void 			
 * **`agent`** (agent): the agent to unregister on the road.
@@ -659,7 +688,9 @@ The network skill provides new features to let agents exchange message through n
 ## `skill_road_node`
 
  
+
 ### Variables
+
 	   
   * **`block`** (`map`): define the list of agents blocking the node, and for each agent, the list of concerned roads   
   * **`priority_roads`** (`list`): the list of priority roads   
@@ -676,15 +707,18 @@ The network skill provides new features to let agents exchange message through n
 
 
 ## `SQLSKILL`
-
+This skill allows agents to be provided with actions and attributes in order to connect to SQL databases
  
+
 ### Variables
+
 	 
  	
 ### Actions
 	  
 	 
 #### **`executeUpdate`**
+	
 	
 	
 * returns: int 			
@@ -695,10 +729,12 @@ The network skill provides new features to let agents exchange message through n
 #### **`getCurrentDateTime`**
 	
 	
+	
 * returns: string 			
 * **`dateFormat`** (string): date format examples: 'yyyy-MM-dd' , 'yyyy-MM-dd HH:mm:ss'  
 	 
 #### **`getDateOffset`**
+	
 	
 	
 * returns: string 			
@@ -707,6 +743,7 @@ The network skill provides new features to let agents exchange message through n
 * **`offset`** (string): number on day to increase or decrease  
 	 
 #### **`insert`**
+	
 	
 	
 * returns: int 			
@@ -718,12 +755,14 @@ The network skill provides new features to let agents exchange message through n
 #### **`list2Matrix`**
 	
 	
+	
 * returns: matrix 			
 * **`param`** (list): Param: a list of records and metadata 			
 * **`getName`** (boolean): getType: a boolean value, optional parameter 			
 * **`getType`** (boolean): getType: a boolean value, optional parameter  
 	 
 #### **`select`**
+	
 	
 	
 * returns: list 			
@@ -734,10 +773,13 @@ The network skill provides new features to let agents exchange message through n
 #### **`testConnection`**
 	
 	
+	
 * returns: bool 			
 * **`params`** (map): Connection parameters  
 	 
 #### **`timeStamp`**
 	
 	
+	
 * returns: float
+	

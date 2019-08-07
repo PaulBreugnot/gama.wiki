@@ -8,6 +8,7 @@
 
 ## Introduction
 Units can be used to qualify the values of numeric variables. By default, unqualified values are considered as:
+
 * meters for distances, lengths...
 * seconds for durations
 * cubic meters for volumes
@@ -18,7 +19,7 @@ So, an expression like:
 float foo <- 1;
 ```
 
-will be considered as 1 meter if `foo` is a distance, or 1 second if it is a duration, or 1 meter/second if it is a speed. If one wants to specify the unit, it can be done very simply by adding the unit symbol (`°` or `#`) followed by an unit name after the numeric value, like:
+will be considered as 1 meter if `foo` is a distance, or 1 second if it is a duration, or 1 meter/second if it is a speed. If one wants to specify the unit, it can be done very simply by adding the unit symbol (° or `#`) followed by an unit name after the numeric value, like:
 
 ```
 float foo <- 1 °centimeter;
@@ -160,7 +161,7 @@ float one_cubic_inch <- 1 °sqin * 1 °inch;
 
 ## Length units
 
-* **`\#Âµm`** (#micrometer,#micrometers), value= 1.0E-6, Comment: micrometer unit
+* **`\#µm`** (#micrometer,#micrometers), value= 1.0E-6, Comment: micrometer unit
 
 * **`\#cm`** (#centimeter,#centimeters), value= 0.01, Comment: centimeter unit
 

@@ -35,7 +35,9 @@ create cluster_builder returns: clusterer;
 ## `agent`	
 
  
+
 ### Variables
+
 	   
   * **`host`** (`-29`): Returns the agent that hosts the population of the receiver agent   
   * **`location`** (`point`): Returns the location of the agent   
@@ -49,9 +51,11 @@ create cluster_builder returns: clusterer;
 #### **`_init_`**
 	
 	
+	
 * returns: unknown  
 	 
 #### **`_step_`**
+	
 	
 	
 * returns: unknown
@@ -65,7 +69,9 @@ create cluster_builder returns: clusterer;
 ## `AgentDB`	
 
  
+
 ### Variables
+
 	   
   * **`agents`** (`list`): Returns the list of agents for the population(s) of which the receiver agent is a direct or undirect host   
   * **`members`** (`list`): Returns the list of agents for the population(s) of which the receiver agent is a direct host 
@@ -76,15 +82,18 @@ create cluster_builder returns: clusterer;
 #### **`close`**
 	
 	
+	
 * returns: unknown  
 	 
 #### **`connect`**
+	
 	
 	
 * returns: unknown 			
 * **`params`** (map): Connection parameters  
 	 
 #### **`executeUpdate`**
+	
 	
 	
 * returns: int 			
@@ -94,9 +103,11 @@ create cluster_builder returns: clusterer;
 #### **`getParameter`**
 	
 	
+	
 * returns: unknown  
 	 
 #### **`insert`**
+	
 	
 	
 * returns: int 			
@@ -107,9 +118,11 @@ create cluster_builder returns: clusterer;
 #### **`isConnected`**
 	
 	
+	
 * returns: bool  
 	 
 #### **`select`**
+	
 	
 	
 * returns: list 			
@@ -119,16 +132,19 @@ create cluster_builder returns: clusterer;
 #### **`setParameter`**
 	
 	
+	
 * returns: unknown 			
 * **`params`** (map): Connection parameters  
 	 
 #### **`testConnection`**
 	
 	
+	
 * returns: bool 			
 * **`params`** (map): Connection parameters  
 	 
 #### **`timeStamp`**
+	
 	
 	
 * returns: float
@@ -142,7 +158,9 @@ create cluster_builder returns: clusterer;
 ## `base_edge`	
 
  
+
 ### Variables
+
 	   
   * **`source`** (`agent`): The source agent of this edge   
   * **`target`** (`agent`): The target agent of this edge 
@@ -159,9 +177,11 @@ create cluster_builder returns: clusterer;
 ## `experiment`	
 Experiments that declare a graphical user interface
  
+
 ### Variables
+
 	   
-  * **`minimum_cycle_duration`** (`float`): The minimum duration (in seconds) a simulation cycle should last. Default is 0. Units can be used to pass values smaller than a second (for instance '10 Â°msec')   
+  * **`minimum_cycle_duration`** (`float`): The minimum duration (in seconds) a simulation cycle should last. Default is 0. Units can be used to pass values smaller than a second (for instance '10 °msec')   
   * **`model_path`** (`string`): Contains the absolute path to the folder in which the current model is located   
   * **`project_path`** (`string`): Contains the absolute path to the project in which the current model is located   
   * **`rng`** (`string`): The random number generator to use for this simulation. Three different ones are at the disposal of the modeler: mersenne represents the default generator, based on the Mersenne-Twister algorithm. Very reliable; cellular is a cellular automaton based generator that should be a bit faster, but less reliable; and java invokes the standard Java generator   
@@ -178,10 +198,12 @@ Experiments that declare a graphical user interface
 #### **`compact_memory`**
 	Forces a 'garbage collect' of the unused objects in GAMA
 	
+	
 * returns: unknown  
 	 
 #### **`update_outputs`**
 	Forces all outputs to refresh, optionally recomputing their values
+	
 	
 * returns: unknown 			
 * **`recompute`** (boolean): Whether or not to force the outputs to make a computation step
@@ -195,7 +217,9 @@ Experiments that declare a graphical user interface
 ## `graph_edge`	
 
  
+
 ### Variables
+
 	   
   * **`source`** (`agent`): The source agent of this edge   
   * **`target`** (`agent`): The target agent of this edge 
@@ -212,7 +236,9 @@ Experiments that declare a graphical user interface
 ## `graph_node`	
 
  
+
 ### Variables
+
 	   
   * **`my_graph`** (`graph`): A reference to the graph containing the agent 
  	
@@ -221,6 +247,7 @@ Experiments that declare a graphical user interface
 	 
 #### **`related_to`**
 	This operator should never be called
+	
 	
 * returns: bool 			
 * **`other`** (agent): The other agent
@@ -234,7 +261,9 @@ Experiments that declare a graphical user interface
 ## `physical_world`	
 The base species for agents that act as a 3D physical world
  
+
 ### Variables
+
 	   
   * **`agents`** (`list`): The list of agents registered in this physical world   
   * **`gravity`** (`float`): Define if the value for the gravity   
@@ -244,6 +273,7 @@ The base species for agents that act as a 3D physical world
 	  
 	 
 #### **`compute_forces`**
+	
 	
 	
 * returns: unknown 			

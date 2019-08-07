@@ -17,6 +17,7 @@ The ternary functional if-else operator, `? :`, uses a special infixed syntax co
 Finally, special constructor operators (`{...}` for constructing points, `[...]` for constructing lists and maps) will require their operands to be placed between their two symbols (e.g. `{1,2,3}`, `[operand1, operand2, ..., operandn]` or `[key1::value1, key2::value2... keyn::valuen]`).
 
 With the exception of these special cases above, the following rules apply to the syntax of operators:
+
 * if they only have one operand, the functional prefixed syntax is mandatory (e.g. `operator_name(operand1)`)
 * if they have two arguments, either the functional prefixed syntax (e.g. `operator_name(operand1, operand2)`) or the infixed syntax (e.g. `operand1 operator_name operand2`) can be used.
 * if they have more than two arguments, either the functional prefixed syntax (e.g. `operator_name(operand1, operand2, ..., operand)`) or a special infixed syntax with the first operand on the left-hand side of the operator name (e.g. `operand1 operator_name(operand2, ..., operand)`) can be used.
@@ -32,6 +33,7 @@ Operators in GAML are purely functional, i.e. they are guaranteed to not have an
 The priority of operators determines, in the case of complex expressions composed of several operators, which one(s) will be evaluated first.
 
 GAML follows in general the traditional priorities attributed to arithmetic, boolean, comparison operators, with some twists. Namely:
+
 * the constructor operators, like `::`, used to compose pairs of operands, have the lowest priority of all operators (e.g. `a > b :: b > c` will return a pair of boolean values, which means that the two comparisons are evaluated before the operator applies. Similarly, `[a > 10, b > 5]` will return a list of boolean values.
 * it is followed by the `?:` operator, the functional if-else (e.g. ` a > b ? a + 10 : a - 10` will return the result of the if-else).
 * next are the logical operators, `and` and `or` (e.g. `a > b or b > c` will return the value of the test)
@@ -97,7 +99,7 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### BDI
-[and](OperatorsAA#and), [eval_when](OperatorsDH#eval_when), [get_about](OperatorsDH#get_about), [get_agent](OperatorsDH#get_agent), [get_agent_cause](OperatorsDH#get_agent_cause), [get_belief_op](OperatorsDH#get_belief_op), [get_belief_with_name_op](OperatorsDH#get_belief_with_name_op), [get_beliefs_op](OperatorsDH#get_beliefs_op), [get_beliefs_with_name_op](OperatorsDH#get_beliefs_with_name_op), [get_current_intention_op](OperatorsDH#get_current_intention_op), [get_decay](OperatorsDH#get_decay), [get_desire_op](OperatorsDH#get_desire_op), [get_desire_with_name_op](OperatorsDH#get_desire_with_name_op), [get_desires_op](OperatorsDH#get_desires_op), [get_desires_with_name_op](OperatorsDH#get_desires_with_name_op), [get_dominance](OperatorsDH#get_dominance), [get_familiarity](OperatorsDH#get_familiarity), [get_ideal_op](OperatorsDH#get_ideal_op), [get_ideal_with_name_op](OperatorsDH#get_ideal_with_name_op), [get_ideals_op](OperatorsDH#get_ideals_op), [get_ideals_with_name_op](OperatorsDH#get_ideals_with_name_op), [get_intensity](OperatorsDH#get_intensity), [get_intention_op](OperatorsDH#get_intention_op), [get_intention_with_name_op](OperatorsDH#get_intention_with_name_op), [get_intentions_op](OperatorsDH#get_intentions_op), [get_intentions_with_name_op](OperatorsDH#get_intentions_with_name_op), [get_lifetime](OperatorsDH#get_lifetime), [get_liking](OperatorsDH#get_liking), [get_modality](OperatorsDH#get_modality), [get_obligation_op](OperatorsDH#get_obligation_op), [get_obligation_with_name_op](OperatorsDH#get_obligation_with_name_op), [get_obligations_op](OperatorsDH#get_obligations_op), [get_obligations_with_name_op](OperatorsDH#get_obligations_with_name_op), [get_plan_name](OperatorsDH#get_plan_name), [get_predicate](OperatorsDH#get_predicate), [get_solidarity](OperatorsDH#get_solidarity), [get_strength](OperatorsDH#get_strength), [get_super_intention](OperatorsDH#get_super_intention), [get_trust](OperatorsDH#get_trust), [get_truth](OperatorsDH#get_truth), [get_uncertainties_op](OperatorsDH#get_uncertainties_op), [get_uncertainties_with_name_op](OperatorsDH#get_uncertainties_with_name_op), [get_uncertainty_op](OperatorsDH#get_uncertainty_op), [get_uncertainty_with_name_op](OperatorsDH#get_uncertainty_with_name_op), [has_belief_op](OperatorsDH#has_belief_op), [has_belief_with_name_op](OperatorsDH#has_belief_with_name_op), [has_desire_op](OperatorsDH#has_desire_op), [has_desire_with_name_op](OperatorsDH#has_desire_with_name_op), [has_ideal_op](OperatorsDH#has_ideal_op), [has_ideal_with_name_op](OperatorsDH#has_ideal_with_name_op), [has_intention_op](OperatorsDH#has_intention_op), [has_intention_with_name_op](OperatorsDH#has_intention_with_name_op), [has_obligation_op](OperatorsDH#has_obligation_op), [has_obligation_with_name_op](OperatorsDH#has_obligation_with_name_op), [has_uncertainty_op](OperatorsDH#has_uncertainty_op), [has_uncertainty_with_name_op](OperatorsDH#has_uncertainty_with_name_op), [new_emotion](OperatorsNR#new_emotion), [new_mental_state](OperatorsNR#new_mental_state), [new_predicate](OperatorsNR#new_predicate), [new_social_link](OperatorsNR#new_social_link), [or](OperatorsNR#or), [set_about](OperatorsSZ#set_about), [set_agent](OperatorsSZ#set_agent), [set_agent_cause](OperatorsSZ#set_agent_cause), [set_decay](OperatorsSZ#set_decay), [set_dominance](OperatorsSZ#set_dominance), [set_familiarity](OperatorsSZ#set_familiarity), [set_intensity](OperatorsSZ#set_intensity), [set_lifetime](OperatorsSZ#set_lifetime), [set_liking](OperatorsSZ#set_liking), [set_modality](OperatorsSZ#set_modality), [set_predicate](OperatorsSZ#set_predicate), [set_solidarity](OperatorsSZ#set_solidarity), [set_strength](OperatorsSZ#set_strength), [set_trust](OperatorsSZ#set_trust), [set_truth](OperatorsSZ#set_truth), [with_lifetime](OperatorsSZ#with_lifetime), [with_values](OperatorsSZ#with_values), 
+[add_values](OperatorsAA#add_values), [and](OperatorsAA#and), [eval_when](OperatorsDH#eval_when), [get_about](OperatorsDH#get_about), [get_agent](OperatorsDH#get_agent), [get_agent_cause](OperatorsDH#get_agent_cause), [get_belief_op](OperatorsDH#get_belief_op), [get_belief_with_name_op](OperatorsDH#get_belief_with_name_op), [get_beliefs_op](OperatorsDH#get_beliefs_op), [get_beliefs_with_name_op](OperatorsDH#get_beliefs_with_name_op), [get_current_intention_op](OperatorsDH#get_current_intention_op), [get_decay](OperatorsDH#get_decay), [get_desire_op](OperatorsDH#get_desire_op), [get_desire_with_name_op](OperatorsDH#get_desire_with_name_op), [get_desires_op](OperatorsDH#get_desires_op), [get_desires_with_name_op](OperatorsDH#get_desires_with_name_op), [get_dominance](OperatorsDH#get_dominance), [get_familiarity](OperatorsDH#get_familiarity), [get_ideal_op](OperatorsDH#get_ideal_op), [get_ideal_with_name_op](OperatorsDH#get_ideal_with_name_op), [get_ideals_op](OperatorsDH#get_ideals_op), [get_ideals_with_name_op](OperatorsDH#get_ideals_with_name_op), [get_intensity](OperatorsDH#get_intensity), [get_intention_op](OperatorsDH#get_intention_op), [get_intention_with_name_op](OperatorsDH#get_intention_with_name_op), [get_intentions_op](OperatorsDH#get_intentions_op), [get_intentions_with_name_op](OperatorsDH#get_intentions_with_name_op), [get_lifetime](OperatorsDH#get_lifetime), [get_liking](OperatorsDH#get_liking), [get_modality](OperatorsDH#get_modality), [get_obligation_op](OperatorsDH#get_obligation_op), [get_obligation_with_name_op](OperatorsDH#get_obligation_with_name_op), [get_obligations_op](OperatorsDH#get_obligations_op), [get_obligations_with_name_op](OperatorsDH#get_obligations_with_name_op), [get_plan_name](OperatorsDH#get_plan_name), [get_predicate](OperatorsDH#get_predicate), [get_solidarity](OperatorsDH#get_solidarity), [get_strength](OperatorsDH#get_strength), [get_super_intention](OperatorsDH#get_super_intention), [get_trust](OperatorsDH#get_trust), [get_truth](OperatorsDH#get_truth), [get_uncertainties_op](OperatorsDH#get_uncertainties_op), [get_uncertainties_with_name_op](OperatorsDH#get_uncertainties_with_name_op), [get_uncertainty_op](OperatorsDH#get_uncertainty_op), [get_uncertainty_with_name_op](OperatorsDH#get_uncertainty_with_name_op), [get_values](OperatorsDH#get_values), [has_belief_op](OperatorsDH#has_belief_op), [has_belief_with_name_op](OperatorsDH#has_belief_with_name_op), [has_desire_op](OperatorsDH#has_desire_op), [has_desire_with_name_op](OperatorsDH#has_desire_with_name_op), [has_ideal_op](OperatorsDH#has_ideal_op), [has_ideal_with_name_op](OperatorsDH#has_ideal_with_name_op), [has_intention_op](OperatorsDH#has_intention_op), [has_intention_with_name_op](OperatorsDH#has_intention_with_name_op), [has_obligation_op](OperatorsDH#has_obligation_op), [has_obligation_with_name_op](OperatorsDH#has_obligation_with_name_op), [has_uncertainty_op](OperatorsDH#has_uncertainty_op), [has_uncertainty_with_name_op](OperatorsDH#has_uncertainty_with_name_op), [new_emotion](OperatorsNR#new_emotion), [new_mental_state](OperatorsNR#new_mental_state), [new_predicate](OperatorsNR#new_predicate), [new_social_link](OperatorsNR#new_social_link), [not](OperatorsNR#not), [or](OperatorsNR#or), [set_about](OperatorsSZ#set_about), [set_agent](OperatorsSZ#set_agent), [set_agent_cause](OperatorsSZ#set_agent_cause), [set_decay](OperatorsSZ#set_decay), [set_dominance](OperatorsSZ#set_dominance), [set_familiarity](OperatorsSZ#set_familiarity), [set_intensity](OperatorsSZ#set_intensity), [set_lifetime](OperatorsSZ#set_lifetime), [set_liking](OperatorsSZ#set_liking), [set_modality](OperatorsSZ#set_modality), [set_predicate](OperatorsSZ#set_predicate), [set_solidarity](OperatorsSZ#set_solidarity), [set_strength](OperatorsSZ#set_strength), [set_trust](OperatorsSZ#set_trust), [set_truth](OperatorsSZ#set_truth), [with_values](OperatorsSZ#with_values), 
 
 ----
 
@@ -117,7 +119,7 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### Containers-related operators
-[-](OperatorsAA#-), [::](OperatorsAA#::), [+](OperatorsAA#+), [accumulate](OperatorsAA#accumulate), [all_match](OperatorsAA#all_match), [among](OperatorsAA#among), [at](OperatorsAA#at), [collect](OperatorsBC#collect), [contains](OperatorsBC#contains), [contains_all](OperatorsBC#contains_all), [contains_any](OperatorsBC#contains_any), [count](OperatorsBC#count), [distinct](OperatorsDH#distinct), [empty](OperatorsDH#empty), [every](OperatorsDH#every), [first](OperatorsDH#first), [first_with](OperatorsDH#first_with), [get](OperatorsDH#get), [group_by](OperatorsDH#group_by), [in](OperatorsIM#in), [index_by](OperatorsIM#index_by), [inter](OperatorsIM#inter), [interleave](OperatorsIM#interleave), [internal_at](OperatorsIM#internal_at), [internal_integrated_value](OperatorsIM#internal_integrated_value), [last](OperatorsIM#last), [last_with](OperatorsIM#last_with), [length](OperatorsIM#length), [max](OperatorsIM#max), [max_of](OperatorsIM#max_of), [mean](OperatorsIM#mean), [mean_of](OperatorsIM#mean_of), [median](OperatorsIM#median), [min](OperatorsIM#min), [min_of](OperatorsIM#min_of), [mul](OperatorsIM#mul), [none_matches](OperatorsNR#none_matches), [one_matches](OperatorsNR#one_matches), [one_of](OperatorsNR#one_of), [product_of](OperatorsNR#product_of), [range](OperatorsNR#range), [reverse](OperatorsNR#reverse), [shuffle](OperatorsSZ#shuffle), [sort_by](OperatorsSZ#sort_by), [split](OperatorsSZ#split), [split_in](OperatorsSZ#split_in), [split_using](OperatorsSZ#split_using), [sum](OperatorsSZ#sum), [sum_of](OperatorsSZ#sum_of), [union](OperatorsSZ#union), [variance_of](OperatorsSZ#variance_of), [where](OperatorsSZ#where), [with_max_of](OperatorsSZ#with_max_of), [with_min_of](OperatorsSZ#with_min_of), 
+[-](OperatorsAA#-), [::](OperatorsAA#::), [+](OperatorsAA#+), [accumulate](OperatorsAA#accumulate), [all_match](OperatorsAA#all_match), [among](OperatorsAA#among), [at](OperatorsAA#at), [collect](OperatorsBC#collect), [contains](OperatorsBC#contains), [contains_all](OperatorsBC#contains_all), [contains_any](OperatorsBC#contains_any), [contains_key](OperatorsBC#contains_key), [count](OperatorsBC#count), [distinct](OperatorsDH#distinct), [empty](OperatorsDH#empty), [every](OperatorsDH#every), [first](OperatorsDH#first), [first_with](OperatorsDH#first_with), [get](OperatorsDH#get), [group_by](OperatorsDH#group_by), [in](OperatorsIM#in), [index_by](OperatorsIM#index_by), [inter](OperatorsIM#inter), [interleave](OperatorsIM#interleave), [internal_at](OperatorsIM#internal_at), [internal_integrated_value](OperatorsIM#internal_integrated_value), [last](OperatorsIM#last), [last_with](OperatorsIM#last_with), [length](OperatorsIM#length), [max](OperatorsIM#max), [max_of](OperatorsIM#max_of), [mean](OperatorsIM#mean), [mean_of](OperatorsIM#mean_of), [median](OperatorsIM#median), [min](OperatorsIM#min), [min_of](OperatorsIM#min_of), [mul](OperatorsIM#mul), [none_matches](OperatorsNR#none_matches), [one_matches](OperatorsNR#one_matches), [one_of](OperatorsNR#one_of), [product_of](OperatorsNR#product_of), [range](OperatorsNR#range), [reverse](OperatorsNR#reverse), [shuffle](OperatorsSZ#shuffle), [sort_by](OperatorsSZ#sort_by), [split](OperatorsSZ#split), [split_in](OperatorsSZ#split_in), [split_using](OperatorsSZ#split_using), [sum](OperatorsSZ#sum), [sum_of](OperatorsSZ#sum_of), [union](OperatorsSZ#union), [variance_of](OperatorsSZ#variance_of), [where](OperatorsSZ#where), [with_max_of](OperatorsSZ#with_max_of), [with_min_of](OperatorsSZ#with_min_of), 
 
 ----
 
@@ -177,7 +179,7 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### Iterator operators
-[accumulate](OperatorsAA#accumulate), [all_match](OperatorsAA#all_match), [as_map](OperatorsAA#as_map), [collect](OperatorsBC#collect), [count](OperatorsBC#count), [create_map](OperatorsBC#create_map), [distribution_of](OperatorsDH#distribution_of), [distribution_of](OperatorsDH#distribution_of), [distribution_of](OperatorsDH#distribution_of), [distribution2d_of](OperatorsDH#distribution2d_of), [distribution2d_of](OperatorsDH#distribution2d_of), [distribution2d_of](OperatorsDH#distribution2d_of), [first_with](OperatorsDH#first_with), [frequency_of](OperatorsDH#frequency_of), [group_by](OperatorsDH#group_by), [index_by](OperatorsIM#index_by), [last_with](OperatorsIM#last_with), [max_of](OperatorsIM#max_of), [mean_of](OperatorsIM#mean_of), [min_of](OperatorsIM#min_of), [none_matches](OperatorsNR#none_matches), [one_matches](OperatorsNR#one_matches), [product_of](OperatorsNR#product_of), [sort_by](OperatorsSZ#sort_by), [sum_of](OperatorsSZ#sum_of), [variance_of](OperatorsSZ#variance_of), [where](OperatorsSZ#where), [with_max_of](OperatorsSZ#with_max_of), [with_min_of](OperatorsSZ#with_min_of), 
+[accumulate](OperatorsAA#accumulate), [all_match](OperatorsAA#all_match), [as_map](OperatorsAA#as_map), [collect](OperatorsBC#collect), [count](OperatorsBC#count), [create_map](OperatorsBC#create_map), [first_with](OperatorsDH#first_with), [frequency_of](OperatorsDH#frequency_of), [group_by](OperatorsDH#group_by), [index_by](OperatorsIM#index_by), [last_with](OperatorsIM#last_with), [max_of](OperatorsIM#max_of), [mean_of](OperatorsIM#mean_of), [min_of](OperatorsIM#min_of), [none_matches](OperatorsNR#none_matches), [one_matches](OperatorsNR#one_matches), [product_of](OperatorsNR#product_of), [sort_by](OperatorsSZ#sort_by), [sum_of](OperatorsSZ#sum_of), [variance_of](OperatorsSZ#variance_of), [where](OperatorsSZ#where), [with_max_of](OperatorsSZ#with_max_of), [with_min_of](OperatorsSZ#with_min_of), 
 
 ----
 
@@ -330,8 +332,9 @@ returns the maximum number of independent cycles in a graph. This number (u) is 
 
 #### Examples: 
 ```
-graph graphEpidemio <- graph([]);  
-			int var1 <- nb_cycles(graphEpidemio); // var1 equals the number of cycles in the graph
+graph graphEpidemio <- graph([]); 
+ 
+int var1 <- nb_cycles(graphEpidemio); // var1 equals the number of cycles in the graph
 
 ```
       
@@ -362,7 +365,7 @@ The topology used to compute the neighborhood  is the one of the left-operand if
 #### Examples: 
 ```
  
-			list var0 <- (self neighbors_at (10)); // var0 equals all the agents located at a distance lower or equal to 10 to the agent applying the operator.
+list var0 <- (self neighbors_at (10)); // var0 equals all the agents located at a distance lower or equal to 10 to the agent applying the operator.
 
 ```
       
@@ -381,10 +384,10 @@ The topology used to compute the neighborhood  is the one of the left-operand if
 ### `neighbors_of`
 
 #### Possible use: 
-  * `graph` **`neighbors_of`** `unknown` --->  `list`
-  *  **`neighbors_of`** (`graph` , `unknown`) --->  `list`
   * `topology` **`neighbors_of`** `agent` --->  `list`
   *  **`neighbors_of`** (`topology` , `agent`) --->  `list`
+  * `graph` **`neighbors_of`** `unknown` --->  `list`
+  *  **`neighbors_of`** (`graph` , `unknown`) --->  `list`
   *  **`neighbors_of`** (`topology`, `geometry`, `float`) --->  `list` 
 
 #### Result: 
@@ -395,7 +398,7 @@ a list, containing all the agents of the same species than the argument (if it i
   
 ```
  
-			list var3 <- neighbors_of (topology(self), self,10); // var3 equals all the agents located at a distance lower or equal to 10 to the agent applying the operator considering its topology.
+list var0 <- neighbors_of (topology(self), self,10); // var0 equals all the agents located at a distance lower or equal to 10 to the agent applying the operator considering its topology.
 ``` 
 
 
@@ -403,9 +406,9 @@ a list, containing all the agents of the same species than the argument (if it i
 #### Examples: 
 ```
  
-			list var0 <- graphEpidemio neighbors_of (node(3)); // var0 equals [node0,node2] 
-			list var1 <- graphFromMap neighbors_of node({12,45}); // var1 equals [{1.0,5.0},{34.0,56.0}] 
-			list var2 <- topology(self) neighbors_of self; // var2 equals returns all the agents located at a distance lower or equal to 1 to the agent applying the operator considering its topology.
+list var1 <- topology(self) neighbors_of self; // var1 equals returns all the agents located at a distance lower or equal to 1 to the agent applying the operator considering its topology. 
+list var2 <- graphEpidemio neighbors_of (node(3)); // var2 equals [node0,node2] 
+list var3 <- graphFromMap neighbors_of node({12,45}); // var3 equals [{1.0,5.0},{34.0,56.0}]
 
 ```
       
@@ -413,7 +416,7 @@ a list, containing all the agents of the same species than the argument (if it i
 
 #### See also: 
 
-[predecessors_of](OperatorsNR#predecessors_of), [successors_of](OperatorsSZ#successors_of), [neighbors_at](OperatorsNR#neighbors_at), [closest_to](OperatorsBC#closest_to), [overlapping](OperatorsNR#overlapping), [agents_overlapping](OperatorsAA#agents_overlapping), [agents_inside](OperatorsAA#agents_inside), [agent_closest_to](OperatorsAA#agent_closest_to), 
+[neighbors_at](OperatorsNR#neighbors_at), [closest_to](OperatorsBC#closest_to), [overlapping](OperatorsNR#overlapping), [agents_overlapping](OperatorsAA#agents_overlapping), [agents_inside](OperatorsAA#agents_inside), [agent_closest_to](OperatorsAA#agent_closest_to), [predecessors_of](OperatorsNR#predecessors_of), [successors_of](OperatorsSZ#successors_of), 
     	
 ----
 
@@ -431,32 +434,44 @@ a list, containing all the agents of the same species than the argument (if it i
   *  **`new_emotion`** (`string` , `predicate`) --->  `emotion`
   * `string` **`new_emotion`** `float` --->  `emotion`
   *  **`new_emotion`** (`string` , `float`) --->  `emotion`
-  *  **`new_emotion`** (`string`, `predicate`, `agent`) --->  `emotion`
-  *  **`new_emotion`** (`string`, `float`, `agent`) --->  `emotion`
   *  **`new_emotion`** (`string`, `float`, `float`) --->  `emotion`
+  *  **`new_emotion`** (`string`, `float`, `agent`) --->  `emotion`
+  *  **`new_emotion`** (`string`, `predicate`, `agent`) --->  `emotion`
   *  **`new_emotion`** (`string`, `float`, `predicate`) --->  `emotion`
-  *  **`new_emotion`** (`string`, `float`, `predicate`, `agent`) --->  `emotion`
   *  **`new_emotion`** (`string`, `float`, `predicate`, `float`) --->  `emotion`
+  *  **`new_emotion`** (`string`, `float`, `predicate`, `agent`) --->  `emotion`
   *  **`new_emotion`** (`string`, `float`, `float`, `agent`) --->  `emotion`
   *  **`new_emotion`** (`string`, `float`, `predicate`, `float`, `agent`) --->  `emotion` 
 
 #### Result: 
+a new emotion with the given properties (name,intensity,decay)
+a new emotion with the given properties (name)
+a new emotion with the given properties (name)
 a new emotion with the given properties (name)
 a new emotion with the given properties (name)
 a new emotion with the given properties (name)
 a new emotion with the given properties (name,about)
 a new emotion with the given properties (name)
-a new emotion with the given properties (name)
+a new emotion with the given properties (name,intensity,about)
 a new emotion with the given properties (name, intensity)
 a new emotion with the given properties (name)
 a new emotion with the given properties (name)
-a new emotion with the given properties (name)
-a new emotion with the given properties (name,intensity,decay)
-a new emotion with the given properties (name,intensity,about)
 
 #### Examples: 
 ```
-emotion("joy",12.3,eatFood,4) emotion("joy",12.3,eatFood,4) emotion("joy",12.3,eatFood,4) emotion("joy",eatFood) emotion("joy",12.3,eatFood,4) emotion("joy",12.3,eatFood,4) emotion("joy",12.3) emotion("joy",12.3,eatFood,4) emotion("joy",12.3,eatFood,4) emotion("joy") emotion("joy",12.3,4.0) emotion("joy",12.3,eatFood) 
+emotion("joy",12.3,4.0) 
+emotion("joy",12.3,eatFood,4) 
+emotion("joy",12.3,eatFood,4) 
+emotion("joy",12.3,eatFood,4) 
+emotion("joy",12.3,eatFood,4) 
+emotion("joy") 
+emotion("joy",eatFood) 
+emotion("joy",12.3,eatFood,4) 
+emotion("joy",12.3,eatFood) 
+emotion("joy",12.3) 
+emotion("joy",12.3,eatFood,4) 
+emotion("joy",12.3,eatFood,4) 
+
 
 ```
   
@@ -481,7 +496,9 @@ opens an existing repository or create a new folder if it does not exist.
 
 #### Examples: 
 ```
-file dirNewT <- new_folder("incl/");   	// dirNewT represents the repository "../incl/" 															// eventually creates the directory ../incl 
+file dirNewT <- new_folder("incl/");   	// dirNewT represents the repository "../incl/" 
+															// eventually creates the directory ../incl 
+
 
 ```
       
@@ -507,27 +524,27 @@ file dirNewT <- new_folder("incl/");   	// dirNewT represents the repository "..
   *  **`new_mental_state`** (`string` , `emotion`) --->  `mental_state`
   * `string` **`new_mental_state`** `predicate` --->  `mental_state`
   *  **`new_mental_state`** (`string` , `predicate`) --->  `mental_state`
-  *  **`new_mental_state`** (`string`, `mental_state`, `agent`) --->  `mental_state`
-  *  **`new_mental_state`** (`string`, `emotion`, `agent`) --->  `mental_state`
-  *  **`new_mental_state`** (`string`, `predicate`, `float`) --->  `mental_state`
   *  **`new_mental_state`** (`string`, `predicate`, `int`) --->  `mental_state`
-  *  **`new_mental_state`** (`string`, `predicate`, `agent`) --->  `mental_state`
-  *  **`new_mental_state`** (`string`, `mental_state`, `float`) --->  `mental_state`
-  *  **`new_mental_state`** (`string`, `emotion`, `float`) --->  `mental_state`
   *  **`new_mental_state`** (`string`, `mental_state`, `int`) --->  `mental_state`
+  *  **`new_mental_state`** (`string`, `emotion`, `float`) --->  `mental_state`
+  *  **`new_mental_state`** (`string`, `predicate`, `float`) --->  `mental_state`
+  *  **`new_mental_state`** (`string`, `predicate`, `agent`) --->  `mental_state`
+  *  **`new_mental_state`** (`string`, `emotion`, `agent`) --->  `mental_state`
+  *  **`new_mental_state`** (`string`, `mental_state`, `agent`) --->  `mental_state`
   *  **`new_mental_state`** (`string`, `emotion`, `int`) --->  `mental_state`
-  *  **`new_mental_state`** (`string`, `mental_state`, `float`, `int`) --->  `mental_state`
-  *  **`new_mental_state`** (`string`, `mental_state`, `float`, `agent`) --->  `mental_state`
-  *  **`new_mental_state`** (`string`, `emotion`, `int`, `agent`) --->  `mental_state`
+  *  **`new_mental_state`** (`string`, `mental_state`, `float`) --->  `mental_state`
   *  **`new_mental_state`** (`string`, `predicate`, `float`, `int`) --->  `mental_state`
+  *  **`new_mental_state`** (`string`, `mental_state`, `float`, `agent`) --->  `mental_state`
+  *  **`new_mental_state`** (`string`, `mental_state`, `int`, `agent`) --->  `mental_state`
   *  **`new_mental_state`** (`string`, `predicate`, `int`, `agent`) --->  `mental_state`
+  *  **`new_mental_state`** (`string`, `emotion`, `int`, `agent`) --->  `mental_state`
+  *  **`new_mental_state`** (`string`, `mental_state`, `float`, `int`) --->  `mental_state`
+  *  **`new_mental_state`** (`string`, `emotion`, `float`, `int`) --->  `mental_state`
   *  **`new_mental_state`** (`string`, `predicate`, `float`, `agent`) --->  `mental_state`
   *  **`new_mental_state`** (`string`, `emotion`, `float`, `agent`) --->  `mental_state`
-  *  **`new_mental_state`** (`string`, `mental_state`, `int`, `agent`) --->  `mental_state`
-  *  **`new_mental_state`** (`string`, `emotion`, `float`, `int`) --->  `mental_state`
-  *  **`new_mental_state`** (`string`, `mental_state`, `float`, `int`, `agent`) --->  `mental_state`
+  *  **`new_mental_state`** (`string`, `predicate`, `float`, `int`, `agent`) --->  `mental_state`
   *  **`new_mental_state`** (`string`, `emotion`, `float`, `int`, `agent`) --->  `mental_state`
-  *  **`new_mental_state`** (`string`, `predicate`, `float`, `int`, `agent`) --->  `mental_state` 
+  *  **`new_mental_state`** (`string`, `mental_state`, `float`, `int`, `agent`) --->  `mental_state` 
 
 #### Result: 
 a new mental state
@@ -558,7 +575,32 @@ a new mental state
 
 #### Examples: 
 ```
-new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+new_mental-state(belief) 
+
 
 ```
   
@@ -573,39 +615,35 @@ new_mental-state(belief) new_mental-state(belief) new_mental-state(belief) new_m
 
 #### Possible use: 
   *  **`new_predicate`** (`string`) --->  `predicate`
-  * `string` **`new_predicate`** `map` --->  `predicate`
-  *  **`new_predicate`** (`string` , `map`) --->  `predicate`
   * `string` **`new_predicate`** `bool` --->  `predicate`
   *  **`new_predicate`** (`string` , `bool`) --->  `predicate`
-  * `string` **`new_predicate`** `int` --->  `predicate`
-  *  **`new_predicate`** (`string` , `int`) --->  `predicate`
   * `string` **`new_predicate`** `agent` --->  `predicate`
   *  **`new_predicate`** (`string` , `agent`) --->  `predicate`
-  *  **`new_predicate`** (`string`, `map`, `int`) --->  `predicate`
-  *  **`new_predicate`** (`string`, `map`, `agent`) --->  `predicate`
+  * `string` **`new_predicate`** `map` --->  `predicate`
+  *  **`new_predicate`** (`string` , `map`) --->  `predicate`
   *  **`new_predicate`** (`string`, `map`, `bool`) --->  `predicate`
-  *  **`new_predicate`** (`string`, `map`, `int`, `bool`) --->  `predicate`
-  *  **`new_predicate`** (`string`, `map`, `int`, `agent`) --->  `predicate`
-  *  **`new_predicate`** (`string`, `map`, `bool`, `agent`) --->  `predicate`
-  *  **`new_predicate`** (`string`, `map`, `int`, `bool`, `agent`) --->  `predicate` 
+  *  **`new_predicate`** (`string`, `map`, `agent`) --->  `predicate`
+  *  **`new_predicate`** (`string`, `map`, `bool`, `agent`) --->  `predicate` 
 
 #### Result: 
-a new predicate with the given properties (name, values, lifetime)
-a new predicate with the given properties (name, values)
 a new predicate with the given is_true (name, is_true)
-a new predicate with the given properties (name, values, lifetime, is_true)
-a new predicate with the given properties (name)
-a new predicate with the given properties (name, values, 	agentCause)
-a new predicate with the given properties (name, values, is_true)
-a new predicate with the given properties (name, values, lifetime, agentCause)
-a new predicate with the given is_true (name, lifetime)
 a new predicate with the given properties (name, values, is_true, agentCause)
-a new predicate with the given properties (name, values, lifetime, is_true, agentCause)
+a new predicate with the given properties (name, values, is_true)
 a new predicate with the given properties (name, values, lifetime)
+a new predicate with the given properties (name, values, 	agentCause)
+a new predicate with the given properties (name, values)
+a new predicate with the given properties (name)
 
 #### Examples: 
 ```
-predicate("people to meet", ["time"::10], true) predicate("people to meet", people1 ) predicate("hasWater", true) predicate("people to meet", ["time"::10], 10,true) predicate("people to meet") predicate("people to meet", ["time"::10], agentA) predicate("people to meet", ["time"::10], true) predicate("people to meet", ["time"::10], 10, agentA) predicate("hasWater", 10) predicate("people to meet", ["time"::10], true, agentA) predicate("people to meet", ["time"::10], 10, true, agentA) predicate("people to meet", ["time"::10], true) 
+predicate("hasWater", true) 
+predicate("people to meet", ["time"::10], true, agentA) 
+predicate("people to meet", ["time"::10], true) 
+predicate("people to meet", ["time"::10], true) 
+predicate("people to meet", ["time"::10], agentA) 
+predicate("people to meet", people1 ) 
+predicate("people to meet") 
+
 
 ```
   
@@ -628,7 +666,9 @@ a new social link
 
 #### Examples: 
 ```
-new_social_link(agentA,0.0,-0.1,0.2,0.1) new_social_link(agentA) 
+new_social_link(agentA) 
+new_social_link(agentA,0.0,-0.1,0.2,0.1) 
+
 
 ```
   
@@ -681,8 +721,8 @@ in the right-hand operand, the keyword each can be used to represent, in turn, e
 #### Examples: 
 ```
  
-			bool var0 <- [1,2,3,4,5,6,7,8] none_matches (each > 3); // var0 equals false 
-			bool var1 <- [1::2, 3::4, 5::6] none_matches (each > 4); // var1 equals false
+bool var0 <- [1,2,3,4,5,6,7,8] none_matches (each > 3); // var0 equals false 
+bool var1 <- [1::2, 3::4, 5::6] none_matches (each > 4); // var1 equals false
 
 ```
       
@@ -718,7 +758,7 @@ the norm of the vector with the coordinates of the point operand.
 #### Examples: 
 ```
  
-			float var0 <- norm({3,4}); // var0 equals 5.0
+float var0 <- norm({3,4}); // var0 equals 5.0
 
 ```
   
@@ -754,7 +794,7 @@ Returns the area to the left of x in the normal distribution with the given mean
 #### Examples: 
 ```
  
-			float var0 <- normal_area(0.9,0,1) with_precision(3); // var0 equals 0.816
+float var0 <- normal_area(0.9,0,1) with_precision(3); // var0 equals 0.816
 
 ```
   
@@ -776,7 +816,7 @@ Returns the probability of x in the normal distribution with the given mean and 
 #### Examples: 
 ```
  
-			float var0 <- (normal_density(2,1,1)*100) with_precision 2; // var0 equals 24.2
+float var0 <- (normal_density(2,1,1)*100) with_precision 2; // var0 equals 24.2
 
 ```
   
@@ -798,7 +838,7 @@ Returns the x in the normal distribution with the given mean and standard deviat
 #### Examples: 
 ```
  
-			float var0 <- normal_inverse(0.98,0,1) with_precision(2); // var0 equals 2.05
+float var0 <- normal_inverse(0.98,0,1) with_precision(2); // var0 equals 2.05
 
 ```
   
@@ -820,7 +860,7 @@ The rotation normalized according to Euler formalism with a positive angle, such
 #### Examples: 
 ```
  
-			pair<float,point> var0 <- normalized_rotation(-38.0::{1,1,1}); // var0 equals 38.0::{-0.5773502691896258,-0.5773502691896258,-0.5773502691896258}
+pair<float,point> var0 <- normalized_rotation(-38.0::{1,1,1}); // var0 equals 38.0::{-0.5773502691896258,-0.5773502691896258,-0.5773502691896258}
 
 ```
       
@@ -838,6 +878,28 @@ The rotation normalized according to Euler formalism with a positive angle, such
 
 ### `not`
    Same signification as [!](OperatorsAA#!)
+    	
+----
+
+
+
+
+
+### `not`
+
+#### Possible use: 
+  *  **`not`** (`predicate`) --->  `predicate` 
+
+#### Result: 
+create a new predicate with the inverse truth value
+
+#### Examples: 
+```
+not predicate1 
+
+
+```
+  
     	
 ----
 
@@ -863,6 +925,7 @@ Constructs a file of type obj. Allowed extensions are limited to obj, OBJ
   
 ```
 file f <- obj_file("file.obj"); 
+
 ``` 
 
     
@@ -870,6 +933,7 @@ file f <- obj_file("file.obj");
   
 ```
 file f <- obj_file("file.obj", 90.0::{-1,0,0}); 
+
 ``` 
 
     
@@ -877,6 +941,7 @@ file f <- obj_file("file.obj", 90.0::{-1,0,0});
   
 ```
 file f <- obj_file("file.obj","file.mlt"); 
+
 ``` 
 
     
@@ -884,6 +949,7 @@ file f <- obj_file("file.obj","file.mlt");
   
 ```
 file f <- obj_file("file.obj","file.mlt", 90.0::{-1,0,0}); 
+
 ``` 
 
     
@@ -919,11 +985,13 @@ a list, containing the agents of the left-hand operand whose species is that den
 
 #### Examples: 
 ```
-// species speciesA {} // species sub_speciesA parent: speciesA {}  
-			list var2 <- [sub_speciesA(0),sub_speciesA(1),speciesA(2),speciesA(3)] of_generic_species speciesA; // var2 equals [sub_speciesA0,sub_speciesA1,speciesA0,speciesA1] 
-			list var3 <- [sub_speciesA(0),sub_speciesA(1),speciesA(2),speciesA(3)] of_generic_species sous_test; // var3 equals [sub_speciesA0,sub_speciesA1] 
-			list var4 <- [sub_speciesA(0),sub_speciesA(1),speciesA(2),speciesA(3)] of_species speciesA; // var4 equals [speciesA0,speciesA1] 
-			list var5 <- [sub_speciesA(0),sub_speciesA(1),speciesA(2),speciesA(3)] of_species sous_test; // var5 equals [sub_speciesA0,sub_speciesA1]
+// species speciesA {} 
+// species sub_speciesA parent: speciesA {} 
+ 
+list var2 <- [sub_speciesA(0),sub_speciesA(1),speciesA(2),speciesA(3)] of_generic_species speciesA; // var2 equals [sub_speciesA0,sub_speciesA1,speciesA0,speciesA1] 
+list var3 <- [sub_speciesA(0),sub_speciesA(1),speciesA(2),speciesA(3)] of_generic_species sous_test; // var3 equals [sub_speciesA0,sub_speciesA1] 
+list var4 <- [sub_speciesA(0),sub_speciesA(1),speciesA(2),speciesA(3)] of_species speciesA; // var4 equals [speciesA0,speciesA1] 
+list var5 <- [sub_speciesA(0),sub_speciesA(1),speciesA(2),speciesA(3)] of_species sous_test; // var5 equals [sub_speciesA0,sub_speciesA1]
 
 ```
       
@@ -954,8 +1022,8 @@ a list, containing the agents of the left-hand operand whose species is the one 
 #### Examples: 
 ```
  
-			list var0 <- (self neighbors_at 10) of_species (species (self)); // var0 equals all the neighboring agents of the same species. 
-			list var1 <- [test(0),test(1),node(1),node(2)] of_species test; // var1 equals [test0,test1]
+list var0 <- (self neighbors_at 10) of_species (species (self)); // var0 equals all the neighboring agents of the same species. 
+list var1 <- [test(0),test(1),node(1),node(2)] of_species test; // var1 equals [test0,test1]
 
 ```
       
@@ -989,8 +1057,8 @@ in the right-hand operand, the keyword each can be used to represent, in turn, e
 #### Examples: 
 ```
  
-			bool var0 <- [1,2,3,4,5,6,7,8] one_matches (each > 3); // var0 equals true 
-			bool var1 <- [1::2, 3::4, 5::6] one_matches (each > 4); // var1 equals true
+bool var0 <- [1,2,3,4,5,6,7,8] one_matches (each > 3); // var0 equals true 
+bool var1 <- [1::2, 3::4, 5::6] one_matches (each > 4); // var1 equals true
 
 ```
       
@@ -1031,15 +1099,17 @@ the one_of operator behavior depends on the nature of the operand
   
 ```
 int 
-			i <- any ([1,2,3]); //i equals 1, 2 or 3string sMat <- one_of(matrix([["c11","c12","c13"],["c21","c22","c23"]])); 	// sMat equals "c11","c12","c13", "c21","c22" or "c23" 
+i <- any ([1,2,3]); //i equals 1, 2 or 3string sMat <- one_of(matrix([["c11","c12","c13"],["c21","c22","c23"]])); 	// sMat equals "c11","c12","c13", "c21","c22" or "c23" 
+
 ``` 
 
     
   * if it is a map, one_of returns one the value of a random pair of the map 
   
 ```
-int im <- one_of ([2::3, 4::5, 6::7]);	// im equals 3, 5 or 7  
-			bool var6 <- [2::3, 4::5, 6::7].values contains im; // var6 equals true
+int im <- one_of ([2::3, 4::5, 6::7]);	// im equals 3, 5 or 7 
+ 
+bool var6 <- [2::3, 4::5, 6::7].values contains im; // var6 equals true
 ``` 
 
     
@@ -1047,6 +1117,7 @@ int im <- one_of ([2::3, 4::5, 6::7]);	// im equals 3, 5 or 7
   
 ```
 bug b <- one_of(bug);  	// Given a previously defined species bug, b is one of the created bugs, e.g. bug3 
+
 ``` 
 
     
@@ -1082,7 +1153,7 @@ take a x, y and a bias parameters and gives a value
 #### Examples: 
 ```
  
-			float var0 <- open_simplex_generator(2,3,253); // var0 equals 10.2
+float var0 <- open_simplex_generator(2,3,253); // var0 equals 10.2
 
 ```
   
@@ -1108,11 +1179,12 @@ both operands are always casted to bool before applying the operator. Thus, an e
 #### Examples: 
 ```
  
-			bool var0 <- true or false; // var0 equals true 
-			bool var1 <- false or false; // var1 equals false 
-			bool var2 <- false or true; // var2 equals true 
-			bool var3 <- true or true; // var3 equals true int a <-3 ; int b <- 4; int c <- 7;  
-			bool var5 <- ((a+b) = c ) or ((a+b) > c ); // var5 equals true
+bool var0 <- true or false; // var0 equals true 
+bool var1 <- false or false; // var1 equals false 
+bool var2 <- false or true; // var2 equals true 
+bool var3 <- true or true; // var3 equals true int a <-3 ; int b <- 4; int c <- 7; 
+ 
+bool var5 <- ((a+b) = c ) or ((a+b) > c ); // var5 equals true
 
 ```
       
@@ -1141,6 +1213,7 @@ create a new predicate from two others by including them as subintentions. It's 
 ```
 predicate1 or predicate2 
 
+
 ```
   
     	
@@ -1165,6 +1238,7 @@ Constructs a file of type osm. Allowed extensions are limited to osm, pbf, bz2, 
   
 ```
 file f <- osm_file("file"); 
+
 ``` 
 
     
@@ -1172,7 +1246,7 @@ file f <- osm_file("file");
   
 ```
  
-			void var1 <- file f <- osm_file("file", map(["highway"::["primary", "secondary"], "building"::["yes"], "amenity"::[]]));; // var1 equals f will contain all the objects of file that have the attibute 'highway' with the value 'primary' or 'secondary', and the objects that have the attribute 'building' with the value 'yes', and all the objects that have the attribute 'aminity' (whatever the value).
+void var1 <- file f <- osm_file("file", map(["highway"::["primary", "secondary"], "building"::["yes"], "amenity"::[]]));; // var1 equals f will contain all the objects of file that have the attibute 'highway' with the value 'primary' or 'secondary', and the objects that have the attribute 'building' with the value 'yes', and all the objects that have the attribute 'aminity' (whatever the value).
 ``` 
 
     
@@ -1200,7 +1274,7 @@ returns the out degree of a vertex (right-hand operand) in the graph given as le
 #### Examples: 
 ```
  
-			int var1 <- graphFromMap out_degree_of (node(3)); // var1 equals 4
+int var1 <- graphFromMap out_degree_of (node(3)); // var1 equals 4
 
 ```
       
@@ -1228,7 +1302,7 @@ returns the list of the out-edges of a vertex (right-hand operand) in the graph 
 #### Examples: 
 ```
  
-			list var1 <- graphFromMap out_edges_of (node(3)); // var1 equals 3
+list var1 <- graphFromMap out_edges_of (node(3)); // var1 equals 3
 
 ```
       
@@ -1256,7 +1330,8 @@ A list of agents or geometries among the left-operand list, species or meta-popu
 #### Examples: 
 ```
  
-			list<geometry> var0 <- [ag1, ag2, ag3] overlapping(self); // var0 equals return the agents among ag1, ag2 and ag3 that overlap the shape of the agent applying the operator.(species1 + species2) overlapping self 
+list<geometry> var0 <- [ag1, ag2, ag3] overlapping(self); // var0 equals return the agents among ag1, ag2 and ag3 that overlap the shape of the agent applying the operator.(species1 + species2) overlapping self 
+
 
 ```
       
@@ -1288,15 +1363,15 @@ A boolean, equal to true if the left-geometry (or agent/point) overlaps the righ
 #### Examples: 
 ```
  
-			bool var0 <- polyline([{10,10},{20,20}]) overlaps polyline([{15,15},{25,25}]); // var0 equals true 
-			bool var1 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps polygon([{15,15},{15,25},{25,25},{25,15}]); // var1 equals true 
-			bool var2 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps {25,25}; // var2 equals false 
-			bool var3 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps polygon([{35,35},{35,45},{45,45},{45,35}]); // var3 equals false 
-			bool var4 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps polyline([{10,10},{20,20}]); // var4 equals true 
-			bool var5 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps {15,15}; // var5 equals true 
-			bool var6 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps polygon([{0,0},{0,30},{30,30}, {30,0}]); // var6 equals true 
-			bool var7 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps polygon([{15,15},{15,25},{25,25},{25,15}]); // var7 equals true 
-			bool var8 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps polygon([{10,20},{20,20},{20,30},{10,30}]); // var8 equals true
+bool var0 <- polyline([{10,10},{20,20}]) overlaps polyline([{15,15},{25,25}]); // var0 equals true 
+bool var1 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps polygon([{15,15},{15,25},{25,25},{25,15}]); // var1 equals true 
+bool var2 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps {25,25}; // var2 equals false 
+bool var3 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps polygon([{35,35},{35,45},{45,45},{45,35}]); // var3 equals false 
+bool var4 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps polyline([{10,10},{20,20}]); // var4 equals true 
+bool var5 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps {15,15}; // var5 equals true 
+bool var6 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps polygon([{0,0},{0,30},{30,30}, {30,0}]); // var6 equals true 
+bool var7 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps polygon([{15,15},{15,25},{25,25},{25,15}]); // var7 equals true 
+bool var8 <- polygon([{10,10},{10,20},{20,20},{20,10}]) overlaps polygon([{10,20},{20,20},{20,30},{10,30}]); // var8 equals true
 
 ```
       
@@ -1341,15 +1416,15 @@ if one geometry operand fully covers the other geometry operand, returns false (
 #### Examples: 
 ```
  
-			bool var0 <- polyline([{10,10},{20,20}]) partially_overlaps polyline([{15,15},{25,25}]); // var0 equals true 
-			bool var1 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps polygon([{15,15},{15,25},{25,25},{25,15}]); // var1 equals true 
-			bool var2 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps {25,25}; // var2 equals false 
-			bool var3 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps polygon([{35,35},{35,45},{45,45},{45,35}]); // var3 equals false 
-			bool var4 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps polyline([{10,10},{20,20}]); // var4 equals false 
-			bool var5 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps {15,15}; // var5 equals false 
-			bool var6 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps polygon([{0,0},{0,30},{30,30}, {30,0}]); // var6 equals false 
-			bool var7 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps polygon([{15,15},{15,25},{25,25},{25,15}]); // var7 equals true 
-			bool var8 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps polygon([{10,20},{20,20},{20,30},{10,30}]); // var8 equals false
+bool var0 <- polyline([{10,10},{20,20}]) partially_overlaps polyline([{15,15},{25,25}]); // var0 equals true 
+bool var1 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps polygon([{15,15},{15,25},{25,25},{25,15}]); // var1 equals true 
+bool var2 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps {25,25}; // var2 equals false 
+bool var3 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps polygon([{35,35},{35,45},{45,45},{45,35}]); // var3 equals false 
+bool var4 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps polyline([{10,10},{20,20}]); // var4 equals false 
+bool var5 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps {15,15}; // var5 equals false 
+bool var6 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps polygon([{0,0},{0,30},{30,30}, {30,0}]); // var6 equals false 
+bool var7 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps polygon([{15,15},{15,25},{25,25},{25,15}]); // var7 equals true 
+bool var8 <- polygon([{10,10},{10,20},{20,20},{20,10}]) partially_overlaps polygon([{10,20},{20,20},{20,30},{10,30}]); // var8 equals false
 
 ```
       
@@ -1380,6 +1455,7 @@ if one geometry operand fully covers the other geometry operand, returns false (
   
 ```
 path p <- path([{12,12},{30,30},{50,50}]); 
+
 ``` 
 
 
@@ -1393,34 +1469,34 @@ path p <- path([{12,12},{30,30},{50,50}]);
 ### `path_between`
 
 #### Possible use: 
-  * `topology` **`path_between`** `container<unknown,geometry>` --->  `path`
-  *  **`path_between`** (`topology` , `container<unknown,geometry>`) --->  `path`
-  * `list<agent>` **`path_between`** `container<unknown,geometry>` --->  `path`
-  *  **`path_between`** (`list<agent>` , `container<unknown,geometry>`) --->  `path`
   * `map<agent,unknown>` **`path_between`** `container<unknown,geometry>` --->  `path`
   *  **`path_between`** (`map<agent,unknown>` , `container<unknown,geometry>`) --->  `path`
+  * `list<agent>` **`path_between`** `container<unknown,geometry>` --->  `path`
+  *  **`path_between`** (`list<agent>` , `container<unknown,geometry>`) --->  `path`
+  * `topology` **`path_between`** `container<unknown,geometry>` --->  `path`
+  *  **`path_between`** (`topology` , `container<unknown,geometry>`) --->  `path`
   *  **`path_between`** (`graph`, `geometry`, `geometry`) --->  `path`
+  *  **`path_between`** (`map<agent,unknown>`, `geometry`, `geometry`) --->  `path`
   *  **`path_between`** (`topology`, `geometry`, `geometry`) --->  `path`
-  *  **`path_between`** (`list<agent>`, `geometry`, `geometry`) --->  `path`
-  *  **`path_between`** (`map<agent,unknown>`, `geometry`, `geometry`) --->  `path` 
+  *  **`path_between`** (`list<agent>`, `geometry`, `geometry`) --->  `path` 
 
 #### Result: 
 The shortest path between a list of two objects in a graph
+The shortest path between several objects according to set of cells with corresponding weights
+The shortest path between two objects according to set of cells with corresponding weights
 The shortest path between several objects according to set of cells
 The shortest path between two objects according to set of cells
-The shortest path between two objects according to set of cells with corresponding weights
-The shortest path between several objects according to set of cells with corresponding weights
 
 #### Examples: 
 ```
  
-			path var0 <- path_between (my_graph, ag1, ag2); // var0 equals A path between ag1 and ag2 
-			path var1 <- my_topology path_between [ag1, ag2]; // var1 equals A path between ag1 and ag2 
-			path var2 <- my_topology path_between (ag1, ag2); // var2 equals A path between ag1 and ag2 
-			path var3 <- path_between (cell_grid where each.is_free, [ag1, ag2, ag3]); // var3 equals A path between ag1 and ag2 and ag3 passing through the given cell_grid agents 
-			path var4 <- path_between (cell_grid where each.is_free, ag1, ag2); // var4 equals A path between ag1 and ag2 passing through the given cell_grid agents 
-			path var5 <- path_between (cell_grid as_map (each::each.is_obstacle ? 9999.0 : 1.0), ag1, ag2); // var5 equals A path between ag1 and ag2 passing through the given cell_grid agents with a minimal cost 
-			path var6 <- path_between (cell_grid as_map (each::each.is_obstacle ? 9999.0 : 1.0), [ag1, ag2, ag3]); // var6 equals A path between ag1 and ag2 and ag3 passing through the given cell_grid agents with minimal cost
+path var0 <- path_between (my_graph, ag1, ag2); // var0 equals A path between ag1 and ag2 
+path var1 <- path_between (cell_grid as_map (each::each.is_obstacle ? 9999.0 : 1.0), [ag1, ag2, ag3]); // var1 equals A path between ag1 and ag2 and ag3 passing through the given cell_grid agents with minimal cost 
+path var2 <- path_between (cell_grid as_map (each::each.is_obstacle ? 9999.0 : 1.0), ag1, ag2); // var2 equals A path between ag1 and ag2 passing through the given cell_grid agents with a minimal cost 
+path var3 <- path_between (cell_grid where each.is_free, [ag1, ag2, ag3]); // var3 equals A path between ag1 and ag2 and ag3 passing through the given cell_grid agents 
+path var4 <- my_topology path_between (ag1, ag2); // var4 equals A path between ag1 and ag2 
+path var5 <- my_topology path_between [ag1, ag2]; // var5 equals A path between ag1 and ag2 
+path var6 <- path_between (cell_grid where each.is_free, ag1, ag2); // var6 equals A path between ag1 and ag2 passing through the given cell_grid agents
 
 ```
       
@@ -1450,7 +1526,7 @@ A path between two geometries (geometries, agents or points) considering the top
 #### Examples: 
 ```
  
-			path var0 <- ag1 path_to ag2; // var0 equals the path between ag1 and ag2 considering the topology of the agent applying the operator
+path var0 <- ag1 path_to ag2; // var0 equals the path between ag1 and ag2 considering the topology of the agent applying the operator
 
 ```
       
@@ -1477,7 +1553,7 @@ The K shortest paths between a list of two objects in a graph
 #### Examples: 
 ```
  
-			list<path> var0 <- paths_between(my_graph, ag1:: ag2, 2); // var0 equals the 2 shortest paths (ordered by length) between ag1 and ag2
+list<path> var0 <- paths_between(my_graph, ag1:: ag2, 2); // var0 equals the 2 shortest paths (ordered by length) between ag1 and ag2
 
 ```
   
@@ -1518,7 +1594,7 @@ percent absolute deviation indicator for 2 series of values: percent_absolute_de
 #### Examples: 
 ```
  
-			float var0 <- percent_absolute_deviation([200,300,150,150,200],[250,250,100,200,200]); // var0 equals 20.0
+float var0 <- percent_absolute_deviation([200,300,150,150,200],[250,250,100,200,200]); // var0 equals 20.0
 
 ```
   
@@ -1560,6 +1636,7 @@ Constructs a file of type pgm. Allowed extensions are limited to pgm
   
 ```
 file f <-pgm_file("file.pgm"); 
+
 ``` 
 
     
@@ -1591,7 +1668,7 @@ A polyline geometry from the given list of points.
 #### Examples: 
 ```
  
-			geometry var0 <- polyplan([{0,0}, {0,10}, {10,10}, {10,0}],10); // var0 equals a polyline geometry composed of the 4 points with a depth of 10.
+geometry var0 <- polyplan([{0,0}, {0,10}, {10,10}, {10,0}],10); // var0 equals a polyline geometry composed of the 4 points with a depth of 10.
 
 ```
       
@@ -1619,7 +1696,7 @@ Add a given number of days to a date
 #### Examples: 
 ```
  
-			date var0 <- date('2000-01-01') plus_days 12; // var0 equals date('2000-01-13')
+date var0 <- date('2000-01-01') plus_days 12; // var0 equals date('2000-01-13')
 
 ```
   
@@ -1641,8 +1718,9 @@ Add a given number of hours to a date
 
 #### Examples: 
 ```
-// equivalent to date1 + 15 #h  
-			date var1 <- date('2000-01-01') plus_hours 24; // var1 equals date('2000-01-02')
+// equivalent to date1 + 15 #h 
+ 
+date var1 <- date('2000-01-01') plus_hours 24; // var1 equals date('2000-01-02')
 
 ```
   
@@ -1664,8 +1742,9 @@ Add a given number of minutes to a date
 
 #### Examples: 
 ```
-// equivalent to date1 + 5 #mn  
-			date var1 <- date('2000-01-01') plus_minutes 5 ; // var1 equals date('2000-01-01 00:05:00')
+// equivalent to date1 + 5 #mn 
+ 
+date var1 <- date('2000-01-01') plus_minutes 5 ; // var1 equals date('2000-01-01 00:05:00')
 
 ```
   
@@ -1688,7 +1767,7 @@ Add a given number of months to a date
 #### Examples: 
 ```
  
-			date var0 <- date('2000-01-01') plus_months 5; // var0 equals date('2000-06-01')
+date var0 <- date('2000-01-01') plus_months 5; // var0 equals date('2000-06-01')
 
 ```
   
@@ -1710,8 +1789,9 @@ Add a given number of milliseconds to a date
 
 #### Examples: 
 ```
-// equivalent to date('2000-01-01') + 15 #ms  
-			date var1 <- date('2000-01-01') plus_ms 1000 ; // var1 equals date('2000-01-01 00:00:01')
+// equivalent to date('2000-01-01') + 15 #ms 
+ 
+date var1 <- date('2000-01-01') plus_ms 1000 ; // var1 equals date('2000-01-01 00:00:01')
 
 ```
   
@@ -1743,7 +1823,7 @@ Add a given number of weeks to a date
 #### Examples: 
 ```
  
-			date var0 <- date('2000-01-01') plus_weeks 15; // var0 equals date('2000-04-15')
+date var0 <- date('2000-01-01') plus_weeks 15; // var0 equals date('2000-04-15')
 
 ```
   
@@ -1766,7 +1846,7 @@ Add a given number of years to a date
 #### Examples: 
 ```
  
-			date var0 <- date('2000-01-01') plus_years 15; // var0 equals date('2015-01-01')
+date var0 <- date('2000-01-01') plus_years 15; // var0 equals date('2015-01-01')
 
 ```
   
@@ -1809,7 +1889,7 @@ A list of points along the operand-geometry given its location in terms of rate 
 #### Examples: 
 ```
  
-			list var0 <-  line([{10,10},{80,80}]) points_along ([0.3, 0.5, 0.9]); // var0 equals the list of following points: [{31.0,31.0,0.0},{45.0,45.0,0.0},{73.0,73.0,0.0}]
+list var0 <-  line([{10,10},{80,80}]) points_along ([0.3, 0.5, 0.9]); // var0 equals the list of following points: [{31.0,31.0,0.0},{45.0,45.0,0.0},{73.0,73.0,0.0}]
 
 ```
       
@@ -1837,7 +1917,7 @@ A list of left-operand number of points located at a the right-operand distance 
 #### Examples: 
 ```
  
-			list<point> var0 <- 3 points_at(20.0); // var0 equals returns [pt1, pt2, pt3] with pt1, pt2 and pt3 located at a distance of 20.0 to the agent location
+list<point> var0 <- 3 points_at(20.0); // var0 equals returns [pt1, pt2, pt3] with pt1, pt2 and pt3 located at a distance of 20.0 to the agent location
 
 ```
       
@@ -1865,7 +1945,7 @@ A list of points of the operand-geometry distant from each other to the float ri
 #### Examples: 
 ```
  
-			list var0 <-  square(5) points_on(2); // var0 equals a list of points belonging to the exterior ring of the square distant from each other of 2.
+list var0 <-  square(5) points_on(2); // var0 equals a list of points belonging to the exterior ring of the square distant from each other of 2.
 
 ```
       
@@ -1895,7 +1975,7 @@ The Poisson distribution is a discrete probability distribution that expresses t
 #### Examples: 
 ```
  
-			int var0 <- poisson(3.5); // var0 equals a random positive integer
+int var0 <- poisson(3.5); // var0 equals a random positive integer
 
 ```
       
@@ -1927,9 +2007,9 @@ A polygon geometry from the given list of points.
 #### Examples: 
 ```
  
-			geometry var0 <- polygon([{0,0}, {0,10}, {10,10}, {10,0}]); // var0 equals a polygon geometry composed of the 4 points. 
-			float var1 <- polygon([{0,0}, {0,10}, {10,10}, {10,0}]).area; // var1 equals 100.0 
-			point var2 <- polygon([{0,0}, {0,10}, {10,10}, {10,0}]).location; // var2 equals point(5.0,5.0,0.0)
+geometry var0 <- polygon([{0,0}, {0,10}, {10,10}, {10,0}]); // var0 equals a polygon geometry composed of the 4 points. 
+float var1 <- polygon([{0,0}, {0,10}, {10,10}, {10,0}]).area; // var1 equals 100.0 
+point var2 <- polygon([{0,0}, {0,10}, {10,10}, {10,0}]).location; // var2 equals point(5.0,5.0,0.0)
 
 ```
       
@@ -1962,7 +2042,7 @@ A polyhedron geometry from the given list of points.
 #### Examples: 
 ```
  
-			geometry var0 <- polyhedron([{0,0}, {0,10}, {10,10}, {10,0}],10); // var0 equals a polygon geometry composed of the 4 points and of depth 10.
+geometry var0 <- polyhedron([{0,0}, {0,10}, {10,10}, {10,0}],10); // var0 equals a polygon geometry composed of the 4 points and of depth 10.
 
 ```
       
@@ -2008,8 +2088,8 @@ returns the list of predecessors (i.e. sources of in edges) of the given vertex 
 #### Examples: 
 ```
  
-			list var1 <- graphEpidemio predecessors_of ({1,5}); // var1 equals [] 
-			list var2 <- graphEpidemio predecessors_of node({34,56}); // var2 equals [{12;45}]
+list var1 <- graphEpidemio predecessors_of ({1,5}); // var1 equals [] 
+list var2 <- graphEpidemio predecessors_of node({34,56}); // var2 equals [{12;45}]
 
 ```
       
@@ -2052,6 +2132,7 @@ returns the value predict by the regression parameters for a given instance. Usa
 ```
 predict(my_regression, [1,2,3]) 
 
+
 ```
   
     	
@@ -2087,7 +2168,7 @@ in the right-hand operand, the keyword each can be used to represent, in turn, e
   
 ```
  
-			unknown var1 <- [1::2, 3::4, 5::6] product_of (each); // var1 equals 48
+unknown var1 <- [1::2, 3::4, 5::6] product_of (each); // var1 equals 48
 ``` 
 
 
@@ -2095,7 +2176,7 @@ in the right-hand operand, the keyword each can be used to represent, in turn, e
 #### Examples: 
 ```
  
-			unknown var0 <- [1,2] product_of (each * 10 ); // var0 equals 200
+unknown var0 <- [1,2] product_of (each * 10 ); // var0 equals 200
 
 ```
       
@@ -2126,7 +2207,7 @@ The index of the best candidate according to the Promethee II method. This metho
 #### Examples: 
 ```
  
-			int var0 <- promethee_DM([[1.0, 7.0],[4.0,2.0],[3.0, 3.0]], [["name"::"utility", "weight" :: 2.0,"p"::0.5, "q"::0.0, "s"::1.0, "maximize" :: true],["name"::"price", "weight" :: 1.0,"p"::0.5, "q"::0.0, "s"::1.0, "maximize" :: false]]); // var0 equals 1
+int var0 <- promethee_DM([[1.0, 7.0],[4.0,2.0],[3.0, 3.0]], [["name"::"utility", "weight" :: 2.0,"p"::0.5, "q"::0.0, "s"::1.0, "maximize" :: true],["name"::"price", "weight" :: 1.0,"p"::0.5, "q"::0.0, "s"::1.0, "maximize" :: false]]); // var0 equals 1
 
 ```
       
@@ -2157,6 +2238,7 @@ Constructs a file of type property. Allowed extensions are limited to properties
   
 ```
 file f <-property_file("file.properties"); 
+
 ``` 
 
     
@@ -2164,6 +2246,7 @@ file f <-property_file("file.properties");
   
 ```
 file f <-property_file("file.properties", map(["param1"::1.0,"param3"::10.0 ])); 
+
 ``` 
 
     
@@ -2190,7 +2273,7 @@ Returns the P value of F statistic fstat with numerator degrees of freedom dfn a
 #### Examples: 
 ```
  
-			float var0 <- pValue_for_fStat(1.9,10,12) with_precision(3); // var0 equals 0.145
+float var0 <- pValue_for_fStat(1.9,10,12) with_precision(3); // var0 equals 0.145
 
 ```
   
@@ -2213,7 +2296,7 @@ Returns the P value of the T statistic tstat with df degrees of freedom. This is
 #### Examples: 
 ```
  
-			float var0 <- pValue_for_tStat(0.9,10) with_precision(3); // var0 equals 0.389
+float var0 <- pValue_for_tStat(0.9,10) with_precision(3); // var0 equals 0.389
 
 ```
   
@@ -2241,7 +2324,7 @@ the center of the pyramid is by default the location of the current agent in whi
 #### Examples: 
 ```
  
-			geometry var0 <- pyramid(5); // var0 equals a geometry as a square with side_size = 5.
+geometry var0 <- pyramid(5); // var0 equals a geometry as a square with side_size = 5.
 
 ```
       
@@ -2269,7 +2352,7 @@ Returns the phi-quantile; that is, an element elem for which holds that phi perc
 #### Examples: 
 ```
  
-			float var0 <- quantile([1,3,5,6,9,11,12,13,19,21,22,32,35,36,45,44,55,68,79,80,81,88,90,91,92,100], 0.5); // var0 equals 35.5
+float var0 <- quantile([1,3,5,6,9,11,12,13,19,21,22,32,35,36,45,44,55,68,79,80,81,88,90,91,92,100], 0.5); // var0 equals 35.5
 
 ```
   
@@ -2292,7 +2375,7 @@ Returns how many percent of the elements contained in the receiver are <= elemen
 #### Examples: 
 ```
  
-			float var0 <- quantile_inverse([1,3,5,6,9,11,12,13,19,21,22,32,35,36,45,44,55,68,79,80,81,88,90,91,92,100], 35.5) with_precision(2); // var0 equals 0.52
+float var0 <- quantile_inverse([1,3,5,6,9,11,12,13,19,21,22,32,35,36,45,44,55,68,79,80,81,88,90,91,92,100], 35.5) with_precision(2); // var0 equals 0.52
 
 ```
   
@@ -2327,6 +2410,7 @@ Constructs a file of type R. Allowed extensions are limited to r
   
 ```
 file f <-R_file("file.r"); 
+
 ``` 
 
     
@@ -2334,6 +2418,7 @@ file f <-R_file("file.r");
   
 ```
 file f <-R_file("file.r",map(["param1"::1.0,"param2"::10.0 ])); 
+
 ``` 
 
     
@@ -2374,7 +2459,7 @@ Allows to build a list of int representing all contiguous values from the first 
 #### Examples: 
 ```
  
-			list var0 <- range(0,2); // var0 equals [0,1,2]
+list var0 <- range(0,2); // var0 equals [0,1,2]
 
 ```
   
@@ -2397,7 +2482,7 @@ Returns the linearly interpolated number of elements in a list less or equal to 
 #### Examples: 
 ```
  
-			float var0 <- rank_interpolated([1,3,5,6,9,11,12,13,19,21,22,32,35,36,45,44,55,68,79,80,81,88,90,91,92,100], 35); // var0 equals 13.0
+float var0 <- rank_interpolated([1,3,5,6,9,11,12,13,19,21,22,32,35,36,45,44,55,68,79,80,81,88,90,91,92,100], 35); // var0 equals 13.0
 
 ```
   
@@ -2419,7 +2504,7 @@ Reads an attribute of the agent. The attribute's name is specified by the operan
 #### Examples: 
 ```
 unknown 
-			agent_name <- read ('name'); //agent_name equals reads the 'name' variable of agent then assigns the returned value to the 'agent_name' variable. 
+agent_name <- read ('name'); //agent_name equals reads the 'name' variable of agent then assigns the returned value to the 'agent_name' variable. 
 
 ```
   
@@ -2453,12 +2538,12 @@ the center of the rectangle is by default the location of the current agent in w
 #### Examples: 
 ```
  
-			geometry var0 <- rectangle(10, 5); // var0 equals a geometry as a rectangle with width = 10 and height = 5. 
-			float var1 <- rectangle(10, 5).area; // var1 equals 50.0 
-			geometry var2 <- rectangle({10, 5}); // var2 equals a geometry as a rectangle with width = 10 and height = 5. 
-			float var3 <- rectangle({10, 5}).area; // var3 equals 50.0 
-			geometry var4 <- rectangle({0.0,0.0}, {10.0,10.0}); // var4 equals a geometry as a rectangle with {1.0,1.0} as the upper-left corner, {10.0,10.0} as the lower-right corner. 
-			float var5 <- rectangle({0.0,0.0}, {10.0,10.0}).area; // var5 equals 100.0
+geometry var0 <- rectangle({10, 5}); // var0 equals a geometry as a rectangle with width = 10 and height = 5. 
+float var1 <- rectangle({10, 5}).area; // var1 equals 50.0 
+geometry var2 <- rectangle(10, 5); // var2 equals a geometry as a rectangle with width = 10 and height = 5. 
+float var3 <- rectangle(10, 5).area; // var3 equals 50.0 
+geometry var4 <- rectangle({0.0,0.0}, {10.0,10.0}); // var4 equals a geometry as a rectangle with {1.0,1.0} as the upper-left corner, {10.0,10.0} as the lower-right corner. 
+float var5 <- rectangle({0.0,0.0}, {10.0,10.0}).area; // var5 equals 100.0
 
 ```
       
@@ -2513,12 +2598,12 @@ the center of the rectangle is by default the location of the current agent in w
 removes a node from a graph.  
 
 #### Comment: 
-all the edges containing this node are also removed.
+WARNING / side effect: this operator modifies the operand and does not create a new graph. All the edges containing this node are also removed.
 
 #### Examples: 
 ```
  
-			graph var0 <- node(0) remove_node_from graphEpidemio; // var0 equals the graph without node(0)
+graph var0 <- node(0) remove_node_from graphEpidemio; // var0 equals the graph without node(0)
 
 ```
   
@@ -2540,7 +2625,7 @@ Returns the String resulting by replacing for the first operand all the sub-stri
 #### Examples: 
 ```
  
-			string var0 <- replace('to be or not to be,that is the question','to', 'do'); // var0 equals 'do be or not do be,that is the question'
+string var0 <- replace('to be or not to be,that is the question','to', 'do'); // var0 equals 'do be or not do be,that is the question'
 
 ```
       
@@ -2567,7 +2652,7 @@ Returns the String resulting by replacing for the first operand all the sub-stri
 #### Examples: 
 ```
  
-			string var0 <- replace_regex("colour, color", "colou?r", "col"); // var0 equals 'col, col'
+string var0 <- replace_regex("colour, color", "colou?r", "col"); // var0 equals 'col, col'
 
 ```
       
@@ -2614,9 +2699,9 @@ restoreSimulationFromFile
 ### `reverse`
 
 #### Possible use: 
-  *  **`reverse`** (`string`) --->  `string`
-  *  **`reverse`** (`map<K,V>`) --->  `container`
-  *  **`reverse`** (`container<KeyType,ValueType>`) --->  `container<unknown,unknown>` 
+  *  **`reverse`** (`container<KeyType,ValueType>`) --->  `container<unknown,unknown>`
+  *  **`reverse`** (`map<K,V>`) --->  `map`
+  *  **`reverse`** (`string`) --->  `string` 
 
 #### Result: 
 the operand elements in the reversed order in a copy of the operand.  
@@ -2628,19 +2713,11 @@ the reverse operator behavior depends on the nature of the operand
   * if it is a file, reverse returns a copy of the file with a reversed content    
   * if it is a population, reverse returns a copy of the population with elements in the reversed order    
   * if it is a graph, reverse returns a copy of the graph (with all edges and vertexes), with all of the edges reversed    
-  * if it is a string, reverse returns a new string with characters in the reversed order 
-  
-```
- 
-			string var2 <- reverse ('abcd'); // var2 equals 'dcba'
-``` 
-
-    
   * if it is a list, reverse returns a copy of the operand list with elements in the reversed order 
   
 ```
  
-			list<int> var3 <- reverse ([10,12,14]); // var3 equals [14, 12, 10]
+list<int> var2 <- reverse ([10,12,14]); // var2 equals [14, 12, 10]
 ``` 
 
     
@@ -2648,7 +2725,7 @@ the reverse operator behavior depends on the nature of the operand
   
 ```
  
-			map<int,string> var4 <- reverse (['k1'::44, 'k2'::32, 'k3'::12]); // var4 equals [44::'k1', 32::'k2', 12::'k3']
+map<int,string> var3 <- reverse (['k1'::44, 'k2'::32, 'k3'::12]); // var3 equals [44::'k1', 32::'k2', 12::'k3']
 ``` 
 
     
@@ -2656,15 +2733,24 @@ the reverse operator behavior depends on the nature of the operand
   
 ```
  
-			matrix<string> var5 <- reverse(matrix([["c11","c12","c13"],["c21","c22","c23"]])); // var5 equals matrix([["c11","c21"],["c12","c22"],["c13","c23"]])
+matrix<string> var4 <- reverse(matrix([["c11","c12","c13"],["c21","c22","c23"]])); // var4 equals matrix([["c11","c21"],["c12","c22"],["c13","c23"]])
+``` 
+
+    
+  * if it is a string, reverse returns a new string with characters in the reversed order 
+  
+```
+ 
+string var5 <- reverse ('abcd'); // var5 equals 'dcba'
 ``` 
 
 
 
 #### Examples: 
 ```
-map<int,int> m <- [1::111,2::222, 3::333, 4::444];  
-			container var1 <- reverse(m); // var1 equals map([111::1,222::2,333::3,444::4])
+map<int,int> m <- [1::111,2::222, 3::333, 4::444]; 
+ 
+map var1 <- reverse(m); // var1 equals map([111::1,222::2,333::3,444::4])
 
 ```
   
@@ -2685,12 +2771,12 @@ map<int,int> m <- [1::111,2::222, 3::333, 4::444];
 rewires the given count of edges.  
 
 #### Comment: 
-If there are too many edges, all the edges will be rewired.
+WARNING / side effect: this operator modifies the operand and does not create a new graph. If there are too many edges, all the edges will be rewired.
 
 #### Examples: 
 ```
  
-			graph var1 <- graphEpidemio rewire_n 10; // var1 equals the graph with 3 edges rewired
+graph var1 <- graphEpidemio rewire_n 10; // var1 equals the graph with 3 edges rewired
 
 ```
   
@@ -2704,36 +2790,36 @@ If there are too many edges, all the edges will be rewired.
 ### `rgb`
 
 #### Possible use: 
-  * `rgb` **`rgb`** `float` --->  `rgb`
-  *  **`rgb`** (`rgb` , `float`) --->  `rgb`
   * `rgb` **`rgb`** `int` --->  `rgb`
   *  **`rgb`** (`rgb` , `int`) --->  `rgb`
+  * `rgb` **`rgb`** `float` --->  `rgb`
+  *  **`rgb`** (`rgb` , `float`) --->  `rgb`
   * `string` **`rgb`** `int` --->  `rgb`
   *  **`rgb`** (`string` , `int`) --->  `rgb`
   *  **`rgb`** (`int`, `int`, `int`) --->  `rgb`
-  *  **`rgb`** (`int`, `int`, `int`, `int`) --->  `rgb`
-  *  **`rgb`** (`int`, `int`, `int`, `float`) --->  `rgb` 
+  *  **`rgb`** (`int`, `int`, `int`, `float`) --->  `rgb`
+  *  **`rgb`** (`int`, `int`, `int`, `int`) --->  `rgb` 
 
 #### Result: 
 Returns a color defined by red, green, blue components and an alpha blending value.
 
 #### Special cases:     
-  * It can be used with a color and an alpha between 0 and 1    
-  * It can be used with r=red, g=green, b=blue (each between 0 and 255), a=alpha (between 0 and 255)    
   * It can be used with a color and an alpha between 0 and 255    
+  * It can be used with a color and an alpha between 0 and 1    
   * It can be used with r=red, g=green, b=blue (each between 0 and 255), a=alpha (between 0.0 and 1.0)    
   * It can be used with a name of color and alpha (between 0 and 255)    
+  * It can be used with r=red, g=green, b=blue (each between 0 and 255), a=alpha (between 0 and 255)    
   * It can be used with r=red, g=green, b=blue, each between 0 and 255
 
 #### Examples: 
 ```
  
-			rgb var0 <- rgb(rgb(255,0,0),0.5); // var0 equals a light red color 
-			rgb var1 <- rgb (255,0,0,125); // var1 equals a light red color 
-			rgb var3 <- rgb(rgb(255,0,0),125); // var3 equals a light red color 
-			rgb var4 <- rgb (255,0,0,0.5); // var4 equals a light red color 
-			rgb var5 <- rgb ("red"); // var5 equals rgb(255,0,0) 
-			rgb var6 <- rgb (255,0,0); // var6 equals #red
+rgb var0 <- rgb(rgb(255,0,0),125); // var0 equals a light red color 
+rgb var1 <- rgb(rgb(255,0,0),0.5); // var1 equals a light red color 
+rgb var2 <- rgb (255,0,0,0.5); // var2 equals a light red color 
+rgb var3 <- rgb ("red"); // var3 equals rgb(255,0,0) 
+rgb var4 <- rgb (255,0,0,125); // var4 equals a light red color 
+rgb var6 <- rgb (255,0,0); // var6 equals #red
 
 ```
       
@@ -2771,8 +2857,10 @@ Returns the RMS (Root-Mean-Square) of a data sequence. The RMS of data sequence 
 
 #### Examples: 
 ```
- list<float> data_sequence <- [6.0, 7.0, 8.0, 9.0];   list<float> squares <- data_sequence collect (each*each);   
-			float var2 <-  rms(length(data_sequence),sum(squares)) with_precision(4) ; // var2 equals 7.5829
+ list<float> data_sequence <- [6.0, 7.0, 8.0, 9.0];  
+ list<float> squares <- data_sequence collect (each*each);  
+ 
+float var2 <-  rms(length(data_sequence),sum(squares)) with_precision(4) ; // var2 equals 7.5829
 
 ```
   
@@ -2786,17 +2874,17 @@ Returns the RMS (Root-Mean-Square) of a data sequence. The RMS of data sequence 
 ### `rnd`
 
 #### Possible use: 
-  *  **`rnd`** (`int`) --->  `int`
   *  **`rnd`** (`point`) --->  `point`
   *  **`rnd`** (`float`) --->  `float`
-  * `float` **`rnd`** `float` --->  `float`
-  *  **`rnd`** (`float` , `float`) --->  `float`
+  *  **`rnd`** (`int`) --->  `int`
   * `point` **`rnd`** `point` --->  `point`
   *  **`rnd`** (`point` , `point`) --->  `point`
+  * `float` **`rnd`** `float` --->  `float`
+  *  **`rnd`** (`float` , `float`) --->  `float`
   * `int` **`rnd`** `int` --->  `int`
   *  **`rnd`** (`int` , `int`) --->  `int`
-  *  **`rnd`** (`float`, `float`, `float`) --->  `float`
   *  **`rnd`** (`int`, `int`, `int`) --->  `int`
+  *  **`rnd`** (`float`, `float`, `float`) --->  `float`
   *  **`rnd`** (`point`, `point`, `float`) --->  `point` 
 
 #### Result: 
@@ -2812,16 +2900,16 @@ to obtain a probability between 0 and 1, use the expression (rnd n) / n, where n
 #### Examples: 
 ```
  
-			int var0 <- rnd (2); // var0 equals 0, 1 or 2 
-			float var1 <- rnd (1000) / 1000; // var1 equals a float between 0 and 1 with a precision of 0.001 
-			float var2 <- rnd (2.0, 4.0, 0.5); // var2 equals a float number between 2.0 and 4.0 every 0.5 
-			point var3 <- rnd ({2.5,3, 0.0}); // var3 equals {x,y} with x in [0.0,2.0], y in [0.0,3.0], z = 0.0 
-			float var4 <- rnd (2.0, 4.0); // var4 equals a float number between 2.0 and 4.0 
-			float var5 <- rnd(3.4); // var5 equals a random float between 0.0 and 3.4 
-			point var6 <- rnd ({2.0, 4.0}, {2.0, 5.0, 10.0}); // var6 equals a point with x = 2.0, y between 2.0 and 4.0 and z between 0.0 and 10.0 
-			int var7 <- rnd (2, 12, 4); // var7 equals 2, 6 or 10 
-			point var8 <- rnd ({2.0, 4.0}, {2.0, 5.0, 10.0}, 1); // var8 equals a point with x = 2.0, y equal to 2.0, 3.0 or 4.0 and z between 0.0 and 10.0 every 1.0 
-			int var9 <- rnd (2, 4); // var9 equals 2, 3 or 4
+point var0 <- rnd ({2.0, 4.0}, {2.0, 5.0, 10.0}); // var0 equals a point with x = 2.0, y between 2.0 and 4.0 and z between 0.0 and 10.0 
+float var1 <- rnd (2.0, 4.0); // var1 equals a float number between 2.0 and 4.0 
+point var2 <- rnd ({2.5,3, 0.0}); // var2 equals {x,y} with x in [0.0,2.0], y in [0.0,3.0], z = 0.0 
+int var3 <- rnd (2, 12, 4); // var3 equals 2, 6 or 10 
+float var4 <- rnd (2.0, 4.0, 0.5); // var4 equals a float number between 2.0 and 4.0 every 0.5 
+float var5 <- rnd(3.4); // var5 equals a random float between 0.0 and 3.4 
+int var6 <- rnd (2, 4); // var6 equals 2, 3 or 4 
+int var7 <- rnd (2); // var7 equals 0, 1 or 2 
+float var8 <- rnd (1000) / 1000; // var8 equals a float between 0 and 1 with a precision of 0.001 
+point var9 <- rnd ({2.0, 4.0}, {2.0, 5.0, 10.0}, 1); // var9 equals a point with x = 2.0, y equal to 2.0, 3.0 or 4.0 and z between 0.0 and 10.0 every 1.0
 
 ```
       
@@ -2848,7 +2936,7 @@ returns an index of the given list with a probability following the (normalized)
 #### Examples: 
 ```
  
-			int var0 <- rnd_choice([0.2,0.5,0.3]); // var0 equals 2/10 chances to return 0, 5/10 chances to return 1, 3/10 chances to return 2
+int var0 <- rnd_choice([0.2,0.5,0.3]); // var0 equals 2/10 chances to return 0, 5/10 chances to return 1, 3/10 chances to return 2
 
 ```
       
@@ -2872,8 +2960,8 @@ returns an index of the given list with a probability following the (normalized)
   *  **`rnd_color`** (`int` , `int`) --->  `rgb` 
 
 #### Result: 
-rgb color
-Return a random color equivalent to rgb(rnd(first_op, last_op),rnd(first_op, last_op),rnd(first_op, last_op))  
+Return a random color equivalent to rgb(rnd(first_op, last_op),rnd(first_op, last_op),rnd(first_op, last_op))
+rgb color  
 
 #### Comment: 
 Return a random color equivalent to rgb(rnd(operand),rnd(operand),rnd(operand))
@@ -2881,8 +2969,8 @@ Return a random color equivalent to rgb(rnd(operand),rnd(operand),rnd(operand))
 #### Examples: 
 ```
  
-			rgb var0 <- rnd_color(255); // var0 equals a random color, equivalent to rgb(rnd(255),rnd(255),rnd(255)) 
-			rgb var1 <- rnd_color(100, 200); // var1 equals a random color, equivalent to rgb(rnd(100, 200),rnd(100, 200),rnd(100, 200))
+rgb var0 <- rnd_color(100, 200); // var0 equals a random color, equivalent to rgb(rnd(100, 200),rnd(100, 200),rnd(100, 200)) 
+rgb var1 <- rnd_color(255); // var1 equals a random color, equivalent to rgb(rnd(255),rnd(255),rnd(255))
 
 ```
       
@@ -2901,10 +2989,10 @@ Return a random color equivalent to rgb(rnd(operand),rnd(operand),rnd(operand))
 ### `rotated_by`
 
 #### Possible use: 
-  * `geometry` **`rotated_by`** `int` --->  `geometry`
-  *  **`rotated_by`** (`geometry` , `int`) --->  `geometry`
   * `geometry` **`rotated_by`** `pair` --->  `geometry`
   *  **`rotated_by`** (`geometry` , `pair`) --->  `geometry`
+  * `geometry` **`rotated_by`** `int` --->  `geometry`
+  *  **`rotated_by`** (`geometry` , `int`) --->  `geometry`
   * `point` **`rotated_by`** `pair` --->  `point`
   *  **`rotated_by`** (`point` , `pair`) --->  `point`
   * `geometry` **`rotated_by`** `float` --->  `geometry`
@@ -2922,9 +3010,9 @@ the right-hand operand can be a float or a intreturn a vector that results from
 #### Examples: 
 ```
  
-			geometry var0 <- rotated_by(pyramid(10),45.0::{1,0,0}); // var0 equals the geometry resulting from a 45 degrees rotation along the {1,0,0} vector to the geometry of the agent applying the operator. 
-			geometry var1 <- rotated_by(pyramid(10),45.0, {1,0,0}); // var1 equals the geometry resulting from a 45 degrees rotation along the {1,0,0} vector to the geometry of the agent applying the operator. 
-			geometry var2 <- self rotated_by 45; // var2 equals the geometry resulting from a 45 degrees rotation to the geometry of the agent applying the operator.
+geometry var0 <- rotated_by(pyramid(10),45.0::{1,0,0}); // var0 equals the geometry resulting from a 45 degrees rotation along the {1,0,0} vector to the geometry of the agent applying the operator. 
+geometry var1 <- rotated_by(pyramid(10),45.0, {1,0,0}); // var1 equals the geometry resulting from a 45 degrees rotation along the {1,0,0} vector to the geometry of the agent applying the operator. 
+geometry var2 <- self rotated_by 45; // var2 equals the geometry resulting from a 45 degrees rotation to the geometry of the agent applying the operator.
 
 ```
       
@@ -2951,7 +3039,7 @@ The rotation resulting from the composition of the rotations in the list, from l
 #### Examples: 
 ```
  
-			pair<float,point> var0 <- rotation_composition([38.0::{1,1,1},90.0::{1,0,0}]); // var0 equals 115.22128507898108::{0.9491582126366207,0.31479943993669307,-0.0}
+pair<float,point> var0 <- rotation_composition([38.0::{1,1,1},90.0::{1,0,0}]); // var0 equals 115.22128507898108::{0.9491582126366207,0.31479943993669307,-0.0}
 
 ```
       
@@ -2970,9 +3058,9 @@ The rotation resulting from the composition of the rotations in the list, from l
 ### `round`
 
 #### Possible use: 
-  *  **`round`** (`int`) --->  `int`
   *  **`round`** (`point`) --->  `point`
-  *  **`round`** (`float`) --->  `int` 
+  *  **`round`** (`float`) --->  `int`
+  *  **`round`** (`int`) --->  `int` 
 
 #### Result: 
 Returns the rounded value of the operand.
@@ -2983,10 +3071,10 @@ Returns the rounded value of the operand.
 #### Examples: 
 ```
  
-			point var0 <- {12345.78943,  12345.78943, 12345.78943} with_precision 2; // var0 equals {12345.79,12345.79,12345.79} 
-			int var1 <- round (0.51); // var1 equals 1 
-			int var2 <- round (100.2); // var2 equals 100 
-			int var3 <- round(-0.51); // var3 equals -1
+point var0 <- {12345.78943,  12345.78943, 12345.78943} with_precision 2; // var0 equals {12345.79,12345.79,12345.79} 
+int var1 <- round (0.51); // var1 equals 1 
+int var2 <- round (100.2); // var2 equals 100 
+int var3 <- round(-0.51); // var3 equals -1
 
 ```
       
@@ -3014,7 +3102,7 @@ returns the row at a num_line (right-hand operand)
 #### Examples: 
 ```
  
-			list<unknown> var0 <- matrix([["el11","el12","el13"],["el21","el22","el23"],["el31","el32","el33"]]) row_at 2; // var0 equals ["el13","el23","el33"]
+list<unknown> var0 <- matrix([["el11","el12","el13"],["el21","el22","el23"],["el31","el32","el33"]]) row_at 2; // var0 equals ["el13","el23","el33"]
 
 ```
       
@@ -3041,7 +3129,7 @@ returns a list of the rows of the matrix, with each row as a list of elements
 #### Examples: 
 ```
  
-			list<list<unknown>> var0 <- rows_list(matrix([["el11","el12","el13"],["el21","el22","el23"],["el31","el32","el33"]])); // var0 equals [["el11","el21","el31"],["el12","el22","el32"],["el13","el23","el33"]]
+list<list<unknown>> var0 <- rows_list(matrix([["el11","el12","el13"],["el21","el22","el23"],["el31","el32","el33"]])); // var0 equals [["el11","el21","el31"],["el12","el22","el32"],["el13","el23","el33"]]
 
 ```
       
@@ -3050,3 +3138,4 @@ returns a list of the rows of the matrix, with each row as a list of elements
 #### See also: 
 
 [columns_list](OperatorsBC#columns_list), 
+	
