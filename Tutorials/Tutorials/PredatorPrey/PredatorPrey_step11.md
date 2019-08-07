@@ -8,6 +8,7 @@ This 11th step Illustrates how to save data in a text file.
 
 
 ## Formulation
+
   * At each simulation step, write in a text file:
     * The time step
     * The number of prey and predator agents
@@ -24,7 +25,7 @@ GAMA provides several ways to write a file.
 
 A first ways consist of using the statement **file** in the output section: at each simulation step, the expression given is written in the given file.
 ```
-   file file_name type: file_type data: data_to_write;  
+    file file_name type: file_type data: data_to_write;
 ```
 
 With:
@@ -32,7 +33,8 @@ With:
   * file\_name: string (by default the file in saved in the _/models/_ of your project directory)
   * file\_type: string
 
-There are 2 possible types :
+There are 2 possible types:
+
   * ‘txt’ (text) : in that case, my\_data is treated as a string, which is written directly in the file
   * ‘csv’ : in that case, my\_data is treated as a list of variables to write : ["var1", "var2", "var3"].
 
