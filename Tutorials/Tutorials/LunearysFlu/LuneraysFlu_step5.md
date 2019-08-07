@@ -8,6 +8,7 @@ This fifth step illustrates how to define 3D displays
 
 
 ## Formulation
+
   * Define a new 3D aspect for roads.
   * Define a new 3D aspect for buildings
   * Define a new 3D aspect for people
@@ -19,7 +20,7 @@ This fifth step illustrates how to define 3D displays
 
 We define a new aspect for the road species called _geom3D_ that draw the road agent that as a black tube of 2m radius built from its geometry. Note that it is possible to get the list of points composing a geometry by using the _points_ variable of the geometry. 
 
-![images/roads_display.tiff](resources/images/tutorials/roads_display.tiff)
+![images/roads_display.tiff](resources/images/tutorials/roads_display.png)
 
 ```
 species road {
@@ -32,7 +33,7 @@ species road {
 
 Concerning the building species, we define an aspect called _geom3D_ that draws the shape of the building with a depth of 20 meters and with using a texture "texture.jpg" for the face and a texture for the roof "roof\_top.png".
 
-![images/buildings_display.tiff](resources/images/tutorials/buildings_display.tiff)
+![images/buildings_display.tiff](resources/images/tutorials/buildings_display.png)
 
 ```
 species building {
@@ -44,7 +45,7 @@ species building {
 ```
 At last, we define a new aspect called _geom3D_ for the people species that displays the agent only if it is on a road (target != nil). In this aspect, we use an obj file that contains a 3D object. The use of the _obj\_file_ operator allows to apply an initial rotation to an obj file. In our case, we add a rotation of -90° along the x axis. We specify with the _size_ facet that we want to draw the 3D object inside a bounding box of 5m. As the location of the 3D object is its centroid and as we want to draw the 3D object on the top of the ground, we use the _at_ facet to put an offset along the z axis. We use also the rotate facet to change the orientation of the 3D object according to the heading of the agent. At last, we choose to draw the 3D object in green if the agent is not infected; in red otherwise.
 
-![images/people_display.tiff](resources/images/tutorials/people_display.tiff)
+![images/people_display.tiff](resources/images/tutorials/people_display.png)
 
 ```
 species people skills:[moving]{		
