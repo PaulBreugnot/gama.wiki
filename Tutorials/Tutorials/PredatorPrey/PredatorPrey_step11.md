@@ -8,6 +8,7 @@ This 11th step Illustrates how to save data in a text file.
 
 
 ## Formulation
+
   * At each simulation step, write in a text file:
     * The time step
     * The number of prey and predator agents
@@ -20,35 +21,40 @@ This 11th step Illustrates how to save data in a text file.
 ## Model Definition
 
 ### global section
-GAMA provides several ways to write file.
+GAMA provides several ways to write a file.
 
-A first ways consist in using the statement **file** in the output section: at each simulation step, the expression given is written in the given file.
+A first ways consist of using the statement **file** in the output section: at each simulation step, the expression given is written in the given file.
 ```
-   file file_name type: file_type data: data_to_write;  
+file file_name type: file_type data: data_to_write;
 ```
 
 With:
+
   * file\_name: string (by default the file in saved in the _/models/_ of your project directory)
   * file\_type: string
 
-There are 2 possible types :
+There are 2 possible types:
+
   * ‘txt’ (text) : in that case, my\_data is treated as a string, which is written directly in the file
   * ‘csv’ : in that case, my\_data is treated as a list of variables to write : ["var1", "var2", "var3"].
 
 A second way to write file consists in using the save statement:
 ```
-   save my_data type: file_type to: file_name;  
+save my_data type: file_type to: file_name;
 ```
 With:
+
   * file\_type : string
   * file\_name : string
 
-There are 3 possible types :
-  * ‘shp’ (shapefile - GIS data) : in that case, my\_data is treated as a list of agents : all their geometries are saved in the file (with some variables as attributes)
-  * ‘txt’ (text) : in that case, my\_data is treated as a string, which is written directly in the file
-  * ‘csv’ : in that case, my\_data is treated as a list of values : [val1, val2, val3].
+There are 3 possible types:
+
+  * ‘shp’ (shapefile - GIS data): in that case, my\_data is treated as a list of agents: all their geometries are saved in the file (with some variables as attributes)
+  * ‘txt’ (text): in that case, my\_data is treated as a string, which is written directly in the file
+  * ‘csv’: in that case, my\_data is treated as a list of values : [val1, val2, val3].
 
 We use this statement (in a global reflex called **save\_result**) to write:
+
   * The cycle step: use of the **cycle** keyword that returns the current simulation step.
   * The number of prey and predator agents: use of nb\_preys and nb\_predators variables
   * The min and max energy of the prey and predator agents: use of **list min\_of expression** and **list max\_of expression** keywords. In addition, we verify with the tertiary operator (condition ? val\_if : val\_else).
@@ -107,7 +113,7 @@ global {
 	}
 	
 	reflex stop_simulation when: (nb_preys = 0) or (nb_predators = 0) {
-		do halt ;
+		do pause ;
 	} 
 }
 

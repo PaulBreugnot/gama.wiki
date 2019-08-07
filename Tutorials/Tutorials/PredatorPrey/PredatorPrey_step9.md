@@ -1,5 +1,5 @@
 # 9. Stopping condition
-This 9th step Illustrates how to use the **halt** action to stop a simulation
+This 9th step Illustrates how to use the `pause` action to stop a simulation
 
 
 
@@ -16,18 +16,16 @@ This 9th step Illustrates how to use the **halt** action to stop a simulation
 
 ## Model Definition
 
-We add a new reflex that stops the simulation if the number of preys or the number of predator is null.
+We add a new reflex that stops the simulation if the number of preys or the number of predators is null.
 
 ```
 global {
    ...
    reflex stop_simulation when: (nb_preys = 0) or (nb_predators = 0) {
-      do halt ;
+      do pause ;
    } 
 }
 ```
-
-Note that it would have been possible to use the **pause** action that pauses the simulation instead of the **halt** action that stops the simulation.
 
 
 
@@ -63,7 +61,7 @@ global {
 	}
 	
 	reflex stop_simulation when: (nb_preys = 0) or (nb_predators = 0) {
-		do halt ;
+		do pause ;
 	} 
 }
 

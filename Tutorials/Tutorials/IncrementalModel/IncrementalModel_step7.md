@@ -1,5 +1,5 @@
 # 7. Differential Equations
-This step Illustrates how to use differential equations
+This step Illustrates how to use differential equations.
 
 
 
@@ -34,11 +34,12 @@ global  {
 ```
 ### building
 In order to define the disease spreading dynamic, we define several variables that will be used by the differential equations:
+
   * **I** : float, number of people infected in the building
   * **S** : float, number of people not infected in the building
   * **T** : float, total number of people in the building
   * **t** : float, current time
-    * **I\_to1** : float, remaining number of people infected (float number lower between 0 and 1 according to the differential equations).
+    * **I\_to1** : float, the remaining number of people infected (float number lower between 0 and 1 according to the differential equations).
 ```
 species building {
 	....
@@ -63,7 +64,7 @@ species building {
 }
 ```
 
-At last, we define a new reflex for the building called **epidemic** that will be activated only when there is someone inside the building. This reflex first compute the number of people inside the building (**T**), then the number of not infected people (**S**) and finally the number of infected ones (**I**).
+At last, we define a new reflex for the building called **epidemic** that will be activated only when there is someone inside the building. This reflex first computes the number of people inside the building (**T**), then the number of not infected people (**S**) and finally the number of infected ones (**I**).
 
 If there is at least one people infected and one people not infected, the differential equations is integrated (according to the discretisation step value **h**) with the method Runge-Kutta 4 to compute the new value of infected people. We then sum the old value of **I\_to\_1** with the number of people newly infected (this value is a float and not an integer). Finally, we cast this value as an integer, ask the corresponding number of not infected people to become infected, and decrement this integer value to **I\_to1**.
 ```
@@ -133,7 +134,7 @@ global  {
 		
 	}
 	reflex end_simulation when: infected_rate = 1.0 {		
-		do halt;
+		do pause;
 	}
 }
 

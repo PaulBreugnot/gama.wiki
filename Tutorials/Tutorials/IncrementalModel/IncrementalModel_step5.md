@@ -1,13 +1,10 @@
 # 5. Visualizing in 3D
-This step Illustrates how to define a 3D display
-
-
-
-
+This step Illustrates how to define a 3D display.
 
 
 
 ## Formulation
+
   * add a variable (height: int from 10m to 20m) and modify the aspect of buildings to display them in 3D
   * add a variable (display\_shape: geometry; shape with a buffer of 2m) and modify the aspect of the roads to display them with this new shape.
   * add a new global variable that indicate if it is night or not (bool: night before 7h and after 20h).
@@ -131,7 +128,7 @@ global {
 		}
 	}
 	reflex end_simulation when: infected_rate = 1.0 {
-		do halt;
+		do pause;
 	}
 }
 

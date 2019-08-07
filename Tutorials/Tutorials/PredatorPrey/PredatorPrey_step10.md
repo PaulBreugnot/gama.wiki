@@ -8,6 +8,7 @@ This 10th step Illustrates how to define charts.
 
 
 ## Formulation
+
   * Adding a new display to visualize:
     * One chart representing the evolution of the quantity of prey and predator agents over the time
     * Two histograms representing the energy distribution of the prey and predator agents
@@ -20,12 +21,14 @@ This 10th step Illustrates how to define charts.
 ### output
 
 GAMA can display various chart types:
+
   * Time series
   * Pie charts
   * Histograms
 
 A chart must be defined in a display : it behaves exactly like any other layer.
-Definition of a chart :
+
+Definition of a chart:
 
 ```
 chart chart_name type: chart_type  {
@@ -33,14 +36,15 @@ chart chart_name type: chart_type  {
 }
 ```
 
-The data to draw are define inside the chart block as follow:
+The data to draw are defined inside the chart block as follow:
 
 ```
-     data data_legend value: data_value
+    data data_legend value: data_value
 ```
 
 We add a new display called **Population\_information** that refreshes every 5 simulation steps.
 Inside this display, we define 3 charts: one of type _series_ (i.e. time series chart), two of type _histogram_ :
+
   * "Species evolution"; background : white; size : {1, 0.5}; position : {0, 0}
     * data1: number\_of\_preys; color : blue
     * data2: number\_of\_predator; color : red
@@ -114,7 +118,7 @@ global {
 	}
 	
 	reflex stop_simulation when: (nb_preys = 0) or (nb_predators = 0) {
-		do halt ;
+		do pause ;
 	} 
 }
 
