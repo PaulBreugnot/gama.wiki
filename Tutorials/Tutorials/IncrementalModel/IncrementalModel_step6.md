@@ -1,5 +1,5 @@
 # 6. Multi-Level
-This step Illustrates how to define a multi-level model
+This step Illustrates how to define a multi-level model.
 
 
 
@@ -11,6 +11,7 @@ This step Illustrates how to define a multi-level model
 We propose to let the buildings manage what happens when the people are inside buildings. In this context, we will use the multi-level properties of GAMA: when a people agent will be inside a building, it will be captured by it and its species will be modified. It will be not anymore the people agent that will decide when to leave the building, but the building itself.
 
 We will need to:
+
   * define a micro-species of people inside the building species (**people\_in\_buildings**)
   * define a new variable for the building agent (_people\_in**building**)
   * define two new behaviors for building: **let\_people\_leave** and **let\_people\_enter**
@@ -24,7 +25,9 @@ We will need to:
 
 
 ## Model Definition
+
 ### building
+
 First, we define a new species called **people\_in\_building** inside the **building** species. Thus, a building could have agents of this species as **members** and control them. The **people\_in\_building** species has for parent the **people** species, which means that a **people\_in\_building** agent has all the properties, aspect and behaviors of a **people** agent.
 In our case, we want the once a people agent inside a building, this people agent does nothing. Then, we use the **schedules** facet of the species to remove the **people\_in\_building** from the scheduler.
 
@@ -97,6 +100,7 @@ species building {
 ```
 
 ### global variables
+
 In order to take into account the people that are inside the buildings for the computation of **nb\_people\_infected**, we first build the list of **people\_in\_building**. As **people\_in\_building** is a macro species of **building**, we cannot compute it directly like for the other species, we then aggregate all the list **people\_inside** of all building in a single list (**list\_people\_in\_buildings**). Then, we compute the number of infected people as the number of people infected outside the building + the number of people infected inside them.
 
 ```
@@ -151,7 +155,7 @@ global  {
 		
 	}
 	reflex end_simulation when: infected_rate = 1.0 {		
-		do halt;
+		do pause;
 	}
 }
 
