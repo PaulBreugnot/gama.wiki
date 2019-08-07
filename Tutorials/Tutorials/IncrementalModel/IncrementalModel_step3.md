@@ -8,6 +8,7 @@ This step Illustrates how load and agentry GIS data.
 
 
 ## Formulation
+
   * Load, agentify and display two layers of GIS data (building and road)
   * Modify the initialization of the people agents to put them inside buildings
 
@@ -136,7 +137,7 @@ global {
 		}
 	}
 	reflex end_simulation when: infected_rate = 1.0 {
-		do halt;
+		do pause;
 	}
 }
 
