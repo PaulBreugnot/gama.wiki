@@ -8,6 +8,7 @@ This 10th step Illustrates how to define charts.
 
 
 ## Formulation
+
   * Adding a new display to visualize:
     * One chart representing the evolution of the quantity of prey and predator agents over the time
     * Two histograms representing the energy distribution of the prey and predator agents
@@ -35,10 +36,10 @@ chart chart_name type: chart_type  {
 }
 ```
 
-The data to draw are define inside the chart block as follow:
+The data to draw are defined inside the chart block as follow:
 
 ```
-     data data_legend value: data_value
+    data data_legend value: data_value
 ```
 
 We add a new display called **Population\_information** that refreshes every 5 simulation steps.
