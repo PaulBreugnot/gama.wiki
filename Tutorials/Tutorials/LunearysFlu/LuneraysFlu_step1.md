@@ -4,6 +4,7 @@ This first step illustrates how to create simple agents and make them move in th
 ![images/Luneray.jpg](resources/images/tutorials/luneray1.png)
 
 ## Formulation
+
   * Set the time duration of a time step to 5 minutes
   * Define the people species with a moving skill
   * Define the move reflex that allow the people agent to move randomly and the infect reflex that allows them to infect other people agents.
@@ -22,6 +23,7 @@ Note that the concepts of workspace and projects are explained [here](WorkspaceP
 
 ### model structure
 A GAMA model is composed of three type of sections:
+
   * **global** : this section, that is unique, defines the "world" agent, a special agent of a GAMA model. It represents all that is global to the model: dynamics, variables, actions. In addition, it allows to initialize the simulation (init block).
   * **species** and **grid**: these sections define the species of agents composing the model. Grid are defined in the following model step "vegetation dynamic";
   * **experiment** : these sections define a context of execution of the simulations. In particular, it defines the input (parameters) and output (displays, files...) of a model.
@@ -32,6 +34,7 @@ More details about the different sections of a GAMA model can be found [here](Mo
 A [species](RegularSpecies) represents a «prototype» of agents: it defines their common properties.
 
 Three different elements can be defined in a species:
+
   * the internal state of its agents (attributes)
   * their behavior
   * how they are displayed (aspects)
@@ -54,14 +57,17 @@ In addition, we want to add a new capability to our agent: the possibility to mo
 
 #### Internal state
 An [attribute](RegularSpecies#declaration) is defined as follows: type of the attribute  and name. Numerous types of attributes are available: _int (integer), float (floating point number), string, bool (boolean, true or false), point (coordinates), list, pair, map, file, matrix, espèce d’agents, rgb (color), graph, path..._
+
   * Optional facets: <- (initial value), update (value recomputed at each step of the simulation), function:{..} (value computed each time the variable is used), min, max
 
 In addition to the attributes the modeler explicitly defines, species "inherits" other attributes called "built-in" variables:
+
   * A name (_name_): the identifier of the species
   * A shape (_shape_): the default shape of the agents to be construct after the species. It can be _a point, a polygon, etc._
   * A location (_location_) : the centroid of its shape.
 
 In our model, we define 2 new attribute to our people agents: 
+
   * **speed** of type float, with for initial value: a random value between 2 and 5 km/h
   * **is_infected** of type bool, with for initial value: false
 
@@ -111,7 +117,8 @@ The [ask](Statements#ask) allows an agent to ask another agents to do something 
 
 #### Display
 An agent [aspects](RegularSpecies#the-aspect-statement) have to be defined. An aspect is a way to display the agents of a species : aspect aspect\_name {...}
-In the block of an aspect, it is possible to draw :
+In the block of an aspect, it is possible to draw:
+
   * A geometry :  for instance, the shape of the agent (but it may be a different one, for instance a disk instead of a complex polygon)
   * An image : to draw icons
   * A text : to draw a text
@@ -137,6 +144,7 @@ It allows to initialize simulations (init block): the world is always created an
 
 #### global variable
 In the current model, we define 4 global attributes:
+
    * nb_people: the number of people that we want to create (init value: 2147)
    * nb_infected_init: the number of people infected at the initialization of the simulation (init value: 5)
    * step: redefine in order to set the duration of a simulation step to 5 minutes.
@@ -153,6 +161,7 @@ global {
 #### Model initialization
 
 The init section of the global block allows to initialize the define what will happen at the initialization of a simulation, for instance to create agents. We use the statement _create_  to create agents of a specific species: **create** species\_name + :
+
   * number : number of agents to create (int, 1 by default)
   * from : GIS file to use to create the agents (optional, string or file)
   * returns: list of created agents (list)
@@ -172,6 +181,7 @@ global {
 
 ### experiment
 An experiment block defines how a model can be simulated (executed). Several experiments can be defined for a given model. They are defined using : **experiment** exp\_name type: gui/batch {`[input]` `[output]`}
+
   * gui : experiment with a graphical interface, which displays its input parameters and outputs.
   * batch : Allows to setup a series of simulations (w/o graphical interface).
 
@@ -185,7 +195,9 @@ experiment main_experiment type: gui {
 Experiments can define (input) parameters. A parameter definition allows to make the value of a global variable definable by the user through the graphic interface.
 
 A [parameter](DefiningParameters) is defined as follows:
+
 **parameter** title var: global\_var category: cat;
+
   * **title** : string to display
   * **var** : reference to a global variable (defined in the global section)
   * **category** : string used to «store» the operators on the UI - optional
@@ -209,7 +221,8 @@ experiment main_experiment type:gui{
 #### output
 [Output](DefiningGUIExperiment) blocks are defined in an experiment and define how to visualize a simulation (with one or more [display](DefiningDisplaysGeneralities) blocks that define separate windows). Each display can be refreshed independently by defining the facet **refresh\_every:** nb (int) (the display will be refreshed every nb steps of the simulation).
 
-Each display can include different layers (like in a GIS) :
+Each display can include different layers (like in a GIS):
+
   * Agents lists : **agents** layer\_name value: agents\_list aspect: my\_aspect;
   * Agents species : **species**  my\_species aspect: my\_aspect
   * Images: **image** layer\_name file: image\_file;

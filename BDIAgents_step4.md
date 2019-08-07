@@ -2,11 +2,13 @@
 This fourth step consists in adding emotions that will impact the gold miner agent behavior and defining the personality of the agents.
 
 ## Formulation
+
   * Definition of global emotions
   * Modification of the miner species to integrate emotions and personality
 
 ## Emotions
-The BDI architecture of GAMA gives the possibility to generate emotions and to use them in the cognition. The definition of emotions in GAMA is based on the OCC theory of emotions. According to this theory, an emotion is a valued answer to the appraisal of a situation. In GAMA an emotion is represented by a set of 5 elements :
+The BDI architecture of GAMA gives the possibility to generate emotions and to use them in the cognition. The definition of emotions in GAMA is based on the OCC theory of emotions. According to this theory, an emotion is a valued answer to the appraisal of a situation. In GAMA an emotion is represented by a set of 5 elements:
+
 * _E_: the name of the emotion felt by agent i.
 * _P_: the predicate that represents the fact about which the emotion is expressed.
 * _A_: the agent causing the emotion.
@@ -19,6 +21,7 @@ The complete description of these emotions and their creation rules can be found
 
 ## Personality
 In order to facilitate the parametrization of the BDI agents, we add the possibility to define all the parameters related to the BDI architecture through the OCEAN model, which proposes to represent the personality of a person according to five factors (correspoding to the 5 variables of the BDI agents):
+
 * _O_: represents the openness of someone (open-minded/narrow-minded).
 * _C_: represents the consciousness  of someone (act with preparations/impulsive).
 * _E_: represents the extroversion of someone (extrovert/shy).
@@ -236,6 +239,7 @@ experiment GoldBdi type: gui {
 	}
 }
 ```
+
 [Back to the start of the tutorial](BDIAgents)
   1. [Creation of the basic model: gold mines and market](GoldMinerModel_step1)
   2. [Definition of the BDI miners](GoldMinerModel_step2)

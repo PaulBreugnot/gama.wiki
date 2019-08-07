@@ -16,16 +16,19 @@ A classic paradigm to formalize the internal architecture of cognitive agents in
 The concepts of Belief-Desire-Intention can be summarized as follow for the the Gold Miner: the Miner agent has a general desire to find gold. As it is the only thing it wants at the beginning, it is its initial intention (what it is currently doing). To find gold, it wanders around (its plan is to wander). When it perceives some gold nuggets, it stores this information (it has a new belief about the existence and location of this gold nugget), and it adopts a new desire (it wants to extract the gold). When it perceives a gold nugget, the intention to find gold is put on hold and a new intention is selected (to extract gold). To achieve this intention, the plan has two steps, i.e. two new (sub)intentions: to choose a gold nugget to extract (among its known gold nuggets) and to go and take it. And so on.
 
 In GAMA, we propose a control architecture for agents based on this paradigm. This control architecture provides the agents with 3 database linked to the agent cognition:
+
 * **belief_base** (what it knows): the internal knowledge the agent has about the world or about its internal state, updated during the simulation. A belief can concern any type of information (a quantity, a location, a boolean value, etc).
 * **desire_base** (what it wants): objectives that the agent would like to accomplish, also updated during the simulation. Desires can have hierarchical links (sub/super desires) when a desire is created as an intermediary objective.
 * **intention_base** (what it is doing): what the agent has chosen to do. The current intention will determine the selected plan. Intentions can be put on hold (for example when they require a sub-intention to be achieved).
 
 In addition, the BDI architecture provides agents with three types of behavior structures
+
 * **Perception**: a perception is a function executed at each iteration to update the agent’s Belief base, to know the changes in its environment (the world, the other agents and itself). The agent can perceive other agents up to a fixed distance or inside a specific geometry. 
 * **Rule**: a rule is a function executed at each iteration to infer new desires or beliefs from the agent’s current beliefs and desires, i.e. a new desire or belief can emerge from the existing ones. 
 * **Plan**: the agent has a set of plans, which are behaviors defined to accomplish specific intentions. Plans can be instantaneous and/or persistent, and may have a priority value (that can be dynamic), used to select a plan when several possible plans are available to accomplish the same intention.
 
 To be more precise on the behavior of BDI agents (what the agent is going to do when activated), this one is composed of 10 steps (see [(Caillou et al., 2017)](https://hal.archives-ouvertes.fr/hal-01216165/document) and [(Taillandier et al., 2016)](https://hal.archives-ouvertes.fr/hal-01391002/document) for more details):
+
 1. _Perceive_: Perceptions are executed.
 1. _Rule_: Rules are executed.
 1. _Is one of my intentions achieved?_: If one of my intentions is achieved, sets the current plan to nil and removes the intention from the intention base. If the achieved intention’s super-intention is on hold, it is reactivated (its sub-intention just got completed).
@@ -39,6 +42,7 @@ To be more precise on the behavior of BDI agents (what the agent is going to do 
 
 
 The architecture introduces two new main types of variables related to cognition: 
+
 * **predicate**: a predicate unifies the representation of the information about the world. It can represent a situation, an event or an action. 
 
 * **mental_state**: it represents the element (belief, desire, intention) manipulated by the agent and the architecture to take a decision. A mental state is composed of a modality, a predicate or another mental state, a real value and a lifetime. The modality indicates the type of the mental state (e.g. a belief or a desire), the predicate indicates the fact about which is this mental state (a mental state can also be about another mental state like a belief about a belief, etc), the value has a different interpretation depending on the modality and finally, the lifetime indicate the duration of the mental state (it can be infinite).
@@ -46,6 +50,7 @@ The architecture introduces two new main types of variables related to cognition
 ## Model Definition
 ### predicates
 As a first step of the integration of the BDI agents in our model, we define a set of global predicate that will represent all the information that will be manipulated by the miner agents:
+
 * _mine_location_: represents the information about the location of a gold mine.
 * _choose_goldmine_: represents the information that the miner wants to choose a gold mine.
 * _has_gold_: represents the information that the miner has a gold nugget.
@@ -69,6 +74,7 @@ global {
 ```	
 ### skeleton of the miner species
 We then define a miner species with the _moving_ skill and the _simple_bdi_ control architecture. The miner agents have 5 variables:
+
 * _viewdist_: distance of perception of the miner agent
 * _speed_: speed of the agent
 * _mycolor_: the color of the agent (random color)
@@ -119,6 +125,7 @@ Note that the perceive statement works as the ask statement: the instructions wr
 
 ### rules
 We define two rules for the miner agents:
+
 * if the agent believes that there is somewhere at least one gold mine with gold nuggets, the agent gets the new desire to has a gold nugget with a strength of 2. 
 * if the agent believes that it has a gold nugget, the agent gets the new desire to sell the gold nugget with a strength of 3. 
 
@@ -218,6 +225,7 @@ species miner skills: [moving] control:simple_bdi {
 ```
 ## Gobal section
 We define two new global variables:
+
 * _nbminer_: number of gold miners
 * _inequality_: recomputed at each simulation step: standard deviation of the number of gold nuggets extracted per miners.
 
@@ -406,8 +414,10 @@ experiment GoldBdi type: gui {
 	}
 }
 ```
+
 [Back to the start of the tutorial](BDIAgents)
   1. [Creation of the basic model: gold mines and market](GoldMinerModel_step1)
   3. [Definition of social relations between miners](GoldMinerModel_step3)
   4. [Use of emotions and personality for the miners](GoldMinerModel_step4)
   5. [Adding norms, obligations and enforcement](GoldMinerModel_step5)
+  

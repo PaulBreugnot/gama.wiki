@@ -2,6 +2,7 @@
 This third step consists in adding social relation between agents and the possibility to share information about the known gold mines.
 
 ## Formulation
+
   * Definition of global predicates
   * Definition of the gold miner species
   * Definition of the gold miner perceptions with socialization
@@ -9,7 +10,9 @@ This third step consists in adding social relation between agents and the possib
 
 
 ## Social relation
+
 The BDI architecture of GAMA allows to define explicit social relations between agents. Based on the work of [Svennevig](http://www.jbe-platform.com/content/books/9789027299055), a social link with another agent is defined as a tuple <agent,liking, dominance, solidarity, familiarity, trust> with the following elements:
+
 * Agent: the agent concerned by the link, identified by its name.
 * Liking: a real value between -1 and 1 representing the degree of liking with the agent concerned by the link. A value of -1 indicates that the concerned agent is hated, a value of 1 indicates that the concerned agent is liked.
 * Dominance: a real value between -1 and 1 representing the degree of power exerted on the agent concerned by the link. A value of -1 indicates that the concerned agent is dominating, a value of 1 indicates that the concerned agent is dominated.
@@ -252,8 +255,10 @@ experiment GoldBdi type: gui {
 	}
 }
 ```
+
 [Back to the start of the tutorial](BDIAgents)
   1. [Creation of the basic model: gold mines and market](GoldMinerModel_step1)
   2. [Definition of the BDI miners](GoldMinerModel_step2)
   4. [Use of emotions and personality for the miners](GoldMinerModel_step4)
   5. [Adding norms, obligations and enforcement](GoldMinerModel_step5)
+  

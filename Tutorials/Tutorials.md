@@ -29,7 +29,7 @@ This tutorial introduces the use of GIS data. It is based on a mobility and dail
 
 
 ## [3D Tutorial](ThreeD)
-<a></a>
+
 This tutorial introduces the use of 3D in GAMA. In particular, it offers a quick overview of the 3D capabilities of the platform and how to integrate 3D features in models.
 
 
