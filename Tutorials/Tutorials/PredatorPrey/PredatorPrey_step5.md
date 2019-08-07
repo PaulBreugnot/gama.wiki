@@ -8,10 +8,11 @@ This fifth step Illustrates how to use parent species. Indeed,prey and predators
 
 
 ## Formulation
-  * Definition of a new generic species: generic\_species
-  * Definition of a new species: predator
-  * predator agents move randomly
-  * At each simulation step, a predator agent can eat a prey that is localized at its grid cell
+
+* Definition of a new generic species: generic\_species
+* Definition of a new species: predator
+* predator agents move randomly
+* At each simulation step, a predator agent can eat a prey that is localized at its grid cell
 
 
 
@@ -21,10 +22,11 @@ This fifth step Illustrates how to use parent species. Indeed,prey and predators
 ### parameters
 
 We add four new parameters related to predator agents:
-  * The init number of predator agents
-  * The max energy of the predator agents
-  * The energy gained by a predator agent while eating a prey agent
-  * The energy consumed by a predator agent at each time step
+
+* The init number of predator agents
+* The max energy of the predator agents
+* The energy gained by a predator agent while eating a prey agent
+* The energy consumed by a predator agent at each time step
 
 We define four new global variables in the global section:
 ```
@@ -54,21 +56,20 @@ We define a species called **generic\_species** that is the parent of the specie
 ![images/parent_species.png](resources/images/tutorials/parent_species.png)
 
 This species integrates all of the common feature between the **prey** and **predotor** species:
-  * the variables:
-    * size
-    * color
-    * max\_energy
-    * max\_transfer
-    * energy\_consum
-    * myCell
-    * energy
-
-  * the behaviors:
-    * basic\_move reflex
-    * die reflex
-
-  * the aspect:
-    * base aspect
+  
+* the variables:
+  * size
+  * color
+  * max\_energy
+  * max\_transfer
+  * energy\_consum
+  * myCell
+  * energy
+* the behaviors:
+  * basic\_move reflex
+  * die reflex
+* the aspect:
+  * base aspect
 
 ```
 species generic_species {
@@ -100,9 +101,11 @@ species generic_species {
 ```
 
 ### prey species
+
 We specialize the **prey** species from the **generic\_species** species:
-  * definition of the initial value of the agent variables
-  * definition of the eat reflex
+
+* definition of the initial value of the agent variables
+* definition of the eat reflex
 
 ```
 species prey parent: generic_species {
@@ -121,9 +124,10 @@ species prey parent: generic_species {
 
 ### predator species
 As done for the **prey** species, we specialize the **predator** species from the **generic\_species** species:
-  * definition of the initial value of the agent variables
-  * definition of a new variable **reachable\_preys** consisting in the list of prey agents contains in myCell; compute at each simulation step (when the agent is activated).
-  * definition of the eat reflex: activated when **reachable\_preys** is not empty; choose one of the element of this list, ask it to die; and update the **predator** energy.
+
+* definition of the initial value of the agent variables
+* definition of a new variable **reachable\_preys** consisting in the list of prey agents contains in myCell; compute at each simulation step (when the agent is activated).
+* definition of the eat reflex: activated when **reachable\_preys** is not empty; choose one of the element of this list, ask it to die; and update the **predator** energy.
 
 ```
 species predator parent: generic_species {
