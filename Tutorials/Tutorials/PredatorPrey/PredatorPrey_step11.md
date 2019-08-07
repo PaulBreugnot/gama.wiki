@@ -25,7 +25,7 @@ GAMA provides several ways to write a file.
 
 A first ways consist of using the statement **file** in the output section: at each simulation step, the expression given is written in the given file.
 ```
-    file file_name type: file_type data: data_to_write;
+file file_name type: file_type data: data_to_write;
 ```
 
 With:
@@ -40,7 +40,7 @@ There are 2 possible types:
 
 A second way to write file consists in using the save statement:
 ```
-   save my_data type: file_type to: file_name;  
+save my_data type: file_type to: file_name;
 ```
 With:
 
