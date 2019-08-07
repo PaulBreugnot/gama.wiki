@@ -7,7 +7,8 @@ This fourth step Illustrates how to monitor more precisely the simulation. Pract
 
 
 ## Formulation
-  * Adding of a monitor to follow the evolution of the number of prey agents
+
+* Adding of a monitor to follow the evolution of the number of prey agents
 
 
 
@@ -17,7 +18,8 @@ This fourth step Illustrates how to monitor more precisely the simulation. Pract
 
 ### global variable
 We add a new global variable:
-  * **nb\_preys** : returns, each time it is called, the current number of (live) prey agents
+
+* **nb\_preys **: returns, each time it is called, the current number of (live) prey agents
 
 To do so we use the **->{expression}** facet which returns the value of **expression**, each time it is called..
 We use as well the operator **length** that returns the number of elements in a list.
@@ -34,8 +36,9 @@ A monitor allows to follow the value of an arbitrary expression in GAML. It has 
 ```
 
 With:
-  * value: mandatory, its that value will be displayed in the monitor.
-  * refresh: bool, optional : if the expression is true, compute (default is true).
+
+* value: mandatory, its that value will be displayed in the monitor.
+* refresh: bool, optional: if the expression is true, compute (default is true).
 
 In this model, we define a monitor to follow the value of the variable **nb\_preys**:
 ```
@@ -44,8 +47,9 @@ In this model, we define a monitor to follow the value of the variable **nb\_pre
 
 ### inspector
 
-Inspectors allow to obtain informations about a species or an agent. There are two kinds of agent information features:
-  * Species browser: provides informations about all the agents of a species. Available in the Agents menu.
+Inspectors allow to obtain information about a species or an agent. There are two kinds of agent information features:
+
+* Species browser: provides informations about all the agents of a species. Available in the Agents menu.
 
 ![images/browser_table.png](resources/images/tutorials/browser_table.png)
 
