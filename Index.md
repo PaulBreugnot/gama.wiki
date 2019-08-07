@@ -80,8 +80,5 @@
 ----
 
 ## Other concepts
-[scheduling](RuntimeConcepts#Scheduling_of_Agents ), [step](RuntimeConcepts#Agents_Step), [Key concepts](KeyConcepts),
-[KeyConcepts#Vocabulary_correspondance_with_the_agent-based_paradigm_as_in_Ne
-correspondance GAMA Netlogo], [operators statements type
-species](KeyConcepts#Translation_into_a_concrete_syntax)
+[scheduling](RuntimeConcepts#schedule-agents), [step](RuntimeConcepts#Agents_Step), [Key concepts](KeyConcepts), [operators statements type species](KeyConcepts#Translation_into_a_concrete_syntax)
 
