@@ -1,13 +1,9 @@
 # 2. Charts
-This step Illustrates how define monitors and charts in GAMA. In addition, it illustrates how to define a stopping condition for the simulation.
-
-
-
-
-
+This step Illustrates how to define monitors and charts in GAMA. In addition, it illustrates how to define a stopping condition for the simulation.
 
 
 ## Formulation
+
   * Definition of new global variables: current\_hour, nb\_people\_infected, nb\_people\_not\_infected, infected\_rate
   * Definition of a monitor to follow the current hour and the nb of people infected
   * Definition of a series chart to follow the number of people infected and not infected
@@ -25,6 +21,7 @@ This step Illustrates how define monitors and charts in GAMA. In addition, it il
 In order to define dynamic variable able to update itself, we use the **update** facet of variable definition.
 Indeed, at each simulation step, all the agents (and the world agent) apply for each dynamic variable (in their definition order) its update expression.
 We define 4 new variables:
+
   * **current hour** (int) : current simulation step (**cycle**) / 60 mod 24
   * **nb\_people\_infected** (int): nb of people with is\_infected = true (use of the **list count condition** operator that count the number of elements of the list for which the condition is true)
   * **nb\_people\_not\_infected** (int): nb\_people - nb of people infected
@@ -41,28 +38,28 @@ global{
 ```
 ### stopping condition
 
-We add a new reflex that stops the simulation if the **infected\_rate** is equal to 1. To stop the simulation, we apply the **halt** action.
+We add a new reflex that stops the simulation if the **infected\_rate** is equal to 1. To stop the simulation, we use the `pause` action.
 
 ```
 global {
    ...
         reflex end_simulation when: infected_rate = 1.0 {
-		do halt;
+		do pause;
 	}
 }
 ```
 
-Note that it would have been possible to use the **pause** action that pauses the simulation instead of the **halt** action that stops the simulation.
-
 ### monitor
+
 A monitor allows to follow the value of an arbitrary expression in GAML. It has to be defined in an output section. A monitor is defined as follows:
 ```
       monitor monitor_name value: an_expression refresh:every(nb_steps);
 ```
 
 With:
+
   * value: mandatory, its value will be displayed in the monitor.
-  * refresh: bool, optional : if the expression is true, compute (default is true).
+  * refresh: bool, optional: if the expression is true, compute (default is true).
 
 In this model, we define 2 monitors to follow the value of the variable **current\_hour** and **infected\_rate**:
 ```
@@ -79,11 +76,12 @@ experiment main_experiment type:gui{
 ### chart
 
 GAMA can display various chart types:
+
   * Time series
   * Pie charts
   * Histograms
 
-A chart must be defined in a display : it behaves exactly like any other layer.
+A chart must be defined in a display: it behaves exactly like any other layer.
 Definition of a chart :
 
 ```
@@ -92,14 +90,15 @@ chart chart_name type: chart_type  {
 }
 ```
 
-The data to draw are define inside the chart block:
+The data to draw are defined inside the chart block:
 
 ```
-     data data_legend value: data_value
+data data_legend value: data_value
 ```
 
 We add a new display called **chart** refresh every 10 simulation steps.
 Inside this display, we define a chart of type _series_:
+
   * "Species evolution"; background : white; size : {1, 0.5}; position : {0, 0}
     * data1: susceptible; color : green
     * data2: infected; color : red
@@ -148,7 +147,7 @@ global{
 		}
 	}
 	reflex end_simulation when: infected_rate = 1.0 {
-		do halt;
+		do pause;
 	}
 }
 
