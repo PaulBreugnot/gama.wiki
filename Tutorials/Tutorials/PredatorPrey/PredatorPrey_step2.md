@@ -10,10 +10,11 @@ This second steps present the idea of environment or topological space. Defining
 
 
 ## Formulation
-  * Definition of a grid (for the vegetation)
-  * Definition of a dynamic for each cell (food production)
-  * Display of the cell color according to the quantity of food
-  * Localization of the prey agents on the cells (at its center)
+
+* Definition of a grid (for the vegetation)
+* Definition of a dynamic for each cell (food production)
+* Display of the cell color according to the quantity of food
+* Localization of the prey agents on the cells (at its center)
 
 
 
@@ -23,7 +24,7 @@ This second steps present the idea of environment or topological space. Defining
 
 ### grid
 
-In GAMA, grids are specific agent species with a particular topology. First, a grid allow yet constrains the movement of other (moving) agents but they can have variables and behaviors.
+In GAMA, grids are specific agent species with a particular topology. First, a grid allows yet constrains the movement of other (moving) agents but they can have variables and behaviors.
 
 A grid is defined as follows:
 ```
@@ -33,16 +34,18 @@ A grid is defined as follows:
 ```
 
 With:
-  * width : number of cells along x-axis
-  * height : number of cells along y-axis
-  * neighbors : neighborhood type (4 - Von Neumann, 6 - hexagon or 8 - Moore)
+
+* width : number of cells along x-axis
+* height : number of cells along y-axis
+* neighbors : neighborhood type (4 - Von Neumann, 6 - hexagon or 8 - Moore)
 
 In our model, we define a grid species, called **vegetation\_cell** composed of 50x50 cells and with a Von Neumann neighborhood.
 In order for each grid agents (or cell of the grid) to represent the vegetation, we provide them with four variables:
-  * _maxFood_ : maximum food that a cell can contain -> type: _float_ ; init value: 1.0
-  * _foodProd_ : food produced at each simulation step -> type: _float_ ; init value: random number between 0 and 0.01
-  * _food_ : current quantity of food -> type: _float_ ; init value: random number between 0 and 1.0; at each simulation step : food <- food + foodProd
-  * _color_ : color of the cell -> type: _rgb_ ; init value: color computed according to the food value: more the food value is close to 1.0, greener the color is, more the food value is close to 0,  whiter the color is; update : computation of the new color depending on the current level of food (at each simulation step).
+
+* _maxFood_ : maximum food that a cell can contain -> type: _float_ ; init value: 1.0
+* _foodProd_ : food produced at each simulation step -> type: _float_ ; init value: random number between 0 and 0.01
+* _food_ : current quantity of food -> type: _float_ ; init value: random number between 0 and 1.0; at each simulation step : food <- food + foodProd
+* _color_ : color of the cell -> type: _rgb_ ; init value: color computed according to the food value: more the food value is close to 1.0, greener the color is, more the food value is close to 0,  whiter the color is; update : computation of the new color depending on the current level of food (at each simulation step).
 
 The **update** facet allows to give a behavior to the agents. Indeed, at each simulation step, each agent is activated (by default, in a random order) and first applies for each dynamic variable (in their definition order) its update expression. In the present case, it allows us to link the displayed color of the cell to its food level.
 ```
@@ -55,12 +58,13 @@ The **update** facet allows to give a behavior to the agents. Indeed, at each si
 ```
 
 There are several ways to define colors in GAML:
-  * the simplest way consists in using the symbol _#_ + the color name (for a limited set of  [colors](Index#Constants_and_colors)):
+
+* the simplest way consists in using the symbol _#_ + the color name (for a limited set of  [colors](Index#Constants_and_colors)):
 ```
    #blue
    #red
 ```
-  * Another way consists in defining the 3 rgb integer values: rgb(red, green, blue) with red, green and blue between 0 and 255 (as we used in the current model.
+* Another way consists in defining the 3 rgb integer values: rgb(red, green, blue) with red, green and blue between 0 and 255 (as we used in the current model.
 ```
    rgb(0,0,0) : black ; rgb(255,255,255) : white
    rgb(255,0,0) : red ;  rgb(0,255,0) : green ;  rgb(0,0,255) : blue
@@ -90,7 +94,7 @@ species prey {
 ```
 
 ### display
-In order to visualize the vegetation , we need to add it to the display. We use for that the statement **grid** with the optional facet **lines** to draw the border of the cells. Note that grid agents have built-in aspect thus it is not necessary to define one.
+In order to visualize the vegetation, we need to add it to the display. We use for that the statement **grid** with the optional facet **lines** to draw the border of the cells. Note that grid agents have built-in aspect thus it is not necessary to define one.
 ```
    output {
       display main_display {
