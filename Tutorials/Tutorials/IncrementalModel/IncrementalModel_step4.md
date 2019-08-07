@@ -8,6 +8,7 @@ This step illustrates how load a graph and use it for the displacement of our sp
 
 
 ## Formulation
+
   * definition of a global graph to represent the road network
   * definition of a new global variable: **staying\_coeff** to represent the fact that people move more near 9h, 12h and 18h
   * definition of two new variables for the people agents: **target** and **staying\_counter**
@@ -24,6 +25,7 @@ This step illustrates how load a graph and use it for the displacement of our sp
 
 ### global variables
 We define two new global variables:
+
   * **road\_network** (graph) : represents the graph that will be built from the road network
   * **staying\_coeff** (float) : represents the fact that people have more chance to move from their current building near 9h (go to work), 12h (lunch time) and 18h (go home). This variable is updated at each simulation step (use of the **update** facet).
 
@@ -38,6 +40,7 @@ abs(current_hour - 18)]));
 ```
 
 ### initialization
+
 We need to compute from the **road** agents, a graph for the moving of the **people** agents. The operator **as\_edge\_graph** allows to do that. It automatically builds from a set of agents or geometries a graph where the agents are the edges of the graph, a node represent the extremities of the agent geometry. The weight of each edge corresponds to the length of the road.
 ```
 global {
@@ -53,6 +56,7 @@ global {
 
 ### people agent
 First, we add two new variables for the people agents:
+
   * **target** (point): the target location that the people want to reach (a point inside a building)
   * **staying\_counter** (int): the number of cycles since the agent arrived at its building
 
@@ -124,7 +128,7 @@ global {
 		}
 	}
 	reflex end_simulation when: infected_rate = 1.0 {
-		do halt;
+		do pause;
 	}
 }
 
