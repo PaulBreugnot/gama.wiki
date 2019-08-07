@@ -137,7 +137,7 @@ experiment GoldBdi type: gui {
 ```
 
 [Back to the start of the tutorial](BDIAgents)
-  1. [Definition of the BDI miners](GoldMinerModel_step2)
-  1. [Definition of social relations between miners](GoldMinerModel_step3)
-  1. [Use of emotions and personality for the miners](GoldMinerModel_step4)
-  1. [Adding norms, obligations and enforcement](GoldMinerModel_step5)
+  1. [Definition of the BDI miners](BDIAgents_step2)
+  1. [Definition of social relations between miners](BDIAgents_step3)
+  1. [Use of emotions and personality for the miners](BDIAgents_step4)
+  1. [Adding norms, obligations and enforcement](BDIAgents_step5)
