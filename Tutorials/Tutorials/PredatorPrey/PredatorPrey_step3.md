@@ -2,15 +2,12 @@
 This third step Illustrates how to define the behaviors of prey agents and the concept of spatial topology.
 
 
-
-
-
-
 ## Formulation
-  * Random movement of the prey agents to a distance of 2 cells (Von Neumann neighborhood)
-  * At each step, the prey agents loss energy
-  * At each step, the prey agents eat food if there is food on the cell on which they are localized (with a max of max\_transfer) and gain energy
-  * If a prey agent has no more energy, it dies
+
+* Random movement of the prey agents to a distance of 2 cells (Von Neumann neighborhood)
+* At each step, the prey agents loss energy
+* At each step, the prey agents eat food if there is food on the cell on which they are localized (with a max of max\_transfer) and gain energy
+* If a prey agent has no more energy, it dies
 
 
 
@@ -18,11 +15,12 @@ This third step Illustrates how to define the behaviors of prey agents and the c
 
 ## Model Definition
 
-### parameters
+### Parameters
 To define a behavior for the prey agents we add them three new parameters:
-  * The max energy of the prey agents
-  * The maximum energy that can a prey agent consume from vegetation per tick
-  * The energy used by a prey agent at each time step
+
+* The max energy of the prey agents
+* The maximum energy that can a prey agent consume from vegetation per tick
+* The energy used by a prey agent at each time step
 
 As we consider these parameters to be global to all prey, we define them in the  global section as follows:
 
@@ -51,10 +49,11 @@ We add a new variable for the vegetation\_cell grid called **neighbors**, that c
 ```
 
 Note that the result of the operator **neighbors\_at dist** depends on the type of topology of the agent applying this operator:
-  * For a grid topology (grid species), the operator returns the neighbor cells (with a Von Neumann or Moore neighborhood).
-  * For a continuous topology, the operator returns the list of agents of which the shape is located at a distance equals or inferior _dist_ meters to the agent shape.
 
-Also note the use of the [self](PseudoVariables#self) pseudo variable which is a reference to the agent currently executing the statement
+* For a grid topology (grid species), the operator returns the neighbor cells (with a Von Neumann or Moore neighborhood).
+* For a continuous topology, the operator returns the list of agents of which the shape is located at a distance equals or inferior _dist_ meters to the agent shape.
+
+Also, note the use of the [self](PseudoVariables#self) pseudo variable which is a reference to the agent currently executing the statement
 
 ## Prey agents
 
@@ -78,12 +77,12 @@ species prey {
 }    
 ```
 
-In order to define the movement behaviour of a prey we will add a **reflex**. A reflex is a block of statements (that can be defined in global or any species) that will be automatically executed at each simulation step if its condition is true, it is defined as follows:
+In order to define the movement behaviour of a prey we will add a `reflex`. A reflex is a block of statements (that can be defined in global or any species) that will be automatically executed at each simulation step if its condition is true, it is defined as follows:
 ```
    reflex reflex_name when: condition {...}
 ```
 
-The **when** facet is optional: when it is omitted, the reflex is activated at each time step. Note that if several reflexes are defined for a species, the reflexes will be activated following their definition order.
+The `when:` facet is optional: when it is omitted, the reflex is activated at each time step. Note that if several reflexes are defined for a species, the reflexes will be activated following their definition order.
 
 We define a first reflex called **basic\_move** that allows the prey agents to choose (randomly) a new vegetation\_cell in the neighborhood of my\_cell and to move to this cell.
 ```
@@ -96,7 +95,7 @@ species prey {
 }
 ```
 
-We define a second reflex called **eat** that will only be activated when there is food in my\_cell and that will allows the prey agents to eat food and gain energy. In order to store the energy gain by the eating (that is equals to the minimum between the **max\_transfer** value and the quantity of food available in **myCell**), we define a local variable called **energy\_transfer**.  A local variable is a variable that will only exist within this block: once it has been executed, the variable is forgotten. To define it, we have to use the following statement:
+We define a second reflex called **eat** that will only be activated when there is food in my\_cell and that will allow the prey agents to eat food and gain energy. In order to store the energy gain by the eating (that is equals to the minimum between the **max\_transfer** value and the quantity of food available in **myCell**), we define a local variable called **energy\_transfer**.  A local variable is a variable that will only exist within this block: once it has been executed, the variable is forgotten. To define it, we have to use the following statement:
 ```
 var_type var_name <- value; 
 ```
@@ -124,16 +123,18 @@ species prey {
 ```
 
 Note that an action is a capability available to the agents of a species (what they can do). It is a block of statements that can be used and reused whenever needed. Some actions, called primitives, are directly coded in Java: for instance, the **die** action defined for all the agents.
-  * An action can accept arguments. For instance, write takes an argument called message.
-  * An action can return a result.
+
+* An action can accept arguments. For instance, write takes an argument called message.
+* An action can return a result.
 
 There are two ways to call an action: using a statement or as part of an expression
-  * for actions that do not return a result:
+
+* for actions that do not return a result:
 ```
 do action_name arg1: v1 arg2: v2;
 ```
 
-  * for actions that return a result:
+* for actions that return a result:
 ```
 my_var <- self action_name (arg1:v1, arg2:v2);
 ```
