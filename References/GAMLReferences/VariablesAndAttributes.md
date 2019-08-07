@@ -40,33 +40,40 @@ species animal {
 }
 ```
 
-  * **Species declaration**
+### Species declaration
 
-> Everywhere in the species declaration, we are able to directly name and use:
-    * `time`, a global built-in variable,
-    * `energy` and `age_in_years`, the two species attributes.
-> Nevertheless, in the species declaration, but outside of the action `eat` and the reflex `feed`, we **cannot** name the variables:
-    * `amount`, the argument of `eat` action,
-    * `gain`, a local variable defined into the `eat` action,
-    * `food_found`, the local variable defined into the `feed` reflex.
+Everywhere in the species declaration, we are able to directly name and use:
+* `time`, a global built-in variable,
+* `energy` and `age_in_years`, the two species attributes.
 
-  * **`Eat` action declaration**
-> In the `eat` action declaration, we can directly name and use:
-    * `time`, a global built-in variable,
-    * `energy` and `age_in_years`, the two species attributes,
-    * `amount`, which is an argument to the action `eat`,
-    * `gain`, a temporary variable within the action.
-> We **cannot** name and use the variables:
-    * `food_found`, the local variable defined into the `feed` reflex.
+Nevertheless, in the species declaration, but outside of the action `eat` and the reflex `feed`, we **cannot** name the variables:
 
-  * **`feed` reflex declaration**
-> Similarly, in the `feed` reflex declaration, we can directly name and use:
-    * `time`, a global built-in variable,
-    * `energy` and `age_in_years`, the two species variables,
-    * `food_found`, the local variable defined into the reflex.
-> But we **cannot** access to variables:
-    * `amount`, the argument of `eat` action,
-    * `gain`, a local variable defined into the `eat` action.
+* `amount`, the argument of `eat` action,
+* `gain`, a local variable defined into the `eat` action,
+* `food_found`, the local variable defined into the `feed` reflex.
+
+### `Eat` action declaration
+In the `eat` action declaration, we can directly name and use:
+
+* `time`, a global built-in variable,
+* `energy` and `age_in_years`, the two species attributes,
+* `amount`, which is an argument to the action `eat`,
+* `gain`, a temporary variable within the action.
+
+We **cannot** name and use the variables:
+
+* `food_found`, the local variable defined into the `feed` reflex.
+
+### `feed` reflex declaration
+Similarly, in the `feed` reflex declaration, we can directly name and use:
+* `time`, a global built-in variable,
+* `energy` and `age_in_years`, the two species variables,
+* `food_found`, the local variable defined into the reflex.
+
+But we **cannot** access to variables:
+
+* `amount`, the argument of `eat` action,
+* `gain`, a local variable defined into the `eat` action.
 
 
 
@@ -105,15 +112,15 @@ species animal {
 }
 ```
 
-In this example, agent\_to\_feed.energy, myself.energy and each.energy show different remote accesses to the attribute energy. The dotted notation used here can be employed in assignments as well. For instance, an action allowing two agents to exchange their energy could be defined as:
+In this example, `agent_to_feed.energy`, `myself.energy` and `each.energy` show different remote accesses to the attribute energy. The dotted notation used here can be employed in assignments as well. For instance, an action allowing two agents to exchange their energy could be defined as:
 
 ```
 action random_exchange {//exchanges our energy with that of the closest agent
-     animal one_agent <- agent_closest_to (self)/>
-     float temp  <-one_agent.energy; // temporary storage of the agent's energy
+     animal one_agent <- agent_closest_to (self);
+     float temp <- one_agent.energy; // temporary storage of the agent's energy
      one_agent.energy <- energy; // assignment of the agent's energy with our energy
      energy <- temp;
 }
 ```
-
+.
 
