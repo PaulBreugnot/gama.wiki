@@ -20,12 +20,14 @@ This 10th step Illustrates how to define charts.
 ### output
 
 GAMA can display various chart types:
+
   * Time series
   * Pie charts
   * Histograms
 
 A chart must be defined in a display : it behaves exactly like any other layer.
-Definition of a chart :
+
+Definition of a chart:
 
 ```
 chart chart_name type: chart_type  {
@@ -41,6 +43,7 @@ The data to draw are define inside the chart block as follow:
 
 We add a new display called **Population\_information** that refreshes every 5 simulation steps.
 Inside this display, we define 3 charts: one of type _series_ (i.e. time series chart), two of type _histogram_ :
+
   * "Species evolution"; background : white; size : {1, 0.5}; position : {0, 0}
     * data1: number\_of\_preys; color : blue
     * data2: number\_of\_predator; color : red
