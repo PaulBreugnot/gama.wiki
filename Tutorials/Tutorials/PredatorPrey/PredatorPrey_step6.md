@@ -1,17 +1,13 @@
 # 6. Breeding
-So far we created agents only during the initialisation of the simulation. In this sixth step we Illustrate how to create new agents during a simulation of a dynamic species.
-
-
-
-
+So far we created agents only during the initialisation of the simulation. In this sixth step, we Illustrate how to create new agents during a simulation of a dynamic species.
 
 
 
 ## Formulation
-  * Adding of a reproduce action of the prey and predator agents:
-    * When a agent has energy enough, it has a certain probability to have a certain number of offspring
-    * The energy of the offspring is equal to the parent energy divided by the number of offspring
-    * The parent get the same energy as its offspring
+* Adding of a reproduce action of the prey and predator agents:
+  * When a agent has energy enough, it has a certain probability to have a certain number of offspring
+  * The energy of the offspring is equal to the parent energy divided by the number of offspring
+  * The parent get the same energy as its offspring
 
 
 
@@ -21,12 +17,13 @@ So far we created agents only during the initialisation of the simulation. In th
 ### parameters
 
 We add six new parameters related to breeding:
-  * The reproduction probability for prey agents
-  * The max number of offspring for prey agents
-  * The minimum energy to reproduce for prey agents
-  * The reproduction probability for predator agents
-  * The max number of offspring for predator agents
-  * The minimum energy to reproduce for predator agents
+
+* The reproduction probability for prey agents
+* The max number of offspring for prey agents
+* The minimum energy to reproduce for prey agents
+* The reproduction probability for predator agents
+* The max number of offspring for predator agents
+* The minimum energy to reproduce for predator agents
 
 We define six new global variables in the global section:
 ```
@@ -53,23 +50,25 @@ We define then the six corresponding parameters in the experiment:
 
 ### parent species
 We add three new variables for the **generic\_species**:
-  * proba\_reproduce
-  * nb\_max\_offsprings
-  * energy\_reproduce
+
+* proba\_reproduce
+* nb\_max\_offsprings
+* energy\_reproduce
 
 We add as well a new reflex called **reproduce**:
-  * this reflex is activated only when:
-    * the energy of the agent is greater or equals to energy\_reproduce
-    * AND according to the probability proba\_reproduce: for this second condition, we use the **flip(proba)** operator that returns _true_ according to the probability proba (_false_ otherwise).
+  
+* this reflex is activated only when:
+  * the energy of the agent is greater or equals to energy\_reproduce
+  * AND according to the probability proba\_reproduce: for this second condition, we use the **flip(proba)** operator that returns _true_ according to the probability proba (_false_ otherwise).
 
 
-  * this reflex creates **nb\_offsprings** (random number between 1 and nb\_max\_offsprings) new agent of species the species of the agent using the create statement: we use a species casting operator on the current agent.
-    * the created agents are initialized as follows:
-      * myCell: myCell of the agent creating the agents
-      * location: location of myCell
-      * energy: energy of the agent creating the agents (use of keyword **[myself](PseudoVariables#myself)**) divided by the number of offsprings.
+* this reflex creates **nb\_offsprings** (random number between 1 and nb\_max\_offsprings) new agent of species the species of the agent using the create statement: we use a species casting operator on the current agent.
+  * the created agents are initialized as follows:
+    * myCell: myCell of the agent creating the agents
+    * location: location of myCell
+    * energy: energy of the agent creating the agents (use of keyword **[myself](PseudoVariables#myself)**) divided by the number of offsprings.
 
-  * after the agent creation, the reflex updates the energy value of the current agent with the value: energy / nb\_offsprings
+* after the agent creation, the reflex updates the energy value of the current agent with the value: energy / nb\_offsprings
 
 ```
    species generic_species {
@@ -90,13 +89,15 @@ We add as well a new reflex called **reproduce**:
    }
 ```
 
-Note that two keywords can be used to make explicit references to some agents :
-  * The agent that is currently executing the statements inside the block (for example a newly created agent): **self**
-  * The agent that is executing the statement that contains this block (for instance, the agent that has called the create statement): **myself**
+Note that two keywords can be used to make explicit references to some agents:
+
+* The agent that is currently executing the statements inside the block (for example a newly created agent): **self**
+* The agent that is executing the statement that contains this block (for instance, the agent that has called the create statement): **myself**
 
 ### prey species
 We specialize the **prey** species from the **generic\_species** species:
-  * definition of the initial value of the agent variables
+
+* definition of the initial value of the agent variables
 
 ```
    species prey parent: generic_species {
@@ -110,7 +111,8 @@ We specialize the **prey** species from the **generic\_species** species:
 
 ### predator species
 As done for the **prey** species, we specialize the **predator** species from the **generic\_species** species:
-  * definition of the initial value of the agent variables
+
+* definition of the initial value of the agent variables
 
 ```
    species predator parent: generic_species {
