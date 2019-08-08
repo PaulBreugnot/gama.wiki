@@ -5,6 +5,7 @@
  ummisco.gaml.extensions.sound
 
 ## Table of Contents
+
 ### Operators
 
 
@@ -54,6 +55,7 @@ Allows to pause the sound output
 
 
 #### Embedments
+
 * The `pause_sound` statement is of type: **Sequence of statements or action**
 * The `pause_sound` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `pause_sound` statement embeds statements: 
@@ -75,6 +77,7 @@ Allows to resume the sound output
 
 
 #### Embedments
+
 * The `resume_sound` statement is of type: **Sequence of statements or action**
 * The `resume_sound` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `resume_sound` statement embeds statements: 
@@ -87,9 +90,9 @@ Allows to resume the sound output
 ### start_sound 
 #### Facets 
   
-  * **`source`** (string): The path to music file. This path is relative to the path of the model.
-  * `mode` (an identifier), takes values in: {overwrite, ignore}: Mode of 
-  * `repeat` (boolean):  
+* **`source`** (string): The path to music file. This path is relative to the path of the model.
+* `mode` (an identifier), takes values in: {overwrite, ignore}: Mode of 
+* `repeat` (boolean):  
  	
 #### Definition
 
@@ -99,6 +102,7 @@ Allows to start the sound output
 
 
 #### Embedments
+
 * The `start_sound` statement is of type: **Sequence of statements or action**
 * The `start_sound` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `start_sound` statement embeds statements: 
@@ -120,6 +124,7 @@ Allows to stop the sound output
 
 
 #### Embedments
+
 * The `stop_sound` statement is of type: **Sequence of statements or action**
 * The `stop_sound` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `stop_sound` statement embeds statements: 	
