@@ -2,20 +2,20 @@
 This second step consists in defining the gold miner agents using the GAMA BDI architecture.
 
 ## Formulation
-  * Definition of global predicates
-  * Definition of the gold miner species
-  * Definition of the gold miner perceptions
-  * Definition of the gold miner rules
-  * Definition of the gold miner plans
-  * Creation and display of the gold miners
+* Definition of global predicates
+* Definition of the gold miner species
+* Definition of the gold miner perceptions
+* Definition of the gold miner rules
+* Definition of the gold miner plans
+* Creation and display of the gold miners
 
 
 ## BDI agents
 A classic paradigm to formalize the internal architecture of cognitive agents in Agent-Oriented Software Engineering is the BDI (Belief-Desire-Intention) paradigm. This paradigm, based on the philosophy of action [(Bratman, 1987)](https://philpapers.org/rec/braipa), allows to design expressive and realistic agents. 
 
-The concepts of Belief-Desire-Intention can be summarized as follow for the the Gold Miner: the Miner agent has a general desire to find gold. As it is the only thing it wants at the beginning, it is its initial intention (what it is currently doing). To find gold, it wanders around (its plan is to wander). When it perceives some gold nuggets, it stores this information (it has a new belief about the existence and location of this gold nugget), and it adopts a new desire (it wants to extract the gold). When it perceives a gold nugget, the intention to find gold is put on hold and a new intention is selected (to extract gold). To achieve this intention, the plan has two steps, i.e. two new (sub)intentions: to choose a gold nugget to extract (among its known gold nuggets) and to go and take it. And so on.
+The concepts of Belief-Desire-Intention can be summarized as follow for the Gold Miner: the Miner agent has a general desire to find gold. As it is the only thing it wants at the beginning, it is its initial intention (what it is currently doing). To find gold, it wanders around (its plan is to wander). When it perceives some gold nuggets, it stores this information (it has a new belief about the existence and location of this gold nugget), and it adopts a new desire (it wants to extract the gold). When it perceives a gold nugget, the intention to find gold is put on hold and a new intention is selected (to extract gold). To achieve this intention, the plan has two steps, i.e. two new (sub)intentions: to choose a gold nugget to extract (among its known gold nuggets) and to go and take it. And so on.
 
-In GAMA, we propose a control architecture for agents based on this paradigm. This control architecture provides the agents with 3 database linked to the agent cognition:
+In GAMA, we propose a control architecture for agents based on this paradigm. This control architecture provides the agents with 3 databases linked to the agent cognition:
 
 * **belief_base** (what it knows): the internal knowledge the agent has about the world or about its internal state, updated during the simulation. A belief can concern any type of information (a quantity, a location, a boolean value, etc).
 * **desire_base** (what it wants): objectives that the agent would like to accomplish, also updated during the simulation. Desires can have hierarchical links (sub/super desires) when a desire is created as an intermediary objective.
@@ -23,29 +23,29 @@ In GAMA, we propose a control architecture for agents based on this paradigm. Th
 
 In addition, the BDI architecture provides agents with three types of behavior structures
 
-* **Perception**: a perception is a function executed at each iteration to update the agent’s Belief base, to know the changes in its environment (the world, the other agents and itself). The agent can perceive other agents up to a fixed distance or inside a specific geometry. 
-* **Rule**: a rule is a function executed at each iteration to infer new desires or beliefs from the agent’s current beliefs and desires, i.e. a new desire or belief can emerge from the existing ones. 
+* **Perception**: a perception is a function executed at each iteration to update the agent's Belief base, to know the changes in its environment (the world, the other agents and itself). The agent can perceive other agents up to a fixed distance or inside a specific geometry. 
+* **Rule**: a rule is a function executed at each iteration to infer new desires or beliefs from the agent's current beliefs and desires, i.e. a new desire or belief can emerge from the existing ones. 
 * **Plan**: the agent has a set of plans, which are behaviors defined to accomplish specific intentions. Plans can be instantaneous and/or persistent, and may have a priority value (that can be dynamic), used to select a plan when several possible plans are available to accomplish the same intention.
 
 To be more precise on the behavior of BDI agents (what the agent is going to do when activated), this one is composed of 10 steps (see [(Caillou et al., 2017)](https://hal.archives-ouvertes.fr/hal-01216165/document) and [(Taillandier et al., 2016)](https://hal.archives-ouvertes.fr/hal-01391002/document) for more details):
 
 1. _Perceive_: Perceptions are executed.
 1. _Rule_: Rules are executed.
-1. _Is one of my intentions achieved?_: If one of my intentions is achieved, sets the current plan to nil and removes the intention from the intention base. If the achieved intention’s super-intention is on hold, it is reactivated (its sub-intention just got completed).
+1. _Is one of my intentions achieved?_: If one of my intentions is achieved, sets the current plan to nil and removes the intention from the intention base. If the achieved intention's super-intention is on hold, it is reactivated (its sub-intention just got completed).
 1. _Do I keep the current intention?_: To take into account the environment instability, an intention-persistence coefficient is applied: with this probability, the current intention is removed from the intention stack. 
 1. _Do I have a current plan?_: If I have a current plan, just execute it. Similarly to intentions, a plan-persistence coefficient is defined: with this probability, the current plan is just dropped.
 1. _Choose a desire as new current intention_: If the current intention is on hold (or the intention base is empty), choose a desire as new current intention. The new selected intention is the desire with higher priority.
 1. _Choose a plan as a new current plan_: The new current plan is selected among the plans compatible with the current intention (and if their activation condition is checked) and with the highest priority.
 1. _Execute the plan_: The current plan is executed.
 1. _Is my plan finished?_: To allow persistent plans, a plan may have a termination condition. If it is not reached, the same plan will be kept for the next iteration.
-1. _Was my plan instantaneous?_: Most agent based simulation frameworks (GAMA included) are synchronous frameworks using steps. One consequence is that it may be useful to apply several plans during one single step. For example, if a step represents a day or a year, it would be unrealistic for an agent to spend one step to apply a plan like "choose a destination". This kind of plans (mostly reasoning plans) can be defined as instantaneous: in this case a new thinking loop is applied during the same agent step.
+1. _Was my plan instantaneous?_: Most agent-based simulation frameworks (GAMA included) are synchronous frameworks using steps. One consequence is that it may be useful to apply several plans during one single step. For example, if a step represents a day or a year, it would be unrealistic for an agent to spend one step to apply a plan like "choose a destination". This kind of plans (mostly reasoning plans) can be defined as instantaneous: in this case a new thinking loop is applied during the same agent step.
 
 
 The architecture introduces two new main types of variables related to cognition: 
 
 * **predicate**: a predicate unifies the representation of the information about the world. It can represent a situation, an event or an action. 
 
-* **mental_state**: it represents the element (belief, desire, intention) manipulated by the agent and the architecture to take a decision. A mental state is composed of a modality, a predicate or another mental state, a real value and a lifetime. The modality indicates the type of the mental state (e.g. a belief or a desire), the predicate indicates the fact about which is this mental state (a mental state can also be about another mental state like a belief about a belief, etc), the value has a different interpretation depending on the modality and finally, the lifetime indicate the duration of the mental state (it can be infinite).
+* **mental_state**: it represents the element (belief, desire, intention) manipulated by the agent and the architecture to take a decision. A mental state is composed of a modality, a predicate or another mental state, a real value and a lifetime. The modality indicates the type of the mental state (e.g. a belief or a desire), the predicate indicates the fact about which is this mental state (a mental state can also be about another mental state like a belief about a belief, etc), the value has a different interpretation depending on the modality and finally, the lifetime indicates the duration of the mental state (it can be infinite).
 
 ## Model Definition
 ### predicates
