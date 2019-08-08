@@ -47,7 +47,7 @@ GAMA 1.6.1 improves many features over version 1.6:
 
 Documentation:
 
-* Available [online](Overview)
+* [Documentation in PDF](https://github.com/gama-platform/gama/wiki/Content/resources/pdf/GAMAv17.pdf)
 
 
 ![images/splash_1_61.png](resources/images/splashscreens/splash_1_61.png)
@@ -67,7 +67,7 @@ This version introduced many features over 1.5.1:
 
 Documentation:
 
-* [Documentation in PDF](https://github.com/gama-platform/gama/wiki/Content/ressources/pdf/GAMAv16.pdf)
+* [Documentation in PDF](https://github.com/gama-platform/gama/wiki/Content/resources/pdf/GAMAv161.pdf)
 
 
 ![images/splash_1_6.png](resources/images/splashscreens/splash_1_6.png)
@@ -93,7 +93,7 @@ Version 1.5.1 improved some features of 1.5:
 
 Documentation:
 
-* [Documentation in PDF](https://github.com/gama-platform/gama/wiki/Content/ressources/pdf/GAMAv151.pdf)
+* [Documentation in PDF](https://github.com/gama-platform/gama/wiki/Content/resources/pdf/GAMAv151.pdf)
 
 
 ![images/splash_1_5.png](resources/images/splashscreens/splash_1_5.png)
@@ -118,7 +118,7 @@ Key points:
 
 Documentation:
 
-* [Documentation in PDF](https://github.com/gama-platform/gama/wiki/Content/ressources/pdf/GAMAv14.pdf)
+* [Documentation in PDF](https://github.com/gama-platform/gama/wiki/Content/resources/pdf/GAMAv14.pdf)
 
 
 ![images/splash_1_4.png](resources/images/splashscreens/splash_1_4.png)
@@ -140,7 +140,7 @@ Key points:
 
 Documentation:
 
-* [Documentation in PDF](https://github.com/gama-platform/gama/wiki/Content/ressources/pdf/GAMAv13.pdf)
+* [Documentation in PDF](https://github.com/gama-platform/gama/wiki/Content/resources/pdf/GAMAv13.pdf)
 
 
 ![images/splash_1_3.png](resources/images/splashscreens/splash_1_3.png)
@@ -160,7 +160,7 @@ Key points:
 
 Documentation:
 
-* [Guidebook of GAMA 1.1](https://github.com/gama-platform/gama/wiki/Content/ressources/pdf/GAMAv11.pdf)
+* [Guidebook of GAMA 1.1](https://github.com/gama-platform/gama/wiki/Content/resources/pdf/GAMAv11.pdf)
 * [Training session on GAMA 1.1 (Hanoi)](TrainingSessionHanoi2009)
 
 
