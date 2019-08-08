@@ -122,5 +122,5 @@ action random_exchange {//exchanges our energy with that of the closest agent
      energy <- temp;
 }
 ```
-.
+
 

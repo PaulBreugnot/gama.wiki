@@ -12,116 +12,116 @@
 
 ## Statements by kinds
 
-  * **Batch method**
-    * [annealing](#annealing),  [exhaustive](#exhaustive),  [genetic](#genetic),  [hill_climbing](#hill_climbing),  [reactive_tabu](#reactive_tabu),  [tabu](#tabu),  
-  * **Behavior**
-    * [aspect](#aspect),  [coping](#coping),  [norm](#norm),  [plan](#plan),  [reflex](#reflex),  [rule](#rule),  [sanction](#sanction),  [state](#state),  [task](#task),  [test](#test),  [user_init](#user_init),  [user_panel](#user_panel),  
-  * **Behavior**
-    * [aspect](#aspect),  [coping](#coping),  [norm](#norm),  [plan](#plan),  [reflex](#reflex),  [rule](#rule),  [sanction](#sanction),  [state](#state),  [task](#task),  [test](#test),  [user_init](#user_init),  [user_panel](#user_panel),  
-  * **Experiment**
-    * [experiment](#experiment),  
-  * **Layer**
-    * [agents](#agents),  [camera](#camera),  [chart](#chart),  [display_grid](#display_grid),  [display_population](#display_population),  [event](#event),  [graphics](#graphics),  [image](#image),  [light](#light),  [overlay](#overlay),  
-  * **Output**
-    * [display](#display),  [inspect](#inspect),  [layout](#layout),  [monitor](#monitor),  [output](#output),  [output_file](#output_file),  [permanent](#permanent),  
-  * **Parameter**
-    * [parameter](#parameter),  
-  * **Sequence of statements or action**
-    * [action](#action),  [ask](#ask),  [benchmark](#benchmark),  [capture](#capture),  [catch](#catch),  [create](#create),  [default](#default),  [else](#else),  [enter](#enter),  [equation](#equation),  [exit](#exit),  [if](#if),  [loop](#loop),  [match](#match),  [migrate](#migrate),  [perceive](#perceive),  [release](#release),  [run](#run),  [setup](#setup),  [start_simulation](#start_simulation),  [switch](#switch),  [trace](#trace),  [transition](#transition),  [try](#try),  [user_command](#user_command),  [using](#using),  
-  * **Sequence of statements or action**
-    * [action](#action),  [ask](#ask),  [benchmark](#benchmark),  [capture](#capture),  [catch](#catch),  [create](#create),  [default](#default),  [else](#else),  [enter](#enter),  [equation](#equation),  [exit](#exit),  [if](#if),  [loop](#loop),  [match](#match),  [migrate](#migrate),  [perceive](#perceive),  [release](#release),  [run](#run),  [setup](#setup),  [start_simulation](#start_simulation),  [switch](#switch),  [trace](#trace),  [transition](#transition),  [try](#try),  [user_command](#user_command),  [using](#using),  
-  * **Sequence of statements or action**
-    * [action](#action),  [ask](#ask),  [benchmark](#benchmark),  [capture](#capture),  [catch](#catch),  [create](#create),  [default](#default),  [else](#else),  [enter](#enter),  [equation](#equation),  [exit](#exit),  [if](#if),  [loop](#loop),  [match](#match),  [migrate](#migrate),  [perceive](#perceive),  [release](#release),  [run](#run),  [setup](#setup),  [start_simulation](#start_simulation),  [switch](#switch),  [trace](#trace),  [transition](#transition),  [try](#try),  [user_command](#user_command),  [using](#using),  
-  * **Sequence of statements or action**
-    * [action](#action),  [ask](#ask),  [benchmark](#benchmark),  [capture](#capture),  [catch](#catch),  [create](#create),  [default](#default),  [else](#else),  [enter](#enter),  [equation](#equation),  [exit](#exit),  [if](#if),  [loop](#loop),  [match](#match),  [migrate](#migrate),  [perceive](#perceive),  [release](#release),  [run](#run),  [setup](#setup),  [start_simulation](#start_simulation),  [switch](#switch),  [trace](#trace),  [transition](#transition),  [try](#try),  [user_command](#user_command),  [using](#using),  
-  * **Single statement**
-    * [=](#=),  [add](#add),  [assert](#assert),  [break](#break),  [conscious_contagion](#conscious_contagion),  [data](#data),  [datalist](#datalist),  [diffuse](#diffuse),  [do](#do),  [draw](#draw),  [emotional_contagion](#emotional_contagion),  [enforcement](#enforcement),  [error](#error),  [focus](#focus),  [focus_on](#focus_on),  [highlight](#highlight),  [law](#law),  [let](#let),  [put](#put),  [remove](#remove),  [return](#return),  [rule](#rule),  [save](#save),  [set](#set),  [simulate](#simulate),  [socialize](#socialize),  [solve](#solve),  [status](#status),  [unconscious_contagion](#unconscious_contagion),  [user_input](#user_input),  [warn](#warn),  [write](#write),  
-  * **Single statement**
-    * [=](#=),  [add](#add),  [assert](#assert),  [break](#break),  [conscious_contagion](#conscious_contagion),  [data](#data),  [datalist](#datalist),  [diffuse](#diffuse),  [do](#do),  [draw](#draw),  [emotional_contagion](#emotional_contagion),  [enforcement](#enforcement),  [error](#error),  [focus](#focus),  [focus_on](#focus_on),  [highlight](#highlight),  [law](#law),  [let](#let),  [put](#put),  [remove](#remove),  [return](#return),  [rule](#rule),  [save](#save),  [set](#set),  [simulate](#simulate),  [socialize](#socialize),  [solve](#solve),  [status](#status),  [unconscious_contagion](#unconscious_contagion),  [user_input](#user_input),  [warn](#warn),  [write](#write),  
-  * **Single statement**
-    * [=](#=),  [add](#add),  [assert](#assert),  [break](#break),  [conscious_contagion](#conscious_contagion),  [data](#data),  [datalist](#datalist),  [diffuse](#diffuse),  [do](#do),  [draw](#draw),  [emotional_contagion](#emotional_contagion),  [enforcement](#enforcement),  [error](#error),  [focus](#focus),  [focus_on](#focus_on),  [highlight](#highlight),  [law](#law),  [let](#let),  [put](#put),  [remove](#remove),  [return](#return),  [rule](#rule),  [save](#save),  [set](#set),  [simulate](#simulate),  [socialize](#socialize),  [solve](#solve),  [status](#status),  [unconscious_contagion](#unconscious_contagion),  [user_input](#user_input),  [warn](#warn),  [write](#write),  
-  * **Single statement**
-    * [=](#=),  [add](#add),  [assert](#assert),  [break](#break),  [conscious_contagion](#conscious_contagion),  [data](#data),  [datalist](#datalist),  [diffuse](#diffuse),  [do](#do),  [draw](#draw),  [emotional_contagion](#emotional_contagion),  [enforcement](#enforcement),  [error](#error),  [focus](#focus),  [focus_on](#focus_on),  [highlight](#highlight),  [law](#law),  [let](#let),  [put](#put),  [remove](#remove),  [return](#return),  [rule](#rule),  [save](#save),  [set](#set),  [simulate](#simulate),  [socialize](#socialize),  [solve](#solve),  [status](#status),  [unconscious_contagion](#unconscious_contagion),  [user_input](#user_input),  [warn](#warn),  [write](#write),  
-  * **Species**
-    * [species](#species),  
-  * **Variable (container)**
-    * [Variable_container](#variable_container),  
-  * **Variable (number)**
-    * [Variable_number](#variable_number),  
-  * **Variable (regular)**
-    * [Variable_regular](#variable_regular),  
+* **Batch method**
+  * [annealing](#annealing),  [exhaustive](#exhaustive),  [genetic](#genetic),  [hill_climbing](#hill_climbing),  [reactive_tabu](#reactive_tabu),  [tabu](#tabu),  
+* **Behavior**
+  * [aspect](#aspect),  [coping](#coping),  [norm](#norm),  [plan](#plan),  [reflex](#reflex),  [rule](#rule),  [sanction](#sanction),  [state](#state),  [task](#task),  [test](#test),  [user_init](#user_init),  [user_panel](#user_panel),  
+* **Behavior**
+  * [aspect](#aspect),  [coping](#coping),  [norm](#norm),  [plan](#plan),  [reflex](#reflex),  [rule](#rule),  [sanction](#sanction),  [state](#state),  [task](#task),  [test](#test),  [user_init](#user_init),  [user_panel](#user_panel),  
+* **Experiment**
+  * [experiment](#experiment),  
+* **Layer**
+  * [agents](#agents),  [camera](#camera),  [chart](#chart),  [display_grid](#display_grid),  [display_population](#display_population),  [event](#event),  [graphics](#graphics),  [image](#image),  [light](#light),  [overlay](#overlay),  
+* **Output**
+  * [display](#display),  [inspect](#inspect),  [layout](#layout),  [monitor](#monitor),  [output](#output),  [output_file](#output_file),  [permanent](#permanent),  
+* **Parameter**
+  * [parameter](#parameter),  
+* **Sequence of statements or action**
+  * [action](#action),  [ask](#ask),  [benchmark](#benchmark),  [capture](#capture),  [catch](#catch),  [create](#create),  [default](#default),  [else](#else),  [enter](#enter),  [equation](#equation),  [exit](#exit),  [if](#if),  [loop](#loop),  [match](#match),  [migrate](#migrate),  [perceive](#perceive),  [release](#release),  [run](#run),  [setup](#setup),  [start_simulation](#start_simulation),  [switch](#switch),  [trace](#trace),  [transition](#transition),  [try](#try),  [user_command](#user_command),  [using](#using),  
+* **Sequence of statements or action**
+  * [action](#action),  [ask](#ask),  [benchmark](#benchmark),  [capture](#capture),  [catch](#catch),  [create](#create),  [default](#default),  [else](#else),  [enter](#enter),  [equation](#equation),  [exit](#exit),  [if](#if),  [loop](#loop),  [match](#match),  [migrate](#migrate),  [perceive](#perceive),  [release](#release),  [run](#run),  [setup](#setup),  [start_simulation](#start_simulation),  [switch](#switch),  [trace](#trace),  [transition](#transition),  [try](#try),  [user_command](#user_command),  [using](#using),  
+* **Sequence of statements or action**
+  * [action](#action),  [ask](#ask),  [benchmark](#benchmark),  [capture](#capture),  [catch](#catch),  [create](#create),  [default](#default),  [else](#else),  [enter](#enter),  [equation](#equation),  [exit](#exit),  [if](#if),  [loop](#loop),  [match](#match),  [migrate](#migrate),  [perceive](#perceive),  [release](#release),  [run](#run),  [setup](#setup),  [start_simulation](#start_simulation),  [switch](#switch),  [trace](#trace),  [transition](#transition),  [try](#try),  [user_command](#user_command),  [using](#using),  
+* **Sequence of statements or action**
+  * [action](#action),  [ask](#ask),  [benchmark](#benchmark),  [capture](#capture),  [catch](#catch),  [create](#create),  [default](#default),  [else](#else),  [enter](#enter),  [equation](#equation),  [exit](#exit),  [if](#if),  [loop](#loop),  [match](#match),  [migrate](#migrate),  [perceive](#perceive),  [release](#release),  [run](#run),  [setup](#setup),  [start_simulation](#start_simulation),  [switch](#switch),  [trace](#trace),  [transition](#transition),  [try](#try),  [user_command](#user_command),  [using](#using),  
+* **Single statement**
+  * [=](#=),  [add](#add),  [assert](#assert),  [break](#break),  [conscious_contagion](#conscious_contagion),  [data](#data),  [datalist](#datalist),  [diffuse](#diffuse),  [do](#do),  [draw](#draw),  [emotional_contagion](#emotional_contagion),  [enforcement](#enforcement),  [error](#error),  [focus](#focus),  [focus_on](#focus_on),  [highlight](#highlight),  [law](#law),  [let](#let),  [put](#put),  [remove](#remove),  [return](#return),  [rule](#rule),  [save](#save),  [set](#set),  [simulate](#simulate),  [socialize](#socialize),  [solve](#solve),  [status](#status),  [unconscious_contagion](#unconscious_contagion),  [user_input](#user_input),  [warn](#warn),  [write](#write),  
+* **Single statement**
+  * [=](#=),  [add](#add),  [assert](#assert),  [break](#break),  [conscious_contagion](#conscious_contagion),  [data](#data),  [datalist](#datalist),  [diffuse](#diffuse),  [do](#do),  [draw](#draw),  [emotional_contagion](#emotional_contagion),  [enforcement](#enforcement),  [error](#error),  [focus](#focus),  [focus_on](#focus_on),  [highlight](#highlight),  [law](#law),  [let](#let),  [put](#put),  [remove](#remove),  [return](#return),  [rule](#rule),  [save](#save),  [set](#set),  [simulate](#simulate),  [socialize](#socialize),  [solve](#solve),  [status](#status),  [unconscious_contagion](#unconscious_contagion),  [user_input](#user_input),  [warn](#warn),  [write](#write),  
+* **Single statement**
+  * [=](#=),  [add](#add),  [assert](#assert),  [break](#break),  [conscious_contagion](#conscious_contagion),  [data](#data),  [datalist](#datalist),  [diffuse](#diffuse),  [do](#do),  [draw](#draw),  [emotional_contagion](#emotional_contagion),  [enforcement](#enforcement),  [error](#error),  [focus](#focus),  [focus_on](#focus_on),  [highlight](#highlight),  [law](#law),  [let](#let),  [put](#put),  [remove](#remove),  [return](#return),  [rule](#rule),  [save](#save),  [set](#set),  [simulate](#simulate),  [socialize](#socialize),  [solve](#solve),  [status](#status),  [unconscious_contagion](#unconscious_contagion),  [user_input](#user_input),  [warn](#warn),  [write](#write),  
+* **Single statement**
+  * [=](#=),  [add](#add),  [assert](#assert),  [break](#break),  [conscious_contagion](#conscious_contagion),  [data](#data),  [datalist](#datalist),  [diffuse](#diffuse),  [do](#do),  [draw](#draw),  [emotional_contagion](#emotional_contagion),  [enforcement](#enforcement),  [error](#error),  [focus](#focus),  [focus_on](#focus_on),  [highlight](#highlight),  [law](#law),  [let](#let),  [put](#put),  [remove](#remove),  [return](#return),  [rule](#rule),  [save](#save),  [set](#set),  [simulate](#simulate),  [socialize](#socialize),  [solve](#solve),  [status](#status),  [unconscious_contagion](#unconscious_contagion),  [user_input](#user_input),  [warn](#warn),  [write](#write),  
+* **Species**
+  * [species](#species),  
+* **Variable (container)**
+  * [Variable_container](#variable_container),  
+* **Variable (number)**
+  * [Variable_number](#variable_number),  
+* **Variable (regular)**
+  * [Variable_regular](#variable_regular),  
 
 
 ## Statements by embedment
 
-  * **Behavior**
-    * [add](#add), [ask](#ask), [assert](#assert), [benchmark](#benchmark), [capture](#capture), [conscious_contagion](#conscious_contagion), [create](#create), [diffuse](#diffuse), [do](#do), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [error](#error), [focus](#focus), [focus_on](#focus_on), [highlight](#highlight), [if](#if), [inspect](#inspect), [let](#let), [loop](#loop), [migrate](#migrate), [put](#put), [release](#release), [remove](#remove), [return](#return), [run](#run), [save](#save), [set](#set), [simulate](#simulate), [socialize](#socialize), [solve](#solve), [start_simulation](#start_simulation), [status](#status), [switch](#switch), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [using](#using), [warn](#warn), [write](#write), 
-  * **Environment**
-    * [species](#species), 
-  * **Experiment**
-    * [action](#action), [annealing](#annealing), [exhaustive](#exhaustive), [genetic](#genetic), [hill_climbing](#hill_climbing), [output](#output), [parameter](#parameter), [permanent](#permanent), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [rule](#rule), [setup](#setup), [simulate](#simulate), [state](#state), [tabu](#tabu), [task](#task), [test](#test), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
-  * **Layer**
-    * [add](#add), [benchmark](#benchmark), [draw](#draw), [error](#error), [focus_on](#focus_on), [highlight](#highlight), [if](#if), [let](#let), [loop](#loop), [put](#put), [remove](#remove), [set](#set), [status](#status), [switch](#switch), [trace](#trace), [try](#try), [using](#using), [warn](#warn), [write](#write), 
-  * **Model**
-    * [action](#action), [aspect](#aspect), [coping](#coping), [equation](#equation), [experiment](#experiment), [law](#law), [norm](#norm), [output](#output), [perceive](#perceive), [plan](#plan), [reflex](#reflex), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [setup](#setup), [species](#species), [start_simulation](#start_simulation), [state](#state), [task](#task), [test](#test), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
-  * **Sequence of statements or action**
-    * [add](#add), [ask](#ask), [assert](#assert), [assert](#assert), [benchmark](#benchmark), [break](#break), [capture](#capture), [conscious_contagion](#conscious_contagion), [create](#create), [data](#data), [datalist](#datalist), [diffuse](#diffuse), [do](#do), [draw](#draw), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [error](#error), [focus](#focus), [focus_on](#focus_on), [highlight](#highlight), [if](#if), [inspect](#inspect), [let](#let), [loop](#loop), [migrate](#migrate), [put](#put), [release](#release), [remove](#remove), [return](#return), [save](#save), [set](#set), [simulate](#simulate), [socialize](#socialize), [solve](#solve), [status](#status), [switch](#switch), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [using](#using), [warn](#warn), [write](#write), 
-  * **Single statement**
-    * [run](#run), [start_simulation](#start_simulation), 
-  * **Species**
-    * [action](#action), [aspect](#aspect), [coping](#coping), [equation](#equation), [law](#law), [norm](#norm), [perceive](#perceive), [plan](#plan), [reflex](#reflex), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [setup](#setup), [simulate](#simulate), [species](#species), [start_simulation](#start_simulation), [state](#state), [task](#task), [test](#test), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
-  * **action**
-    * [assert](#assert), [return](#return), 
-  * **aspect**
-    * [draw](#draw), 
-  * **chart**
-    * [add](#add), [ask](#ask), [data](#data), [datalist](#datalist), [do](#do), [put](#put), [remove](#remove), [set](#set), [simulate](#simulate), [using](#using), 
-  * **display**
-    * [agents](#agents), [camera](#camera), [chart](#chart), [display_grid](#display_grid), [display_population](#display_population), [event](#event), [graphics](#graphics), [image](#image), [light](#light), [overlay](#overlay), 
-  * **display_population**
-    * [display_population](#display_population), 
-  * **equation**
-    * [=](#=), 
-  * **fsm**
-    * [state](#state), [user_panel](#user_panel), 
-  * **if**
-    * [else](#else), 
-  * **output**
-    * [display](#display), [inspect](#inspect), [layout](#layout), [monitor](#monitor), [output_file](#output_file), 
-  * **parallel_bdi**
-    * [coping](#coping), [rule](#rule), 
-  * **permanent**
-    * [display](#display), [inspect](#inspect), [monitor](#monitor), [output_file](#output_file), 
-  * **probabilistic_tasks**
-    * [task](#task), 
-  * **rules**
-    * [rule](#rule), 
-  * **simple_bdi**
-    * [coping](#coping), [rule](#rule), 
-  * **sorted_tasks**
-    * [task](#task), 
-  * **state**
-    * [enter](#enter), [exit](#exit), 
-  * **switch**
-    * [default](#default), [match](#match), 
-  * **test**
-    * [assert](#assert), 
-  * **try**
-    * [catch](#catch), 
-  * **user_command**
-    * [user_input](#user_input), 
-  * **user_first**
-    * [user_panel](#user_panel), 
-  * **user_init**
-    * [user_panel](#user_panel), 
-  * **user_last**
-    * [user_panel](#user_panel), 
-  * **user_only**
-    * [user_panel](#user_panel), 
-  * **user_panel**
-    * [user_command](#user_command), 
-  * **weighted_tasks**
-    * [task](#task), 
+* **Behavior**
+  * [add](#add), [ask](#ask), [assert](#assert), [benchmark](#benchmark), [capture](#capture), [conscious_contagion](#conscious_contagion), [create](#create), [diffuse](#diffuse), [do](#do), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [error](#error), [focus](#focus), [focus_on](#focus_on), [highlight](#highlight), [if](#if), [inspect](#inspect), [let](#let), [loop](#loop), [migrate](#migrate), [put](#put), [release](#release), [remove](#remove), [return](#return), [run](#run), [save](#save), [set](#set), [simulate](#simulate), [socialize](#socialize), [solve](#solve), [start_simulation](#start_simulation), [status](#status), [switch](#switch), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [using](#using), [warn](#warn), [write](#write), 
+* **Environment**
+  * [species](#species), 
+* **Experiment**
+  * [action](#action), [annealing](#annealing), [exhaustive](#exhaustive), [genetic](#genetic), [hill_climbing](#hill_climbing), [output](#output), [parameter](#parameter), [permanent](#permanent), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [rule](#rule), [setup](#setup), [simulate](#simulate), [state](#state), [tabu](#tabu), [task](#task), [test](#test), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
+* **Layer**
+  * [add](#add), [benchmark](#benchmark), [draw](#draw), [error](#error), [focus_on](#focus_on), [highlight](#highlight), [if](#if), [let](#let), [loop](#loop), [put](#put), [remove](#remove), [set](#set), [status](#status), [switch](#switch), [trace](#trace), [try](#try), [using](#using), [warn](#warn), [write](#write), 
+* **Model**
+  * [action](#action), [aspect](#aspect), [coping](#coping), [equation](#equation), [experiment](#experiment), [law](#law), [norm](#norm), [output](#output), [perceive](#perceive), [plan](#plan), [reflex](#reflex), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [setup](#setup), [species](#species), [start_simulation](#start_simulation), [state](#state), [task](#task), [test](#test), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
+* **Sequence of statements or action**
+  * [add](#add), [ask](#ask), [assert](#assert), [assert](#assert), [benchmark](#benchmark), [break](#break), [capture](#capture), [conscious_contagion](#conscious_contagion), [create](#create), [data](#data), [datalist](#datalist), [diffuse](#diffuse), [do](#do), [draw](#draw), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [error](#error), [focus](#focus), [focus_on](#focus_on), [highlight](#highlight), [if](#if), [inspect](#inspect), [let](#let), [loop](#loop), [migrate](#migrate), [put](#put), [release](#release), [remove](#remove), [return](#return), [save](#save), [set](#set), [simulate](#simulate), [socialize](#socialize), [solve](#solve), [status](#status), [switch](#switch), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [using](#using), [warn](#warn), [write](#write), 
+* **Single statement**
+  * [run](#run), [start_simulation](#start_simulation), 
+* **Species**
+  * [action](#action), [aspect](#aspect), [coping](#coping), [equation](#equation), [law](#law), [norm](#norm), [perceive](#perceive), [plan](#plan), [reflex](#reflex), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [setup](#setup), [simulate](#simulate), [species](#species), [start_simulation](#start_simulation), [state](#state), [task](#task), [test](#test), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
+* **action**
+  * [assert](#assert), [return](#return), 
+* **aspect**
+  * [draw](#draw), 
+* **chart**
+  * [add](#add), [ask](#ask), [data](#data), [datalist](#datalist), [do](#do), [put](#put), [remove](#remove), [set](#set), [simulate](#simulate), [using](#using), 
+* **display**
+  * [agents](#agents), [camera](#camera), [chart](#chart), [display_grid](#display_grid), [display_population](#display_population), [event](#event), [graphics](#graphics), [image](#image), [light](#light), [overlay](#overlay), 
+* **display_population**
+  * [display_population](#display_population), 
+* **equation**
+  * [=](#=), 
+* **fsm**
+  * [state](#state), [user_panel](#user_panel), 
+* **if**
+  * [else](#else), 
+* **output**
+  * [display](#display), [inspect](#inspect), [layout](#layout), [monitor](#monitor), [output_file](#output_file), 
+* **parallel_bdi**
+  * [coping](#coping), [rule](#rule), 
+* **permanent**
+  * [display](#display), [inspect](#inspect), [monitor](#monitor), [output_file](#output_file), 
+* **probabilistic_tasks**
+  * [task](#task), 
+* **rules**
+  * [rule](#rule), 
+* **simple_bdi**
+  * [coping](#coping), [rule](#rule), 
+* **sorted_tasks**
+  * [task](#task), 
+* **state**
+  * [enter](#enter), [exit](#exit), 
+* **switch**
+  * [default](#default), [match](#match), 
+* **test**
+  * [assert](#assert), 
+* **try**
+  * [catch](#catch), 
+* **user_command**
+  * [user_input](#user_input), 
+* **user_first**
+  * [user_panel](#user_panel), 
+* **user_init**
+  * [user_panel](#user_panel), 
+* **user_last**
+  * [user_panel](#user_panel), 
+* **user_only**
+  * [user_panel](#user_panel), 
+* **user_panel**
+  * [user_command](#user_command), 
+* **weighted_tasks**
+  * [task](#task), 
 
 
 ## General syntax
@@ -152,8 +152,8 @@ statement_keyword1 expression1 facet2: expression2... { // a sequence statement
 ### = 
 #### Facets 
   
-  * **`right`** (float), (omissible) : the right part of the equation (it is mandatory that it can be evaluated as a float  
-  * **`left`** (any type): the left part of the equation (it should be a variable or a call to the diff() or diff2() operators) 
+* **`right`** (float), (omissible) : the right part of the equation (it is mandatory that it can be evaluated as a float  
+* **`left`** (any type): the left part of the equation (it should be a variable or a call to the diff() or diff2() operators) 
  	
 #### Definition
 
@@ -178,6 +178,7 @@ equation SI {
 * See also: [equation](#equation), [solve](#solve), 
 
 #### Embedments
+
 * The `=` statement is of type: **Single statement**
 * The `=` statement can be embedded into: equation, 
 * The `=` statement embeds statements: 
@@ -190,11 +191,11 @@ equation SI {
 ### action 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : identifier of the action
-  * `index` (a datatype identifier): if the action returns a map, the type of its keys
-  * `of` (a datatype identifier): if the action returns a container, the type of its elements
-  * `type` (a datatype identifier): the action returned type
-  * `virtual` (boolean): whether the action is virtual (defined without a set of instructions) (false by default) 
+* **`name`** (an identifier), (omissible) : identifier of the action
+* `index` (a datatype identifier): if the action returns a map, the type of its keys
+* `of` (a datatype identifier): if the action returns a container, the type of its elements
+* `type` (a datatype identifier): the action returned type
+* `virtual` (boolean): whether the action is virtual (defined without a set of instructions) (false by default) 
  	
 #### Definition
 
@@ -252,6 +253,7 @@ species children parent: parent_species {
 * See also: [do](#do), 
 
 #### Embedments
+
 * The `action` statement is of type: **Sequence of statements or action**
 * The `action` statement can be embedded into: Species, Experiment, Model, 
 * The `action` statement embeds statements: [assert](#assert),  [return](#return),  
@@ -264,10 +266,10 @@ species children parent: parent_species {
 ### add 
 #### Facets 
   
-  * **`to`** (any type in [container, species, agent, geometry]): an expression that evaluates to a container
-  * `item` (any type), (omissible) : any expression to add in the container
-  * `all` (any type): Allows to either pass a container so as to add all its element, or 'true', if the item to add is already a container.
-  * `at` (any type): position in the container of added element 
+* **`to`** (any type in [container, species, agent, geometry]): an expression that evaluates to a container
+* `item` (any type), (omissible) : any expression to add in the container
+* `all` (any type): Allows to either pass a container so as to add all its element, or 'true', if the item to add is already a container.
+* `at` (any type): position in the container of added element 
  	
 #### Definition
 
@@ -339,6 +341,7 @@ list var <- g.edges; // var equals [polyline({1.0,5.0}::{12.0,45.0}),polyline({1
 * See also: [put](#put), [remove](#remove), 
 
 #### Embedments
+
 * The `add` statement is of type: **Single statement**
 * The `add` statement can be embedded into: chart, Behavior, Sequence of statements or action, Layer, 
 * The `add` statement embeds statements: 
@@ -351,17 +354,17 @@ list var <- g.edges; // var equals [polyline({1.0,5.0}::{12.0,45.0}),polyline({1
 ### agents 
 #### Facets 
   
-  * **`value`** (container): the set of agents to display
-  * `name` (a label), (omissible) : Human readable title of the layer
-  * `aspect` (an identifier): the name of the aspect that should be used to display the species
-  * `fading` (boolean): Used in conjunction with 'trace:', allows to apply a fading effect to the previous traces. Default is false
-  * `focus` (agent): the agent on which the camera will be focused (it is dynamically computed)
-  * `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
-  * `refresh` (boolean): (openGL only) specify whether the display of the species is refreshed. (true by default, useful in case of agents that do not move)
-  * `selectable` (boolean): Indicates whether the agents present on this layer are selectable by the user. Default is true
-  * `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
-  * `trace` (any type in [boolean, int]): Allows to aggregate the visualization of agents at each timestep on the display. Default is false. If set to an int value, only the last n-th steps will be visualized. If set to true, no limit of timesteps is applied.
-  * `transparency` (float): the transparency applied to this layer between 0 (solid) and 1 (totally transparent) 
+* **`value`** (container): the set of agents to display
+* `name` (a label), (omissible) : Human readable title of the layer
+* `aspect` (an identifier): the name of the aspect that should be used to display the species
+* `fading` (boolean): Used in conjunction with 'trace:', allows to apply a fading effect to the previous traces. Default is false
+* `focus` (agent): the agent on which the camera will be focused (it is dynamically computed)
+* `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
+* `refresh` (boolean): (openGL only) specify whether the display of the species is refreshed. (true by default, useful in case of agents that do not move)
+* `selectable` (boolean): Indicates whether the agents present on this layer are selectable by the user. Default is true
+* `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
+* `trace` (any type in [boolean, int]): Allows to aggregate the visualization of agents at each timestep on the display. Default is false. If set to an int value, only the last n-th steps will be visualized. If set to true, no limit of timesteps is applied.
+* `transparency` (float): the transparency applied to this layer between 0 (solid) and 1 (totally transparent) 
  	
 #### Definition
 
@@ -392,6 +395,7 @@ display Segregation {
 * See also: [display](#display), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), [display_population](#display_population), 
 
 #### Embedments
+
 * The `agents` statement is of type: **Layer**
 * The `agents` statement can be embedded into: display, 
 * The `agents` statement embeds statements: 
@@ -404,14 +408,14 @@ display Segregation {
 ### annealing 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : The name of the method. For internal use only
-  * `aggregation` (a label), takes values in: {min, max}: the agregation method
-  * `maximize` (float): the value the algorithm tries to maximize
-  * `minimize` (float): the value the algorithm tries to minimize
-  * `nb_iter_cst_temp` (int): number of iterations per level of temperature
-  * `temp_decrease` (float): temperature decrease coefficient
-  * `temp_end` (float): final temperature
-  * `temp_init` (float): initial temperature 
+* **`name`** (an identifier), (omissible) : The name of the method. For internal use only
+* `aggregation` (a label), takes values in: {min, max}: the agregation method
+* `maximize` (float): the value the algorithm tries to maximize
+* `minimize` (float): the value the algorithm tries to minimize
+* `nb_iter_cst_temp` (int): number of iterations per level of temperature
+* `temp_decrease` (float): temperature decrease coefficient
+* `temp_end` (float): final temperature
+* `temp_init` (float): initial temperature 
  	
 #### Definition
 
@@ -437,6 +441,7 @@ method annealing temp_init: 100  temp_end: 1 temp_decrease: 0.5 nb_iter_cst_temp
 
 
 #### Embedments
+
 * The `annealing` statement is of type: **Batch method**
 * The `annealing` statement can be embedded into: Experiment, 
 * The `annealing` statement embeds statements: 
@@ -449,9 +454,9 @@ method annealing temp_init: 100  temp_end: 1 temp_decrease: 0.5 nb_iter_cst_temp
 ### ask 
 #### Facets 
   
-  * **`target`** (any type in [container, agent]), (omissible) : an expression that evaluates to an agent or a list of agents
-  * `as` (species): an expression that evaluates to a species
-  * `parallel` (any type in [boolean, int]): (experimental) setting this facet to 'true' will allow 'ask' to use concurrency when traversing the targets; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is false by default. 
+* **`target`** (any type in [container, agent]), (omissible) : an expression that evaluates to an agent or a list of agents
+* `as` (species): an expression that evaluates to a species
+* `parallel` (any type in [boolean, int]): (experimental) setting this facet to 'true' will allow 'ask' to use concurrency when traversing the targets; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is false by default. 
  	
 #### Definition
 
@@ -522,6 +527,7 @@ species animal {
 * If the species of the receiver agent cannot be determined, it is possible to force it by casting the agent. Nothing happens if the agent cannot be casted to this species
 
 #### Embedments
+
 * The `ask` statement is of type: **Sequence of statements or action**
 * The `ask` statement can be embedded into: chart, Behavior, Sequence of statements or action, 
 * The `ask` statement embeds statements: 
@@ -534,7 +540,7 @@ species animal {
 ### aspect 
 #### Facets 
 
-  * `name` (an identifier), (omissible) : identifier of the aspect (it can be used in a display to identify which aspect should be used for the given species). Two special names can also be used: 'default' will allow this aspect to be used as a replacement for the default aspect defined in preferences; 'highlighted' will allow the aspect to be used when the agent is highlighted as a replacement for the default (application of a color) 
+* `name` (an identifier), (omissible) : identifier of the aspect (it can be used in a display to identify which aspect should be used for the given species). Two special names can also be used: 'default' will allow this aspect to be used as a replacement for the default aspect defined in preferences; 'highlighted' will allow the aspect to be used when the agent is highlighted as a replacement for the default (application of a color) 
  	
 #### Definition
 
@@ -559,6 +565,7 @@ species one_species {
 
 
 #### Embedments
+
 * The `aspect` statement is of type: **Behavior**
 * The `aspect` statement can be embedded into: Species, Model, 
 * The `aspect` statement embeds statements: [draw](#draw),  
@@ -571,8 +578,8 @@ species one_species {
 ### assert 
 #### Facets 
   
-  * **`value`** (boolean), (omissible) : a boolean expression. If its evaluation is true, the assertion is successful. Otherwise, an error (or a warning) is raised.
-  * `warning` (boolean): if set to true, makes the assertion emit a warning instead of an error 
+* **`value`** (boolean), (omissible) : a boolean expression. If its evaluation is true, the assertion is successful. Otherwise, an error (or a warning) is raised.
+* `warning` (boolean): if set to true, makes the assertion emit a warning instead of an error 
  	
 #### Definition
 
@@ -602,6 +609,7 @@ assert 'abc' is string warning: true
 * See also: [test](#test), [setup](#setup), [is_error](#is_error), [is_warning](#is_warning), 
 
 #### Embedments
+
 * The `assert` statement is of type: **Single statement**
 * The `assert` statement can be embedded into: test, action, Sequence of statements or action, Behavior, Sequence of statements or action, 
 * The `assert` statement embeds statements: 
@@ -614,8 +622,8 @@ assert 'abc' is string warning: true
 ### benchmark 
 #### Facets 
 
-  * `message` (any type), (omissible) : A message to display alongside the results. Should concisely describe the contents of the benchmark
-  * `repeat` (int): An int expression describing how many executions of the block must be handled. The output in this case will return the min, max and average durations 
+* `message` (any type), (omissible) : A message to display alongside the results. Should concisely describe the contents of the benchmark
+* `repeat` (int): An int expression describing how many executions of the block must be handled. The output in this case will return the min, max and average durations 
  	
 #### Definition
 
@@ -625,6 +633,7 @@ Displays in the console the duration in ms of the execution of the statements in
 
 
 #### Embedments
+
 * The `benchmark` statement is of type: **Sequence of statements or action**
 * The `benchmark` statement can be embedded into: Behavior, Sequence of statements or action, Layer, 
 * The `benchmark` statement embeds statements: 
@@ -646,6 +655,7 @@ Displays in the console the duration in ms of the execution of the statements in
 
 
 #### Embedments
+
 * The `break` statement is of type: **Single statement**
 * The `break` statement can be embedded into: Sequence of statements or action, 
 * The `break` statement embeds statements: 
@@ -658,10 +668,10 @@ Displays in the console the duration in ms of the execution of the statements in
 ### camera 
 #### Facets 
   
-  * **`name`** (string), (omissible) : The name of the camera
-  * `location` (point): The location of the camera in the world
-  * `look_at` (point): The location that the camera is looking
-  * `up_vector` (point): The up-vector of the camera. 
+* **`name`** (string), (omissible) : The name of the camera
+* `location` (point): The location of the camera in the world
+* `look_at` (point): The location that the camera is looking
+* `up_vector` (point): The up-vector of the camera. 
  	
 #### Definition
 
@@ -672,6 +682,7 @@ Displays in the console the duration in ms of the execution of the statements in
 * See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [display_population](#display_population), 
 
 #### Embedments
+
 * The `camera` statement is of type: **Layer**
 * The `camera` statement can be embedded into: display, 
 * The `camera` statement embeds statements: 
@@ -684,9 +695,9 @@ Displays in the console the duration in ms of the execution of the statements in
 ### capture 
 #### Facets 
   
-  * **`target`** (any type in [agent, container]), (omissible) : an expression that is evaluated as an agent or a list of the agent to be captured
-  * `as` (species): the species that the captured agent(s) will become, this is a micro-species of the calling agent's species
-  * `returns` (a new identifier): a list of the newly captured agent(s) 
+* **`target`** (any type in [agent, container]), (omissible) : an expression that is evaluated as an agent or a list of the agent to be captured
+* `as` (species): the species that the captured agent(s) will become, this is a micro-species of the calling agent's species
+* `returns` (a new identifier): a list of the newly captured agent(s) 
  	
 #### Definition
 
@@ -730,6 +741,7 @@ capture target: list (B) as: C;
 * See also: [release](#release), 
 
 #### Embedments
+
 * The `capture` statement is of type: **Sequence of statements or action**
 * The `capture` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `capture` statement embeds statements: 
@@ -752,6 +764,7 @@ This statement cannot be used alone
 * See also: [try](#try), 
 
 #### Embedments
+
 * The `catch` statement is of type: **Sequence of statements or action**
 * The `catch` statement can be embedded into: try, 
 * The `catch` statement embeds statements: 
@@ -764,51 +777,51 @@ This statement cannot be used alone
 ### chart 
 #### Facets 
   
-  * **`name`** (string), (omissible) : the identifier of the chart layer
-  * `axes` (rgb): the axis color
-  * `background` (rgb): the background color
-  * `color` (rgb): Text color
-  * `gap` (float): minimum gap between bars (in proportion)
-  * `label_font` (string): Label font face
-  * `label_font_size` (int): Label font size
-  * `label_font_style` (an identifier), takes values in: {plain, bold, italic}: the style used to display labels
-  * `legend_font` (string): Legend font face
-  * `legend_font_size` (int): Legend font size
-  * `legend_font_style` (an identifier), takes values in: {plain, bold, italic}: the style used to display legend
-  * `memorize` (boolean): Whether or not to keep the values in memory (in order to produce a csv file, for instance). The default value, true, can also be changed in the preferences
-  * `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
-  * `reverse_axes` (boolean): reverse X and Y axis (for example to get horizental bar charts
-  * `series_label_position` (an identifier), takes values in: {default, none, legend, onchart, yaxis, xaxis}: Position of the Series names: default (best guess), none, legend, onchart, xaxis (for category plots) or yaxis (uses the first serie name).
-  * `size` (point): the layer resize factor: {1,1} refers to the original size whereas {0.5,0.5} divides by 2 the height and the width of the layer. In case of a 3D layer, a 3D point can be used (note that {1,1} is equivalent to {1,1,0}, so a resize of a layer containing 3D objects with a 2D points will remove the elevation)
-  * `style` (an identifier), takes values in: {line, whisker, area, bar, dot, step, spline, stack, 3d, ring, exploded, default}: The sub-style style, also default style for the series.
-  * `tick_font` (string): Tick font face
-  * `tick_font_size` (int): Tick font size
-  * `tick_font_style` (an identifier), takes values in: {plain, bold, italic}: the style used to display ticks
-  * `tick_line_color` (rgb): the tick lines color
-  * `title_font` (string): Title font face
-  * `title_font_size` (int): Title font size
-  * `title_font_style` (an identifier), takes values in: {plain, bold, italic}: the style used to display titles
-  * `title_visible` (boolean): chart title visible
-  * `type` (an identifier), takes values in: {xy, scatter, histogram, series, pie, radar, heatmap, box_whisker}: the type of chart. It could be histogram, series, xy, pie, radar, heatmap or box whisker. The difference between series and xy is that the former adds an implicit x-axis that refers to the numbers of cycles, while the latter considers the first declaration of data to be its x-axis.
-  * `x_label` (string): the title for the X axis
-  * `x_log_scale` (boolean): use Log Scale for X axis
-  * `x_range` (any type in [float, int, point, list]): range of the x-axis. Can be a number (which will set the axis total range) or a point (which will set the min and max of the axis).
-  * `x_serie` (any type in [list, float, int]): for series charts, change the default common x serie (simulation cycle) for an other value (list or numerical).
-  * `x_serie_labels` (any type in [list, float, int, a label]): change the default common x series labels (replace x value or categories) for an other value (string or numerical).
-  * `x_tick_line_visible` (boolean): X tick line visible
-  * `x_tick_unit` (float): the tick unit for the y-axis (distance between horyzontal lines and values on the left of the axis).
-  * `x_tick_values_visible` (boolean): X tick values visible
-  * `y_label` (string): the title for the Y axis
-  * `y_log_scale` (boolean): use Log Scale for Y axis
-  * `y_range` (any type in [float, int, point, list]): range of the y-axis. Can be a number (which will set the axis total range) or a point (which will set the min and max of the axis).
-  * `y_serie_labels` (any type in [list, float, int, a label]): for heatmaps/3d charts, change the default y serie for an other value (string or numerical in a list or cumulative).
-  * `y_tick_line_visible` (boolean): Y tick line visible
-  * `y_tick_unit` (float): the tick unit for the x-axis (distance between vertical lines and values bellow the axis).
-  * `y_tick_unit` (float): the tick unit for the x-axis (distance between vertical lines and values bellow the axis).
-  * `y_tick_values_visible` (boolean): Y tick values visible
-  * `y2_label` (string): the title for the second Y axis
-  * `y2_log_scale` (boolean): use Log Scale for second Y axis
-  * `y2_range` (any type in [float, int, point, list]): range of the second y-axis. Can be a number (which will set the axis total range) or a point (which will set the min and max of the axis). 
+* **`name`** (string), (omissible) : the identifier of the chart layer
+* `axes` (rgb): the axis color
+* `background` (rgb): the background color
+* `color` (rgb): Text color
+* `gap` (float): minimum gap between bars (in proportion)
+* `label_font` (string): Label font face
+* `label_font_size` (int): Label font size
+* `label_font_style` (an identifier), takes values in: {plain, bold, italic}: the style used to display labels
+* `legend_font` (string): Legend font face
+* `legend_font_size` (int): Legend font size
+* `legend_font_style` (an identifier), takes values in: {plain, bold, italic}: the style used to display legend
+* `memorize` (boolean): Whether or not to keep the values in memory (in order to produce a csv file, for instance). The default value, true, can also be changed in the preferences
+* `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
+* `reverse_axes` (boolean): reverse X and Y axis (for example to get horizental bar charts
+* `series_label_position` (an identifier), takes values in: {default, none, legend, onchart, yaxis, xaxis}: Position of the Series names: default (best guess), none, legend, onchart, xaxis (for category plots) or yaxis (uses the first serie name).
+* `size` (point): the layer resize factor: {1,1} refers to the original size whereas {0.5,0.5} divides by 2 the height and the width of the layer. In case of a 3D layer, a 3D point can be used (note that {1,1} is equivalent to {1,1,0}, so a resize of a layer containing 3D objects with a 2D points will remove the elevation)
+* `style` (an identifier), takes values in: {line, whisker, area, bar, dot, step, spline, stack, 3d, ring, exploded, default}: The sub-style style, also default style for the series.
+* `tick_font` (string): Tick font face
+* `tick_font_size` (int): Tick font size
+* `tick_font_style` (an identifier), takes values in: {plain, bold, italic}: the style used to display ticks
+* `tick_line_color` (rgb): the tick lines color
+* `title_font` (string): Title font face
+* `title_font_size` (int): Title font size
+* `title_font_style` (an identifier), takes values in: {plain, bold, italic}: the style used to display titles
+* `title_visible` (boolean): chart title visible
+* `type` (an identifier), takes values in: {xy, scatter, histogram, series, pie, radar, heatmap, box_whisker}: the type of chart. It could be histogram, series, xy, pie, radar, heatmap or box whisker. The difference between series and xy is that the former adds an implicit x-axis that refers to the numbers of cycles, while the latter considers the first declaration of data to be its x-axis.
+* `x_label` (string): the title for the X axis
+* `x_log_scale` (boolean): use Log Scale for X axis
+* `x_range` (any type in [float, int, point, list]): range of the x-axis. Can be a number (which will set the axis total range) or a point (which will set the min and max of the axis).
+* `x_serie` (any type in [list, float, int]): for series charts, change the default common x serie (simulation cycle) for an other value (list or numerical).
+* `x_serie_labels` (any type in [list, float, int, a label]): change the default common x series labels (replace x value or categories) for an other value (string or numerical).
+* `x_tick_line_visible` (boolean): X tick line visible
+* `x_tick_unit` (float): the tick unit for the y-axis (distance between horyzontal lines and values on the left of the axis).
+* `x_tick_values_visible` (boolean): X tick values visible
+* `y_label` (string): the title for the Y axis
+* `y_log_scale` (boolean): use Log Scale for Y axis
+* `y_range` (any type in [float, int, point, list]): range of the y-axis. Can be a number (which will set the axis total range) or a point (which will set the min and max of the axis).
+* `y_serie_labels` (any type in [list, float, int, a label]): for heatmaps/3d charts, change the default y serie for an other value (string or numerical in a list or cumulative).
+* `y_tick_line_visible` (boolean): Y tick line visible
+* `y_tick_unit` (float): the tick unit for the x-axis (distance between vertical lines and values bellow the axis).
+* `y_tick_unit` (float): the tick unit for the x-axis (distance between vertical lines and values bellow the axis).
+* `y_tick_values_visible` (boolean): Y tick values visible
+* `y2_label` (string): the title for the second Y axis
+* `y2_log_scale` (boolean): use Log Scale for second Y axis
+* `y2_range` (any type in [float, int, point, list]): range of the second y-axis. Can be a number (which will set the axis total range) or a point (which will set the min and max of the axis). 
  	
 #### Definition
 
@@ -831,6 +844,7 @@ display chart_display {
 * See also: [display](#display), [agents](#agents), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), [quadtree](#quadtree), [display_population](#display_population), [text](#text), 
 
 #### Embedments
+
 * The `chart` statement is of type: **Layer**
 * The `chart` statement can be embedded into: display, 
 * The `chart` statement embeds statements: [add](#add),  [ask](#ask),  [data](#data),  [datalist](#datalist),  [do](#do),  [put](#put),  [remove](#remove),  [set](#set),  [simulate](#simulate),  [using](#using),  
@@ -843,15 +857,15 @@ display chart_display {
 ### conscious_contagion 
 #### Facets 
   
-  * **`emotion_created`** (546706): the emotion that will be created with the contagion  
-  * **`emotion_detected`** (546706): the emotion that will start the contagion
-  * `name` (an identifier), (omissible) : the identifier of the unconscious contagion
-  * `charisma` (float): The charisma value of the perceived agent (between 0 and 1)
-  * `decay` (float): The decay value of the emotion added to the agent
-  * `intensity` (float): The intensity value of the emotion added to the agent
-  * `receptivity` (float): The receptivity value of the current agent (between 0 and 1)
-  * `threshold` (float): The threshold value to make the contagion
-  * `when` (boolean): A boolean value to get the emotion only with a certain condition 
+* **`emotion_created`** (546706): the emotion that will be created with the contagion  
+* **`emotion_detected`** (546706): the emotion that will start the contagion
+* `name` (an identifier), (omissible) : the identifier of the unconscious contagion
+* `charisma` (float): The charisma value of the perceived agent (between 0 and 1)
+* `decay` (float): The decay value of the emotion added to the agent
+* `intensity` (float): The intensity value of the emotion added to the agent
+* `receptivity` (float): The receptivity value of the current agent (between 0 and 1)
+* `threshold` (float): The threshold value to make the contagion
+* `when` (boolean): A boolean value to get the emotion only with a certain condition 
  	
 #### Definition
 
@@ -868,6 +882,7 @@ conscious_contagion emotion_detected:fear emotion_created:fearConfirmed charisma
   
 
 #### Embedments
+
 * The `conscious_contagion` statement is of type: **Single statement**
 * The `conscious_contagion` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `conscious_contagion` statement embeds statements: 
@@ -880,47 +895,47 @@ conscious_contagion emotion_detected:fear emotion_created:fearConfirmed charisma
 ### coping 
 #### Facets 
 
-  * `name` (an identifier), (omissible) : The name of the rule
-  * `belief` (546704): The mandatory belief
-  * `beliefs` (list): The mandatory beliefs
-  * `desire` (546704): The mandatory desire
-  * `desires` (list): The mandatory desires
-  * `emotion` (546706): The mandatory emotion
-  * `emotions` (list): The mandatory emotions
-  * `ideal` (546704): The mandatory ideal
-  * `ideals` (list): The mandatory ideals
-  * `lifetime` (int): the lifetime value of the mental state created
-  * `new_belief` (546704): The belief that will be added
-  * `new_beliefs` (list): The belief that will be added
-  * `new_desire` (546704): The desire that will be added
-  * `new_desires` (list): The desire that will be added
-  * `new_emotion` (546706): The emotion that will be added
-  * `new_emotions` (list): The emotion that will be added
-  * `new_ideal` (546704): The ideal that will be added
-  * `new_ideals` (list): The ideals that will be added
-  * `new_uncertainties` (list): The uncertainty that will be added
-  * `new_uncertainty` (546704): The uncertainty that will be added
-  * `obligation` (546704): The mandatory obligation
-  * `obligations` (list): The mandatory obligations
-  * `parallel` (any type in [boolean, int]): setting this facet to 'true' will allow 'perceive' to use concurrency with a parallel_bdi architecture; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is true by default.
-  * `remove_belief` (546704): The belief that will be removed
-  * `remove_beliefs` (list): The belief that will be removed
-  * `remove_desire` (546704): The desire that will be removed
-  * `remove_desires` (list): The desire that will be removed
-  * `remove_emotion` (546706): The emotion that will be removed
-  * `remove_emotions` (list): The emotion that will be removed
-  * `remove_ideal` (546704): The ideal that will be removed
-  * `remove_ideals` (list): The ideals that will be removed
-  * `remove_intention` (546704): The intention that will be removed
-  * `remove_obligation` (546704): The obligation that will be removed
-  * `remove_obligations` (list): The obligation that will be removed
-  * `remove_uncertainties` (list): The uncertainty that will be removed
-  * `remove_uncertainty` (546704): The uncertainty that will be removed
-  * `strength` (any type in [float, int]): The stregth of the mental state created
-  * `threshold` (float): Threshold linked to the emotion.
-  * `uncertainties` (list): The mandatory uncertainties
-  * `uncertainty` (546704): The mandatory uncertainty
-  * `when` (boolean):  
+* `name` (an identifier), (omissible) : The name of the rule
+* `belief` (546704): The mandatory belief
+* `beliefs` (list): The mandatory beliefs
+* `desire` (546704): The mandatory desire
+* `desires` (list): The mandatory desires
+* `emotion` (546706): The mandatory emotion
+* `emotions` (list): The mandatory emotions
+* `ideal` (546704): The mandatory ideal
+* `ideals` (list): The mandatory ideals
+* `lifetime` (int): the lifetime value of the mental state created
+* `new_belief` (546704): The belief that will be added
+* `new_beliefs` (list): The belief that will be added
+* `new_desire` (546704): The desire that will be added
+* `new_desires` (list): The desire that will be added
+* `new_emotion` (546706): The emotion that will be added
+* `new_emotions` (list): The emotion that will be added
+* `new_ideal` (546704): The ideal that will be added
+* `new_ideals` (list): The ideals that will be added
+* `new_uncertainties` (list): The uncertainty that will be added
+* `new_uncertainty` (546704): The uncertainty that will be added
+* `obligation` (546704): The mandatory obligation
+* `obligations` (list): The mandatory obligations
+* `parallel` (any type in [boolean, int]): setting this facet to 'true' will allow 'perceive' to use concurrency with a parallel_bdi architecture; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is true by default.
+* `remove_belief` (546704): The belief that will be removed
+* `remove_beliefs` (list): The belief that will be removed
+* `remove_desire` (546704): The desire that will be removed
+* `remove_desires` (list): The desire that will be removed
+* `remove_emotion` (546706): The emotion that will be removed
+* `remove_emotions` (list): The emotion that will be removed
+* `remove_ideal` (546704): The ideal that will be removed
+* `remove_ideals` (list): The ideals that will be removed
+* `remove_intention` (546704): The intention that will be removed
+* `remove_obligation` (546704): The obligation that will be removed
+* `remove_obligations` (list): The obligation that will be removed
+* `remove_uncertainties` (list): The uncertainty that will be removed
+* `remove_uncertainty` (546704): The uncertainty that will be removed
+* `strength` (any type in [float, int]): The stregth of the mental state created
+* `threshold` (float): Threshold linked to the emotion.
+* `uncertainties` (list): The mandatory uncertainties
+* `uncertainty` (546704): The mandatory uncertainty
+* `when` (boolean):  
  	
 #### Definition
 
@@ -936,6 +951,7 @@ coping emotion: new_emotion("fear") when: flip(0.5) new_desire: new_predicate("t
   
 
 #### Embedments
+
 * The `coping` statement is of type: **Behavior**
 * The `coping` statement can be embedded into: simple_bdi, parallel_bdi, Species, Model, 
 * The `coping` statement embeds statements: 
@@ -948,12 +964,12 @@ coping emotion: new_emotion("fear") when: flip(0.5) new_desire: new_predicate("t
 ### create 
 #### Facets 
 
-  * `species` (any type in [species, agent]), (omissible) : an expression that evaluates to a species, the species of the agents to be created. In the case of simulations, the name 'simulation', which represents the current instance of simulation, can also be used as a proxy to their species
-  * `as` (species): 
-  * `from` (any type): an expression that evaluates to a localized entity, a list of localized entities, a string (the path of a file), a file (shapefile, a .csv, a .asc or a OSM file) or a container returned by a request to a database
-  * `number` (int): an expression that evaluates to an int, the number of created agents
-  * `returns` (a new identifier): a new temporary variable name containing the list of created agents (a list, even if only one agent has been created)
-  * `with` (map): an expression that evaluates to a map, for each pair the key is a species attribute and the value the assigned value 
+* `species` (any type in [species, agent]), (omissible) : an expression that evaluates to a species, the species of the agents to be created. In the case of simulations, the name 'simulation', which represents the current instance of simulation, can also be used as a proxy to their species
+* `as` (species): 
+* `from` (any type): an expression that evaluates to a localized entity, a list of localized entities, a string (the path of a file), a file (shapefile, a .csv, a .asc or a OSM file) or a container returned by a request to a database
+* `number` (int): an expression that evaluates to an int, the number of created agents
+* `returns` (a new identifier): a new temporary variable name containing the list of created agents (a list, even if only one agent has been created)
+* `with` (map): an expression that evaluates to a map, for each pair the key is a species attribute and the value the assigned value 
  	
 #### Definition
 
@@ -1042,6 +1058,7 @@ create species: a_species number: an_int;
 * If `number` equals 0 or species is not a species, the statement is ignored.
 
 #### Embedments
+
 * The `create` statement is of type: **Sequence of statements or action**
 * The `create` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `create` statement embeds statements: 
@@ -1054,21 +1071,21 @@ create species: a_species number: an_int;
 ### data 
 #### Facets 
   
-  * **`legend`** (string), (omissible) : The legend of the chart  
-  * **`value`** (any type in [float, point, list]): The value to output on the chart
-  * `accumulate_values` (boolean): Force to replace values at each step (false) or accumulate with previous steps (true)
-  * `color` (any type in [rgb, list]): color of the serie, for heatmap can be a list to specify [minColor,maxColor] or [minColor,medColor,maxColor]
-  * `fill` (boolean): Marker filled (true) or not (false)
-  * `line_visible` (boolean): Whether lines are visible or not
-  * `marker` (boolean): marker visible or not
-  * `marker_shape` (an identifier), takes values in: {marker_empty, marker_square, marker_circle, marker_up_triangle, marker_diamond, marker_hor_rectangle, marker_down_triangle, marker_hor_ellipse, marker_right_triangle, marker_vert_rectangle, marker_left_triangle}: Shape of the marker
-  * `marker_size` (float): Size in pixels of the marker
-  * `style` (an identifier), takes values in: {line, whisker, area, bar, dot, step, spline, stack, 3d, ring, exploded}: Style for the serie (if not the default one sepecified on chart statement)
-  * `thickness` (float): The thickness of the lines to draw
-  * `use_second_y_axis` (boolean): Use second y axis for this serie
-  * `x_err_values` (any type in [float, list]): the X Error bar values to display. Has to be a List. Each element can be a number or a list with two values (low and high value)
-  * `y_err_values` (any type in [float, list]): the Y Error bar values to display. Has to be a List. Each element can be a number or a list with two values (low and high value)
-  * `y_minmax_values` (list): the Y MinMax bar values to display (BW charts). Has to be a List. Each element can be a number or a list with two values (low and high value) 
+* **`legend`** (string), (omissible) : The legend of the chart  
+* **`value`** (any type in [float, point, list]): The value to output on the chart
+* `accumulate_values` (boolean): Force to replace values at each step (false) or accumulate with previous steps (true)
+* `color` (any type in [rgb, list]): color of the serie, for heatmap can be a list to specify [minColor,maxColor] or [minColor,medColor,maxColor]
+* `fill` (boolean): Marker filled (true) or not (false)
+* `line_visible` (boolean): Whether lines are visible or not
+* `marker` (boolean): marker visible or not
+* `marker_shape` (an identifier), takes values in: {marker_empty, marker_square, marker_circle, marker_up_triangle, marker_diamond, marker_hor_rectangle, marker_down_triangle, marker_hor_ellipse, marker_right_triangle, marker_vert_rectangle, marker_left_triangle}: Shape of the marker
+* `marker_size` (float): Size in pixels of the marker
+* `style` (an identifier), takes values in: {line, whisker, area, bar, dot, step, spline, stack, 3d, ring, exploded}: Style for the serie (if not the default one sepecified on chart statement)
+* `thickness` (float): The thickness of the lines to draw
+* `use_second_y_axis` (boolean): Use second y axis for this serie
+* `x_err_values` (any type in [float, list]): the X Error bar values to display. Has to be a List. Each element can be a number or a list with two values (low and high value)
+* `y_err_values` (any type in [float, list]): the Y Error bar values to display. Has to be a List. Each element can be a number or a list with two values (low and high value)
+* `y_minmax_values` (list): the Y MinMax bar values to display (BW charts). Has to be a List. Each element can be a number or a list with two values (low and high value) 
  	
 #### Definition
 
@@ -1078,6 +1095,7 @@ This statement allows to describe the values that will be displayed on the chart
 
 
 #### Embedments
+
 * The `data` statement is of type: **Single statement**
 * The `data` statement can be embedded into: chart, Sequence of statements or action, 
 * The `data` statement embeds statements: 
@@ -1090,21 +1108,21 @@ This statement allows to describe the values that will be displayed on the chart
 ### datalist 
 #### Facets 
   
-  * **`value`** (list): the values to display. Has to be a matrix, a list or a List of List. Each element can be a number (series/histogram) or a list with two values (XY chart)
-  * `legend` (list), (omissible) : the name of the series: a list of strings (can be a variable with dynamic names)
-  * `accumulate_values` (boolean): Force to replace values at each step (false) or accumulate with previous steps (true)
-  * `color` (list): list of colors, for heatmaps can be a list of [minColor,maxColor] or [minColor,medColor,maxColor]
-  * `fill` (boolean): Marker filled (true) or not (false), same for all series.
-  * `line_visible` (boolean): Line visible or not (same for all series)
-  * `marker` (boolean): marker visible or not
-  * `marker_shape` (an identifier), takes values in: {marker_empty, marker_square, marker_circle, marker_up_triangle, marker_diamond, marker_hor_rectangle, marker_down_triangle, marker_hor_ellipse, marker_right_triangle, marker_vert_rectangle, marker_left_triangle}: Shape of the marker. Same one for all series.
-  * `marker_size` (list): the marker sizes to display. Can be a list of numbers (same size for each marker of the series) or a list of list (different sizes by point)
-  * `style` (an identifier), takes values in: {line, whisker, area, bar, dot, step, spline, stack, 3d, ring, exploded}: Style for the serie (if not the default one sepecified on chart statement)
-  * `thickness` (float): The thickness of the lines to draw
-  * `use_second_y_axis` (boolean): Use second y axis for this serie
-  * `x_err_values` (list): the X Error bar values to display. Has to be a List. Each element can be a number or a list with two values (low and high value)
-  * `y_err_values` (list): the Y Error bar values to display. Has to be a List. Each element can be a number or a list with two values (low and high value)
-  * `y_minmax_values` (list): the Y MinMax bar values to display (BW charts). Has to be a List. Each element can be a number or a list with two values (low and high value) 
+* **`value`** (list): the values to display. Has to be a matrix, a list or a List of List. Each element can be a number (series/histogram) or a list with two values (XY chart)
+* `legend` (list), (omissible) : the name of the series: a list of strings (can be a variable with dynamic names)
+* `accumulate_values` (boolean): Force to replace values at each step (false) or accumulate with previous steps (true)
+* `color` (list): list of colors, for heatmaps can be a list of [minColor,maxColor] or [minColor,medColor,maxColor]
+* `fill` (boolean): Marker filled (true) or not (false), same for all series.
+* `line_visible` (boolean): Line visible or not (same for all series)
+* `marker` (boolean): marker visible or not
+* `marker_shape` (an identifier), takes values in: {marker_empty, marker_square, marker_circle, marker_up_triangle, marker_diamond, marker_hor_rectangle, marker_down_triangle, marker_hor_ellipse, marker_right_triangle, marker_vert_rectangle, marker_left_triangle}: Shape of the marker. Same one for all series.
+* `marker_size` (list): the marker sizes to display. Can be a list of numbers (same size for each marker of the series) or a list of list (different sizes by point)
+* `style` (an identifier), takes values in: {line, whisker, area, bar, dot, step, spline, stack, 3d, ring, exploded}: Style for the serie (if not the default one sepecified on chart statement)
+* `thickness` (float): The thickness of the lines to draw
+* `use_second_y_axis` (boolean): Use second y axis for this serie
+* `x_err_values` (list): the X Error bar values to display. Has to be a List. Each element can be a number or a list with two values (low and high value)
+* `y_err_values` (list): the Y Error bar values to display. Has to be a List. Each element can be a number or a list with two values (low and high value)
+* `y_minmax_values` (list): the Y MinMax bar values to display (BW charts). Has to be a List. Each element can be a number or a list with two values (low and high value) 
  	
 #### Definition
 
@@ -1114,6 +1132,7 @@ add a list of series to a chart. The number of series can be dynamic (the size o
 
 
 #### Embedments
+
 * The `datalist` statement is of type: **Single statement**
 * The `datalist` statement can be embedded into: chart, Sequence of statements or action, 
 * The `datalist` statement embeds statements: 
@@ -1126,7 +1145,7 @@ add a list of series to a chart. The number of series can be dynamic (the size o
 ### default 
 #### Facets 
 
-  * `value` (any type), (omissible) : The value or values this statement tries to match 
+* `value` (any type), (omissible) : The value or values this statement tries to match 
  	
 #### Definition
 
@@ -1137,6 +1156,7 @@ Used in a switch match structure, the block prefixed by default is executed only
 * See also: [switch](#switch), [match](#match), 
 
 #### Embedments
+
 * The `default` statement is of type: **Sequence of statements or action**
 * The `default` statement can be embedded into: switch, 
 * The `default` statement embeds statements: 
@@ -1149,18 +1169,18 @@ Used in a switch match structure, the block prefixed by default is executed only
 ### diffuse 
 #### Facets 
   
-  * **`var`** (an identifier), (omissible) : the variable to be diffused  
-  * **`on`** (any type in [container, species]): the list of agents (in general cells of a grid), on which the diffusion will occur
-  * `avoid_mask` (boolean): if true, the value will not be diffused in the masked cells, but will be restitute to the neighboring cells, multiplied by the proportion value (no signal lost). If false, the value will be diffused in the masked cells, but masked cells won't diffuse the value afterward (lost of signal). (default value : false)
-  * `cycle_length` (int): the number of diffusion operation applied in one simulation step
-  * `mask` (matrix): a matrix masking the diffusion (matrix created from a image for example). The cells corresponding to the values smaller than "-1" in the mask matrix will not diffuse, and the other will diffuse.
-  * `matrix` (matrix): the diffusion matrix ("kernel" or "filter" in image processing). Can have any size, as long as dimensions are odd values.
-  * `method` (an identifier), takes values in: {convolution, dot_product}: the diffusion method
-  * `min_value` (float): if a value is smaller than this value, it will not be diffused. By default, this value is equal to 0.0. This value cannot be smaller than 0.
-  * `propagation` (a label), takes values in: {diffusion, gradient}: represents both the way the signal is propagated and the way to treat multiple propagation of the same signal occurring at once from different places. If propagation equals 'diffusion', the intensity of a signal is shared between its neighbors with respect to 'proportion', 'variation' and the number of neighbors of the environment places (4, 6 or 8). I.e., for a given signal S propagated from place P, the value transmitted to its N neighbors is : S' = (S / N / proportion) - variation. The intensity of S is then diminished by S `*` proportion on P. In a diffusion, the different signals of the same name see their intensities added to each other on each place. If propagation equals 'gradient', the original intensity is not modified, and each neighbors receives the intensity : S / proportion - variation. If multiple propagation occur at once, only the maximum intensity is kept on each place. If 'propagation' is not defined, it is assumed that it is equal to 'diffusion'.
-  * `proportion` (float): a diffusion rate
-  * `radius` (int): a diffusion radius (in number of cells from the center)
-  * `variation` (float): an absolute value to decrease at each neighbors 
+* **`var`** (an identifier), (omissible) : the variable to be diffused  
+* **`on`** (any type in [container, species]): the list of agents (in general cells of a grid), on which the diffusion will occur
+* `avoid_mask` (boolean): if true, the value will not be diffused in the masked cells, but will be restitute to the neighboring cells, multiplied by the proportion value (no signal lost). If false, the value will be diffused in the masked cells, but masked cells won't diffuse the value afterward (lost of signal). (default value : false)
+* `cycle_length` (int): the number of diffusion operation applied in one simulation step
+* `mask` (matrix): a matrix masking the diffusion (matrix created from a image for example). The cells corresponding to the values smaller than "-1" in the mask matrix will not diffuse, and the other will diffuse.
+* `matrix` (matrix): the diffusion matrix ("kernel" or "filter" in image processing). Can have any size, as long as dimensions are odd values.
+* `method` (an identifier), takes values in: {convolution, dot_product}: the diffusion method
+* `min_value` (float): if a value is smaller than this value, it will not be diffused. By default, this value is equal to 0.0. This value cannot be smaller than 0.
+* `propagation` (a label), takes values in: {diffusion, gradient}: represents both the way the signal is propagated and the way to treat multiple propagation of the same signal occurring at once from different places. If propagation equals 'diffusion', the intensity of a signal is shared between its neighbors with respect to 'proportion', 'variation' and the number of neighbors of the environment places (4, 6 or 8). I.e., for a given signal S propagated from place P, the value transmitted to its N neighbors is : S' = (S / N / proportion) - variation. The intensity of S is then diminished by S `*` proportion on P. In a diffusion, the different signals of the same name see their intensities added to each other on each place. If propagation equals 'gradient', the original intensity is not modified, and each neighbors receives the intensity : S / proportion - variation. If multiple propagation occur at once, only the maximum intensity is kept on each place. If 'propagation' is not defined, it is assumed that it is equal to 'diffusion'.
+* `proportion` (float): a diffusion rate
+* `radius` (int): a diffusion radius (in number of cells from the center)
+* `variation` (float): an absolute value to decrease at each neighbors 
  	
 #### Definition
 
@@ -1195,6 +1215,7 @@ diffuse var: phero on: cells proportion: 1/9 radius: 1;
 
 
 #### Embedments
+
 * The `diffuse` statement is of type: **Single statement**
 * The `diffuse` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `diffuse` statement embeds statements: 
@@ -1207,32 +1228,32 @@ diffuse var: phero on: cells proportion: 1/9 radius: 1;
 ### display 
 #### Facets 
   
-  * **`name`** (a label), (omissible) : the identifier of the display
-  * `ambient_light` (any type in [int, rgb]): Allows to define the value of the ambient light either using an int (ambient_light:(125)) or a rgb color ((ambient_light:rgb(255,255,255)). default is rgb(127,127,127,255)
-  * `autosave` (any type in [boolean, point]): Allows to save this display on disk. A value of true/false will save it at a resolution of 500x500. A point can be passed to personalize these dimensions
-  * `background` (rgb): Allows to fill the background of the display with a specific color
-  * `camera_interaction` (boolean): If false, the user will not be able to modify the position and the orientation of the camera, and neither using the ROI. Default is true.
-  * `camera_lens` (int): Allows to define the lens of the camera
-  * `camera_look_pos` (point): Allows to define the direction of the camera
-  * `camera_pos` (any type in [point, agent]): Allows to define the position of the camera
-  * `camera_up_vector` (point): Allows to define the orientation of the camera
-  * `draw_diffuse_light` (boolean): Allows to show/hide a representation of the lights. Default is false.
-  * `draw_env` (boolean): Allows to enable/disable the drawing of the world shape and the ordinate axes. Default can be configured in Preferences
-  * `focus` (geometry): the geometry (or agent) on which the display will (dynamically) focus
-  * `fullscreen` (any type in [boolean, int]): Indicates, when using a boolean value, whether or not the display should cover the whole screen (default is false). If an integer is passed, specifies also the screen to use: 0 for the primary monitor, 1 for the secondary one, and so on and so forth. If the monitor is not available, the first one is used
-  * `keystone` (container): Set the position of the 4 corners of your screen ([topLeft,topRight,botLeft,botRight]), in (x,y) coordinate ( the (0,0) position is the top left corner, while the (1,1) position is the bottom right corner). The default value is : [{0,0},{1,0},{0,1},{1,1}]
-  * `light` (boolean): Allows to enable/disable the light. Default is true
-  * `orthographic_projection` (boolean): Allows to enable/disable the orthographic projection. Default can be configured in Preferences
-  * `parent` (an identifier): Declares that this display inherits its layers and attributes from the parent display named as the argument. Expects the identifier of the parent display or a string if the name of the parent contains spaces
-  * `refresh` (boolean): Indicates the condition under which this output should be refreshed (default is true)
-  * `rotate` (float): Set the angle for the rotation around the Z axis
-  * `show_fps` (boolean): Allows to enable/disable the drawing of the number of frames per second
-  * `synchronized` (boolean): Indicates whether the display should be directly synchronized with the simulation
-  * `toolbar` (any type in [boolean, rgb]): Indicates whether the top toolbar of the display view should be initially visible or not. If a color is passed, then the background of the toolbar takes this color
-  * `type` (a label): Allows to use either Java2D (for planar models) or OpenGL (for 3D models) as the rendering subsystem
-  * `virtual` (boolean): Declaring a display as virtual makes it invisible on screen, and only usable for display inheritance
-  * `z_far` (float): Set the distances to the far depth clipping planes. Must be positive.
-  * `z_near` (float): Set the distances to the near depth clipping planes. Must be positive. 
+* **`name`** (a label), (omissible) : the identifier of the display
+* `ambient_light` (any type in [int, rgb]): Allows to define the value of the ambient light either using an int (ambient_light:(125)) or a rgb color ((ambient_light:rgb(255,255,255)). default is rgb(127,127,127,255)
+* `autosave` (any type in [boolean, point]): Allows to save this display on disk. A value of true/false will save it at a resolution of 500x500. A point can be passed to personalize these dimensions
+* `background` (rgb): Allows to fill the background of the display with a specific color
+* `camera_interaction` (boolean): If false, the user will not be able to modify the position and the orientation of the camera, and neither using the ROI. Default is true.
+* `camera_lens` (int): Allows to define the lens of the camera
+* `camera_look_pos` (point): Allows to define the direction of the camera
+* `camera_pos` (any type in [point, agent]): Allows to define the position of the camera
+* `camera_up_vector` (point): Allows to define the orientation of the camera
+* `draw_diffuse_light` (boolean): Allows to show/hide a representation of the lights. Default is false.
+* `draw_env` (boolean): Allows to enable/disable the drawing of the world shape and the ordinate axes. Default can be configured in Preferences
+* `focus` (geometry): the geometry (or agent) on which the display will (dynamically) focus
+* `fullscreen` (any type in [boolean, int]): Indicates, when using a boolean value, whether or not the display should cover the whole screen (default is false). If an integer is passed, specifies also the screen to use: 0 for the primary monitor, 1 for the secondary one, and so on and so forth. If the monitor is not available, the first one is used
+* `keystone` (container): Set the position of the 4 corners of your screen ([topLeft,topRight,botLeft,botRight]), in (x,y) coordinate ( the (0,0) position is the top left corner, while the (1,1) position is the bottom right corner). The default value is : [{0,0},{1,0},{0,1},{1,1}]
+* `light` (boolean): Allows to enable/disable the light. Default is true
+* `orthographic_projection` (boolean): Allows to enable/disable the orthographic projection. Default can be configured in Preferences
+* `parent` (an identifier): Declares that this display inherits its layers and attributes from the parent display named as the argument. Expects the identifier of the parent display or a string if the name of the parent contains spaces
+* `refresh` (boolean): Indicates the condition under which this output should be refreshed (default is true)
+* `rotate` (float): Set the angle for the rotation around the Z axis
+* `show_fps` (boolean): Allows to enable/disable the drawing of the number of frames per second
+* `synchronized` (boolean): Indicates whether the display should be directly synchronized with the simulation
+* `toolbar` (any type in [boolean, rgb]): Indicates whether the top toolbar of the display view should be initially visible or not. If a color is passed, then the background of the toolbar takes this color
+* `type` (a label): Allows to use either Java2D (for planar models) or OpenGL (for 3D models) as the rendering subsystem
+* `virtual` (boolean): Declaring a display as virtual makes it invisible on screen, and only usable for display inheritance
+* `z_far` (float): Set the distances to the far depth clipping planes. Must be positive.
+* `z_near` (float): Set the distances to the near depth clipping planes. Must be positive. 
  	
 #### Definition
 
@@ -1261,6 +1282,7 @@ display gridWithElevationTriangulated type: opengl ambient_light: 100 {
 
 
 #### Embedments
+
 * The `display` statement is of type: **Output**
 * The `display` statement can be embedded into: output, permanent, 
 * The `display` statement embeds statements: [agents](#agents),  [camera](#camera),  [chart](#chart),  [display_grid](#display_grid),  [display_population](#display_population),  [event](#event),  [graphics](#graphics),  [image](#image),  [light](#light),  [overlay](#overlay),  
@@ -1273,19 +1295,19 @@ display gridWithElevationTriangulated type: opengl ambient_light: 100 {
 ### display_grid 
 #### Facets 
   
-  * **`species`** (species), (omissible) : the species of the agents in the grid
-  * `elevation` (any type in [matrix, float, int, boolean]): Allows to specify the elevation of each cell, if any. Can be a matrix of float (provided it has the same size than the grid), an int or float variable of the grid species, or simply true (in which case, the variable called 'grid_value' is used to compute the elevation of each cell)
-  * `grayscale` (boolean): if true, givse a grey value to each polygon depending on its elevation (false by default)
-  * `hexagonal` (boolean): 
-  * `lines` (rgb): the color to draw lines (borders of cells)
-  * `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
-  * `refresh` (boolean): (openGL only) specify whether the display of the species is refreshed. (true by default, usefull in case of agents that do not move)
-  * `selectable` (boolean): Indicates whether the agents present on this layer are selectable by the user. Default is true
-  * `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
-  * `text` (boolean): specify whether the attribute used to compute the elevation is displayed on each cells (false by default)
-  * `texture` (file): Either file  containing the texture image to be applied on the grid or, if not specified, the use of the image composed by the colors of the cells
-  * `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency)
-  * `triangulation` (boolean): specifies whther the cells will be triangulated: if it is false, they will be displayed as horizontal squares at a given elevation, whereas if it is true, cells will be triangulated and linked to neighbors in order to have a continuous surface (false by default) 
+* **`species`** (species), (omissible) : the species of the agents in the grid
+* `elevation` (any type in [matrix, float, int, boolean]): Allows to specify the elevation of each cell, if any. Can be a matrix of float (provided it has the same size than the grid), an int or float variable of the grid species, or simply true (in which case, the variable called 'grid_value' is used to compute the elevation of each cell)
+* `grayscale` (boolean): if true, givse a grey value to each polygon depending on its elevation (false by default)
+* `hexagonal` (boolean): 
+* `lines` (rgb): the color to draw lines (borders of cells)
+* `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
+* `refresh` (boolean): (openGL only) specify whether the display of the species is refreshed. (true by default, usefull in case of agents that do not move)
+* `selectable` (boolean): Indicates whether the agents present on this layer are selectable by the user. Default is true
+* `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
+* `text` (boolean): specify whether the attribute used to compute the elevation is displayed on each cells (false by default)
+* `texture` (file): Either file  containing the texture image to be applied on the grid or, if not specified, the use of the image composed by the colors of the cells
+* `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency)
+* `triangulation` (boolean): specifies whther the cells will be triangulated: if it is false, they will be displayed as horizontal squares at a given elevation, whereas if it is true, cells will be triangulated and linked to neighbors in order to have a continuous surface (false by default) 
  	
 #### Definition
 
@@ -1316,6 +1338,7 @@ display my_display {
 * See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [image](#image), [overlay](#overlay), [display_population](#display_population), 
 
 #### Embedments
+
 * The `display_grid` statement is of type: **Layer**
 * The `display_grid` statement can be embedded into: display, 
 * The `display_grid` statement embeds statements: 
@@ -1328,15 +1351,15 @@ display my_display {
 ### display_population 
 #### Facets 
   
-  * **`species`** (species), (omissible) : the species to be displayed
-  * `aspect` (an identifier): the name of the aspect that should be used to display the species
-  * `fading` (boolean): Used in conjunction with 'trace:', allows to apply a fading effect to the previous traces. Default is false
-  * `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
-  * `refresh` (boolean): (openGL only) specify whether the display of the species is refreshed. (true by default, usefull in case of agents that do not move)
-  * `selectable` (boolean): Indicates whether the agents present on this layer are selectable by the user. Default is true
-  * `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
-  * `trace` (any type in [boolean, int]): Allows to aggregate the visualization of agents at each timestep on the display. Default is false. If set to an int value, only the last n-th steps will be visualized. If set to true, no limit of timesteps is applied.
-  * `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency) 
+* **`species`** (species), (omissible) : the species to be displayed
+* `aspect` (an identifier): the name of the aspect that should be used to display the species
+* `fading` (boolean): Used in conjunction with 'trace:', allows to apply a fading effect to the previous traces. Default is false
+* `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
+* `refresh` (boolean): (openGL only) specify whether the display of the species is refreshed. (true by default, usefull in case of agents that do not move)
+* `selectable` (boolean): Indicates whether the agents present on this layer are selectable by the user. Default is true
+* `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
+* `trace` (any type in [boolean, int]): Allows to aggregate the visualization of agents at each timestep on the display. Default is false. If set to an int value, only the last n-th steps will be visualized. If set to true, no limit of timesteps is applied.
+* `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency) 
  	
 #### Definition
 
@@ -1381,6 +1404,7 @@ display my_display type: opengl{
 * See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), 
 
 #### Embedments
+
 * The `display_population` statement is of type: **Layer**
 * The `display_population` statement can be embedded into: display, display_population, 
 * The `display_population` statement embeds statements: [display_population](#display_population),  
@@ -1393,9 +1417,9 @@ display my_display type: opengl{
 ### do 
 #### Facets 
   
-  * **`action`** (an identifier), (omissible) : the name of an action or a primitive
-  * `internal_function` (any type): 
-  * `with` (map): a map expression containing the parameters of the action 
+* **`action`** (an identifier), (omissible) : the name of an action or a primitive
+* `internal_function` (any type): 
+* `with` (map): a map expression containing the parameters of the action 
  	
 #### Definition
 
@@ -1465,6 +1489,7 @@ do name_of_action_or_primitive {
 
 
 #### Embedments
+
 * The `do` statement is of type: **Single statement**
 * The `do` statement can be embedded into: chart, Behavior, Sequence of statements or action, 
 * The `do` statement embeds statements: 
@@ -1477,23 +1502,23 @@ do name_of_action_or_primitive {
 ### draw 
 #### Facets 
 
-  * `geometry` (any type), (omissible) : any type of data (it can be geometry, image, text)
-  * `anchor` (point): Only used when perspective: true in OpenGL. The anchor point of the location with respect to the envelope of the text to draw, can take one of the following values: #center, #top_left, #left_center, #bottom_left, #bottom_center, #bottom_right, #right_center, #top_right, #top_center; or any point between {0,0} (#bottom_left) and {1,1} (#top_right)
-  * `at` (point): location where the shape/text/icon is drawn
-  * `begin_arrow` (any type in [int, float]): the size of the arrow, located at the beginning of the drawn geometry
-  * `border` (any type in [rgb, boolean]): if used with a color, represents the color of the geometry border. If set to false, expresses that no border should be drawn. If not set, the borders will be drawn using the color of the geometry.
-  * `color` (any type in [rgb, container]): the color to use to display the object. In case of images, will try to colorize it. You can also pass a list of colors : in that case, each color will be matched to its corresponding vertex.
-  * `depth` (float): (only if the display type is opengl) Add an artificial depth to the geometry previously defined (a line becomes a plan, a circle becomes a cylinder, a square becomes a cube, a polygon becomes a polyhedron with height equal to the depth value). Note: This only works if the geometry is not a point
-  * `empty` (boolean): a condition specifying whether the geometry is empty or full
-  * `end_arrow` (any type in [int, float]): the size of the arrow, located at the end of the drawn geometry
-  * `font` (any type in [19, string]): the font used to draw the text, if any. Applying this facet to geometries or images has no effect. You can construct here your font with the operator "font". ex : font:font("Helvetica", 20 , #plain)
-  * `lighted` (boolean): Whether the object should be lighted or not (only applicable in the context of opengl displays)
-  * `material` (25): Set a particular material to the object (only if you use it in an "opengl2" display).
-  * `perspective` (boolean): Whether to render the text in perspective or facing the user. Default is true.
-  * `rotate` (any type in [float, int, pair]): orientation of the shape/text/icon; can be either an int/float (angle) or a pair float::point (angle::rotation axis). The rotation axis, when expressed as an angle, is by defaut {0,0,1}
-  * `size` (any type in [float, point]): Size of the shape/icon/image to draw, expressed as a bounding box (width, height, depth; if expressed as a float, represents the box as a cube). Does not apply to texts: use a font with the required size instead
-  * `texture` (any type in [string, list, file]): the texture(s) that should be applied to the geometry. Either a path to a file or a list of paths
-  * `width` (float): The line width to use for drawing this object 
+* `geometry` (any type), (omissible) : any type of data (it can be geometry, image, text)
+* `anchor` (point): Only used when perspective: true in OpenGL. The anchor point of the location with respect to the envelope of the text to draw, can take one of the following values: #center, #top_left, #left_center, #bottom_left, #bottom_center, #bottom_right, #right_center, #top_right, #top_center; or any point between {0,0} (#bottom_left) and {1,1} (#top_right)
+* `at` (point): location where the shape/text/icon is drawn
+* `begin_arrow` (any type in [int, float]): the size of the arrow, located at the beginning of the drawn geometry
+* `border` (any type in [rgb, boolean]): if used with a color, represents the color of the geometry border. If set to false, expresses that no border should be drawn. If not set, the borders will be drawn using the color of the geometry.
+* `color` (any type in [rgb, container]): the color to use to display the object. In case of images, will try to colorize it. You can also pass a list of colors : in that case, each color will be matched to its corresponding vertex.
+* `depth` (float): (only if the display type is opengl) Add an artificial depth to the geometry previously defined (a line becomes a plan, a circle becomes a cylinder, a square becomes a cube, a polygon becomes a polyhedron with height equal to the depth value). Note: This only works if the geometry is not a point
+* `empty` (boolean): a condition specifying whether the geometry is empty or full
+* `end_arrow` (any type in [int, float]): the size of the arrow, located at the end of the drawn geometry
+* `font` (any type in [19, string]): the font used to draw the text, if any. Applying this facet to geometries or images has no effect. You can construct here your font with the operator "font". ex : font:font("Helvetica", 20 , #plain)
+* `lighted` (boolean): Whether the object should be lighted or not (only applicable in the context of opengl displays)
+* `material` (25): Set a particular material to the object (only if you use it in an "opengl2" display).
+* `perspective` (boolean): Whether to render the text in perspective or facing the user. Default is true.
+* `rotate` (any type in [float, int, pair]): orientation of the shape/text/icon; can be either an int/float (angle) or a pair float::point (angle::rotation axis). The rotation axis, when expressed as an angle, is by defaut {0,0,1}
+* `size` (any type in [float, point]): Size of the shape/icon/image to draw, expressed as a bounding box (width, height, depth; if expressed as a float, represents the box as a cube). Does not apply to texts: use a font with the required size instead
+* `texture` (any type in [string, list, file]): the texture(s) that should be applied to the geometry. Either a path to a file or a list of paths
+* `width` (float): The line width to use for drawing this object 
  	
 #### Definition
 
@@ -1536,6 +1561,7 @@ aspect arrowAspect {
 
 
 #### Embedments
+
 * The `draw` statement is of type: **Single statement**
 * The `draw` statement can be embedded into: aspect, Sequence of statements or action, Layer, 
 * The `draw` statement embeds statements: 
@@ -1558,6 +1584,7 @@ This statement cannot be used alone
 * See also: [if](#if), 
 
 #### Embedments
+
 * The `else` statement is of type: **Sequence of statements or action**
 * The `else` statement can be embedded into: if, 
 * The `else` statement embeds statements: 
@@ -1570,15 +1597,15 @@ This statement cannot be used alone
 ### emotional_contagion 
 #### Facets 
   
-  * **`emotion_detected`** (546706): the emotion that will start the contagion
-  * `name` (an identifier), (omissible) : the identifier of the emotional contagion
-  * `charisma` (float): The charisma value of the perceived agent (between 0 and 1)
-  * `decay` (float): The decay value of the emotion added to the agent
-  * `emotion_created` (546706): the emotion that will be created with the contagion
-  * `intensity` (float): The intensity value of the emotion created to the agent
-  * `receptivity` (float): The receptivity value of the current agent (between 0 and 1)
-  * `threshold` (float): The threshold value to make the contagion
-  * `when` (boolean): A boolean value to get the emotion only with a certain condition 
+* **`emotion_detected`** (546706): the emotion that will start the contagion
+* `name` (an identifier), (omissible) : the identifier of the emotional contagion
+* `charisma` (float): The charisma value of the perceived agent (between 0 and 1)
+* `decay` (float): The decay value of the emotion added to the agent
+* `emotion_created` (546706): the emotion that will be created with the contagion
+* `intensity` (float): The intensity value of the emotion created to the agent
+* `receptivity` (float): The receptivity value of the current agent (between 0 and 1)
+* `threshold` (float): The threshold value to make the contagion
+* `when` (boolean): A boolean value to get the emotion only with a certain condition 
  	
 #### Definition
 
@@ -1596,6 +1623,7 @@ emotional_contagion emotion_detected:fear emotion_created:fearConfirmed charisma
   
 
 #### Embedments
+
 * The `emotional_contagion` statement is of type: **Single statement**
 * The `emotional_contagion` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `emotional_contagion` statement embeds statements: 
@@ -1608,13 +1636,13 @@ emotional_contagion emotion_detected:fear emotion_created:fearConfirmed charisma
 ### enforcement 
 #### Facets 
 
-  * `name` (an identifier), (omissible) : the identifier of the enforcement
-  * `law` (string): The law to enforce
-  * `norm` (string): The norm to enforce
-  * `obligation` (546704): The obligation to enforce
-  * `reward` (string): The positive sanction to apply if the norm has been followed
-  * `sanction` (string): The sanction to apply if the norm is violated
-  * `when` (boolean): A boolean value to enforce only with a certain condition 
+* `name` (an identifier), (omissible) : the identifier of the enforcement
+* `law` (string): The law to enforce
+* `norm` (string): The norm to enforce
+* `obligation` (546704): The obligation to enforce
+* `reward` (string): The positive sanction to apply if the norm has been followed
+* `sanction` (string): The sanction to apply if the norm is violated
+* `when` (boolean): A boolean value to enforce only with a certain condition 
  	
 #### Definition
 
@@ -1630,6 +1658,7 @@ focus var:speed /*where speed is a variable from a species that is being perceiv
   
 
 #### Embedments
+
 * The `enforcement` statement is of type: **Single statement**
 * The `enforcement` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `enforcement` statement embeds statements: 
@@ -1665,6 +1694,7 @@ In an FSM architecture, `enter` introduces a sequence of statements to execute u
 * See also: [state](#state), [exit](#exit), [transition](#transition), 
 
 #### Embedments
+
 * The `enter` statement is of type: **Sequence of statements or action**
 * The `enter` statement can be embedded into: state, 
 * The `enter` statement embeds statements: 
@@ -1677,11 +1707,11 @@ In an FSM architecture, `enter` introduces a sequence of statements to execute u
 ### equation 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : the equation identifier
-  * `params` (list): the list of parameters used in predefined equation systems
-  * `simultaneously` (list): a list of species containing a system of equations (all systems will be solved simultaneously)
-  * `type` (an identifier), takes values in: {SI, SIS, SIR, SIRS, SEIR, LV}: the choice of one among classical models (SI, SIS, SIR, SIRS, SEIR, LV)
-  * `vars` (list): the list of variables used in predefined equation systems 
+* **`name`** (an identifier), (omissible) : the equation identifier
+* `params` (list): the list of parameters used in predefined equation systems
+* `simultaneously` (list): a list of species containing a system of equations (all systems will be solved simultaneously)
+* `type` (an identifier), takes values in: {SI, SIS, SIR, SIRS, SEIR, LV}: the choice of one among classical models (SI, SIS, SIR, SIRS, SEIR, LV)
+* `vars` (list): the list of variables used in predefined equation systems 
  	
 #### Definition
 
@@ -1720,6 +1750,7 @@ equation eqLV type: LV vars: [x,y,t] params: [alpha,beta,delta,gamma] ;
 * See also: [=](#=), [solve](#solve), 
 
 #### Embedments
+
 * The `equation` statement is of type: **Sequence of statements or action**
 * The `equation` statement can be embedded into: Species, Model, 
 * The `equation` statement embeds statements: [=](#=),  
@@ -1732,7 +1763,7 @@ equation eqLV type: LV vars: [x,y,t] params: [alpha,beta,delta,gamma] ;
 ### error 
 #### Facets 
   
-  * **`message`** (string), (omissible) : the message to display in the error. 
+* **`message`** (string), (omissible) : the message to display in the error. 
  	
 #### Definition
 
@@ -1750,6 +1781,7 @@ error 'This is an error raised by ' + self;
 
 
 #### Embedments
+
 * The `error` statement is of type: **Single statement**
 * The `error` statement can be embedded into: Behavior, Sequence of statements or action, Layer, 
 * The `error` statement embeds statements: 
@@ -1762,10 +1794,10 @@ error 'This is an error raised by ' + self;
 ### event 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : the type of event captured: can be  "mouse_up", "mouse_down", "mouse_move", "mouse_exit", "mouse_enter" or a character  
-  * **`action`** (26): Either a block of statements to execute in the context of the experiment or the identifier of the action to be executed in the context of the simulation. This action needs to be defined in 'global' or in the current experiment, without any arguments. The location of the mouse in the world can be retrieved in this action with the pseudo-constant #user_location
-  * `type` (string): Type of peripheric used to generate events. Defaults to 'default', which encompasses keyboard and mouse
-  * `unused` (an identifier), takes values in: {mouse_up, mouse_down, mouse_move, mouse_enter, mouse_exit}: an unused facet that serves only for the purpose of declaring the string values 
+* **`name`** (an identifier), (omissible) : the type of event captured: can be  "mouse_up", "mouse_down", "mouse_move", "mouse_exit", "mouse_enter" or a character  
+* **`action`** (26): Either a block of statements to execute in the context of the experiment or the identifier of the action to be executed in the context of the simulation. This action needs to be defined in 'global' or in the current experiment, without any arguments. The location of the mouse in the world can be retrieved in this action with the pseudo-constant #user_location
+* `type` (string): Type of peripheric used to generate events. Defaults to 'default', which encompasses keyboard and mouse
+* `unused` (an identifier), takes values in: {mouse_up, mouse_down, mouse_move, mouse_enter, mouse_exit}: an unused facet that serves only for the purpose of declaring the string values 
  	
 #### Definition
 
@@ -1806,6 +1838,7 @@ experiment Simple type:gui {
 * See also: [display](#display), [agents](#agents), [chart](#chart), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), [display_population](#display_population), 
 
 #### Embedments
+
 * The `event` statement is of type: **Layer**
 * The `event` statement can be embedded into: display, 
 * The `event` statement embeds statements: 
@@ -1818,10 +1851,10 @@ experiment Simple type:gui {
 ### exhaustive 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : The name of the method. For internal use only
-  * `aggregation` (a label), takes values in: {min, max}: The aggregation method to use (either min or max)
-  * `maximize` (float): the value the algorithm tries to maximize
-  * `minimize` (float): the value the algorithm tries to minimize 
+* **`name`** (an identifier), (omissible) : The name of the method. For internal use only
+* `aggregation` (a label), takes values in: {min, max}: The aggregation method to use (either min or max)
+* `maximize` (float): the value the algorithm tries to maximize
+* `minimize` (float): the value the algorithm tries to minimize 
  	
 #### Definition
 
@@ -1847,6 +1880,7 @@ method exhaustive maximize: food_gathered;
 
 
 #### Embedments
+
 * The `exhaustive` statement is of type: **Batch method**
 * The `exhaustive` statement can be embedded into: Experiment, 
 * The `exhaustive` statement embeds statements: 
@@ -1885,6 +1919,7 @@ In an FSM architecture, `exit` introduces a sequence of statements to execute ri
 * See also: [enter](#enter), [state](#state), [transition](#transition), 
 
 #### Embedments
+
 * The `exit` statement is of type: **Sequence of statements or action**
 * The `exit` statement can be embedded into: state, 
 * The `exit` statement embeds statements: 
@@ -1897,22 +1932,22 @@ In an FSM architecture, `exit` introduces a sequence of statements to execute ri
 ### experiment 
 #### Facets 
   
-  * **`name`** (a label), (omissible) : identifier of the experiment  
-  * **`title`** (a label):   
-  * **`type`** (a label), takes values in: {batch, memorize, gui, test, headless}: the type of the experiment (either 'gui' or 'batch'
-  * `autorun` (boolean): whether this experiment should be run automatically when launched (false by default)
-  * `benchmark` (boolean): If true, make GAMA record the number of invocations and running time of the statements and operators of the simulations launched in this experiment. The results are automatically saved in a csv file in a folder called 'benchmarks' when the experiment is closed
-  * `control` (an identifier): 
-  * `frequency` (int): the execution frequence of the experiment (default value: 1). If frequency: 10, the experiment is executed only each 10 steps.
-  * `keep_seed` (boolean): Allows to keep the same seed between simulations. Mainly useful for batch experiments
-  * `keep_simulations` (boolean): In the case of a batch experiment, specifies whether or not the simulations should be kept in memory for further analysis or immediately discarded with only their fitness kept in memory
-  * `parallel` (any type in [boolean, int]): When set to true, use multiple threads to run its simulations. Setting it to n will set the numbers of threads to use
-  * `parent` (an identifier): the parent experiment (in case of inheritance between experiments)
-  * `repeat` (int): In the case of a batch experiment, expresses hom many times the simulations must be repeated
-  * `schedules` (container): A container of agents (a species, a dynamic list, or a combination of species and containers) , which represents which agents will be actually scheduled when the population is scheduled for execution. For instance, 'species a schedules: (10 among a)' will result in a population that schedules only 10 of its own agents every cycle. 'species b schedules: []' will prevent the agents of 'b' to be scheduled. Note that the scope of agents covered here can be larger than the population, which allows to build complex scheduling controls; for instance, defining 'global schedules: [] {...} species b schedules: []; species c schedules: b + world; ' allows to simulate a model where the agents of b are scheduled first, followed by the world, without even having to create an instance of c.
-  * `skills` (list): 
-  * `until` (boolean): In the case of a batch experiment, an expression that will be evaluated to know when a simulation should be terminated
-  * `virtual` (boolean): whether the experiment is virtual (cannot be instantiated, but only used as a parent, false by default) 
+* **`name`** (a label), (omissible) : identifier of the experiment  
+* **`title`** (a label):   
+* **`type`** (a label), takes values in: {batch, memorize, gui, test, headless}: the type of the experiment (either 'gui' or 'batch'
+* `autorun` (boolean): whether this experiment should be run automatically when launched (false by default)
+* `benchmark` (boolean): If true, make GAMA record the number of invocations and running time of the statements and operators of the simulations launched in this experiment. The results are automatically saved in a csv file in a folder called 'benchmarks' when the experiment is closed
+* `control` (an identifier): 
+* `frequency` (int): the execution frequence of the experiment (default value: 1). If frequency: 10, the experiment is executed only each 10 steps.
+* `keep_seed` (boolean): Allows to keep the same seed between simulations. Mainly useful for batch experiments
+* `keep_simulations` (boolean): In the case of a batch experiment, specifies whether or not the simulations should be kept in memory for further analysis or immediately discarded with only their fitness kept in memory
+* `parallel` (any type in [boolean, int]): When set to true, use multiple threads to run its simulations. Setting it to n will set the numbers of threads to use
+* `parent` (an identifier): the parent experiment (in case of inheritance between experiments)
+* `repeat` (int): In the case of a batch experiment, expresses hom many times the simulations must be repeated
+* `schedules` (container): A container of agents (a species, a dynamic list, or a combination of species and containers) , which represents which agents will be actually scheduled when the population is scheduled for execution. For instance, 'species a schedules: (10 among a)' will result in a population that schedules only 10 of its own agents every cycle. 'species b schedules: []' will prevent the agents of 'b' to be scheduled. Note that the scope of agents covered here can be larger than the population, which allows to build complex scheduling controls; for instance, defining 'global schedules: [] {...} species b schedules: []; species c schedules: b + world; ' allows to simulate a model where the agents of b are scheduled first, followed by the world, without even having to create an instance of c.
+* `skills` (list): 
+* `until` (boolean): In the case of a batch experiment, an expression that will be evaluated to know when a simulation should be terminated
+* `virtual` (boolean): whether the experiment is virtual (cannot be instantiated, but only used as a parent, false by default) 
  	
 #### Definition
 
@@ -1922,6 +1957,7 @@ Declaration of a particular type of agent that can manage simulations
 
 
 #### Embedments
+
 * The `experiment` statement is of type: **Experiment**
 * The `experiment` statement can be embedded into: Model, 
 * The `experiment` statement embeds statements: 
@@ -1934,20 +1970,20 @@ Declaration of a particular type of agent that can manage simulations
 ### focus 
 #### Facets 
 
-  * `agent_cause` (agent): the agentCause value of the created belief (can be nil
-  * `belief` (546704): The predicate to focus on the beliefs of the other agent
-  * `desire` (546704): The predicate to focus on the desires of the other agent
-  * `emotion` (546706): The emotion to focus on the emotions of the other agent
-  * `expression` (any type): an expression that will be the value kept in the belief
-  * `id` (string): the identifier of the focus
-  * `ideal` (546704): The predicate to focus on the ideals of the other agent
-  * `is_uncertain` (boolean): a boolean to indicate if the mental state created is an uncertainty
-  * `lifetime` (int): the lifetime value of the created belief
-  * `strength` (any type in [float, int]): The priority of the created predicate
-  * `truth` (boolean): the truth value of the created belief
-  * `uncertainty` (546704): The predicate to focus on the uncertainties of the other agent
-  * `var` (any type in [any type, list, container]): the variable of the perceived agent you want to add to your beliefs
-  * `when` (boolean): A boolean value to focus only with a certain condition 
+* `agent_cause` (agent): the agentCause value of the created belief (can be nil
+* `belief` (546704): The predicate to focus on the beliefs of the other agent
+* `desire` (546704): The predicate to focus on the desires of the other agent
+* `emotion` (546706): The emotion to focus on the emotions of the other agent
+* `expression` (any type): an expression that will be the value kept in the belief
+* `id` (string): the identifier of the focus
+* `ideal` (546704): The predicate to focus on the ideals of the other agent
+* `is_uncertain` (boolean): a boolean to indicate if the mental state created is an uncertainty
+* `lifetime` (int): the lifetime value of the created belief
+* `strength` (any type in [float, int]): The priority of the created predicate
+* `truth` (boolean): the truth value of the created belief
+* `uncertainty` (546704): The predicate to focus on the uncertainties of the other agent
+* `var` (any type in [any type, list, container]): the variable of the perceived agent you want to add to your beliefs
+* `when` (boolean): A boolean value to focus only with a certain condition 
  	
 #### Definition
 
@@ -1963,6 +1999,7 @@ focus var:speed /*where speed is a variable from a species that is being perceiv
   
 
 #### Embedments
+
 * The `focus` statement is of type: **Single statement**
 * The `focus` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `focus` statement embeds statements: 
@@ -1975,7 +2012,7 @@ focus var:speed /*where speed is a variable from a species that is being perceiv
 ### focus_on 
 #### Facets 
   
-  * **`value`** (any type), (omissible) : The agent, list of agents, geometry to focus on 
+* **`value`** (any type), (omissible) : The agent, list of agents, geometry to focus on 
  	
 #### Definition
 
@@ -1993,6 +2030,7 @@ focus_on my_species(0);
 
 
 #### Embedments
+
 * The `focus_on` statement is of type: **Single statement**
 * The `focus_on` statement can be embedded into: Behavior, Sequence of statements or action, Layer, 
 * The `focus_on` statement embeds statements: 
@@ -2005,17 +2043,17 @@ focus_on my_species(0);
 ### genetic 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : The name of this method. For internal use only
-  * `aggregation` (a label), takes values in: {min, max}: the agregation method
-  * `crossover_prob` (float): crossover probability between two individual solutions
-  * `improve_sol` (boolean): if true, use a hill climbing algorithm to improve the solutions at each generation
-  * `max_gen` (int): number of generations
-  * `maximize` (float): the value the algorithm tries to maximize
-  * `minimize` (float): the value the algorithm tries to minimize
-  * `mutation_prob` (float): mutation probability for an individual solution
-  * `nb_prelim_gen` (int): number of random populations used to build the initial population
-  * `pop_dim` (int): size of the population (number of individual solutions)
-  * `stochastic_sel` (boolean): if true, use a stochastic selection algorithm (roulette) rather a determistic one (keep the best solutions) 
+* **`name`** (an identifier), (omissible) : The name of this method. For internal use only
+* `aggregation` (a label), takes values in: {min, max}: the agregation method
+* `crossover_prob` (float): crossover probability between two individual solutions
+* `improve_sol` (boolean): if true, use a hill climbing algorithm to improve the solutions at each generation
+* `max_gen` (int): number of generations
+* `maximize` (float): the value the algorithm tries to maximize
+* `minimize` (float): the value the algorithm tries to minimize
+* `mutation_prob` (float): mutation probability for an individual solution
+* `nb_prelim_gen` (int): number of random populations used to build the initial population
+* `pop_dim` (int): size of the population (number of individual solutions)
+* `stochastic_sel` (boolean): if true, use a stochastic selection algorithm (roulette) rather a determistic one (keep the best solutions) 
  	
 #### Definition
 
@@ -2041,6 +2079,7 @@ method genetic maximize: food_gathered pop_dim: 5 crossover_prob: 0.7 mutation_p
 
 
 #### Embedments
+
 * The `genetic` statement is of type: **Batch method**
 * The `genetic` statement can be embedded into: Experiment, 
 * The `genetic` statement embeds statements: 
@@ -2053,13 +2092,13 @@ method genetic maximize: food_gathered pop_dim: 5 crossover_prob: 0.7 mutation_p
 ### graphics 
 #### Facets 
 
-  * `name` (a label), (omissible) : the human readable title of the graphics
-  * `fading` (boolean): Used in conjunction with 'trace:', allows to apply a fading effect to the previous traces. Default is false
-  * `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
-  * `refresh` (boolean): (openGL only) specify whether the display of the species is refreshed. (true by default, usefull in case of agents that do not move)
-  * `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
-  * `trace` (any type in [boolean, int]): Allows to aggregate the visualization at each timestep on the display. Default is false. If set to an int value, only the last n-th steps will be visualized. If set to true, no limit of timesteps is applied.
-  * `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency) 
+* `name` (a label), (omissible) : the human readable title of the graphics
+* `fading` (boolean): Used in conjunction with 'trace:', allows to apply a fading effect to the previous traces. Default is false
+* `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
+* `refresh` (boolean): (openGL only) specify whether the display of the species is refreshed. (true by default, usefull in case of agents that do not move)
+* `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
+* `trace` (any type in [boolean, int]): Allows to aggregate the visualization at each timestep on the display. Default is false. If set to an int value, only the last n-th steps will be visualized. If set to true, no limit of timesteps is applied.
+* `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency) 
  	
 #### Definition
 
@@ -2083,6 +2122,7 @@ display my_display {
 * See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), [display_population](#display_population), 
 
 #### Embedments
+
 * The `graphics` statement is of type: **Layer**
 * The `graphics` statement can be embedded into: display, 
 * The `graphics` statement embeds statements: 
@@ -2095,8 +2135,8 @@ display my_display {
 ### highlight 
 #### Facets 
   
-  * **`value`** (agent), (omissible) : The agent to hightlight
-  * `color` (rgb): An optional color to highlight the agent. Note that this color will become the default color for further higlight operations 
+* **`value`** (agent), (omissible) : The agent to hightlight
+* `color` (rgb): An optional color to highlight the agent. Note that this color will become the default color for further higlight operations 
  	
 #### Definition
 
@@ -2114,6 +2154,7 @@ highlight my_species(0) color: #blue;
 
 
 #### Embedments
+
 * The `highlight` statement is of type: **Single statement**
 * The `highlight` statement can be embedded into: Behavior, Sequence of statements or action, Layer, 
 * The `highlight` statement embeds statements: 
@@ -2126,11 +2167,11 @@ highlight my_species(0) color: #blue;
 ### hill_climbing 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : The name of the method. For internal use only
-  * `aggregation` (a label), takes values in: {min, max}: the agregation method
-  * `iter_max` (int): number of iterations
-  * `maximize` (float): the value the algorithm tries to maximize
-  * `minimize` (float): the value the algorithm tries to minimize 
+* **`name`** (an identifier), (omissible) : The name of the method. For internal use only
+* `aggregation` (a label), takes values in: {min, max}: the agregation method
+* `iter_max` (int): number of iterations
+* `maximize` (float): the value the algorithm tries to maximize
+* `minimize` (float): the value the algorithm tries to minimize 
  	
 #### Definition
 
@@ -2156,6 +2197,7 @@ method hill_climbing iter_max: 50 maximize : food_gathered;
 
 
 #### Embedments
+
 * The `hill_climbing` statement is of type: **Batch method**
 * The `hill_climbing` statement can be embedded into: Experiment, 
 * The `hill_climbing` statement embeds statements: 
@@ -2168,7 +2210,7 @@ method hill_climbing iter_max: 50 maximize : food_gathered;
 ### if 
 #### Facets 
   
-  * **`condition`** (boolean), (omissible) : A boolean expression: the condition that is evaluated. 
+* **`condition`** (boolean), (omissible) : A boolean expression: the condition that is evaluated. 
  	
 #### Definition
 
@@ -2231,6 +2273,7 @@ else {
 
 
 #### Embedments
+
 * The `if` statement is of type: **Sequence of statements or action**
 * The `if` statement can be embedded into: Behavior, Sequence of statements or action, Layer, 
 * The `if` statement embeds statements: [else](#else),  
@@ -2243,14 +2286,14 @@ else {
 ### image 
 #### Facets 
 
-  * `name` (any type in [string, file]), (omissible) : Human readable title of the image layer
-  * `color` (rgb): in the case of a shapefile, this the color used to fill in geometries of the shapefile. In the case of an image, it is used to tint the image
-  * `file` (any type in [string, file]): the name/path of the image (in the case of a raster image)
-  * `gis` (any type in [file, string]): the name/path of the shape file (to display a shapefile as background, without creating agents from it)
-  * `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
-  * `refresh` (boolean): (openGL only) specify whether the image display is refreshed or not. (false by default, true should be used in cases of images that are modified over the simulation)
-  * `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
-  * `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency) 
+* `name` (any type in [string, file]), (omissible) : Human readable title of the image layer
+* `color` (rgb): in the case of a shapefile, this the color used to fill in geometries of the shapefile. In the case of an image, it is used to tint the image
+* `file` (any type in [string, file]): the name/path of the image (in the case of a raster image)
+* `gis` (any type in [file, string]): the name/path of the shape file (to display a shapefile as background, without creating agents from it)
+* `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
+* `refresh` (boolean): (openGL only) specify whether the image display is refreshed or not. (false by default, true should be used in cases of images that are modified over the simulation)
+* `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
+* `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency) 
  	
 #### Definition
 
@@ -2303,6 +2346,7 @@ display my_display {
 * See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [overlay](#overlay), [display_population](#display_population), 
 
 #### Embedments
+
 * The `image` statement is of type: **Layer**
 * The `image` statement can be embedded into: display, 
 * The `image` statement embeds statements: 
@@ -2315,11 +2359,11 @@ display my_display {
 ### inspect 
 #### Facets 
   
-  * **`name`** (any type), (omissible) : the identifier of the inspector
-  * `attributes` (list): the list of attributes to inspect. A list that can contain strings or pair<string,type>, or a mix of them. These can be variables of the species, but also attributes present in the attributes table of the agent. The type is necessary in that case
-  * `refresh` (boolean): Indicates the condition under which this output should be refreshed (default is true)
-  * `type` (an identifier), takes values in: {agent, table}: the way to inspect agents: in a table, or a set of inspectors
-  * `value` (any type): the set of agents to inspect, could be a species, a list of agents or an agent 
+* **`name`** (any type), (omissible) : the identifier of the inspector
+* `attributes` (list): the list of attributes to inspect. A list that can contain strings or pair<string,type>, or a mix of them. These can be variables of the species, but also attributes present in the attributes table of the agent. The type is necessary in that case
+* `refresh` (boolean): Indicates the condition under which this output should be refreshed (default is true)
+* `type` (an identifier), takes values in: {agent, table}: the way to inspect agents: in a table, or a set of inspectors
+* `value` (any type): the set of agents to inspect, could be a species, a list of agents or an agent 
  	
 #### Definition
 
@@ -2337,6 +2381,7 @@ inspect "my_inspector" value: ant attributes: ["name", "location"];
 
 
 #### Embedments
+
 * The `inspect` statement is of type: **Output**
 * The `inspect` statement can be embedded into: output, permanent, Behavior, Sequence of statements or action, 
 * The `inspect` statement embeds statements: 
@@ -2349,17 +2394,17 @@ inspect "my_inspector" value: ant attributes: ["name", "location"];
 ### law 
 #### Facets 
 
-  * `name` (an identifier), (omissible) : The name of the law
-  * `all` (boolean): add an obligation for each belief
-  * `belief` (546704): The mandatory belief
-  * `beliefs` (list): The mandatory beliefs
-  * `lifetime` (int): the lifetime value of the mental state created
-  * `new_obligation` (546704): The predicate that will be added as an obligation
-  * `new_obligations` (list): The list of predicates that will be added as obligations
-  * `parallel` (any type in [boolean, int]): setting this facet to 'true' will allow 'perceive' to use concurrency with a parallel_bdi architecture; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is true by default.
-  * `strength` (any type in [float, int]): The stregth of the mental state created
-  * `threshold` (float): Threshold linked to the obedience value.
-  * `when` (boolean):  
+* `name` (an identifier), (omissible) : The name of the law
+* `all` (boolean): add an obligation for each belief
+* `belief` (546704): The mandatory belief
+* `beliefs` (list): The mandatory beliefs
+* `lifetime` (int): the lifetime value of the mental state created
+* `new_obligation` (546704): The predicate that will be added as an obligation
+* `new_obligations` (list): The list of predicates that will be added as obligations
+* `parallel` (any type in [boolean, int]): setting this facet to 'true' will allow 'perceive' to use concurrency with a parallel_bdi architecture; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is true by default.
+* `strength` (any type in [float, int]): The stregth of the mental state created
+* `threshold` (float): Threshold linked to the obedience value.
+* `when` (boolean):  
  	
 #### Definition
 
@@ -2375,6 +2420,7 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
   
 
 #### Embedments
+
 * The `law` statement is of type: **Single statement**
 * The `law` statement can be embedded into: Species, Model, 
 * The `law` statement embeds statements: 
@@ -2387,15 +2433,15 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
 ### layout 
 #### Facets 
 
-  * `value` (any type), (omissible) : Either #none, to indicate that no layout will be imposed, or one of the four possible predefined layouts: #stack, #split, #horizontal or #vertical. This layout will be applied to both experiment and simulation display views. In addition, it is possible to define a custom layout using the horizontal() and vertical() operators
-  * `consoles` (boolean): Whether the consoles are visible or not (true by default)
-  * `controls` (boolean): Whether the experiment should show its control toolbar on top or not
-  * `editors` (boolean): Whether the editors should initially be visible or not
-  * `navigator` (boolean): Whether the navigator view is visible or not (true by default)
-  * `parameters` (boolean): Whether the parameters view is visible or not (true by default)
-  * `tabs` (boolean): Whether the displays should show their tab or not
-  * `toolbars` (boolean): Whether the displays should show their toolbar or not
-  * `tray` (boolean): Whether the bottom tray is visible or not (true by default) 
+* `value` (any type), (omissible) : Either #none, to indicate that no layout will be imposed, or one of the four possible predefined layouts: #stack, #split, #horizontal or #vertical. This layout will be applied to both experiment and simulation display views. In addition, it is possible to define a custom layout using the horizontal() and vertical() operators
+* `consoles` (boolean): Whether the consoles are visible or not (true by default)
+* `controls` (boolean): Whether the experiment should show its control toolbar on top or not
+* `editors` (boolean): Whether the editors should initially be visible or not
+* `navigator` (boolean): Whether the navigator view is visible or not (true by default)
+* `parameters` (boolean): Whether the parameters view is visible or not (true by default)
+* `tabs` (boolean): Whether the displays should show their tab or not
+* `toolbars` (boolean): Whether the displays should show their toolbar or not
+* `tray` (boolean): Whether the bottom tray is visible or not (true by default) 
  	
 #### Definition
 
@@ -2413,6 +2459,7 @@ layout horizontal([vertical([0::5000,1::5000])::5000,vertical([2::5000,3::5000])
 
 
 #### Embedments
+
 * The `layout` statement is of type: **Output**
 * The `layout` statement can be embedded into: output, 
 * The `layout` statement embeds statements: 
@@ -2425,11 +2472,11 @@ layout horizontal([vertical([0::5000,1::5000])::5000,vertical([2::5000,3::5000])
 ### let 
 #### Facets 
   
-  * **`name`** (a new identifier), (omissible) : The name of the variable declared
-  * `index` (a datatype identifier): The type of the index if this declaration concerns a container
-  * `of` (a datatype identifier): The type of the contents if this declaration concerns a container
-  * `type` (a datatype identifier): The type of the variable
-  * `value` (any type): The value assigned to this variable 
+* **`name`** (a new identifier), (omissible) : The name of the variable declared
+* `index` (a datatype identifier): The type of the index if this declaration concerns a container
+* `of` (a datatype identifier): The type of the contents if this declaration concerns a container
+* `type` (a datatype identifier): The type of the variable
+* `value` (any type): The value assigned to this variable 
  	
 #### Definition
 
@@ -2439,6 +2486,7 @@ Allows to declare a temporary variable of the specified type and to initialize i
 
 
 #### Embedments
+
 * The `let` statement is of type: **Single statement**
 * The `let` statement can be embedded into: Behavior, Sequence of statements or action, Layer, 
 * The `let` statement embeds statements: 
@@ -2451,17 +2499,17 @@ Allows to declare a temporary variable of the specified type and to initialize i
 ### light 
 #### Facets 
   
-  * **`id`** (int), (omissible) : a number from 1 to 7 to specify which light we are using
-  * `active` (boolean): a boolean expression telling if you want this light to be switch on or not. (default value : true)
-  * `color` (any type in [int, rgb]): an int / rgb / rgba value to specify the color and the intensity of the light. (default value : (127,127,127,255) ).
-  * `direction` (point): the direction of the light (only for direction and spot light). (default value : {0.5,0.5,-1})
-  * `draw_light` (boolean): draw or not the light. (default value : false).
-  * `linear_attenuation` (float): the linear attenuation of the positionnal light. (default value : 0)
-  * `position` (point): the position of the light (only for point and spot light). (default value : {0,0,1})
-  * `quadratic_attenuation` (float): the linear attenuation of the positionnal light. (default value : 0)
-  * `spot_angle` (float): the angle of the spot light in degree (only for spot light). (default value : 45)
-  * `type` (a label): the type of light to create. A value among {point, direction, spot}. (default value : direction)
-  * `update` (boolean): specify if the light has to be updated. (default value : true). 
+* **`id`** (int), (omissible) : a number from 1 to 7 to specify which light we are using
+* `active` (boolean): a boolean expression telling if you want this light to be switch on or not. (default value : true)
+* `color` (any type in [int, rgb]): an int / rgb / rgba value to specify the color and the intensity of the light. (default value : (127,127,127,255) ).
+* `direction` (point): the direction of the light (only for direction and spot light). (default value : {0.5,0.5,-1})
+* `draw_light` (boolean): draw or not the light. (default value : false).
+* `linear_attenuation` (float): the linear attenuation of the positionnal light. (default value : 0)
+* `position` (point): the position of the light (only for point and spot light). (default value : {0,0,1})
+* `quadratic_attenuation` (float): the linear attenuation of the positionnal light. (default value : 0)
+* `spot_angle` (float): the angle of the spot light in degree (only for spot light). (default value : 45)
+* `type` (a label): the type of light to create. A value among {point, direction, spot}. (default value : direction)
+* `update` (boolean): specify if the light has to be updated. (default value : true). 
  	
 #### Definition
 
@@ -2482,6 +2530,7 @@ light 3 type:point direction:{1,1,-1} color:255 draw_light:true update:false
 * See also: [display](#display), 
 
 #### Embedments
+
 * The `light` statement is of type: **Layer**
 * The `light` statement can be embedded into: display, 
 * The `light` statement embeds statements: 
@@ -2494,13 +2543,13 @@ light 3 type:point direction:{1,1,-1} color:255 draw_light:true update:false
 ### loop 
 #### Facets 
 
-  * `name` (a new identifier), (omissible) : a temporary variable name
-  * `from` (int): an int expression
-  * `over` (any type in [container, point]): a list, point, matrix or map expression
-  * `step` (int): an int expression
-  * `times` (int): an int expression
-  * `to` (int): an int expression
-  * `while` (boolean): a boolean expression 
+* `name` (a new identifier), (omissible) : a temporary variable name
+* `from` (int): an int expression
+* `over` (any type in [container, point]): a list, point, matrix or map expression
+* `step` (int): an int expression
+* `times` (int): an int expression
+* `to` (int): an int expression
+* `while` (boolean): a boolean expression 
  	
 #### Definition
 
@@ -2584,6 +2633,7 @@ loop i from: 0 to: length (the_list) - 1 {
 
 
 #### Embedments
+
 * The `loop` statement is of type: **Sequence of statements or action**
 * The `loop` statement can be embedded into: Behavior, Sequence of statements or action, Layer, 
 * The `loop` statement embeds statements: 
@@ -2596,7 +2646,7 @@ loop i from: 0 to: length (the_list) - 1 {
 ### match 
 #### Facets 
 
-  * `value` (any type), (omissible) : The value or values this statement tries to match 
+* `value` (any type), (omissible) : The value or values this statement tries to match 
  	
 #### Definition
 
@@ -2640,6 +2690,7 @@ switch 3 {
 * See also: [switch](#switch), [default](#default), 
 
 #### Embedments
+
 * The `match` statement is of type: **Sequence of statements or action**
 * The `match` statement can be embedded into: switch, 
 * The `match` statement embeds statements: 
@@ -2652,9 +2703,9 @@ switch 3 {
 ### migrate 
 #### Facets 
   
-  * **`source`** (any type in [agent, species, container, an identifier]), (omissible) : can be an agent, a list of agents, a agent's population to be migrated  
-  * **`target`** (species): target species/population that source agent(s) migrate to.
-  * `returns` (a new identifier): the list of returned agents in a new local variable 
+* **`source`** (any type in [agent, species, container, an identifier]), (omissible) : can be an agent, a list of agents, a agent's population to be migrated  
+* **`target`** (species): target species/population that source agent(s) migrate to.
+* `returns` (a new identifier): the list of returned agents in a new local variable 
  	
 #### Definition
 
@@ -2673,6 +2724,7 @@ migrate ball_in_group target: ball_in_cloud;
 * See also: [capture](#capture), [release](#release), 
 
 #### Embedments
+
 * The `migrate` statement is of type: **Sequence of statements or action**
 * The `migrate` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `migrate` statement embeds statements: 
@@ -2685,10 +2737,10 @@ migrate ball_in_group target: ball_in_cloud;
 ### monitor 
 #### Facets 
   
-  * **`name`** (a label), (omissible) : identifier of the monitor  
-  * **`value`** (any type): expression that will be evaluated to be displayed in the monitor
-  * `color` (rgb): Indicates the (possibly dynamic) color of this output (default is a light gray)
-  * `refresh` (boolean): Indicates the condition under which this output should be refreshed (default is true) 
+* **`name`** (a label), (omissible) : identifier of the monitor  
+* **`value`** (any type): expression that will be evaluated to be displayed in the monitor
+* `color` (rgb): Indicates the (possibly dynamic) color of this output (default is a light gray)
+* `refresh` (boolean): Indicates the condition under which this output should be refreshed (default is true) 
  	
 #### Definition
 
@@ -2706,6 +2758,7 @@ monitor "nb preys" value: length(prey as list) refresh_every: 5;
 
 
 #### Embedments
+
 * The `monitor` statement is of type: **Output**
 * The `monitor` statement can be embedded into: output, permanent, 
 * The `monitor` statement embeds statements: 
@@ -2718,15 +2771,15 @@ monitor "nb preys" value: length(prey as list) refresh_every: 5;
 ### norm 
 #### Facets 
 
-  * `name` (an identifier), (omissible) : the name of the norm
-  * `finished_when` (boolean): the boolean condition when the norm is finished
-  * `instantaneous` (boolean): indicates if the norm is instananeous
-  * `intention` (546704): the intention triggering the norm
-  * `lifetime` (int): the lifetime of the norm
-  * `obligation` (546704): the obligation triggering of the norm
-  * `priority` (float): the priority value of the norm
-  * `threshold` (float): the threshold to trigger the norm
-  * `when` (boolean): the boolean condition when the norm is active 
+* `name` (an identifier), (omissible) : the name of the norm
+* `finished_when` (boolean): the boolean condition when the norm is finished
+* `instantaneous` (boolean): indicates if the norm is instananeous
+* `intention` (546704): the intention triggering the norm
+* `lifetime` (int): the lifetime of the norm
+* `obligation` (546704): the obligation triggering of the norm
+* `priority` (float): the priority value of the norm
+* `threshold` (float): the threshold to trigger the norm
+* `when` (boolean): the boolean condition when the norm is active 
  	
 #### Definition
 
@@ -2736,6 +2789,7 @@ a norm indicates what action the agent has to do in a certain context and with a
 
 
 #### Embedments
+
 * The `norm` statement is of type: **Behavior**
 * The `norm` statement can be embedded into: Species, Model, 
 * The `norm` statement embeds statements: 
@@ -2771,6 +2825,7 @@ experiment exp_name type: gui {
 * See also: [display](#display), [monitor](#monitor), [inspect](#inspect), [output_file](#output_file), [layout](#layout), 
 
 #### Embedments
+
 * The `output` statement is of type: **Output**
 * The `output` statement can be embedded into: Model, Experiment, 
 * The `output` statement embeds statements: [display](#display),  [inspect](#inspect),  [layout](#layout),  [monitor](#monitor),  [output_file](#output_file),  
@@ -2783,13 +2838,13 @@ experiment exp_name type: gui {
 ### output_file 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : The name of the file where you want to export the data  
-  * **`data`** (string): The data you want to export
-  * `footer` (string): Define a footer for your export file
-  * `header` (string): Define a header for your export file
-  * `refresh` (boolean): Indicates the condition under which this file should be saved (default is true)
-  * `rewrite` (boolean): Rewrite or not the existing file
-  * `type` (an identifier), takes values in: {csv, text, xml}: The type of your output data 
+* **`name`** (an identifier), (omissible) : The name of the file where you want to export the data  
+* **`data`** (string): The data you want to export
+* `footer` (string): Define a footer for your export file
+* `header` (string): Define a header for your export file
+* `refresh` (boolean): Indicates the condition under which this file should be saved (default is true)
+* `rewrite` (boolean): Rewrite or not the existing file
+* `type` (an identifier), takes values in: {csv, text, xml}: The type of your output data 
  	
 #### Definition
 
@@ -2799,6 +2854,7 @@ Represents an output that writes the result of expressions into a file
 
 
 #### Embedments
+
 * The `output_file` statement is of type: **Output**
 * The `output_file` statement can be embedded into: output, permanent, 
 * The `output_file` statement embeds statements: 
@@ -2811,16 +2867,16 @@ Represents an output that writes the result of expressions into a file
 ### overlay 
 #### Facets 
 
-  * `background` (rgb): the background color of the overlay displayed inside the view (the bottom overlay remains black)
-  * `border` (rgb): Color to apply to the border of the rectangular shape of the overlay. Nil by default
-  * `center` (any type): an expression that will be evaluated and displayed in the center section of the bottom overlay
-  * `color` (any type in [list, rgb]): the color(s) used to display the expressions given in the 'left', 'center' and 'right' facets
-  * `left` (any type): an expression that will be evaluated and displayed in the left section of the bottom overlay
-  * `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
-  * `right` (any type): an expression that will be evaluated and displayed in the right section of the bottom overlay
-  * `rounded` (boolean): Whether or not the rectangular shape of the overlay should be rounded. True by default
-  * `size` (point): extent of the layer in the view from its position. Coordinates in [0,1[ are treated as percentages of the total surface of the view, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Unlike  'position', no elevation can be provided with the z coordinate
-  * `transparency` (float): the transparency rate of the overlay (between 0 and 1, 1 means no transparency) when it is displayed inside the view. The bottom overlay will remain at 0.75 
+* `background` (rgb): the background color of the overlay displayed inside the view (the bottom overlay remains black)
+* `border` (rgb): Color to apply to the border of the rectangular shape of the overlay. Nil by default
+* `center` (any type): an expression that will be evaluated and displayed in the center section of the bottom overlay
+* `color` (any type in [list, rgb]): the color(s) used to display the expressions given in the 'left', 'center' and 'right' facets
+* `left` (any type): an expression that will be evaluated and displayed in the left section of the bottom overlay
+* `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
+* `right` (any type): an expression that will be evaluated and displayed in the right section of the bottom overlay
+* `rounded` (boolean): Whether or not the rectangular shape of the overlay should be rounded. True by default
+* `size` (point): extent of the layer in the view from its position. Coordinates in [0,1[ are treated as percentages of the total surface of the view, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Unlike  'position', no elevation can be provided with the z coordinate
+* `transparency` (float): the transparency rate of the overlay (between 0 and 1, 1 means no transparency) when it is displayed inside the view. The bottom overlay will remain at 0.75 
  	
 #### Definition
 
@@ -2839,6 +2895,7 @@ overlay "Cycle: " + (cycle) center: "Duration: " + total_duration + "ms" right: 
 * See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [display_population](#display_population), 
 
 #### Embedments
+
 * The `overlay` statement is of type: **Layer**
 * The `overlay` statement can be embedded into: display, 
 * The `overlay` statement embeds statements: 
@@ -2851,21 +2908,21 @@ overlay "Cycle: " + (cycle) center: "Duration: " + total_duration + "ms" right: 
 ### parameter 
 #### Facets 
   
-  * **`var`** (an identifier): the name of the variable (that should be declared in the global)
-  * `name` (a label), (omissible) : The message displayed in the interface
-  * `among` (list): the list of possible values
-  * `category` (a label): a category label, used to group parameters in the interface
-  * `colors` (list): The colors of the control in the UI. An empty list has no effects. Only used for sliders and switches so far. For sliders, 3 colors will allow to specify the color of the left section, the thumb and the right section (in this order); 2 colors will define the left and right sections only (thumb will be dark green); 1 color will define the left section and the thumb. For switches, 2 colors will define the background for respectively the left 'true' and right 'false' sections. 1 color will define both backgrounds
-  * `disables` (list): a list of global variables whose parameter editors will be disabled when this parameter value is set to true (they are otherwise enabled)
-  * `enables` (list): a list of global variables whose parameter editors will be enabled when this parameter value is set to true (they are otherwise disabled)
-  * `init` (any type): the init value
-  * `max` (any type): the maximum value
-  * `min` (any type): the minimum value
-  * `on_change` (any type): Provides a block of statements that will be executed whenever the value of the parameter changes
-  * `slider` (boolean): Whether or not to display a slider for entering an int or float value. Default is true when max and min values are defined, false otherwise. If no max or min value is defined, setting this facet to true will have no effect
-  * `step` (float): the increment step (mainly used in batch mode to express the variation step between simulation)
-  * `type` (a datatype identifier): the variable type
-  * `unit` (a label): the variable unit 
+* **`var`** (an identifier): the name of the variable (that should be declared in the global)
+* `name` (a label), (omissible) : The message displayed in the interface
+* `among` (list): the list of possible values
+* `category` (a label): a category label, used to group parameters in the interface
+* `colors` (list): The colors of the control in the UI. An empty list has no effects. Only used for sliders and switches so far. For sliders, 3 colors will allow to specify the color of the left section, the thumb and the right section (in this order); 2 colors will define the left and right sections only (thumb will be dark green); 1 color will define the left section and the thumb. For switches, 2 colors will define the background for respectively the left 'true' and right 'false' sections. 1 color will define both backgrounds
+* `disables` (list): a list of global variables whose parameter editors will be disabled when this parameter value is set to true (they are otherwise enabled)
+* `enables` (list): a list of global variables whose parameter editors will be enabled when this parameter value is set to true (they are otherwise disabled)
+* `init` (any type): the init value
+* `max` (any type): the maximum value
+* `min` (any type): the minimum value
+* `on_change` (any type): Provides a block of statements that will be executed whenever the value of the parameter changes
+* `slider` (boolean): Whether or not to display a slider for entering an int or float value. Default is true when max and min values are defined, false otherwise. If no max or min value is defined, setting this facet to true will have no effect
+* `step` (float): the increment step (mainly used in batch mode to express the variation step between simulation)
+* `type` (a datatype identifier): the variable type
+* `unit` (a label): the variable unit 
  	
 #### Definition
 
@@ -2892,6 +2949,7 @@ parameter 'Value of titi:' var: titi min: 1 max: 100 step: 2;
 
 
 #### Embedments
+
 * The `parameter` statement is of type: **Parameter**
 * The `parameter` statement can be embedded into: Experiment, 
 * The `parameter` statement embeds statements: 
@@ -2904,14 +2962,14 @@ parameter 'Value of titi:' var: titi min: 1 max: 100 step: 2;
 ### perceive 
 #### Facets 
   
-  * **`target`** (any type in [container, agent]): the list of the agent you want to perceive
-  * `name` (an identifier), (omissible) : the name of the perception
-  * `as` (species): an expression that evaluates to a species
-  * `emotion` (546706): The emotion needed to do the perception
-  * `in` (any type in [float, geometry]): a float or a geometry. If it is a float, it's a radius of a detection area. If it is a geometry, it is the area of detection of others species.
-  * `parallel` (any type in [boolean, int]): setting this facet to 'true' will allow 'perceive' to use concurrency with a parallel_bdi architecture; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is true by default.
-  * `threshold` (float): Threshold linked to the emotion.
-  * `when` (boolean): a boolean to tell when does the perceive is active 
+* **`target`** (any type in [container, agent]): the list of the agent you want to perceive
+* `name` (an identifier), (omissible) : the name of the perception
+* `as` (species): an expression that evaluates to a species
+* `emotion` (546706): The emotion needed to do the perception
+* `in` (any type in [float, geometry]): a float or a geometry. If it is a float, it's a radius of a detection area. If it is a geometry, it is the area of detection of others species.
+* `parallel` (any type in [boolean, int]): setting this facet to 'true' will allow 'perceive' to use concurrency with a parallel_bdi architecture; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is true by default.
+* `threshold` (float): Threshold linked to the emotion.
+* `when` (boolean): a boolean to tell when does the perceive is active 
  	
 #### Definition
 
@@ -2932,6 +2990,7 @@ If you want to make an action (such as adding a belief for example), use ask mys
 
 
 #### Embedments
+
 * The `perceive` statement is of type: **Sequence of statements or action**
 * The `perceive` statement can be embedded into: Species, Model, 
 * The `perceive` statement embeds statements: 
@@ -2944,8 +3003,8 @@ If you want to make an action (such as adding a belief for example), use ask mys
 ### permanent 
 #### Facets 
 
-  * `tabs` (boolean): Whether the displays should show their tab or not
-  * `toolbars` (boolean): Whether the displays should show their toolbar or not 
+* `tabs` (boolean): Whether the displays should show their tab or not
+* `toolbars` (boolean): Whether the displays should show their toolbar or not 
  	
 #### Definition
 
@@ -2969,6 +3028,7 @@ permanent {
 
 
 #### Embedments
+
 * The `permanent` statement is of type: **Output**
 * The `permanent` statement can be embedded into: Experiment, 
 * The `permanent` statement embeds statements: [display](#display),  [inspect](#inspect),  [monitor](#monitor),  [output_file](#output_file),  
@@ -2981,14 +3041,14 @@ permanent {
 ### plan 
 #### Facets 
 
-  * `name` (an identifier), (omissible) : 
-  * `emotion` (546706): 
-  * `finished_when` (boolean): 
-  * `instantaneous` (boolean): 
-  * `intention` (546704): 
-  * `priority` (float): 
-  * `threshold` (float): 
-  * `when` (boolean):  
+* `name` (an identifier), (omissible) : 
+* `emotion` (546706): 
+* `finished_when` (boolean): 
+* `instantaneous` (boolean): 
+* `intention` (546704): 
+* `priority` (float): 
+* `threshold` (float): 
+* `when` (boolean):  
  	
 #### Definition
 
@@ -2998,6 +3058,7 @@ define an action plan performed by an agent using the BDI engine
 
 
 #### Embedments
+
 * The `plan` statement is of type: **Behavior**
 * The `plan` statement can be embedded into: Species, Model, 
 * The `plan` statement embeds statements: 
@@ -3010,11 +3071,11 @@ define an action plan performed by an agent using the BDI engine
 ### put 
 #### Facets 
   
-  * **`in`** (any type in [container, species, agent, geometry]): an expression that evaluates to a container
-  * `item` (any type), (omissible) : any expression
-  * `all` (any type): any expression
-  * `at` (any type): any expression
-  * `key` (any type): any expression 
+* **`in`** (any type in [container, species, agent, geometry]): an expression that evaluates to a container
+* `item` (any type), (omissible) : any expression
+* `all` (any type): any expression
+* `at` (any type): any expression
+* `key` (any type): any expression 
  	
 #### Definition
 
@@ -3057,6 +3118,7 @@ putMap <- ["x"::4,"y"::7]; //putMap equals ["x"::4,"y"::7]put -10 key: "y" in: p
 
 
 #### Embedments
+
 * The `put` statement is of type: **Single statement**
 * The `put` statement can be embedded into: chart, Behavior, Sequence of statements or action, Layer, 
 * The `put` statement embeds statements: 
@@ -3069,17 +3131,17 @@ putMap <- ["x"::4,"y"::7]; //putMap equals ["x"::4,"y"::7]put -10 key: "y" in: p
 ### reactive_tabu 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : 
-  * `aggregation` (a label), takes values in: {min, max}: the agregation method
-  * `cycle_size_max` (int): minimal size of the considered cycles
-  * `cycle_size_min` (int): maximal size of the considered cycles
-  * `iter_max` (int): number of iterations
-  * `maximize` (float): the value the algorithm tries to maximize
-  * `minimize` (float): the value the algorithm tries to minimize
-  * `nb_tests_wthout_col_max` (int): number of movements without collision before shortening the tabu list
-  * `tabu_list_size_init` (int): initial size of the tabu list
-  * `tabu_list_size_max` (int): maximal size of the tabu list
-  * `tabu_list_size_min` (int): minimal size of the tabu list 
+* **`name`** (an identifier), (omissible) : 
+* `aggregation` (a label), takes values in: {min, max}: the agregation method
+* `cycle_size_max` (int): minimal size of the considered cycles
+* `cycle_size_min` (int): maximal size of the considered cycles
+* `iter_max` (int): number of iterations
+* `maximize` (float): the value the algorithm tries to maximize
+* `minimize` (float): the value the algorithm tries to minimize
+* `nb_tests_wthout_col_max` (int): number of movements without collision before shortening the tabu list
+* `tabu_list_size_init` (int): initial size of the tabu list
+* `tabu_list_size_max` (int): maximal size of the tabu list
+* `tabu_list_size_min` (int): minimal size of the tabu list 
  	
 #### Definition
 
@@ -3105,6 +3167,7 @@ method reactive_tabu iter_max: 50 tabu_list_size_init: 5 tabu_list_size_min: 2 t
 
 
 #### Embedments
+
 * The `reactive_tabu` statement is of type: **Batch method**
 * The `reactive_tabu` statement can be embedded into: Experiment, 
 * The `reactive_tabu` statement embeds statements: 
@@ -3117,8 +3180,8 @@ method reactive_tabu iter_max: 50 tabu_list_size_init: 5 tabu_list_size_min: 2 t
 ### reflex 
 #### Facets 
 
-  * `name` (an identifier), (omissible) : the identifier of the reflex
-  * `when` (boolean): an expression that evaluates a boolean, the condition to fulfill in order to execute the statements embedded in the reflex. 
+* `name` (an identifier), (omissible) : the identifier of the reflex
+* `when` (boolean): an expression that evaluates a boolean, the condition to fulfill in order to execute the statements embedded in the reflex. 
  	
 #### Definition
 
@@ -3138,6 +3201,7 @@ reflex my_reflex when: flip (0.5){ 		//Only executed when flip returns true
 
 
 #### Embedments
+
 * The `reflex` statement is of type: **Behavior**
 * The `reflex` statement can be embedded into: Species, Experiment, Model, 
 * The `reflex` statement embeds statements: 
@@ -3150,10 +3214,10 @@ reflex my_reflex when: flip (0.5){ 		//Only executed when flip returns true
 ### release 
 #### Facets 
   
-  * **`target`** (any type in [agent, list, 27]), (omissible) : an expression that is evaluated as an agent/a list of the agents to be released or an agent saved as a map
-  * `as` (species): an expression that is evaluated as a species in which the micro-agent will be released
-  * `in` (agent): an expression that is evaluated as an agent that will be the macro-agent in which micro-agent will be released, i.e. their new host
-  * `returns` (a new identifier): a new variable containing a list of the newly released agent(s) 
+* **`target`** (any type in [agent, list, 27]), (omissible) : an expression that is evaluated as an agent/a list of the agents to be released or an agent saved as a map
+* `as` (species): an expression that is evaluated as a species in which the micro-agent will be released
+* `in` (agent): an expression that is evaluated as an agent that will be the macro-agent in which micro-agent will be released, i.e. their new host
+* `returns` (a new identifier): a new variable containing a list of the newly released agent(s) 
  	
 #### Definition
 
@@ -3200,6 +3264,7 @@ release list (C) as: new_species in: new host;
 * See also: [capture](#capture), 
 
 #### Embedments
+
 * The `release` statement is of type: **Sequence of statements or action**
 * The `release` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `release` statement embeds statements: 
@@ -3212,11 +3277,11 @@ release list (C) as: new_species in: new host;
 ### remove 
 #### Facets 
   
-  * **`from`** (any type in [container, species, agent, geometry]): an expression that evaluates to a container
-  * `item` (any type), (omissible) : any expression to remove from the container
-  * `all` (any type): an expression that evaluates to a container. If it is true and if the value a list, it removes the first instance of each element of the list. If it is true and the value is not a container, it will remove all instances of this value.
-  * `index` (any type): any expression, the key at which to remove the element from the container
-  * `key` (any type): any expression, the key at which to remove the element from the container 
+* **`from`** (any type in [container, species, agent, geometry]): an expression that evaluates to a container
+* `item` (any type), (omissible) : any expression to remove from the container
+* `all` (any type): an expression that evaluates to a container. If it is true and if the value a list, it removes the first instance of each element of the list. If it is true and the value is not a container, it will remove all instances of this value.
+* `index` (any type): any expression, the key at which to remove the element from the container
+* `key` (any type): any expression, the key at which to remove the element from the container 
  	
 #### Definition
 
@@ -3297,6 +3362,7 @@ species speciesRemove {
 * See also: [add](#add), [put](#put), 
 
 #### Embedments
+
 * The `remove` statement is of type: **Single statement**
 * The `remove` statement can be embedded into: chart, Behavior, Sequence of statements or action, Layer, 
 * The `remove` statement embeds statements: 
@@ -3309,7 +3375,7 @@ species speciesRemove {
 ### return 
 #### Facets 
 
-  * `value` (any type), (omissible) : an expression that is returned 
+* `value` (any type), (omissible) : an expression that is returned 
  	
 #### Definition
 
@@ -3349,6 +3415,7 @@ reflex writing {
 
 
 #### Embedments
+
 * The `return` statement is of type: **Single statement**
 * The `return` statement can be embedded into: action, Behavior, Sequence of statements or action, 
 * The `return` statement embeds statements: 
@@ -3361,9 +3428,9 @@ reflex writing {
 ### rule 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : the identifier of the rule  
-  * **`when`** (boolean): The condition to fulfill in order to execute the statements embedded in the rule. when: true makes the rule always activable
-  * `priority` (float): An optional priority for the rule, which is used to sort activable rules and run them in that order 
+* **`name`** (an identifier), (omissible) : the identifier of the rule  
+* **`when`** (boolean): The condition to fulfill in order to execute the statements embedded in the rule. when: true makes the rule always activable
+* `priority` (float): An optional priority for the rule, which is used to sort activable rules and run them in that order 
  	
 #### Definition
 
@@ -3373,6 +3440,7 @@ A simple definition of a rule (set of statements which execution depend on a con
 
 
 #### Embedments
+
 * The `rule` statement is of type: **Behavior**
 * The `rule` statement can be embedded into: rules, Species, Experiment, Model, 
 * The `rule` statement embeds statements: 
@@ -3385,48 +3453,48 @@ A simple definition of a rule (set of statements which execution depend on a con
 ### rule 
 #### Facets 
 
-  * `name` (an identifier), (omissible) : The name of the rule
-  * `all` (boolean): add a desire for each belief
-  * `belief` (546704): The mandatory belief
-  * `beliefs` (list): The mandatory beliefs
-  * `desire` (546704): The mandatory desire
-  * `desires` (list): The mandatory desires
-  * `emotion` (546706): The mandatory emotion
-  * `emotions` (list): The mandatory emotions
-  * `ideal` (546704): The mandatory ideal
-  * `ideals` (list): The mandatory ideals
-  * `lifetime` (int): the lifetime value of the mental state created
-  * `new_belief` (546704): The belief that will be added
-  * `new_beliefs` (list): The belief that will be added
-  * `new_desire` (546704): The desire that will be added
-  * `new_desires` (list): The desire that will be added
-  * `new_emotion` (546706): The emotion that will be added
-  * `new_emotions` (list): The emotion that will be added
-  * `new_ideal` (546704): The ideal that will be added
-  * `new_ideals` (list): The ideals that will be added
-  * `new_uncertainties` (list): The uncertainty that will be added
-  * `new_uncertainty` (546704): The uncertainty that will be added
-  * `obligation` (546704): The mandatory obligation
-  * `obligations` (list): The mandatory obligations
-  * `parallel` (any type in [boolean, int]): setting this facet to 'true' will allow 'perceive' to use concurrency with a parallel_bdi architecture; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is true by default.
-  * `remove_belief` (546704): The belief that will be removed
-  * `remove_beliefs` (list): The belief that will be removed
-  * `remove_desire` (546704): The desire that will be removed
-  * `remove_desires` (list): The desire that will be removed
-  * `remove_emotion` (546706): The emotion that will be removed
-  * `remove_emotions` (list): The emotion that will be removed
-  * `remove_ideal` (546704): The ideal that will be removed
-  * `remove_ideals` (list): The ideals that will be removed
-  * `remove_intention` (546704): The intention that will be removed
-  * `remove_obligation` (546704): The obligation that will be removed
-  * `remove_obligations` (list): The obligation that will be removed
-  * `remove_uncertainties` (list): The uncertainty that will be removed
-  * `remove_uncertainty` (546704): The uncertainty that will be removed
-  * `strength` (any type in [float, int]): The stregth of the mental state created
-  * `threshold` (float): Threshold linked to the emotion.
-  * `uncertainties` (list): The mandatory uncertainties
-  * `uncertainty` (546704): The mandatory uncertainty
-  * `when` (boolean):  
+* `name` (an identifier), (omissible) : The name of the rule
+* `all` (boolean): add a desire for each belief
+* `belief` (546704): The mandatory belief
+* `beliefs` (list): The mandatory beliefs
+* `desire` (546704): The mandatory desire
+* `desires` (list): The mandatory desires
+* `emotion` (546706): The mandatory emotion
+* `emotions` (list): The mandatory emotions
+* `ideal` (546704): The mandatory ideal
+* `ideals` (list): The mandatory ideals
+* `lifetime` (int): the lifetime value of the mental state created
+* `new_belief` (546704): The belief that will be added
+* `new_beliefs` (list): The belief that will be added
+* `new_desire` (546704): The desire that will be added
+* `new_desires` (list): The desire that will be added
+* `new_emotion` (546706): The emotion that will be added
+* `new_emotions` (list): The emotion that will be added
+* `new_ideal` (546704): The ideal that will be added
+* `new_ideals` (list): The ideals that will be added
+* `new_uncertainties` (list): The uncertainty that will be added
+* `new_uncertainty` (546704): The uncertainty that will be added
+* `obligation` (546704): The mandatory obligation
+* `obligations` (list): The mandatory obligations
+* `parallel` (any type in [boolean, int]): setting this facet to 'true' will allow 'perceive' to use concurrency with a parallel_bdi architecture; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is true by default.
+* `remove_belief` (546704): The belief that will be removed
+* `remove_beliefs` (list): The belief that will be removed
+* `remove_desire` (546704): The desire that will be removed
+* `remove_desires` (list): The desire that will be removed
+* `remove_emotion` (546706): The emotion that will be removed
+* `remove_emotions` (list): The emotion that will be removed
+* `remove_ideal` (546704): The ideal that will be removed
+* `remove_ideals` (list): The ideals that will be removed
+* `remove_intention` (546704): The intention that will be removed
+* `remove_obligation` (546704): The obligation that will be removed
+* `remove_obligations` (list): The obligation that will be removed
+* `remove_uncertainties` (list): The uncertainty that will be removed
+* `remove_uncertainty` (546704): The uncertainty that will be removed
+* `strength` (any type in [float, int]): The stregth of the mental state created
+* `threshold` (float): Threshold linked to the emotion.
+* `uncertainties` (list): The mandatory uncertainties
+* `uncertainty` (546704): The mandatory uncertainty
+* `when` (boolean):  
  	
 #### Definition
 
@@ -3442,6 +3510,7 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
   
 
 #### Embedments
+
 * The `rule` statement is of type: **Single statement**
 * The `rule` statement can be embedded into: simple_bdi, parallel_bdi, Species, Model, 
 * The `rule` statement embeds statements: 
@@ -3454,15 +3523,16 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
 ### run 
 #### Facets 
   
-  * **`name`** (string), (omissible) :   
-  * **`of`** (string): 
-  * `core` (int): 
-  * `end_cycle` (int): 
-  * `seed` (int): 
-  * `with_output` (map): 
-  * `with_param` (map): 
+* **`name`** (string), (omissible) :   
+* **`of`** (string): 
+* `core` (int): 
+* `end_cycle` (int): 
+* `seed` (int): 
+* `with_output` (map): 
+* `with_param` (map): 
 
 #### Embedments
+
 * The `run` statement is of type: **Sequence of statements or action**
 * The `run` statement can be embedded into: Behavior, Single statement, Species, Model, 
 * The `run` statement embeds statements: 
@@ -3475,7 +3545,7 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
 ### sanction 
 #### Facets 
 
-  * `name` (an identifier), (omissible) :  
+* `name` (an identifier), (omissible) :  
  	
 #### Definition
 
@@ -3485,6 +3555,7 @@ declare the actions an agent execute when enforcing norms of others during a per
 
 
 #### Embedments
+
 * The `sanction` statement is of type: **Behavior**
 * The `sanction` statement can be embedded into: Species, Model, 
 * The `sanction` statement embeds statements: 
@@ -3497,13 +3568,13 @@ declare the actions an agent execute when enforcing norms of others during a per
 ### save 
 #### Facets 
 
-  * `data` (any type), (omissible) : any expression, that will be saved in the file
-  * `attributes` (map): Allows to specify the attributes of a shape file where agents are saved. Must be expressed as a literal map. The keys of the map are the names of the attributes that will be present in the file, the values are whatever expressions neeeded to define their value
-  * `crs` (any type): the name of the projection, e.g. crs:"EPSG:4326" or its EPSG id, e.g. crs:4326. Here a list of the CRS codes (and EPSG id): http://spatialreference.org
-  * `header` (boolean): an expression that evaluates to a boolean, specifying whether the save will write a header if the file does not exist
-  * `rewrite` (boolean): an expression that evaluates to a boolean, specifying whether the save will ecrase the file or append data at the end of it. Default is true
-  * `to` (string): an expression that evaluates to an string, the path to the file, or directly to a file
-  * `type` (an identifier), takes values in: {shp, text, csv, asc, geotiff, image, kml, kmz, json}: an expression that evaluates to an string, the type of the output file (it can be only "shp", "asc", "geotiff", "image", "text" or "csv") 
+* `data` (any type), (omissible) : any expression, that will be saved in the file
+* `attributes` (map): Allows to specify the attributes of a shape file where agents are saved. Must be expressed as a literal map. The keys of the map are the names of the attributes that will be present in the file, the values are whatever expressions neeeded to define their value
+* `crs` (any type): the name of the projection, e.g. crs:"EPSG:4326" or its EPSG id, e.g. crs:4326. Here a list of the CRS codes (and EPSG id): http://spatialreference.org
+* `header` (boolean): an expression that evaluates to a boolean, specifying whether the save will write a header if the file does not exist
+* `rewrite` (boolean): an expression that evaluates to a boolean, specifying whether the save will ecrase the file or append data at the end of it. Default is true
+* `to` (string): an expression that evaluates to an string, the path to the file, or directly to a file
+* `type` (an identifier), takes values in: {shp, text, csv, asc, geotiff, image, kml, kmz, json}: an expression that evaluates to an string, the type of the output file (it can be only "shp", "asc", "geotiff", "image", "text" or "csv") 
  	
 #### Definition
 
@@ -3578,6 +3649,7 @@ save grid to: "save_grid.png" type: "image";
 * The save statement can be use in an init block, a reflex, an action or in a user command. Do not use it in experiments.
 
 #### Embedments
+
 * The `save` statement is of type: **Single statement**
 * The `save` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `save` statement embeds statements: 
@@ -3590,8 +3662,8 @@ save grid to: "save_grid.png" type: "image";
 ### set 
 #### Facets 
   
-  * **`name`** (any type), (omissible) : the name of an existing variable or attribute to be modified  
-  * **`value`** (any type): the value to affect to the variable or attribute 
+* **`name`** (any type), (omissible) : the name of an existing variable or attribute to be modified  
+* **`value`** (any type): the value to affect to the variable or attribute 
  	
 #### Definition
 
@@ -3601,6 +3673,7 @@ Allows to assign a value to the variable or attribute specified
 
 
 #### Embedments
+
 * The `set` statement is of type: **Single statement**
 * The `set` statement can be embedded into: chart, Behavior, Sequence of statements or action, Layer, 
 * The `set` statement embeds statements: 
@@ -3641,6 +3714,7 @@ species Tester {
 * See also: [test](#test), [assert](#assert), 
 
 #### Embedments
+
 * The `setup` statement is of type: **Sequence of statements or action**
 * The `setup` statement can be embedded into: Species, Experiment, Model, 
 * The `setup` statement embeds statements: 
@@ -3653,14 +3727,14 @@ species Tester {
 ### simulate 
 #### Facets 
   
-  * **`comodel`** (file), (omissible) : 
-  * `repeat` (int): 
-  * `reset` (boolean): 
-  * `share` (list): 
-  * `until` (boolean): 
-  * `with_experiment` (string): 
-  * `with_input` (map): 
-  * `with_output` (map):  
+* **`comodel`** (file), (omissible) : 
+* `repeat` (int): 
+* `reset` (boolean): 
+* `share` (list): 
+* `until` (boolean): 
+* `with_experiment` (string): 
+* `with_input` (map): 
+* `with_output` (map):  
  	
 #### Definition
 
@@ -3678,6 +3752,7 @@ ask receiver_agent(s) {
   
 
 #### Embedments
+
 * The `simulate` statement is of type: **Single statement**
 * The `simulate` statement can be embedded into: chart, Experiment, Species, Behavior, Sequence of statements or action, 
 * The `simulate` statement embeds statements: 
@@ -3690,14 +3765,14 @@ ask receiver_agent(s) {
 ### socialize 
 #### Facets 
 
-  * `name` (an identifier), (omissible) : the identifier of the socialize statement
-  * `agent` (agent): the agent value of the created social link
-  * `dominance` (float): the dominance value of the created social link
-  * `familiarity` (float): the familiarity value of the created social link
-  * `liking` (float): the appreciation value of the created social link
-  * `solidarity` (float): the solidarity value of the created social link
-  * `trust` (float): the trust value of the created social link
-  * `when` (boolean): A boolean value to socialize only with a certain condition 
+* `name` (an identifier), (omissible) : the identifier of the socialize statement
+* `agent` (agent): the agent value of the created social link
+* `dominance` (float): the dominance value of the created social link
+* `familiarity` (float): the familiarity value of the created social link
+* `liking` (float): the appreciation value of the created social link
+* `solidarity` (float): the solidarity value of the created social link
+* `trust` (float): the trust value of the created social link
+* `when` (boolean): A boolean value to socialize only with a certain condition 
  	
 #### Definition
 
@@ -3713,6 +3788,7 @@ socialize;
   
 
 #### Embedments
+
 * The `socialize` statement is of type: **Single statement**
 * The `socialize` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `socialize` statement embeds statements: 
@@ -3725,19 +3801,19 @@ socialize;
 ### solve 
 #### Facets 
   
-  * **`equation`** (an identifier), (omissible) : the equation system identifier to be numerically solved
-  * `integrated_times` (list): time interval inside integration process
-  * `integrated_values` (list): list of variables's value inside integration process
-  * `max_step` (float): maximal step, (used with dp853 method only), (sign is irrelevant, regardless of integration direction, forward or backward), the last step can be smaller than this value
-  * `method` (string): integration method (can be one of "Euler", "ThreeEighthes", "Midpoint", "Gill", "Luther", "rk4" or "dp853", "AdamsBashforth", "AdamsMoulton", "DormandPrince54", "GraggBulirschStoer",  "HighamHall54") (default value: "rk4") or the corresponding constant
-  * `min_step` (float): minimal step, (used with dp853 method only), (sign is irrelevant, regardless of integration direction, forward or backward), the last step can be smaller than this value
-  * `nSteps` (float): Adams-Bashforth and Adams-Moulton methods only. The number of past steps used for computation excluding the one being computed (default value: 2
-  * `scalAbsoluteTolerance` (float): allowed absolute error (used with dp853 method only)
-  * `scalRelativeTolerance` (float): allowed relative error (used with dp853 method only)
-  * `step` (float): (deprecated) integration step, use with fixed step integrator methods (default value: 0.005*step)
-  * `step_size` (float): integration step, use with fixed step integrator methods (default value: 0.005*step)
-  * `t0` (float): the first bound of the integration interval (defaut value: cycle*step, the time at the begining of the current cycle.)
-  * `tf` (float): the second bound of the integration interval. Can be smaller than t0 for a backward integration (defaut value: cycle*step, the time at the begining of the current cycle.) 
+* **`equation`** (an identifier), (omissible) : the equation system identifier to be numerically solved
+* `integrated_times` (list): time interval inside integration process
+* `integrated_values` (list): list of variables's value inside integration process
+* `max_step` (float): maximal step, (used with dp853 method only), (sign is irrelevant, regardless of integration direction, forward or backward), the last step can be smaller than this value
+* `method` (string): integration method (can be one of "Euler", "ThreeEighthes", "Midpoint", "Gill", "Luther", "rk4" or "dp853", "AdamsBashforth", "AdamsMoulton", "DormandPrince54", "GraggBulirschStoer",  "HighamHall54") (default value: "rk4") or the corresponding constant
+* `min_step` (float): minimal step, (used with dp853 method only), (sign is irrelevant, regardless of integration direction, forward or backward), the last step can be smaller than this value
+* `nSteps` (float): Adams-Bashforth and Adams-Moulton methods only. The number of past steps used for computation excluding the one being computed (default value: 2
+* `scalAbsoluteTolerance` (float): allowed absolute error (used with dp853 method only)
+* `scalRelativeTolerance` (float): allowed relative error (used with dp853 method only)
+* `step` (float): (deprecated) integration step, use with fixed step integrator methods (default value: 0.005*step)
+* `step_size` (float): integration step, use with fixed step integrator methods (default value: 0.005*step)
+* `t0` (float): the first bound of the integration interval (defaut value: cycle*step, the time at the begining of the current cycle.)
+* `tf` (float): the second bound of the integration interval. Can be smaller than t0 for a backward integration (defaut value: cycle*step, the time at the begining of the current cycle.) 
  	
 #### Definition
 
@@ -3753,6 +3829,7 @@ solve SIR method: #rk4 step:0.001;
   
 
 #### Embedments
+
 * The `solve` statement is of type: **Single statement**
 * The `solve` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `solve` statement embeds statements: 
@@ -3765,31 +3842,31 @@ solve SIR method: #rk4 step:0.001;
 ### species 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : the identifier of the species
-  * `cell_height` (float): (grid only), the height of the cells of the grid
-  * `cell_width` (float): (grid only), the width of the cells of the grid
-  * `compile` (boolean): 
-  * `control` (22): defines the architecture of the species (e.g. fsm...)
-  * `edge_species` (species): In the case of a species defining a graph topology for its instances (nodes of the graph), specifies the species to use for representing the edges
-  * `file` (file): (grid only), a bitmap file that will be loaded at runtime so that the value of each pixel can be assigned to the attribute 'grid_value'
-  * `files` (list): (grid only), a list of bitmap file that will be loaded at runtime so that the value of each pixel of each file can be assigned to the attribute 'bands'
-  * `frequency` (int): The execution frequency of the species (default value: 1). For instance, if frequency is set to 10, the population of agents will be executed only every 10 cycles.
-  * `height` (int): (grid only),  the height of the grid (in terms of agent number)
-  * `horizontal_orientation` (boolean): (hexagonal grid only),(true by default). Allows use a hexagonal grid with a horizontal or vertical orientation.
-  * `mirrors` (any type in [list, species]): The species this species is mirroring. The population of this current species will be dependent of that of the species mirrored (i.e. agents creation and death are entirely taken in charge by GAMA with respect to the demographics of the species mirrored). In addition, this species is provided with an attribute called 'target', which allows each agent to know which agent of the mirrored species it is representing.
-  * `neighbors` (int): (grid only), the chosen neighborhood (4, 6 or 8)
-  * `optimizer` (string): (grid only),("A*" by default). Allows to specify the algorithm for the shortest path computation ("BF", "Dijkstra", "A*" or "JPS*"
-  * `parallel` (any type in [boolean, int]): (experimental) setting this facet to 'true' will allow this species to use concurrency when scheduling its agents; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet has a default set in the preferences (Under Performances > Concurrency)
-  * `parent` (species): the parent class (inheritance)
-  * `schedules` (container): A container of agents (a species, a dynamic list, or a combination of species and containers) , which represents which agents will be actually scheduled when the population is scheduled for execution. For instance, 'species a schedules: (10 among a)' will result in a population that schedules only 10 of its own agents every cycle. 'species b schedules: []' will prevent the agents of 'b' to be scheduled. Note that the scope of agents covered here can be larger than the population, which allows to build complex scheduling controls; for instance, defining 'global schedules: [] {...} species b schedules: []; species c schedules: b + world; ' allows to simulate a model where the agents of b are scheduled first, followed by the world, without even having to create an instance of c.
-  * `skills` (list): The list of skills that will be made available to the instances of this species. Each new skill provides attributes and actions that will be added to the ones defined in this species
-  * `topology` (topology): The topology of the population of agents defined by this species. In case of nested species, it can for example be the shape of the macro-agent. In case of grid or graph species, the topology is automatically computed and cannot be redefined
-  * `torus` (boolean): is the topology toric (defaut: false). Needs to be defined on the global species.
-  * `use_individual_shapes` (boolean): (grid only),(true by default). Allows to specify whether or not the agents of the grid will have distinct geometries. If set to false, they will all have simpler proxy geometries
-  * `use_neighbors_cache` (boolean): (grid only),(true by default). Allows to turn on or off the use of the neighbors cache used for grids. Note that if a diffusion of variable occurs, GAMA will emit a warning and automatically switch to a caching version
-  * `use_regular_agents` (boolean): (grid only),(true by default). Allows to specify if the agents of the grid are regular agents (like those of any other species) or minimal ones (which can't have sub-populations, can't inherit from a regular species, etc.)
-  * `virtual` (boolean): whether the species is virtual (cannot be instantiated, but only used as a parent) (false by default)
-  * `width` (int): (grid only), the width of the grid (in terms of agent number) 
+* **`name`** (an identifier), (omissible) : the identifier of the species
+* `cell_height` (float): (grid only), the height of the cells of the grid
+* `cell_width` (float): (grid only), the width of the cells of the grid
+* `compile` (boolean): 
+* `control` (22): defines the architecture of the species (e.g. fsm...)
+* `edge_species` (species): In the case of a species defining a graph topology for its instances (nodes of the graph), specifies the species to use for representing the edges
+* `file` (file): (grid only), a bitmap file that will be loaded at runtime so that the value of each pixel can be assigned to the attribute 'grid_value'
+* `files` (list): (grid only), a list of bitmap file that will be loaded at runtime so that the value of each pixel of each file can be assigned to the attribute 'bands'
+* `frequency` (int): The execution frequency of the species (default value: 1). For instance, if frequency is set to 10, the population of agents will be executed only every 10 cycles.
+* `height` (int): (grid only),  the height of the grid (in terms of agent number)
+* `horizontal_orientation` (boolean): (hexagonal grid only),(true by default). Allows use a hexagonal grid with a horizontal or vertical orientation.
+* `mirrors` (any type in [list, species]): The species this species is mirroring. The population of this current species will be dependent of that of the species mirrored (i.e. agents creation and death are entirely taken in charge by GAMA with respect to the demographics of the species mirrored). In addition, this species is provided with an attribute called 'target', which allows each agent to know which agent of the mirrored species it is representing.
+* `neighbors` (int): (grid only), the chosen neighborhood (4, 6 or 8)
+* `optimizer` (string): (grid only),("A*" by default). Allows to specify the algorithm for the shortest path computation ("BF", "Dijkstra", "A*" or "JPS*"
+* `parallel` (any type in [boolean, int]): (experimental) setting this facet to 'true' will allow this species to use concurrency when scheduling its agents; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet has a default set in the preferences (Under Performances > Concurrency)
+* `parent` (species): the parent class (inheritance)
+* `schedules` (container): A container of agents (a species, a dynamic list, or a combination of species and containers) , which represents which agents will be actually scheduled when the population is scheduled for execution. For instance, 'species a schedules: (10 among a)' will result in a population that schedules only 10 of its own agents every cycle. 'species b schedules: []' will prevent the agents of 'b' to be scheduled. Note that the scope of agents covered here can be larger than the population, which allows to build complex scheduling controls; for instance, defining 'global schedules: [] {...} species b schedules: []; species c schedules: b + world; ' allows to simulate a model where the agents of b are scheduled first, followed by the world, without even having to create an instance of c.
+* `skills` (list): The list of skills that will be made available to the instances of this species. Each new skill provides attributes and actions that will be added to the ones defined in this species
+* `topology` (topology): The topology of the population of agents defined by this species. In case of nested species, it can for example be the shape of the macro-agent. In case of grid or graph species, the topology is automatically computed and cannot be redefined
+* `torus` (boolean): is the topology toric (defaut: false). Needs to be defined on the global species.
+* `use_individual_shapes` (boolean): (grid only),(true by default). Allows to specify whether or not the agents of the grid will have distinct geometries. If set to false, they will all have simpler proxy geometries
+* `use_neighbors_cache` (boolean): (grid only),(true by default). Allows to turn on or off the use of the neighbors cache used for grids. Note that if a diffusion of variable occurs, GAMA will emit a warning and automatically switch to a caching version
+* `use_regular_agents` (boolean): (grid only),(true by default). Allows to specify if the agents of the grid are regular agents (like those of any other species) or minimal ones (which can't have sub-populations, can't inherit from a regular species, etc.)
+* `virtual` (boolean): whether the species is virtual (cannot be instantiated, but only used as a parent) (false by default)
+* `width` (int): (grid only), the width of the grid (in terms of agent number) 
  	
 #### Definition
 
@@ -3831,6 +3908,7 @@ grid ant_grid file: grid_file neighbors: 8 use_regular_agents: false {
 
 
 #### Embedments
+
 * The `species` statement is of type: **Species**
 * The `species` statement can be embedded into: Model, Environment, Species, 
 * The `species` statement embeds statements: 
@@ -3843,12 +3921,13 @@ grid ant_grid file: grid_file neighbors: 8 use_regular_agents: false {
 ### start_simulation 
 #### Facets 
   
-  * **`name`** (string), (omissible) :   
-  * **`of`** (string): 
-  * `seed` (int): 
-  * `with_param` (map): 
+* **`name`** (string), (omissible) :   
+* **`of`** (string): 
+* `seed` (int): 
+* `with_param` (map): 
 
 #### Embedments
+
 * The `start_simulation` statement is of type: **Sequence of statements or action**
 * The `start_simulation` statement can be embedded into: Behavior, Single statement, Species, Model, 
 * The `start_simulation` statement embeds statements: 
@@ -3861,9 +3940,9 @@ grid ant_grid file: grid_file neighbors: 8 use_regular_agents: false {
 ### state 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : the identifier of the state
-  * `final` (boolean): specifies whether the state is a final one (i.e. there is no transition from this state to another state) (default value= false)
-  * `initial` (boolean): specifies whether the state is the initial one (default value = false) 
+* **`name`** (an identifier), (omissible) : the identifier of the state
+* `final` (boolean): specifies whether the state is a final one (i.e. there is no transition from this state to another state) (default value= false)
+* `initial` (boolean): specifies whether the state is the initial one (default value = false) 
  	
 #### Definition
 
@@ -3904,6 +3983,7 @@ A state, like a reflex, can contains several statements that can be executed at 
 * See also: [enter](#enter), [exit](#exit), [transition](#transition), 
 
 #### Embedments
+
 * The `state` statement is of type: **Behavior**
 * The `state` statement can be embedded into: fsm, Species, Experiment, Model, 
 * The `state` statement embeds statements: [enter](#enter),  [exit](#exit),  
@@ -3916,8 +3996,8 @@ A state, like a reflex, can contains several statements that can be executed at 
 ### status 
 #### Facets 
   
-  * **`message`** (any type), (omissible) : Allows to display a necessarily short message in the status box in the upper left corner. No formatting characters (carriage returns, tabs, or Unicode characters) should be used, but a background color can be specified. The message will remain in place until it is replaced by another one or by nil, in which case the standard status (number of cycles) will be displayed again
-  * `color` (rgb): The color used for displaying the background of the status message 
+* **`message`** (any type), (omissible) : Allows to display a necessarily short message in the status box in the upper left corner. No formatting characters (carriage returns, tabs, or Unicode characters) should be used, but a background color can be specified. The message will remain in place until it is replaced by another one or by nil, in which case the standard status (number of cycles) will be displayed again
+* `color` (rgb): The color used for displaying the background of the status message 
  	
 #### Definition
 
@@ -3935,6 +4015,7 @@ status ('This is my status ' + self) color: #yellow;
 
 
 #### Embedments
+
 * The `status` statement is of type: **Single statement**
 * The `status` statement can be embedded into: Behavior, Sequence of statements or action, Layer, 
 * The `status` statement embeds statements: 
@@ -3947,7 +4028,7 @@ status ('This is my status ' + self) color: #yellow;
 ### switch 
 #### Facets 
   
-  * **`value`** (any type), (omissible) : an expression 
+* **`value`** (any type), (omissible) : an expression 
  	
 #### Definition
 
@@ -3986,6 +4067,7 @@ switch 3 {
 * See also: [match](#match), [default](#default), [if](#if), 
 
 #### Embedments
+
 * The `switch` statement is of type: **Sequence of statements or action**
 * The `switch` statement can be embedded into: Behavior, Sequence of statements or action, Layer, 
 * The `switch` statement embeds statements: [default](#default),  [match](#match),  
@@ -3998,12 +4080,12 @@ switch 3 {
 ### tabu 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : The name of the method. For internal use only
-  * `aggregation` (a label), takes values in: {min, max}: the agregation method
-  * `iter_max` (int): number of iterations
-  * `maximize` (float): the value the algorithm tries to maximize
-  * `minimize` (float): the value the algorithm tries to minimize
-  * `tabu_list_size` (int): size of the tabu list 
+* **`name`** (an identifier), (omissible) : The name of the method. For internal use only
+* `aggregation` (a label), takes values in: {min, max}: the agregation method
+* `iter_max` (int): number of iterations
+* `maximize` (float): the value the algorithm tries to maximize
+* `minimize` (float): the value the algorithm tries to minimize
+* `tabu_list_size` (int): size of the tabu list 
  	
 #### Definition
 
@@ -4029,6 +4111,7 @@ method tabu iter_max: 50 tabu_list_size: 5 maximize: food_gathered;
 
 
 #### Embedments
+
 * The `tabu` statement is of type: **Batch method**
 * The `tabu` statement can be embedded into: Experiment, 
 * The `tabu` statement embeds statements: 
@@ -4041,8 +4124,8 @@ method tabu iter_max: 50 tabu_list_size: 5 maximize: food_gathered;
 ### task 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : the identifier of the task  
-  * **`weight`** (float): the priority level of the task 
+* **`name`** (an identifier), (omissible) : the identifier of the task  
+* **`weight`** (float): the priority level of the task 
  	
 #### Definition
 
@@ -4052,6 +4135,7 @@ As reflex, a task is a sequence of statements that can be executed, at each time
 
 
 #### Embedments
+
 * The `task` statement is of type: **Behavior**
 * The `task` statement can be embedded into: weighted_tasks, sorted_tasks, probabilistic_tasks, Species, Experiment, Model, 
 * The `task` statement embeds statements: 
@@ -4064,7 +4148,7 @@ As reflex, a task is a sequence of statements that can be executed, at each time
 ### test 
 #### Facets 
 
-  * `name` (an identifier), (omissible) : identifier of the test 
+* `name` (an identifier), (omissible) : identifier of the test 
  	
 #### Definition
 
@@ -4093,6 +4177,7 @@ species Tester {
 * See also: [setup](#setup), [assert](#assert), 
 
 #### Embedments
+
 * The `test` statement is of type: **Behavior**
 * The `test` statement can be embedded into: Species, Experiment, Model, 
 * The `test` statement embeds statements: [assert](#assert),  
@@ -4114,6 +4199,7 @@ All the statements executed in the trace statement are displayed in the console.
 
 
 #### Embedments
+
 * The `trace` statement is of type: **Sequence of statements or action**
 * The `trace` statement can be embedded into: Behavior, Sequence of statements or action, Layer, 
 * The `trace` statement embeds statements: 
@@ -4126,8 +4212,8 @@ All the statements executed in the trace statement are displayed in the console.
 ### transition 
 #### Facets 
   
-  * **`to`** (an identifier): the identifier of the next state
-  * `when` (boolean), (omissible) : a condition to be fulfilled to have a transition to another given state 
+* **`to`** (an identifier): the identifier of the next state
+* `when` (boolean), (omissible) : a condition to be fulfilled to have a transition to another given state 
  	
 #### Definition
 
@@ -4151,6 +4237,7 @@ In an FSM architecture, `transition` specifies the next state of the life cycle.
 * See also: [enter](#enter), [state](#state), [exit](#exit), 
 
 #### Embedments
+
 * The `transition` statement is of type: **Sequence of statements or action**
 * The `transition` statement can be embedded into: Sequence of statements or action, Behavior, 
 * The `transition` statement embeds statements: 
@@ -4195,6 +4282,7 @@ catch {
 
 
 #### Embedments
+
 * The `try` statement is of type: **Sequence of statements or action**
 * The `try` statement can be embedded into: Behavior, Sequence of statements or action, Layer, 
 * The `try` statement embeds statements: [catch](#catch),  
@@ -4207,13 +4295,13 @@ catch {
 ### unconscious_contagion 
 #### Facets 
   
-  * **`emotion`** (546706): the emotion that will be copied with the contagion
-  * `name` (an identifier), (omissible) : the identifier of the unconscious contagion
-  * `charisma` (float): The charisma value of the perceived agent (between 0 and 1)
-  * `decay` (float): The decay value of the emotion added to the agent
-  * `receptivity` (float): The receptivity value of the current agent (between 0 and 1)
-  * `threshold` (float): The threshold value to make the contagion
-  * `when` (boolean): A boolean value to get the emotion only with a certain condition 
+* **`emotion`** (546706): the emotion that will be copied with the contagion
+* `name` (an identifier), (omissible) : the identifier of the unconscious contagion
+* `charisma` (float): The charisma value of the perceived agent (between 0 and 1)
+* `decay` (float): The decay value of the emotion added to the agent
+* `receptivity` (float): The receptivity value of the current agent (between 0 and 1)
+* `threshold` (float): The threshold value to make the contagion
+* `when` (boolean): A boolean value to get the emotion only with a certain condition 
  	
 #### Definition
 
@@ -4230,6 +4318,7 @@ unconscious_contagion emotion:fearConfirmed charisma: 0.5 receptivity: 0.5;
   
 
 #### Embedments
+
 * The `unconscious_contagion` statement is of type: **Single statement**
 * The `unconscious_contagion` statement can be embedded into: Behavior, Sequence of statements or action, 
 * The `unconscious_contagion` statement embeds statements: 
@@ -4242,13 +4331,13 @@ unconscious_contagion emotion:fearConfirmed charisma: 0.5 receptivity: 0.5;
 ### user_command 
 #### Facets 
   
-  * **`name`** (a label), (omissible) : the identifier of the user_command
-  * `action` (26): the identifier of the action to be executed. This action should be accessible in the context in which the user_command is defined (an experiment, the global section or a species). A special case is allowed to maintain the compatibility with older versions of GAMA, when the user_command is declared in an experiment and the action is declared in 'global'. In that case, all the simulations managed by the experiment will run the action in response to the user executing the command
-  * `category` (a label): a category label, used to group parameters in the interface
-  * `color` (rgb): The color of the button to display
-  * `continue` (boolean): Whether or not the button, when clicked, should dismiss the user panel it is defined in. Has no effect in other contexts (menu, parameters, inspectors)
-  * `when` (boolean): the condition that should be fulfilled (in addition to the user clicking it) in order to execute this action
-  * `with` (map): the map of the parameters::values required by the action 
+* **`name`** (a label), (omissible) : the identifier of the user_command
+* `action` (26): the identifier of the action to be executed. This action should be accessible in the context in which the user_command is defined (an experiment, the global section or a species). A special case is allowed to maintain the compatibility with older versions of GAMA, when the user_command is declared in an experiment and the action is declared in 'global'. In that case, all the simulations managed by the experiment will run the action in response to the user executing the command
+* `category` (a label): a category label, used to group parameters in the interface
+* `color` (rgb): The color of the button to display
+* `continue` (boolean): Whether or not the button, when clicked, should dismiss the user panel it is defined in. Has no effect in other contexts (menu, parameters, inspectors)
+* `when` (boolean): the condition that should be fulfilled (in addition to the user clicking it) in order to execute this action
+* `with` (map): the map of the parameters::values required by the action 
  	
 #### Definition
 
@@ -4267,6 +4356,7 @@ user_command kill_myself action: some_action with: [arg1::val1, arg2::val2, ...]
 * See also: [user_init](#user_init), [user_panel](#user_panel), [user_input](#user_input), 
 
 #### Embedments
+
 * The `user_command` statement is of type: **Sequence of statements or action**
 * The `user_command` statement can be embedded into: user_panel, Species, Experiment, Model, 
 * The `user_command` statement embeds statements: [user_input](#user_input),  
@@ -4279,8 +4369,8 @@ user_command kill_myself action: some_action with: [arg1::val1, arg2::val2, ...]
 ### user_init 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : The name of the panel
-  * `initial` (boolean): Whether or not this panel will be the initial one 
+* **`name`** (an identifier), (omissible) : The name of the panel
+* `initial` (boolean): Whether or not this panel will be the initial one 
  	
 #### Definition
 
@@ -4291,6 +4381,7 @@ Used in the user control architecture, user_init is executed only once when the 
 * See also: [user_command](#user_command), [user_init](#user_init), [user_input](#user_input), 
 
 #### Embedments
+
 * The `user_init` statement is of type: **Behavior**
 * The `user_init` statement can be embedded into: Species, Experiment, Model, 
 * The `user_init` statement embeds statements: [user_panel](#user_panel),  
@@ -4303,14 +4394,14 @@ Used in the user control architecture, user_init is executed only once when the 
 ### user_input 
 #### Facets 
   
-  * **`returns`** (a new identifier): a new local variable containing the value given by the user
-  * `name` (a label), (omissible) : the displayed name
-  * `among` (list): the set of acceptable values for the variable
-  * `init` (any type): the init value
-  * `max` (float): the maximum value
-  * `min` (float): the minimum value
-  * `slider` (boolean): Whether to display a slider or not when applicable
-  * `type` (a datatype identifier): the variable type 
+* **`returns`** (a new identifier): a new local variable containing the value given by the user
+* `name` (a label), (omissible) : the displayed name
+* `among` (list): the set of acceptable values for the variable
+* `init` (any type): the init value
+* `max` (float): the maximum value
+* `min` (float): the minimum value
+* `slider` (boolean): Whether to display a slider or not when applicable
+* `type` (a datatype identifier): the variable type 
  	
 #### Definition
 
@@ -4330,6 +4421,7 @@ user_panel "Advanced Control" {
 * See also: [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), 
 
 #### Embedments
+
 * The `user_input` statement is of type: **Single statement**
 * The `user_input` statement can be embedded into: user_command, 
 * The `user_input` statement embeds statements: 
@@ -4342,8 +4434,8 @@ user_panel "Advanced Control" {
 ### user_panel 
 #### Facets 
   
-  * **`name`** (an identifier), (omissible) : The name of the panel
-  * `initial` (boolean): Whether or not this panel will be the initial one 
+* **`name`** (an identifier), (omissible) : The name of the panel
+* `initial` (boolean): Whether or not this panel will be the initial one 
  	
 #### Definition
 
@@ -4371,6 +4463,7 @@ user_panel "Advanced Control" {
 * See also: [user_command](#user_command), [user_init](#user_init), [user_input](#user_input), 
 
 #### Embedments
+
 * The `user_panel` statement is of type: **Behavior**
 * The `user_panel` statement can be embedded into: fsm, user_first, user_last, user_init, user_only, Species, Experiment, Model, 
 * The `user_panel` statement embeds statements: [user_command](#user_command),  
@@ -4383,7 +4476,7 @@ user_panel "Advanced Control" {
 ### using 
 #### Facets 
   
-  * **`topology`** (topology), (omissible) : the topology 
+* **`topology`** (topology), (omissible) : the topology 
  	
 #### Definition
 
@@ -4404,6 +4497,7 @@ using topology(grid_ant) {
 
 
 #### Embedments
+
 * The `using` statement is of type: **Sequence of statements or action**
 * The `using` statement can be embedded into: chart, Behavior, Sequence of statements or action, Layer, 
 * The `using` statement embeds statements: 
@@ -4416,17 +4510,17 @@ using topology(grid_ant) {
 ### Variable_container 
 #### Facets 
   
-  * **`name`** (a new identifier), (omissible) : The name of the attribute
-  * `category` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
-  * `const` (boolean): Indicates whether this attribute can be subsequently modified or not
-  * `function` (any type): Used to specify an expression that will be evaluated each time the attribute is accessed. This facet is incompatible with both 'init:' and 'update:'
-  * `index` (a datatype identifier): The type of the key used to retrieve the contents of this attribute
-  * `init` (any type): The initial value of the attribute
-  * `of` (a datatype identifier): The type of the contents of this container attribute
-  * `on_change` (any type): Provides a block of statements that will be executed whenever the value of the attribute changes
-  * `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
-  * `type` (a datatype identifier): The type of the attribute
-  * `update` (any type): An expression that will be evaluated each cycle to compute a new value for the attribute 
+* **`name`** (a new identifier), (omissible) : The name of the attribute
+* `category` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
+* `const` (boolean): Indicates whether this attribute can be subsequently modified or not
+* `function` (any type): Used to specify an expression that will be evaluated each time the attribute is accessed. This facet is incompatible with both 'init:' and 'update:'
+* `index` (a datatype identifier): The type of the key used to retrieve the contents of this attribute
+* `init` (any type): The initial value of the attribute
+* `of` (a datatype identifier): The type of the contents of this container attribute
+* `on_change` (any type): Provides a block of statements that will be executed whenever the value of the attribute changes
+* `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
+* `type` (a datatype identifier): The type of the attribute
+* `update` (any type): An expression that will be evaluated each cycle to compute a new value for the attribute 
  	
 #### Definition
 
@@ -4436,6 +4530,7 @@ Allows to declare an attribute of a species or an experiment
 
 
 #### Embedments
+
 * The `Variable_container` statement is of type: **Variable (container)**
 * The `Variable_container` statement can be embedded into: Species, Experiment, Model, 
 * The `Variable_container` statement embeds statements: 
@@ -4448,19 +4543,19 @@ Allows to declare an attribute of a species or an experiment
 ### Variable_number 
 #### Facets 
   
-  * **`name`** (a new identifier), (omissible) : The name of the attribute
-  * `among` (list): A list of constant values among which the attribute can take its value
-  * `category` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
-  * `const` (boolean): Indicates whether this attribute can be subsequently modified or not
-  * `function` (any type in [int, float]): Used to specify an expression that will be evaluated each time the attribute is accessed. This facet is incompatible with both 'init:' and 'update:'
-  * `init` (any type in [int, float]): The initial value of the attribute
-  * `max` (any type in [int, float]): The maximum value this attribute can take.
-  * `min` (any type in [int, float]): The minimum value this attribute can take
-  * `on_change` (any type): Provides a block of statements that will be executed whenever the value of the attribute changes
-  * `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
-  * `step` (int): A discrete step (used in conjunction with min and max) that constrains the values this variable can take
-  * `type` (a datatype identifier): The type of the attribute, either 'int' or 'float'
-  * `update` (any type in [int, float]): An expression that will be evaluated each cycle to compute a new value for the attribute 
+* **`name`** (a new identifier), (omissible) : The name of the attribute
+* `among` (list): A list of constant values among which the attribute can take its value
+* `category` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
+* `const` (boolean): Indicates whether this attribute can be subsequently modified or not
+* `function` (any type in [int, float]): Used to specify an expression that will be evaluated each time the attribute is accessed. This facet is incompatible with both 'init:' and 'update:'
+* `init` (any type in [int, float]): The initial value of the attribute
+* `max` (any type in [int, float]): The maximum value this attribute can take.
+* `min` (any type in [int, float]): The minimum value this attribute can take
+* `on_change` (any type): Provides a block of statements that will be executed whenever the value of the attribute changes
+* `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
+* `step` (int): A discrete step (used in conjunction with min and max) that constrains the values this variable can take
+* `type` (a datatype identifier): The type of the attribute, either 'int' or 'float'
+* `update` (any type in [int, float]): An expression that will be evaluated each cycle to compute a new value for the attribute 
  	
 #### Definition
 
@@ -4470,6 +4565,7 @@ Allows to declare an attribute of a species or experiment
 
 
 #### Embedments
+
 * The `Variable_number` statement is of type: **Variable (number)**
 * The `Variable_number` statement can be embedded into: Species, Experiment, Model, 
 * The `Variable_number` statement embeds statements: 
@@ -4482,18 +4578,18 @@ Allows to declare an attribute of a species or experiment
 ### Variable_regular 
 #### Facets 
   
-  * **`name`** (a new identifier), (omissible) : The name of the attribute
-  * `among` (list): A list of constant values among which the attribute can take its value
-  * `category` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
-  * `const` (boolean): Indicates whether this attribute can be subsequently modified or not
-  * `function` (any type): Used to specify an expression that will be evaluated each time the attribute is accessed. This facet is incompatible with both 'init:' and 'update:'
-  * `index` (a datatype identifier): The type of the index used to retrieve elements if the type of the attribute is a container type
-  * `init` (any type): The initial value of the attribute
-  * `of` (a datatype identifier): The type of the elements contained in the type of this attribute if it is a container type
-  * `on_change` (any type): Provides a block of statements that will be executed whenever the value of the attribute changes
-  * `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
-  * `type` (a datatype identifier): The type of this attribute. Can be combined with facets 'of' and 'index' to describe container types
-  * `update` (any type): An expression that will be evaluated each cycle to compute a new value for the attribute 
+* **`name`** (a new identifier), (omissible) : The name of the attribute
+* `among` (list): A list of constant values among which the attribute can take its value
+* `category` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
+* `const` (boolean): Indicates whether this attribute can be subsequently modified or not
+* `function` (any type): Used to specify an expression that will be evaluated each time the attribute is accessed. This facet is incompatible with both 'init:' and 'update:'
+* `index` (a datatype identifier): The type of the index used to retrieve elements if the type of the attribute is a container type
+* `init` (any type): The initial value of the attribute
+* `of` (a datatype identifier): The type of the elements contained in the type of this attribute if it is a container type
+* `on_change` (any type): Provides a block of statements that will be executed whenever the value of the attribute changes
+* `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
+* `type` (a datatype identifier): The type of this attribute. Can be combined with facets 'of' and 'index' to describe container types
+* `update` (any type): An expression that will be evaluated each cycle to compute a new value for the attribute 
  	
 #### Definition
 
@@ -4503,6 +4599,7 @@ Allows to declare an attribute of a species or an experiment
 
 
 #### Embedments
+
 * The `Variable_regular` statement is of type: **Variable (regular)**
 * The `Variable_regular` statement can be embedded into: Species, Experiment, Model, 
 * The `Variable_regular` statement embeds statements: 
@@ -4515,7 +4612,7 @@ Allows to declare an attribute of a species or an experiment
 ### warn 
 #### Facets 
   
-  * **`message`** (string), (omissible) : the message to display as a warning. 
+* **`message`** (string), (omissible) : the message to display as a warning. 
  	
 #### Definition
 
@@ -4533,6 +4630,7 @@ warn 'This is a warning from ' + self;
 
 
 #### Embedments
+
 * The `warn` statement is of type: **Single statement**
 * The `warn` statement can be embedded into: Behavior, Sequence of statements or action, Layer, 
 * The `warn` statement embeds statements: 
@@ -4545,8 +4643,8 @@ warn 'This is a warning from ' + self;
 ### write 
 #### Facets 
   
-  * **`message`** (any type), (omissible) : the message to display. Modelers can add some formatting characters to the message (carriage returns, tabs, or Unicode characters), which will be used accordingly in the console.
-  * `color` (rgb): The color with wich the message will be displayed. Note that different simulations will have different (default) colors to use for this purpose if this facet is not specified 
+* **`message`** (any type), (omissible) : the message to display. Modelers can add some formatting characters to the message (carriage returns, tabs, or Unicode characters), which will be used accordingly in the console.
+* `color` (rgb): The color with wich the message will be displayed. Note that different simulations will have different (default) colors to use for this purpose if this facet is not specified 
  	
 #### Definition
 
@@ -4564,6 +4662,7 @@ write 'This is a message from ' + self;
 
 
 #### Embedments
+
 * The `write` statement is of type: **Single statement**
 * The `write` statement can be embedded into: Behavior, Sequence of statements or action, Layer, 
 * The `write` statement embeds statements: 

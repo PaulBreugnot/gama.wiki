@@ -65,33 +65,33 @@ if speed = 5 {
 ### Variables
 
 	   
-  * **`current_index`** (`int`): the current index of the agent target (according to the targets list)   
-  * **`current_lane`** (`int`): the current lane on which the agent is   
-  * **`current_path`** (`path`): the current path that tha agent follow   
-  * **`current_road`** (`agent`): current road on which the agent is   
-  * **`current_target`** (`point`): the current target of the agent   
-  * **`distance_to_goal`** (`float`): euclidean distance to the next point of the current segment   
-  * **`final_target`** (`point`): the final target of the agent   
-  * **`max_acceleration`** (`float`): maximum acceleration of the car for a cycle   
-  * **`max_speed`** (`float`): maximal speed of the vehicle   
-  * **`min_safety_distance`** (`float`): the minimal distance to another driver   
-  * **`min_security_distance`** (`float`): the minimal distance to another driver   
-  * **`on_linked_road`** (`boolean`): is the agent on the linked road?   
-  * **`proba_block_node`** (`float`): probability to block a node (do not let other driver cross the crossroad)   
-  * **`proba_lane_change_down`** (`float`): probability to change lane to a lower lane (right lane if right side driving) if necessary   
-  * **`proba_lane_change_up`** (`float`): probability to change lane to a upper lane (left lane if right side driving) if necessary   
-  * **`proba_respect_priorities`** (`float`): probability to respect priority (right or left) laws   
-  * **`proba_respect_stops`** (`list`): probability to respect stop laws - one value for each type of stop   
-  * **`proba_use_linked_road`** (`float`): probability to change lane to a linked road lane if necessary   
-  * **`real_speed`** (`float`): the actual speed of the agent (in meter/second)   
-  * **`right_side_driving`** (`boolean`): are drivers driving on the right size of the road?   
-  * **`safety_distance_coeff`** (`float`): the coefficient for the computation of the the min distance between two drivers (according to the vehicle speed - security_distance =max(min_security_distance, security_distance_coeff `*` min(self.real_speed, other.real_speed) )   
-  * **`security_distance_coeff`** (`float`): the coefficient for the computation of the the min distance between two drivers (according to the vehicle speed - safety_distance =max(min_safety_distance, safety_distance_coeff `*` min(self.real_speed, other.real_speed) )   
-  * **`segment_index_on_road`** (`int`): current segment index of the agent on the current road   
-  * **`speed`** (`float`): the speed of the agent (in meter/second)   
-  * **`speed_coeff`** (`float`): speed coefficient for the speed that the driver want to reach (according to the max speed of the road)   
-  * **`targets`** (`list`): the current list of points that the agent has to reach (path)   
-  * **`vehicle_length`** (`float`): the length of the vehicle (in meters) 
+* **`current_index`** (`int`): the current index of the agent target (according to the targets list)   
+* **`current_lane`** (`int`): the current lane on which the agent is   
+* **`current_path`** (`path`): the current path that tha agent follow   
+* **`current_road`** (`agent`): current road on which the agent is   
+* **`current_target`** (`point`): the current target of the agent   
+* **`distance_to_goal`** (`float`): euclidean distance to the next point of the current segment   
+* **`final_target`** (`point`): the final target of the agent   
+* **`max_acceleration`** (`float`): maximum acceleration of the car for a cycle   
+* **`max_speed`** (`float`): maximal speed of the vehicle   
+* **`min_safety_distance`** (`float`): the minimal distance to another driver   
+* **`min_security_distance`** (`float`): the minimal distance to another driver   
+* **`on_linked_road`** (`boolean`): is the agent on the linked road?   
+* **`proba_block_node`** (`float`): probability to block a node (do not let other driver cross the crossroad)   
+* **`proba_lane_change_down`** (`float`): probability to change lane to a lower lane (right lane if right side driving) if necessary   
+* **`proba_lane_change_up`** (`float`): probability to change lane to a upper lane (left lane if right side driving) if necessary   
+* **`proba_respect_priorities`** (`float`): probability to respect priority (right or left) laws   
+* **`proba_respect_stops`** (`list`): probability to respect stop laws - one value for each type of stop   
+* **`proba_use_linked_road`** (`float`): probability to change lane to a linked road lane if necessary   
+* **`real_speed`** (`float`): the actual speed of the agent (in meter/second)   
+* **`right_side_driving`** (`boolean`): are drivers driving on the right size of the road?   
+* **`safety_distance_coeff`** (`float`): the coefficient for the computation of the the min distance between two drivers (according to the vehicle speed - security_distance =max(min_security_distance, security_distance_coeff `*` min(self.real_speed, other.real_speed) )   
+* **`security_distance_coeff`** (`float`): the coefficient for the computation of the the min distance between two drivers (according to the vehicle speed - safety_distance =max(min_safety_distance, safety_distance_coeff `*` min(self.real_speed, other.real_speed) )   
+* **`segment_index_on_road`** (`int`): current segment index of the agent on the current road   
+* **`speed`** (`float`): the speed of the agent (in meter/second)   
+* **`speed_coeff`** (`float`): speed coefficient for the speed that the driver want to reach (according to the max speed of the road)   
+* **`targets`** (`list`): the current list of points that the agent has to reach (path)   
+* **`vehicle_length`** (`float`): the length of the vehicle (in meters) 
  	
 ### Actions
 	  
@@ -186,11 +186,11 @@ if speed = 5 {
 ### Variables
 
 	   
-  * **`lanes_attribute`** (`string`): the name of the attribut of the road agent that determine the number of road lanes   
-  * **`living_space`** (`float`): the min distance between the agent and an obstacle (in meter)   
-  * **`obstacle_species`** (`list`): the list of species that are considered as obstacles   
-  * **`speed`** (`float`): the speed of the agent (in meter/second)   
-  * **`tolerance`** (`float`): the tolerance distance used for the computation (in meter) 
+* **`lanes_attribute`** (`string`): the name of the attribut of the road agent that determine the number of road lanes   
+* **`living_space`** (`float`): the min distance between the agent and an obstacle (in meter)   
+* **`obstacle_species`** (`list`): the list of species that are considered as obstacles   
+* **`speed`** (`float`): the speed of the agent (in meter/second)   
+* **`tolerance`** (`float`): the tolerance distance used for the computation (in meter) 
  	
 ### Actions
 	  
@@ -234,20 +234,20 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 ### Variables
 
 	   
-  * **`accept_proposals`** (`list`): A list of 'accept_proposal' performative messages in the agent's mailbox   
-  * **`agrees`** (`list`): A list of 'agree' performative messages.   
-  * **`cancels`** (`list`): A list of 'cancel' performative messages.   
-  * **`cfps`** (`list`): A list of 'cfp' (call for proposal) performative messages.   
-  * **`conversations`** (`list`): A list containing the current conversations of agent. Ended conversations are automatically removed from this list.   
-  * **`failures`** (`list`): A list of 'failure' performative messages.   
-  * **`informs`** (`list`): A list of 'inform' performative messages.   
-  * **`proposes`** (`list`): A list of 'propose' performative messages .   
-  * **`queries`** (`list`): A list of 'query' performative messages.   
-  * **`refuses`** (`list`): A list of 'propose' performative messages.   
-  * **`reject_proposals`** (`list`): A list of 'reject_proposal' performative messages.   
-  * **`requests`** (`list`): A list of 'request' performative messages.   
-  * **`requestWhens`** (`list`): A list of 'request-when' performative messages.   
-  * **`subscribes`** (`list`): A list of 'subscribe' performative messages. 
+* **`accept_proposals`** (`list`): A list of 'accept_proposal' performative messages in the agent's mailbox   
+* **`agrees`** (`list`): A list of 'agree' performative messages.   
+* **`cancels`** (`list`): A list of 'cancel' performative messages.   
+* **`cfps`** (`list`): A list of 'cfp' (call for proposal) performative messages.   
+* **`conversations`** (`list`): A list containing the current conversations of agent. Ended conversations are automatically removed from this list.   
+* **`failures`** (`list`): A list of 'failure' performative messages.   
+* **`informs`** (`list`): A list of 'inform' performative messages.   
+* **`proposes`** (`list`): A list of 'propose' performative messages .   
+* **`queries`** (`list`): A list of 'query' performative messages.   
+* **`refuses`** (`list`): A list of 'propose' performative messages.   
+* **`reject_proposals`** (`list`): A list of 'reject_proposal' performative messages.   
+* **`requests`** (`list`): A list of 'request' performative messages.   
+* **`requestWhens`** (`list`): A list of 'request-when' performative messages.   
+* **`subscribes`** (`list`): A list of 'subscribe' performative messages. 
  	
 ### Actions
 	  
@@ -438,7 +438,7 @@ A simple skill that provides agents with a mailbox than can be filled with messa
 ### Variables
 
 	   
-  * **`mailbox`** (`list`): The list of messages that can be consulted by the agent 
+* **`mailbox`** (`list`): The list of messages that can be consulted by the agent 
  	
 ### Actions
 	  
@@ -463,13 +463,13 @@ The moving skill is intended to define the minimal set of behaviours required fo
 ### Variables
 
 	   
-  * **`current_edge`** (`geometry`): Represents the agent/geometry on which the agent is located (only used with a graph)   
-  * **`current_path`** (`path`): Represents the path on which the agent is moving on (goto action on a graph)   
-  * **`destination`** (`point`): Represents the next location of the agent if it keeps its current speed and heading (read-only). ** Only correct in continuous topologies and may return nil values if the destination is outside the environment **   
-  * **`heading`** (`float`): Represents the absolute heading of the agent in degrees.   
-  * **`location`** (`point`): Represents the current position of the agent   
-  * **`real_speed`** (`float`): Represents the actual speed of the agent (in meter/second)   
-  * **`speed`** (`float`): Represents the speed of the agent (in meter/second) 
+* **`current_edge`** (`geometry`): Represents the agent/geometry on which the agent is located (only used with a graph)   
+* **`current_path`** (`path`): Represents the path on which the agent is moving on (goto action on a graph)   
+* **`destination`** (`point`): Represents the next location of the agent if it keeps its current speed and heading (read-only). ** Only correct in continuous topologies and may return nil values if the destination is outside the environment **   
+* **`heading`** (`float`): Represents the absolute heading of the agent in degrees.   
+* **`location`** (`point`): Represents the current position of the agent   
+* **`real_speed`** (`float`): Represents the actual speed of the agent (in meter/second)   
+* **`speed`** (`float`): Represents the speed of the agent (in meter/second) 
  	
 ### Actions
 	  
@@ -528,11 +528,11 @@ The moving skill 3D is intended to define the minimal set of behaviours required
 ### Variables
 
 	   
-  * **`destination`** (`point`): continuously updated destination of the agent with respect to its speed and heading (read-only)   
-  * **`heading`** (`float`): the absolute heading of the agent in degrees (in the range 0-359)   
-  * **`pitch`** (`float`): the absolute pitch of the agent in degrees (in the range 0-359)   
-  * **`roll`** (`float`): the absolute roll of the agent in degrees (in the range 0-359)   
-  * **`speed`** (`float`): the speed of the agent (in meter/second) 
+* **`destination`** (`point`): continuously updated destination of the agent with respect to its speed and heading (read-only)   
+* **`heading`** (`float`): the absolute heading of the agent in degrees (in the range 0-359)   
+* **`pitch`** (`float`): the absolute pitch of the agent in degrees (in the range 0-359)   
+* **`roll`** (`float`): the absolute roll of the agent in degrees (in the range 0-359)   
+* **`speed`** (`float`): the speed of the agent (in meter/second) 
  	
 ### Actions
 	  
@@ -560,9 +560,9 @@ The network skill provides new features to let agents exchange message through n
 ### Variables
 
 	   
-  * **`network_groups`** (`list`): The set of groups the agent belongs to   
-  * **`network_name`** (`string`): Net ID of the agent   
-  * **`network_server`** (`list`): The list of all the servers to which the agent is connected 
+* **`network_groups`** (`list`): The set of groups the agent belongs to   
+* **`network_name`** (`string`): Net ID of the agent   
+* **`network_server`** (`list`): The list of all the servers to which the agent is connected 
  	
 ### Actions
 	  
@@ -631,13 +631,13 @@ The network skill provides new features to let agents exchange message through n
 ### Variables
 
 	   
-  * **`ang_damping`** (`float`): angular dampling   
-  * **`collisionBound`** (`map`): map describing the shape of the agent. format for sphere: ['shape'::'sphere', 'radius'::10.0]; for floor: ['shape'::'floor', 'x'::100.0, 'y'::100.0, 'z'::2.0]; if not defined, the shape attribute of the agent is used.   
-  * **`friction`** (`float`): coefficient of friction of the agent   
-  * **`lin_damping`** (`float`): linear dampling   
-  * **`mass`** (`float`): mass of the agent   
-  * **`restitution`** (`float`): coefficient of restitution force of the agent   
-  * **`velocity`** (`list`): velocity of the agent 
+* **`ang_damping`** (`float`): angular dampling   
+* **`collisionBound`** (`map`): map describing the shape of the agent. format for sphere: ['shape'::'sphere', 'radius'::10.0]; for floor: ['shape'::'floor', 'x'::100.0, 'y'::100.0, 'z'::2.0]; if not defined, the shape attribute of the agent is used.   
+* **`friction`** (`float`): coefficient of friction of the agent   
+* **`lin_damping`** (`float`): linear dampling   
+* **`mass`** (`float`): mass of the agent   
+* **`restitution`** (`float`): coefficient of restitution force of the agent   
+* **`velocity`** (`list`): velocity of the agent 
  	
 ### Actions
 	
@@ -654,13 +654,13 @@ The network skill provides new features to let agents exchange message through n
 ### Variables
 
 	   
-  * **`agents_on`** (`list`): for each lane of the road, the list of agents for each segment   
-  * **`all_agents`** (`list`): the list of agents on the road   
-  * **`lanes`** (`int`): the number of lanes   
-  * **`linked_road`** (`-199`): the linked road: the lanes of this linked road will be usable by drivers on the road   
-  * **`maxspeed`** (`float`): the maximal speed on the road   
-  * **`source_node`** (`agent`): the source node of the road   
-  * **`target_node`** (`agent`): the target node of the road 
+* **`agents_on`** (`list`): for each lane of the road, the list of agents for each segment   
+* **`all_agents`** (`list`): the list of agents on the road   
+* **`lanes`** (`int`): the number of lanes   
+* **`linked_road`** (`-199`): the linked road: the lanes of this linked road will be usable by drivers on the road   
+* **`maxspeed`** (`float`): the maximal speed on the road   
+* **`source_node`** (`agent`): the source node of the road   
+* **`target_node`** (`agent`): the target node of the road 
  	
 ### Actions
 	  
@@ -692,11 +692,11 @@ The network skill provides new features to let agents exchange message through n
 ### Variables
 
 	   
-  * **`block`** (`map`): define the list of agents blocking the node, and for each agent, the list of concerned roads   
-  * **`priority_roads`** (`list`): the list of priority roads   
-  * **`roads_in`** (`list`): the list of input roads   
-  * **`roads_out`** (`list`): the list of output roads   
-  * **`stop`** (`list`): define for each type of stop, the list of concerned roads 
+* **`block`** (`map`): define the list of agents blocking the node, and for each agent, the list of concerned roads   
+* **`priority_roads`** (`list`): the list of priority roads   
+* **`roads_in`** (`list`): the list of input roads   
+* **`roads_out`** (`list`): the list of output roads   
+* **`stop`** (`list`): define for each type of stop, the list of concerned roads 
  	
 ### Actions
 	

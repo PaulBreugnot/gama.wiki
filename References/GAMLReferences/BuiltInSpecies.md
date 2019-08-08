@@ -39,11 +39,11 @@ create cluster_builder returns: clusterer;
 ### Variables
 
 	   
-  * **`host`** (`-29`): Returns the agent that hosts the population of the receiver agent   
-  * **`location`** (`point`): Returns the location of the agent   
-  * **`name`** (`string`): Returns the name of the agent (not necessarily unique in its population)   
-  * **`peers`** (`list`): Returns the population of agents of the same species, in the same host, minus the receiver agent   
-  * **`shape`** (`geometry`): Returns the shape of the receiver agent 
+* **`host`** (`-29`): Returns the agent that hosts the population of the receiver agent   
+* **`location`** (`point`): Returns the location of the agent   
+* **`name`** (`string`): Returns the name of the agent (not necessarily unique in its population)   
+* **`peers`** (`list`): Returns the population of agents of the same species, in the same host, minus the receiver agent   
+* **`shape`** (`geometry`): Returns the shape of the receiver agent 
  	
 ### Actions
 	  
@@ -73,8 +73,8 @@ create cluster_builder returns: clusterer;
 ### Variables
 
 	   
-  * **`agents`** (`list`): Returns the list of agents for the population(s) of which the receiver agent is a direct or undirect host   
-  * **`members`** (`list`): Returns the list of agents for the population(s) of which the receiver agent is a direct host 
+* **`agents`** (`list`): Returns the list of agents for the population(s) of which the receiver agent is a direct or undirect host   
+* **`members`** (`list`): Returns the list of agents for the population(s) of which the receiver agent is a direct host 
  	
 ### Actions
 	  
@@ -162,8 +162,8 @@ create cluster_builder returns: clusterer;
 ### Variables
 
 	   
-  * **`source`** (`agent`): The source agent of this edge   
-  * **`target`** (`agent`): The target agent of this edge 
+* **`source`** (`agent`): The source agent of this edge   
+* **`target`** (`agent`): The target agent of this edge 
  	
 ### Actions
 	
@@ -181,16 +181,16 @@ Experiments that declare a graphical user interface
 ### Variables
 
 	   
-  * **`minimum_cycle_duration`** (`float`): The minimum duration (in seconds) a simulation cycle should last. Default is 0. Units can be used to pass values smaller than a second (for instance '10 °msec')   
-  * **`model_path`** (`string`): Contains the absolute path to the folder in which the current model is located   
-  * **`project_path`** (`string`): Contains the absolute path to the project in which the current model is located   
-  * **`rng`** (`string`): The random number generator to use for this simulation. Three different ones are at the disposal of the modeler: mersenne represents the default generator, based on the Mersenne-Twister algorithm. Very reliable; cellular is a cellular automaton based generator that should be a bit faster, but less reliable; and java invokes the standard Java generator   
-  * **`rng_usage`** (`int`): Returns the number of times the random number generator of the experiment has been drawn   
-  * **`seed`** (`float`): The seed of the random number generator   
-  * **`simulation`** (`-27`): contains a reference to the current simulation being run by this experiment   
-  * **`simulations`** (`list`): contains the list of currently running simulations   
-  * **`warnings`** (`boolean`): The value of the preference 'Consider warnings as errors'   
-  * **`workspace_path`** (`string`): Contains the absolute path to the workspace of GAMA 
+* **`minimum_cycle_duration`** (`float`): The minimum duration (in seconds) a simulation cycle should last. Default is 0. Units can be used to pass values smaller than a second (for instance '10 °msec')   
+* **`model_path`** (`string`): Contains the absolute path to the folder in which the current model is located   
+* **`project_path`** (`string`): Contains the absolute path to the project in which the current model is located   
+* **`rng`** (`string`): The random number generator to use for this simulation. Three different ones are at the disposal of the modeler: mersenne represents the default generator, based on the Mersenne-Twister algorithm. Very reliable; cellular is a cellular automaton based generator that should be a bit faster, but less reliable; and java invokes the standard Java generator   
+* **`rng_usage`** (`int`): Returns the number of times the random number generator of the experiment has been drawn   
+* **`seed`** (`float`): The seed of the random number generator   
+* **`simulation`** (`-27`): contains a reference to the current simulation being run by this experiment   
+* **`simulations`** (`list`): contains the list of currently running simulations   
+* **`warnings`** (`boolean`): The value of the preference 'Consider warnings as errors'   
+* **`workspace_path`** (`string`): Contains the absolute path to the workspace of GAMA 
  	
 ### Actions
 	  
@@ -221,8 +221,8 @@ Experiments that declare a graphical user interface
 ### Variables
 
 	   
-  * **`source`** (`agent`): The source agent of this edge   
-  * **`target`** (`agent`): The target agent of this edge 
+* **`source`** (`agent`): The source agent of this edge   
+* **`target`** (`agent`): The target agent of this edge 
  	
 ### Actions
 	
@@ -240,7 +240,7 @@ Experiments that declare a graphical user interface
 ### Variables
 
 	   
-  * **`my_graph`** (`graph`): A reference to the graph containing the agent 
+* **`my_graph`** (`graph`): A reference to the graph containing the agent 
  	
 ### Actions
 	  
@@ -265,9 +265,9 @@ The base species for agents that act as a 3D physical world
 ### Variables
 
 	   
-  * **`agents`** (`list`): The list of agents registered in this physical world   
-  * **`gravity`** (`float`): Define if the value for the gravity   
-  * **`use_gravity`** (`boolean`): Define if the physical world has a gravity or not 
+* **`agents`** (`list`): The list of agents registered in this physical world   
+* **`gravity`** (`float`): Define if the value for the gravity   
+* **`use_gravity`** (`boolean`): Define if the physical world has a gravity or not 
  	
 ### Actions
 	  
