@@ -15,6 +15,6 @@ The **projects** present in the **workspace** can be either directly _stored_ wi
 
 Learning how to [navigate](NavigatingWorkspace) in the workspace, how to [switch](ChangingWorkspace) workspace or how to [import, export](ImportingModels) is a necessity to use GAMA correctly. It is the purpose of the following sections.
 
-* 1. [Navigating in the Workspace](NavigatingWorkspace)
-* 2. [Changing Workspace](ChangingWorkspace)
-* 3. [Importing Models](ImportingModels)
+1. [Navigating in the Workspace](NavigatingWorkspace)
+2. [Changing Workspace](ChangingWorkspace)
+3. [Importing Models](ImportingModels)

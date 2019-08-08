@@ -614,4 +614,4 @@ These last steps enable the agent's behavior's components to automatically evolv
 ## Conclusion
 The BEN architecture is already implemented in GAMA and may be accessed by adding the simple_bdi control architecture to the definition of a species.
 
-A tutorial may be found with the [BDI Tutorial](https://github.com/gama-platform/gama/wiki/BDIAgents).
+A tutorial may be found with the [BDI Tutorial](BDIAgents).

@@ -5,14 +5,14 @@ When editing a model, GAMA will continuously validate (i.e. _compile_) what the 
 ## Table of contents 
 
 * [Validation of Models](#validation-of-models)
-	* [Syntactic errors](#syntactic-errors)
-	* [Semantic errors](#semantic-errors)
-	* [Semantic warnings](#semantic-warnings)
-	* [Semantic information](#semantic-information)
-	* [Semantic documentation](#semantic-documentation)
-	* [Changing the visual indicators](#changing-the-visual-indicators)
-	* [Errors in imported files](#errors-in-imported-files)
-	* [Cleaning models](#cleaning-models)
+  * [Syntactic errors](#syntactic-errors)
+  * [Semantic errors](#semantic-errors)
+  * [Semantic warnings](#semantic-warnings)
+  * [Semantic information](#semantic-information)
+  * [Semantic documentation](#semantic-documentation)
+  * [Changing the visual indicators](#changing-the-visual-indicators)
+  * [Errors in imported files](#errors-in-imported-files)
+  * [Cleaning models](#cleaning-models)
 
 
 ## Syntactic errors

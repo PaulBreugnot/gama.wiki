@@ -1,4 +1,6 @@
-# Java version
+# Changes from 1.6.1 to 1.8
+
+## Java version
 
 Due to changes in the libraries used by GAMA 1.7 and 1.8, this version now **requires JDK/JVM 1.8** to run. Please note that GAMA **has not been tested with JDK 1.9 and 1.10**.
 

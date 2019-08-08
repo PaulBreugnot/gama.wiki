@@ -7,10 +7,10 @@ The GAML Editor provide some tools to make the editing easier, covering a lot of
 ## Table of contents
 
 * [The GAML Editor Toolbar](#the-gaml-editor-toolbar)
-    * [Visualization tools in the editor](#visualization-tools-in-the-editor)
-    * [Navigation tools in the editor](#navigation-tools-in-the-editor)
-    * [Format tools in the editor](#format-tools-in-the-editor)
-    * [Vocabulary tools in the editor](#vocabulary-tools-in-the-editor)
+  * [Visualization tools in the editor](#visualization-tools-in-the-editor)
+  * [Navigation tools in the editor](#navigation-tools-in-the-editor)
+  * [Format tools in the editor](#format-tools-in-the-editor)
+  * [Vocabulary tools in the editor](#vocabulary-tools-in-the-editor)
 
 ## Visualization tools in the editor
 

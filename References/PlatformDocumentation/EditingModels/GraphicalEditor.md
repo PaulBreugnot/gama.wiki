@@ -8,26 +8,26 @@ The graphical editor that allow to build diagram (gadl files) is based on the [G
 ## Table of contents 
 
 * [The Graphical Editor](#the-graphical-editor)
-	* [Installing the graphical editor](#installing-the-graphical-editor)
-	* [Creating a first model](#creating-a-first-model)
-	* [Status of models in editors](#status-of-models-in-editors)
-	* [Diagram definition framework](#diagram-definition-framework)
-	* [Features](#features)
-		* [agents](#agents)
-			* [species](#species)
-			* [grid](#grid)
-			* [Inheriting link](#inheriting-link)
-			* [world](#world)
-		* [agent features](#agent-features)
-			* [action](#action)
-			* [reflex](#reflex)
-			* [aspect](#aspect)
-		* [experiment](#experiment)
-			* [GUI experiment](#gui-experiment)
-			* [display](#display)
-			* [batch experiment](#batch-experiment)
-	* [Pictogram color modification](#pictogram-color-modification)
-	* [GAML Model generation](#gaml-model-generation)
+  * [Installing the graphical editor](#installing-the-graphical-editor)
+  * [Creating a first model](#creating-a-first-model)
+  * [Status of models in editors](#status-of-models-in-editors)
+  * [Diagram definition framework](#diagram-definition-framework)
+  * [Features](#features)
+    * [agents](#agents)
+    * [species](#species)
+    * [grid](#grid)
+    * [Inheriting link](#inheriting-link)
+    * [world](#world)
+  * [agent features](#agent-features)
+    * [action](#action)
+    * [reflex](#reflex)
+    * [aspect](#aspect)
+  * [experiment](#experiment)
+    * [GUI experiment](#gui-experiment)
+    * [display](#display)
+    * [batch experiment](#batch-experiment)
+  * [Pictogram color modification](#pictogram-color-modification)
+  * [GAML Model generation](#gaml-model-generation)
 
 
 ## Installing the graphical editor
@@ -92,8 +92,9 @@ The following figure presents the editing framework:
 
 The species feature allows to define a species with a continuous topology. A species is always a micro-species of another species. The top level (macro-species of all species) is the world species.
 
-  * **source**: a species (macro-species)
-  * **target**: -
+* **source**: a species (macro-species)
+* **target**: -
+
 ![images/graphical_editor/Frame_Speciesdef1.png](resources/images/graphical_editor/Frame_Speciesdef1.png)
 
 ![images/graphical_editor/Frame_Speciesdef2.png](resources/images/graphical_editor/Frame_Speciesdef2.png)
@@ -104,16 +105,16 @@ The species feature allows to define a species with a continuous topology. A spe
 
 The grid feature allows to define a [species](Species151) with a [grid topology](Sections151#environment). A grid is always a micro-species of another species.
 
-  * **source**: a species (macro-species)
-  * **target**: -
+* **source**: a species (macro-species)
+* **target**: -
 
 ![images/graphical_editor/Frame_grid.png](resources/images/graphical_editor/Frame_grid.png)
 
 #### Inheriting link
 The inheriting link feature allows to define an inheriting link between two species.
 
-  * **source**: a species (parent)
-  * **target**: a species (child)
+* **source**: a species (parent)
+* **target**: a species (child)
 
 ![images/graphical_editor/inhereting_link.png](resources/images/graphical_editor/inhereting_link.png)
 
@@ -133,8 +134,8 @@ When a model is created, a world species is always defined. It represent the glo
 
 The action feature allows to define an action for a species.
 
-  * **source**: a species (owner of the action)
-  * **target**: -
+* **source**: a species (owner of the action)
+* **target**: -
 
 ![images/graphical_editor/Frame_action.png](resources/images/graphical_editor/Frame_action.png)
 
@@ -143,8 +144,8 @@ The action feature allows to define an action for a species.
 
 The reflex feature allows to define a reflex for a species.
 
-  * **source**: a species (owner of the reflex)
-  * **target**: -
+* **source**: a species (owner of the reflex)
+* **target**: -
 
 ![images/graphical_editor/Frame_reflex.png](resources/images/graphical_editor/Frame_reflex.png)
 
@@ -153,8 +154,8 @@ The reflex feature allows to define a reflex for a species.
 
 The aspect feature allows to define an aspect for a species.
 
-  * **source**: a species (owner of the aspect)
-  * **target**: -
+* **source**: a species (owner of the aspect)
+* **target**: -
 
 ![images/graphical_editor/Frame_aspect.png](resources/images/graphical_editor/Frame_aspect.png)
 
@@ -167,8 +168,8 @@ The aspect feature allows to define an aspect for a species.
 
 The GUI Experiment feature allows to define a GUI experiment.
 
-  * **source**: world species
-  * **target**: -
+* **source**: world species
+* **target**: -
 
 ![images/graphical_editor/Frame_Experiment.png](resources/images/graphical_editor/Frame_Experiment.png)
 
@@ -178,8 +179,8 @@ The GUI Experiment feature allows to define a GUI experiment.
 
 The display feature allows to define a display.
 
-  * **source**: GUI experiment
-  * **target**: -
+* **source**: GUI experiment
+* **target**: -
 
 ![images/graphical_editor/Frame_display.png](resources/images/graphical_editor/Frame_display.png)
 
@@ -192,8 +193,8 @@ The display feature allows to define a display.
 
 The Batch Experiment feature allows to define a Batch experiment.
 
-  * **source**: world species
-  * **target**: -
+* **source**: world species
+* **target**: -
 
 
 
@@ -201,7 +202,8 @@ The Batch Experiment feature allows to define a Batch experiment.
 
 ## Pictogram color modification
 It is possible to change the color of a pictogram.
-  * Right click on a pictogram, then select the "Chance the color".
+
+* Right click on a pictogram, then select the "Chance the color".
 
 
 
@@ -209,5 +211,6 @@ It is possible to change the color of a pictogram.
 
 ## GAML Model generation
 It is possible to automatically generate a Gaml model from a diagram.
-  * Right click on the graphical framework (where the diagram is defined), then select the "Generate Gaml model".
+
+* Right click on the graphical framework (where the diagram is defined), then select the "Generate Gaml model".
 A new GAML model with the same name as the diagram is created (and open).

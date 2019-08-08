@@ -102,6 +102,6 @@ reflex broad {
 
 To go further:
 
-* [network skill peference page](https://github.com/gama-platform/gama/wiki/BuiltInSkills#network).
+* [network skill peference page](BuiltInSkills#network).
 * examples model can be found in the GAMA model library, in: `Plugin models > Network`.
 

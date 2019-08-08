@@ -8,7 +8,7 @@ Understanding how to navigate in the **workspace** is covered in [another sectio
 
 This section covers the following sub-sections :
 
-  * 1. [GAML Editor Generalities](GamlEditorGeneralities)
-  * 2. [GAML Editor Toolbar](GamlEditorToolbar)
-  * 3. [Validation of Models](ValidationOfModels)
-  * 4. [Graphical Editor](G__GraphicalEditor)
+1. [GAML Editor Generalities](GamlEditorGeneralities)
+2. [GAML Editor Toolbar](GamlEditorToolbar)
+3. [Validation of Models](ValidationOfModels)
+4. [Graphical Editor](G__GraphicalEditor)

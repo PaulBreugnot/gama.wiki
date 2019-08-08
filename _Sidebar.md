@@ -117,7 +117,7 @@
 7. [Co-modeling](CoModelingTutorial)
 8. [BDI Agents](BDIAgents)
 
-## [Pedagogical materials](PedagogicalMaterials)
+## [Pedagogical materials](Pedagogical-Materials)
 
 ## [Extensions](Extensions)
 1. [Developing Extensions](DevelopingExtensions)
