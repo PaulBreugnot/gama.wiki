@@ -3,8 +3,8 @@ This fourth step consists in adding emotions that will impact the gold miner age
 
 ## Formulation
 
-  * Definition of global emotions
-  * Modification of the miner species to integrate emotions and personality
+* Definition of global emotions
+* Modification of the miner species to integrate emotions and personality
 
 ## Emotions
 The BDI architecture of GAMA gives the possibility to generate emotions and to use them in the cognition. The definition of emotions in GAMA is based on the OCC theory of emotions. According to this theory, an emotion is a valued answer to the appraisal of a situation. In GAMA an emotion is represented by a set of 5 elements:
@@ -13,17 +13,17 @@ The BDI architecture of GAMA gives the possibility to generate emotions and to u
 * _P_: the predicate that represents the fact about which the emotion is expressed.
 * _A_: the agent causing the emotion.
 * _I_: the intensity of the emotion.
-* _D_: the decay of the emotion’s intensity.
+* _D_: the decay of the emotion's intensity.
 
-The BDI architecture of GAMA integrates a dynamic creation of emotions processe that will create emotions according to the mental states of the agent. More precisely, twenty emotions can be created: eight emotions related to events, four emotions related to other agents and eight emotions related to actions. 
+The BDI architecture of GAMA integrates a dynamic creation of emotions process that will create emotions according to the mental states of the agent. More precisely, twenty emotions can be created: eight emotions related to events, four emotions related to other agents and eight emotions related to actions. 
 
 The complete description of these emotions and their creation rules can be found in [(Bourgais et at., 2017)](https://hal.archives-ouvertes.fr/hal-01573384/document).
 
 ## Personality
-In order to facilitate the parametrization of the BDI agents, we add the possibility to define all the parameters related to the BDI architecture through the OCEAN model, which proposes to represent the personality of a person according to five factors (correspoding to the 5 variables of the BDI agents):
+In order to facilitate the parametrization of the BDI agents, we add the possibility to define all the parameters related to the BDI architecture through the OCEAN model, which proposes to represent the personality of a person according to five factors (corresponding to the 5 variables of the BDI agents):
 
 * _O_: represents the openness of someone (open-minded/narrow-minded).
-* _C_: represents the consciousness  of someone (act with preparations/impulsive).
+* _C_: represents the consciousness of someone (act with preparations/impulsive).
 * _E_: represents the extroversion of someone (extrovert/shy).
 * _A_: represents the agreeableness of someone (friendly/hostile).
 * _N_: represent the degree of control someone has on its emotions (calm/neurotic)
@@ -45,9 +45,9 @@ global {
 ### emotions and personality
 To use emotions (and to activate the automatic emotion generation process), we just have to set the value of the built-in variable _use_emotions_architecture_ to true (false by default). In our case, one of the possible desires concerns the predicate _has_gold_, and when an agent fulfill this desire and find a gold nugget (plan _getGold_), it gets the belief _has_gold_, and the emotion engine automatically creates a _joy_ emotion. 
 
-To be able to define the parameter of a BDI agent through the OCEAN model, we have to set the value of the built-in variable _use_personality_ to true (false by default). In this model, we chose to use the default value of the _O_, _C_, _E_, _A_ and _N_ variables (default value: 0.5). The interest of using the personality in our case is to allows the emotion engine to give a lifetime to the created emotions (otherwise, the emotions would have a infinite lifetime).
+To be able to define the parameter of a BDI agent through the OCEAN model, we have to set the value of the built-in variable _use_personality_ to true (false by default). In this model, we chose to use the default value of the _O_, _C_, _E_, _A_ and _N_ variables (default value: 0.5). The interest of using the personality in our case is to allow the emotion engine to give a lifetime to the created emotions (otherwise, the emotions would have an infinite lifetime).
 
-In this model, we only use the emotions to define if the miner agents is going to share or not its knowledge about the gold mines. We consider that the miner only shares information if it has a joy emotion.
+In this model, we only use the emotions to define if the miner agents are going to share or not its knowledge about the gold mines. We consider that the miner only shares information if it has a joy emotion.
 ```
 species miner skills: [moving] control:simple_bdi {
         ...
