@@ -73,7 +73,7 @@
 5. [Using FIPA ACL](UsingFIPAACL)
 6. [Using GamAnalyzer](GamAnalyzer)
 7. [Using BDI](UsingBDI)
-8. [Using BEN](Using-BEN-(simple_bdi))
+8. [Using BEN](Using-BEN-simple-bdi)
 9. [Using Driving Skill](UsingDrivingSkill)
 10. [Manipulate dates](ManipulateDates)
 11. [Manipulate lights](ManipulateLight)

@@ -46,3 +46,8 @@ This tutorial dedicated to beginners introduces the basic concepts of GAMA and p
 
 
 This tutorial proposes is an advance version of the Luneray's tutorial. It concerns a model of disease spreading in a small city. In particular, it presents how to integrate GIS data and use GIS, to use a road shapefile for the movement of agents, to define a 3D display, to define a multi-level model and use differential equations.
+
+## [BDI Architecture](BDIAgents)
+
+This tutorial introduces the use of the BDI architecture (named BEN provided with the GAMA platform. It is particularly adapted for advanced users who want to integrate reasoning capabilities in theirs agents, taking into account their emotions and social relationships.
+
