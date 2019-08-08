@@ -9,10 +9,10 @@ This second step illustrates how to create monitors and charts to follows the ev
 
 ## Formulation
 
-  * Add three new global dynamic variables to follow the evolution of the number of infected people agents, of not infected people agents and of the rate of infected people.
-  * Define an ending condition for the simulation
-  * Define a monitor to follow the rate of infected people agents
-  * Define a chart to follow the rate of infected people agents
+* Add three new global dynamic variables to follow the evolution of the number of infected people agents, of not infected people agents and of the rate of infected people.
+* Define an ending condition for the simulation
+* Define a monitor to follow the rate of infected people agents
+* Define a chart to follow the rate of infected people agents
 
 
 
@@ -27,9 +27,9 @@ GAMA offers the possibility to define dynamic variable that will be recomputed a
 
 To better follow the evolution of sick people, we add three new global variables to the model:
 
-  * nb_people_infected of type _int_ with _nb\_infected\_init_ as init value and updated at each simulation step by the number of infected people
-  * nb_people_not_infected of type _int_ with _(nb\_people - nb\_infected\_init)_ as init value and updated at each simulation step by the number of not infected people
-  * infected_rate of type _float_ updated at each simulation step by the number of infected people divided by the number of people.
+* nb_people_infected of type _int_ with _nb\_infected\_init_ as init value and updated at each simulation step by the number of infected people
+* nb_people_not_infected of type _int_ with _(nb\_people - nb\_infected\_init)_ as init value and updated at each simulation step by the number of not infected people
+* infected_rate of type _float_ updated at each simulation step by the number of infected people divided by the number of people.
 
 ```
 global{
@@ -64,8 +64,8 @@ GAMA provides modelers with the possibility to define [monitors](DefiningMonitor
 
 Definition of a monitor:
 
-   * _value_: mandatory, the expression whose value will be displayed by the monitor.
-   * _refresh_: bool, optional : if the expression is true, compute (default is true).
+* _value_: mandatory, the expression whose value will be displayed by the monitor.
+* _refresh_: bool, optional : if the expression is true, compute (default is true).
 
 For our model, we define a monitor to follow the value of the _infected\_rate_ variable:
 ```
@@ -85,17 +85,18 @@ experiment main_experiment type:gui{
 In GAMA, [charts](G__DefiningChartLayers) are considered as a display layer. 
 GAMA can display 3 main types of charts using the _type_ facet:
 
-  * histogram
-  * pie
-  * series/xy/scatter: both display series with lines or dots, with 3 subtypes :
-    * series: to display the evolution of one/several variable (vs time or not).
-    * xy: to specify both x and y value. To allow stacked plots, only one y value for each x value.
-    * scatter: free x and y values for each serie.
+* `histogram`
+* `pie`
+* `series`/`xy`/`scatter`: both display series with lines or dots, with 3 subtypes :
+  * `series`: to display the evolution of one/several variable (vs time or not).
+  * `xy`: to specify both x and y value. To allow stacked plots, only one y value for each x value.
+  * `scatter`: free x and y values for each serie.
 
 In our model, we define a new display called _ chart\_display_ that will be refresh every 10 simulation steps. In this display, we add a series charts with 2 layers of data:
 
-   * susceptible: the number of people that are not infected (in green)
-   * infected: the number of people that are infected (in red)
+* susceptible: the number of people that are not infected (in green)
+* infected: the number of people that are infected (in red)
+
 ```
 experiment main_experiment type:gui{
 	//...parameters
@@ -111,6 +112,7 @@ experiment main_experiment type:gui{
 	}
 }
 ```
+
 ## Complete Model
 
 ```

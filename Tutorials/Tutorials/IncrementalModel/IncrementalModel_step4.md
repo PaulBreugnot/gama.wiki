@@ -9,11 +9,11 @@ This step illustrates how load a graph and use it for the displacement of our sp
 
 ## Formulation
 
-  * definition of a global graph to represent the road network
-  * definition of a new global variable: **staying\_coeff** to represent the fact that people move more near 9h, 12h and 18h
-  * definition of two new variables for the people agents: **target** and **staying\_counter**
-  * definition of a new reflex for people agents: **stay**
-  * modification of the **move** reflex of the people agents
+* definition of a global graph to represent the road network
+* definition of a new global variable: **staying\_coeff** to represent the fact that people move more near 9h, 12h and 18h
+* definition of two new variables for the people agents: **target** and **staying\_counter**
+* definition of a new reflex for people agents: **stay**
+* modification of the **move** reflex of the people agents
 
 ![images/Incremental_model4.jpg](resources/images/tutorials/Incremental_model4.jpg)
 
@@ -26,8 +26,8 @@ This step illustrates how load a graph and use it for the displacement of our sp
 ### global variables
 We define two new global variables:
 
-  * **road\_network** (graph) : represents the graph that will be built from the road network
-  * **staying\_coeff** (float) : represents the fact that people have more chance to move from their current building near 9h (go to work), 12h (lunch time) and 18h (go home). This variable is updated at each simulation step (use of the **update** facet).
+* **road\_network** (graph) : represents the graph that will be built from the road network
+* **staying\_coeff** (float) : represents the fact that people have more chance to move from their current building near 9h (go to work), 12h (lunch time) and 18h (go home). This variable is updated at each simulation step (use of the **update** facet).
 
 ```
  global{
@@ -57,8 +57,8 @@ global {
 ### people agent
 First, we add two new variables for the people agents:
 
-  * **target** (point): the target location that the people want to reach (a point inside a building)
-  * **staying\_counter** (int): the number of cycles since the agent arrived at its building
+* **target** (point): the target location that the people want to reach (a point inside a building)
+* **staying\_counter** (int): the number of cycles since the agent arrived at its building
 
 We define a new reflex called **stay** that is activated when the agent has no target (target = nil), i.e. when the agent is inside a building. This reflex increments the **staying\_counter**, then it test the probability to leave that is computed from the **staying\_counter** (longer the agent is inside the building, more it has a chance to leave) and the staying\_coeff (closer to 9h, 12h and 18h, more the agent has a chance to leave).
 If the agents decide to leave, it computes a new target as a random point inside one of the buildings (randomly chosen).

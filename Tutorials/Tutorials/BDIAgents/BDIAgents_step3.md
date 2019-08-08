@@ -257,8 +257,8 @@ experiment GoldBdi type: gui {
 ```
 
 [Back to the start of the tutorial](BDIAgents)
-  1. [Creation of the basic model: gold mines and market](BDIAgents_step1)
-  2. [Definition of the BDI miners](BDIAgents_step2)
-  4. [Use of emotions and personality for the miners](BDIAgents_step4)
-  5. [Adding norms, obligations and enforcement](BDIAgents_step5)
+1. [Creation of the basic model: gold mines and market](BDIAgents_step1)
+2. [Definition of the BDI miners](BDIAgents_step2)
+4. [Use of emotions and personality for the miners](BDIAgents_step4)
+5. [Adding norms, obligations and enforcement](BDIAgents_step5)
   

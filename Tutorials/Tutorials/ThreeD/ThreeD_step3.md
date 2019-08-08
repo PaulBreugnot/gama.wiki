@@ -9,7 +9,7 @@
 
 
 ## Formulation
-  * Mapping the network of connection
+* Mapping the network of connection
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=6ZlBU6xTcfw' target='_blank'><img src='http://img.youtube.com/vi/6ZlBU6xTcfw/0.jpg' width='425' height=344 /></a>
 

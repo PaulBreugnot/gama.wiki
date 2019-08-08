@@ -9,12 +9,12 @@ This third step presents how to create a road system from GIS data. More precise
 
 
 ## Formulation
-  * Definition of day\_time global variable that will indicate, according to the simulation step, the time of the day: each simulation step will represent 10 minutes, then the day\_time variable will be ranged between 0 and 144.
-  * For each **people** agent: define a living\_place(building of type 'Residential') and working place (building of type 'Industrial').
-  * For each **people** agent: define start\_work and end\_work hours that respectively represent when the agent leaves its house to go to work and when it leaves its working\_place to go back home. These hours will be randomly define between 36 (6 a.m;) and 60 (10 a.m.) for the start\_work and 84 (2p.m.) and 132 (10p.m.) for the end\_work.
-  * For each **people** agent: define a objective variable: this one can 'go home' or 'working'.
-  * For each **people** agent: define a speed. The speed will be randomly define between 50 and 100.
-  * The **people** agents move along the road, taking the shortest path.
+* Definition of day\_time global variable that will indicate, according to the simulation step, the time of the day: each simulation step will represent 10 minutes, then the day\_time variable will be ranged between 0 and 144.
+* For each **people** agent: define a living\_place(building of type 'Residential') and working place (building of type 'Industrial').
+* For each **people** agent: define start\_work and end\_work hours that respectively represent when the agent leaves its house to go to work and when it leaves its working\_place to go back home. These hours will be randomly define between 36 (6 a.m;) and 60 (10 a.m.) for the start\_work and 84 (2p.m.) and 132 (10p.m.) for the end\_work.
+* For each **people** agent: define a objective variable: this one can 'go home' or 'working'.
+* For each **people** agent: define a speed. The speed will be randomly define between 50 and 100.
+* The **people** agents move along the road, taking the shortest path.
 
 
 

@@ -8,8 +8,8 @@ This 7th step illustrates how to select in a list an element that optimize a giv
 
 
 ## Formulation
-  * Add a new parameter, **repair\_time**, that is equal to 2.
-  * Every **repair\_time**, the **road** with the highest **destruction\_coeff** value is repaired (set its **destruction\_coeff** to 1).
+* Add a new parameter, **repair\_time**, that is equal to 2.
+* Every **repair\_time**, the **road** with the highest **destruction\_coeff** value is repaired (set its **destruction\_coeff** to 1).
 
 
 

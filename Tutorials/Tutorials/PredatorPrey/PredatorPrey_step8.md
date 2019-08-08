@@ -8,9 +8,10 @@ This eighth step Illustrates how to define and call actions and how to use condi
 
 
 ## Formulation
-  * Definition of more complex behaviors for prey and predator agents:
-    * The preys agents are moving to the cell containing the highest quantity of food
-    * The predator agents are moving if possible to a cell that contains preys; otherwise random cell
+
+* Definition of more complex behaviors for prey and predator agents:
+  * The preys agents are moving to the cell containing the highest quantity of food
+  * The predator agents are moving if possible to a cell that contains preys; otherwise random cell
 
 
 
@@ -38,17 +39,19 @@ This action will be specialized for each species.
 ```
 
 We remind that an action is a capability available to the agents of a species (what they can do). It is a block of statements that can be used and reused whenever needed.
-  * An action can accept arguments.
-  * An action can return a result (statement return)
+
+* An action can accept arguments.
+* An action can return a result (statement return)
 
 There are two ways to call an action: using a statement or as part of an expression
-  * for actions that do not return a result:
+
+* for actions that do not return a result:
 ```
 do action_name (arg1: v1 arg2: v2);
 do action_name (v1, v2);
 ```
 
-  * for actions that return a result (which is stored in _my\_var_):
+* for actions that return a result (which is stored in _my\_var_):
 ```
 my_var <- action_name (arg1:v1, arg2:v2);
 my_var <- action_name (v1, v2);
@@ -58,11 +61,13 @@ my_var <- action_name (v1, v2);
 We specialize the **choose\_cell** species for the **prey** species: the agent will choose the vegetation cell of the neighborhood (list myCell.neighbors) that maximizes the quantity of food.
 
 Note that GAMA offers numerous operators to manipulate lists and containers:
-  * Unary operators : min, max, sum...
-  * Binary operators :
-    * where : returns a sub-list where all the elements verify the condition defined in the right operand.
-    * first\_with : returns the first element of the list that verifies the condition defined in the right operand.
-    * ...
+
+* Unary operators : min, max, sum...
+* Binary operators :
+  * where : returns a sub-list where all the elements verify the condition defined in the right operand.
+  * first\_with : returns the first element of the list that verifies the condition defined in the right operand.
+  * ...
+  
 In the case of binary operators, each element (of the first operand list) can be accessed with the keyword **each**
 
 Thus the **choose\_cell** action of the **prey** species is defined by:

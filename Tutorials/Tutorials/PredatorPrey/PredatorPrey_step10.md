@@ -9,9 +9,9 @@ This 10th step Illustrates how to define charts.
 
 ## Formulation
 
-  * Adding a new display to visualize:
-    * One chart representing the evolution of the quantity of prey and predator agents over the time
-    * Two histograms representing the energy distribution of the prey and predator agents
+* Adding a new display to visualize:
+  * One chart representing the evolution of the quantity of prey and predator agents over the time
+  * Two histograms representing the energy distribution of the prey and predator agents
 
 
 
@@ -22,9 +22,9 @@ This 10th step Illustrates how to define charts.
 
 GAMA can display various chart types:
 
-  * Time series
-  * Pie charts
-  * Histograms
+* Time series
+* Pie charts
+* Histograms
 
 A chart must be defined in a display : it behaves exactly like any other layer.
 
@@ -45,21 +45,21 @@ The data to draw are defined inside the chart block as follow:
 We add a new display called **Population\_information** that refreshes every 5 simulation steps.
 Inside this display, we define 3 charts: one of type _series_ (i.e. time series chart), two of type _histogram_ :
 
-  * "Species evolution"; background : white; size : {1, 0.5}; position : {0, 0}
-    * data1: number\_of\_preys; color : blue
-    * data2: number\_of\_predator; color : red
+* "Species evolution"; background : white; size : {1, 0.5}; position : {0, 0}
+  * data1: number\_of\_preys; color : blue
+  * data2: number\_of\_predator; color : red
 
-  * "Prey Energy Distribution"; background : lightGray; size : {0.5, 0.5}; position : {0, 0.5}
-    * data "]0;0.25]" : number of preys with (each.energy <= 0.25) ;
-    * data "]0.25;0.5]" number of preys with ((each.energy > 0.25) and (each.energy <= 0.5)) ;
-    * data "]0.5;0.75]" number of preys with ((each.energy > 0.5) and (each.energy <= 0.75)) ;
-    * data "]0.75;1]" number of preys with  (each.energy > 0.75) ;
+* "Prey Energy Distribution"; background : lightGray; size : {0.5, 0.5}; position : {0, 0.5}
+  * data "]0;0.25]" : number of preys with (each.energy <= 0.25) ;
+  * data "]0.25;0.5]" number of preys with ((each.energy > 0.25) and (each.energy <= 0.5)) ;
+  * data "]0.5;0.75]" number of preys with ((each.energy > 0.5) and (each.energy <= 0.75)) ;
+  * data "]0.75;1]" number of preys with  (each.energy > 0.75) ;
 
-  * "Predator Energy Distribution"; background : lightGray; size : {0.5, 0.5}; position : {0.5, 0.5}
-    * data "]0;0.25]" : number of predators with (each.energy <= 0.25) ;
-    * data "]0.25;0.5]" number of predators with ((each.energy > 0.25) and (each.energy <= 0.5)) ;
-    * data "]0.5;0.75]" number of predators with ((each.energy > 0.5) and (each.energy <= 0.75)) ;
-    * data "]0.75;1]" number of predators with  (each.energy > 0.75) ;
+* "Predator Energy Distribution"; background : lightGray; size : {0.5, 0.5}; position : {0.5, 0.5}
+  * data "]0;0.25]" : number of predators with (each.energy <= 0.25) ;
+  * data "]0.25;0.5]" number of predators with ((each.energy > 0.25) and (each.energy <= 0.5)) ;
+  * data "]0.5;0.75]" number of predators with ((each.energy > 0.5) and (each.energy <= 0.75)) ;
+  * data "]0.75;1]" number of predators with  (each.energy > 0.75) ;
 
 To evaluate the value of the data of the two histogram, we use the operator **list count condition" that returns the number of elements of**list**for which the condition is true.**
 

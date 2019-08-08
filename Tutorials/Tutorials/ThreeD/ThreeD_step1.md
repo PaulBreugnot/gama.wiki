@@ -11,9 +11,10 @@ In this first step, we will see how to define a 3D environment and populate it.
 
 ## Formulation
 Initialize a 3D world with a population of cells placed randomly in a 3D 100x100x100 cube.
-  * Definition of the **cells** species
-  * Definition of the **nb\_cells** parameter
-  * Creation of **nb\_cells** **cells** agents randomly located in the 3D environment size: 100x100x100.
+
+* Definition of the **cells** species
+* Definition of the **nb\_cells** parameter
+* Creation of **nb\_cells** **cells** agents randomly located in the 3D environment size: 100x100x100.
 
 
 ![images/3D_model_LQ.png](resources/images/tutorials/3D_model_LQ.png)

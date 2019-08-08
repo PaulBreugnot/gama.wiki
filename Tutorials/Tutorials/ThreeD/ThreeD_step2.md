@@ -8,10 +8,10 @@ This second step model adds the **moving3D** skills to the **cell** agents and s
 
 
 ## Formulation
-  * Redefining the shape of the world with a 3D Shape.
-  * Attaching new skills (**moving3D**) to **cells** agent.
-  * Modify **cells** aspect
-  * Add a graphics layer
+* Redefining the shape of the world with a 3D Shape.
+* Attaching new skills (**moving3D**) to **cells** agent.
+* Modify **cells** aspect
+* Add a graphics layer
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=_QqUbC0MWRU' target='_blank'><img src='http://img.youtube.com/vi/_QqUbC0MWRU/0.jpg' width='425' height=344 /></a>
 
@@ -145,4 +145,3 @@ experiment Tuto3D  type: gui {
 }
 ```
 
-> 

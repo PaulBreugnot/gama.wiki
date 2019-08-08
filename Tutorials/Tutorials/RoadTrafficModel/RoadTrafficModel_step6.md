@@ -8,8 +8,8 @@ This 6th step illustrates how to display charts.
 
 
 ## Formulation
-  * Add a chart to display the evolution of the road destruction: the mean value of the **destruction\_coeff** of the **road** agents, and its max value (refreshed every 10 simulation steps).
-  * Add a chart to display the activity of the **people** agent (working or staying home, refreshed every 10 simulation steps).
+* Add a chart to display the evolution of the road destruction: the mean value of the **destruction\_coeff** of the **road** agents, and its max value (refreshed every 10 simulation steps).
+* Add a chart to display the activity of the **people** agent (working or staying home, refreshed every 10 simulation steps).
 
 
 

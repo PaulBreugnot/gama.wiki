@@ -4,10 +4,10 @@ This step Illustrates how to define monitors and charts in GAMA. In addition, it
 
 ## Formulation
 
-  * Definition of new global variables: current\_hour, nb\_people\_infected, nb\_people\_not\_infected, infected\_rate
-  * Definition of a monitor to follow the current hour and the nb of people infected
-  * Definition of a series chart to follow the number of people infected and not infected
-  * Definition of a stopping condition (when infected rate = 1)
+* Definition of new global variables: current\_hour, nb\_people\_infected, nb\_people\_not\_infected, infected\_rate
+* Definition of a monitor to follow the current hour and the nb of people infected
+* Definition of a series chart to follow the number of people infected and not infected
+* Definition of a stopping condition (when infected rate = 1)
 
 ![images/Incremental_model2.jpg](resources/images/tutorials/Incremental_model2.jpg)
 
@@ -22,10 +22,10 @@ In order to define dynamic variable able to update itself, we use the **update**
 Indeed, at each simulation step, all the agents (and the world agent) apply for each dynamic variable (in their definition order) its update expression.
 We define 4 new variables:
 
-  * **current hour** (int) : current simulation step (**cycle**) / 60 mod 24
-  * **nb\_people\_infected** (int): nb of people with is\_infected = true (use of the **list count condition** operator that count the number of elements of the list for which the condition is true)
-  * **nb\_people\_not\_infected** (int): nb\_people - nb of people infected
-  * **infected\_rate** (float): nb of people infected / nb of people
+* **current hour** (int) : current simulation step (**cycle**) / 60 mod 24
+* **nb\_people\_infected** (int): nb of people with is\_infected = true (use of the **list count condition** operator that count the number of elements of the list for which the condition is true)
+* **nb\_people\_not\_infected** (int): nb\_people - nb of people infected
+* **infected\_rate** (float): nb of people infected / nb of people
 ```
 global{
 	...
@@ -58,8 +58,8 @@ A monitor allows to follow the value of an arbitrary expression in GAML. It has 
 
 With:
 
-  * value: mandatory, its value will be displayed in the monitor.
-  * refresh: bool, optional: if the expression is true, compute (default is true).
+* value: mandatory, its value will be displayed in the monitor.
+* refresh: bool, optional: if the expression is true, compute (default is true).
 
 In this model, we define 2 monitors to follow the value of the variable **current\_hour** and **infected\_rate**:
 ```
@@ -77,9 +77,9 @@ experiment main_experiment type:gui{
 
 GAMA can display various chart types:
 
-  * Time series
-  * Pie charts
-  * Histograms
+* Time series
+* Pie charts
+* Histograms
 
 A chart must be defined in a display: it behaves exactly like any other layer.
 Definition of a chart :
@@ -99,9 +99,9 @@ data data_legend value: data_value
 We add a new display called **chart** refresh every 10 simulation steps.
 Inside this display, we define a chart of type _series_:
 
-  * "Species evolution"; background : white; size : {1, 0.5}; position : {0, 0}
-    * data1: susceptible; color : green
-    * data2: infected; color : red
+* "Species evolution"; background : white; size : {1, 0.5}; position : {0, 0}
+  * data1: susceptible; color : green
+  * data2: infected; color : red
 
 ```
 experiment main_experiment type:gui{

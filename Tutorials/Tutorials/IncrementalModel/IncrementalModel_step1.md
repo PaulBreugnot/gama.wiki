@@ -8,10 +8,10 @@ This first step Illustrates how to write a model in GAMA. In particular, it desc
 
 ## Formulation
 
-  * Definition of the **people** species with a variable (is\_infected) , an aspect (base) and two behaviors (move and infect)
-  * Definition of **nb\_infected\_init**, **distance\_infection** and **proba\_infection** parameters
-  * Creation of **500** **people** agents randomly located in the environment (size: 500x500)
-  * Definition a display to visualize the people agents.
+* Definition of the **people** species with a variable (is\_infected) , an aspect (base) and two behaviors (move and infect)
+* Definition of **nb\_infected\_init**, **distance\_infection** and **proba\_infection** parameters
+* Creation of **500** **people** agents randomly located in the environment (size: 500x500)
+* Definition a display to visualize the people agents.
 
 ![images/Incremental_model1.jpg](resources/images/tutorials/Incremental_model1.jpg)
 
@@ -24,9 +24,9 @@ This first step Illustrates how to write a model in GAMA. In particular, it desc
 ### model structure
 A GAMA model is composed of three types of sections:
 
-  * **global **: this section, that is unique, defines the "world" agent, a special agent of a GAMA model. It represents all that is global to the model: dynamics, variables, actions. In addition, it allows to initialize the simulation (init block).
-  * **species **: these sections define the species of agents composing the model.
-  * **experiment **: these sections define a context of execution of the simulations. In particular, it defines the input (parameters) and output (displays, files...) of a model.
+* **global **: this section, that is unique, defines the "world" agent, a special agent of a GAMA model. It represents all that is global to the model: dynamics, variables, actions. In addition, it allows to initialize the simulation (init block).
+* **species **: these sections define the species of agents composing the model.
+* **experiment **: these sections define a context of execution of the simulations. In particular, it defines the input (parameters) and output (displays, files...) of a model.
 
 More details about the different sections of a GAMA model can be found [here](ModelOrganization).
 
@@ -35,9 +35,9 @@ A [species](RegularSpecies) represents a «prototype» of agents: it defines the
 
 A species includes several sub-definitions:
 
-  * the internal state of its agents (attributes)
-  * their behavior
-  * how they are displayed (aspects)
+* the internal state of its agents (attributes)
+* their behavior
+* how they are displayed (aspects)
 
 GAMA provides as well the possibility to give **skills** to species of agents. A skill is a module integrating variables and actions coded in Java.
 
@@ -50,13 +50,13 @@ species people skills:[moving]{
 
 Concerning the internal state, a [attribute](RegularSpecies#declaration) is defined as follows: type of the attribute (int (integer), float (floating point number), string, bool (boolean, true or false), point (coordinates), list, pair, map, file, matrix, agent species, rgb (color), graph, path...) + name
 
-  * Optional facets: <- (initial value), update (value recomputed at each step of the simulation), function:{..} (value computed each time the variable is used), min, max
+* Optional facets: <- (initial value), update (value recomputed at each step of the simulation), function:{..} (value computed each time the variable is used), min, max
 
 Note that all the species inherit from predefined built-in variables:
 
-  * A name (_name_)
-  * A shape (_shape_)
-  * A location (_location_): the centroid of its shape.
+* A name (_name_)
+* A shape (_shape_)
+* A location (_location_): the centroid of its shape.
 
 We will give a variable to **people** agents: **is\_infected** (bool):
 ```
@@ -68,9 +68,9 @@ species people skills:[moving]{
 Concerning the display of an agent, [aspects](RegularSpecies#the-aspect-statement) have to be defined. An aspect represents a possible way to display the agents of a species : aspect aspect\_name {...}
 In the block of an aspect, it is possible to draw:
 
-  * A geometry: for instance, the shape of the agent
-  * An image: to draw icons
-  * A text: to draw a text
+* A geometry: for instance, the shape of the agent
+* An image: to draw icons
+* A text: to draw a text
 
 We define an aspect for this species. In this model, we want to display for each people agent a circle of radius 5 and red or green according to the value of is\_infected (if infected: red, green otherwise). We then use the keyword **draw** with a circle shape. To define the color that depends on is\_infected, we use the tertiary operator **condition ? val1 : val2**. If the condition is true, this operator will return **val1**, otherwise **val2**. Note that it is possible to get a color value by using the symbol _#_ + color name: e.g. #blue, #red, #white, #yellow, #magenta, #pink...
 
@@ -101,17 +101,17 @@ species people {
 
 Note that an action is a capability available to the agents of a species (what they can do). It is a block of statements that can be used and reused whenever needed. Some actions, called primitives, are directly coded in Java: for instance, the **wander** action defined in the **moving** skill.
 
-  * An action can accept arguments. For instance, write takes an argument called message.
-  * An action can return a result.
+* An action can accept arguments. For instance, write takes an argument called message.
+* An action can return a result.
 
 There are two ways to call an action: using a statement or as part of an expression
 
-  * for actions that do not return a result:
+* for actions that do not return a result:
 ```
 do action_name arg1: v1 arg2: v2;
 ```
 
-  * for actions that return a result:
+* for actions that return a result:
 ```
 my_var <- self action_name (arg1:v1, arg2:v2);
 ```
@@ -157,9 +157,9 @@ global{
 The init section of the global block allows to initialize the model.
 The statement _create_ allows to create agents of a specific species: **create** species\_name + :
 
-  * number: number of agents to create (int, 1 by default)
-  * from: GIS file to use to create the agents (string or file)
-  * returns: list of created agents (list)
+* number: number of agents to create (int, 1 by default)
+* from: GIS file to use to create the agents (string or file)
+* returns: list of created agents (list)
 
 For our model, the definition of the init block in order to create **nb\_people** people agents. We set the init value of the **speed** variable (given by the **moving** skill) to 5km/h.
 > In addition we ask **nb\_infected\_init** people to become infected (use of the **nb among list** to randomly draw nb elements of the list).
@@ -180,8 +180,8 @@ global{
 ### experiment
 An experiment block defines how a model can be simulated (executed). Several experiments can be defined for a model. They are defined using : **experiment** exp\_name type: gui/batch {`[input]` `[output]`}
 
-  * gui: experiment with a graphical interface, which displays its input parameters and outputs.
-  * batch: Allows to setup a series of simulations (w/o graphical interface).
+* gui: experiment with a graphical interface, which displays its input parameters and outputs.
+* batch: Allows to setup a series of simulations (w/o graphical interface).
 
 In our model, we define a gui experiment called main_experiment :
 ```
@@ -195,12 +195,13 @@ Experiments can define (input) parameters. A parameter definition allows to make
 A parameter is defined as follows:
 
 **parameter** title var: global\_var category: cat;
-  * **title** : string to display
-  * **var** : reference to a global variable (defined in the global section)
-  * **category** : string used to «store» the operators on the UI - optional
-  * **<-** : init value - optional
-  * **min** : min value - optional
-  * **max** : min value - optional
+
+* **title** : string to display
+* **var** : reference to a global variable (defined in the global section)
+* **category** : string used to «store» the operators on the UI - optional
+* **<-** : init value - optional
+* **min** : min value - optional
+* **max** : min value - optional
 
 Note that the init, min and max values can be defined in the global variable definition.
 
@@ -219,11 +220,11 @@ Output blocks are defined in an experiment and define how to visualize a simulat
 
 Each display can include different layers (like in a GIS):
 
-  * Agents lists: **agents** layer\_name value: agents\_list aspect: my\_aspect;
-  * Agents species: **species**  my\_species aspect: my\_aspect
-  * Images: **image** layer\_name file: image\_file;
-  * Texts: **texte** layer\_name value: my\_text;
-  * Charts: see later.
+* Agents lists: **agents** layer\_name value: agents\_list aspect: my\_aspect;
+* Agents species: **species**  my\_species aspect: my\_aspect
+* Images: **image** layer\_name file: image\_file;
+* Texts: **texte** layer\_name value: my\_text;
+* Charts: see later.
 
 Note that it is possible to define a [opengl display](G__3DSpecificInstructions) (for 3D display) by using the facet **type: opengl**.
 

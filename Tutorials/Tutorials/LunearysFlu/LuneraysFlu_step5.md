@@ -9,10 +9,10 @@ This fifth step illustrates how to define 3D displays
 
 ## Formulation
 
-  * Define a new 3D aspect for roads.
-  * Define a new 3D aspect for buildings
-  * Define a new 3D aspect for people
-  * Define a new 3D display 
+* Define a new 3D aspect for roads.
+* Define a new 3D aspect for buildings
+* Define a new 3D aspect for people
+* Define a new 3D display 
 
 ## Model Definition
 
@@ -77,6 +77,7 @@ experiment main_experiment type: gui {
 	}
 }
 ```
+
 ## Complete Model
 
 ```

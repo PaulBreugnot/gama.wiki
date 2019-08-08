@@ -35,8 +35,8 @@ From the data collected, we made some modeling choice:
 
 This tutorial is composed of 5 steps corresponding to 5 models. For each step we present its purpose, an explicit formulation and the corresponding GAML code.
 
-  1. [Creation of a first basic disease spreading model](LuneraysFlu_step1)
-  1. [Definition of monitors and chart outputs](LuneraysFlu_step2)
-  1. [Importation of GIS data](LuneraysFlu_step3)
-  1. [Use of a graph to constraint the movements of people](LuneraysFlu_step4)
-  1. [Definition of 3D displays](LuneraysFlu_step5)
+1. [Creation of a first basic disease spreading model](LuneraysFlu_step1)
+1. [Definition of monitors and chart outputs](LuneraysFlu_step2)
+1. [Importation of GIS data](LuneraysFlu_step3)
+1. [Use of a graph to constraint the movements of people](LuneraysFlu_step4)
+1. [Definition of 3D displays](LuneraysFlu_step5)

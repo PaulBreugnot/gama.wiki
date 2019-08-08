@@ -9,11 +9,11 @@ This fourth step illustrates how to use a graph to constraint the movements of a
 
 ## Formulation
 
-  * Define a new global variable: the road network (graph).
-  * Build the road network graph from the road agents
-  * Add new attribute to the people agents (target)
-  * Define a new reflex for people agents: stay.
-  * Modify the move reflex of the people agents.
+* Define a new global variable: the road network (graph).
+* Build the road network graph from the road agents
+* Add new attribute to the people agents (target)
+* Define a new reflex for people agents: stay.
+* Modify the move reflex of the people agents.
 
 ## Model Definition
 
@@ -62,7 +62,7 @@ We want to modify the behavior of the people agents in order to make them move f
 
 In order to implement this behavior, we will add two variables to our people species:
 
-   * _target_ of type _point_ that will be the location where the agent wants to go
+* _target_ of type _point_ that will be the location where the agent wants to go
 
 
 ```

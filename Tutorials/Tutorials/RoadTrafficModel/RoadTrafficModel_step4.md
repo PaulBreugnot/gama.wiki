@@ -8,9 +8,9 @@ The present model will introduce how to design a road system, or graph, based on
 
 
 ## Formulation
-  * Add a **destruction\_coeff** variable to the **road** agent. The value of this variable is higher or equal to 1 or lower or equal to 2. At initialization, the value of this variable is randomly defined between 1 and 2.
-  * In the road network graph, more a road is worn out (destruction\_coeff high), more a **people** agent takes time to go all over it. Then the value of the arc representing the road in the graph is equal to "length of the road `*` destruction\_coeff".
-  * The color of the road depends of the **destruction\_coeff**. If "destruction\_coeff = 1", the road is green, if "destruction\_coeff = 2", the road is red.
+* Add a **destruction\_coeff** variable to the **road** agent. The value of this variable is higher or equal to 1 or lower or equal to 2. At initialization, the value of this variable is randomly defined between 1 and 2.
+* In the road network graph, more a road is worn out (destruction\_coeff high), more a **people** agent takes time to go all over it. Then the value of the arc representing the road in the graph is equal to "length of the road `*` destruction\_coeff".
+* The color of the road depends of the **destruction\_coeff**. If "destruction\_coeff = 1", the road is green, if "destruction\_coeff = 2", the road is red.
 
 
 

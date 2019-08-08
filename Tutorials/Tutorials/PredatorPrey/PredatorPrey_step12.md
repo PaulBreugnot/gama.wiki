@@ -8,7 +8,7 @@ This 12th step illustrates how to load an image file and to use it to initialize
 
 
 ## Formulation
-  * Building of the initial environment (food and foodProd of the cells) from a image file
+* Building of the initial environment (food and foodProd of the cells) from a image file
 
 
 

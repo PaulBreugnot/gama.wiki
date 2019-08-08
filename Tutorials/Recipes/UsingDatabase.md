@@ -4,22 +4,22 @@
 
 Database features of GAMA provide a set of actions on Database Management Systems (DBMS) and Multi-Dimensional Database for agents in GAMA. Database features are implemented in the irit.gaml.extensions.database plug-in with these features:
 
-  * Agents can execute SQL queries (create, Insert, select, update, drop, delete) to various kinds of DBMS.
-  * Agents can execute MDX (Multidimensional Expressions) queries to select multidimensional objects, such as cubes, and return multidimensional cellsets that contain the cube's data.
+* Agents can execute SQL queries (create, Insert, select, update, drop, delete) to various kinds of DBMS.
+* Agents can execute MDX (Multidimensional Expressions) queries to select multidimensional objects, such as cubes, and return multidimensional cellsets that contain the cube's data.
 
 These features are implemented in two kinds of component: _skills_ (SQLSKILL, MDXSKILL) and agent (AgentDB)
 
 SQLSKILL and AgentDB provide almost the same features (a same set of actions on DBMS) but with certain slight differences:
 
-  * An agent of species AgentDB will maintain a unique connection to the database during the whole simulation. The connection is thus initialized when the agent is created.
-  * In contrast, an agent of a species with the SQLSKILL skill will open a connection each time he wants to execute a query. This means that each action will be composed of three running steps:
-    * Make a database connection.
-    * Execute SQL statement.
-    * Close database connection.
+* An agent of species AgentDB will maintain a unique connection to the database during the whole simulation. The connection is thus initialized when the agent is created.
+* In contrast, an agent of a species with the SQLSKILL skill will open a connection each time he wants to execute a query. This means that each action will be composed of three running steps:
+  * Make a database connection.
+  * Execute SQL statement.
+  * Close database connection.
 
 > An agent with the SQLSKILL spends lot of time to create/close the connection each time it needs to send a query; it saves the database connection (DBMS often limit the number of simultaneous connections). In contrast, an AgentDB agent only needs to establish one database connection and it can be used for any actions. Because it does not need to create and close database connection for each action: therefore, actions of AgentDB agents are executed faster than actions of SQLSKILL ones but we must pay a connection for each agent.
 
-  * With an inheritance agent of species AgentDB  or an agent of a species using SQLSKILL, we can query data from relational database for creating species, defining environment or analyzing or storing simulation results into RDBMS. On the other hand, an agent of species with MDXKILL supports the OLAP technology to query data from data marts (multidimensional database).
+* With an inheritance agent of species AgentDB  or an agent of a species using SQLSKILL, we can query data from relational database for creating species, defining environment or analyzing or storing simulation results into RDBMS. On the other hand, an agent of species with MDXKILL supports the OLAP technology to query data from data marts (multidimensional database).
 The database features help us to have more flexibility in management of simulation models and analysis of simulation results.
 
 
@@ -31,8 +31,8 @@ The database features help us to have more flexibility in management of simulati
 
 ## Description
 
-  * **Plug-in**: _irit.gaml.extensions.database_
-  * **Author**: TRUONG Minh Thai, Frederic AMBLARD, Benoit GAUDOU, Christophe SIBERTIN-BLANC
+* **Plug-in**: _irit.gaml.extensions.database_
+* **Author**: TRUONG Minh Thai, Frederic AMBLARD, Benoit GAUDOU, Christophe SIBERTIN-BLANC
 
 
 
@@ -41,12 +41,12 @@ The database features help us to have more flexibility in management of simulati
 
 The following DBMS are currently supported:
 
-  * SQLite
-  * MySQL Server
-  * PostgreSQL Server
-  * SQL Server
-  * Mondrian OLAP Server
-  * SQL Server Analysis Services
+* SQLite
+* MySQL Server
+* PostgreSQL Server
+* SQL Server
+* Mondrian OLAP Server
+* SQL Server Analysis Services
 
 Note that, other DBMSs require a dedicated server to work while SQLite on only needs a file to be accessed.
 All the actions can be used independently from the chosen DBMS. Only the connection parameters are DBMS-dependent.
@@ -124,12 +124,12 @@ map <string, string>  MySQL <- [
 > _**testConnection** (params: connection`_`parameter)_
 The action tests the connection to a given database.
 
-  * **Return**: boolean. It is:
-    * _true_: the agent can connect to the DBMS (to the given Database with given name and password)
-    * _false_: the agent cannot connect
-  * **Arguments**:
-    * _params_: (type = map) map of connection parameters
-  * **Exceptions**: _GamaRuntimeException_
+* **Return**: boolean. It is:
+  * _true_: the agent can connect to the DBMS (to the given Database with given name and password)
+  * _false_: the agent cannot connect
+* **Arguments**:
+  * _params_: (type = map) map of connection parameters
+* **Exceptions**: _GamaRuntimeException_
 
 **Example**: Check a connection to MySQL
 
@@ -147,15 +147,15 @@ if (self testConnection(params:MySQL)){
 > _**select** (param: connection`_`parameter, select: selection`_`string,values: value`_`list)_
 The action creates a connection to a DBMS and executes the select statement. If the connection or selection fails then it throws a GamaRuntimeException.
 
-  * **Return**: list < list >. If the selection succeeds, it returns a list with three elements:
-    * The first element is a list of column name.
-    * The second element is a list of column type.
-    * The third element is a data set.
-  * **Arguments**:
-    * _params_: (type = map) map containing the connection parameters
-    * _select_: (type = string) select string. The selection string can contain question marks.
-    * _values_: List of values that are used to replace question marks in appropriate. This is an optional parameter.
-  * **Exceptions**: _GamaRuntimeException_
+* **Return**: list < list >. If the selection succeeds, it returns a list with three elements:
+  * The first element is a list of column name.
+  * The second element is a list of column type.
+  * The third element is a data set.
+* **Arguments**:
+  * _params_: (type = map) map containing the connection parameters
+  * _select_: (type = string) select string. The selection string can contain question marks.
+  * _values_: List of values that are used to replace question marks in appropriate. This is an optional parameter.
+* **Exceptions**: _GamaRuntimeException_
 
 **Example**: select data from table points
 
@@ -179,14 +179,16 @@ list<list> t <- list<list> (self select(params: PARAMS,
 
 > _**insert** (param: connection`_`parameter,  into:  table`_`name, columns: column`_`list, values: value`_list)_The action creates a connection to a DBMS and executes the insert statement. If the connection or insertion fails then it throws a_GamaRuntimeException_.
 
-  * **Return**: int
+* **Return**: int
+
 > If the insertion succeeds, it returns a number of records inserted by the insert.
-  * **Arguments**:
-    *_params_: (type = map) map containing the connection parameters.
-    *_into_: (type = string) table name.
-    *_columns_: (type=list)  list of column names of table. It is an optional argument. If it is not applicable then all columns of table are selected.
-    *_values_: (type=list) list of values that are used to insert into table corresponding to columns. Hence the columns and values must have same size.
-  * **Exceptions**:_GamaRuntimeException
+
+* **Arguments**:
+  *_params_: (type = map) map containing the connection parameters.
+  *_into_: (type = string) table name.
+  *_columns_: (type=list)  list of column names of table. It is an optional argument. If it is not applicable then all columns of table are selected.
+  *_values_: (type=list) list of values that are used to insert into table corresponding to columns. Hence the columns and values must have same size.
+* **Exceptions**:_GamaRuntimeException
 
 **Example**: Insert data into table registration
 
@@ -214,13 +216,13 @@ int n <- insert (params: PARAMS,
 > _**executeUpdate** (param: connection`_`parameter,  updateComm:  table`_`name, values: value`_`list)_
 The action executeUpdate executes an update command (create/insert/delete/drop) by using the current database connection of the agent. If the database connection does not exist or the update command fails then it throws a GamaRuntimeException. Otherwise, it returns an integer value.
 
-  * **Return**: int. If the insertion succeeds, it returns a number of records inserted by the insert.
-  * **Arguments**:
-    * _params_: (type = map) map containing the connection parameters
-    * _updateComm_: (type = string) SQL command string. It may be commands: _create_, _update_, _delete_ and _drop_ with or without question marks.
-    * _columns_: (type=list)  list of column names of table.
-    * _values_: (type=list) list of values that are used to replace question marks if appropriate. This is an optional parameter.
-  * **Exceptions**: _GamaRuntimeException_
+* **Return**: int. If the insertion succeeds, it returns a number of records inserted by the insert.
+* **Arguments**:
+  * _params_: (type = map) map containing the connection parameters
+  * _updateComm_: (type = string) SQL command string. It may be commands: _create_, _update_, _delete_ and _drop_ with or without question marks.
+  * _columns_: (type=list)  list of column names of table.
+  * _values_: (type=list) list of values that are used to replace question marks if appropriate. This is an optional parameter.
+* **Exceptions**: _GamaRuntimeException_
 
 **Examples**: Using action executeUpdate do sql commands (create, insert, update, delete and drop).
 
@@ -335,12 +337,12 @@ In the actions defined in the SQLSkill, a parameter containing the connection pa
 > _**testConnection** (params: connection`_`parameter)_
 The action tests the connection to a given OLAP database.
 
-  * **Return**: boolean.  It is:
-    * _true_: the agent can connect to the DBMS (to the given Database with given name and password)
-    * _false_: the agent cannot connect
-  * **Arguments**:
-    * _params_: (type = map) map of connection parameters
-  * **Exceptions**: _GamaRuntimeException_
+* **Return**: boolean.  It is:
+  * _true_: the agent can connect to the DBMS (to the given Database with given name and password)
+  * _false_: the agent cannot connect
+* **Arguments**:
+  * _params_: (type = map) map of connection parameters
+* **Exceptions**: _GamaRuntimeException_
 
 **Example**: Check a connection to MySQL
 
@@ -359,18 +361,18 @@ if (self testConnection(params:MONDIRANXMLA)){
 > _**select** (param: connection`_`parameter, onColumns: column`_`string, onRows: row`_`string from: cube`_`string, where: condition`_`string, values: value`_`list)_
 The action creates a connection to an OLAP database and executes the select statement. If the connection or selection fails then it throws a _GamaRuntimeException_.
 
-  * **Return**: list < list >.  If the selection succeeds, it returns a list with three elements:
-    * The first element is a list of column name.
-    * The second element is a list of column type.
-    * The third element is a data set.
-  * **Arguments**:
-    * _params_: (type = map) map containing the connection parameters
-    * _onColumns_: (type = string) declare  the select string on columns. The selection string can contain question marks.
-    * _onRows_: (type = string) declare the selection string on rows. The selection string can contain question marks.
-    * _from_: (type = string) specify cube where data is selected. The cube\_string can contain question marks.
-    * where_: (type = string) specify the selection conditions. The condiction\_string can contains question marks. This is an optional parameter.
-    *_values_: List of values that are used to replace question marks if appropriate. This is an optional parameter.
-  * **Exceptions**:_GamaRuntimeException
+* **Return**: list < list >.  If the selection succeeds, it returns a list with three elements:
+  * The first element is a list of column name.
+  * The second element is a list of column type.
+  * The third element is a data set.
+* **Arguments**:
+  * _params_: (type = map) map containing the connection parameters
+  * _onColumns_: (type = string) declare  the select string on columns. The selection string can contain question marks.
+  * _onRows_: (type = string) declare the selection string on rows. The selection string can contain question marks.
+  * _from_: (type = string) specify cube where data is selected. The cube\_string can contain question marks.
+  * where_: (type = string) specify the selection conditions. The condiction\_string can contains question marks. This is an optional parameter.
+  *_values_: List of values that are used to replace question marks if appropriate. This is an optional parameter.
+* **Exceptions**:_GamaRuntimeException
 
 **Example**: select data from SQL Server Analysis Service via XMLA
 
@@ -436,10 +438,10 @@ species agentDB parent: AgentDB {
 > _**Connect** (param: connection`_`parameter)_
 This action makes a connection to DBMS. If a connection is established then it will assign the connection object into a built-in attribute of species (conn) otherwise it throws a GamaRuntimeException.
 
-  * **Return**: connection
-  * **Arguments**:
-    * _params_: (type = map) map containing the connection parameters
-  * **Exceptions**: GamaRuntimeException
+* **Return**: connection
+* **Arguments**:
+  * _params_: (type = map) map containing the connection parameters
+* **Exceptions**: GamaRuntimeException
 
 **Example**: Connect to PostgreSQL
 
@@ -464,9 +466,9 @@ ask agentDB {
 > _**isConnected** (param: connection`_`parameter)_
 This action checks if an agent is connecting to database or not.
 
-  * **Return**: Boolean.   If agent is connecting to a database then isConnected returns true; otherwise it returns false.
-  * **Arguments**:
-    * _params_: (type = map) map containing the connection parameters
+* **Return**: Boolean.   If agent is connecting to a database then isConnected returns true; otherwise it returns false.
+* **Arguments**:
+  * _params_: (type = map) map containing the connection parameters
 
 **Example**: Using action executeUpdate do sql commands (create, insert, update, delete and drop).
 
@@ -487,7 +489,7 @@ ask agentDB {
 > _**close**_
 This action closes the current database connection of species. If species does not has a database connection then it throws a GamaRuntimeException.
 
-  * **Return**: null
+* **Return**: null
 
 If the current connection of species is close then the action return null value; otherwise it throws a GamaRuntimeException.
 
@@ -508,7 +510,7 @@ ask agentDB {
 > _**getParameter**_
 This action returns the connection parameter of species.
 
-  * **Return**: map < string, string >
+* **Return**: map < string, string >
 
 **Example**:
 
@@ -527,10 +529,10 @@ ask agentDB {
 > _**setParameter** (param: connection`_`parameter)_
 This action sets the new values for connection parameter and closes the current connection of species. If it can not close the current connection then it will throw GamaRuntimeException. If the species wants to make the connection to database with the new values then action connect must be called.
 
-  * **Return**: null
-  * **Arguments**:
-    * _params_: (type = map) map containing the connection parameters
-  * **Exceptions**: _GamaRuntimeException_
+* **Return**: null
+* **Arguments**:
+  * _params_: (type = map) map containing the connection parameters
+* **Exceptions**: _GamaRuntimeException_
 
 **Example**:
 
@@ -584,7 +586,7 @@ In Gama, we can use results of select action of SQLSKILL or AgentDB to create sp
 
 ### Define the boundary of the environment from database
 
-  * **Step 1**: specify select query by declaration a map object with keys as below:
+* **Step 1**: specify select query by declaration a map object with keys as below:
 
 | **Key** | **Optional** | **Description** |
 |:-------|:--------|:--------------------------------------------------------|
@@ -613,7 +615,7 @@ map<string,string> BOUNDS <- [
 	'select'::'SELECT ST_AsBinary(geom) as geom FROM bounds;' ];
 ```
 
-  * **Step 2**: define boundary of environment by using the map object in first step.
+* **Step 2**: define boundary of environment by using the map object in first step.
 
 ```
 geometry shape <- envelope(BOUNDS);
@@ -625,7 +627,7 @@ Note: We can do the same way if we work with MySQL, SQLite, or SQLServer and we 
 
 If we are familiar with how to create agents from a shapefile then it becomes very simple to create agents from select result. We can do as below:
 
-  * **Step 1**: Define a species with SQLSKILL or AgentDB
+* **Step 1**: Define a species with SQLSKILL or AgentDB
 
 ```
 species toto skills: SQLSKILL {
@@ -633,7 +635,7 @@ species toto skills: SQLSKILL {
 }	
 ```
 
-  * **Step 2**: Define a connection and selection parameters
+* **Step 2**: Define a connection and selection parameters
 
 ```
 global {
@@ -644,7 +646,7 @@ global {
 }      
 ```
 
-  * **Step 3**: Create species by using selected results
+* **Step 3**: Create species by using selected results
 
 ```
 init {
@@ -660,7 +662,7 @@ init {
 ### Save Geometry data to database
 If we are familiar with how to create agents from a shapefile then it becomes very simple to create agents from select result. We can do as below:
 
-  * **Step 1**: Define a species with SQLSKILL or AgentDB
+* **Step 1**: Define a species with SQLSKILL or AgentDB
 
 ```
 species toto skills: SQLSKILL {  
@@ -668,7 +670,7 @@ species toto skills: SQLSKILL {
 } 
 ```
 
-  * **Step 2**: Define a connection and create GIS database and tables
+* **Step 2**: Define a connection and create GIS database and tables
 
 ```
 global {
@@ -700,7 +702,7 @@ global {
 }
 ```
 
-  * **Step 3**: Insert geometry data to GIS database
+* **Step 3**: Insert geometry data to GIS database
 
 ```
 ask building {

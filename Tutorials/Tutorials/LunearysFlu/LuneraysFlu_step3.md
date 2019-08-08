@@ -6,10 +6,10 @@ This third step illustrates how load GIS data and to agentify them.
 
 ## Formulation
 
-  * Define 2 new species that will just be displayed: *road* and *building*.
-  * Define new global attributes to load GIS data (shape file).
-  * Use the GIS data to create the _road_ and _building_ agents.
-  * Add the _road_ and _building_ agents to the display.
+* Define 2 new species that will just be displayed: *road* and *building*.
+* Define new global attributes to load GIS data (shape file).
+* Use the GIS data to create the _road_ and _building_ agents.
+* Add the _road_ and _building_ agents to the display.
 
 ## Model Definition
 

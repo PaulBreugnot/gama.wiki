@@ -8,11 +8,12 @@ In this seventh step we will focus on the display and more specifically the aspe
 
 
 ## Formulation
-  * Definition of two new aspects for the prey and predator agents:
-    * A icon
-    * A square with information about the agent energy
 
-  * Use of the **icon** aspect as default aspect for the prey and predator agents.
+* Definition of two new aspects for the prey and predator agents:
+  * A icon
+  * A square with information about the agent energy
+
+* Use of the **icon** aspect as default aspect for the prey and predator agents.
 
 
 
@@ -24,8 +25,9 @@ In this seventh step we will focus on the display and more specifically the aspe
 
 We add a new variable of type _image\_file_ (a particular kind of _file_) called **my\_icon** to the **generic\_species**.
 We define as well two new aspects:
-  * **icon** : draw the image given by the variable **icon**
-  * **info** : draw a square of side size **size** and color **color**; draw as a text the energy of the agent (with a precision of 2)
+
+* **icon** : draw the image given by the variable **icon**
+* **info** : draw a square of side size **size** and color **color**; draw as a text the energy of the agent (with a precision of 2)
 
 ```
    species generic_species {
@@ -47,7 +49,8 @@ We define as well two new aspects:
 
 ### prey species
 We specialize the **prey** species from the **generic\_species** species:
-  * definition of the initial value of the agent variables
+
+* definition of the initial value of the agent variables
 ```
    species prey parent: generic_species {
       ...  
@@ -62,7 +65,8 @@ You have to copy it in your project folder: images/
 
 ### predator species
 As done for the **prey** species, we specialize the **predator** species from the **generic\_species** species:
-  * definition of the initial value of the agent variables
+
+* definition of the initial value of the agent variables
 
 ```
    species predator parent: generic_species {

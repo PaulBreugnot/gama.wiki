@@ -8,16 +8,16 @@ This page aims at presenting how to use the advanced driving skill in models.
 
 The use of the advanced driving skill requires to use 3 skills:
 
-  * **Advanced driving skill**: dedicated to the definition of the driver species. It provides the driver agents with variables and actions allowing to move an agent on a graph network and to tune its behavior.
-  * **Road skill**: dedicated to the definition of roads. It provides the road agents with variables and actions allowing to registers agents on the road.
-  * **RoadNode skill**: dedicated to the definition of node. It provides the node agents with variables allowing to take into account the intersection of roads and the traffic signals.
+* **Advanced driving skill**: dedicated to the definition of the driver species. It provides the driver agents with variables and actions allowing to move an agent on a graph network and to tune its behavior.
+* **Road skill**: dedicated to the definition of roads. It provides the road agents with variables and actions allowing to registers agents on the road.
+* **RoadNode skill**: dedicated to the definition of node. It provides the node agents with variables allowing to take into account the intersection of roads and the traffic signals.
 
 ## Table of contents 
 
 * [Advanced Driving Skill](#advanced-driving-skill)
-	* [Structure of the network: road and roadNode skills](#structure-of-the-network-road-and-roadnode-skills)
-	* [Advanced driving skill](#advanced-driving-skill)
-	* [Application example](#application-example)
+  * [Structure of the network: road and roadNode skills](#structure-of-the-network-road-and-roadnode-skills)
+  * [Advanced driving skill](#advanced-driving-skill)
+  * [Application example](#application-example)
 
 
 ## Structure of the network: road and roadNode skills
@@ -33,28 +33,28 @@ A lane can be composed of several lanes and the vehicles will be able to change 
 
 The **road skill** provides the road agents with several variables that will define the road properties:
 
-  * **lanes**: integer, number of lanes.
-  * **maxspeed**: float; maximal authorized speed on the road.
-  * **linked\_road**: road agent; reverse road (if there is one).
-  * **source\_node**: node agent; source node of the road.
-  * **target\_node**: node agent; target node of the road.
+* **lanes**: integer, number of lanes.
+* **maxspeed**: float; maximal authorized speed on the road.
+* **linked\_road**: road agent; reverse road (if there is one).
+* **source\_node**: node agent; source node of the road.
+* **target\_node**: node agent; target node of the road.
 
 
 It provides as well the road agents with one read only variable:$
 
-  * **agents\_on**: list of list (of driver agents); for each lane, the list of driver agents on the road.
+* **agents\_on**: list of list (of driver agents); for each lane, the list of driver agents on the road.
 
 
 The **roadNode skill** provides the road agents with several variables that will define the road properties:
 
-  * **roads\_in**: list of road agents; the list of road agents that have this node for target node.
-  * **roads\_out**: list of road agents; the list of road agents that have this node for source node.
-  * **stop**: list of list of road agents; list of stop signals, and for each stop signal, the list of concerned roads.**
+* **roads\_in**: list of road agents; the list of road agents that have this node for target node.
+* **roads\_out**: list of road agents; the list of road agents that have this node for source node.
+* **stop**: list of list of road agents; list of stop signals, and for each stop signal, the list of concerned roads.**
 
 
 It provides as well the road agents with one read only variable:
 
-  * **block**: map: key: driver agent, value: list of road agents; the list of driver agents blocking the node, and for each agent, the list of concerned roads.
+* **block**: map: key: driver agent, value: list of road agents; the list of driver agents blocking the node, and for each agent, the list of concerned roads.
 
 
 ## Advanced driving skill
@@ -62,38 +62,38 @@ Each driver agent has a planned trajectory that consists in a succession of edge
 
 The **advanced driving skill** provides the driver agents with several variables that will define the car properties and the personality of the driver:
 
-  * **final\_target**: point; final location that the agent wants to reach (its goal).
-  * **vehicle\_length**: float; length of the vehicle.
-  * **max\_acceleration**: float; maximal acceleration of the vehicle.
-  * **max\_speed**: float; maximal speed of the vehicle.
-  * **right\_side\_driving**: boolean; do drivers drive on the right side of the road?
-  * **speed\_coef**: float; coefficient that defines if the driver will try to drive above or below the speed limits.
-  * **security\_distance\_coeff**: float; coefficient for the security distance. The security distance will depend on the driver speed and on this coefficient.
-  * **proba\_lane\_change\_up**: float; probability to change lane to a upper lane if necessary (and if possible).
-  * **proba\_lane\_change\_down**: float; probability to change lane to a lower lane if necessary (and if possible).
-  * **proba\_use\_linked\_road**: float; probability to take the reverse road if necessary (if there is a reverse road).
-  * **proba\_respect\_priorities**: float; probability to respect left/right (according to the driving side) priority at intersections.
-  * **proba\_respect\_stops**: list of float; probabilities to respect each type of stop signals (traffic light, stop sign...).
-  * **proba\_block\_node**: float; probability to accept to block the intersecting roads to enter a new road.
+* **final\_target**: point; final location that the agent wants to reach (its goal).
+* **vehicle\_length**: float; length of the vehicle.
+* **max\_acceleration**: float; maximal acceleration of the vehicle.
+* **max\_speed**: float; maximal speed of the vehicle.
+* **right\_side\_driving**: boolean; do drivers drive on the right side of the road?
+* **speed\_coef**: float; coefficient that defines if the driver will try to drive above or below the speed limits.
+* **security\_distance\_coeff**: float; coefficient for the security distance. The security distance will depend on the driver speed and on this coefficient.
+* **proba\_lane\_change\_up**: float; probability to change lane to a upper lane if necessary (and if possible).
+* **proba\_lane\_change\_down**: float; probability to change lane to a lower lane if necessary (and if possible).
+* **proba\_use\_linked\_road**: float; probability to take the reverse road if necessary (if there is a reverse road).
+* **proba\_respect\_priorities**: float; probability to respect left/right (according to the driving side) priority at intersections.
+* **proba\_respect\_stops**: list of float; probabilities to respect each type of stop signals (traffic light, stop sign...).
+* **proba\_block\_node**: float; probability to accept to block the intersecting roads to enter a new road.
 
 
 It provides as well the driver agents with several read only variables:
 
-  * **speed**: float; speed expected according to the road **max\_value**, the car properties, the personality of the driver and its **real\_speed**.
-  * **real\_speed**: float; real speed of the car (that takes into account the other drivers and the traffic signals).
-  * **current\_path**: path (list of roads to follow); the path that the agent is currently following.
-  * **current\_target**: point; the next target to reach (sub-goal). It corresponds to a node.
-  * **targets**: list of points; list of locations (sub-goals) to reach the final target.
-  * **current\_index**: integer; the index of the current goal the agent has to reach.
-  * **on\_linked\_road**: boolean; is the agent on the linked road?
+* **speed**: float; speed expected according to the road **max\_value**, the car properties, the personality of the driver and its **real\_speed**.
+* **real\_speed**: float; real speed of the car (that takes into account the other drivers and the traffic signals).
+* **current\_path**: path (list of roads to follow); the path that the agent is currently following.
+* **current\_target**: point; the next target to reach (sub-goal). It corresponds to a node.
+* **targets**: list of points; list of locations (sub-goals) to reach the final target.
+* **current\_index**: integer; the index of the current goal the agent has to reach.
+* **on\_linked\_road**: boolean; is the agent on the linked road?
 
 
 Of course, the values of these variables can be modified at any time during the simulation. For example, the probability to take a reverse road (**proba\_use\_linked\_road**) can be increased if the driver is stucked for several minutes behind a slow vehicle.
 
 In addition, the advanced driving skill provides the driver agents with several actions:
 
-  * **compute\_path**: arguments: a graph and a target node. This action computes from a graph the shortest path to reach a given node.
-  * **drive**: no argument. This action moves the driver on its current path according to the traffic condition and the driver properties (vehicle properties and driver personality).
+* **compute\_path**: arguments: a graph and a target node. This action computes from a graph the shortest path to reach a given node.
+* **drive**: no argument. This action moves the driver on its current path according to the traffic condition and the driver properties (vehicle properties and driver personality).
 
 
 the **drive** action works as follow: while the agent has the time to move (**remaining\_time > 0**), it first defines the speed expected. This speed is computed from the **max\_speed** of the road, the current **real\_speed**, the **max\_speed**, the **max\_acceleration** and the **speed\_coef** of the driver (see Equation 1).
@@ -157,9 +157,9 @@ species node skills: [skill_road_node] {
 
 In order to use our driving skill, we just have to add the **skill\_road\_node** to the **node** species and the **skill\_road** to the **road** species. In addition, we added to the road species a variable called **oneway** that will be initialized from the OSM data and that represents the traffic direction (see the OSM map features for more details). Concerning the node, we defined 3 new attributes:
 
-  * **is\_traffic\_signal**: boolean; is the node a traffic light?
-  * **time\_to\_change**: integer; represents for the traffic lights the time to pass from the red light to the green light (and vice versa).
-  * **counter**: integer;  number of simulation steps since the last change of light color (used by the traffic light nodes).
+* **is\_traffic\_signal**: boolean; is the node a traffic light?
+* **time\_to\_change**: integer; represents for the traffic lights the time to pass from the red light to the green light (and vice versa).
+* **counter**: integer;  number of simulation steps since the last change of light color (used by the traffic light nodes).
 
 In addition, we defined for the **node** species a reflex (behavior) called **dynamic** that will be activated only for traffic light nodes and that will increment the **counter** value. If this counter is higher than **time\_to\_change**, this variable is set to 0, and the node change the value of the **stop** variable: if the traffic light was green (i.e. there is no road concerns by this stop sign), the list of block roads is set by all the roads that enter the node; if the traffic light was red (i.e. there is at least one road concerns by this stop sign), the list of block roads is set to an empty list.
 
@@ -179,9 +179,9 @@ species driver skills: [advanced_driving] {
 
 In order to use our driving plug-in, we just have to add the **advanced\_driving** to the **driver** species. For this species, we defined two reflexes:
 
-  * **time\_to\_go**: activated when the agent has no final target. In this reflex, the agent will randomly choose one of the nodes as its final target, and computed the path to reach this target using the
-  * **road\_network** graph. Note that it will have been possible to take into account the knowledge that each agent has concerning the road network by defining a new variable of type map (dictionary) containing for each road a given weight that will reflect the driver knowledge concerning the network (for example, the known traffic jams, its favorite roads....) and to use this map for the path computation.
-  * **move**: activated when the agent has a final target. In this reflex, the agent will drive in direction of its final target.
+* **time\_to\_go**: activated when the agent has no final target. In this reflex, the agent will randomly choose one of the nodes as its final target, and computed the path to reach this target using the
+* **road\_network** graph. Note that it will have been possible to take into account the knowledge that each agent has concerning the road network by defining a new variable of type map (dictionary) containing for each road a given weight that will reflect the driver knowledge concerning the network (for example, the known traffic jams, its favorite roads....) and to use this map for the path computation.
+* **move**: activated when the agent has a final target. In this reflex, the agent will drive in direction of its final target.
 
 We describe in the following code how we initialize the simulation:
 ```

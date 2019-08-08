@@ -10,10 +10,10 @@ This step Illustrates how to use differential equations.
 ## Formulation
 We are interested by the spreading of the disease inside the buildings. In order to model it, we will use differential equations. So, we will need to:
 
-  * add two global variables to define the building epidemic properties (**beta** and **h**).
-  * add new variables for the buildings (**I**, **S**, **T**, **t**, **I\_to\_1**);
-  * define differential equations for disease spreading inside buildings
-  * add a behavior for buildings for the spreading of the disease.
+* add two global variables to define the building epidemic properties (**beta** and **h**).
+* add new variables for the buildings (**I**, **S**, **T**, **t**, **I\_to\_1**);
+* define differential equations for disease spreading inside buildings
+* add a behavior for buildings for the spreading of the disease.
 
 ![images/incremental_model.jpg](resources/images/tutorials/incremental_model.jpg)
 
@@ -35,11 +35,11 @@ global  {
 ### building
 In order to define the disease spreading dynamic, we define several variables that will be used by the differential equations:
 
-  * **I** : float, number of people infected in the building
-  * **S** : float, number of people not infected in the building
-  * **T** : float, total number of people in the building
-  * **t** : float, current time
-    * **I\_to1** : float, the remaining number of people infected (float number lower between 0 and 1 according to the differential equations).
+* **I** : float, number of people infected in the building
+* **S** : float, number of people not infected in the building
+* **T** : float, total number of people in the building
+* **t** : float, current time
+* **I\_to1** : float, the remaining number of people infected (float number lower between 0 and 1 according to the differential equations).
 ```
 species building {
 	....

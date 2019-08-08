@@ -12,11 +12,11 @@ We propose to let the buildings manage what happens when the people are inside b
 
 We will need to:
 
-  * define a micro-species of people inside the building species (**people\_in\_buildings**)
-  * define a new variable for the building agent (_people\_in**building**)
-  * define two new behaviors for building: **let\_people\_leave** and **let\_people\_enter**
-  * modify the aspect of the building
-  * modify some global variables for counting the number of infected people_
+* define a micro-species of people inside the building species (**people\_in\_buildings**)
+* define a new variable for the building agent (_people\_in**building**)
+* define two new behaviors for building: **let\_people\_leave** and **let\_people\_enter**
+* modify the aspect of the building
+* modify some global variables for counting the number of infected people_
 
 ![images/Incremental_model6.jpg](resources/images/tutorials/Incremental_model6.jpg)
 

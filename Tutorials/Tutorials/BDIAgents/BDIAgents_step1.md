@@ -4,10 +4,10 @@ This first step consists in defining the skeleton model with the gold mines and 
 
 ## Formulation
 
-  * Definition of the gold mine species
-  * Definition of the market species
-  * Creation of the gold mine and market agents
-  * Definition of a display with the gold mines and the market
+* Definition of the gold mine species
+* Definition of the market species
+* Creation of the gold mine and market agents
+* Definition of a display with the gold mines and the market
 
 ## Model Definition
 
@@ -137,7 +137,7 @@ experiment GoldBdi type: gui {
 ```
 
 [Back to the start of the tutorial](BDIAgents)
-  1. [Definition of the BDI miners](BDIAgents_step2)
-  1. [Definition of social relations between miners](BDIAgents_step3)
-  1. [Use of emotions and personality for the miners](BDIAgents_step4)
-  1. [Adding norms, obligations and enforcement](BDIAgents_step5)
+1. [Definition of the BDI miners](BDIAgents_step2)
+1. [Definition of social relations between miners](BDIAgents_step3)
+1. [Use of emotions and personality for the miners](BDIAgents_step4)
+1. [Adding norms, obligations and enforcement](BDIAgents_step5)

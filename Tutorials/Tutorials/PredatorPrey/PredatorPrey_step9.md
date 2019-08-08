@@ -8,7 +8,8 @@ This 9th step Illustrates how to use the `pause` action to stop a simulation
 
 
 ## Formulation
-  * Adding of a stopping condition for the simulation: when there is no more prey or predator agents, the simulation stops
+
+* Adding of a stopping condition for the simulation: when there is no more prey or predator agents, the simulation stops
 
 
 

@@ -10,10 +10,10 @@ This project lead to the BEN Architecture wich is a more complete version of the
 
 The belief-desire-intention software model (usually referred to simply, but ambiguously, as BDI) is a software model developed for programming intelligent agents.
 
-  * **Belief**: State of the agent.
-  * **Desire**: Objectives that the agent would like to accomplish.
-  * **Intention**: What the agent has chosen to do.
-    * **Plan**: Sequences of actions that an agent can perform to achieve one or more of its intensions.
+* **Belief**: State of the agent.
+* **Desire**: Objectives that the agent would like to accomplish.
+* **Intention**: What the agent has chosen to do.
+* **Plan**: Sequences of actions that an agent can perform to achieve one or more of its intensions.
 
 ## Basic Example: A fire rescue model using cognitive agent
 
