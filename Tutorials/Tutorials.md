@@ -10,6 +10,7 @@ We propose some tutorials that are designed to allow modelers to become progress
 * [3D Tutorial](#3d-tutorial)
 * [Luneray's flu](#lunerays-flu-tutorial)
 * [Incremental Model](#incremental-model)
+* [BDI architecture](#bdi-architecture)
 
 ## [Predator Prey tutorial](PredatorPrey)
 
