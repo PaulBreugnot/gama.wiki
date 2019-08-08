@@ -1,14 +1,14 @@
-# 5. Norms, obligation and enforcement
-This last step consists in adding social norms, obligations and enforcement into the agents 'behavior.
+# 5. Norms, obligation, and enforcement
+This last step consists of adding social norms, obligations, and enforcement into the agents 'behavior.
 
 ## Formulation
 
-  * Definition of global predicates
-  * Definition of the policeman species
-  * Definition of the enforcement done by policeman species
-  * Definition of the law agents have to follow
-  * Definition of a gold miner norm to fulfill its obligation and its social norms
-  * Definition of the enforcement done by gold miners
+* Definition of global predicates
+* Definition of the policeman species
+* Definition of the enforcement done by policeman species
+* Definition of the law agents have to follow
+* Definition of a gold miner norm to fulfill its obligation and its social norms
+* Definition of the enforcement done by gold miners
 
 
 ## Norms, obligations, and enforcement
@@ -80,7 +80,7 @@ species miner skills: [moving] control:simple_bdi {
 ```
 
 ### enforcement of the social norm
-Finally for the gold-miner agent, an enforcement is defined about the social norm to communicate the location of mines to other agents. A sanction and a reward are declared to change the liking value with the agent controlled, depending if the norm is violated or fulfilled.
+Finally, for the gold-miner agent, an enforcement is defined about the social norm to communicate the location of mines to other agents. A sanction and a reward are declared to change the liking value with the agent controlled, depending on if the norm is violated or fulfilled.
 
 ```
 species miner skills: [moving] control:simple_bdi {
@@ -461,8 +461,7 @@ experiment GoldBdi type: gui {
 ```
 
 [Back to the start of the tutorial](BDIAgents)
-  1. [Creation of the basic model: gold mines and market](BDIAgents_step1)
-  2. [Definition of the BDI miners](BDIAgents_step2)
-  3. [Definition of social relations between miners](BDIAgents_step3)
-  4. [Use of emotions and personality for the miners](BDIAgents_step4)
-  
+1. [Creation of the basic model: gold mines and market](BDIAgents_step1)
+2. [Definition of the BDI miners](BDIAgents_step2)
+3. [Definition of social relations between miners](BDIAgents_step3)
+4. [Use of emotions and personality for the miners](BDIAgents_step4)
