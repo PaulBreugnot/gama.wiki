@@ -45837,38 +45837,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -45906,38 +45906,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -45975,38 +45975,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -46044,38 +46044,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -46113,38 +46113,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -46182,38 +46182,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -46251,38 +46251,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -46320,38 +46320,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -46389,38 +46389,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -46458,38 +46458,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -46527,38 +46527,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -46596,38 +46596,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -46665,38 +46665,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -46734,38 +46734,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -46803,38 +46803,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -46872,38 +46872,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -46941,38 +46941,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -47010,38 +47010,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -47079,38 +47079,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -47148,38 +47148,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -47217,38 +47217,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
@@ -47286,38 +47286,38 @@
 			<associatedKeyword>operator_distribution_of</associatedKeyword>
 			<associatedKeyword>operator_kurtosis</associatedKeyword>
 			<associatedKeyword>operator_max</associatedKeyword>
-			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
-			<associatedKeyword>operator_quantile</associatedKeyword>
-			<associatedKeyword>operator_gamma</associatedKeyword>
-			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
-			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
-			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
-			<associatedKeyword>operator_rms</associatedKeyword>
-			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
 			<associatedKeyword>operator_covariance</associatedKeyword>
-			<associatedKeyword>operator_normal_density</associatedKeyword>
-			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_normal_area</associatedKeyword>
-			<associatedKeyword>operator_durbin_watson</associatedKeyword>
-			<associatedKeyword>operator_log_gamma</associatedKeyword>
-			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
-			<associatedKeyword>operator_normal_inverse</associatedKeyword>
-			<associatedKeyword>operator_student_area</associatedKeyword>
-			<associatedKeyword>operator_kurtosis</associatedKeyword>
-			<associatedKeyword>operator_moment</associatedKeyword>
-			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
-			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
-			<associatedKeyword>operator_chi_square</associatedKeyword>
-			<associatedKeyword>operator_skew</associatedKeyword>
-			<associatedKeyword>operator_variance</associatedKeyword>
-			<associatedKeyword>operator_binomial_sum</associatedKeyword>
 			<associatedKeyword>operator_correlation</associatedKeyword>
 			<associatedKeyword>operator_beta</associatedKeyword>
+			<associatedKeyword>operator_student_t_inverse</associatedKeyword>
+			<associatedKeyword>operator_normal_density</associatedKeyword>
+			<associatedKeyword>operator_log_gamma</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma_complement</associatedKeyword>
+			<associatedKeyword>operator_moment</associatedKeyword>
+			<associatedKeyword>operator_normal_inverse</associatedKeyword>
+			<associatedKeyword>operator_quantile</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_tStat</associatedKeyword>
+			<associatedKeyword>operator_durbin_watson</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution</associatedKeyword>
+			<associatedKeyword>operator_gamma</associatedKeyword>
+			<associatedKeyword>operator_kurtosis</associatedKeyword>
+			<associatedKeyword>operator_variance</associatedKeyword>
+			<associatedKeyword>operator_binomial_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_gamma</associatedKeyword>
+			<associatedKeyword>operator_quantile_inverse</associatedKeyword>
+			<associatedKeyword>operator_chi_square_complemented</associatedKeyword>
+			<associatedKeyword>operator_pValue_for_fStat</associatedKeyword>
+			<associatedKeyword>operator_rank_interpolated</associatedKeyword>
 			<associatedKeyword>operator_auto_correlation</associatedKeyword>
+			<associatedKeyword>operator_student_area</associatedKeyword>
+			<associatedKeyword>operator_rms</associatedKeyword>
+			<associatedKeyword>operator_binomial_sum</associatedKeyword>
+			<associatedKeyword>operator_chi_square</associatedKeyword>
+			<associatedKeyword>operator_binomial_coeff</associatedKeyword>
+			<associatedKeyword>operator_gamma_distribution_complemented</associatedKeyword>
+			<associatedKeyword>operator_incomplete_beta</associatedKeyword>
+			<associatedKeyword>operator_skew</associatedKeyword>
 		</associatedKeywordList>	
    	</keyword> 	
    	
