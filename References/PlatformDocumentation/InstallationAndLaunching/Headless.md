@@ -1,6 +1,6 @@
 # Headless Mode
 
-The aim of this feature is to be able to run one or multiple instances of GAMA without any user interface, so that models and experiments can be launched on a grid or a cluster. Without GUI, the memory footprint, as well as the speed of the simulations, are usually greatly improved.
+The aim of this feature is to be able to run one or multiple instances of GAMA without any user interface so that models and experiments can be launched on a grid or a cluster. Without GUI, the memory footprint, as well as the speed of the simulations, are usually greatly improved.
 
 In this mode, GAMA can only be used to run experiments and that editing or managing models is not possible. In order to launch experiments and still benefit from a user interface (which can be used to prepare headless experiments), launch GAMA normally (see [here](Launching)) and refer to this [page](RunningExperiments) for instructions.
 
@@ -23,7 +23,7 @@ In this mode, GAMA can only be used to run experiments and that editing or manag
 
 ## Command
 
-There are two ways to run a GAMA experiment in headless mode: using a dedicated shell script (recommended) or directly from the command line. These commands take 2 arguments: an experiment file and an output directory.
+There are two ways to run a GAMA experiment in headless mode: using a dedicated shell script (recommended) or directly from the command line. These commands take 2 arguments: a file describing the experiment plan to run and an output directory.
 
 ### Bash Script
 It can be found in the `headless` directory located inside `Gama`. Its name is `gama-headless.sh` on MacOSX and Linux, and `gama-headless.bat` on Windows.
@@ -61,9 +61,9 @@ java -cp $GAMA_CLASSPATH -Xms512m -Xmx2048m -Djava.awt.headless=true org.eclipse
 ```
 
 * with:
-	* $GAMA\_CLASSPATH gama classpath: contains relative or absolute path of jars inside the gama plugin directory and jars created by users
-	* $1 input parameter file: an xml file determining experiment parameters and attended outputs
-	* $2 output directory path: a directory which contains simulation results (numerical data and simulation snapshot)
+  * $GAMA\_CLASSPATH GAMA classpath: contains the relative or absolute path of jars inside the GAMA plugin directory and jars created by users
+  * $1 input parameter file: an XML file determining experiment parameters and attended outputs
+  * $2 output directory path: a directory which contains simulation results (numerical data and simulation snapshot)
 
 Note that the output directory is created during the experiment and should not exist before.
 
@@ -100,10 +100,10 @@ Note that several simulations could be determined in one experiment plan. These 
 ```
 
 * with:
-	* `id`: permits to prefix output files for experiment plan with huge simulations.
-	* `sourcePath`: contains the relative or absolute path to read the gaml model.
-	* `finalStep`: determines the number of simulation step you want to run.
-	* `experiment`: determines which experiment should be run on the model. This experiment should exist, otherwise the headless mode will exit.
+  * `id`: permits to prefix output files for experiment plan with huge simulations.
+  * `sourcePath`: contains the relative or absolute path to read the gaml model.
+  * `finalStep`: determines the number of simulation step you want to run.
+  * `experiment`: determines which experiment should be run on the model. This experiment should exist, otherwise, the headless mode will exit.
 
 ### Parameters
 One line per parameter you want to specify a value to:
@@ -112,10 +112,10 @@ One line per parameter you want to specify a value to:
 <Parameter name="nb_predator_init" type="INT" value="53" />
 ```
 
-  * with:
-    * `name`:  name of the parameter in the gaml model
-    * `type`:  type of the parameter (INT, FLOAT, BOOLEAN, STRING)
-    * `value`: the chosen value
+* with:
+  * `name`:  name of the parameter in the gaml model
+  * `type`:  type of the parameter (INT, FLOAT, BOOLEAN, STRING)
+  * `value`: the chosen value
 
 ### Outputs
 One line per output value you want to retrieve. Outputs can be names of monitors or displays defined in the 'output' section of experiments, or the names of attributes defined in the experiment or the model itself (in the 'global' section).
@@ -128,12 +128,12 @@ One line per output value you want to retrieve. Outputs can be names of monitors
 ```
 
 * with:
-	* `name` : name of the output in the 'output'/'permanent' section in the experiment or name of the experiment/model attribute to retrieve
-	* `framerate` : the frequency of the monitoring (each step, each 2 steps,  each 100 steps...).
+  * `name`: name of the output in the 'output'/'permanent' section in the experiment or name of the experiment/model attribute to retrieve
+  * `framerate`: the frequency of the monitoring (each step, every 2 steps, every 100 steps...).
 
-* Note that :
-	* the lower the framerate value the longer the experiment.
-	* if the chosen output is a display, an image is produced and the output file contains the path to access this image
+* Note that:
+  * the lower the framerate value the longer the experiment.
+  * if the chosen output is a display, an image is produced and the output file contains the path to access this image
 
 
 
@@ -151,8 +151,8 @@ Outputed-directory-path/
 ```
 
 * with:
-	* `simulation-output.xml`: containing the results
-	* `snapshot`: containing the snapshots produced during the simulation
+  * `simulation-output.xml`: containing the results
+  * `snapshot`: containing the snapshots produced during the simulation
 
 Is it possible to change the output directory for the images by adding the attribute "output_path" in the xml : 
 
@@ -182,8 +182,8 @@ A file named `simulation-output.xml` is created with the following contents when
 ```
 
 * With:
-	* `<Simulation id="2" >` : block containing results of the simulation 2 (this Id is identified in the Input Experiment File)
-	* `<Step id='1' > ... </Step>`: one block per step done. The id corresponds to the step number
+  * `<Simulation id="2" >`: block containing results of the simulation 2 (this Id is identified in the Input Experiment File)
+  * `<Step id='1' > ... </Step>`: one block per step done. The id corresponds to the step number
 
 ### Step
 ```
@@ -205,8 +205,8 @@ There is one Variable block per Output identified in the output experiment file.
 ```
 
 * with:
-	* `name`: name of the output, the model variable
-	* `value`: the current value of model variable.
+  * `name`: name of the output, the model variable
+  * `value`: the current value of the model variable.
 
 Note that the value of an output is repeated according to the framerate defined in the input experiment file.
 
