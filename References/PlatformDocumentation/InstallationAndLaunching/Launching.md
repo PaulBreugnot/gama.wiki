@@ -5,7 +5,7 @@ Running GAMA for the first time requires that you launch the application (`Gama.
 ## Table of contents 
 
 * [Launching GAMA](#launching-gama)
-  * [Launching the Application](#launching-the-application)
+  * [Launching the Application from the command line](#launching-the-application)
   * [Choosing a Workspace](#choosing-a-workspace)
   * [Welcome Page](#welcome-page)
 
