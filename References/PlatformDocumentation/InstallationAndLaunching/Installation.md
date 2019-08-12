@@ -1,8 +1,19 @@
 # Installation
 
-GAMA 1.7 comes in 5 different versions (32 & 64 bits for Windows & Linux, and 64 bits for MacOS X). You first need to determine which version to use (it depends on your computer, which may, or not, support 64 bits instructions, but also on the version of Java already installed, as the number of bits of the two versions must match). GAMA 1.8 only comes in 3 versions for the 3 environments (by default in 64 bits).
+GAMA 1.8.0 (the last release) comes in 6 different versions:
 
-You can then download the right version from the [Downloads page](http://vps226121.ovh.net/download#GAMALATEST), expand the zip file wherever you want on your machine, and [launch GAMA](Launching).
+* 2 versions for each of the 3 environments (by default in 64 bits) Windows, MacOS X and Linux (tested mainly on Ubuntu),
+* For each OS, one version includes the Java JDK (1.8.0_161 in 64 bits) and one does not.
+
+
+It is important to notice that each version has its own pros and contras:
+
+* the version including the Java JDK is easier to install as it only requires to unzip the downloaded file and to run it. But the provided JDK is not automatically updated to fix security issues. This JDK should thus not be used with any other applications.
+* the version without JDK requires *Java 1.8 Oracle JDK* to be installed on your computer (at least the update 161). The advantage of this version is that the file to download is lighter and that the user can update the Java JDK to prevent new security vulnerabilities.
+
+You can then download the right version from the [Downloads page](https://gama-platform.github.io/download), expand the zip file wherever you want on your machine, and [launch GAMA](Launching).
+
+Note that the previous versions (GAMA 1.8RC2 and 1.7) came with 32 bits version for Windows and Linux (but without version with Java JDK). You first need to determine which version to use (it depends on your computer, which may, or not, support 64 bits instructions, but also on the version of Java already installed, as the number of bits of the two versions must match). It is not recommended to use it, as many issues have been fixed and many improvements have been introduced in the release. Nevertheless, it can be downloaded from the [page](https://github.com/gama-platform/gama/releases/tag/v1.8-rc2).
 
 
 ## Table of contents 
