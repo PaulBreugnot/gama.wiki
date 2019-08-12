@@ -1,6 +1,6 @@
 # Installation
 
-We made efforts to make the last release of GAMA (1.8.0) as easy as possible to install, by providing a version with the Java JDK embedded, limiting the installation to a 3-steps procedure: download, extract and launch.
+We made efforts to make the last release of GAMA (1.8.0) as easy as possible to install, by providing a version with an embedded Java JDK, limiting the installation to a 3-steps procedure: download, extract and launch.
 
 
 ## Table of contents 
