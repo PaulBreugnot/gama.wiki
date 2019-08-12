@@ -21,7 +21,6 @@ Note that GAMA can also be launched in two different other ways:
 * `Gama path_to_a_model_file#experiment_name_or_number` on Linux
 * `Gama.exe path_to_a_model_file#experiment_name_or_number` on Windows
 
-![Eclipse folder.](resources/images/installationAndLaunching/0.folder.png)
 
 ## Choosing a Workspace
 Past the splash screen, GAMA will ask you to choose a workspace in which to store your models and their associated data and settings. The workspace can be any folder in your filesystem on which you have read/write privileges. If you want GAMA to remember your choice next time you run it (it can be handy if you run Gama from the command line), simply check the corresponding option. If this dialog does not show up when launching GAMA, it probably means that you inherit from an older workspace used with a previous GAMA version (and still "remembered"). In that case, a warning will be produced to indicate that the model library is out of date, offering you the possibility to create a new workspace.
