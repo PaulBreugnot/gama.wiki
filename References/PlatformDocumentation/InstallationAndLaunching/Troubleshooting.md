@@ -54,7 +54,7 @@ Exec=env GTK_THEME=Matcha-aliz:light /path/to/../GAMA1.8/Gama
 Before the official GAMA 1.8 release, the display is based on GTK 2
 
 
-To change the display here, you should change the variable *GTK2_RC_FILES* to the theme that you prefer using. As the variable suggest, you should point directly to the style file and not just indicate the new theme.
+To change the display here, you should change the variable *GTK2_RC_FILES* to the theme that you prefer using. As the variable suggests, you should point directly to the style file and not just indicate the new theme.
 So the exec line for you desktop file will look like this :
 
 ```
@@ -82,8 +82,24 @@ For some particular configurations (in particular some particular graphic cards)
 There is nothing we can do now except using the workaround that consists in switching the language of the OS to English (in System Preferences, Language & Region).
 
 
+### Workaround in case of damaged extracted GAMA  application under MacOSX Sierra
+
+In some cases, "Archive utility.app" in MacOS may damage the files when extracting them from the zip or tar.gz archive files. This problem manifests itself by a dialog opening and explaining that the application is damaged and cannot be launched (see [Issue 2082](https://github.com/gama-platform/gama/issues/2082#issuecomment-271812519) and also [this thread](https://bugs.eclipse.org/bugs/show_bug.cgi?id=398450#c17). In that case, to expand the files, consider using a different utility, like the free [Stuffit Expander](http://my.smithmicro.com/stuffit-expander-mac.html) or directly from the command line. 
+
+MacOS Sierra has introduced a series of issues linked to the so-called "quarantine" mode (where applications downloaded from Internet prevent to use and update their internal components, such as the models of the library or the self-updating of the application). See this [page](http://lapcatsoftware.com/articles/app-translocation.html) for background information. To be certain that Gama will work, and until we find an easier solution, the installation should follow these steps:
+
+1. Download the GAMA zip file
+2. Unzip it (possibly with another archive utility, see above)
+3. Copy and paste `Gama` in the `Applications` folder
+4. Launch `Terminal.app`
+5. Type `cd /Applications` and hit return.
+6. Type `xattr -d -r com.apple.quarantine Gama.app/` and hit return to remove the quarantine attribute
+
+From now on, Gama should be fully functional.
+
+
 ## Memory problems
-The most common causes of problems when running GAMA are memory problems. Depending on your activities, on the size of the models you are editing, on the size of the experiments you are running, etc., you have a chance to require more memory than what is currently allocated to GAMA. A typical GAMA installation  will need between 40 and 200MB of memory to run "normally" and launch small models.
+The most common causes of problems when running GAMA are memory problems. Depending on your activities, on the size of the models you are editing, on the size of the experiments you are running, etc., you have a chance to require more memory than what is currently allocated to GAMA. A typical GAMA installation will need between 40 and 200MB of memory to run "normally" and launch small models.
 Memory problems are easy to detect: on the bottom right corner of its window, GAMA will always display the status of the current memory. The first number represents the memory currently used (in MB), the second (always larger) the memory currently allocated by the JVM. And the little trash icon allows to "garbage collect" the memory still used by agents that are not used anymore (if any). If GAMA appears to hang or crash and if you can see that the two numbers are very close, it means that the memory required by GAMA exceeds the memory allocated.
 
 
@@ -102,7 +118,7 @@ This file typically looks like the following (some options/keywords may vary dep
 
 
 ## Submitting an Issue
-If you think you have found a new bug/issue in GAMA, it is time to create an issue report [here](https://github.com/gama-platform/gama/issues/new) ! Alternatively, you can click the [Issues](https://github.com/gama-platform/gama/issues) tab on the project site, search if a similar problem has already been reported (and, maybe, solved) and, if not, enter a new issue with as much information as possible:
+If you think you have found a new bug/issue in GAMA, it is time to create an issue report [here](https://github.com/gama-platform/gama/issues/new)! Alternatively, you can click the [Issues](https://github.com/gama-platform/gama/issues) tab on the project site, search if a similar problem has already been reported (and, maybe, solved) and, if not, enter a new issue with as much information as possible:
 
   * A complete description of the problem and how it occurred.
   * The GAMA model or code you are having trouble with. If possible, attach a complete model.
