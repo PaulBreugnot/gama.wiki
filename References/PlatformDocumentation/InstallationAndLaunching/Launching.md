@@ -26,19 +26,19 @@ On Mac OS X, there is a verification that is done by the system to check if the 
 
 1. When GAMA is launched for the first time, the following pop-up appears as GAMA does not come from developers identified by Apple.
 
-![At the first launch on Mac OS X, Gama.app cannot be opened as it comes from an unidentified developer.](Launch.on.Mac.security.png)
+![At the first launch on Mac OS X, Gama.app cannot be opened as it comes from an unidentified developer.](resources/images/installationAndLaunching/Launch.on.Mac.security.png)
 
 2. To allow your system to launch GAMA, you need to open the `System Preferences` window and click on `Security & Privacy`.
 
-![In System Preferences, open the Security & Privacy pane.](Launch.on.Mac.SecurityAndPrivacy.png)
+![In System Preferences, open the Security & Privacy pane.](resources/images/installationAndLaunching/Launch.on.Mac.SecurityAndPrivacy.png)
 
 3. Click on `Open Anyway` to allow the system to launch GAMA.
 
-![Click on Open Anyway to allow the system to launch GAMA](Launch.on.Mac.OpenAnyway.png)
+![Click on Open Anyway to allow the system to launch GAMA](resources/images/installationAndLaunching/Launch.on.Mac.OpenAnyway.png)
 
 4. You need to confirm one more time that you want to confirm to launch GAMA.
   
-![Confirm the launch of GAMA](Launch.on.Mac.Confirm.png)
+![Confirm the launch of GAMA](resources/images/installationAndLaunching/Launch.on.Mac.Confirm.png)
 
 
 ## Launching the Application from the command line
