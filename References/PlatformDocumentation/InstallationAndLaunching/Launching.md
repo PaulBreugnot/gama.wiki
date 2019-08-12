@@ -31,7 +31,7 @@ You can enter its address or browse your filesystem using the appropriate button
 
 When you try to choose a workspace used with a previous of GAMA, the following pop-up will appear.
 
-![Pop-up that appears when the user chooses a folder used as a workspace in a previous version of GAMA.](resources/images/installationAndLaunching/2.workspace_choice2.png)
+![Pop-up that appears when the user chooses a folder used as a workspace in a previous version of GAMA.](resources/images/installationAndLaunching/2.workspace_choice3.png)
 
 
 The following pop-up appears when the user wants to create a new workspace in a folder that does not exist. Click on OK to create the folder and set this new folder as the GAMA workspace.
