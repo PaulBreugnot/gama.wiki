@@ -9,43 +9,38 @@ GAMA 1.8.0 (the last release) comes in 6 different versions:
 It is important to notice that each version has its own pros and contras:
 
 * the version including the Java JDK is easier to install as it only requires to unzip the downloaded file and to run it. But the provided JDK is not automatically updated to fix security issues. This JDK should thus not be used with any other applications.
-* the version without JDK requires *Java 1.8 Oracle JDK* to be installed on your computer (at least the update 161). The advantage of this version is that the file to download is lighter and that the user can update the Java JDK to prevent new security vulnerabilities.
+* the version without JDK requires **Java 1.8 Oracle JDK** to be installed on your computer (at least the update 161). The advantage of this version is that the file download is lighter and that the user can update the Java JDK to prevent new security vulnerabilities.
 
-You can then download the right version from the [Downloads page](https://gama-platform.github.io/download), expand the zip file wherever you want on your machine, and [launch GAMA](Launching).
-
-Note that the previous versions (GAMA 1.8RC2 and 1.7) came with 32 bits version for Windows and Linux (but without version with Java JDK). You first need to determine which version to use (it depends on your computer, which may, or not, support 64 bits instructions, but also on the version of Java already installed, as the number of bits of the two versions must match). It is not recommended to use it, as many issues have been fixed and many improvements have been introduced in the release. Nevertheless, it can be downloaded from the [page](https://github.com/gama-platform/gama/releases/tag/v1.8-rc2).
+Note that the previous versions (GAMA 1.8RC2 and 1.7) came with 32 bits version for Windows and Linux (but without any version with an included Java JDK). You first need to determine which version to use (it depends on your computer, which may, or not, support 64 bits instructions, but also on the version of Java already installed, as the number of bits of the two versions must match). **It is not recommended to use it, as many issues have been fixed and many improvements have been introduced in the release**. Nevertheless, it can be downloaded from the [page](https://github.com/gama-platform/gama/releases/tag/v1.8-rc2).
 
 
 ## Table of contents 
 
 * [Installation](#installation)
-	* [System Requirements](#system-requirements)
-	* [Installation of Java](#installation-of-java)
-		* [On MacOS X](#on-macos-x)
-		* [On Windows](#on-windows-7--8-64-bits)
-		* [On Ubuntu & Linux](#on-ubuntu--linux)
-			* [Install the Oracle JDK 8](#install-the-oracle-jdk-8)
-			* [Install the OpenJDK 8](#install-the-openjdk-8)
+  * [Install procedure](#install-procedure)
+  * [System Requirements](#system-requirements)
+  * [Installation of Java](#installation-of-java)
+    * [On MacOS X](#on-macos-x)
+    * [On Windows](#on-windows-7--8-64-bits)
+    * [On Ubuntu & Linux](#on-ubuntu--linux)
+  * [Troubleshooting with Mac OS Sierra](#troubleshooting-with-mac-os-sierra)
+
+
+## Install procedure
+
+After having downloaded the chosen GAMA version from the [Downloads page](https://gama-platform.github.io/download), you only have to extract the zip file wherever you want on your machine, and [launch GAMA](Launching).
 
 
 ## System Requirements
 
-GAMA 1.7/1.8 requires that **Java 1.8** be installed on your machine, approximately 200MB of disk space and a minimum of 4GB of RAM (to increase the portion of memory usable by GAMA, please refer to [these instructions](Troubleshooting#Memory_problems)). **Please note that GAMA is not considered as compatible with Java 1.9 and Java 1.10** as it has not been tested under these environments.
+GAMA 1.8.0 requires approximately 540MB of disk space (resp. 250MB in its version without Java JDK) and a minimum of 4GB of RAM (to increase the portion of memory usable by GAMA, please refer to [these instructions](Troubleshooting#Memory_problems)). 
 
-### MacOS 
+The version with JDK does not require the installation of any other software and in particular the Java JDK.
 
-In some cases, "Archive utility.app" in MacOS may damage the files when extracting them from the zip or tar.gz archive files. This problem manifests itself by a dialog opening and explaining that the application is damaged and cannot be launched (see [Issue 2082](https://github.com/gama-platform/gama/issues/2082#issuecomment-271812519) and also [this thread](https://bugs.eclipse.org/bugs/show_bug.cgi?id=398450#c17). In that case, to expand the files, consider using a different utility, like the free [Stuffit Expander](http://my.smithmicro.com/stuffit-expander-mac.html) or directly from the command line. 
+The version without JDK requires that **Java 1.8 Oracle JDK** is installed on your machine.
 
-MacOS Sierra has introduced a series of issues linked to the so-called "quarantine" mode (where applications downloaded from Internet prevent to use and update their internal components, such as the models of the library or the self-updating of the application). See this [page](http://lapcatsoftware.com/articles/app-translocation.html) for background information. To be certain that Gama will work, and until we find an easier solution, the installation should follow these steps:
+**Please note that GAMA is not considered as compatible with Java 1.9 and Java 1.10** as it has not been tested under these environments.
 
-1. Download the GAMA zip file
-2. Unzip it (possibly with another archive utility, see above)
-3. Copy and paste `Gama` in the `Applications` folder
-4. Launch `Terminal.app`
-5. Type `cd /Applications` and hit return.
-6. Type `xattr -d -r com.apple.quarantine Gama.app/` and hit return to remove the quarantine attribute
-
-From now on, Gama should be fully functional.
 
 ## Installation of Java
 
@@ -87,11 +82,11 @@ If you want to simplify the process, you can download GAMA with an embarked JDK.
 
 #### Install the Oracle JDK 8
 
-If you still want to install Oracle JDK 8 on your machine, heres some workaround :
+If you still want to install Oracle JDK 8 on your machine, here are some workarounds:
   * [For Debian based OS](https://askubuntu.com/questions/1136401/how-to-install-oracle-java-8-on-ubuntu-19-04)
-  * [For Arch based OS](https://aur.archlinux.org/packages/jdk8)
+  * [For Arch-based OS](https://aur.archlinux.org/packages/jdk8)
 
-See [the troubleshooting page](Troubleshooting#on-ubuntu--linux-systems) for more information on workaround for problems on Ubuntu.
+See [the troubleshooting page](Troubleshooting#on-ubuntu--linux-systems) for more information on workarounds for problems on Ubuntu.
 
 #### Install the OpenJDK 8
 
@@ -106,12 +101,12 @@ If you use a Debian based OS (Ubuntu, Linux Mint,  ...), you need to do:
 sudo apt-get install openjdk-8-jdk
 ```
 
-If you use an Arch based OS (Manjaro, Antergos, ...), you need to do:
+If you use an Arch-based OS (Manjaro, Antergos, ...), you need to do:
 ```
 sudo pacman -S jdk8-openjdk
 ```
 
-If you use a Red Hat based OS (CentOS, Fedora, Scientific Linux ...), you need to do:
+If you use a Red Hat-based OS (CentOS, Fedora, Scientific Linux ...), you need to do:
 ```
 su -c "yum install java-1.8.0-openjdk"
 ```
@@ -120,3 +115,18 @@ You can then switch between java version using:
 ```
 sudo update-alternatives --config java
 ```
+
+## Troubleshooting with Mac OS Sierra
+
+In some cases, "Archive utility.app" in MacOS may damage the files when extracting them from the zip or tar.gz archive files. This problem manifests itself by a dialog opening and explaining that the application is damaged and cannot be launched (see [Issue 2082](https://github.com/gama-platform/gama/issues/2082#issuecomment-271812519) and also [this thread](https://bugs.eclipse.org/bugs/show_bug.cgi?id=398450#c17). In that case, to expand the files, consider using a different utility, like the free [Stuffit Expander](http://my.smithmicro.com/stuffit-expander-mac.html) or directly from the command line. 
+
+MacOS Sierra has introduced a series of issues linked to the so-called "quarantine" mode (where applications downloaded from Internet prevent to use and update their internal components, such as the models of the library or the self-updating of the application). See this [page](http://lapcatsoftware.com/articles/app-translocation.html) for background information. To be certain that Gama will work, and until we find an easier solution, the installation should follow these steps:
+
+1. Download the GAMA zip file
+2. Unzip it (possibly with another archive utility, see above)
+3. Copy and paste `Gama` in the `Applications` folder
+4. Launch `Terminal.app`
+5. Type `cd /Applications` and hit return.
+6. Type `xattr -d -r com.apple.quarantine Gama.app/` and hit return to remove the quarantine attribute
+
+From now on, Gama should be fully functional.
