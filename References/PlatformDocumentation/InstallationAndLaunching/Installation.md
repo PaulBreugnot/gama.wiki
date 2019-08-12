@@ -1,5 +1,23 @@
 # Installation
 
+We made efforts to make the last release of GAMA (1.8.0) as easy as possible to install, by providing a version with the Java JDK embedded, limiting the installation to a 3-steps procedure: download, extract and launch.
+
+
+## Table of contents 
+
+* [Installation](#installation)
+  * [Download GAMA](#download-gama)
+  * [Install procedure](#install-procedure)
+  * [System Requirements](#system-requirements)
+  * [Installation of Java](#installation-of-java)
+    * [On MacOS X](#on-macos-x)
+    * [On Windows](#on-windows-7--8-64-bits)
+    * [On Ubuntu & Linux](#on-ubuntu--linux)
+  * [Troubleshooting with Mac OS Sierra](#troubleshooting-with-mac-os-sierra)
+
+
+## Download GAMA
+
 GAMA 1.8.0 (the last release) comes in 6 different versions:
 
 * 2 versions for each of the 3 environments (by default in 64 bits) Windows, MacOS X and Linux (tested mainly on Ubuntu),
@@ -12,19 +30,6 @@ It is important to notice that each version has its own pros and contras:
 * the version without JDK requires **Java 1.8 Oracle JDK** to be installed on your computer (at least the update 161). The advantage of this version is that the file download is lighter and that the user can update the Java JDK to prevent new security vulnerabilities.
 
 Note that the previous versions (GAMA 1.8RC2 and 1.7) came with 32 bits version for Windows and Linux (but without any version with an included Java JDK). You first need to determine which version to use (it depends on your computer, which may, or not, support 64 bits instructions, but also on the version of Java already installed, as the number of bits of the two versions must match). **It is not recommended to use it, as many issues have been fixed and many improvements have been introduced in the release**. Nevertheless, it can be downloaded from the [page](https://github.com/gama-platform/gama/releases/tag/v1.8-rc2).
-
-
-## Table of contents 
-
-* [Installation](#installation)
-  * [Install procedure](#install-procedure)
-  * [System Requirements](#system-requirements)
-  * [Installation of Java](#installation-of-java)
-    * [On MacOS X](#on-macos-x)
-    * [On Windows](#on-windows-7--8-64-bits)
-    * [On Ubuntu & Linux](#on-ubuntu--linux)
-  * [Troubleshooting with Mac OS Sierra](#troubleshooting-with-mac-os-sierra)
-
 
 ## Install procedure
 
