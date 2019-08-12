@@ -48,15 +48,15 @@ On all environments, the recommended Java Virtual Machine under which GAMA has b
 **Please make sure to install the JDK (Java Development Kit) and not the JRE (Java Runtime Environment)**.
 GAMA may work with the standard JRE, although it will be slower and may even crash (esp. under MacOS X).
 
-### On MacOS 
+### On Mac OS X
 The latest version of GAMA requires a JVM (or JDK or JRE) compatible with Java 1.8 to run. 
 
-_Note for GAMA 1.6.1 users: if you plan to keep a copy of GAMA 1.6.1, you will need to have both Java 1.6 (distributed by Apple) and Java 1.8 (distributed by Oracle) installed at the same time. Because of this bug in SWT (https://bugs.eclipse.org/bugs/show_bug.cgi?id=374199), GAMA 1.6.1 will not run correctly under Java 1.8 (all the displays will appear empty). To install the JDK 1.6 distributed by Apple, follow the instructions here : http://support.apple.com/kb/DL1572. Alternatively, you might want to go to https://developer.apple.com/downloads and, after a free registration step if you're not an Apple Developer, get the complete JDK from the list of downloads._
+_Note for GAMA 1.6.1 users: if you plan to keep a copy of GAMA 1.6.1, you will need to have both Java 1.6 (distributed by Apple) and Java 1.8 (distributed by Oracle) installed at the same time. Because of this bug in SWT (https://bugs.eclipse.org/bugs/show_bug.cgi?id=374199), GAMA 1.6.1 will not run correctly under Java 1.8 (all the displays will appear empty). To install the JDK 1.6 distributed by Apple, follow the instructions here: http://support.apple.com/kb/DL1572. Alternatively, you might want to go to https://developer.apple.com/downloads and, after a free registration step if you're not an Apple Developer, get the complete JDK from the list of downloads._
 
 ### On Windows
 Please notice that, by default, Internet Explorer and Chrome browsers will download a 32 bits version of the JRE. Running GAMA 32 bits for Windows is ok, but you may want to download the latest JDK instead, in order to both improve the performances of the simulator and be able to run GAMA 64 bits.
 
-  * To download the appropriate java version, follow this link: http://www.java.com/en/download/manual.jsp
+  * To download the appropriate java version, follow this link: https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
   * Execute the downloaded file
   * You can check that a **Java\\jre8** folder has been installed at the location **C:\\Program Files\\**
 
@@ -74,7 +74,7 @@ In order for Java to be found by Windows, you may have to modify environment var
 To have a complete overview of java management on Ubuntu, have a look at:
 
   * [Ubuntu Java documentation](https://help.ubuntu.com/community/Java)
-  * for French speaking users: [http://doc.ubuntu-fr.org/java#installations_alternatives](http://doc.ubuntu-fr.org/java#installations_alternatives)
+  * for French-speaking users: [http://doc.ubuntu-fr.org/java#installations_alternatives](http://doc.ubuntu-fr.org/java#installations_alternatives)
 
 The Oracle JDK License has changed for releases starting April 16, 2019. The result is that it's now more complicated to install Oracle JDK on Unix system than before.
 
@@ -94,7 +94,7 @@ See [the troubleshooting page](Troubleshooting#on-ubuntu--linux-systems) for mor
 OpenJDK is not the recommended way to run GAMA and is not (and won't be) supported.\
 We won't help you if you run in any trouble using this JDK.***
 
-Another solution will be to install OpenJDK, the free implementation under GNU General Public License.
+Another solution will be to install OpenJDK, the free implementation under the GNU General Public License.
 
 If you use a Debian based OS (Ubuntu, Linux Mint,  ...), you need to do:
 ```
@@ -116,11 +116,11 @@ You can then switch between java version using:
 sudo update-alternatives --config java
 ```
 
-## Troubleshooting with Mac OS Sierra
+## Troubleshooting with Mac OS X Sierra
 
 In some cases, "Archive utility.app" in MacOS may damage the files when extracting them from the zip or tar.gz archive files. This problem manifests itself by a dialog opening and explaining that the application is damaged and cannot be launched (see [Issue 2082](https://github.com/gama-platform/gama/issues/2082#issuecomment-271812519) and also [this thread](https://bugs.eclipse.org/bugs/show_bug.cgi?id=398450#c17). In that case, to expand the files, consider using a different utility, like the free [Stuffit Expander](http://my.smithmicro.com/stuffit-expander-mac.html) or directly from the command line. 
 
-MacOS Sierra has introduced a series of issues linked to the so-called "quarantine" mode (where applications downloaded from Internet prevent to use and update their internal components, such as the models of the library or the self-updating of the application). See this [page](http://lapcatsoftware.com/articles/app-translocation.html) for background information. To be certain that Gama will work, and until we find an easier solution, the installation should follow these steps:
+Mac OS X Sierra has introduced a series of issues linked to the so-called "quarantine" mode (where applications downloaded from Internet prevent to use and update their internal components, such as the models of the library or the self-updating of the application). See this [page](http://lapcatsoftware.com/articles/app-translocation.html) for background information. To be certain that Gama will work, and until we find an easier solution, the installation should follow these steps:
 
 1. Download the GAMA zip file
 2. Unzip it (possibly with another archive utility, see above)
