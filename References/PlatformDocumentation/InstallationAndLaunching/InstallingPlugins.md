@@ -143,8 +143,17 @@ In addition to the plugins provided by GAMA community described above, below is 
 
 ### CKEditor
 
-* CKEditor is a lightweight and powerful web-based editor, perfect for almost WYSIWYG edition of HTML files. It can be installed, directly in GAMA, in order to edit .html, .htm, .xml, .svg, etc. files directly without leaving the platform. No other dependencies are required. A must! 
-* Update site:  [http://kosz.bitbucket.org/eclipse-ckeditor/update-site](http://kosz.bitbucket.org/eclipse-ckeditor/update-site)
+* CKEditor is a lightweight and powerful web-based editor, perfect for almost WYSIWYG edition of HTML files. It can be installed, directly in GAMA, in order to edit `.html`, `.htm`, `.xml`, `.svg`, etc. files directly without leaving the platform. No other dependencies are required. A must! 
+* **Update site**: [https://kosz.bitbucket.io/eclipse-ckeditor/update-site](https://kosz.bitbucket.io/eclipse-ckeditor/update-site)
+* Website: [https://ckeditor.com/](https://ckeditor.com/)
+
+![images/start_explorer.png](resources/images/installationAndLaunching/installPlugin_ckeditor.png)
+
+
+### Markdown Text Editor
+
+* Plugin adding Markdown text-editing support to Eclipse. Makes editing text files in Eclipse a lot better. Markdown is a simple and intuitive text format syntax that lets you get rich formatting with 'normal' 
+* **Update site**: [https://nodeclipse.github.io/updates/markdown/](https://nodeclipse.github.io/updates/markdown/)
 
 ### Startexplorer
 
