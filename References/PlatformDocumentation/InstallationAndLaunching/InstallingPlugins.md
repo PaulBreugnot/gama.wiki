@@ -147,13 +147,19 @@ In addition to the plugins provided by GAMA community described above, below is 
 * **Update site**: [https://kosz.bitbucket.io/eclipse-ckeditor/update-site](https://kosz.bitbucket.io/eclipse-ckeditor/update-site)
 * Website: [https://ckeditor.com/](https://ckeditor.com/)
 
-![images/start_explorer.png](resources/images/installationAndLaunching/installPlugin_ckeditor.png)
+![CKEditor in GAMA to provide a WYSIWIG HTML editor.](resources/images/installationAndLaunching/installPlugin_ckeditor.png)
 
 
 ### Markdown Text Editor
 
 * Plugin adding Markdown text-editing support to Eclipse. Makes editing text files in Eclipse a lot better. Markdown is a simple and intuitive text format syntax that lets you get rich formatting with 'normal' 
 * **Update site**: [https://nodeclipse.github.io/updates/markdown/](https://nodeclipse.github.io/updates/markdown/)
+* **How to use it**:
+  * Any markdown file can be opened with the **Markdown Editor** (to provide syntax highlighting)
+  * The plugin adds to the GAMA view: the **Markdown View**, to render the markdown file.
+
+![A Markdown editor and viewer integrated in GAMA](resources/images/installationAndLaunching/installPlugin_markdowneditor.png)
+
 
 ### Startexplorer
 
