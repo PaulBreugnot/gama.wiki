@@ -1,7 +1,7 @@
 
 # Updating GAMA
 
-Unless you are using the version of GAMA built from the sources available in the GIT repository of the project (see [here](InstallingGitVersion)), you are normally running a specific **release** of GAMA that sports a given **version number** (e.g. GAMA 1.8.1, GAMA 1.7, GAMA 1.6.1, etc.). When new features were developed, or when serious issues were fixed, the release you had on your disk, prior to GAMA 1.6.1, could not benefit from them. Since the version 1.6.1, however, GAMA has been enhanced to support a _self\_update_ mechanism, which allows you to import from the GAMA update site additional plugins (offering new features) or updated versions of the plugins that constitute the core of GAMA.
+Unless you are using the version of GAMA built from the sources available in the GIT repository of the project (see [here](InstallingGitVersion)), you are normally running a specific **release** of GAMA that sports a given **version number** (e.g. GAMA 1.8.1, GAMA 1.7, GAMA 1.6.1, etc.). When new features were developed, or when serious issues were fixed, the release you had on your disk, prior to GAMA 1.6.1, could not benefit from them. Since the version 1.6.1, however, GAMA has been enhanced to support a _self\_update_ mechanism, which allows you to import from the GAMA update site additional plugins (offering new features) or updated versions of the plugins that constitute the core of GAMA. The update of GAMA will be detailed on this page; to install new additional plugins (from the GAMA community or third-part developers) see the page dedicated to [the installation of new plugins](InstallingPlugins).
 
 ## Table of contents 
 
@@ -29,11 +29,11 @@ http://updates.gama-platform.org
 
 GAMA will then scan the entire update site, looking both for new plugins of the GAMA kernel and updates to existing plugins. The list available in your installation will, of course, be different from the one displayed here.  
 
-**In order to make the plugins appear, you need to uncheck the option "Group items by category".**
+**In order to make the plugins appear, you need to uncheck the option "Group items by category".** Choose the ones you want to update (or install) and click "Next >".
 
 ![Display of the list of plugins that can be updated.](resources/images/installationAndLaunching/up3.dialog_install_2.png)
 
-Choose the ones you want to update (or install) and click "Next >". A summary page will appear, indicating which plugins will actually be installed (since some plugins might require additional plugins to run properly). Click on the "Finish" button.
+A summary page will appear, indicating which plugins will actually be installed (since some plugins might require additional plugins to run properly). Click on the "Next >" button.
 
 ![Summary of the plugins that will be updated and installed.](resources/images/installationAndLaunching/up3.dialog_install_3.png)
 
@@ -42,25 +42,25 @@ A license page will then appear: you have to accept all of them. Click on "Finis
 ![Licences of the plugins that will be updated and installed.](resources/images/installationAndLaunching/up4.dialog_install_4_licence.png)
 
 
-GAMA will then proceed to the installation (that can be canceled any time) of the plugins chosen.
+GAMA will then proceed to the installation (that can be canceled at any time) of the chosen plugins.
 
 
-During the course of the installation, you might receive the following warning, that you can dismiss by clicking "OK".
+During the course of the installation, you might receive the following warning, that you can dismiss by clicking "OK". You can click on the "Details" button to see which plugins contain unsigned contents.
 
-![Warning window that can be dismissed.](resources/images/installationAndLaunching/up4.warning_install.png)
+![Warning window that can be dismissed.](resources/images/installationAndLaunching/up5.warning_install.png)
 
-Once the plugins are installed, GAMA will ask you whether you want to restart or not. It is always safer to do so, so select "Yes" and let it close by itself, register the new plugins and restart.
+Once the plugins are installed, GAMA will ask you whether you want to restart or not. It is always safer to do so, so select "Restart now" and let it close by itself, register the new plugins and restart.
 
-![After installation, GAMA has to be restarted.](resources/images/installationAndLaunching/up5.install_restart.png)
+![After installation, GAMA has to be restarted.](resources/images/installationAndLaunching/up6.install_restart.png)
 
 
 
 ## Automatic Update
-GAMA offers a mechanism to monitor the availability of updates to the plugins already installed. To install this feature, [open the preferences of GAMA](Preferences) and choose the button "Advanced...", which gives access to additional preferences.
+GAMA offers a mechanism to monitor the availability of updates to the plugins already installed. To activate this feature, [open the preferences of GAMA](Preferences) and choose the button "Advanced...", which gives access to additional preferences.
 
-![Button to give access to additional preferences.](resources/images/installationAndLaunching/up6.open_advanced.png)
+![Button to give access to additional preferences.](resources/images/installationAndLaunching/up7.open_advanced.png)
 
-In the dialog that appears, navigate to "Install/Update > Automatic Updates". Then, enable the option using the check-box in the top of the dialog and choose the best settings for your workflow. Clicking on "OK" will save these preferences and dismiss the dialog.
+In the dialog that appears, navigate to "Install/Update > Automatic Updates". Then, enable the option using the check-box in the top of the dialog and choose the best settings for your workflow. Clicking on "Apply and close" will save these preferences and dismiss the dialog.
 
 ![Check for automatic update.](resources/images/installationAndLaunching/up7.prefs_update.png)
 
