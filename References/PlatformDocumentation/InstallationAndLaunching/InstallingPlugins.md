@@ -14,7 +14,10 @@ With these restrictions in mind, it is, however, possible to install interesting
 
 * [Installing Plugins](#installing-plugins)
   * [Installation](#installation)
-  * [Selected plugins provided by GAMA community](#selected-plugins-provided-by-gama-community)
+  * [Selected plugins provided by GAMA community](#selected-plugins-provided-by-the-gama-community)
+    * [Toward participative simulations with Remote.Gui and Gaming plugins](#toward-participative-simulations-with-remotegui-and-gaming-plugins)
+    * [RJava plugin](#rjava-plugin)
+    * [Weka and Matlab plugins](#weka-and-matlab-plugins)
   * [Selected Plugins](#selected-plugins)
     * [Overview](#overview)
     * [Git](#git)
