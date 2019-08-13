@@ -21,11 +21,12 @@ With these restrictions in mind, it is, however, possible to install interesting
   * [Selected Plugins](#selected-plugins)
     * [Overview](#overview)
     * [Git](#git)
+    * [CSV Edit](#csv-edit)
+    * [Quickimage](#quickimage)
+    * [RSS/Atom Feed View](#rssatom-feed-view)
     * [CKEditor](#ckeditor)
     * [Startexplorer](#startexplorer)
     * [Pathtools](#pathtools)
-    * [CSV Edit](#csv-edit)
-    * [Quickimage](#quickimage)
 
 
 ## Installation
@@ -111,6 +112,25 @@ In addition to the RSS reader described above, below is a list of plugins that h
 
 ![How to import a plugin from a Git repository](resources/images/installationAndLaunching/installPlugin_egitImportProject.png)
 
+
+### CSV Edit
+
+* An editor for CSV files. Quite handy if you do not want to launch Excel every time you need to inspect or change the CSV data files used in models. It allows the modification of cells, the insertion, addition, and deletion of a row.
+* **Update site**: [https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/site.xml](https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/site.xml)
+* Website: [https://github.com/Mathieuu/CsvEdit](https://github.com/Mathieuu/CsvEdit)
+
+![Screenshot of a CSV file opened with CSV Edit](resources/images/installationAndLaunching/installPlugin_csv_edit.png)
+
+
+### Quickimage
+
+* A lightweight viewer of images, which can be useful when several images are used in a model. It allows viewing images one by one or as thumbnails. Supported formats: `.gif`, `.jpg`, `.jpeg`, `.png`, `.bmp`, `.ico`.
+* **Update site**: [http://manu26.manufrog.com/~psnetnu/eclipse/updates/](http://manu26.manufrog.com/~psnetnu/eclipse/updates/)
+* Website (but seems outdated): [https://github.com/persal/quickimage](https://github.com/persal/quickimage)
+
+![Displaying all images of a projects as thumbnails with Quickimage](resources/images/installationAndLaunching/installPlugin_quickimage)
+
+
 ### RSS/Atom Feed View
 
 * an RSS feed reader in GAMA! It can allow you to monitor the issues of GAMA from within GAMA itself!
@@ -145,25 +165,9 @@ In addition to the RSS reader described above, below is a list of plugins that h
 * Update site: [http://pathtools.googlecode.com/svn/trunk/PathToolsUpdateSite/site.xml](http://pathtools.googlecode.com/svn/trunk/PathToolsUpdateSite/site.xml)
 * Website: [https://pathtools.googlecode.com](https://pathtools.googlecode.com)
 
-### CSV Edit
-
-* An editor for CSV files. Quite handy if you do not want to launch Excel every time you need to inspect or change the CSV data files used in models. It allows the modification of cells, the insertion, addition, and deletion of a row.
-* **Update site**: [https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/site.xml](https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/site.xml)
-* Website: [https://github.com/Mathieuu/CsvEdit](https://github.com/Mathieuu/CsvEdit)
-
-![Screenshot of a CSV file opened with CSV Edit](resources/images/installationAndLaunching/installPlugin_csv_edit.png)
 
 ### TM Terminal
 
 * A powerful, yet simple, terminal which can connect locally or via ssh or other methods. 
 * Update site (general): [http://download.eclipse.org/releases/mars/](http://download.eclipse.org/releases/mars/)
 * Select the following plugin: TM Terminal
-
-
-### Quickimage
-
-* A lightweight viewer of images, which can be useful when several images are used in a model. It allows viewing images one by one or as thumbnails. Supported formats: `.gif`, `.jpg`, `.jpeg`, `.png`, `.bmp`, `.ico`.
-* **Update site**: [http://manu26.manufrog.com/~psnetnu/eclipse/updates/](http://manu26.manufrog.com/~psnetnu/eclipse/updates/)
-* Website (but seems outdated): [https://github.com/persal/quickimage](https://github.com/persal/quickimage)
-
-![Displaying all images of a projects as thumbnails with Quickimage](resources/images/installationAndLaunching/installPlugin_quickimage)
