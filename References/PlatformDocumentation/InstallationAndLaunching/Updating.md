@@ -33,7 +33,17 @@ GAMA will then scan the entire update site, looking both for new plugins of the 
 
 ![Display of the list of plugins that can be updated.](resources/images/installationAndLaunching/up3.dialog_install_2.png)
 
-Choose the ones you want to update (or install) and click "Next...". A summary page will appear, indicating which plugins will actually be installed (since some plugins might require additional plugins to run properly), followed by a license page that you have to accept. GAMA will then proceed to the installation (that can be canceled any time) of the plugins chosen.
+Choose the ones you want to update (or install) and click "Next >". A summary page will appear, indicating which plugins will actually be installed (since some plugins might require additional plugins to run properly). Click on the "Finish" button.
+
+![Summary of the plugins that will be updated and installed.](resources/images/installationAndLaunching/up3.dialog_install_3.png)
+
+A license page will then appear: you have to accept all of them. Click on "Finish".
+
+![Licences of the plugins that will be updated and installed.](resources/images/installationAndLaunching/up4.dialog_install_4_licence.png)
+
+
+GAMA will then proceed to the installation (that can be canceled any time) of the plugins chosen.
+
 
 During the course of the installation, you might receive the following warning, that you can dismiss by clicking "OK".
 
@@ -50,7 +60,7 @@ GAMA offers a mechanism to monitor the availability of updates to the plugins al
 
 ![Button to give access to additional preferences.](resources/images/installationAndLaunching/up6.open_advanced.png)
 
-In the dialog that appears, navigate to "Install/Update > Automatic Updates". Then, enable the option using the check-box on the top of the dialog and choose the best settings for your workflow. Clicking on "OK" will save these preferences and dismiss the dialog.
+In the dialog that appears, navigate to "Install/Update > Automatic Updates". Then, enable the option using the check-box in the top of the dialog and choose the best settings for your workflow. Clicking on "OK" will save these preferences and dismiss the dialog.
 
 ![Check for automatic update.](resources/images/installationAndLaunching/up7.prefs_update.png)
 
