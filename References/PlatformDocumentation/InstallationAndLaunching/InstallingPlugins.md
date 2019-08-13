@@ -123,10 +123,16 @@ In addition to the RSS reader described above, below is a list of plugins that h
 ### Git
 
 * Git is a version control system (like CVS or SVN, extensively used in GAMA) http://git-scm.com/. Free sharing spaces are provided on [GitHub](https://github.com/) among others. Installing Git allows to share or gather models that are available in Git repositories.
-* Update site (general): [http://download.eclipse.org/releases/mars/](http://download.eclipse.org/releases/mars/) (Alternatively, you can use [http://download.eclipse.org/egit/updates](http://download.eclipse.org/egit/updates))
-* Select the two following plugins:
-  * Eclipse EGit
-  * Git Team Provider Core
+* Update site (general): [http://download.eclipse.org/egit/updates](http://download.eclipse.org/egit/updates)
+* Select the following plugin:
+  * Git integration for Eclipse	(in Git integration for Eclipse category)
+* How to use it:
+  * This plugin adds new View for GAMA available from: "Views > Other... > Show view > Other..."
+![Available views added by Egit](resources/images/installationAndLaunching/installPlugin_egitViews.png)
+  * As an example, choose "Git Repositories"
+  * A new view appears in GAMA. You have to clone an existing Git repository or add a local one. [Details and tutorials about the use of Git in Eclipse](https://www.eclipse.org/egit/).
+  * The projects available in the Git repository can now be imported in your `User models`.
+![How to import a plugin from a Git repository](resources/images/installationAndLaunching/installPlugin_egitImportProject.png)
     
 ### CKEditor
 
@@ -150,7 +156,7 @@ In addition to the RSS reader described above, below is a list of plugins that h
 ### CSV Edit
 
 * An editor for CSV files. Quite handy if you do not want to launch Excel every time you need to inspect or change the CSV data files used in models. It allows the modification of cells, the insertion, addition, and deletion of a row.
-* Update site: [https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/site.xml](https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/site.xml)
+* **Update site**: [https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/site.xml](https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/site.xml)
 * Website: [https://github.com/Mathieuu/CsvEdit](https://github.com/Mathieuu/CsvEdit)
 
 ![Screenshot of a CSV file opened with CSV Edit](resources/images/installationAndLaunching/installPlugin_csv_edit.png)
@@ -165,7 +171,7 @@ In addition to the RSS reader described above, below is a list of plugins that h
 ### Quickimage
 
 * A lightweight viewer of images, which can be useful when several images are used in a model. It allows viewing images one by one or as thumbnails. Supported formats: `.gif`, `.jpg`, `.jpeg`, `.png`, `.bmp`, `.ico`.
-* Update site: [http://manu26.manufrog.com/~psnetnu/eclipse/updates/](http://manu26.manufrog.com/~psnetnu/eclipse/updates/)
+* **Update site**: [http://manu26.manufrog.com/~psnetnu/eclipse/updates/](http://manu26.manufrog.com/~psnetnu/eclipse/updates/)
 * Website (but seems outdated): [https://github.com/persal/quickimage](https://github.com/persal/quickimage)
 
-![images/quick_image.png](resources/images/installationAndLaunching/installPlugin_quickimage)
+![Displaying all images of a projects as thumbnails with Quickimage](resources/images/installationAndLaunching/installPlugin_quickimage)
