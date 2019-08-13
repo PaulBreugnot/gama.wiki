@@ -6,8 +6,8 @@ Unless you are using the version of GAMA built from the sources available in the
 ## Table of contents 
 
 * [Updating GAMA](#updating-gama)
-	* [Manual Update](#manual-update)
-	* [Automatic Update](#automatic-update)
+  * [Manual Update](#manual-update)
+  * [Automatic Update](#automatic-update)
 
 
 
@@ -27,11 +27,13 @@ GAMA expects the user to enter a so-called _update site_. You can copy and paste
 http://updates.gama-platform.org
 ```
 
-GAMA will then scan the entire update site, looking both for new plugins (the example below) and updates to existing plugins. The list available in your installation will, of course, be different from the one displayed here.
+GAMA will then scan the entire update site, looking both for new plugins of the GAMA kernel and updates to existing plugins. The list available in your installation will, of course, be different from the one displayed here.  
 
-![Display of the list of available extensions.](resources/images/installationAndLaunching/up3.dialog_install_2.png)
+**In order to make the plugins appear, you need to uncheck the option "Group items by category".**
 
-Choose the ones you want to install (or update) and click "Next...". A summary page will appear, indicating which plugins will actually be installed (since some plugins might require additional plugins to run properly), followed by a license page that you have to accept. GAMA will then proceed to the installation (that can be canceled any time) of the plugins chosen.
+![Display of the list of plugins that can be updated.](resources/images/installationAndLaunching/up3.dialog_install_2.png)
+
+Choose the ones you want to update (or install) and click "Next...". A summary page will appear, indicating which plugins will actually be installed (since some plugins might require additional plugins to run properly), followed by a license page that you have to accept. GAMA will then proceed to the installation (that can be canceled any time) of the plugins chosen.
 
 During the course of the installation, you might receive the following warning, that you can dismiss by clicking "OK".
 
