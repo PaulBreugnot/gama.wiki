@@ -1,31 +1,33 @@
 # Installing Plugins
 
-Besides the plugins delivered by the developers of the GAMA platform, which can be installed and updated as explained [here](Updating), there are a number of additional plugins that can be installed to add new functionalities to GAMA or enhance the existing ones. GAMA being based on Eclipse, a number of plugins developed for Eclipse are then available (a complete listing of Eclipse plugins can be found in the so-called [Eclipse MarketPlace](http://marketplace.eclipse.org)).
+Besides the plugins delivered by the developers of the GAMA platform, there are a number of additional plugins that can be installed to add new functionalities to GAMA or enhance the existing ones. GAMA being based on Eclipse, a number of plugins developed for Eclipse are then available (a complete listing of Eclipse plugins can be found in the so-called [Eclipse MarketPlace](http://marketplace.eclipse.org)).
 
 There are, however, three important restrictions:
 
-1. The current version of GAMA is based on Eclipse Juno (version number 3.8.2), which excludes de facto all the plugins targeting solely the 4.3 (Kepler) or 4.4 (Luna) versions of Eclipse. These will refuse to install anyway.
+1. The current version of GAMA is based on Eclipse 2019-03 (version number 4.11.0), which excludes de facto all the plugins targeting solely a specific different version of Eclipse. These will refuse to install anyway.
 2. The Eclipse foundations in GAMA are only a subset of the complete Eclipse platform, and a number of libraries or frameworks (for example the Java Development Toolkit) are not (and will never be) installed in GAMA. So plugins relying on their existence will refuse to install as well.
-3. Some components of GAMA rely on a specific version of other plugins and will refuse to work with other versions, essentially because their compatibility will not be ensured anymore. For instance, the parser and validator of the GAML language in GAMA 1.6.1 require [XText v. 2.4.1](http://www.eclipse.org/Xtext/) to be installed (and neither XText 2.5.4 nor XText 2.3 will satisfy this dependency).
+3. Some components of GAMA rely on a specific version of other plugins and will refuse to work with other versions, essentially because their compatibility will not be ensured anymore. For instance, the parser and validator of the GAML language in GAMA 1.8.0 require [XText v. 2.17.0](http://www.eclipse.org/Xtext/) to be installed.
 
 With these restrictions in mind, it is however possible to install interesting additional plugins. We propose here a list of some of these plugins (known to work with GAMA), but feel free to either add a comment if you have tested plugins not listed here or [create an issue](Troubleshooting) if a plugin does not work, in order for us to see what the requirements to make it work are and how we can satisfy them (or not) in GAMA.
 
 ## Table of contents 
 
 * [Installing Plugins](#installing-plugins)
-	* [Installation](#installation)
-	* [Selected Plugins](#selected-plugins)
-		* [Overview](#overview)
-		* [Git](#git)
-		* [CKEditor](#ckeditor)
-		* [Startexplorer](#startexplorer)
-		* [Pathtools](#pathtools)
-		* [CSV Edit](#csv-edit)
-		* [Quickimage](#quickimage)
+  * [Installation](#installation)
+  * [Selected plugins provided by GAMA community](#selected-plugins-provided-by-gama-community)
+  * [Selected Plugins](#selected-plugins)
+    * [Overview](#overview)
+    * [Git](#git)
+    * [CKEditor](#ckeditor)
+    * [Startexplorer](#startexplorer)
+    * [Pathtools](#pathtools)
+    * [CSV Edit](#csv-edit)
+    * [Quickimage](#quickimage)
 
 
 ## Installation
-Installing new plugins is a process identical to the one described when [updating GAMA](Updating), with one exception: the _update site_ to enter is normally provided by the vendor of the additional plugin and must be entered instead of GAMA's one in the dialog. Let us suppose, for instance, that we want to install a RSS feed reader available on this [site](http://junginger.biz/eclipse/).
+
+Installing new plugins is a process identical to the one described when [updating GAMA](Updating), with one exception: the _update site_ to enter is normally provided by the vendor of the additional plugin and must be entered instead of GAMA's one in the dialog. Let us suppose, for instance, that we want to install an RSS feed reader available on this [site](http://junginger.biz/eclipse/).
 An excerpt from the page reads that :
 
 > All plugins are installed with the standard update manager of Eclipse. It will guide you through the installation process and also eases keeping your plugins up-to-date. Just add the update site: http://www.junginger.biz/eclipse/
@@ -56,7 +58,7 @@ And we can enjoy (after setting some preferences available in its local menu) mo
 ![images/feed_working.png](resources/images/installationAndLaunching/feed_working.png)
 
 
-
+## Selected plugins provided by GAMA community
 
 
 ## Selected Plugins
