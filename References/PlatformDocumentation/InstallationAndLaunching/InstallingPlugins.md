@@ -134,7 +134,7 @@ In addition to the plugins provided by GAMA community described above, below is 
 * Website: [http://junginger.biz/eclipse/](http://junginger.biz/eclipse/)
 * **How to use it**:
   * This plugin adds new View for GAMA available from: "Views > Other... > Show view > Other..."
-![Available view added by RSS/Atom Feed View](installPlugin_RSSchoiceView.png)
+![Available view added by RSS/Atom Feed View](resources/images/installationAndLaunching/installPlugin_RSSchoiceView.png)
   * To monitor the issues of GAMA from within GAMA itself: right-click on the RSS View and choose "Add a new feed"
   * Add the address: `http://gh-feed.imsun.net/gama-platform/gama/issues`
 
