@@ -8,7 +8,7 @@ There are, however, three important restrictions:
 2. The Eclipse foundations in GAMA are only a subset of the complete Eclipse platform, and a number of libraries or frameworks (for example the Java Development Toolkit) are not (and will never be) installed in GAMA. So plugins relying on their existence will refuse to install as well.
 3. Some components of GAMA rely on a specific version of other plugins and will refuse to work with other versions, essentially because their compatibility will not be ensured anymore. For instance, the parser and validator of the GAML language in GAMA 1.8.0 require [XText v. 2.17.0](http://www.eclipse.org/Xtext/) to be installed.
 
-With these restrictions in mind, it is however possible to install interesting additional plugins. We propose here a list of some of these plugins (known to work with GAMA), but feel free to either add a comment if you have tested plugins not listed here or [create an issue](Troubleshooting) if a plugin does not work, in order for us to see what the requirements to make it work are and how we can satisfy them (or not) in GAMA.
+With these restrictions in mind, it is, however, possible to install interesting additional plugins. We propose here a list of some of these plugins (known to work with GAMA), but feel free to either add a comment if you have tested plugins not listed here or [create an issue](Troubleshooting) if a plugin does not work, in order for us to see what the requirements to make it work are and how we can satisfy them (or not) in GAMA.
 
 ## Table of contents 
 
@@ -27,7 +27,37 @@ With these restrictions in mind, it is however possible to install interesting a
 
 ## Installation
 
-Installing new plugins is a process identical to the one described when [updating GAMA](Updating), with one exception: the _update site_ to enter is normally provided by the vendor of the additional plugin and must be entered instead of GAMA's one in the dialog. Let us suppose, for instance, that we want to install an RSS feed reader available on this [site](http://junginger.biz/eclipse/).
+Installing new plugins is a process identical to the one described when [updating GAMA](Updating), with one exception: the _update site_ to enter is normally provided by the vendor of the additional plugin and must be entered instead of GAMA's one in the dialog. 
+
+Let suppose that we want to install a GAMA plugin developed in order to allow GAMA to ask [R](https://www.r-project.org/) to do some computations. This plugin is developed by the GAMA community, but the installation of any plugin will be similar, **only the address of the update site will change**. To install this plugin, [open the pane to install new plugins](Updating#manual-update): "Help > Install new plugins ... ".
+
+Choose in the "Work with..." text field:
+```
+msi.gama.experimental.p2updatesite - http://updates.gama-platform.org/experimental
+```
+
+If it is not available, you can simply type the address of the update site in the text field:
+```
+http://updates.gama-platform.org/experimental
+```
+
+Among all the plugins, select `RJava` in the category "Optional components of GAMA" and click on "Next >" button.
+
+[Selection of the plugin to install.](resources/images/installationAndLaunching/installPlugin_choice.png)
+
+The initial dialog is followed by two other ones, a first to report that the plugin satisfies all the dependencies, a second to ask the user to accept the license agreement.
+
+[List of plugins to be installed, including possible dependencies.](resources/images/installationAndLaunching/installPlugin_Summary.png)
+
+[Licences of the plugin, that need to be accepted to install it.](resources/images/installationAndLaunching/installPlugin_Licences.png)
+
+Once we dismiss the warning that the plugin is not signed and accept to restart GAMA, we can test the new plugin.
+In the case of plugins extending the features of GAMA, some example models are often provided with the new plugins to illustrate its use (and it is the case for `RJava`). These new models are accessible in GAMA from `Plugin models` in a dedicated folder (`GAMA to Rjava` in the case of `RJava`). **Notice that you need [to configure GAMA to access R](CallingR) before running these models.**
+
+[Models provided with the RJava plugin](resources/images/installationAndLaunching/installPlugin_RJavaModels.png)
+
+
+Let us suppose, for instance, that we want to install an RSS feed reader available on this [site](http://junginger.biz/eclipse/).
 An excerpt from the page reads that :
 
 > All plugins are installed with the standard update manager of Eclipse. It will guide you through the installation process and also eases keeping your plugins up-to-date. Just add the update site: http://www.junginger.biz/eclipse/
