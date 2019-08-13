@@ -123,7 +123,7 @@ In addition to the plugins provided by GAMA community described above, below is 
 * **Update site**: [http://manu26.manufrog.com/~psnetnu/eclipse/updates/](http://manu26.manufrog.com/~psnetnu/eclipse/updates/)
 * Website (but seems outdated): [https://github.com/persal/quickimage](https://github.com/persal/quickimage)
 
-![Displaying all images of a projects as thumbnails with Quickimage](resources/images/installationAndLaunching/installPlugin_quickimage)
+![Displaying all images of a projects as thumbnails with Quickimage](resources/images/installationAndLaunching/installPlugin_quickimage.png)
 
 
 ### RSS/Atom Feed View
@@ -138,7 +138,7 @@ In addition to the plugins provided by GAMA community described above, below is 
   * To monitor the issues of GAMA from within GAMA itself: right-click on the RSS View and choose "Add a new feed"
   * Add the address: `http://gh-feed.imsun.net/gama-platform/gama/issues`
 
-![View of the GAMA issues inside GAMA](resources/images/installationAndLaunching/)
+![View of the GAMA issues inside GAMA](resources/images/installationAndLaunching/installPlugin_RSS_GAMAIssues.png)
 
 
 ### CKEditor
@@ -158,22 +158,23 @@ In addition to the plugins provided by GAMA community described above, below is 
   * Any markdown file can be opened with the **Markdown Editor** (to provide syntax highlighting)
   * The plugin adds to the GAMA view: the **Markdown View**, to render the markdown file.
 
-![A Markdown editor and viewer integrated in GAMA](resources/images/installationAndLaunching/installPlugin_markdowneditor.png)
+![A Markdown editor and viewer integrated into GAMA](resources/images/installationAndLaunching/installPlugin_markdowneditor.png)
 
 
 ### Startexplorer
 
 * A nice utility that allows the user to select files, folders or projects in the [Navigator](NavigatingWorkspace) and open them in the filesystem (either the UI Explorer, Finder, whatever, or in a terminal).
-* Update site: [http://basti1302.github.com/startexplorer/update/](http://basti1302.github.com/startexplorer/update/)
+* **Update site**: [http://basti1302.github.com/startexplorer/update/](http://basti1302.github.com/startexplorer/update/)
 
-![images/start_explorer.png](resources/images/installationAndLaunching/start_explorer.png)
+![The possible actions provided by the Start Explorer plugin](resources/images/installationAndLaunching/installPlugin_start_explorer.png)
 
 
 ### Pathtools
 
 * Same purpose as StartExplorer, but much more complete, and additionally offers the possibility to add new commands to handle files (open them in specific editors, execute external programs on them, etc.). Very nice and professional. Works flawlessly in GAMA except that contributions to the toolbar are not accepted (so you have to rely on the commands present in the [Navigator](NavigatingWorkspace) pop-up menu).
-* Update site: [http://pathtools.googlecode.com/svn/trunk/PathToolsUpdateSite/site.xml](http://pathtools.googlecode.com/svn/trunk/PathToolsUpdateSite/site.xml)
-* Website: [https://pathtools.googlecode.com](https://pathtools.googlecode.com)
+* **Update site**: [http://cdn.rawgit.com/sandipchitale/pathtools/1.0.64/PathToolsUpdateSite/site.xml](http://cdn.rawgit.com/sandipchitale/pathtools/1.0.64/PathToolsUpdateSite/site.xml)
+
+![The possible actions provided by the Pathtools plugin](resources/images/installationAndLaunching/installPlugin_pathtools.png)
 
 
 ### TM Terminal
