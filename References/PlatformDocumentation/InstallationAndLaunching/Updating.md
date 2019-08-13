@@ -1,7 +1,9 @@
 
 # Updating GAMA
 
-Unless you are using the version of GAMA built from the sources available in the GIT repository of the project (see [here](InstallingGitVersion)), you are normally running a specific **release** of GAMA that sports a given **version number** (e.g. GAMA 1.8.1, GAMA 1.7, GAMA 1.6.1, etc.). When new features were developed, or when serious issues were fixed, the release you had on your disk, prior to GAMA 1.6.1, could not benefit from them. Since the version 1.6.1, however, GAMA has been enhanced to support a _self\_update_ mechanism, which allows you to import from the GAMA update site additional plugins (offering new features) or updated versions of the plugins that constitute the core of GAMA. The update of GAMA will be detailed on this page; to install new additional plugins (from the GAMA community or third-part developers) see the page dedicated to [the installation of new plugins](InstallingPlugins).
+Unless you are using the version of GAMA built from the sources available in the GIT repository of the project (see [here](InstallingGitVersion)), you are normally running a specific **release** of GAMA that sports a given **version number** (e.g. GAMA 1.8.1, GAMA 1.7, GAMA 1.6.1, etc.). When new features were developed, or when serious issues were fixed, the release you had on your disk, prior to GAMA 1.6.1, could not benefit from them. Since the version 1.6.1, however, GAMA has been enhanced to support a _self\_update_ mechanism, which allows you to import from the GAMA update site additional plugins (offering new features) or updated versions of the plugins that constitute the core of GAMA. 
+
+The update of GAMA will be detailed on this page; to install new additional plugins (from the GAMA community or third-part developers) see the page dedicated to [the installation of new plugins](InstallingPlugins).
 
 ## Table of contents 
 
@@ -62,7 +64,7 @@ GAMA offers a mechanism to monitor the availability of updates to the plugins al
 
 In the dialog that appears, navigate to "Install/Update > Automatic Updates". Then, enable the option using the check-box in the top of the dialog and choose the best settings for your workflow. Clicking on "Apply and close" will save these preferences and dismiss the dialog.
 
-![Check for automatic update.](resources/images/installationAndLaunching/up7.prefs_update.png)
+![Check for automatic update.](resources/images/installationAndLaunching/up8.prefs_update.png)
 
 
 From now on, GAMA will continuously support you in having an up-to-date version of the platform, provided you accept the updates.
