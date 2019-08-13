@@ -122,7 +122,7 @@ In addition to the RSS reader described above, below is a list of plugins that h
 
 ### Git
 
-* Git is a version control system (like CVS or SVN, extensively used in GAMA) http://git-scm.com/. Free sharing space are provided on [GitHub](https://github.com/) among others. Installing Git allows to share or gather models that are available in Git repositories.
+* Git is a version control system (like CVS or SVN, extensively used in GAMA) http://git-scm.com/. Free sharing spaces are provided on [GitHub](https://github.com/) among others. Installing Git allows to share or gather models that are available in Git repositories.
 * Update site (general): [http://download.eclipse.org/releases/mars/](http://download.eclipse.org/releases/mars/) (Alternatively, you can use [http://download.eclipse.org/egit/updates](http://download.eclipse.org/egit/updates))
 * Select the two following plugins:
   * Eclipse EGit
@@ -130,7 +130,7 @@ In addition to the RSS reader described above, below is a list of plugins that h
     
 ### CKEditor
 
-* CKEditor is a lightweight and powerful web-based editor, perfect for almost WYSIWYG edition of HTML files. It can be installed, directly in GAMA, in order to edit .html, .htm, .xml, .svg, etc. files directly without leaving the platform. No other dependencies are required. A must ! 
+* CKEditor is a lightweight and powerful web-based editor, perfect for almost WYSIWYG edition of HTML files. It can be installed, directly in GAMA, in order to edit .html, .htm, .xml, .svg, etc. files directly without leaving the platform. No other dependencies are required. A must! 
 * Update site:  [http://kosz.bitbucket.org/eclipse-ckeditor/update-site](http://kosz.bitbucket.org/eclipse-ckeditor/update-site)
 
 ### Startexplorer
@@ -164,7 +164,8 @@ In addition to the RSS reader described above, below is a list of plugins that h
 
 ### Quickimage
 
-* A lightweight viewer of images, which can be useful when several images are used in a model.
-* Update site: [http://psnet.nu/eclipse/updates](http://psnet.nu/eclipse/updates)
+* A lightweight viewer of images, which can be useful when several images are used in a model. It allows viewing images one by one or as thumbnails. Supported formats: `.gif`, `.jpg`, `.jpeg`, `.png`, `.bmp`, `.ico`.
+* Update site: [http://manu26.manufrog.com/~psnetnu/eclipse/updates/](http://manu26.manufrog.com/~psnetnu/eclipse/updates/)
+* Website (but seems outdated): [https://github.com/persal/quickimage](https://github.com/persal/quickimage)
 
-![images/quick_image.png](resources/images/installationAndLaunching/quick_image.png)
+![images/quick_image.png](resources/images/installationAndLaunching/installPlugin_quickimage)
