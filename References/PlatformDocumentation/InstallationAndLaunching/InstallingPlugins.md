@@ -52,9 +52,34 @@ The initial dialog is followed by two other ones, a first to report that the plu
 ![Licences of the plugin, that need to be accepted to install it.](resources/images/installationAndLaunching/installPlugin_Licences.png)
 
 Once we dismiss the warning that the plugin is not signed and accept to restart GAMA, we can test the new plugin.
-In the case of plugins extending the features of GAMA, some example models are often provided with the new plugins to illustrate its use (and it is the case for `RJava`). These new models are accessible in GAMA from `Plugin models` in a dedicated folder (`GAMA to Rjava` in the case of `RJava`). **Notice that you need [to configure GAMA to access R](CallingR) before running these models.**
+In the case of plugins extending the features of GAMA, some example models are often provided with the new plugins to illustrate its use (and it is the case for `RJava`). These new models are accessible in GAMA from `Plugin models` in a dedicated folder (`GAMA to Rjava` in the case of `RJava`). We may need to refresh the model library to let it appear. **Notice that you need [to configure GAMA to access R](CallingR) before running these models.**
 
 ![Models provided with the RJava plugin](resources/images/installationAndLaunching/installPlugin_RJavaModels.png)
+
+
+## Selected plugins provided by the GAMA community
+
+The update site located at the address `http://updates.gama-platform.org/experimental` contains new plugins for GAMA mainly developed by the GAMA community ([its Github repository is available here](https://github.com/gama-platform/gama.experimental)). **As the name of the repository highlights it, these plugins are most of them still in development, before integration in the kernel of GAMA.**
+
+### Toward participative simulations with `Remote.Gui` and `Gaming`
+
+There are more and more applications of GAMA for participative simulations ([LittoSim](https://littosim.hypotheses.org/), [MarakAir](https://github.com/gnoubi/MarrakAir), [HoanKiemAir](https://github.com/WARMTeam/HoanKiemAir)...). There was thus a need for new features to improve the possible interactions with simulations and the definition of the Graphical User Interface. The two plugins `Remote.Gui` and `Gaming` (available in the "Participative simulation" category) attempts to fill this need.
+
+* `Remote.Gui` allows exposing some model parameters, in order that they can be modified through [a network](UsingNetwork). This allows, for example, to develop a remote application (e.g. Android application) to control the parameters' values during the simulation. 
+* `Gaming` allows the modeler to define displays that are much more interactive. This is used to define serious games in which the users can have a wide range of possible interactions with the simulation.
+
+### `RJava`
+
+This plugin allows the modeler to launch some computation on the [`R` software](https://www.r-project.org/). To this purpose, `R` should be installed on your computer and [GAMA should be properly configured](CallingR). 
+
+This possible connection to `R` opens thus the possibility for the modeler to use all the statistical functions and libraries developed in this tool of reference. In addition, R scripts defined by the modeler can also be used directly from his/her GAMA model.
+
+### `Weka` and `Matlab` plugins
+
+Similarly to `RJava`, `Matlab` and `Weka` plugins allow the modeler to run computations on the [`Matlab`](https://fr.mathworks.com/products/matlab.html) and [Weka](https://www.cs.waikato.ac.nz/ml/weka/) software, taking advantages of all the possibilities of these softwares and of scripts defined by him/herself.  
+
+Notice that the `Matlab` plugin requires that MATLAB 2019a is installed and activated on your computer.
+
 
 
 Let us suppose, for instance, that we want to install an RSS feed reader available on this [site](http://junginger.biz/eclipse/).
@@ -64,14 +89,7 @@ An excerpt from the page reads that :
 
 So we just have to follow these instructions, which leads us to the following dialog, in which we select "RSS view" and click "Next".
 
-![images/dialog_install_plugins.png](resources/images/installationAndLaunching/dialog_install_plugins.png)
 
-The initial dialog is followed by two other ones, a first to report that the plugin satisfies all the dependencies, a second to ask the user to accept the license agreement.
-
-
-
-|![images/dialog_install_plugins_2.png](resources/images/installationAndLaunching/dialog_install_plugins_2.png)|![images/dialog_install_plugins_3.png](resources/images/installationAndLaunching/dialog_install_plugins_3.png)|
-|---|---|
 
 Once we dismiss the warning that the plugin is not signed and accept to restart GAMA, we can test the new plugin by going to the "Views" menu.
 
@@ -88,7 +106,6 @@ And we can enjoy (after setting some preferences available in its local menu) mo
 ![images/feed_working.png](resources/images/installationAndLaunching/feed_working.png)
 
 
-## Selected plugins provided by GAMA community
 
 
 ## Selected Plugins
