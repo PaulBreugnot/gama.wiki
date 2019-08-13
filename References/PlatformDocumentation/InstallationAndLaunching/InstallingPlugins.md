@@ -71,7 +71,7 @@ There are more and more applications of GAMA for participative simulations ([Lit
 * `Remote.Gui` allows exposing some model parameters, in order that they can be modified through [a network](UsingNetwork). This allows, for example, to develop a remote application (e.g. Android application) to control the parameters' values during the simulation. 
 * `Gaming` allows the modeler to define displays that are much more interactive. This is used to define serious games in which the users can have a wide range of possible interactions with the simulation.
 
-### `RJava`
+### `RJava` plugin
 
 This plugin allows the modeler to launch some computation on the [`R` software](https://www.r-project.org/). To this purpose, `R` should be installed on your computer and [GAMA should be properly configured](CallingR). 
 
