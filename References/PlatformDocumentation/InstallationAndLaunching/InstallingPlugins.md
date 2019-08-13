@@ -19,7 +19,6 @@ With these restrictions in mind, it is, however, possible to install interesting
     * [RJava plugin](#rjava-plugin)
     * [Weka and Matlab plugins](#weka-and-matlab-plugins)
   * [Selected Plugins](#selected-plugins)
-    * [Overview](#overview)
     * [Git](#git)
     * [CSV Edit](#csv-edit)
     * [Quickimage](#quickimage)
@@ -89,21 +88,17 @@ Notice that the `Matlab` plugin requires that MATLAB 2019a is installed and acti
 
 
 ## Selected Plugins
-In addition to the RSS reader described above, below is a list of plugins that have been tested to work with GAMA. There are many others so take the time to explore them!
 
-### Overview
+In addition to the plugins provided by GAMA community described above, below is a list of plugins that have been tested to work with GAMA. There are many others so take the time to explore them!
 
-* A very useful plugin for working with large model files. It renders an overview of the file in a separate view (with a user selectable font size), allowing to know where the edition takes place, but also to navigate very quickly and efficiently to different places in the model.
-* Update site: http://sandipchitaleseclipseplugins.googlecode.com/svn/trunk/text.overview.updatesite/site.xml
-* After installing the plugin, an error might happen when closing GAMA. It is harmless. After restarting GAMA, go to Views > Open View > Others... > Overview >.
 
 ### Git
 
 * Git is a version control system (like CVS or SVN, extensively used in GAMA) http://git-scm.com/. Free sharing spaces are provided on [GitHub](https://github.com/) among others. Installing Git allows to share or gather models that are available in Git repositories.
-* Update site (general): [http://download.eclipse.org/egit/updates](http://download.eclipse.org/egit/updates)
+* **Update site**: [http://download.eclipse.org/egit/updates](http://download.eclipse.org/egit/updates)
 * Select the following plugin:
   * Git integration for Eclipse	(in Git integration for Eclipse category).
-* How to use it:
+* **How to use it**:
   * This plugin adds new View for GAMA available from: "Views > Other... > Show view > Other..."
 ![Available views added by Egit](resources/images/installationAndLaunching/installPlugin_egitViews.png)
   * As an example, choose "Git Repositories".
@@ -134,10 +129,10 @@ In addition to the RSS reader described above, below is a list of plugins that h
 ### RSS/Atom Feed View
 
 * an RSS feed reader in GAMA! It can allow you to monitor the issues of GAMA from within GAMA itself!
-* Update site: [http://www.junginger.biz/eclipse/](http://www.junginger.biz/eclipse/)
+* **Update site**: [http://www.junginger.biz/eclipse/](http://www.junginger.biz/eclipse/)
 * Select the following plugin: RSS View (Eclipse 3.x)
 * Website: [http://junginger.biz/eclipse/](http://junginger.biz/eclipse/)
-* How to use it:
+* **How to use it**:
   * This plugin adds new View for GAMA available from: "Views > Other... > Show view > Other..."
 ![Available view added by RSS/Atom Feed View](installPlugin_RSSchoiceView.png)
   * To monitor the issues of GAMA from within GAMA itself: right-click on the RSS View and choose "Add a new feed"
