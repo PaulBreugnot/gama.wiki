@@ -43,18 +43,18 @@ http://updates.gama-platform.org/experimental
 
 Among all the plugins, select `RJava` in the category "Optional components of GAMA" and click on "Next >" button.
 
-[Selection of the plugin to install.](resources/images/installationAndLaunching/installPlugin_choice.png)
+![Selection of the plugin to install.](resources/images/installationAndLaunching/installPlugin_choice.png)
 
 The initial dialog is followed by two other ones, a first to report that the plugin satisfies all the dependencies, a second to ask the user to accept the license agreement.
 
-[List of plugins to be installed, including possible dependencies.](resources/images/installationAndLaunching/installPlugin_Summary.png)
+![List of plugins to be installed, including possible dependencies.](resources/images/installationAndLaunching/installPlugin_Summary.png)
 
-[Licences of the plugin, that need to be accepted to install it.](resources/images/installationAndLaunching/installPlugin_Licences.png)
+![Licences of the plugin, that need to be accepted to install it.](resources/images/installationAndLaunching/installPlugin_Licences.png)
 
 Once we dismiss the warning that the plugin is not signed and accept to restart GAMA, we can test the new plugin.
 In the case of plugins extending the features of GAMA, some example models are often provided with the new plugins to illustrate its use (and it is the case for `RJava`). These new models are accessible in GAMA from `Plugin models` in a dedicated folder (`GAMA to Rjava` in the case of `RJava`). **Notice that you need [to configure GAMA to access R](CallingR) before running these models.**
 
-[Models provided with the RJava plugin](resources/images/installationAndLaunching/installPlugin_RJavaModels.png)
+![Models provided with the RJava plugin](resources/images/installationAndLaunching/installPlugin_RJavaModels.png)
 
 
 Let us suppose, for instance, that we want to install an RSS feed reader available on this [site](http://junginger.biz/eclipse/).
