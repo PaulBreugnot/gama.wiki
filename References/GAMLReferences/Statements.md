@@ -150,15 +150,14 @@ statement_keyword1 expression1 facet2: expression2... { // a sequence statement
 
 
 ### = 
- 	
-#### Definition
-
-Allows to implement an equation in the form function(n, t) = expression. The left function is only here as a placeholder for enabling a simpler syntax and grabbing the variable as its left member.
- 
 #### Facets 
   
 * **`right`** (float), (omissible) : the right part of the equation (it is mandatory that it can be evaluated as a float  
 * **`left`** (any type): the left part of the equation (it should be a variable or a call to the diff() or diff2() operators) 
+ 	
+#### Definition
+
+Allows to implement an equation in the form function(n, t) = expression. The left function is only here as a placeholder for enabling a simpler syntax and grabbing the variable as its left member.
 
 #### Usages
 
@@ -177,7 +176,6 @@ equation SI {
     
 * See also: [equation](#equation), [solve](#solve), 
 
-
 #### Embedments
 
 * The `=` statement is of type: **Single statement**
@@ -190,11 +188,6 @@ equation SI {
 
 
 ### action 
- 	
-#### Definition
-
-Allows to define in a species, model or experiment a new action that can be called elsewhere.
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : identifier of the action
@@ -202,6 +195,10 @@ Allows to define in a species, model or experiment a new action that can be call
 * `of` (a datatype identifier): if the action returns a container, the type of its elements
 * `type` (a datatype identifier): the action returned type
 * `virtual` (boolean): whether the action is virtual (defined without a set of instructions) (false by default) 
+ 	
+#### Definition
+
+Allows to define in a species, model or experiment a new action that can be called elsewhere.
 
 #### Usages
 
@@ -250,7 +247,6 @@ species children parent: parent_species {
     
 * See also: [do](#do), 
 
-
 #### Embedments
 
 * The `action` statement is of type: **Sequence of statements or action**
@@ -263,17 +259,16 @@ species children parent: parent_species {
 
 
 ### add 
- 	
-#### Definition
-
-Allows to add, i.e. to insert, a new element in a container (a list, matrix, map, ...).Incorrect use: The addition of a new element at a position out of the bounds of the container will produce a warning and let the container unmodified. If all: is specified, it has no effect if its argument is not a container, or if its argument is 'true' and the item to add is not a container. In that latter case
- 
 #### Facets 
   
 * **`to`** (any type in [container, species, agent, geometry]): an expression that evaluates to a container
 * `item` (any type), (omissible) : any expression to add in the container
 * `all` (any type): Allows to either pass a container so as to add all its element, or 'true', if the item to add is already a container.
 * `at` (any type): position in the container of added element 
+ 	
+#### Definition
+
+Allows to add, i.e. to insert, a new element in a container (a list, matrix, map, ...).Incorrect use: The addition of a new element at a position out of the bounds of the container will produce a warning and let the container unmodified. If all: is specified, it has no effect if its argument is not a container, or if its argument is 'true' and the item to add is not a container. In that latter case
 
 #### Usages
 
@@ -333,7 +328,6 @@ list var <- g.edges; // var equals [polyline({1.0,5.0}::{12.0,45.0}),polyline({1
 * Case of a matrix: this statement can not be used on matrix. Please refer to the statement put.    
 * See also: [put](#put), [remove](#remove), 
 
-
 #### Embedments
 
 * The `add` statement is of type: **Single statement**
@@ -346,11 +340,6 @@ list var <- g.edges; // var equals [polyline({1.0,5.0}::{12.0,45.0}),polyline({1
 
 
 ### agents 
- 	
-#### Definition
-
-`agents` allows the modeler to display only the agents that fulfill a given condition.
- 
 #### Facets 
   
 * **`value`** (container): the set of agents to display
@@ -364,6 +353,10 @@ list var <- g.edges; // var equals [polyline({1.0,5.0}::{12.0,45.0}),polyline({1
 * `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
 * `trace` (any type in [boolean, int]): Allows to aggregate the visualization of agents at each timestep on the display. Default is false. If set to an int value, only the last n-th steps will be visualized. If set to true, no limit of timesteps is applied.
 * `transparency` (float): the transparency applied to this layer between 0 (solid) and 1 (totally transparent) 
+ 	
+#### Definition
+
+`agents` allows the modeler to display only the agents that fulfill a given condition.
 
 #### Usages
 
@@ -387,7 +380,6 @@ display Segregation {
     
 * See also: [display](#display), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), [display_population](#display_population), 
 
-
 #### Embedments
 
 * The `agents` statement is of type: **Layer**
@@ -400,11 +392,6 @@ display Segregation {
 
 
 ### annealing 
- 	
-#### Definition
-
-This algorithm is an implementation of the Simulated Annealing algorithm. See the wikipedia article and [BatchExperiments](the batch dedicated page).
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only
@@ -415,6 +402,10 @@ This algorithm is an implementation of the Simulated Annealing algorithm. See th
 * `temp_decrease` (float): temperature decrease coefficient
 * `temp_end` (float): final temperature
 * `temp_init` (float): initial temperature 
+ 	
+#### Definition
+
+This algorithm is an implementation of the Simulated Annealing algorithm. See the wikipedia article and [batch161 the batch dedicated page].
 
 #### Usages
 
@@ -433,7 +424,6 @@ method annealing temp_init: 100  temp_end: 1 temp_decrease: 0.5 nb_iter_cst_temp
 
 
 
-
 #### Embedments
 
 * The `annealing` statement is of type: **Batch method**
@@ -446,16 +436,15 @@ method annealing temp_init: 100  temp_end: 1 temp_decrease: 0.5 nb_iter_cst_temp
 
 
 ### ask 
- 	
-#### Definition
-
-Allows an agent, the sender agent (that can be the [GlobalSpecies](world agent)), to ask another (or other) agent(s) to perform a set of statements. If the value of the target facet is nil or empty, the statement is ignored.
- 
 #### Facets 
   
 * **`target`** (any type in [container, agent]), (omissible) : an expression that evaluates to an agent or a list of agents
 * `as` (species): an expression that evaluates to a species
 * `parallel` (any type in [boolean, int]): (experimental) setting this facet to 'true' will allow 'ask' to use concurrency when traversing the targets; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is false by default. 
+ 	
+#### Definition
+
+Allows an agent, the sender agent (that can be the [Sections161#global world agent]), to ask another (or other) agent(s) to perform a set of statements. If the value of the target facet is nil or empty, the statement is ignored.
 
 #### Usages
 
@@ -516,7 +505,6 @@ species animal {
 
 * If the species of the receiver agent cannot be determined, it is possible to force it by casting the agent. Nothing happens if the agent cannot be casted to this species
 
-
 #### Embedments
 
 * The `ask` statement is of type: **Sequence of statements or action**
@@ -529,14 +517,13 @@ species animal {
 
 
 ### aspect 
+#### Facets 
+
+* `name` (an identifier), (omissible) : identifier of the aspect (it can be used in a display to identify which aspect should be used for the given species). Two special names can also be used: 'default' will allow this aspect to be used as a replacement for the default aspect defined in preferences; 'highlighted' will allow the aspect to be used when the agent is highlighted as a replacement for the default (application of a color) 
  	
 #### Definition
 
 Aspect statement is used to define a way to draw the current agent. Several aspects can be defined in one species. It can use attributes to customize each agent's aspect. The aspect is evaluate for each agent each time it has to be displayed.
- 
-#### Facets 
-
-* `name` (an identifier), (omissible) : identifier of the aspect (it can be used in a display to identify which aspect should be used for the given species). Two special names can also be used: 'default' will allow this aspect to be used as a replacement for the default aspect defined in preferences; 'highlighted' will allow the aspect to be used when the agent is highlighted as a replacement for the default (application of a color) 
 
 #### Usages
 
@@ -555,7 +542,6 @@ species one_species {
 
 
 
-
 #### Embedments
 
 * The `aspect` statement is of type: **Behavior**
@@ -568,15 +554,14 @@ species one_species {
 
 
 ### assert 
- 	
-#### Definition
-
-Allows to check if the evaluation of a given expression returns true. If not, an error (or a warning) is raised. If the statement is used inside a test, the error is not propagagated but invalidates the test (in case of a warning, it partially invalidates it). Otherwise, it is normally propagated
- 
 #### Facets 
   
 * **`value`** (boolean), (omissible) : a boolean expression. If its evaluation is true, the assertion is successful. Otherwise, an error (or a warning) is raised.
 * `warning` (boolean): if set to true, makes the assertion emit a warning instead of an error 
+ 	
+#### Definition
+
+Allows to check if the evaluation of a given expression returns true. If not, an error (or a warning) is raised. If the statement is used inside a test, the error is not propagagated but invalidates the test (in case of a warning, it partially invalidates it). Otherwise, it is normally propagated
 
 #### Usages
 
@@ -599,7 +584,6 @@ assert 'abc' is string warning: true
     
 * See also: [test](#test), [setup](#setup), [is_error](#is_error), [is_warning](#is_warning), 
 
-
 #### Embedments
 
 * The `assert` statement is of type: **Single statement**
@@ -612,18 +596,16 @@ assert 'abc' is string warning: true
 
 
 ### benchmark 
- 	
-#### Definition
-
-Displays in the console the duration in ms of the execution of the statements included in the block. It is possible to indicate, with the 'repeat' facet, how many times the sequence should be run
- 
 #### Facets 
 
 * `message` (any type), (omissible) : A message to display alongside the results. Should concisely describe the contents of the benchmark
 * `repeat` (int): An int expression describing how many executions of the block must be handled. The output in this case will return the min, max and average durations 
+ 	
+#### Definition
+
+Displays in the console the duration in ms of the execution of the statements included in the block. It is possible to indicate, with the 'repeat' facet, how many times the sequence should be run
 
 #### Usages
-
 
 
 #### Embedments
@@ -638,16 +620,14 @@ Displays in the console the duration in ms of the execution of the statements in
 
 
 ### break 
+#### Facets 
+ 
  	
 #### Definition
 
 `break` allows to interrupt the current sequence of statements.
- 
-#### Facets 
- 
 
 #### Usages
-
 
 
 #### Embedments
@@ -662,22 +642,20 @@ Displays in the console the duration in ms of the execution of the statements in
 
 
 ### camera 
- 	
-#### Definition
-
-`camera` allows the modeler to define a camera. The display will then be able to choose among the camera defined (either within this statement or globally in GAMA) in a dynamic way.
- 
 #### Facets 
   
 * **`name`** (string), (omissible) : The name of the camera
 * `location` (point): The location of the camera in the world
 * `look_at` (point): The location that the camera is looking
 * `up_vector` (point): The up-vector of the camera. 
+ 	
+#### Definition
+
+`camera` allows the modeler to define a camera. The display will then be able to choose among the camera defined (either within this statement or globally in GAMA) in a dynamic way.
 
 #### Usages
     
 * See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [display_population](#display_population), 
-
 
 #### Embedments
 
@@ -691,20 +669,19 @@ Displays in the console the duration in ms of the execution of the statements in
 
 
 ### capture 
- 	
-#### Definition
-
-Allows an agent to capture other agent(s) as its micro-agent(s).
- 
 #### Facets 
   
 * **`target`** (any type in [agent, container]), (omissible) : an expression that is evaluated as an agent or a list of the agent to be captured
 * `as` (species): the species that the captured agent(s) will become, this is a micro-species of the calling agent's species
 * `returns` (a new identifier): a list of the newly captured agent(s) 
+ 	
+#### Definition
+
+Allows an agent to capture other agent(s) as its micro-agent(s).
 
 #### Usages
 
-* The preliminary for an agent A to capture an agent B as its micro-agent is that the A's species must defined a micro-species which is a sub-species of B's species (cf. [MultiLevelArchitecture#declaration-of-micro-species](micro-species)).
+* The preliminary for an agent A to capture an agent B as its micro-agent is that the A's species must defined a micro-species which is a sub-species of B's species (cf. [Species161#Nesting_species Nesting species]).
 
 ``` 
 species A { 
@@ -736,7 +713,6 @@ capture target: list (B) as: C;
     
 * See also: [release](#release), 
 
-
 #### Embedments
 
 * The `capture` statement is of type: **Sequence of statements or action**
@@ -749,18 +725,16 @@ capture target: list (B) as: C;
 
 
 ### catch 
+#### Facets 
+ 
  	
 #### Definition
 
 This statement cannot be used alone
- 
-#### Facets 
- 
 
 #### Usages
     
 * See also: [try](#try), 
-
 
 #### Embedments
 
@@ -774,11 +748,6 @@ This statement cannot be used alone
 
 
 ### chart 
- 	
-#### Definition
-
-`chart` allows modeler to display a chart: this enables to display specific values of the model at each iteration. GAMA can display various chart types: time series (series), pie charts (pie) and histograms (histogram).
- 
 #### Facets 
   
 * **`name`** (string), (omissible) : the identifier of the chart layer
@@ -826,6 +795,10 @@ This statement cannot be used alone
 * `y2_label` (string): the title for the second Y axis
 * `y2_log_scale` (boolean): use Log Scale for second Y axis
 * `y2_range` (any type in [float, int, point, list]): range of the second y-axis. Can be a number (which will set the axis total range) or a point (which will set the min and max of the axis). 
+ 	
+#### Definition
+
+`chart` allows modeler to display a chart: this enables to display specific values of the model at each iteration. GAMA can display various chart types: time series (series), pie charts (pie) and histograms (histogram).
 
 #### Usages
 
@@ -842,7 +815,6 @@ display chart_display {
     
 * See also: [display](#display), [agents](#agents), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), [quadtree](#quadtree), [display_population](#display_population), [text](#text), 
 
-
 #### Embedments
 
 * The `chart` statement is of type: **Layer**
@@ -855,11 +827,6 @@ display chart_display {
 
 
 ### conscious_contagion 
- 	
-#### Definition
-
-enables to directly add an emotion of a perceived specie if the perceived agent ges a patricular emotion.
- 
 #### Facets 
   
 * **`emotion_created`** (546706): the emotion that will be created with the contagion  
@@ -871,16 +838,20 @@ enables to directly add an emotion of a perceived specie if the perceived agent 
 * `receptivity` (float): The receptivity value of the current agent (between 0 and 1)
 * `threshold` (float): The threshold value to make the contagion
 * `when` (boolean): A boolean value to get the emotion only with a certain condition 
+ 	
+#### Definition
+
+enables to directly add an emotion of a perceived specie if the perceived agent ges a patricular emotion.
 
 #### Usages
 
 * Other examples of use: 
-``` 
+```
+ 
 conscious_contagion emotion_detected:fear emotion_created:fearConfirmed; 
 conscious_contagion emotion_detected:fear emotion_created:fearConfirmed charisma: 0.5 receptivity: 0.5;
 ``` 
   
-
 
 #### Embedments
 
@@ -894,11 +865,6 @@ conscious_contagion emotion_detected:fear emotion_created:fearConfirmed charisma
 
 
 ### coping 
- 	
-#### Definition
-
-enables to add or remove mantal states depending on the emotions of the agent, after the emotional engine and before the cognitive or normative engine.
- 
 #### Facets 
 
 * `name` (an identifier), (omissible) : The name of the rule
@@ -942,15 +908,19 @@ enables to add or remove mantal states depending on the emotions of the agent, a
 * `uncertainties` (list): The mandatory uncertainties
 * `uncertainty` (546704): The mandatory uncertainty
 * `when` (boolean):  
+ 	
+#### Definition
+
+enables to add or remove mantal states depending on the emotions of the agent, after the emotional engine and before the cognitive or normative engine.
 
 #### Usages
 
 * Other examples of use: 
-``` 
+```
+ 
 coping emotion: new_emotion("fear") when: flip(0.5) new_desire: new_predicate("test")
 ``` 
   
-
 
 #### Embedments
 
@@ -964,11 +934,6 @@ coping emotion: new_emotion("fear") when: flip(0.5) new_desire: new_predicate("t
 
 
 ### create 
- 	
-#### Definition
-
-Allows an agent to create `number` agents of species `species`, to create agents of species `species` from a shapefile or to create agents of species `species` from one or several localized entities (discretization of the localized entity geometries).
- 
 #### Facets 
 
 * `species` (any type in [species, agent]), (omissible) : an expression that evaluates to a species, the species of the agents to be created. In the case of simulations, the name 'simulation', which represents the current instance of simulation, can also be used as a proxy to their species
@@ -977,6 +942,10 @@ Allows an agent to create `number` agents of species `species`, to create agents
 * `number` (int): an expression that evaluates to an int, the number of created agents
 * `returns` (a new identifier): a new temporary variable name containing the list of created agents (a list, even if only one agent has been created)
 * `with` (map): an expression that evaluates to a map, for each pair the key is a species attribute and the value the assigned value 
+ 	
+#### Definition
+
+Allows an agent to create `number` agents of species `species`, to create agents of species `species` from a shapefile or to create agents of species `species` from one or several localized entities (discretization of the localized entity geometries).
 
 #### Usages
 
@@ -1052,7 +1021,6 @@ create species: a_species number: an_int;
 
 * If `number` equals 0 or species is not a species, the statement is ignored.
 
-
 #### Embedments
 
 * The `create` statement is of type: **Sequence of statements or action**
@@ -1065,11 +1033,6 @@ create species: a_species number: an_int;
 
 
 ### data 
- 	
-#### Definition
-
-This statement allows to describe the values that will be displayed on the chart.
- 
 #### Facets 
   
 * **`legend`** (string), (omissible) : The legend of the chart  
@@ -1087,9 +1050,12 @@ This statement allows to describe the values that will be displayed on the chart
 * `x_err_values` (any type in [float, list]): the X Error bar values to display. Has to be a List. Each element can be a number or a list with two values (low and high value)
 * `y_err_values` (any type in [float, list]): the Y Error bar values to display. Has to be a List. Each element can be a number or a list with two values (low and high value)
 * `y_minmax_values` (list): the Y MinMax bar values to display (BW charts). Has to be a List. Each element can be a number or a list with two values (low and high value) 
+ 	
+#### Definition
+
+This statement allows to describe the values that will be displayed on the chart.
 
 #### Usages
-
 
 
 #### Embedments
@@ -1104,11 +1070,6 @@ This statement allows to describe the values that will be displayed on the chart
 
 
 ### datalist 
- 	
-#### Definition
-
-add a list of series to a chart. The number of series can be dynamic (the size of the list changes each step). See Ant Foraging (Charts) model in ChartTest for examples.
- 
 #### Facets 
   
 * **`value`** (list): the values to display. Has to be a matrix, a list or a List of List. Each element can be a number (series/histogram) or a list with two values (XY chart)
@@ -1126,9 +1087,12 @@ add a list of series to a chart. The number of series can be dynamic (the size o
 * `x_err_values` (list): the X Error bar values to display. Has to be a List. Each element can be a number or a list with two values (low and high value)
 * `y_err_values` (list): the Y Error bar values to display. Has to be a List. Each element can be a number or a list with two values (low and high value)
 * `y_minmax_values` (list): the Y MinMax bar values to display (BW charts). Has to be a List. Each element can be a number or a list with two values (low and high value) 
+ 	
+#### Definition
+
+add a list of series to a chart. The number of series can be dynamic (the size of the list changes each step). See Ant Foraging (Charts) model in ChartTest for examples.
 
 #### Usages
-
 
 
 #### Embedments
@@ -1143,19 +1107,17 @@ add a list of series to a chart. The number of series can be dynamic (the size o
 
 
 ### default 
+#### Facets 
+
+* `value` (any type), (omissible) : The value or values this statement tries to match 
  	
 #### Definition
 
 Used in a switch match structure, the block prefixed by default is executed only if no other block has matched (otherwise it is not).
- 
-#### Facets 
-
-* `value` (any type), (omissible) : The value or values this statement tries to match 
 
 #### Usages
     
 * See also: [switch](#switch), [match](#match), 
-
 
 #### Embedments
 
@@ -1169,11 +1131,6 @@ Used in a switch match structure, the block prefixed by default is executed only
 
 
 ### diffuse 
- 	
-#### Definition
-
-This statements allows a value to diffuse among a species on agents (generally on a grid) depending on a given diffusion matrix.
- 
 #### Facets 
   
 * **`var`** (an identifier), (omissible) : the variable to be diffused  
@@ -1188,6 +1145,10 @@ This statements allows a value to diffuse among a species on agents (generally o
 * `proportion` (float): a diffusion rate
 * `radius` (int): a diffusion radius (in number of cells from the center)
 * `variation` (float): an absolute value to decrease at each neighbors 
+ 	
+#### Definition
+
+This statements allows a value to diffuse among a species on agents (generally on a grid) depending on a given diffusion matrix.
 
 #### Usages
 
@@ -1214,7 +1175,6 @@ diffuse var: phero on: cells proportion: 1/9 radius: 1;
 
 
 
-
 #### Embedments
 
 * The `diffuse` statement is of type: **Single statement**
@@ -1227,11 +1187,6 @@ diffuse var: phero on: cells proportion: 1/9 radius: 1;
 
 
 ### display 
- 	
-#### Definition
-
-A display refers to a independent and mobile part of the interface that can display species, images, texts or charts.
- 
 #### Facets 
   
 * **`name`** (a label), (omissible) : the identifier of the display
@@ -1260,6 +1215,10 @@ A display refers to a independent and mobile part of the interface that can disp
 * `virtual` (boolean): Declaring a display as virtual makes it invisible on screen, and only usable for display inheritance
 * `z_far` (float): Set the distances to the far depth clipping planes. Must be positive.
 * `z_near` (float): Set the distances to the near depth clipping planes. Must be positive. 
+ 	
+#### Definition
+
+A display refers to a independent and mobile part of the interface that can display species, images, texts or charts.
 
 #### Usages
 
@@ -1281,7 +1240,6 @@ display gridWithElevationTriangulated type: opengl ambient_light: 100 {
 
 
 
-
 #### Embedments
 
 * The `display` statement is of type: **Output**
@@ -1294,11 +1252,6 @@ display gridWithElevationTriangulated type: opengl ambient_light: 100 {
 
 
 ### display_grid 
- 	
-#### Definition
-
-`display_grid` is used using the `grid` keyword. It allows the modeler to display in an optimized way all cell agents of a grid (i.e. all agents of a species having a grid topology).
- 
 #### Facets 
   
 * **`species`** (species), (omissible) : the species of the agents in the grid
@@ -1314,6 +1267,10 @@ display gridWithElevationTriangulated type: opengl ambient_light: 100 {
 * `texture` (file): Either file  containing the texture image to be applied on the grid or, if not specified, the use of the image composed by the colors of the cells
 * `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency)
 * `triangulation` (boolean): specifies whther the cells will be triangulated: if it is false, they will be displayed as horizontal squares at a given elevation, whereas if it is true, cells will be triangulated and linked to neighbors in order to have a continuous surface (false by default) 
+ 	
+#### Definition
+
+`display_grid` is used using the `grid` keyword. It allows the modeler to display in an optimized way all cell agents of a grid (i.e. all agents of a species having a grid topology).
 
 #### Usages
 
@@ -1337,7 +1294,6 @@ display my_display {
     
 * See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [image](#image), [overlay](#overlay), [display_population](#display_population), 
 
-
 #### Embedments
 
 * The `display_grid` statement is of type: **Layer**
@@ -1350,11 +1306,6 @@ display my_display {
 
 
 ### display_population 
- 	
-#### Definition
-
-The `display_population` statement is used using the `species keyword`. It allows modeler to display all the agent of a given species in the current display. In particular, modeler can choose the aspect used to display them.
- 
 #### Facets 
   
 * **`species`** (species), (omissible) : the species to be displayed
@@ -1366,6 +1317,10 @@ The `display_population` statement is used using the `species keyword`. It allow
 * `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
 * `trace` (any type in [boolean, int]): Allows to aggregate the visualization of agents at each timestep on the display. Default is false. If set to an int value, only the last n-th steps will be visualized. If set to true, no limit of timesteps is applied.
 * `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency) 
+ 	
+#### Definition
+
+The `display_population` statement is used using the `species keyword`. It allows modeler to display all the agent of a given species in the current display. In particular, modeler can choose the aspect used to display them.
 
 #### Usages
 
@@ -1402,7 +1357,6 @@ display my_display type: opengl{
     
 * See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), 
 
-
 #### Embedments
 
 * The `display_population` statement is of type: **Layer**
@@ -1415,16 +1369,15 @@ display my_display type: opengl{
 
 
 ### do 
- 	
-#### Definition
-
-Allows the agent to execute an (built-in or defined by the modeler) action. For a list of built-in actions available in every species, see [RegularSpecies#built-in-actions](the regular species page); for the built-in action available in the `world` agent, see the [GlobalSpecies#built-in-actions](the global species page); for the actions defined by the different skills, see this [BuiltInSkills](page dedicated to skills). Finally, see [DefiningActionsAndBehaviors#action](this page showing to know how to declare custom actions).
- 
 #### Facets 
   
 * **`action`** (an identifier), (omissible) : the name of an action or a primitive
 * `internal_function` (any type): 
 * `with` (map): a map expression containing the parameters of the action 
+ 	
+#### Definition
+
+Allows the agent to execute an action or a primitive.  For a list of primitives available in every species, see this [BuiltIn161 page]; for the list of primitives defined by the different skills, see this [Skills161 page]. Finally, see this [Species161 page] to know how to declare custom actions.
 
 #### Usages
 
@@ -1484,7 +1437,6 @@ do name_of_action_or_primitive {
 
 
 
-
 #### Embedments
 
 * The `do` statement is of type: **Single statement**
@@ -1497,30 +1449,29 @@ do name_of_action_or_primitive {
 
 
 ### draw 
+#### Facets 
+
+* `geometry` (any type), (omissible) : any type of data (it can be geometry, image, text)
+* `anchor` (point): Only used when perspective: true in OpenGL. The anchor point of the location with respect to the envelope of the text to draw, can take one of the following values: #center, #top_left, #left_center, #bottom_left, #bottom_center, #bottom_right, #right_center, #top_right, #top_center; or any point between {0,0} (#bottom_left) and {1,1} (#top_right)
+* `at` (point): location where the shape/text/icon is drawn
+* `begin_arrow` (any type in [int, float]): the size of the arrow, located at the beginning of the drawn geometry
+* `border` (any type in [rgb, boolean]): if used with a color, represents the color of the geometry border. If set to false, expresses that no border should be drawn. If not set, the borders will be drawn using the color of the geometry.
+* `color` (any type in [rgb, container]): the color to use to display the object. In case of images, will try to colorize it. You can also pass a list of colors : in that case, each color will be matched to its corresponding vertex.
+* `depth` (float): (only if the display type is opengl) Add an artificial depth to the geometry previously defined (a line becomes a plan, a circle becomes a cylinder, a square becomes a cube, a polygon becomes a polyhedron with height equal to the depth value). Note: This only works if the geometry is not a point
+* `empty` (boolean): a condition specifying whether the geometry is empty or full
+* `end_arrow` (any type in [int, float]): the size of the arrow, located at the end of the drawn geometry
+* `font` (any type in [19, string]): the font used to draw the text, if any. Applying this facet to geometries or images has no effect. You can construct here your font with the operator "font". ex : font:font("Helvetica", 20 , #plain)
+* `lighted` (boolean): Whether the object should be lighted or not (only applicable in the context of opengl displays)
+* `material` (25): Set a particular material to the object (only if you use it in an "opengl2" display).
+* `perspective` (boolean): Whether to render the text in perspective or facing the user. Default is true.
+* `rotate` (any type in [float, int, pair]): orientation of the shape/text/icon; can be either an int/float (angle) or a pair float::point (angle::rotation axis). The rotation axis, when expressed as an angle, is by defaut {0,0,1}
+* `size` (any type in [float, point]): Size of the shape/icon/image to draw, expressed as a bounding box (width, height, depth; if expressed as a float, represents the box as a cube). Does not apply to texts: use a font with the required size instead
+* `texture` (any type in [string, list, file]): the texture(s) that should be applied to the geometry. Either a path to a file or a list of paths
+* `width` (float): The line width to use for drawing this object 
  	
 #### Definition
 
 `draw` is used in an aspect block to express how agents of the species will be drawn. It is evaluated each time the agent has to be drawn. It can also be used in the graphics block.
- 
-#### Facets 
-
-* `geometry` (any type), (omissible) : any type of data (it can be geometry, image, text)
-* `anchor` (point): Only used when perspective: true in OpenGL. The anchor point of the location with respect to the envelope of the text to draw, can take one of the following values: `#center`, `#top_left`, `#left_center`, `#bottom_left`, `#bottom_center`, `#bottom_right`, `#right_center`, `#top_right`, `#top_center`; or any point between `{0,0}` (`#bottom_left`) and `{1,1}` (`#top_right`)
-* `at` (point): location where the shape/text/icon is drawn
-* `begin_arrow` (any type in [int, float]): the size of the arrow, located at the beginning of the drawn geometry
-* `border` (any type in [rgb, boolean]): if used with a color, represents the color of the geometry border. If set to false, expresses that no border should be drawn. If not set, the borders will be drawn using the color of the geometry.
-* `color` (any type in [rgb, container]): the color to use to display the object. In case of images, will try to colorize it. You can also pass a list of colors: in that case, each color will be matched to its corresponding vertex.
-* `depth` (float): (only if the display type is opengl) Add an artificial depth to the geometry previously defined (a line becomes a plan, a circle becomes a cylinder, a square becomes a cube, a polygon becomes a polyhedron with height equal to the depth value). Note: This only works if the geometry is not a point
-* `empty` (boolean): a condition specifying whether the geometry is empty or full
-* `end_arrow` (any type in [int, float]): the size of the arrow, located at the end of the drawn geometry
-* `font` (any type in [19, string]): the font used to draw the text, if any. Applying this facet to geometries or images has no effect. You can construct here your font with the operator "font". ex : `font: font("Helvetica", 20 , #plain)`
-* `lighted` (boolean): Whether the object should be lighted or not (only applicable in the context of opengl displays)
-* `material` (25): Set a particular material to the object (only if you use it in an "opengl2" display).
-* `perspective` (boolean): Whether to render the text in perspective or facing the user. Default is true.
-* `rotate` (any type in [float, int, pair]): orientation of the shape/text/icon; can be either an int/float (angle) or a pair float::point (angle::rotation axis). The rotation axis, when expressed as an angle, is by defaut `{0,0,1}`
-* `size` (any type in [float, point]): Size of the shape/icon/image to draw, expressed as a bounding box (width, height, depth; if expressed as a float, represents the box as a cube). Does not apply to texts: use a font with the required size instead
-* `texture` (any type in [string, list, file]): the texture(s) that should be applied to the geometry. Either a path to a file or a list of paths
-* `width` (float): The line width to use for drawing this object 
 
 #### Usages
 
@@ -1555,7 +1506,6 @@ aspect arrowAspect {
 
 
 
-
 #### Embedments
 
 * The `draw` statement is of type: **Single statement**
@@ -1568,18 +1518,16 @@ aspect arrowAspect {
 
 
 ### else 
+#### Facets 
+ 
  	
 #### Definition
 
 This statement cannot be used alone
- 
-#### Facets 
- 
 
 #### Usages
     
 * See also: [if](#if), 
-
 
 #### Embedments
 
@@ -1593,11 +1541,6 @@ This statement cannot be used alone
 
 
 ### emotional_contagion 
- 	
-#### Definition
-
-enables to make conscious or unconscious emotional contagion
- 
 #### Facets 
   
 * **`emotion_detected`** (546706): the emotion that will start the contagion
@@ -1609,17 +1552,21 @@ enables to make conscious or unconscious emotional contagion
 * `receptivity` (float): The receptivity value of the current agent (between 0 and 1)
 * `threshold` (float): The threshold value to make the contagion
 * `when` (boolean): A boolean value to get the emotion only with a certain condition 
+ 	
+#### Definition
+
+enables to make conscious or unconscious emotional contagion
 
 #### Usages
 
 * Other examples of use: 
-``` 
+```
+ 
 emotional_contagion emotion_detected:fearConfirmed; 
 emotional_contagion emotion_detected:fear emotion_created:fearConfirmed; 
 emotional_contagion emotion_detected:fear emotion_created:fearConfirmed charisma: 0.5 receptivity: 0.5;
 ``` 
   
-
 
 #### Embedments
 
@@ -1633,11 +1580,6 @@ emotional_contagion emotion_detected:fear emotion_created:fearConfirmed charisma
 
 
 ### enforcement 
- 	
-#### Definition
-
-applay a sanction if the norm specified is violated, or a reward if the norm is applied by the perceived agent
- 
 #### Facets 
 
 * `name` (an identifier), (omissible) : the identifier of the enforcement
@@ -1647,15 +1589,19 @@ applay a sanction if the norm specified is violated, or a reward if the norm is 
 * `reward` (string): The positive sanction to apply if the norm has been followed
 * `sanction` (string): The sanction to apply if the norm is violated
 * `when` (boolean): A boolean value to enforce only with a certain condition 
+ 	
+#### Definition
+
+applay a sanction if the norm specified is violated, or a reward if the norm is applied by the perceived agent
 
 #### Usages
 
 * Other examples of use: 
-``` 
+```
+ 
 focus var:speed /*where speed is a variable from a species that is being perceived*/
 ``` 
   
-
 
 #### Embedments
 
@@ -1669,13 +1615,12 @@ focus var:speed /*where speed is a variable from a species that is being perceiv
 
 
 ### enter 
+#### Facets 
+ 
  	
 #### Definition
 
 In an FSM architecture, `enter` introduces a sequence of statements to execute upon entering a state.
- 
-#### Facets 
- 
 
 #### Usages
 
@@ -1693,7 +1638,6 @@ In an FSM architecture, `enter` introduces a sequence of statements to execute u
     
 * See also: [state](#state), [exit](#exit), [transition](#transition), 
 
-
 #### Embedments
 
 * The `enter` statement is of type: **Sequence of statements or action**
@@ -1706,11 +1650,6 @@ In an FSM architecture, `enter` introduces a sequence of statements to execute u
 
 
 ### equation 
- 	
-#### Definition
-
-The equation statement is used to create an equation system from several single equations.
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : the equation identifier
@@ -1718,6 +1657,10 @@ The equation statement is used to create an equation system from several single 
 * `simultaneously` (list): a list of species containing a system of equations (all systems will be solved simultaneously)
 * `type` (an identifier), takes values in: {SI, SIS, SIR, SIRS, SEIR, LV}: the choice of one among classical models (SI, SIS, SIR, SIRS, SEIR, LV)
 * `vars` (list): the list of variables used in predefined equation systems 
+ 	
+#### Definition
+
+The equation statement is used to create an equation system from several single equations.
 
 #### Usages
 
@@ -1734,7 +1677,7 @@ equation SI {
 ```
 
 
-* If the type: facet is used, a predefined equation system is defined using variables vars: and parameters params: in the right order. All possible predefined equation systems are the following ones (see [Equations](the equation-related page) for precise definition of each classical equation system): 
+* If the type: facet is used, a predefined equation system is defined using variables vars: and parameters params: in the right order. All possible predefined equation systems are the following ones (see [EquationPresentation161 EquationPresentation161] for precise definition of each classical equation system): 
 
 ``` 
 equation eqSI type: SI vars: [S,I,t] params: [N,beta]; 
@@ -1749,7 +1692,6 @@ equation eqLV type: LV vars: [x,y,t] params: [alpha,beta,delta,gamma] ;
 * If the simultaneously: facet is used, system of all the agents will be solved simultaneously.    
 * See also: [=](#=), [solve](#solve), 
 
-
 #### Embedments
 
 * The `equation` statement is of type: **Sequence of statements or action**
@@ -1762,14 +1704,13 @@ equation eqLV type: LV vars: [x,y,t] params: [alpha,beta,delta,gamma] ;
 
 
 ### error 
+#### Facets 
+  
+* **`message`** (string), (omissible) : the message to display in the error. 
  	
 #### Definition
 
 The statement makes the agent output an error dialog (if the simulation contains a user interface). Otherwise displays the error in the console.
- 
-#### Facets 
-  
-* **`message`** (string), (omissible) : the message to display in the error. 
 
 #### Usages
 
@@ -1778,7 +1719,6 @@ The statement makes the agent output an error dialog (if the simulation contains
 ``` 
 error 'This is an error raised by ' + self;
 ```
-
 
 
 
@@ -1794,17 +1734,16 @@ error 'This is an error raised by ' + self;
 
 
 ### event 
- 	
-#### Definition
-
-`event` allows to interact with the simulation by capturing mouse or key events and doing an action. This action needs to be defined in 'global' or in the current experiment, without any arguments. The location of the mouse in the world can be retrieved in this action with the pseudo-constant #user_location
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : the type of event captured: can be  "mouse_up", "mouse_down", "mouse_move", "mouse_exit", "mouse_enter" or a character  
 * **`action`** (26): Either a block of statements to execute in the context of the experiment or the identifier of the action to be executed in the context of the simulation. This action needs to be defined in 'global' or in the current experiment, without any arguments. The location of the mouse in the world can be retrieved in this action with the pseudo-constant #user_location
 * `type` (string): Type of peripheric used to generate events. Defaults to 'default', which encompasses keyboard and mouse
 * `unused` (an identifier), takes values in: {mouse_up, mouse_down, mouse_move, mouse_enter, mouse_exit}: an unused facet that serves only for the purpose of declaring the string values 
+ 	
+#### Definition
+
+`event` allows to interact with the simulation by capturing mouse or key events and doing an action. This action needs to be defined in 'global' or in the current experiment, without any arguments. The location of the mouse in the world can be retrieved in this action with the pseudo-constant #user_location
 
 #### Usages
 
@@ -1838,7 +1777,6 @@ experiment Simple type:gui {
     
 * See also: [display](#display), [agents](#agents), [chart](#chart), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), [display_population](#display_population), 
 
-
 #### Embedments
 
 * The `event` statement is of type: **Layer**
@@ -1851,17 +1789,16 @@ experiment Simple type:gui {
 
 
 ### exhaustive 
- 	
-#### Definition
-
-This is the standard batch method. The exhaustive mode is defined by default when there is no method element present in the batch section. It explores all the combination of parameter values in a sequential way. See [BatchExperiments](the batch dedicated page).
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only
 * `aggregation` (a label), takes values in: {min, max}: The aggregation method to use (either min or max)
 * `maximize` (float): the value the algorithm tries to maximize
 * `minimize` (float): the value the algorithm tries to minimize 
+ 	
+#### Definition
+
+This is the standard batch method. The exhaustive mode is defined by default when there is no method element present in the batch section. It explores all the combination of parameter values in a sequential way. See [batch161 the batch dedicated page].
 
 #### Usages
 
@@ -1880,7 +1817,6 @@ method exhaustive maximize: food_gathered;
 
 
 
-
 #### Embedments
 
 * The `exhaustive` statement is of type: **Batch method**
@@ -1893,13 +1829,12 @@ method exhaustive maximize: food_gathered;
 
 
 ### exit 
+#### Facets 
+ 
  	
 #### Definition
 
 In an FSM architecture, `exit` introduces a sequence of statements to execute right before exiting the state.
- 
-#### Facets 
- 
 
 #### Usages
 
@@ -1920,7 +1855,6 @@ In an FSM architecture, `exit` introduces a sequence of statements to execute ri
     
 * See also: [enter](#enter), [state](#state), [transition](#transition), 
 
-
 #### Embedments
 
 * The `exit` statement is of type: **Sequence of statements or action**
@@ -1933,11 +1867,6 @@ In an FSM architecture, `exit` introduces a sequence of statements to execute ri
 
 
 ### experiment 
- 	
-#### Definition
-
-Declaration of a particular type of agent that can manage simulations
- 
 #### Facets 
   
 * **`name`** (a label), (omissible) : identifier of the experiment  
@@ -1956,9 +1885,12 @@ Declaration of a particular type of agent that can manage simulations
 * `skills` (list): 
 * `until` (boolean): In the case of a batch experiment, an expression that will be evaluated to know when a simulation should be terminated
 * `virtual` (boolean): whether the experiment is virtual (cannot be instantiated, but only used as a parent, false by default) 
+ 	
+#### Definition
+
+Declaration of a particular type of agent that can manage simulations
 
 #### Usages
-
 
 
 #### Embedments
@@ -1973,11 +1905,6 @@ Declaration of a particular type of agent that can manage simulations
 
 
 ### focus 
- 	
-#### Definition
-
-enables to directly add a belief from the variable of a perceived specie.
- 
 #### Facets 
 
 * `agent_cause` (agent): the agentCause value of the created belief (can be nil
@@ -1994,15 +1921,19 @@ enables to directly add a belief from the variable of a perceived specie.
 * `uncertainty` (546704): The predicate to focus on the uncertainties of the other agent
 * `var` (any type in [any type, list, container]): the variable of the perceived agent you want to add to your beliefs
 * `when` (boolean): A boolean value to focus only with a certain condition 
+ 	
+#### Definition
+
+enables to directly add a belief from the variable of a perceived specie.
 
 #### Usages
 
 * Other examples of use: 
-``` 
+```
+ 
 focus var:speed /*where speed is a variable from a species that is being perceived*/
 ``` 
   
-
 
 #### Embedments
 
@@ -2016,14 +1947,13 @@ focus var:speed /*where speed is a variable from a species that is being perceiv
 
 
 ### focus_on 
+#### Facets 
+  
+* **`value`** (any type), (omissible) : The agent, list of agents, geometry to focus on 
  	
 #### Definition
 
 Allows to focus on the passed parameter in all available displays. Passing 'nil' for the parameter will make all screens return to their normal zoom
- 
-#### Facets 
-  
-* **`value`** (any type), (omissible) : The agent, list of agents, geometry to focus on 
 
 #### Usages
 
@@ -2032,7 +1962,6 @@ Allows to focus on the passed parameter in all available displays. Passing 'nil'
 ``` 
 focus_on my_species(0);
 ```
-
 
 
 
@@ -2048,11 +1977,6 @@ focus_on my_species(0);
 
 
 ### genetic 
- 	
-#### Definition
-
-This is a simple implementation of Genetic Algorithms (GA). See the wikipedia article and [BatchExperiments](the batch dedicated page). The principle of the GA is to search an optimal solution by applying evolution operators on an initial population of solutions. There are three types of evolution operators: crossover, mutation and selection. Different techniques can be applied for this selection. Most of them are based on the solution quality (fitness).
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of this method. For internal use only
@@ -2066,6 +1990,10 @@ This is a simple implementation of Genetic Algorithms (GA). See the wikipedia ar
 * `nb_prelim_gen` (int): number of random populations used to build the initial population
 * `pop_dim` (int): size of the population (number of individual solutions)
 * `stochastic_sel` (boolean): if true, use a stochastic selection algorithm (roulette) rather a determistic one (keep the best solutions) 
+ 	
+#### Definition
+
+This is a simple implementation of Genetic Algorithms (GA). See the wikipedia article and [batch161 the batch dedicated page]. The principle of the GA is to search an optimal solution by applying evolution operators on an initial population of solutions. There are three types of evolution operators: crossover, mutation and selection. Different techniques can be applied for this selection. Most of them are based on the solution quality (fitness).
 
 #### Usages
 
@@ -2084,7 +2012,6 @@ method genetic maximize: food_gathered pop_dim: 5 crossover_prob: 0.7 mutation_p
 
 
 
-
 #### Embedments
 
 * The `genetic` statement is of type: **Batch method**
@@ -2097,11 +2024,6 @@ method genetic maximize: food_gathered pop_dim: 5 crossover_prob: 0.7 mutation_p
 
 
 ### graphics 
- 	
-#### Definition
-
-`graphics` allows the modeler to freely draw shapes/geometries/texts in a display without having to define a species. It works exactly like a species [RegularSpecies#the-aspect-statement](aspect): the [Statements#draw](draw statement) can be used in the same way.
- 
 #### Facets 
 
 * `name` (a label), (omissible) : the human readable title of the graphics
@@ -2111,6 +2033,10 @@ method genetic maximize: food_gathered pop_dim: 5 crossover_prob: 0.7 mutation_p
 * `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
 * `trace` (any type in [boolean, int]): Allows to aggregate the visualization at each timestep on the display. Default is false. If set to an int value, only the last n-th steps will be visualized. If set to true, no limit of timesteps is applied.
 * `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency) 
+ 	
+#### Definition
+
+`graphics` allows the modeler to freely draw shapes/geometries/texts without having to define a species. It works exactly like a species [Aspect161 aspect]: the draw statement can be used in the same way.
 
 #### Usages
 
@@ -2128,7 +2054,6 @@ display my_display {
     
 * See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), [display_population](#display_population), 
 
-
 #### Embedments
 
 * The `graphics` statement is of type: **Layer**
@@ -2141,15 +2066,14 @@ display my_display {
 
 
 ### highlight 
- 	
-#### Definition
-
-Allows to highlight the agent passed in parameter in all available displays, optionaly setting a color. Passing 'nil' for the agent will remove the current highlight
- 
 #### Facets 
   
 * **`value`** (agent), (omissible) : The agent to hightlight
 * `color` (rgb): An optional color to highlight the agent. Note that this color will become the default color for further higlight operations 
+ 	
+#### Definition
+
+Allows to highlight the agent passed in parameter in all available displays, optionaly setting a color. Passing 'nil' for the agent will remove the current highlight
 
 #### Usages
 
@@ -2158,7 +2082,6 @@ Allows to highlight the agent passed in parameter in all available displays, opt
 ``` 
 highlight my_species(0) color: #blue;
 ```
-
 
 
 
@@ -2174,11 +2097,6 @@ highlight my_species(0) color: #blue;
 
 
 ### hill_climbing 
- 	
-#### Definition
-
-This algorithm is an implementation of the Hill Climbing algorithm. See the wikipedia article and [BatchExperiments](the batch dedicated page).
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only
@@ -2186,6 +2104,10 @@ This algorithm is an implementation of the Hill Climbing algorithm. See the wiki
 * `iter_max` (int): number of iterations
 * `maximize` (float): the value the algorithm tries to maximize
 * `minimize` (float): the value the algorithm tries to minimize 
+ 	
+#### Definition
+
+This algorithm is an implementation of the Hill Climbing algorithm. See the wikipedia article and [batch161 the batch dedicated page].
 
 #### Usages
 
@@ -2204,7 +2126,6 @@ method hill_climbing iter_max: 50 maximize : food_gathered;
 
 
 
-
 #### Embedments
 
 * The `hill_climbing` statement is of type: **Batch method**
@@ -2217,14 +2138,13 @@ method hill_climbing iter_max: 50 maximize : food_gathered;
 
 
 ### if 
+#### Facets 
+  
+* **`condition`** (boolean), (omissible) : A boolean expression: the condition that is evaluated. 
  	
 #### Definition
 
 Allows the agent to execute a sequence of statements if and only if the condition evaluates to true.
- 
-#### Facets 
-  
-* **`condition`** (boolean), (omissible) : A boolean expression: the condition that is evaluated. 
 
 #### Usages
 
@@ -2279,7 +2199,6 @@ else {
 
 
 
-
 #### Embedments
 
 * The `if` statement is of type: **Sequence of statements or action**
@@ -2292,11 +2211,6 @@ else {
 
 
 ### image 
- 	
-#### Definition
-
-`image` allows modeler to display an image (e.g. as background of a simulation). Note that this image will not be dynamically changed or moved in OpenGL, unless the refresh: facet is set to true.
- 
 #### Facets 
 
 * `name` (any type in [string, file]), (omissible) : Human readable title of the image layer
@@ -2307,6 +2221,10 @@ else {
 * `refresh` (boolean): (openGL only) specify whether the image display is refreshed or not. (false by default, true should be used in cases of images that are modified over the simulation)
 * `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
 * `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency) 
+ 	
+#### Definition
+
+`image` allows modeler to display an image (e.g. as background of a simulation). Note that this image will not be dynamically changed or moved in OpenGL, unless the refresh: facet is set to true.
 
 #### Usages
 
@@ -2350,7 +2268,6 @@ display my_display {
     
 * See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [overlay](#overlay), [display_population](#display_population), 
 
-
 #### Embedments
 
 * The `image` statement is of type: **Layer**
@@ -2363,11 +2280,6 @@ display my_display {
 
 
 ### inspect 
- 	
-#### Definition
-
-`inspect` (and `browse`) statements allows modeler to inspect a set of agents, in a table with agents and all their attributes or an agent inspector per agent, depending on the type: chosen. Modeler can choose which attributes to display. When `browse` is used, type: default value is table, whereas when`inspect` is used, type: default value is agent.
- 
 #### Facets 
   
 * **`name`** (any type), (omissible) : the identifier of the inspector
@@ -2375,6 +2287,10 @@ display my_display {
 * `refresh` (boolean): Indicates the condition under which this output should be refreshed (default is true)
 * `type` (an identifier), takes values in: {agent, table}: the way to inspect agents: in a table, or a set of inspectors
 * `value` (any type): the set of agents to inspect, could be a species, a list of agents or an agent 
+ 	
+#### Definition
+
+`inspect` (and `browse`) statements allows modeler to inspect a set of agents, in a table with agents and all their attributes or an agent inspector per agent, depending on the type: chosen. Modeler can choose which attributes to display. When `browse` is used, type: default value is table, whereas when`inspect` is used, type: default value is agent.
 
 #### Usages
 
@@ -2383,7 +2299,6 @@ display my_display {
 ``` 
 inspect "my_inspector" value: ant attributes: ["name", "location"];
 ```
-
 
 
 
@@ -2399,11 +2314,6 @@ inspect "my_inspector" value: ant attributes: ["name", "location"];
 
 
 ### law 
- 	
-#### Definition
-
-enables to add a desire or a belief or to remove a belief, a desire or an intention if the agent gets the belief or/and desire or/and condition mentioned.
- 
 #### Facets 
 
 * `name` (an identifier), (omissible) : The name of the law
@@ -2417,15 +2327,19 @@ enables to add a desire or a belief or to remove a belief, a desire or an intent
 * `strength` (any type in [float, int]): The stregth of the mental state created
 * `threshold` (float): Threshold linked to the obedience value.
 * `when` (boolean):  
+ 	
+#### Definition
+
+enables to add a desire or a belief or to remove a belief, a desire or an intention if the agent gets the belief or/and desire or/and condition mentioned.
 
 #### Usages
 
 * Other examples of use: 
-``` 
+```
+ 
 rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("test")
 ``` 
   
-
 
 #### Embedments
 
@@ -2439,11 +2353,6 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
 
 
 ### layout 
- 	
-#### Definition
-
-Represents the layout of the display views of simulations and experiments
- 
 #### Facets 
 
 * `value` (any type), (omissible) : Either #none, to indicate that no layout will be imposed, or one of the four possible predefined layouts: #stack, #split, #horizontal or #vertical. This layout will be applied to both experiment and simulation display views. In addition, it is possible to define a custom layout using the horizontal() and vertical() operators
@@ -2455,6 +2364,10 @@ Represents the layout of the display views of simulations and experiments
 * `tabs` (boolean): Whether the displays should show their tab or not
 * `toolbars` (boolean): Whether the displays should show their toolbar or not
 * `tray` (boolean): Whether the bottom tray is visible or not (true by default) 
+ 	
+#### Definition
+
+Represents the layout of the display views of simulations and experiments
 
 #### Usages
 
@@ -2463,7 +2376,6 @@ Represents the layout of the display views of simulations and experiments
 ``` 
 layout horizontal([vertical([0::5000,1::5000])::5000,vertical([2::5000,3::5000])::5000]) tabs: false;
 ```
-
 
 
 
@@ -2479,11 +2391,6 @@ layout horizontal([vertical([0::5000,1::5000])::5000,vertical([2::5000,3::5000])
 
 
 ### let 
- 	
-#### Definition
-
-Allows to declare a temporary variable of the specified type and to initialize it with a value
- 
 #### Facets 
   
 * **`name`** (a new identifier), (omissible) : The name of the variable declared
@@ -2491,9 +2398,12 @@ Allows to declare a temporary variable of the specified type and to initialize i
 * `of` (a datatype identifier): The type of the contents if this declaration concerns a container
 * `type` (a datatype identifier): The type of the variable
 * `value` (any type): The value assigned to this variable 
+ 	
+#### Definition
+
+Allows to declare a temporary variable of the specified type and to initialize it with a value
 
 #### Usages
-
 
 
 #### Embedments
@@ -2508,11 +2418,6 @@ Allows to declare a temporary variable of the specified type and to initialize i
 
 
 ### light 
- 	
-#### Definition
-
-`light` allows to define diffusion lights in your 3D display.
- 
 #### Facets 
   
 * **`id`** (int), (omissible) : a number from 1 to 7 to specify which light we are using
@@ -2526,6 +2431,10 @@ Allows to declare a temporary variable of the specified type and to initialize i
 * `spot_angle` (float): the angle of the spot light in degree (only for spot light). (default value : 45)
 * `type` (a label): the type of light to create. A value among {point, direction, spot}. (default value : direction)
 * `update` (boolean): specify if the light has to be updated. (default value : true). 
+ 	
+#### Definition
+
+`light` allows to define diffusion lights in your 3D display.
 
 #### Usages
 
@@ -2540,7 +2449,6 @@ light 3 type:point direction:{1,1,-1} color:255 draw_light:true update:false
     
 * See also: [display](#display), 
 
-
 #### Embedments
 
 * The `light` statement is of type: **Layer**
@@ -2553,11 +2461,6 @@ light 3 type:point direction:{1,1,-1} color:255 draw_light:true update:false
 
 
 ### loop 
- 	
-#### Definition
-
-Allows the agent to perform the same set of statements either a fixed number of times, or while a condition is true, or by progressing in a collection of elements or along an interval of integers. Be aware that there are no prevention of infinite loops. As a consequence, open loops should be used with caution, as one agent may block the execution of the whole model.
- 
 #### Facets 
 
 * `name` (a new identifier), (omissible) : a temporary variable name
@@ -2567,6 +2470,10 @@ Allows the agent to perform the same set of statements either a fixed number of 
 * `times` (int): an int expression
 * `to` (int): an int expression
 * `while` (boolean): a boolean expression 
+ 	
+#### Definition
+
+Allows the agent to perform the same set of statements either a fixed number of times, or while a condition is true, or by progressing in a collection of elements or along an interval of integers. Be aware that there are no prevention of infinite loops. As a consequence, open loops should be used with caution, as one agent may block the execution of the whole model.
 
 #### Usages
 
@@ -2638,7 +2545,6 @@ loop i from: 0 to: length (the_list) - 1 {
 
 
 
-
 #### Embedments
 
 * The `loop` statement is of type: **Sequence of statements or action**
@@ -2651,14 +2557,13 @@ loop i from: 0 to: length (the_list) - 1 {
 
 
 ### match 
+#### Facets 
+
+* `value` (any type), (omissible) : The value or values this statement tries to match 
  	
 #### Definition
 
 In a switch...match structure, the value of each match block is compared to the value in the switch. If they match, the embedded statement set is executed. Three kinds of match can be used
- 
-#### Facets 
-
-* `value` (any type), (omissible) : The value or values this statement tries to match 
 
 #### Usages
 
@@ -2694,7 +2599,6 @@ switch 3 {
     
 * See also: [switch](#switch), [default](#default), 
 
-
 #### Embedments
 
 * The `match` statement is of type: **Sequence of statements or action**
@@ -2707,16 +2611,15 @@ switch 3 {
 
 
 ### migrate 
- 	
-#### Definition
-
-This command permits agents to migrate from one population/species to another population/species and stay in the same host after the migration. Species of source agents and target species respect the following constraints: (i) they are "peer" species (sharing the same direct macro-species), (ii) they have sub-species vs. parent-species relationship.
- 
 #### Facets 
   
 * **`source`** (any type in [agent, species, container, an identifier]), (omissible) : can be an agent, a list of agents, a agent's population to be migrated  
 * **`target`** (species): target species/population that source agent(s) migrate to.
 * `returns` (a new identifier): the list of returned agents in a new local variable 
+ 	
+#### Definition
+
+This command permits agents to migrate from one population/species to another population/species and stay in the same host after the migration. Species of source agents and target species respect the following constraints: (i) they are "peer" species (sharing the same direct macro-species), (ii) they have sub-species vs. parent-species relationship.
 
 #### Usages
 
@@ -2728,7 +2631,6 @@ migrate ball_in_group target: ball_in_cloud;
 
     
 * See also: [capture](#capture), [release](#release), 
-
 
 #### Embedments
 
@@ -2742,17 +2644,16 @@ migrate ball_in_group target: ball_in_cloud;
 
 
 ### monitor 
- 	
-#### Definition
-
-A monitor allows to follow the value of an arbitrary expression in GAML.
- 
 #### Facets 
   
 * **`name`** (a label), (omissible) : identifier of the monitor  
 * **`value`** (any type): expression that will be evaluated to be displayed in the monitor
 * `color` (rgb): Indicates the (possibly dynamic) color of this output (default is a light gray)
 * `refresh` (boolean): Indicates the condition under which this output should be refreshed (default is true) 
+ 	
+#### Definition
+
+A monitor allows to follow the value of an arbitrary expression in GAML.
 
 #### Usages
 
@@ -2761,7 +2662,6 @@ A monitor allows to follow the value of an arbitrary expression in GAML.
 ``` 
 monitor "nb preys" value: length(prey as list) refresh_every: 5;  
 ```
-
 
 
 
@@ -2777,11 +2677,6 @@ monitor "nb preys" value: length(prey as list) refresh_every: 5;
 
 
 ### norm 
- 	
-#### Definition
-
-a norm indicates what action the agent has to do in a certain context and with and obedience value higher than the threshold
- 
 #### Facets 
 
 * `name` (an identifier), (omissible) : the name of the norm
@@ -2793,9 +2688,12 @@ a norm indicates what action the agent has to do in a certain context and with a
 * `priority` (float): the priority value of the norm
 * `threshold` (float): the threshold to trigger the norm
 * `when` (boolean): the boolean condition when the norm is active 
+ 	
+#### Definition
+
+a norm indicates what action the agent has to do in a certain context and with and obedience value higher than the threshold
 
 #### Usages
-
 
 
 #### Embedments
@@ -2810,13 +2708,12 @@ a norm indicates what action the agent has to do in a certain context and with a
 
 
 ### output 
+#### Facets 
+ 
  	
 #### Definition
 
 `output` blocks define how to visualize a simulation (with one or more display blocks that define separate windows). It will include a set of displays, monitors and files statements. It will be taken into account only if the experiment type is `gui`.
- 
-#### Facets 
- 
 
 #### Usages
 
@@ -2834,7 +2731,6 @@ experiment exp_name type: gui {
     
 * See also: [display](#display), [monitor](#monitor), [inspect](#inspect), [output_file](#output_file), [layout](#layout), 
 
-
 #### Embedments
 
 * The `output` statement is of type: **Output**
@@ -2847,11 +2743,6 @@ experiment exp_name type: gui {
 
 
 ### output_file 
- 	
-#### Definition
-
-Represents an output that writes the result of expressions into a file
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of the file where you want to export the data  
@@ -2861,9 +2752,12 @@ Represents an output that writes the result of expressions into a file
 * `refresh` (boolean): Indicates the condition under which this file should be saved (default is true)
 * `rewrite` (boolean): Rewrite or not the existing file
 * `type` (an identifier), takes values in: {csv, text, xml}: The type of your output data 
+ 	
+#### Definition
+
+Represents an output that writes the result of expressions into a file
 
 #### Usages
-
 
 
 #### Embedments
@@ -2878,11 +2772,6 @@ Represents an output that writes the result of expressions into a file
 
 
 ### overlay 
- 	
-#### Definition
-
-`overlay` allows the modeler to display a line to the already existing bottom overlay, where the results of 'left', 'center' and 'right' facets, when they are defined, are displayed with the corresponding color if defined.
- 
 #### Facets 
 
 * `background` (rgb): the background color of the overlay displayed inside the view (the bottom overlay remains black)
@@ -2895,6 +2784,10 @@ Represents an output that writes the result of expressions into a file
 * `rounded` (boolean): Whether or not the rectangular shape of the overlay should be rounded. True by default
 * `size` (point): extent of the layer in the view from its position. Coordinates in [0,1[ are treated as percentages of the total surface of the view, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Unlike  'position', no elevation can be provided with the z coordinate
 * `transparency` (float): the transparency rate of the overlay (between 0 and 1, 1 means no transparency) when it is displayed inside the view. The bottom overlay will remain at 0.75 
+ 	
+#### Definition
+
+`overlay` allows the modeler to display a line to the already existing bottom overlay, where the results of 'left', 'center' and 'right' facets, when they are defined, are displayed with the corresponding color if defined.
 
 #### Usages
 
@@ -2906,7 +2799,6 @@ overlay "Cycle: " + (cycle) center: "Duration: " + total_duration + "ms" right: 
 
     
 * See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [display_population](#display_population), 
-
 
 #### Embedments
 
@@ -2920,11 +2812,6 @@ overlay "Cycle: " + (cycle) center: "Duration: " + total_duration + "ms" right: 
 
 
 ### parameter 
- 	
-#### Definition
-
-The parameter statement specifies which global attributes (i) will change through the successive simulations (in batch experiments), (ii) can be modified by user via the interface (in gui experiments). In GUI experiments, parameters are displayed depending on their type.
- 
 #### Facets 
   
 * **`var`** (an identifier): the name of the variable (that should be declared in the global)
@@ -2942,6 +2829,10 @@ The parameter statement specifies which global attributes (i) will change throug
 * `step` (float): the increment step (mainly used in batch mode to express the variation step between simulation)
 * `type` (a datatype identifier): the variable type
 * `unit` (a label): the variable unit 
+ 	
+#### Definition
+
+The parameter statement specifies which global attributes (i) will change through the successive simulations (in batch experiments), (ii) can be modified by user via the interface (in gui experiments). In GUI experiments, parameters are displayed depending on their type.
 
 #### Usages
 
@@ -2961,7 +2852,6 @@ parameter 'Value of titi:' var: titi min: 1 max: 100 step: 2;
 
 
 
-
 #### Embedments
 
 * The `parameter` statement is of type: **Parameter**
@@ -2974,11 +2864,6 @@ parameter 'Value of titi:' var: titi min: 1 max: 100 step: 2;
 
 
 ### perceive 
- 	
-#### Definition
-
-Allow the agent, with a bdi architecture, to perceive others agents
- 
 #### Facets 
   
 * **`target`** (any type in [container, agent]): the list of the agent you want to perceive
@@ -2989,6 +2874,10 @@ Allow the agent, with a bdi architecture, to perceive others agents
 * `parallel` (any type in [boolean, int]): setting this facet to 'true' will allow 'perceive' to use concurrency with a parallel_bdi architecture; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is true by default.
 * `threshold` (float): Threshold linked to the emotion.
 * `when` (boolean): a boolean to tell when does the perceive is active 
+ 	
+#### Definition
+
+Allow the agent, with a bdi architecture, to perceive others agents
 
 #### Usages
 
@@ -3000,7 +2889,6 @@ Here you are in the context of the perceived agents. To refer to the agent who d
 If you want to make an action (such as adding a belief for example), use ask myself{ do the_action} 
 }
 ```
-
 
 
 
@@ -3016,15 +2904,14 @@ If you want to make an action (such as adding a belief for example), use ask mys
 
 
 ### permanent 
- 	
-#### Definition
-
-Represents the outputs of the experiment itself. In a batch experiment, the permanent section allows to define an output block that will NOT be re-initialized at the beginning of each simulation but will be filled at the end of each simulation.
- 
 #### Facets 
 
 * `tabs` (boolean): Whether the displays should show their tab or not
 * `toolbars` (boolean): Whether the displays should show their toolbar or not 
+ 	
+#### Definition
+
+Represents the outputs of the experiment itself. In a batch experiment, the permanent section allows to define an output block that will NOT be re-initialized at the beginning of each simulation but will be filled at the end of each simulation.
 
 #### Usages
 
@@ -3042,7 +2929,6 @@ permanent {
 
 
 
-
 #### Embedments
 
 * The `permanent` statement is of type: **Output**
@@ -3055,11 +2941,6 @@ permanent {
 
 
 ### plan 
- 	
-#### Definition
-
-define an action plan performed by an agent using the BDI engine
- 
 #### Facets 
 
 * `name` (an identifier), (omissible) : 
@@ -3070,9 +2951,12 @@ define an action plan performed by an agent using the BDI engine
 * `priority` (float): 
 * `threshold` (float): 
 * `when` (boolean):  
+ 	
+#### Definition
+
+define an action plan performed by an agent using the BDI engine
 
 #### Usages
-
 
 
 #### Embedments
@@ -3087,11 +2971,6 @@ define an action plan performed by an agent using the BDI engine
 
 
 ### put 
- 	
-#### Definition
-
-Allows the agent to replace a value in a container at a given position (in a list or a map) or for a given key (in a map). Note that the behavior and the type of the attributes depends on the specific kind of container.
- 
 #### Facets 
   
 * **`in`** (any type in [container, species, agent, geometry]): an expression that evaluates to a container
@@ -3099,6 +2978,10 @@ Allows the agent to replace a value in a container at a given position (in a lis
 * `all` (any type): any expression
 * `at` (any type): any expression
 * `key` (any type): any expression 
+ 	
+#### Definition
+
+Allows the agent to replace a value in a container at a given position (in a list or a map) or for a given key (in a map). Note that the behavior and the type of the attributes depends on the specific kind of container.
 
 #### Usages
 
@@ -3132,7 +3015,6 @@ putMap <- ["x"::4,"y"::7]; //putMap equals ["x"::4,"y"::7]put -10 key: "y" in: p
 
 
 
-
 #### Embedments
 
 * The `put` statement is of type: **Single statement**
@@ -3145,11 +3027,6 @@ putMap <- ["x"::4,"y"::7]; //putMap equals ["x"::4,"y"::7]put -10 key: "y" in: p
 
 
 ### reactive_tabu 
- 	
-#### Definition
-
-This algorithm is a simple implementation of the Reactive Tabu Search algorithm ((Battiti et al., 1993)). This Reactive Tabu Search is an enhance version of the Tabu search. It adds two new elements to the classic Tabu Search. The first one concerns the size of the tabu list: in the Reactive Tabu Search, this one is not constant anymore but it dynamically evolves according to the context. Thus, when the exploration process visits too often the same solutions, the tabu list is extended in order to favor the diversification of the search process. On the other hand, when the process has not visited an already known solution for a high number of iterations, the tabu list is shortened in order to favor the intensification of the search process. The second new element concerns the adding of cycle detection capacities. Thus, when a cycle is detected, the process applies random movements in order to break the cycle. See [BatchExperiments](the batch dedicated page).
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : 
@@ -3163,6 +3040,10 @@ This algorithm is a simple implementation of the Reactive Tabu Search algorithm 
 * `tabu_list_size_init` (int): initial size of the tabu list
 * `tabu_list_size_max` (int): maximal size of the tabu list
 * `tabu_list_size_min` (int): minimal size of the tabu list 
+ 	
+#### Definition
+
+This algorithm is a simple implementation of the Reactive Tabu Search algorithm ((Battiti et al., 1993)). This Reactive Tabu Search is an enhance version of the Tabu search. It adds two new elements to the classic Tabu Search. The first one concerns the size of the tabu list: in the Reactive Tabu Search, this one is not constant anymore but it dynamically evolves according to the context. Thus, when the exploration process visits too often the same solutions, the tabu list is extended in order to favor the diversification of the search process. On the other hand, when the process has not visited an already known solution for a high number of iterations, the tabu list is shortened in order to favor the intensification of the search process. The second new element concerns the adding of cycle detection capacities. Thus, when a cycle is detected, the process applies random movements in order to break the cycle. See [batch161 the batch dedicated page].
 
 #### Usages
 
@@ -3181,7 +3062,6 @@ method reactive_tabu iter_max: 50 tabu_list_size_init: 5 tabu_list_size_min: 2 t
 
 
 
-
 #### Embedments
 
 * The `reactive_tabu` statement is of type: **Batch method**
@@ -3194,15 +3074,14 @@ method reactive_tabu iter_max: 50 tabu_list_size_init: 5 tabu_list_size_min: 2 t
 
 
 ### reflex 
- 	
-#### Definition
-
-Reflexes are sequences of statements that can be executed by the agent. Reflexes prefixed by the 'reflex' keyword are executed continuously. Reflexes prefixed by 'init' are executed only immediately after the agent has been created. Reflexes prefixed by 'abort' just before the agent is killed. If a facet when: is defined, a reflex is executed only if the boolean expression evaluates to true.
- 
 #### Facets 
 
 * `name` (an identifier), (omissible) : the identifier of the reflex
 * `when` (boolean): an expression that evaluates a boolean, the condition to fulfill in order to execute the statements embedded in the reflex. 
+ 	
+#### Definition
+
+Reflexes are sequences of statements that can be executed by the agent. Reflexes prefixed by the 'reflex' keyword are executed continuously. Reflexes prefixed by 'init' are executed only immediately after the agent has been created. Reflexes prefixed by 'abort' just before the agent is killed. If a facet when: is defined, a reflex is executed only if the boolean expression evaluates to true.
 
 #### Usages
 
@@ -3213,7 +3092,6 @@ reflex my_reflex when: flip (0.5){ 		//Only executed when flip returns true
     write "Executing the unconditional reflex"; 
 }
 ```
-
 
 
 
@@ -3229,17 +3107,16 @@ reflex my_reflex when: flip (0.5){ 		//Only executed when flip returns true
 
 
 ### release 
- 	
-#### Definition
-
-Allows an agent to release its micro-agent(s). The preliminary for an agent to release its micro-agents is that species of these micro-agents are sub-species of other species (cf. [MultiLevelArchitecture#declaration-of-micro-species](micro-species)). The released agents won't be micro-agents of the calling agent anymore. Being released from a macro-agent, the micro-agents will change their species and host (macro-agent).
- 
 #### Facets 
   
 * **`target`** (any type in [agent, list, 27]), (omissible) : an expression that is evaluated as an agent/a list of the agents to be released or an agent saved as a map
 * `as` (species): an expression that is evaluated as a species in which the micro-agent will be released
 * `in` (agent): an expression that is evaluated as an agent that will be the macro-agent in which micro-agent will be released, i.e. their new host
 * `returns` (a new identifier): a new variable containing a list of the newly released agent(s) 
+ 	
+#### Definition
+
+Allows an agent to release its micro-agent(s). The preliminary for an agent to release its micro-agents is that species of these micro-agents are sub-species of other species (cf. [Species161#Nesting_species Nesting species]). The released agents won't be micro-agents of the calling agent anymore. Being released from a macro-agent, the micro-agents will change their species and host (macro-agent).
 
 #### Usages
 
@@ -3278,7 +3155,6 @@ release list (C) as: new_species in: new host;
     
 * See also: [capture](#capture), 
 
-
 #### Embedments
 
 * The `release` statement is of type: **Sequence of statements or action**
@@ -3291,11 +3167,6 @@ release list (C) as: new_species in: new host;
 
 
 ### remove 
- 	
-#### Definition
-
-Allows the agent to remove an element from a container (a list, matrix, map...).
- 
 #### Facets 
   
 * **`from`** (any type in [container, species, agent, geometry]): an expression that evaluates to a container
@@ -3303,6 +3174,10 @@ Allows the agent to remove an element from a container (a list, matrix, map...).
 * `all` (any type): an expression that evaluates to a container. If it is true and if the value a list, it removes the first instance of each element of the list. If it is true and the value is not a container, it will remove all instances of this value.
 * `index` (any type): any expression, the key at which to remove the element from the container
 * `key` (any type): any expression, the key at which to remove the element from the container 
+ 	
+#### Definition
+
+Allows the agent to remove an element from a container (a list, matrix, map...).
 
 #### Usages
 
@@ -3372,7 +3247,6 @@ species speciesRemove {
 * This statement can not be used on *matrix*.    
 * See also: [add](#add), [put](#put), 
 
-
 #### Embedments
 
 * The `remove` statement is of type: **Single statement**
@@ -3385,14 +3259,13 @@ species speciesRemove {
 
 
 ### return 
- 	
-#### Definition
-
-Allows to immediately stop and tell which value to return from the evaluation of the surrounding action or top-level statement (`reflex`, `init`, etc.). Usually used within the declaration of an action. For more details about actions, see the following [DefiningActionsAndBehaviors#action](page).
- 
 #### Facets 
 
 * `value` (any type), (omissible) : an expression that is returned 
+ 	
+#### Definition
+
+Allows to immediately stop and tell which value to return from the evaluation of the surrounding action or top-level statement (reflex, init, etc.). Usually used within the declaration of an action. For more details about actions, see the following [Section161 section].
 
 #### Usages
 
@@ -3425,7 +3298,6 @@ reflex writing {
 
 
 
-
 #### Embedments
 
 * The `return` statement is of type: **Single statement**
@@ -3438,19 +3310,17 @@ reflex writing {
 
 
 ### rule 
- 	
-#### Definition
-
-A simple definition of a rule (set of statements which execution depend on a condition and a priority).
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : the identifier of the rule  
 * **`when`** (boolean): The condition to fulfill in order to execute the statements embedded in the rule. when: true makes the rule always activable
 * `priority` (float): An optional priority for the rule, which is used to sort activable rules and run them in that order 
+ 	
+#### Definition
+
+A simple definition of a rule (set of statements which execution depend on a condition and a priority).
 
 #### Usages
-
 
 
 #### Embedments
@@ -3465,11 +3335,6 @@ A simple definition of a rule (set of statements which execution depend on a con
 
 
 ### rule 
- 	
-#### Definition
-
-enables to add a desire or a belief or to remove a belief, a desire or an intention if the agent gets the belief or/and desire or/and condition mentioned.
- 
 #### Facets 
 
 * `name` (an identifier), (omissible) : The name of the rule
@@ -3514,15 +3379,19 @@ enables to add a desire or a belief or to remove a belief, a desire or an intent
 * `uncertainties` (list): The mandatory uncertainties
 * `uncertainty` (546704): The mandatory uncertainty
 * `when` (boolean):  
+ 	
+#### Definition
+
+enables to add a desire or a belief or to remove a belief, a desire or an intention if the agent gets the belief or/and desire or/and condition mentioned.
 
 #### Usages
 
 * Other examples of use: 
-``` 
+```
+ 
 rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("test")
 ``` 
   
-
 
 #### Embedments
 
@@ -3558,17 +3427,15 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
 
 
 ### sanction 
+#### Facets 
+
+* `name` (an identifier), (omissible) :  
  	
 #### Definition
 
 declare the actions an agent execute when enforcing norms of others during a perception
- 
-#### Facets 
-
-* `name` (an identifier), (omissible) :  
 
 #### Usages
-
 
 
 #### Embedments
@@ -3583,11 +3450,6 @@ declare the actions an agent execute when enforcing norms of others during a per
 
 
 ### save 
- 	
-#### Definition
-
-Allows to save data in a file. The type of file can be "shp", "asc", "geotiff", "text" or "csv".
- 
 #### Facets 
 
 * `data` (any type), (omissible) : any expression, that will be saved in the file
@@ -3597,6 +3459,10 @@ Allows to save data in a file. The type of file can be "shp", "asc", "geotiff", 
 * `rewrite` (boolean): an expression that evaluates to a boolean, specifying whether the save will ecrase the file or append data at the end of it. Default is true
 * `to` (string): an expression that evaluates to an string, the path to the file, or directly to a file
 * `type` (an identifier), takes values in: {shp, text, csv, asc, geotiff, image, kml, kmz, json}: an expression that evaluates to an string, the type of the output file (it can be only "shp", "asc", "geotiff", "image", "text" or "csv") 
+ 	
+#### Definition
+
+Allows to save data in a file. The type of file can be "shp", "asc", "geotiff", "text" or "csv".
 
 #### Usages
 
@@ -3658,7 +3524,6 @@ save grid to: "save_grid.png" type: "image";
 
 * The save statement can be use in an init block, a reflex, an action or in a user command. Do not use it in experiments.
 
-
 #### Embedments
 
 * The `save` statement is of type: **Single statement**
@@ -3671,18 +3536,16 @@ save grid to: "save_grid.png" type: "image";
 
 
 ### set 
- 	
-#### Definition
-
-Allows to assign a value to the variable or attribute specified
- 
 #### Facets 
   
 * **`name`** (any type), (omissible) : the name of an existing variable or attribute to be modified  
 * **`value`** (any type): the value to affect to the variable or attribute 
+ 	
+#### Definition
+
+Allows to assign a value to the variable or attribute specified
 
 #### Usages
-
 
 
 #### Embedments
@@ -3697,13 +3560,12 @@ Allows to assign a value to the variable or attribute specified
 
 
 ### setup 
+#### Facets 
+ 
  	
 #### Definition
 
-The setup statement is used to define the set of instructions that will be executed before every [#test](test).
- 
-#### Facets 
- 
+The setup statement is used to define the set of instructions that will be executed before every [#test test].
 
 #### Usages
 
@@ -3726,7 +3588,6 @@ species Tester {
     
 * See also: [test](#test), [assert](#assert), 
 
-
 #### Embedments
 
 * The `setup` statement is of type: **Sequence of statements or action**
@@ -3739,11 +3600,6 @@ species Tester {
 
 
 ### simulate 
- 	
-#### Definition
-
-Allows an agent, the sender agent (that can be the [GlobalSpecies](world agent)), to ask another (or other) agent(s) to perform a set of statements. It obeys the following syntax, where the target attribute denotes the receiver agent(s):
- 
 #### Facets 
   
 * **`comodel`** (file), (omissible) : 
@@ -3754,17 +3610,21 @@ Allows an agent, the sender agent (that can be the [GlobalSpecies](world agent))
 * `with_experiment` (string): 
 * `with_input` (map): 
 * `with_output` (map):  
+ 	
+#### Definition
+
+Allows an agent, the sender agent (that can be the [Sections161#global world agent]), to ask another (or other) agent(s) to perform a set of statements. It obeys the following syntax, where the target attribute denotes the receiver agent(s):
 
 #### Usages
 
 * Other examples of use: 
-``` 
+```
+ 
 ask receiver_agent(s) { 
      // [statements] 
 }
 ``` 
   
-
 
 #### Embedments
 
@@ -3778,11 +3638,6 @@ ask receiver_agent(s) {
 
 
 ### socialize 
- 	
-#### Definition
-
-enables to directly add a social link from a perceived agent.
- 
 #### Facets 
 
 * `name` (an identifier), (omissible) : the identifier of the socialize statement
@@ -3793,15 +3648,19 @@ enables to directly add a social link from a perceived agent.
 * `solidarity` (float): the solidarity value of the created social link
 * `trust` (float): the trust value of the created social link
 * `when` (boolean): A boolean value to socialize only with a certain condition 
+ 	
+#### Definition
+
+enables to directly add a social link from a perceived agent.
 
 #### Usages
 
 * Other examples of use: 
-``` 
+```
+ 
 socialize;
 ``` 
   
-
 
 #### Embedments
 
@@ -3815,11 +3674,6 @@ socialize;
 
 
 ### solve 
- 	
-#### Definition
-
-Solves all equations which matched the given name, with all systems of agents that should solved simultaneously.
- 
 #### Facets 
   
 * **`equation`** (an identifier), (omissible) : the equation system identifier to be numerically solved
@@ -3835,15 +3689,19 @@ Solves all equations which matched the given name, with all systems of agents th
 * `step_size` (float): integration step, use with fixed step integrator methods (default value: 0.005*step)
 * `t0` (float): the first bound of the integration interval (defaut value: cycle*step, the time at the begining of the current cycle.)
 * `tf` (float): the second bound of the integration interval. Can be smaller than t0 for a backward integration (defaut value: cycle*step, the time at the begining of the current cycle.) 
+ 	
+#### Definition
+
+Solves all equations which matched the given name, with all systems of agents that should solved simultaneously.
 
 #### Usages
 
 * Other examples of use: 
-``` 
+```
+ 
 solve SIR method: #rk4 step:0.001;
 ``` 
   
-
 
 #### Embedments
 
@@ -3857,11 +3715,6 @@ solve SIR method: #rk4 step:0.001;
 
 
 ### species 
- 	
-#### Definition
-
-The species statement allows modelers to define new species in the model. `global` and `grid` are speciel cases of species: `global` being the definition of the global agent (which has automatically one instance, world) and `grid` being a species with a grid topology.
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : the identifier of the species
@@ -3889,6 +3742,10 @@ The species statement allows modelers to define new species in the model. `globa
 * `use_regular_agents` (boolean): (grid only),(true by default). Allows to specify if the agents of the grid are regular agents (like those of any other species) or minimal ones (which can't have sub-populations, can't inherit from a regular species, etc.)
 * `virtual` (boolean): whether the species is virtual (cannot be instantiated, but only used as a parent) (false by default)
 * `width` (int): (grid only), the width of the grid (in terms of agent number) 
+ 	
+#### Definition
+
+The species statement allows modelers to define new species in the model. `global` and `grid` are speciel cases of species: `global` being the definition of the global agent (which has automatically one instance, world) and `grid` being a species with a grid topology.
 
 #### Usages
 
@@ -3918,7 +3775,6 @@ grid ant_grid width: gridwidth height: gridheight file: grid_file neighbors: 8 u
 ``` 
 grid ant_grid file: grid_file neighbors: 8 use_regular_agents: false { 
 ```
-
 
 
 
@@ -3953,16 +3809,15 @@ grid ant_grid file: grid_file neighbors: 8 use_regular_agents: false {
 
 
 ### state 
- 	
-#### Definition
-
-A state, like a reflex, can contains several statements that can be executed at each time step by the agent.
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : the identifier of the state
 * `final` (boolean): specifies whether the state is a final one (i.e. there is no transition from this state to another state) (default value= false)
 * `initial` (boolean): specifies whether the state is the initial one (default value = false) 
+ 	
+#### Definition
+
+A state, like a reflex, can contains several statements that can be executed at each time step by the agent.
 
 #### Usages
 
@@ -3997,7 +3852,6 @@ A state, like a reflex, can contains several statements that can be executed at 
     
 * See also: [enter](#enter), [exit](#exit), [transition](#transition), 
 
-
 #### Embedments
 
 * The `state` statement is of type: **Behavior**
@@ -4010,15 +3864,14 @@ A state, like a reflex, can contains several statements that can be executed at 
 
 
 ### status 
- 	
-#### Definition
-
-The statement makes the agent output an arbitrary message in the status box.
- 
 #### Facets 
   
 * **`message`** (any type), (omissible) : Allows to display a necessarily short message in the status box in the upper left corner. No formatting characters (carriage returns, tabs, or Unicode characters) should be used, but a background color can be specified. The message will remain in place until it is replaced by another one or by nil, in which case the standard status (number of cycles) will be displayed again
 * `color` (rgb): The color used for displaying the background of the status message 
+ 	
+#### Definition
+
+The statement makes the agent output an arbitrary message in the status box.
 
 #### Usages
 
@@ -4027,7 +3880,6 @@ The statement makes the agent output an arbitrary message in the status box.
 ``` 
 status ('This is my status ' + self) color: #yellow;
 ```
-
 
 
 
@@ -4043,14 +3895,13 @@ status ('This is my status ' + self) color: #yellow;
 
 
 ### switch 
+#### Facets 
+  
+* **`value`** (any type), (omissible) : an expression 
  	
 #### Definition
 
 The "switch... match" statement is a powerful replacement for imbricated "if ... else ..." constructs. All the blocks that match are executed in the order they are defined. The block prefixed by default is executed only if none have matched (otherwise it is not).
- 
-#### Facets 
-  
-* **`value`** (any type), (omissible) : an expression 
 
 #### Usages
 
@@ -4082,7 +3933,6 @@ switch 3 {
     
 * See also: [match](#match), [default](#default), [if](#if), 
 
-
 #### Embedments
 
 * The `switch` statement is of type: **Sequence of statements or action**
@@ -4095,11 +3945,6 @@ switch 3 {
 
 
 ### tabu 
- 	
-#### Definition
-
-This algorithm is an implementation of the Tabu Search algorithm. See the wikipedia article and [BatchExperiments](the batch dedicated page).
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only
@@ -4108,6 +3953,10 @@ This algorithm is an implementation of the Tabu Search algorithm. See the wikipe
 * `maximize` (float): the value the algorithm tries to maximize
 * `minimize` (float): the value the algorithm tries to minimize
 * `tabu_list_size` (int): size of the tabu list 
+ 	
+#### Definition
+
+This algorithm is an implementation of the Tabu Search algorithm. See the wikipedia article and [batch161 the batch dedicated page].
 
 #### Usages
 
@@ -4126,7 +3975,6 @@ method tabu iter_max: 50 tabu_list_size: 5 maximize: food_gathered;
 
 
 
-
 #### Embedments
 
 * The `tabu` statement is of type: **Batch method**
@@ -4139,18 +3987,16 @@ method tabu iter_max: 50 tabu_list_size: 5 maximize: food_gathered;
 
 
 ### task 
- 	
-#### Definition
-
-As reflex, a task is a sequence of statements that can be executed, at each time step, by the agent. If an agent owns several tasks, the scheduler chooses a task to execute based on its current priority weight value.
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : the identifier of the task  
 * **`weight`** (float): the priority level of the task 
+ 	
+#### Definition
+
+As reflex, a task is a sequence of statements that can be executed, at each time step, by the agent. If an agent owns several tasks, the scheduler chooses a task to execute based on its current priority weight value.
 
 #### Usages
-
 
 
 #### Embedments
@@ -4165,14 +4011,13 @@ As reflex, a task is a sequence of statements that can be executed, at each time
 
 
 ### test 
+#### Facets 
+
+* `name` (an identifier), (omissible) : identifier of the test 
  	
 #### Definition
 
 The test statement allows modeler to define a set of assertions that will be tested. Before the execution of the embedded set of instructions, if a setup is defined in the species, model or experiment, it is executed. In a test, if one assertion fails, the evaluation of other assertions continue.
- 
-#### Facets 
-
-* `name` (an identifier), (omissible) : identifier of the test 
 
 #### Usages
 
@@ -4195,7 +4040,6 @@ species Tester {
     
 * See also: [setup](#setup), [assert](#assert), 
 
-
 #### Embedments
 
 * The `test` statement is of type: **Behavior**
@@ -4208,16 +4052,14 @@ species Tester {
 
 
 ### trace 
+#### Facets 
+ 
  	
 #### Definition
 
 All the statements executed in the trace statement are displayed in the console.
- 
-#### Facets 
- 
 
 #### Usages
-
 
 
 #### Embedments
@@ -4232,15 +4074,14 @@ All the statements executed in the trace statement are displayed in the console.
 
 
 ### transition 
- 	
-#### Definition
-
-In an FSM architecture, `transition` specifies the next state of the life cycle. The transition occurs when the condition is fulfilled. The embedded statements are executed when the transition is triggered.
- 
 #### Facets 
   
 * **`to`** (an identifier): the identifier of the next state
 * `when` (boolean), (omissible) : a condition to be fulfilled to have a transition to another given state 
+ 	
+#### Definition
+
+In an FSM architecture, `transition` specifies the next state of the life cycle. The transition occurs when the condition is fulfilled. The embedded statements are executed when the transition is triggered.
 
 #### Usages
 
@@ -4258,7 +4099,6 @@ In an FSM architecture, `transition` specifies the next state of the life cycle.
     
 * See also: [enter](#enter), [state](#state), [exit](#exit), 
 
-
 #### Embedments
 
 * The `transition` statement is of type: **Sequence of statements or action**
@@ -4271,13 +4111,12 @@ In an FSM architecture, `transition` specifies the next state of the life cycle.
 
 
 ### try 
+#### Facets 
+ 
  	
 #### Definition
 
 Allows the agent to execute a sequence of statements and to catch any runtime error that might happen in a subsequent `catch` block, either to ignore it (not a good idea, usually) or to safely stop the model
- 
-#### Facets 
- 
 
 #### Usages
 
@@ -4303,7 +4142,6 @@ catch {
 
 
 
-
 #### Embedments
 
 * The `try` statement is of type: **Sequence of statements or action**
@@ -4316,11 +4154,6 @@ catch {
 
 
 ### unconscious_contagion 
- 	
-#### Definition
-
-enables to directly copy an emotion presents in the perceived specie.
- 
 #### Facets 
   
 * **`emotion`** (546706): the emotion that will be copied with the contagion
@@ -4330,16 +4163,20 @@ enables to directly copy an emotion presents in the perceived specie.
 * `receptivity` (float): The receptivity value of the current agent (between 0 and 1)
 * `threshold` (float): The threshold value to make the contagion
 * `when` (boolean): A boolean value to get the emotion only with a certain condition 
+ 	
+#### Definition
+
+enables to directly copy an emotion presents in the perceived specie.
 
 #### Usages
 
 * Other examples of use: 
-``` 
+```
+ 
 unconscious_contagion emotion:fearConfirmed;  
 unconscious_contagion emotion:fearConfirmed charisma: 0.5 receptivity: 0.5;
 ``` 
   
-
 
 #### Embedments
 
@@ -4353,11 +4190,6 @@ unconscious_contagion emotion:fearConfirmed charisma: 0.5 receptivity: 0.5;
 
 
 ### user_command 
- 	
-#### Definition
-
-Anywhere in the global block, in a species or in an (GUI) experiment, user_command statements allows to either call directly an existing action (with or without arguments) or to be followed by a block that describes what to do when this command is run.
- 
 #### Facets 
   
 * **`name`** (a label), (omissible) : the identifier of the user_command
@@ -4367,6 +4199,10 @@ Anywhere in the global block, in a species or in an (GUI) experiment, user_comma
 * `continue` (boolean): Whether or not the button, when clicked, should dismiss the user panel it is defined in. Has no effect in other contexts (menu, parameters, inspectors)
 * `when` (boolean): the condition that should be fulfilled (in addition to the user clicking it) in order to execute this action
 * `with` (map): the map of the parameters::values required by the action 
+ 	
+#### Definition
+
+Anywhere in the global block, in a species or in an (GUI) experiment, user_command statements allows to either call directly an existing action (with or without arguments) or to be followed by a block that describes what to do when this command is run.
 
 #### Usages
 
@@ -4378,7 +4214,6 @@ user_command kill_myself action: some_action with: [arg1::val1, arg2::val2, ...]
 
     
 * See also: [user_init](#user_init), [user_panel](#user_panel), [user_input](#user_input), 
-
 
 #### Embedments
 
@@ -4392,20 +4227,18 @@ user_command kill_myself action: some_action with: [arg1::val1, arg2::val2, ...]
 
 
 ### user_init 
- 	
-#### Definition
-
-Used in the user control architecture, user_init is executed only once when the agent is created. It opens a special panel (if it contains user_commands statements). It is the equivalent to the init block in the basic agent architecture.
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of the panel
 * `initial` (boolean): Whether or not this panel will be the initial one 
+ 	
+#### Definition
+
+Used in the user control architecture, user_init is executed only once when the agent is created. It opens a special panel (if it contains user_commands statements). It is the equivalent to the init block in the basic agent architecture.
 
 #### Usages
     
 * See also: [user_command](#user_command), [user_init](#user_init), [user_input](#user_input), 
-
 
 #### Embedments
 
@@ -4419,11 +4252,6 @@ Used in the user control architecture, user_init is executed only once when the 
 
 
 ### user_input 
- 	
-#### Definition
-
-It allows to let the user define the value of a variable.
- 
 #### Facets 
   
 * **`returns`** (a new identifier): a new local variable containing the value given by the user
@@ -4434,11 +4262,16 @@ It allows to let the user define the value of a variable.
 * `min` (float): the minimum value
 * `slider` (boolean): Whether to display a slider or not when applicable
 * `type` (a datatype identifier): the variable type 
+ 	
+#### Definition
+
+It allows to let the user define the value of a variable.
 
 #### Usages
 
 * Other examples of use: 
-``` 
+```
+ 
 user_panel "Advanced Control" { 
 	user_input "Location" returns: loc type: point <- {0,0}; 
 	create cells number: 10 with: [location::loc]; 
@@ -4446,7 +4279,6 @@ user_panel "Advanced Control" {
 ``` 
       
 * See also: [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), 
-
 
 #### Embedments
 
@@ -4460,15 +4292,14 @@ user_panel "Advanced Control" {
 
 
 ### user_panel 
- 	
-#### Definition
-
-It is the basic behavior of the user control architecture (it is similar to state for the FSM architecture). This user_panel translates, in the interface, in a semi-modal view that awaits the user to choose action buttons, change attributes of the controlled agent, etc. Each user_panel, like a state in FSM, can have a enter and exit sections, but it is only defined in terms of a set of user_commands which describe the different action buttons present in the panel.
- 
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of the panel
 * `initial` (boolean): Whether or not this panel will be the initial one 
+ 	
+#### Definition
+
+It is the basic behavior of the user control architecture (it is similar to state for the FSM architecture). This user_panel translates, in the interface, in a semi-modal view that awaits the user to choose action buttons, change attributes of the controlled agent, etc. Each user_panel, like a state in FSM, can have a enter and exit sections, but it is only defined in terms of a set of user_commands which describe the different action buttons present in the panel.
 
 #### Usages
 
@@ -4490,7 +4321,6 @@ user_panel "Advanced Control" {
     
 * See also: [user_command](#user_command), [user_init](#user_init), [user_input](#user_input), 
 
-
 #### Embedments
 
 * The `user_panel` statement is of type: **Behavior**
@@ -4503,14 +4333,13 @@ user_panel "Advanced Control" {
 
 
 ### using 
+#### Facets 
+  
+* **`topology`** (topology), (omissible) : the topology 
  	
 #### Definition
 
 `using` is a statement that allows to set the topology to use by its sub-statements. They can gather it by asking the scope to provide it.
- 
-#### Facets 
-  
-* **`topology`** (topology), (omissible) : the topology 
 
 #### Usages
 
@@ -4522,7 +4351,6 @@ using topology(grid_ant) {
 	d (self.location distance_to target.location); 
 }
 ```
-
 
 
 
@@ -4538,11 +4366,6 @@ using topology(grid_ant) {
 
 
 ### Variable_container 
- 	
-#### Definition
-
-Allows to declare an attribute of a species or an experiment
- 
 #### Facets 
   
 * **`name`** (a new identifier), (omissible) : The name of the attribute
@@ -4556,9 +4379,12 @@ Allows to declare an attribute of a species or an experiment
 * `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
 * `type` (a datatype identifier): The type of the attribute
 * `update` (any type): An expression that will be evaluated each cycle to compute a new value for the attribute 
+ 	
+#### Definition
+
+Allows to declare an attribute of a species or an experiment
 
 #### Usages
-
 
 
 #### Embedments
@@ -4573,11 +4399,6 @@ Allows to declare an attribute of a species or an experiment
 
 
 ### Variable_number 
- 	
-#### Definition
-
-Allows to declare an attribute of a species or experiment
- 
 #### Facets 
   
 * **`name`** (a new identifier), (omissible) : The name of the attribute
@@ -4593,9 +4414,12 @@ Allows to declare an attribute of a species or experiment
 * `step` (int): A discrete step (used in conjunction with min and max) that constrains the values this variable can take
 * `type` (a datatype identifier): The type of the attribute, either 'int' or 'float'
 * `update` (any type in [int, float]): An expression that will be evaluated each cycle to compute a new value for the attribute 
+ 	
+#### Definition
+
+Allows to declare an attribute of a species or experiment
 
 #### Usages
-
 
 
 #### Embedments
@@ -4610,11 +4434,6 @@ Allows to declare an attribute of a species or experiment
 
 
 ### Variable_regular 
- 	
-#### Definition
-
-Allows to declare an attribute of a species or an experiment
- 
 #### Facets 
   
 * **`name`** (a new identifier), (omissible) : The name of the attribute
@@ -4629,9 +4448,12 @@ Allows to declare an attribute of a species or an experiment
 * `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
 * `type` (a datatype identifier): The type of this attribute. Can be combined with facets 'of' and 'index' to describe container types
 * `update` (any type): An expression that will be evaluated each cycle to compute a new value for the attribute 
+ 	
+#### Definition
+
+Allows to declare an attribute of a species or an experiment
 
 #### Usages
-
 
 
 #### Embedments
@@ -4646,14 +4468,13 @@ Allows to declare an attribute of a species or an experiment
 
 
 ### warn 
+#### Facets 
+  
+* **`message`** (string), (omissible) : the message to display as a warning. 
  	
 #### Definition
 
 The statement makes the agent output an arbitrary message in the error view as a warning.
- 
-#### Facets 
-  
-* **`message`** (string), (omissible) : the message to display as a warning. 
 
 #### Usages
 
@@ -4662,7 +4483,6 @@ The statement makes the agent output an arbitrary message in the error view as a
 ``` 
 warn 'This is a warning from ' + self;
 ```
-
 
 
 
@@ -4678,15 +4498,14 @@ warn 'This is a warning from ' + self;
 
 
 ### write 
- 	
-#### Definition
-
-The statement makes the agent output an arbitrary message in the console.
- 
 #### Facets 
   
 * **`message`** (any type), (omissible) : the message to display. Modelers can add some formatting characters to the message (carriage returns, tabs, or Unicode characters), which will be used accordingly in the console.
 * `color` (rgb): The color with wich the message will be displayed. Note that different simulations will have different (default) colors to use for this purpose if this facet is not specified 
+ 	
+#### Definition
+
+The statement makes the agent output an arbitrary message in the console.
 
 #### Usages
 
@@ -4695,7 +4514,6 @@ The statement makes the agent output an arbitrary message in the console.
 ``` 
 write 'This is a message from ' + self;
 ```
-
 
 
 
