@@ -176,9 +176,3 @@ In addition to the plugins provided by GAMA community described above, below is 
 
 ![The possible actions provided by the Pathtools plugin](resources/images/installationAndLaunching/installPlugin_pathtools.png)
 
-
-### TM Terminal
-
-* A powerful, yet simple, terminal which can connect locally or via ssh or other methods. 
-* Update site (general): [http://download.eclipse.org/releases/mars/](http://download.eclipse.org/releases/mars/)
-* Select the following plugin: TM Terminal
