@@ -85,30 +85,6 @@ Notice that the `Matlab` plugin requires that MATLAB 2019a is installed and acti
 
 
 
-Let us suppose, for instance, that we want to install an RSS feed reader available on this [site](http://junginger.biz/eclipse/).
-An excerpt from the page reads that :
-
-> All plugins are installed with the standard update manager of Eclipse. It will guide you through the installation process and also eases keeping your plugins up-to-date. Just add the update site: http://www.junginger.biz/eclipse/
-
-So we just have to follow these instructions, which leads us to the following dialog, in which we select "RSS view" and click "Next".
-
-
-
-Once we dismiss the warning that the plugin is not signed and accept to restart GAMA, we can test the new plugin by going to the "Views" menu.
-
-![images/menu_other_views.png](resources/images/installationAndLaunching/menu_other_views.png)
-
-
-The new RSS view is available in the list of views that can be displayed in GAMA.
-
-![images/dialog_show_view.png](resources/images/installationAndLaunching/dialog_show_view.png)
-
-
-And we can enjoy (after setting some preferences available in its local menu) monitoring the Issues of GAMA from within GAMA itself !
-
-![images/feed_working.png](resources/images/installationAndLaunching/feed_working.png)
-
-
 
 
 ## Selected Plugins
@@ -134,7 +110,22 @@ In addition to the RSS reader described above, below is a list of plugins that h
   * The projects available in the Git repository can now be imported in your `User models`.
 
 ![How to import a plugin from a Git repository](resources/images/installationAndLaunching/installPlugin_egitImportProject.png)
-    
+
+### RSS/Atom Feed View
+
+* an RSS feed reader in GAMA! It can allow you to monitor the issues of GAMA from within GAMA itself!
+* Update site: [http://www.junginger.biz/eclipse/](http://www.junginger.biz/eclipse/)
+* Select the following plugin: RSS View (Eclipse 3.x)
+* Website: [http://junginger.biz/eclipse/](http://junginger.biz/eclipse/)
+* How to use it:
+  * This plugin adds new View for GAMA available from: "Views > Other... > Show view > Other..."
+![Available view added by RSS/Atom Feed View](installPlugin_RSSchoiceView.png)
+  * To monitor the issues of GAMA from within GAMA itself: right-click on the RSS View and choose "Add a new feed"
+  * Add the address: `http://gh-feed.imsun.net/gama-platform/gama/issues`
+
+![View of the GAMA issues inside GAMA](resources/images/installationAndLaunching/)
+
+
 ### CKEditor
 
 * CKEditor is a lightweight and powerful web-based editor, perfect for almost WYSIWYG edition of HTML files. It can be installed, directly in GAMA, in order to edit .html, .htm, .xml, .svg, etc. files directly without leaving the platform. No other dependencies are required. A must! 
