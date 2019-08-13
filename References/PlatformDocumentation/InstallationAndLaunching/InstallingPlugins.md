@@ -112,53 +112,59 @@ And we can enjoy (after setting some preferences available in its local menu) mo
 
 
 ## Selected Plugins
-In addition to the RSS reader described above, below is a list of plugins that have been tested to work with GAMA. There are many others so take the time to explore them !
+In addition to the RSS reader described above, below is a list of plugins that have been tested to work with GAMA. There are many others so take the time to explore them!
 
 ### Overview
-  * A very useful plugin for working with large model files. It renders an overview of the file in a separate view (with a user selectable font size), allowing to know where the edition takes place, but also to navigate very quickly and efficiently to different places in the model.
-  * Update site: http://sandipchitaleseclipseplugins.googlecode.com/svn/trunk/text.overview.updatesite/site.xml
-  * After installing the plugin, an error might happen when closing GAMA. It is harmless. After restarting GAMA, go to Views > Open View > Others... > Overview >.
+
+* A very useful plugin for working with large model files. It renders an overview of the file in a separate view (with a user selectable font size), allowing to know where the edition takes place, but also to navigate very quickly and efficiently to different places in the model.
+* Update site: http://sandipchitaleseclipseplugins.googlecode.com/svn/trunk/text.overview.updatesite/site.xml
+* After installing the plugin, an error might happen when closing GAMA. It is harmless. After restarting GAMA, go to Views > Open View > Others... > Overview >.
 
 ### Git
-  * Git is a version control system (like CVS or SVN, extensively used in GAMA) http://git-scm.com/. Free sharing space are provided on [GitHub](https://github.com/) among others. Installing Git allows to share or gather models that are available in Git repositories.
-  * Update site (general): [http://download.eclipse.org/releases/mars/](http://download.eclipse.org/releases/mars/) (Alternatively, you can use [http://download.eclipse.org/egit/updates](http://download.eclipse.org/egit/updates))
-  * Select the two following plugins:
-    * Eclipse EGit
-    * Git Team Provider Core
+
+* Git is a version control system (like CVS or SVN, extensively used in GAMA) http://git-scm.com/. Free sharing space are provided on [GitHub](https://github.com/) among others. Installing Git allows to share or gather models that are available in Git repositories.
+* Update site (general): [http://download.eclipse.org/releases/mars/](http://download.eclipse.org/releases/mars/) (Alternatively, you can use [http://download.eclipse.org/egit/updates](http://download.eclipse.org/egit/updates))
+* Select the two following plugins:
+  * Eclipse EGit
+  * Git Team Provider Core
     
 ### CKEditor
-  * CKEditor is a lightweight and powerful web-based editor, perfect for almost WYSIWYG edition of HTML files. It can be installed, directly in GAMA, in order to edit .html, .htm, .xml, .svg, etc. files directly without leaving the platform. No other dependencies are required. A must ! 
-  * Update site:  [http://kosz.bitbucket.org/eclipse-ckeditor/update-site](http://kosz.bitbucket.org/eclipse-ckeditor/update-site)
+
+* CKEditor is a lightweight and powerful web-based editor, perfect for almost WYSIWYG edition of HTML files. It can be installed, directly in GAMA, in order to edit .html, .htm, .xml, .svg, etc. files directly without leaving the platform. No other dependencies are required. A must ! 
+* Update site:  [http://kosz.bitbucket.org/eclipse-ckeditor/update-site](http://kosz.bitbucket.org/eclipse-ckeditor/update-site)
 
 ### Startexplorer
-  * A nice utility that allows the user to select files, folders or projects in the [Navigator](NavigatingWorkspace) and open them in the filesystem (either the UI Explorer, Finder, whatever, or in a terminal).
-  * Update site: [http://basti1302.github.com/startexplorer/update/](http://basti1302.github.com/startexplorer/update/)
+
+* A nice utility that allows the user to select files, folders or projects in the [Navigator](NavigatingWorkspace) and open them in the filesystem (either the UI Explorer, Finder, whatever, or in a terminal).
+* Update site: [http://basti1302.github.com/startexplorer/update/](http://basti1302.github.com/startexplorer/update/)
 
 ![images/start_explorer.png](resources/images/installationAndLaunching/start_explorer.png)
 
 
 ### Pathtools
-  * Same purpose as StartExplorer, but much more complete, and additionally offers the possibility to add new commands to handle files (open them in specific editors, execute external programs on them, etc.). Very nice and professional. Works flawlessly in GAMA except that contributions to the toolbar are not accepted (so you have to rely on the commands present in the [Navigator](NavigatingWorkspace) pop-up menu).
-  * Update site: [http://pathtools.googlecode.com/svn/trunk/PathToolsUpdateSite/site.xml](http://pathtools.googlecode.com/svn/trunk/PathToolsUpdateSite/site.xml)
-  * Website: [https://pathtools.googlecode.com](https://pathtools.googlecode.com)
+
+* Same purpose as StartExplorer, but much more complete, and additionally offers the possibility to add new commands to handle files (open them in specific editors, execute external programs on them, etc.). Very nice and professional. Works flawlessly in GAMA except that contributions to the toolbar are not accepted (so you have to rely on the commands present in the [Navigator](NavigatingWorkspace) pop-up menu).
+* Update site: [http://pathtools.googlecode.com/svn/trunk/PathToolsUpdateSite/site.xml](http://pathtools.googlecode.com/svn/trunk/PathToolsUpdateSite/site.xml)
+* Website: [https://pathtools.googlecode.com](https://pathtools.googlecode.com)
 
 ### CSV Edit
 
-  * An editor for CSV files. Quite handy if you do not want to launch Excel every time you need to inspect or change the CSV data files used in models.
-  * Update site: [http://csvedit.googlecode.com/svn/trunk/csvedit.update](http://csvedit.googlecode.com/svn/trunk/csvedit.update)
+* An editor for CSV files. Quite handy if you do not want to launch Excel every time you need to inspect or change the CSV data files used in models. It allows the modification of cells, the insertion, addition, and deletion of a row.
+* Update site: [https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/site.xml](https://raw.githubusercontent.com/SegFaultError/CsvEdit/master/csvedit.update/site.xml)
+* Website: [https://github.com/Mathieuu/CsvEdit](https://github.com/Mathieuu/CsvEdit)
 
-![images/csv_edit.png](resources/images/installationAndLaunching/csv_edit.png)
+![Screenshot of a CSV file opened with CSV Edit](resources/images/installationAndLaunching/installPlugin_csv_edit.png)
 
 ### TM Terminal
 
-  * A powerful, yet simple, terminal which can connect locally or via ssh or other methods. 
-  * Update site (general): [http://download.eclipse.org/releases/mars/](http://download.eclipse.org/releases/mars/)
-  * Select the following plugin: TM Terminal
+* A powerful, yet simple, terminal which can connect locally or via ssh or other methods. 
+* Update site (general): [http://download.eclipse.org/releases/mars/](http://download.eclipse.org/releases/mars/)
+* Select the following plugin: TM Terminal
 
 
 ### Quickimage
 
-  * A lightweight viewer of images, which can be useful when several images are used in a model.
-  * Update site: [http://psnet.nu/eclipse/updates](http://psnet.nu/eclipse/updates)
+* A lightweight viewer of images, which can be useful when several images are used in a model.
+* Update site: [http://psnet.nu/eclipse/updates](http://psnet.nu/eclipse/updates)
 
 ![images/quick_image.png](resources/images/installationAndLaunching/quick_image.png)
