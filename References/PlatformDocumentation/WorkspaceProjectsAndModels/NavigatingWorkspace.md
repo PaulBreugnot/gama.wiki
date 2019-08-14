@@ -110,9 +110,9 @@ Each model is presented as a node in the navigation workspace, including _Experi
 
 
 ## Moving Models Around
-Model files, as well as resources, or even complete projects, can be moved around between the "Models Library"/"Plugin Models" and "Users Models" categories, or within them, directly in the _Navigator_. Drag'n drop operations are supported, as well as copy and paste. For example, the model "Life.gaml", present in the "Models Library", can perfectly be copied and then pasted in a project in the "Users Model". This local copy in the workspace can then be further edited by the user without altering the original one.
+Model files, as well as resources, or even complete projects, can be moved around between the "Models Library"/"Plugin Models" and "Users Models" categories, or within them, directly in the _Navigator_. **Drag'n drop operations are supported**, as well as copy and paste. For example, the model `Life.gaml`, present in the "Models Library", can perfectly be copied and then pasted in a project in the "Users Model". This local copy in the workspace can then be further edited by the user without altering the original one.
 
-![images/navigator_menu_copy_paste.png](resources/images/workspaceProjectsAndModels/navigator_menu_copy_paste.png)
+![Copy and paste a model anywhere in the Navigator.](resources/images/workspaceProjectsAndModels/navigator_menu_copy_paste.png)
 
 
 ## Closing and Deleting Projects
@@ -121,7 +121,7 @@ Users can choose to get rid of old projects by either **closing** or **deleting*
 ![images/navigator_menu_close.png](resources/images/workspaceProjectsAndModels/navigator_menu_close.png)
 ![images/navigator_close_result.png](resources/images/workspaceProjectsAndModels/navigator_close_result.png)
 
-**Deleting** a project must be invoked when the user wants this project to not appear in the workspace anymore (unless, that is, it is [imported](ImportingModels) again). Invoking this command will effectively make the workspace "forget" about this project, and this can be further doubled with a deletion of the projects resources and models from the filesystem.
+**Deleting** a project must be invoked when the user wants this project to not appear in the workspace anymore (unless that is, it is [imported](ImportingModels) again). Invoking this command will effectively make the workspace "forget" about this project, and this can be further doubled with a deletion of the project's resources and models from the filesystem.
 
 ![images/navigator_menu_delete.png](resources/images/workspaceProjectsAndModels/navigator_menu_delete.png)
 ![images/navigator_delete_dialog.png](resources/images/workspaceProjectsAndModels/navigator_delete_dialog.png)
