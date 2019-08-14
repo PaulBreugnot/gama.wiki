@@ -3,11 +3,11 @@
 
 
 
-The **workspace** is a directory in which GAMA stores all the current projects on which the user is working, links to other projects, as well as some meta-data like preference settings, current status of the different projects, [error markers](ValidationOfModels), and so on.
+The **workspace** is a directory in which GAMA stores all the current projects on which the user is working, links to other projects, as well as some meta-data like preference settings, the current status of the different projects, [error markers](ValidationOfModels), and so on.
 
 Except when running in [headless mode](Headless), **GAMA cannot function without a valid workspace**.
 
-The workspace is organized in 3 **[categories](NavigatingWorkspace)**, which are themselves organized into **projects**.
+The workspace is organized in 4 **[categories](NavigatingWorkspace)**, which are themselves organized into **projects**.
 
 The **projects** present in the **workspace** can be either directly _stored_ within it (as sub-directories), which is usually the case when the user [creates](EditingModels#Creating_a_first_model) a new project, or _linked_ from it (so the workspace will only contain a link to the directory of the project, supposed to be somewhere in the filesystem or on the network). A same **project** can be linked from different **workspaces**.
 
