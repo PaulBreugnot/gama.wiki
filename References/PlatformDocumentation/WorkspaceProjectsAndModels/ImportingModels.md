@@ -34,9 +34,6 @@ When invoked, this command will open a dialog asking the user to choose the sour
 
 ![images/dialog_import.png](resources/images/workspaceProjectsAndModels/dialog_import.png)
 
-Note that when invoked from the contextual menu, "Import..." will directly give access to a shortcut of this source in a submenu.
-
-![images/menu_navigator_import.png](resources/images/workspaceProjectsAndModels/menu_navigator_import.png)
 
 
 Both options will lead the user to a last dialog where he/she will be asked to:
