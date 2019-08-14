@@ -3,24 +3,31 @@
 
 _Importing_ a model refers to making a model file (or a complete project) available for edition and experimentation in the **workspace**. With the exception of [headless](Headless) experiments, GAMA requires that models be manageable in the current workspace to be able to validate them and eventually experiment them.
 
-There are many situations where a model needs to be _imported_ by the user: someone sent it to him/her by mail, it has been attached to an [issue report](Troubleshooting), it has been shared on the web or an SVN server, or it belongs to a previous workspace after the user has [switched workspace](ChangingWorkspace). The instructions below apply equally to all these situations.
+There are many situations where a model needs to be _imported_ by the user: someone sent it to him/her by mail, it has been attached to an [issue report](Troubleshooting), it has been shared on the web or a Git repository, or it belongs to a previous workspace after the user has [switched workspace](ChangingWorkspace). The instructions below apply equally to all these situations.
 
 Since model files need to reside in a project to be managed by GAMA, it is usually preferable to import a whole project rather than individual files (unless, of course, the corresponding models are simple enough to not require any additional resources, in which case, the model file can be imported with no harm into an existing project). GAMA will then try to detect situations where a model file is imported alone and, if a corresponding project can be found (for instance, in the upper directories of this file), to import the project instead of the file. As the last resort, GAMA will import orphan model files into a _generic_ project called _"Unclassified Models"_ (which will be created if it does not exist yet).
 
 ## Table of contents 
 
 * [Importing Models](#importing-models)
-	* [The "Import..." Menu Command](#the-import-menu-command)
-	* [Silent import](#silent-import)
-	* [Drag'n Drop / Copy-Paste Limitations](#dragn-drop--copy-paste-limitations)
-
+  * [The "Import..." Menu Command](#the-import-menu-command)
+  * [Silent import](#silent-import)
+  * [Drag'n Drop / Copy-Paste Limitations](#dragn-drop--copy-paste-limitations)
+  * [Import from GitHub repository](#import-from-gitHub-repository)
 
 
 ## The "Import..." Menu Command
-The simplest, safest and most secure way to import a project into the workspace is to use the built-in "Import..." menu command, available in the "File" menu or in the contextual menu of the _Navigator_.
 
-![images/menu_file_import.png](resources/images/workspaceProjectsAndModels/menu_file_import.png)
+The simplest, safest and most secure way to import a project into the workspace is to use the built-in "Import..." menu command, available in the contextual menu on the _User models_ (only as modeler can only import projects in this category).
 
+![images/menu_file_import.png](resources/images/workspaceProjectsAndModels/import_menu_file_import.png)
+
+We can notice the "Import..." allows the modeler to choose between:
+
+* "GAMA Project..."
+* "External files from disk..."
+* "External files from archive..."
+* "Other"
 
 When invoked, this command will open a dialog asking the user to choose the source of the importation. It can be a directory in the filesystem (in which GAMA will look for existing projects), a zip file, a SVN site, etc. It is safer in any case to choose "Existing Projects into Workspace".
 
@@ -58,4 +65,12 @@ This procedure may fail, however, if a project of the same name (but in a differ
 ## Drag'n Drop / Copy-Paste Limitations
 Currently, **there is no way** to drag and drop an entire project into GAMA _Navigator_ (or to copy a project in the filesystem and paste it in the _Navigator_). Only individual model files, folders or resources can be moved this way (and they have to be dropped or pasted into existing projects).
 
-This limitation might be removed some time in the future, however, allowing users to use the _Navigator_ as a project drop or paste target, but it is not the case yet.
+This limitation might be removed sometime in the future, however, allowing users to use the _Navigator_ as a project drop or paste target, but it is not the case yet.
+
+
+## Import from archive? .... 
+
+## Import from GitHub repository
+
+
+
