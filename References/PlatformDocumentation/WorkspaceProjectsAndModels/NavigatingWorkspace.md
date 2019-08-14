@@ -84,20 +84,30 @@ Model files, although it is by no means mandatory, usually reside in a sub-folde
 
 ## Inspect Models
 
-Each model is presented as a node in the navigation workspace, including _Experiment_ buttons and/or a _Contents_ node and/or a _Uses_ node and/or a _Tags_ node.
+Each model is presented as a node in the navigation workspace, including _Experiment_ buttons and/or a _Contents_ node and/or a _Uses_ node and/or a _Tags_ node and/or an _Imports_ node.
 
 ![All the information available from the model node.](resources/images/workspaceProjectsAndModels/navigator_inspect_model.png)
 
-* **Experiment button** : Experiment button are present if your model contains experiments (it is usually the case !). To run the corresponding experiment, just click on it. To learn more about running experiments, jump into this [section](LaunchingExperiments).
+* **Imports**: The node _Impots_ lists all the model files that are imported in the current model.
 
-* **Require node** : The node _Require_ is present if your model uses some plugins (additional or integrated by default). Each plugin is listed in this node, with a green icon if the plugin is already installed in your GAMA, and a red one if it is not the case. If the plugin you want in not installed, an error will be raised in your model. Please read about [how to install plugins](InstallingPlugins) to learn some more about it.
+![_Imports_ node lists all the imported models.](resources/images/workspaceProjectsAndModels/navigator_imports.png)
 
-![images/requires_plugin_not_found.png](resources/images/workspaceProjectsAndModels/requires_plugin_not_found.png)
+* **Uses node**: The node _Uses_ is present if your model uses some external resources, **and if the path to the resource is correct** (if the path to the resource is not correct, the resource will not be displayed under _Uses_).
 
-* **Uses node** : The node _Uses_ is present if your model uses some external resources, *and if the path to the resource is correct* (if the path to the resource is not correct, the resource will not be displayed under _Uses_)
+![When the model includes external files they are listed in the _Uses_ node.](resources/images/workspaceProjectsAndModels/navigator_uses_correct_paths.png)
+![When the path is not correct, external files are not listed in the _Uses_ node.](resources/images/workspaceProjectsAndModels/navigator_uses_non_correct_paths.png)
 
-![images/uses_non_correct_paths.png](resources/images/workspaceProjectsAndModels/uses_non_correct_paths.png)
-![images/uses_correct_paths.png](resources/images/workspaceProjectsAndModels/uses_correct_paths.png)
+* **Tags node**: The node _Tags_ lists all the tags that have been specified in the header of the model.
+
+![List of the tags describing the model.](resources/images/workspaceProjectsAndModels/navigator_tags.png)
+
+* **Contents**: The node _Contents_ describes the tree of all the elements in the model. It is similar to the Overview view.
+
+* **Experiment button **: Experiment buttons are present if your model contains experiments (it is usually the case !). To run the corresponding experiment, just click on it. To learn more about running experiments, jump into this [section](LaunchingExperiments).
+
+![Experiment buttons that can launch experiments from the Navigator.](resources/images/workspaceProjectsAndModels/navigator_experiments.png)
+
+
 
 ## Moving Models Around
 Model files, as well as resources, or even complete projects, can be moved around between the "Models Library"/"Plugin Models" and "Users Models" categories, or within them, directly in the _Navigator_. Drag'n drop operations are supported, as well as copy and paste. For example, the model "Life.gaml", present in the "Models Library", can perfectly be copied and then pasted in a project in the "Users Model". This local copy in the workspace can then be further edited by the user without altering the original one.
