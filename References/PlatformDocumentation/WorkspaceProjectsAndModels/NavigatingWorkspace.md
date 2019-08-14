@@ -7,14 +7,22 @@ All the models that you edit or run using GAMA are accessible from a central loc
 ## Table of contents 
 
 * [Navigating in the Workspace](#navigating-in-the-workspace)
-	* [The Different Categories of Models](#the-different-categories-of-models)
-		* [Library models](#library-models)
-		* [Plugin models](#plugin-models)
-		* [Test models](#test-models)
-		* [User models](#user-models)
-	* [Inspect Models](#inspect-models)
-	* [Moving Models Around](#moving-models-around)
-	* [Closing and Deleting Projects](#closing-and-deleting-projects)
+  * [Status of projects and models](#status-of-projects-and-models)
+  * [The Different Categories of Models](#the-different-categories-of-models)
+    * [Library models](#library-models)
+    * [Plugin models](#plugin-models)
+    * [Test models](#test-models)
+    * [User models](#user-models)
+  * [Inspect Models](#inspect-models)
+  * [Moving Models Around](#moving-models-around)
+  * [Closing and Deleting Projects](#closing-and-deleting-projects)
+
+
+## Status of projects and models
+
+All the projects and models have an icon with a red or green circle on it. This eases to locate models containing **compilation errors** (red circle) and projects that have been successfully validated (green circle).
+
+![Projects with and without errors.](resources/images/workspaceProjectsAndModels/navigator_error.png)
 
 
 ## The Different Categories of Models
@@ -55,27 +63,30 @@ To look up for a particular model in the library, users can use the "Find model.
 
 This category represents the models that are related to a specific plugin (additional or integrated by default). The corresponding plugin is shown between parenthesis.
 
-![images/navigator_plugin_models.png](resources/images/workspaceProjectsAndModels/navigator_plugin_models.png)
+![List of the projects available in the Plugin models category](resources/images/workspaceProjectsAndModels/navigator_plugin_models.png)
 
-For each projects, you can see the list of plugins needed, and a caption to show you if the plugin is actually installed in your GAMA version or not : green if the plugin is installed, red otherwise.
+When you [add an additional plugin extending the GAML language](InstallingPlugins) is added, a new project can be added to this category.
+
 
 ## Test models
 
+These models are unit tests for the GAML language: they aim at testing each element of the language to check whether they produce the expected result. The aim is to avoid regression after evolutions of the software. [They can be run](ValidationOfModels) from the validation view.
 
 
 ### User models
 
-This category regroups all the projects that have been [created](GamlEditorGeneralities) or [imported](ImportingModels) in the workspace by the user. Each project is actually a folder that resides in the folder of the workspace (so they can be easily located from within the filesystem). Any modification (addition, removal of files...) made to them in the file system (or using another application) is immediately reflected in the _Navigator_ and vice-versa.
+This category regroups all the projects that have been [created](GamlEditorGeneralities) or [imported](ImportingModels) in the workspace by the user. Each project can be actually a folder that resides in the folder of the workspace (so they can be easily located from within the filesystem) or a link to a folder located anywhere in the filesystem (in case of a project importation). Any modification (addition, removal of files...) made to them in the file system (or using another application) is immediately reflected in the _Navigator_ and vice-versa.
 
-Model files, although it is by no means mandatory, usually reside in a sub-folder of the project called "models".
+Model files, although it is by no means mandatory, usually reside in a sub-folder of the project called `models`. Similarly, all the test models are located in the `tests` folder.
 
-![images/navigator_user_expanded.png](resources/images/workspaceProjectsAndModels/navigator_user_expanded.png)
+![Classical architecture of a project.](resources/images/workspaceProjectsAndModels/navigator_user_expanded.png)
+
 
 ## Inspect Models
 
-Each models is presented as a node in the navigation workspace, including _Experiment_ buttons and/or _Requires_ node and/or _Uses_ node.
+Each model is presented as a node in the navigation workspace, including _Experiment_ buttons and/or a _Contents_ node and/or a _Uses_ node and/or a _Tags_ node.
 
-![images/inspect_model.png](resources/images/workspaceProjectsAndModels/inspect_model.png)
+![All the information available from the model node.](resources/images/workspaceProjectsAndModels/navigator_inspect_model.png)
 
 * **Experiment button** : Experiment button are present if your model contains experiments (it is usually the case !). To run the corresponding experiment, just click on it. To learn more about running experiments, jump into this [section](LaunchingExperiments).
 
