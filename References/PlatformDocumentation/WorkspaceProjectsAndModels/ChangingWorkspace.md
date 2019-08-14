@@ -38,7 +38,7 @@ If the new location does not exist, GAMA will ask you to confirm the creation an
 
 If the new location is already the location of an existing workspace, another confirmation dialog is produced. **It is important to note that all projects in the target workspace will be erased and replaced by the projects in the current workspace if you proceed**. Dismissing it will cancel the operation.
 
-![Dialog box waiting for the user to confirm it want to clone and thus override an existing workspace.](resources/images/workspaceProjectsAndModels/clone_confirm_existing.png) 
+![Dialog box waiting for the user to confirm it want to clone and thus override an existing workspace.](resources/images/workspaceProjectsAndModels/changews_clone_confirm_existing.png) 
 
 
 There are two cases where cloning is not accepted. The first one is when the user tries to clone the current workspace into itself (i.e. the new location is the same as the current location).
@@ -47,4 +47,4 @@ There are two cases where cloning is not accepted. The first one is when the use
 
 The second case is when the user tries to clone the current workspace into one of its subdirectories (which is not feasible).
 
-![Error box when the user tried to clone the current workspace in one of its subfolders.](resources/images/workspaceProjectsAndModels/change_wsclose_error_subdir.png)
+![Error box when the user tried to clone the current workspace in one of its subfolders.](resources/images/workspaceProjectsAndModels/changews_close_error_subdir.png)
