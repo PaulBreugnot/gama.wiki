@@ -149,5 +149,5 @@ To provide complete information about the status of your system at the time of t
 (2) click the "View error log" button, which will bring you to the location, in your file system, of a file called "log", which you can then attach to your issue as well.
 
 
-![images/log_file.png](resources/images/installationAndLaunching/log_file.png)
+![images/log_file.png](resources/images/installationAndLaunching/trouble_log_file.png)
 
