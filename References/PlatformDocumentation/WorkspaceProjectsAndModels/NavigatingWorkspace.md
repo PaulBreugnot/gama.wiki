@@ -2,14 +2,15 @@
 
 All the models that you edit or run using GAMA are accessible from a central location: the _Navigator_, which is always on the left-hand side of the main window and cannot be closed. This view presents the models currently present in (or linked from) your **workspace**.
 
-![images/navigator_first.png](resources/images/workspaceProjectsAndModels/navigator_first.png)
+![Overview of GAMA user interface: highlight on the mode Navigator.](resources/images/workspaceProjectsAndModels/navigator_first.png)
 
 ## Table of contents 
 
 * [Navigating in the Workspace](#navigating-in-the-workspace)
 	* [The Different Categories of Models](#the-different-categories-of-models)
-		* [Models library](#models-library)
+		* [Library models](#library-models)
 		* [Plugin models](#plugin-models)
+		* [Test models](#test-models)
 		* [User models](#user-models)
 	* [Inspect Models](#inspect-models)
 	* [Moving Models Around](#moving-models-around)
@@ -18,26 +19,37 @@ All the models that you edit or run using GAMA are accessible from a central loc
 
 ## The Different Categories of Models
 
-In the _Navigator_, models are organized in three different categories: _Models library_, _Plugin models_, and _User models_. This organization is purely logical and does not reflect where the models are actually stored in the workspace (or elsewhere). Whatever their actual location, model files need to be stored in **projects**, which may contain also other files (called _resources_) necessary for the models to function. A project may of course contain several model files, especially if they are importing each other, if they represent different models on the same topic, or if they share the same resources.
+In the _Navigator_, models are organized in four different categories: _Models library_, _Plugin models_, _Test models_, and _User models_. This organization is purely logical and does not reflect where the models are actually stored in the workspace (or elsewhere). Whatever their actual location, **model files** need to be stored in **projects**, which may contain also other files (called _resources_) needed for the models to function (such as data files). A project may, of course, contain several model files, especially if they are importing each other, if they represent different models on the same topic, or if they share the same resources.
 
-![images/navigator_3_categories.png](resources/images/workspaceProjectsAndModels/navigator_categories.png)
+![The 4 categories of model projects.](resources/images/workspaceProjectsAndModels/navigator_categories.png)
 
-### Models library
+### Library models
 
-This category represents the models that are shipped with each version of GAMA. They do not reside in the workspace, but are considered as _linked_ from it. This link is established every time a new workspace is created. Their actual location is within a plugin (msi.gama.models) of the GAMA application. This category contains four main projects in GAMA 1.6.1, which are further refined in folders and sub-folders that contain model files and resources.
+This category represents the models that are shipped with each version of GAMA. They do not reside in the workspace but are considered as _linked_ from it. This link is established every time a new workspace is created. Their actual location is within a plugin (msi.gama.models) of the GAMA application. This category contains 7 main projects in GAMA 1.8.1, which are further refined in folders and sub-folders that contain model files and resources.
 
-![images/navigator_library_2_folders_expanded.png](resources/images/workspaceProjectsAndModels/navigator_library_2_folders_expanded.png)
+![Library models expanded.](resources/images/workspaceProjectsAndModels/navigator_library_2_folders_expanded.png)
 
-It may happen, in some occasions, that the library of models is not synchronized with the version of GAMA that uses your workspace. This is the case if you use different versions of GAMA to work with the same workspace. In that case, it is required that the library be manually updated. This can be done using the "Update library" item in the contextual menu.
+The 7 main projects on the Library models are:
 
-![images/navigator_update_library.png](resources/images/workspaceProjectsAndModels/navigator_update_library.png)
+* **Data**: all these plugins illustrate how to manage data in GAML. This includes how to **import** data (in all the supported formats) into a model, **export** (i.e. save) agents or data in the simulations in files, **clean** data (e.g. clean a road network), get and save data in **databases**, and use **data analysis** operators.
+* **GAML Syntax**: these models have the only goal to illustrate the syntax of the GAML language. This includes how to use the various data structures (list, map, matrix...), architectures, loop, interactions, and conditional structures, or how to schedule agents... 
+* **Model Exploration**: all these models illustrate the various ways to explore models and in particular the various possible experiment (batch, multi-simulations...).
+* **Modeling**: these models provide implementations of various classical difficulties encountered by modelers: how to make agents move (on a graph, a grid...), how to implement decision-making process...
+* **Toy Models**: these models are replications of classical models from the literature, including Sugarscape, Schelling, ants, boids...
+* **Tutorials**: this project contains all the files of the various tutorials (available from the website).
+* **Visualization and User Interaction**: these models illustrate most of the GAMA features in terms of visualization and interactions with the simulation, e.g. the 3D visualization... 
+
+![Main projects in the Library models.](resources/images/workspaceProjectsAndModels/navigator_models_library_expanded.png)
+
+It may happen, on some occasions, that the library of models is not synchronized with the version of GAMA that uses your workspace. This is the case if you use different versions of GAMA to work with the same workspace. In that case, it is required that the library be manually updated. This can be done using the "Update library" item in the contextual menu.
+
+![Refresh the library models in case of synchronization issue.](resources/images/workspaceProjectsAndModels/navigator_update_library.png)
 
 
-To look up for a particular model in the library, users can use the "Search for file" menu item. A search dialog is then displayed, which allows to look for models by their title (for example, models containing "GIS" in the example below).
+To look up for a particular model in the library, users can use the "Find model..." search bar, which allows looking for models by their title (for example, models containing "BDI" in the example below).
 
+![Search for models containing BDI in their name.](resources/images/workspaceProjectsAndModels/navigator_menu_search.png)
 
-![images/navigator_menu_search.png](resources/images/workspaceProjectsAndModels/navigator_menu_search.png)
-![images/navigator_dialog_search.png](resources/images/workspaceProjectsAndModels/navigator_dialog_search.png)
 
 ### Plugin models
 
@@ -46,6 +58,10 @@ This category represents the models that are related to a specific plugin (addit
 ![images/navigator_plugin_models.png](resources/images/workspaceProjectsAndModels/navigator_plugin_models.png)
 
 For each projects, you can see the list of plugins needed, and a caption to show you if the plugin is actually installed in your GAMA version or not : green if the plugin is installed, red otherwise.
+
+## Test models
+
+
 
 ### User models
 
