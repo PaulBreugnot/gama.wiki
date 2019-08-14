@@ -20,7 +20,7 @@ All the models that you edit or run using GAMA are accessible from a central loc
 
 In the _Navigator_, models are organized in three different categories: _Models library_, _Plugin models_, and _User models_. This organization is purely logical and does not reflect where the models are actually stored in the workspace (or elsewhere). Whatever their actual location, model files need to be stored in **projects**, which may contain also other files (called _resources_) necessary for the models to function. A project may of course contain several model files, especially if they are importing each other, if they represent different models on the same topic, or if they share the same resources.
 
-![images/navigator_3_categories.png](resources/images/workspaceProjectsAndModels/navigator_3_categories.png)
+![images/navigator_3_categories.png](resources/images/workspaceProjectsAndModels/navigator_categories.png)
 
 ### Models library
 
