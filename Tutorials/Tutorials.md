@@ -5,12 +5,12 @@
 
 We propose some tutorials that are designed to allow modelers to become progressively autonomous with the GAMA platform. These tutorials cover different aspects of GAMA (Grid environment, GIS integration, 3D, multi-level modeling, equation-based models...). It is a good idea to keep a copy of the [reference of the GAML language](GamlReference) around when undertaking one of these tutorials.
 
-* [Predator Prey](#predator-prey-tutorial)
-* [Road Traffic](#road-traffic)
-* [3D Tutorial](#3d-tutorial)
-* [Luneray's flu](#lunerays-flu-tutorial)
-* [Incremental Model](#incremental-model)
-* [BDI architecture](#bdi-architecture)
+* Predator Prey
+* Road Traffic
+* 3D Tutorial
+* Luneray's flu
+* Incremental Model
+* BDI architecture
 
 ## [Predator Prey tutorial](PredatorPrey)
 
