@@ -7,6 +7,8 @@ There are many situations where a model needs to be _imported_ by the user: some
 
 Since model files need to reside in a project to be managed by GAMA, it is usually preferable to import a whole project rather than individual files (unless, of course, the corresponding models are simple enough to not require any additional resources, in which case, the model file can be imported with no harm into an existing project). GAMA will then try to detect situations where a model file is imported alone and, if a corresponding project can be found (for instance, in the upper directories of this file), to import the project instead of the file. As the last resort, GAMA will import orphan model files into a _generic_ project called _"Unclassified Models"_ (which will be created if it does not exist yet).
 
+**The simplest, safest and most secure way to import a project into the workspace is to follow [instructions from this section](ImportingModels#import-gama-project).**
+
 ## Table of contents 
 
 * [Importing Models](#importing-models)
