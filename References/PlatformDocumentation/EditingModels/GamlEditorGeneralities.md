@@ -73,24 +73,26 @@ While the file is not saved, these errors remain displayed in the editor and now
 
 Reaching the _Experimentable_ state requires that all errors are eliminated and that at least one experiment is defined in the model, which is the case now in our toy model. The experiment is immediately displayed as a button in the toolbar, and clicking on it will allow to launch this experiment on your model. See [the section about running experiments](RunningExperiments) for more information on this point.
 
-![Information about errors are available in the ](resources/images/editingModels/general_view_model_with_error_explanations.png)
+![Model with an experiment.](resources/images/editingModels/general_view_model_with_experiment.png)
 
-Experiment buttons are updated in real-time to reflect what's in your code. If more than one experiment is defined, corresponding buttons will be displayed in addition to the first one.
+Experiment buttons are updated in real-time to reflect what is in your code. If more than one experiment is defined, corresponding buttons will be displayed in addition to the first one.
 
-![images/9.view_model_with_3_experiments.png](resources/images/editingModels/9.view_model_with_3_experiments.png)
+![Model with 3 experiments.](resources/images/editingModels/general_view_model_with_3_experiments.png)
 
+The toolbar on the top of the GAML editor displays, in addition to the green experiment buttons, a button to add an experiment in the current model.
 
+![Button to create a new experiment.](resources/images/editingModels/general_button_create_experiment.png)
 
 
 ## Editor Preferences
 
 Text editing in general, and especially in Eclipse-based editors, sports a number of options and preferences. You might want to turn off/on the numbering of the lines, change the fonts used, change the colors used to highlight the code, etc. All of these preferences are accessible from the "Preferences..." item of the editor contextual menu.
 
-![images/10.view_model_with_preferences.png](resources/images/editingModels/10.view_model_with_preferences.png)
+![Access to the Preferences of the editor from the contextual menu.](resources/images/editingModels/general_view_model_with_preferences.png)
 
 Explore the different items present there, keeping in mind that these preferences will apply to all the editors of GAMA and will be stored in your workspace.
 
-![images/11.editor_preferences.png](resources/images/editingModels/11.editor_preferences.png)
+![images/11.editor_preferences.png](resources/images/editingModels/general_editor_preferences.png)
 
 
 ## Additional informations in the Editor
