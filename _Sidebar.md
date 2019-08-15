@@ -83,8 +83,9 @@
 15. [Headless mode](Headless-mode-for-dummies)
 16. [Using Graphical Editor](G__GraphicalEditor)
 17. [Using Git from GAMA](Using_Git)
-18. [FAQ](FAQ)
-19. [Known Issues](KnownIssues)
+18. [Writing Unit Tests](Writing_Tests)
+19. [FAQ](FAQ)
+20. [Known Issues](KnownIssues)
 
 ## [GAML References](GamlReference)
 1. [Built-in Species](BuiltInSpecies)
