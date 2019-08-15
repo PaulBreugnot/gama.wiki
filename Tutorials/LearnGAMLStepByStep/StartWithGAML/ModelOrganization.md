@@ -114,19 +114,43 @@ experiment second_experiment {
 }
 ```
 
-Note that you have two types of experiments:
-A [GUI experiment](DefiningGUIExperiment) allows to display a graphical interface with input parameters and outputs. It is declared with the following structure :
+Note that you have four types of experiments:
+
+* A [GUI experiment](DefiningGUIExperiment) allows to display a graphical interface with input parameters and outputs. It is declared with the following structure:
 ```
 experiment gui_experiment type:gui {
-	[...]
+   [parameters]
+   [output]
+   [...]
 }
 ```
-A [Batch experiment](BatchExperiments) allows to execute numerous successive simulation runs (often used for model exploration). It is declared with the following structure :
+
+* A [Batch experiment](BatchExperiments) allows to execute numerous successive simulation runs (often used for model exploration). It is declared with the following structure :
 ```
 experiment batch_experiment type:batch {
-	[...]
+   [parameters]
+   [exploration method]
+   [...]
 }
 ``` 
+
+* A [Test experiment](Writing_Tests) allows to store each step of the simulation in memory and to backtrack to previous steps. It is declared with the following structure:
+```
+experiment test_experiment type:test autorun: true {
+   [setup]
+   [tests]
+   [...]
+}
+```
+
+* A [memorize experiment](Save-and-restore-simulations) allows to write unit tests on a model (used to ensure its quality). It is declared with the following structure:
+```
+experiment test_experiment type:memorize {
+   [parameters]
+   [output]
+   [...]
+}
+```
 
 ## Basic skeleton of a model
 
