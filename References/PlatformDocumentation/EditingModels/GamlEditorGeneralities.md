@@ -6,6 +6,8 @@ The GAML Editor is a text editor that proposes several services to support the m
 
 * [The GAML Editor - Generalities](#the-gaml-editor-generalities)
   * [Creating a first model](#creating-a-first-model)
+    * [Create a new model or test file](create-a-new-model-or-test-file)
+    * [Create a new experiment file](create-a-new-experiment-file)
   * [Status of models in editors](#status-of-models-in-editors)
   * [Editor Preferences](#editor-preferences)
   * [Multiple editors](#multiple-editors)
@@ -20,7 +22,6 @@ Editing a model requires that at least one **project** is created in _User Model
 
 A dialog is then displayed, offering you to enter the name of the project. You can also choose whether you want to create at the same time a first model file and if you want the project contains [test models](Writing_Tests). An error will be displayed if the project name already exists in the workspace, in which case you will have to change it. Two projects with similar names cannot coexist in the workspace (even if they belong to different categories).
 
-ModelOrganization#experiment-declarations
 ![Choose the name of the new project.](resources/images/editingModels/general_new_project2.png)
 
 
@@ -32,7 +33,7 @@ If you want to create a new model file in your project, navigate to it and right
 
 ![Choices of file types that can be created.](resources/images/editingModels/general_new_file.png)
 
-* Create a new model or test file
+### Create a new model or test file
 
 A new dialog is displayed, which asks for several required or optional information:
 
@@ -42,7 +43,7 @@ A new dialog is displayed, which asks for several required or optional informati
 
 ![Dialog box to create a new model file (similar for a new test file.](resources/images/editingModels/general_new_model_file.png)
 
-* Create a new experiment file
+### Create a new experiment file
 
 A new dialog is displayed, which asks for several required or optional information:
 
