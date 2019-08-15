@@ -9,7 +9,8 @@ The GAML Editor provides some tools to make the editing easier, covering a lot o
   * [Navigation tools in the editor](#navigation-tools-in-the-editor)
   * [Visualization tools in the menu](#visualization-tools-in-the-menu)
   * [Vocabulary tools in the menu](#vocabulary-tools-in-the-menu)
-  * [Formatting tools in the contextual menu](formatting-tools-in-the-contextual-menu) 
+  * [Formatting tools in the contextual menu](#formatting-tools-in-the-contextual-menu) 
+  * [Mini-map](#mini-map)
 
 
 ## Navigation tools in the editor
@@ -134,6 +135,12 @@ This command is used to comment a line (or a group of lines).
 This useful feature re-indent automatically all your model.
 
 
+## Mini-map
 
+The mini-map provides a view of the whole model in a very tiny font. It helps to have an overview of the model. The mini-map is a _View_ that needs to be shown, from the _View_ menu.
 
-mini-map !!!!!! 
+![Show the mini-map view.](resources/images/editingModels/editor_open_mini_map.png)
+
+The mini-map view can be moved close to the editor. The modeler can navigate in the mini-map to move quickly between the various parts of the model.
+
+![The mini-map is an additional view, that provides a more general view of the whole model, and allows the modeler to navigate in it.](resources/images/editingModels/editor_model_with_mini-map)
