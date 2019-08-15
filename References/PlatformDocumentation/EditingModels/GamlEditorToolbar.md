@@ -1,12 +1,12 @@
-# The GAML Editor Toolbar
+# The GAML Editor tool menu
 
-The GAML Editor provide some tools to make the editing easier, covering a lot of functionalities, such as tools for changes of visualization, tools for navigation through your model, tools to format your code, or also tools to help you finding the correct keywords to use in a given context.
+The GAML Editor provides some tools to make the editing easier, covering a lot of functionalities, such as tools for changes of visualization, tools for navigation through your model, tools to format your code, or also tools to help you to find the correct keywords to use in a given context. Most of the tools are available in the menu "Model", **that is only available when the GAML editor is active (i.e. when the modeler is editing the model)**.
 
-![images/graphical_editor_toolbar.png](resources/images/editingModels/graphical_editor_toolbar.png)
+![images/graphical_editor_toolbar.png](resources/images/editingModels/general_models_edition_menu.png)
 
 ## Table of contents
 
-* [The GAML Editor Toolbar](#the-gaml-editor-toolbar)
+* [The GAML Editor tool menu](#the-gaml-editor-tool-menu)
   * [Visualization tools in the editor](#visualization-tools-in-the-editor)
   * [Navigation tools in the editor](#navigation-tools-in-the-editor)
   * [Format tools in the editor](#format-tools-in-the-editor)
@@ -14,13 +14,11 @@ The GAML Editor provide some tools to make the editing easier, covering a lot of
 
 ## Visualization tools in the editor
 
-![images/additional_informations_in_editor.png](resources/images/editingModels/additional_informations_in_editor.png)
-
-You can choose to display or not some informations in your Editor. Here are the different features for this part:
+You can choose to display or not some information in your Editor. Here are the different features for this part:
 
 ### Display the number of lines
 
-The first toggle is used to show / hide the number of lines.
+The first toggle is used to show/hide the number of lines.
 
 ### Expand / Collapse lines
 
