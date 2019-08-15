@@ -32,13 +32,13 @@ This third toggle is used to show occurrences when your cursor is pointing on on
 
 ### Display colorization of code section
 
-One particular option, shipped by default with GAMA, is the possibility to not only highlight the code of your model, but also its structure (complementing, in that sense, the *Outline* view). It is a slightly modified version of a plugin called [EditBox](http://sourceforge.net/projects/editbox/), which can be activated by clicking on the "green square" icon in the toolbar.
+One particular option, shipped by default with GAMA, is the possibility to not only highlight the code of your model but also its structure (complementing, in that sense, the *Outline* view). It is a slightly modified version of a plugin called [EditBox](http://sourceforge.net/projects/editbox/), which can be activated by clicking on the "green square" icon in the toolbar.
 
-![images/12.view_model_with_editbox_default.png](resources/images/editingModels/12.view_model_with_editbox_default.png)
+![images/12.view_model_with_editbox_default.png](resources/images/editingModels/general_view_model_with_editbox_default.png)
 
 The Default theme of [EditBox](http://sourceforge.net/projects/editbox/) might not suit everyone's tastes, so the preferences allow to entirely customize how the "boxes" are displayed and how they can support the modeler in better understanding "where" it is in the code. The "themes" defined in this way are stored in the workspace, but can also be exported for reuse in other workspaces, or sharing them with other modelers.
 
-![images/13.editbox_preferences.png](resources/images/editingModels/13.editbox_preferences.png)
+![images/13.editbox_preferences.png](resources/images/editingModels/general_editbox_preferences.png)
 
 ### Change the font size
 
