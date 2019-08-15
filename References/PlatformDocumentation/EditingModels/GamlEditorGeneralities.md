@@ -16,11 +16,11 @@ The GAML Editor is a text editor that proposes several services to support the m
 
 Editing a model requires that at least one **project** is created in _User Models_. If there is none, right-click on _User Models_ and choose "New... > Gama Project..." (if you already have user projects and want to create a model in one of them, skip the next step).
 
-![images/1.new_project.png](resources/images/editingModels/1.new_project.png)
+![Command to create a new GAMA project](resources/images/editingModels/general_new_project.png)
 
-A dialog is then displayed, offering you to enter the name of the project as well as its location on the filesystem. Unless you are absolutely sure of what you are doing, keep the "Use default location" option checked. An error will be displayed if the project name already exists in the workspace, in which case you will have to change it. Two projects with similar names can not coexist in the workspace (even if they belong to different categories).
+A dialog is then displayed, offering you to enter the name of the project. You can also choose whether you want to create at the same time a first model file. You can also choose that the project contains test models. An error will be displayed if the project name already exists in the workspace, in which case you will have to change it. Two projects with similar names cannot coexist in the workspace (even if they belong to different categories).
 
-![images/2.new_project2.png](resources/images/editingModels/2.new_project2.png)
+![Choose the name of the new project.](resources/images/editingModels/general_new_project2.png.png)
 
 
 Once the project is created (or if you have an existing project), navigate to it and right-click on it. This time, choose "New...>Model file..." to create a new model.
