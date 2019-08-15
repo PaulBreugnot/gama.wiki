@@ -16,7 +16,7 @@
   3. [Importing Models](ImportingModels)
 3. [Editing Models](EditingModels)
 3. [GAML Editor (Generalities)](GamlEditorGeneralities)
-  2. [GAML Editor Tool menu](GamlEditorToolbar)
+  2. [GAML Editor Tools](GamlEditorToolbar)
   3. [Validation of Models](ValidationOfModels)
 4. [Running Experiments](RunningExperiments)
 4. [Launching Experiments](LaunchingExperiments)
