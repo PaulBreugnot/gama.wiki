@@ -8,7 +8,7 @@ The GAML Editor provides some tools to make the editing easier, covering a lot o
 
 * [GAML Editor tools](#the-gaml-editor-tool-menu)
   * [Navigation tools in the editor](#navigation-tools-in-the-editor)
-  * [Visualization tools in the menu](#visualization-tools-in-the-editor)
+  * [Visualization tools in the menu](#visualization-tools-in-the-menu)
   * [Format tools in the editor](#format-tools-in-the-editor)
   * [Vocabulary tools in the menu](#vocabulary-tools-in-the-editor)
   * [Formatting tools in the contextual menu]() 
@@ -16,30 +16,31 @@ The GAML Editor provides some tools to make the editing easier, covering a lot o
 
 ## Navigation tools in the editor
 
-![images/navigation_in_editor.png](resources/images/editingModels/editor_navigation_in_editor.png)
+![The Editor toolbar.](resources/images/editingModels/editor_navigation_in_editor.png)
 
-In the Editor toolbar, you have some tools for search and navigation through the code. Here are the explanation for each functionalities:
+In the Editor toolbar, you have some tools for search and navigation through the code. Here are explanations for each functionality:
+
+### Previous/next edit locations
+
+The two arrow shape buttons that are coming first are used to jump from the current location of your cursor to the last position, even if the last position was in another file (and even if this file has been closed !).
 
 ### The search engine
 
 In order to search an occurrence of a word (or the part of a word), you can type your search in the field, and the result will be highlighted automatically in the text editor.
 
-![images/search_engine.png](resources/images/editingModels/search_engine.png)
+![Search of a word in the code, from the search engine in the editor toolbar.](resources/images/editingModels/editor_search_engine.png)
 
-With the left / right arrows, you can highlight the previous / next occurrence of the word. The two toggles just in the right side of the search field are used to constraint the results as "case sensitive" or "whole word". If you prefer the eclipse interface for the search engine, you can also access to the tool by taping Ctrl+F.
+With the left/right arrows, you can highlight the previous/next occurrence of the word. If you prefer the eclipse interface for the search engine, you can also access the tool by taping `Ctrl+F`.
 
-### Previous / Next location
-
-The two arrow shape buttons that are coming after are used to jump from the current location of your cursor to the last position, even if the last position was in an other file (and even if this file has been closed !).
 
 ### Show outline
 
-This last tool of this section is used to show the global architecture of your model, with explicit icons for each section. A search field is also available, if you want to search a specific section. By double clicking one line of the outline, you can jump directly to the chosen section. This feature can be useful if you have big model to manipulate.
+This last tool of this section is used to show the global architecture of your model, with explicit icons for each section. A search field is also available if you want to search for a specific section. By double-clicking one line of the outline, you can jump directly to the chosen section. This feature can be useful if you have a big model to manipulate.
 
-![images/show_outline.png](resources/images/editingModels/show_outline.png)
+![The quick outline displaying the architecture of the model.](resources/images/editingModels/editor_show_outline.png)
 
 
-## Visualization tools in the editor
+## Visualization Tools in the menu
 
 You can choose to display or not some information in your Editor. Here are the different features for this part:
 
