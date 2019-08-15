@@ -62,7 +62,7 @@ Once this dialog is filled and accepted, GAMA will display the new "empty" model
 ![GAMA after the creation of a first project and empty model. ](resources/images/editingModels/general_view_model.png)
 
 
-Although GAML files are just plain text files, and can, therefore, be produced or modified in any text processor, using the dedicated GAML editor offers a number of advantages, among which the live display of errors and model statuses. A model can actually be in four different states, which are visually accessible above the editing area: _Functional_ (grey color), _Experimentable_ (green color), _InError_ (red color), _InImportedError_ (red color). See [the section on model compilation](ValidationOfModels) for more precise information about these statuses.
+Although GAML files are just plain text files, and can, therefore, be produced or modified in any text processor, using the dedicated GAML editor offers many advantages, among which the live display of errors and model statuses. A model can actually be in four different states, which are visually accessible above the editing area: _Functional_ (grey color), _Experimentable_ (green color), _InError_ (red color), _InImportedError_ (red color). See [the section on model compilation](ValidationOfModels) for more precise information about these statuses.
 
 In its initial state, a model is always in the _Functional_ state (when it is empty), which means it compiles without problems, but cannot be used to launch experiments. If the model is created with a skeleton, it is _Experimentable_. The _InError_ state, depicted below, occurs when the file contains errors (syntactic or semantic ones).
 
@@ -87,7 +87,7 @@ The toolbar on the top of the GAML editor displays, in addition to the green exp
 
 ## Editor Preferences
 
-Text editing in general, and especially in Eclipse-based editors, sports a number of options and preferences. You might want to turn off/on the numbering of the lines, change the fonts used, change the colors used to highlight the code, etc. All of these preferences are accessible from the "Preferences..." item of the editor contextual menu.
+Text editing in general, and especially in Eclipse-based editors, sports several options and preferences. You might want to turn off/on the numbering of the lines, change the fonts used, change the colors used to highlight the code, etc. All of these preferences are accessible from the "Preferences..." item of the editor contextual menu.
 
 ![Access to the Preferences of the editor from the contextual menu.](resources/images/editingModels/general_view_model_with_preferences.png)
 
@@ -110,6 +110,7 @@ In particular, this menu allows the user to activate/deactivate the additional i
 * "Colorize code sections": the code section can be colorized, improving the visualization of the model organization (see below).
 * "Show markers overview": a right-click on the left margin of the editor allows the user to add either bookmarks or tasks to the editor (with a mark on the right margin. 
 
+![Addition of a bookmark or a task on a given code element. The markers are also reminded on the right of the editor.](resources/images/editingModels/general_view_model_with_bookmarks.png)
 
 One particular option, shipped by default with GAMA, is the possibility to not only highlight the code of your model, but also its structure (complementing, in that sense, the _Outline_ view). It is a slightly modified version of a plugin called [EditBox](http://sourceforge.net/projects/editbox/).
 
