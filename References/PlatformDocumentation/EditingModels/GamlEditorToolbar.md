@@ -2,16 +2,14 @@
 
 The GAML Editor provides some tools to make the editing easier, covering a lot of functionalities, such as tools for changes of visualization, tools for navigation through your model, tools to format your code, or also tools to help you to find the correct keywords to use in a given context. Some can be accessed directly from the toolbar on top of the editor, but most of the tools are available in the menu "Model", **that is only available when the GAML editor is active (i.e. when the modeler is editing the model)**.
 
-![The Model menu, with all the tools to ease the model editing.](resources/images/editingModels/general_models_edition_menu.png)
 
 ## Table of contents
 
 * [GAML Editor tools](#the-gaml-editor-tool-menu)
   * [Navigation tools in the editor](#navigation-tools-in-the-editor)
   * [Visualization tools in the menu](#visualization-tools-in-the-menu)
-  * [Format tools in the editor](#format-tools-in-the-editor)
-  * [Vocabulary tools in the menu](#vocabulary-tools-in-the-editor)
-  * [Formatting tools in the contextual menu]() 
+  * [Vocabulary tools in the menu](#vocabulary-tools-in-the-menu)
+  * [Formatting tools in the contextual menu](formatting-tools-in-the-contextual-menu) 
 
 
 ## Navigation tools in the editor
@@ -42,7 +40,10 @@ This last tool of this section is used to show the global architecture of your m
 
 ## Visualization Tools in the menu
 
-You can choose to display or not some information in your Editor. Here are the different features for this part:
+You can choose to display or not some information in your Editor, from the Model menu. Here are the different features available.
+
+![The Model menu, with all the tools to ease the model editing.](resources/images/editingModels/general_models_edition_menu.png)
+
 
 ### Display line number
 
@@ -71,66 +72,66 @@ The Default theme of [EditBox](http://sourceforge.net/projects/editbox/) might n
 
 It is possible to add two kinds of marker on the code: _Bookmarks_ (a simple bookmark on a line of code that helps to go back to some lines of interest) and _Tasks_ (in addition to a marker on a line, a Task expresses that something should be done, with a given priority, on the code line). The markers are also visible in the right margin of the editor. An additional view (named Tasks, that can be opened from the Views menu) gathers all the tasks, helping modelers to organize their work.
 
-[Possible markers that can be added on some code lines.](general_view_model_with_bookmarks)
+![Possible markers that can be added on some code lines.](resources/images/editingModels/general_view_model_with_bookmarks.png)
 
 
+## Vocabulary tools in the menu
 
-## Format tools in the editor
+![images/vocabulary_help_in_editor.png](resources/images/editingModels/editor_vocabulary_help.png)
 
-![images/format_the_text_in_editor.png](resources/images/editingModels/format_the_text_in_editor.png)
-
-Some other tools are available in the toolbar to help for the indentation of the model:
-
-### Shift left / shift right
-
-Those two first buttons are used to shift a line (or a group of lines) on the left or the right.
-
-### Format
-
-This useful feature re-indent automatically all your model.
-
-### Re-serialize
-
-Re-serialize your model.
-
-### Comment
-
-The two last buttons of this section are useful to comment a line (or a group of lines).
-
-## Vocabulary tools in the editor
-
-![images/vocabulary_help_in_editor.png](resources/images/editingModels/vocabulary_help_in_editor.png)
-
-The last group of buttons are used to search the correct way to write a certain keyword.
+The second group of commands in the Model menu are used to search the correct way to write a certain keyword.
 
 ### Templates
 
-The templates button is used to insert directly a code snippet in the current position of the cursor. Some snippets are already available, ordered by scope. You can custom the list of template as much as you want, it is very easy to add a new template.
+The templates button is used to insert directly a code snippet in the current position of the cursor. Some snippets are already available, ordered by scope. You can custom the list of templates as much as you want, new templates can be added from the **Preferences** dialog.
 
-### Built-in attributes, built-in actions
+For example, if the modeler clicks on `Template` > `Species` > `grid` > `insert`, the following code is generated:
+```
+grid name width:grid_w height:grid_h {
 
-With this feature, you can easily know the list of built-in attributes and built-in actions you can use in such or such context. With this feature, you can also insert some templates to help you, for example to insert a pre-made species using a particular skill, as it is shown it the following screenshot:
+}
+```
 
-![images/insert_species_with_moving_skill1.png](resources/images/editingModels/insert_species_with_moving_skill1.png)
+### Built-in structures
+
+With this feature, you can easily know the list of built-in attributes and built-in actions you can use in such or such context. With this feature, you can also insert some templates to help you, for example, to insert a pre-made species using a particular skill, as it is shown it the following screenshot:
+
+![Insertion of a species with a given skill.](resources/images/editingModels/editor_insert_species_with_moving_skill_menu.png)
 
 ... will generate the following code:
 
-![images/insert_species_with_moving_skill2.png](resources/images/editingModels/insert_species_with_moving_skill2.png)
+![GAML code generated by the template.](resources/images/editingModels/editor_insert_species_with_moving_skill_code.png)
 
 All the comments are generated automatically from the current documentation.
 
 ### Operators
 
-Once again, this powerful feature is used to generate example of structures for all the operators, ordered by categories.
+Once again, this powerful feature can be used to generate an example of structures for all the operators, ordered by categories.
 
 ### Colors
 
 Here is the list of the name for the different pre-made colors you can use. You can also add some custom colors.
 
-![images/color.png](resources/images/editingModels/color.png)
+![List of all the built-in colors available in GAML.](resources/images/editingModels/editor_colors.png)
 
 
+## Formatting tools in the contextual menu
 
+![The formatting tools in the editor contextual menu.](resources/images/editingModels/editor_format_the_text_in_contextual_menu.png)
+
+Some other tools are available in the contextual menu to help for the formatting and refactoring of the model:
+
+### Rename element
+
+Once an element selected, this command allows the modeler to rename it. All the occurrences of this element name will be altered. This is particularly useful in a model when we want to rename an attribute.
+
+### Source > Comment
+
+This command is used to comment a line (or a group of lines).
+
+### Source > Format
+
+This useful feature re-indent automatically all your model.
 
 
 
