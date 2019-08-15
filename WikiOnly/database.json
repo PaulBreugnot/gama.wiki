@@ -591,6 +591,7 @@
 				{ "tag": "Concept map", "subcat": "Operator", "title" : "create_map", "url": "OperatorsBC#create_map" }, 
 				{ "tag": "Concept map", "subcat": "Operator", "title" : "fuzzy_kappa", "url": "OperatorsDH#fuzzy_kappa" }, 
 				{ "tag": "Concept map", "subcat": "Operator", "title" : "fuzzy_kappa_sim", "url": "OperatorsDH#fuzzy_kappa_sim" }, 
+				{ "tag": "Concept map", "subcat": "Operator", "title" : "group_by", "url": "OperatorsDH#group_by" }, 
 				{ "tag": "Concept map", "subcat": "Operator", "title" : "index_of", "url": "OperatorsIM#index_of" }, 
 				{ "tag": "Concept map", "subcat": "Operator", "title" : "kappa", "url": "OperatorsIM#kappa" }, 
 				{ "tag": "Concept map", "subcat": "Operator", "title" : "kappa_sim", "url": "OperatorsIM#kappa_sim" }, 

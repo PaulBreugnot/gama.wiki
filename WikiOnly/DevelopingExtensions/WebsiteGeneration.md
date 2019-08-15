@@ -382,7 +382,7 @@ ___________________________________________________________
 
 _The following text has been automatically generated from "mainCheckConcepts"_
 
-______________ _last update : 2019/08/13 07:15:52_
+______________ _last update : 2019/08/15 07:17:36_
 
 **List of concepts to use for model library (except Syntax):**
 
@@ -469,7 +469,7 @@ arithmetic, attribute, cast, condition, container, filter, list, logical, loop, 
 | load_file | 4 | 22 | 18 | 44 |
 | logical | 1 | 242 | 0 | 243 |
 | loop | 1 | 44 | 2 | 47 |
-| map | 0 | 352 | 1 | 353 |
+| map | 0 | 374 | 1 | 375 |
 | math | 1 | 880 | 20 | 901 |
 | matrix | 2 | 484 | 8 | 494 |
 | mirror | 1 | 0 | 2 | 3 |
