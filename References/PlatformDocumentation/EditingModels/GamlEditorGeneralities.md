@@ -18,18 +18,39 @@ Editing a model requires that at least one **project** is created in _User Model
 
 ![Command to create a new GAMA project](resources/images/editingModels/general_new_project.png)
 
-A dialog is then displayed, offering you to enter the name of the project. You can also choose whether you want to create at the same time a first model file. You can also choose that the project contains test models. An error will be displayed if the project name already exists in the workspace, in which case you will have to change it. Two projects with similar names cannot coexist in the workspace (even if they belong to different categories).
+A dialog is then displayed, offering you to enter the name of the project. You can also choose whether you want to create at the same time a first model file and if you want the project contains [test models](Writing_Tests). An error will be displayed if the project name already exists in the workspace, in which case you will have to change it. Two projects with similar names cannot coexist in the workspace (even if they belong to different categories).
 
-![Choose the name of the new project.](resources/images/editingModels/general_new_project2.png.png)
+ModelOrganization#experiment-declarations
+![Choose the name of the new project.](resources/images/editingModels/general_new_project2.png)
 
 
-Once the project is created (or if you have an existing project), navigate to it and right-click on it. This time, choose "New...>Model file..." to create a new model.
+If you want to create a new model file in your project, navigate to it and right-click on it and on the command "New ...>". You have a choice between three kinds of file:
 
-![images/3.new_model.png](resources/images/editingModels/3.new_model.png)
+* **Model file**: **to create a normal `.gaml` model file used to define your model.**
+* **Experiment file**: to create a file containing only an experiment on an existing model.
+* **Test experiment file**: to create [unit test experiment](Writing_Tests). It is typically used to define some unit test on a given model, to ensure its quality and prevent regression bugs.
 
-A new dialog is displayed, which asks for several required or optional information. The _Container_ is normally the name of the project you have selected, but you can choose to place the file elsewhere. An error will be displayed if the container does not exist (yet) in the workspace. You can then choose whether you want to use a template or not for producing the initial file, and you are invited to give this file a name. An error is displayed if this name already exists in this project. The name of the model, which is by default computed with respect to the name of the file, can be actually completely different (but it may not contain white spaces or punctuation characters). The name of the author, as well as the textual description of the model and the creation of an HTML documentation, are optional.
+![Choices of file types that can be created.](resources/images/editingModels/general_new_file.png)
 
-![images/4.new_model2.png](resources/images/editingModels/4.new_model2.png)
+* Create a new model or test file
+
+A new dialog is displayed, which asks for several required or optional information:
+
+1. The _Container_ is normally the name of the project you have selected, but you can choose to place the file elsewhere. An error will be displayed if the container does not exist (yet) in the workspace. 
+2. You can then choose whether you want to create an _empty_ file, a file with already a _skeleton_ of model (with [the main needed elements of a model file](ModelOrganization)) or simply a test model. 
+3. Finally, you are invited to give this file a name. An error is displayed if this name already exists in this project. The name of the model, which is by default computed with respect to the name of the file, can be actually completely different (but it may not contain white spaces or punctuation characters). The name of the author, as well as the textual description of the model and the creation of an HTML documentation, are optional.
+
+![Dialog box to create a new model file (similar for a new test file.](resources/images/editingModels/general_new_model_file.png)
+
+* Create a new experiment file
+
+A new dialog is displayed, which asks for several required or optional information:
+
+1. The _Container_ is normally the name of the project you have selected, but you can choose to place the file elsewhere. An error will be displayed if the container does not exist (yet) in the workspace. 
+2. You can then choose the model you want to experiment on. Just type the path toward this gaml model, or browse and select one among all the models existing in the workspace.
+3. Finally, you are invited to give this file a name. An error is displayed if this name already exists in this project. The name of the model, which is by default computed with respect to the name of the file, can be actually completely different (but it may not contain white spaces or punctuation characters). The name of the author, as well as the textual description of the model and the creation of an HTML documentation, are optional.
+ 
+![Dialog box to create a new experiment file.](resources/images/editingModels/general_new_experiment_file.png)
 
 
 ## Status of models in editors
