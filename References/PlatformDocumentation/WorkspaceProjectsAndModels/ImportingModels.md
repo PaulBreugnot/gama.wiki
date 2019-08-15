@@ -18,31 +18,47 @@ Since model files need to reside in a project to be managed by GAMA, it is usual
 
 ## The "Import..." Menu Command
 
-The simplest, safest and most secure way to import a project into the workspace is to use the built-in "Import..." menu command, available in the contextual menu on the _User models_ (only as modeler can only import projects in this category).
+The simplest, safest and most secure way to import a project into the workspace is to use the built-in "Import..." menu command, available in the contextual menu on the _User models_ (the modeler can only import projects in this category).
 
-![images/menu_file_import.png](resources/images/workspaceProjectsAndModels/import_menu_file_import.png)
+![The Import... command in the contextual menu from User models](resources/images/workspaceProjectsAndModels/import_menu_file_import.png)
 
-We can notice the "Import..." allows the modeler to choose between:
+The "Import..." command allows the modeler to choose between:
 
-* "GAMA Project..."
-* "External files from disk..."
-* "External files from archive..."
-* "Other"
+* "GAMA Project...": **import a project** in the workspace (from another folder or an archive),
+* "External files from disk...": **import any files** in a project of the workspace (from a folder),
+* "External files from archive...": **import any files** in a project of the workspace (from an archive),
+* "Other": other ways of importation.
 
-When invoked, this command will open a dialog asking the user to choose the source of the importation. It can be a directory in the filesystem (in which GAMA will look for existing projects), a zip file, a SVN site, etc. It is safer in any case to choose "Existing Projects into Workspace".
+### Import "GAMA Project..."
+
+When "GAMA project..." is chosen, a dialog box will pop-up where the user will be asked to:
+
+1. Enter a location (or browse to a location) containing the GAMA project(s) to import. This can be the folder of a single project or a folder containing several projects. 2 possibilities are available:
+  * "Select root directory": the user selects a **folder** containing the project,
+  * "Select archive file": the user selects an archive file (e.g. a `.zip`file) containing the project.
+2. Choose among the list of available projects (computed by GAMA) the ones to effectively import. Only projects that are not already in the workspace can be imported.
+3. Indicate whether or not these projects need to be **copied to** or **linked from** the workspace (the latter is done by default). In the case of an import from an archive, the content will be automatically copied in the workspace.
+
+![Dialog box to import a project.] (resources/images/workspaceProjectsAndModels/import_dialog_import_projects.png)
+
+### Import "External files from disk..." and "External files from archive..."
+
+These two commands allow the user to **import some external files into an existing project of the workspace**. These two commands are very similar, only the source of files is different: a folder or an archive. They allow to filter and select the files to import. The user will be asked to:
+
+1. Enter a location (or browse to a location) containing the files to import.
+2. Select the files to import.
+3. Select the project in the workspace where the files will be copied.
+
+![Dialog box to import external files into an existing project of the workspace.] (resources/images/workspaceProjectsAndModels/import_dialog_import_projects.png)
 
 
-![images/dialog_import.png](resources/images/workspaceProjectsAndModels/dialog_import.png)
+### "Other" imports
 
+When invoked, this command will open a dialog asking the user to choose the source of the importation. It can be a directory in the filesystem (in which GAMA will look for existing projects), a zip file, etc. It is safer, in any case, to choose "Existing Projects into Workspace".
 
+If some extensions have been installed, they could add some entries in this menu (e.g. the [Git extension](InstallingPlugins#git)).
 
-Both options will lead the user to a last dialog where he/she will be asked to:
-
-1. Enter a location (or browse to a location) containing the GAMA project(s) to import
-2. Choose among the list of available projects (computed by GAMA) the ones to effectively import
-3. Indicate whether or not these projects need to be **copied to** or **linked from** the workspace (the latter is done by default)
-
-![images/dialog_import_2.png](resources/images/workspaceProjectsAndModels/dialog_import_2.png)
+![The dialog box gathering all the possible way of importing a project.](resources/images/workspaceProjectsAndModels/import_dialog_import.png)
 
 
 
@@ -51,10 +67,10 @@ Another (possibly simpler, but less controllable) way of importing projects and 
 
 If the file is not already part of an imported project in the current workspace, GAMA will:
 
-  1. silently import the project (by creating a link to it),
-  1. open an editor on the file selected.
+1. silently import the project (by creating a link to it),
+2. open an editor on the file selected.
 
-This procedure may fail, however, if a project of the same name (but in a different location) already exists in the workspace, in which case GAMA will refuse to import the project (and hence, the file). The solution in this case is to rename the project to import (or to rename the existing project in the workspace).
+This procedure may fail, however, if a project of the same name (but in a different location) already exists in the workspace, in which case GAMA will refuse to import the project (and hence, the file). The solution, in this case, is to rename the project to import (or to rename the existing project in the workspace).
 
 
 
@@ -65,9 +81,8 @@ Currently, **there is no way** to drag and drop an entire project into GAMA _Nav
 This limitation might be removed sometime in the future, however, allowing users to use the _Navigator_ as a project drop or paste target, but it is not the case yet.
 
 
-## Import from archive? .... 
 
 ## Import from GitHub repository
 
-
+In the case where the [Git plugin is installed in GAMA](InstallingPlugins#git), projects can be imported from a Git repository, as detailed in [the recipes related to the use of Git in GAMA](Using_Git).
 
