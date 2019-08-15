@@ -143,4 +143,4 @@ The mini-map provides a view of the whole model in a very tiny font. It helps to
 
 The mini-map view can be moved close to the editor. The modeler can navigate in the mini-map to move quickly between the various parts of the model.
 
-![The mini-map is an additional view, that provides a more general view of the whole model, and allows the modeler to navigate in it.](resources/images/editingModels/editor_model_with_mini-map)
+![The mini-map is an additional view, that provides a more general view of the whole model, and allows the modeler to navigate in it.](resources/images/editingModels/editor_model_with_mini-map.png)
