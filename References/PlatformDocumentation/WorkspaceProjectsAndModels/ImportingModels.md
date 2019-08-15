@@ -54,6 +54,7 @@ These two commands allow the user to **import some external files into an existi
 2. Select the files to import.
 3. Select the project in the workspace where the files will be copied.
 
+![Dialog box to import external files into an existing project of the workspace.] (resources/images/workspaceProjectsAndModels/import_dialog_import_external_files.png)
 
 
 ### "Other" imports
