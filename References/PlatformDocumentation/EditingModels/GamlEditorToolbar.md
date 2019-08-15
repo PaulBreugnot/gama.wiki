@@ -1,50 +1,22 @@
-# The GAML Editor tool menu
+# GAML Editor tools
 
-The GAML Editor provides some tools to make the editing easier, covering a lot of functionalities, such as tools for changes of visualization, tools for navigation through your model, tools to format your code, or also tools to help you to find the correct keywords to use in a given context. Most of the tools are available in the menu "Model", **that is only available when the GAML editor is active (i.e. when the modeler is editing the model)**.
+The GAML Editor provides some tools to make the editing easier, covering a lot of functionalities, such as tools for changes of visualization, tools for navigation through your model, tools to format your code, or also tools to help you to find the correct keywords to use in a given context. Some can be accessed directly from the toolbar on top of the editor, but most of the tools are available in the menu "Model", **that is only available when the GAML editor is active (i.e. when the modeler is editing the model)**.
 
-![images/graphical_editor_toolbar.png](resources/images/editingModels/general_models_edition_menu.png)
+![The Model menu, with all the tools to ease the model editing.](resources/images/editingModels/general_models_edition_menu.png)
 
 ## Table of contents
 
-* [The GAML Editor tool menu](#the-gaml-editor-tool-menu)
-  * [Visualization tools in the editor](#visualization-tools-in-the-editor)
+* [GAML Editor tools](#the-gaml-editor-tool-menu)
   * [Navigation tools in the editor](#navigation-tools-in-the-editor)
+  * [Visualization tools in the menu](#visualization-tools-in-the-editor)
   * [Format tools in the editor](#format-tools-in-the-editor)
-  * [Vocabulary tools in the editor](#vocabulary-tools-in-the-editor)
+  * [Vocabulary tools in the menu](#vocabulary-tools-in-the-editor)
+  * [Formatting tools in the contextual menu]() 
 
-## Visualization tools in the editor
-
-You can choose to display or not some information in your Editor. Here are the different features for this part:
-
-### Display the number of lines
-
-The first toggle is used to show/hide the number of lines.
-
-### Expand / Collapse lines
-
-The second toggle provides you the possibility to expand or collapse lines in your model depending on the indentation. This feature can be very useful for big models, to collapse the part you have already finished.
-
-### Mark the occurrences
-
-This third toggle is used to show occurrences when your cursor is pointing on one word.
-
-### Display colorization of code section
-
-One particular option, shipped by default with GAMA, is the possibility to not only highlight the code of your model but also its structure (complementing, in that sense, the *Outline* view). It is a slightly modified version of a plugin called [EditBox](http://sourceforge.net/projects/editbox/), which can be activated by clicking on the "green square" icon in the toolbar.
-
-![images/12.view_model_with_editbox_default.png](resources/images/editingModels/general_view_model_with_editbox_default.png)
-
-The Default theme of [EditBox](http://sourceforge.net/projects/editbox/) might not suit everyone's tastes, so the preferences allow to entirely customize how the "boxes" are displayed and how they can support the modeler in better understanding "where" it is in the code. The "themes" defined in this way are stored in the workspace, but can also be exported for reuse in other workspaces, or sharing them with other modelers.
-
-![images/13.editbox_preferences.png](resources/images/editingModels/general_editbox_preferences.png)
-
-### Change the font size
-
-The two last tools of this section are used to increase / decrease the size of the displayed text.
 
 ## Navigation tools in the editor
 
-![images/navigation_in_editor.png](resources/images/editingModels/navigation_in_editor.png)
+![images/navigation_in_editor.png](resources/images/editingModels/editor_navigation_in_editor.png)
 
 In the Editor toolbar, you have some tools for search and navigation through the code. Here are the explanation for each functionalities:
 
@@ -65,6 +37,42 @@ The two arrow shape buttons that are coming after are used to jump from the curr
 This last tool of this section is used to show the global architecture of your model, with explicit icons for each section. A search field is also available, if you want to search a specific section. By double clicking one line of the outline, you can jump directly to the chosen section. This feature can be useful if you have big model to manipulate.
 
 ![images/show_outline.png](resources/images/editingModels/show_outline.png)
+
+
+## Visualization tools in the editor
+
+You can choose to display or not some information in your Editor. Here are the different features for this part:
+
+### Display line number
+
+The first toggle is used to show/hide the number of lines.
+
+### Fold code sections
+
+The second toggle provides you the possibility to expand or collapse lines in your model depending on the indentation. This feature can be very useful for big models, to collapse the part you have already finished.
+
+### Mark occurrences of symbols
+
+This third toggle is used to show occurrences when your cursor is pointing on one word.
+
+### Colorize code sections
+
+One particular option, shipped by default with GAMA, is the possibility to not only highlight the code of your model but also its structure (complementing, in that sense, the *Outline* view). It is a slightly modified version of a plugin called [EditBox](http://sourceforge.net/projects/editbox/), which can be activated by clicking on the "green square" icon in the toolbar.
+
+![A model with the colorization of code sections.](resources/images/editingModels/general_view_model_with_editbox_default.png)
+
+The Default theme of [EditBox](http://sourceforge.net/projects/editbox/) might not suit everyone's tastes, so the preferences allow to entirely customize how the "boxes" are displayed and how they can support the modeler in better understanding "where" it is in the code. The "themes" defined in this way are stored in the workspace, but can also be exported for reuse in other workspaces, or sharing them with other modelers.
+
+![Preferences of the EditBox, the plugin for the code section colorization.](resources/images/editingModels/general_editbox_preferences.png)
+
+
+### Show markers overview
+
+It is possible to add two kinds of marker on the code: _Bookmarks_ (a simple bookmark on a line of code that helps to go back to some lines of interest) and _Tasks_ (in addition to a marker on a line, a Task expresses that something should be done, with a given priority, on the code line). The markers are also visible in the right margin of the editor. An additional view (named Tasks, that can be opened from the Views menu) gathers all the tasks, helping modelers to organize their work.
+
+[Possible markers that can be added on some code lines.](general_view_model_with_bookmarks)
+
+
 
 ## Format tools in the editor
 
@@ -119,3 +127,11 @@ Once again, this powerful feature is used to generate example of structures for 
 Here is the list of the name for the different pre-made colors you can use. You can also add some custom colors.
 
 ![images/color.png](resources/images/editingModels/color.png)
+
+
+
+
+
+
+
+mini-map !!!!!! 
