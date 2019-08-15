@@ -10,6 +10,7 @@ The GAML Editor is a text editor that proposes several services to support the m
     * [Create a new experiment file](create-a-new-experiment-file)
   * [Status of models in editors](#status-of-models-in-editors)
   * [Editor Preferences](#editor-preferences)
+  * [Additional information in the Editor](additional-information-in-the-editor)
   * [Multiple editors](#multiple-editors)
   * [Local history](#local-history)
 
@@ -95,19 +96,28 @@ Explore the different items present there, keeping in mind that these preference
 ![images/11.editor_preferences.png](resources/images/editingModels/general_editor_preferences.png)
 
 
-## Additional informations in the Editor
+## Additional information in the Editor
 
-![images/additional_informations_in_editor.png](resources/images/editingModels/additional_informations_in_editor.png)
+You can choose to display or not some information in your Editor, from the Models menu available when the GAML editor is active.
 
-You can choose to display or not some informations in your Editor
+![Models Menu to access more options for the GAML editor.](resources/images/editingModels/general_models_edition_menu.png)
 
-One particular option, shipped by default with GAMA, is the possibility to not only highlight the code of your model, but also its structure (complementing, in that sense, the _Outline_ view). It is a slightly modified version of a plugin called [EditBox](http://sourceforge.net/projects/editbox/), which can be activated by clicking on the "green square" icon in the toolbar.
+In particular, this menu allows the user to activate/deactivate the additional information that can be displayed in the editor:
 
-![images/12.view_model_with_editbox_default.png](resources/images/editingModels/12.view_model_with_editbox_default.png)
+* "Display line number": the display of the line number in the left margin.
+* "Fold code sections": the `-` and `+` icons on the left of each code section can fold/unfold the associated code section.
+* "Mark occurrence of symbols": when the name of a variable or species is selected in the code, all its other occurrences will be also marked.
+* "Colorize code sections": the code section can be colorized, improving the visualization of the model organization (see below).
+* "Show markers overview": a right-click on the left margin of the editor allows the user to add either bookmarks or tasks to the editor (with a mark on the right margin. 
+
+
+One particular option, shipped by default with GAMA, is the possibility to not only highlight the code of your model, but also its structure (complementing, in that sense, the _Outline_ view). It is a slightly modified version of a plugin called [EditBox](http://sourceforge.net/projects/editbox/).
+
+![Edition of a model with the highlight of the code structure activated.](resources/images/editingModels/general_view_model_with_editbox_default.png)
 
 The Default theme of [EditBox](http://sourceforge.net/projects/editbox/) might not suit everyone's tastes, so the preferences allow to entirely customize how the "boxes" are displayed and how they can support the modeler in better understanding "where" it is in the code. The "themes" defined in this way are stored in the workspace, but can also be exported for reuse in other workspaces, or sharing them with other modelers.
 
-![images/13.editbox_preferences.png](resources/images/editingModels/13.editbox_preferences.png)
+![Preferences of the EditBox (used to highlight the structure of the code).](resources/images/editingModels/general_editbox_preferences.png)
 
 
 
@@ -115,22 +125,22 @@ The Default theme of [EditBox](http://sourceforge.net/projects/editbox/) might n
 ## Multiple editors
 GAMA inherits from [Eclipse](http://www.eclipse.org) the possibility to entirely configure the placement of the views, editors, etc. This can be done by rearranging their position using the mouse (click and hold on an editor's title and move it around). In particular, you can have several editors side by side, which can be useful for viewing the documentation while coding a model.
 
-![images/14.view_model_side_by_side.png](resources/images/editingModels/14.view_model_side_by_side.png)
+![Example of GAMA organization with multiple editors: one for the code and another one displaying the documentation from the GAMA website.](resources/images/editingModels/general_view_model_side_by_side.png)
 
 
 
 
 ## Local history
-Among the various options present to work with models, which you are invited to try out and test at will, one, called _Local history_ is particularly interesting and worth a small explanation. When you edit models, GAMA keeps in the background all the successive versions you save (the history duration is configurable in the preferences), whether or not you are using a versioning system like SVN or Git. This local history is accessible from different places in GAMA (the _Navigator_, the _Views_ menu, etc.), including the contextual menu of the editor.
+Among the various options present to work with models, which you are invited to try out and test at will, one, called _Local history_ is particularly interesting and worth a small explanation. When you edit models, GAMA keeps in the background all the successive versions you save (the history duration is configurable in the preferences), whether or not you are using a versioning system like SVN or Git. This local history is accessible from the contextual menu on the chosen model.
 
-![images/15.view_model_with_local_history_menu.png](resources/images/editingModels/15.view_model_with_local_history_menu.png)
+![Open the local history from the contextual menu on the chosen model.](resources/images/editingModels/global_view_model_with_local_history_menu.png)
 
-This command invokes the opening of a new view, which you can see on the figure below, and which lists the different versions of your file so far. You can then choose one and, right-clicking on it, either open it in a new editor, or compare it to your current version.
+This command invokes the opening of a new view, which you can see in the figure below, and which lists the different versions of your file so far. You can then choose one and, right-clicking on it, either open it in a new editor or compare it to your current version.
 
-![images/16.view_model_with_local_history_compare_menu.png](resources/images/editingModels/16.view_model_with_local_history_compare_menu.png)
+![images/16.view_model_with_local_history_compare_menu.png](resources/images/editingModels/global_view_model_with_local_history_compare_menu.png)
 
-This allows you to precisely pinpoint the modifications brought to the file and, in case of problems, to revert them easily, or even revert the entire file to a previous version. Never lose your work again !
+This allows you to precisely pinpoint the modifications brought to the file and, in case of problems, to revert them easily, or even revert the entire file to a previous version. Never lose your work again!
 
-![images/17.view_model_with_local_history_side_by_side.png](resources/images/editingModels/17.view_model_with_local_history_side_by_side.png)
+![images/17.view_model_with_local_history_side_by_side.png](resources/images/editingModels/global_view_model_with_local_history_side_by_side.png)
 
 This short introduction to GAML editors is now over. You might want to take a look, now, at [how the models you edit are parsed, validated and compiled](ValidationOfModels), and how this information is accessible to the modeler.
