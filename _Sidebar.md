@@ -82,6 +82,7 @@
 14. [Using network](UsingNetwork)
 15. [Headless mode](Headless-mode-for-dummies)
 16. [Using Graphical Editor](G__GraphicalEditor)
+17. [Using Git from GAMA](Using_Git)
 17. [FAQ](FAQ)
 18. [Known Issues](KnownIssues)
 
