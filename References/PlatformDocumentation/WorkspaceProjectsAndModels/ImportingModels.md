@@ -11,6 +11,9 @@ Since model files need to reside in a project to be managed by GAMA, it is usual
 
 * [Importing Models](#importing-models)
   * [The "Import..." Menu Command](#the-import-menu-command)
+    * [Import "GAMA Project..."](ImportingModels#import-gama-project)
+    * [Import "External files from disk..." and "External files from archive..."](ImportingModels#import-external-files-from-disk-and-external-files-from-archive)
+    * ["Other" imports](ImportingModels#other-imports)
   * [Silent import](#silent-import)
   * [Drag'n Drop / Copy-Paste Limitations](#dragn-drop--copy-paste-limitations)
   * [Import from GitHub repository](#import-from-gitHub-repository)
@@ -49,7 +52,7 @@ These two commands allow the user to **import some external files into an existi
 2. Select the files to import.
 3. Select the project in the workspace where the files will be copied.
 
-![Dialog box to import external files into an existing project of the workspace.] (resources/images/workspaceProjectsAndModels/import_dialog_import_projects.png)
+![Dialog box to import external files into an existing project of the workspace.] (resources/images/workspaceProjectsAndModels/import_dialog_import_external_files.png)
 
 
 ### "Other" imports
