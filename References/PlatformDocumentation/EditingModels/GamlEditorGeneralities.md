@@ -6,11 +6,11 @@ The GAML Editor is a text editor that proposes several services to support the m
 
 * [The GAML Editor - Generalities](#the-gaml-editor-generalities)
   * [Creating a first model](#creating-a-first-model)
-    * [Create a new model or test file](create-a-new-model-or-test-file)
-    * [Create a new experiment file](create-a-new-experiment-file)
+    * [Create a new model or test file](#create-a-new-model-or-test-file)
+    * [Create a new experiment file](#create-a-new-experiment-file)
   * [Status of models in editors](#status-of-models-in-editors)
   * [Editor Preferences](#editor-preferences)
-  * [Additional information in the Editor](additional-information-in-the-editor)
+  * [Additional information in the Editor](#additional-information-in-the-editor)
   * [Multiple editors](#multiple-editors)
   * [Local history](#local-history)
 
