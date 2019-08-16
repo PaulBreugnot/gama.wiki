@@ -70,7 +70,7 @@ Besides warnings, another type of harmless feedback is produced by the semantic 
 
 As with the other types of **markers**, information markers unveil their messages when being hovered.
 
-![Example of semantic information.](resources/images/editingModels/model_with_info_and_hover.png)
+![Example of semantic information.](resources/images/editingModels/validation_model_with_info_and_hover.png)
 
 
 
