@@ -25,7 +25,7 @@ The two arrow shape buttons that are coming first are used to jump from the curr
 
 ### The search engine
 
-In order to search an occurrence of a word (or the part of a word), you can type your search in the field, and the result will be highlighted automatically in the text editor.
+To search an occurrence of a word (or the part of a word), you can type your search in the field, and the result will be highlighted automatically in the text editor.
 
 ![Search of a word in the code, from the search engine in the editor toolbar.](resources/images/editingModels/editor_search_engine.png)
 
@@ -124,7 +124,7 @@ Some other tools are available in the contextual menu to help for the formatting
 
 ### Rename element
 
-Once an element selected, this command allows the modeler to rename it. All the occurrences of this element name will be altered. This is particularly useful in a model when we want to rename an attribute.
+Once an element selected, this command allows the modeler to rename it. All the occurrences of this element name will be altered. This is particularly useful in a model when we want to refactor the model: e.g. rename an attribute and that this modification to be taken into account in all the model code.
 
 ### Source > Comment
 
