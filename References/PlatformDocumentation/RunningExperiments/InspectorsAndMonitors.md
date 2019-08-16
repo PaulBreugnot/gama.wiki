@@ -37,7 +37,7 @@ The Browse view provides also two interesting additional features:
 1. **Browse a species**: change the population displayed in the table.
 2. **Save the agents and their attributes in a `.csv` file**: this allows the modeler to manipulate and analyze the agent population at will in external software.
 
-![More actions command available in the browse view.](resources/images/runningExperiments/inspectMonitor_browse_additional_actions)
+![More actions command available in the browse view.](resources/images/runningExperiments/inspectMonitor_browse_additional_actions.png)
 
 
 ## Agent Inspector
