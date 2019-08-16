@@ -25,7 +25,7 @@ For each of those launching buttons, you can see different pictograms, showing t
 ## From the Navigator
 You can also launch your experiments from the navigator, by expanding a model and double-clicking on one of the experiments available (the number of experiments for each model is visible also in the navigator). As for the editor, the various types of experimentations are differentiated by a pictogram.
 
-![images/navigator_launch.png](resources/images/runningExperiments/navigator_launch.png)
+![Experiments can be also be launched directly from the Navigator.](resources/images/runningExperiments/launch_navigator_launch.png)
 
 
 ## Running Experiments Automatically
