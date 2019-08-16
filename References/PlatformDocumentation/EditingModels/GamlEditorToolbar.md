@@ -9,6 +9,7 @@ The GAML Editor provides some tools to make the editing easier, covering a lot o
   * [Navigation tools in the editor](#navigation-tools-in-the-editor)
   * [Visualization tools in the menu](#visualization-tools-in-the-menu)
   * [Vocabulary tools in the menu](#vocabulary-tools-in-the-menu)
+  * [Vocabulary tools in the toolbar](#vocabulary-tools-in-the-toolbar)
   * [Formatting tools in the contextual menu](#formatting-tools-in-the-contextual-menu) 
   * [Mini-map](#mini-map)
 
@@ -114,6 +115,13 @@ Once again, this powerful feature can be used to generate an example of structur
 Here is the list of the name for the different pre-made colors you can use. You can also add some custom colors.
 
 ![List of all the built-in colors available in GAML.](resources/images/editingModels/editor_colors.png)
+
+## Vocabulary tools in the toolbar
+
+All the information that is available in the "Model" menu can also be accessed, in another way, from the research engine located in the GAMA interface toolbar, named "GAML reference". Any word typed in this search engine will be searched in all the keyword of the GAML language: for example, if the word `experiment` is searched, the search engine retrieves its occurrence as a built-in species, a statement, an attribute or a type... This is definitely the easiest way to get information about any GAML keyword.
+
+![GAML reference search engine results on the experiment keyword.](resources/images/editingModels/editor_gaml_reference.png) 
+
 
 
 ## Formatting tools in the contextual menu
