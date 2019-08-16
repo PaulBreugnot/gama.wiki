@@ -66,10 +66,10 @@ It is possible to define a monitor inside a model (see [this page](DefiningMonit
 
 To define a monitor, first choose **Add Monitor** in the **Views** menu (or by clicking on the icon in the Monitor view), then define the display legend and the expression to monitor. The expression is compiled when it is written in the text field: as long as the text field is surrounded by a red rectangle, it is incorrect. When the surrounding color becomes green, GAMA has accepted the expression and its value can be displayed in the monitor.
 
-![images/add_monitor.png](resources/images/runningExperiments/inspectMonitor_add_monitor.png)
+![Addition of a monitor from Views menu or from the Monitors View.](resources/images/runningExperiments/inspectMonitor_add_monitor.png)
 
 In the following example, we defined a monitor with the legend "Total number of agents" and its value is defined by the GAML expression computing the sum of the number of agents in each population: `length(prey) + length(predator)`.
 
-![images/monitor_definition.png](resources/images/runningExperiments/inspectMonitor_monitor_definition.png)
+![Creation of a monitor for the total number of agents in the simulation.](resources/images/runningExperiments/inspectMonitor_monitor_definition.png)
 
 The expression should be written with the GAML language. See [this page](GamlReference) for more details about the GAML language.
