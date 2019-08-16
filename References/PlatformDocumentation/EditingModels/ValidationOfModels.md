@@ -85,12 +85,12 @@ The last type of output of the semantic validation phase consists of a complete 
 ## Changing the visual indicators
 The default visual indicators depicted in the examples above to report errors, warnings and information can be customized to be less (or more) intrusive. This can be done by choosing the "Preferences..." item of the editor contextual menu and navigating to "General > Editors > Text Editors > Annotations". There, you will find the various **markers** used, and you will be able to change how they are displayed in the editor's view. For instance, if you prefer to highlight errors in the text, you can change it here.
 
-![The way the markers are displayed can be changed in the Preferences.](resources/images/editingModels/preferences_annotations.png)
+![The way the markers are displayed can be changed in the Preferences.](resources/images/editingModels/validation_preferences_annotations.png)
 
 
 Which will result in the following visual feedback for errors:
 
-![Effect of showing errors with a highlight in the code (instead of underlining).](resources/images/editingModels/model_with_semantic_error_different_annotation.png)
+![Effect of showing errors with a highlight in the code (instead of underlining).](resources/images/editingModels/validation_model_with_semantic_error_different_annotation.png)
 
 
 
