@@ -38,7 +38,7 @@ But it is **semantically** incorrect because a species cannot be parent of itsel
 ![Example of semantic error (a species cannot be its own parent).](resources/images/editingModels/validation_semantic_error_detail.png)
 
 
-Semantic errors are reported in a way similar to syntactic errors, except that no **marker** are displayed beside the model statement. The compiler tries to report them as precisely as possible, underlining the places where they have been found and outputting hopefully meaningful error messages. In the example below, for instance, we use the wrong number of arguments for defining a square geometry. Although the sentence is syntactically correct, GAMA will nevertheless issue an error and prevent the model from being experimentable. The message accompanying this error can be obtained by hovering over the error **marker** found in the gutter (multiple messages can actually be produced for the same error, see below).
+Semantic errors are reported in a way similar to syntactic errors, except that no **marker** are displayed beside the model statement. The compiler tries to report them as precisely as possible, underlining the places where they have been found and outputting hopefully meaningful error messages. In the example below, for instance, we use the wrong number of arguments for defining a square geometry. Although the sentence is syntactically correct, GAMA will nevertheless issue an error and prevent the model from being experimentable. The message accompanying this error can be obtained by hovering over the **error marker** found in the gutter (multiple messages can actually be produced for the same error, see below).
 
 ![Semantic error in the number of operands in the `square` operator.](resources/images/editingModels/validation_model_with_semantic_errors.png)
 
@@ -49,27 +49,28 @@ The semantic validation phase does not only report errors. It also outputs vario
 ```gaml
 create people number: "10";
 ```
-GAMA will emit a warning in such a case, indicating that "number:" expects an integer and that the string passed will be cast to int when the model will be executed. Warnings are to be considered seriously, as they usually indicate some flaws in the logic of the model.
 
-![images/model_with_warnings.png](resources/images/editingModels/model_with_warnings.png)
+GAMA will emit a warning in such a case, indicating that `number:` expects an integer and that the string passed will be cast to int when the model will be executed. Warnings are to be considered seriously, as they usually indicate some flaws in the logic of the model.
+
+![All the markers in case of a warning in a model.](resources/images/editingModels/validation_model_with_warnings.png)
 
 
 
 Hovering over the warning **marker** will allow the modeler to have access to the explanation and hopefully fix the cause of the warning.
 
-![images/model_with_warnings_and_hover.png](resources/images/editingModels/model_with_warnings_and_hover.png)
+![Explanations of a warning when hovering over the warning marker.](resources/images/editingModels/validation_model_with_warnings_and_hover.png)
 
 
 
 ## Semantic information
-Besides warnings, another type of harmless feedback is produced by the semantic validation phase: information **markers**. They are used to indicate useful information to the modeler, for example, that an attribute has been redefined in a sub-species, or that some operation will take place when running the model (for instance, the truncation of a float to an int). The visual affordance used in this case is voluntarily discrete (a small "i" in the editor's gutter).
+Besides warnings, another type of harmless feedback is produced by the semantic validation phase: **information markers**. They are used to indicate useful information to the modeler, for example, that an attribute has been redefined in a sub-species, or that some operation will take place when running the model (for instance, the truncation of a float to an int). The visual affordance used in this case is voluntarily discrete (a small "i" in the editor's gutter).
 
-![images/model_with_info.png](resources/images/editingModels/model_with_info.png)
+![Model with an example of semantic information marker.](resources/images/editingModels/validation_model_with_info.png)
 
 
 As with the other types of **markers**, information markers unveil their messages when being hovered.
 
-![images/model_with_info_and_hover.png](resources/images/editingModels/model_with_info_and_hover.png)
+![Example of semantic information.](resources/images/editingModels/model_with_info_and_hover.png)
 
 
 
@@ -77,40 +78,40 @@ As with the other types of **markers**, information markers unveil their message
 ## Semantic documentation
 The last type of output of the semantic validation phase consists of a complete documentation of the various elements present in the model, which the user can retrieve by hovering over the different symbols. Note that although the best effort is being made in producing a complete and consistent documentation, it may happen that some symbols do not produce anything. In that case, please report a new Issue [here](https://code.google.com/p/gama-platform/issues/list).
 
-![images/model_with_no_errors_and_hover.png](resources/images/editingModels/model_with_no_errors_and_hover.png)
+![Display of the document of the `create` inside the GAML editor.](resources/images/editingModels/validation_model_with_no_errors_and_hover.png)
 
 
 
 ## Changing the visual indicators
 The default visual indicators depicted in the examples above to report errors, warnings and information can be customized to be less (or more) intrusive. This can be done by choosing the "Preferences..." item of the editor contextual menu and navigating to "General > Editors > Text Editors > Annotations". There, you will find the various **markers** used, and you will be able to change how they are displayed in the editor's view. For instance, if you prefer to highlight errors in the text, you can change it here.
 
-![images/preferences_annotations.png](resources/images/editingModels/preferences_annotations.png)
+![The way the markers are displayed can be changed in the Preferences.](resources/images/editingModels/preferences_annotations.png)
 
 
 Which will result in the following visual feedback for errors:
 
-![images/model_with_semantic_error_different_annotation.png](resources/images/editingModels/model_with_semantic_error_different_annotation.png)
+![Effect of showing errors with a highlight in the code (instead of underlining).](resources/images/editingModels/model_with_semantic_error_different_annotation.png)
 
 
 
 ## Errors in imported files
 
-Finally, even if your model has been cleansed of all errors, it may happen that it refuses to launch because it imports another model that cannot be compiled. In the following screenshot, "My First Model.gaml" imports "My Imported Model.gaml", which sports a syntactic error.
+Finally, even if your model has been cleansed of all errors, it may happen that it refuses to launch because it imports another model that cannot be compiled. In the following screenshot, `MyFirstModel.gaml` imports `Imported Model.gaml`, which sports an error.
 
-![images/model_with_imported_errors.png](resources/images/editingModels/model_with_imported_errors.png)
+![A model without error, can refuse to compile when they are errors in imported models.](resources/images/editingModels/validation_model_with_imported_errors.png)
 
 
-In such a case, the importing model refuses to compile (although it is itself valid) and to propose experiments. There are cases, however, where the same importation can work. Consider the following example, where, this time, "My Imported Model.gaml" sports a semantic error in the definition of the global 'shape' attribute. Without further modifications, the use case is similar to the first one.
+In such a case, the importing model refuses to compile (although it is itself valid), showing an error in the `import` statement of the model with errors. There are cases, however, where the same importation can work. Consider the previous example, where `Imported Model.gaml` sports **a semantic error** in the definition of the global 'shape' attribute. 
 
-![images/model_with_imported_semantic_error.png](resources/images/editingModels/model_with_imported_semantic_error.png)
+![Example of an imported model with a semantic error.](resources/images/editingModels/validation_model_with_imported_semantic_error.png)
 
-However, if "My First Model.gaml" happens to redefine the _shape_ attribute (in global), it is now considered as valid. All the valid sections of "My Imported Model.gaml" are effectively imported, while the erroneous definition is superseded by the new one.
+However, if `MyFirstModel.gaml` happens to redefine the `shape` attribute (in `global`), it is now considered as valid. All the valid sections of `Imported Model.gaml` are effectively imported, while the erroneous definition is superseded by the new one.
 
-![images/model_with_superseded_semantic_error.png](resources/images/editingModels/model_with_superseded_semantic_error.png)
+![A model can become valid when it supersedes a semantic error in an imported model.](resources/images/editingModels/validation_model_with_superseded_semantic_error.png)
 
 This process is described by the information marker next to the redefinition.
 
-![images/model_with_superseded_semantic_error_and_hover.png](resources/images/editingModels/model_with_superseded_semantic_error_and_hover.png)
+![The information marker expressing that the model supersedes code in an imported model.](resources/images/editingModels/validation_model_with_superseded_semantic_error_and_hover.png)
 
 
 
@@ -119,4 +120,4 @@ It may happen that the metadata that GAMA maintains about the different projects
 
 When such odd behaviors are detected, or if you want to regularly keep your metadata in a good shape, you can clean all your project, by clicking on the button "Clear and validate all projects" (in the syntax errors view).
 
-![images/action_clean.png](resources/images/editingModels/action_clean.png)
+![The cleaning and validation of all the models of the workspace can be forced from the Validation view.](resources/images/editingModels/validation_action_clean.png)
