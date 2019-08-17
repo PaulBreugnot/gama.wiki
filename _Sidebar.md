@@ -21,7 +21,7 @@
 4. [Running Experiments](RunningExperiments)
 4. [Launching Experiments](LaunchingExperiments)
   2. [Experiments User interface](ExperimentsUserInterface)
-  3. [Menus and commands](MenusAndCommands)
+  3. [Controls of experiments](MenusAndCommands)
   4. [Parameters view](ParametersView)
   5. [Inspectors and monitors](InspectorsAndMonitors)
   6. [Displays](Displays)
