@@ -6,7 +6,7 @@ GAMA allows modelers to [define several kinds of displays](DefiningDisplaysGener
 * OpenGL displays
 
 These 2 kinds of display allow the modeler to display the same objects (agents, charts, texts ...). The OpenGL display offers extended features in particular in terms of 3D visualization.
-The OpenGL display offers in addition better performance when zooming in and out.
+The OpenGL display offers also better performance when zooming in and out.
 
 ## Table of contents 
 
@@ -50,28 +50,45 @@ In addition to these commands, the contextual menu on the display provides three
 The _Toggle side controls_ button opens a side panel in the display allowing the modeler to configure:
 
 * **General** properties of the display: background and highlight colors, a button to activate/deactivate the antialiasing option and the Zoom rate.
-* For each **layer** of the display, we can configure its visibility, transparency, position, and size of the layer. For grid layers, we can in addition show/hide grids. For species layers, we can also configure the displayed aspect. For text layers, we can choose the expression displayed with the color and the font. For the grid layers, we can choose to show or not the grid lines.
+* For each **layer** of the display, we can configure its visibility, transparency, position, and size of the layer. For grid layers, we can also show/hide grids. For species layers, we can also configure the displayed aspect. For text layers, we can choose the expression displayed with the color and the font. For the grid layers, we can choose to show or not the grid lines.
 
-![Sidebar and overlay bottom bar available in any display.](resources/images/runningExperiments/display-sidebar-overlay.png)
+![Sidebar and overlay bottom bar available in any display.](resources/images/runningExperiments/displays_sidebar-overlay.png)
 
 
-When the View is displayed in **fullscreen mode**, the toolbar is now located in the bottom of the View and contain in addition to the previously detailed toolbar, the toggle side-control, and overlay controls and the control of the simulation (run, pause, step...).
+When the View is displayed in **fullscreen mode**, the toolbar is now located in the bottom of the View and contain in addition to the previously detailed toolbar, the toggle side-control, and overlay controls and [controls of the experiment (run, pause, step...)](MenusAndCommands).
 
 ![Toolbar in a fullscreen mode display.](resources/images/runningExperiments/displays_fullscreen_toolbar.png)
 
 
 ## OpenGL displays
 
-The OpenGL display has an additional button **3D Options** providing 3D features:
+![The sidebar of OpenGL displays provides additional options and controls.](resources/images/runningExperiments/displays_opengl_sidebar.png)
 
-* **Use FreeFly camera**/**Use Arcball camera**: switch between cameras, the default camera is the Arcball one,
-* **Use mouse to rotate**/**Use mouse to drag** (only with Arcball camera): use left click for one of the 2 actions, left-click + Ctrl for the other of the 2 actions.
-* **Apply inertia** (only with Arcball camera): in inertia mode, when the modeler stops moving the camera, there is no straight halt but a kind of inertia.
-* **Rotate scene**: rotate the scene around an axis orthogonal to the scene,
-* **Split layers**/**Merge layers**: display each layer at a distinct height,
-* **Triangulate scene**: display the polygon primitives.
 
-![images/display-OpenGL.png](resources/images/runningExperiments/display-OpenGL.png)
+Any OpenGL display has the same menu and buttons as the classical Java2D displays. Nevertheless, the sidebar provides more options to manage camera, keystones and other options related to OpenGL displays management:
+
+* **General**: the General panes contains some common controls with the java2D displays (antialiasing, background and highlight color, and the zoom rate). But it adds the 2 following options:
+  * **Z-axis rotation**: it sets a rotation angle around the Z-axis of all the agents displayed. 
+  * **Continuous rotation**: (false by default), when it is set to true, all the agents of the current display will rotate continuously and automatically around the Z-axis. The value in the **Z-axis rotation** field will be used as the rotation speed around the axis.
+* **Camera**:
+  * **FreeFly Camera**: switch between cameras, the default camera is the **Arcball** one.
+  * **Lock Camera**: when set to true, it prevents the user from altering the camera position, target or orientation.
+  * **Preset Camera**: this option allows the user to select a given camera configuration among a set of built-in ones. As an example, the **From top** preset will set the camera above the simulation environment and set its orientation to its center.
+  * **Position**, **Target** and **Orientation** will set very precisely the camera configuration: _Position_ is the location coordinates of the camera, _Target_ is the point the camera is looking at and _Orientation_ is a rotation vector around the X-axis of the camera (see image below inspired by the [OpenGL tutorial](https://learnopengl.com/Getting-started/Camera).
+  * A **Copy as facet** button can also be clicked to save the values of the camera configuration in the clipboard encoded in **a GAML facet**. This can then be [pasted in the `display` of your model](Defining3DDisplays) to reuse this camera configuration at the next experiment run.
+
+![Main characteristics of the OpenGL camera in GAMA.](resources/images/runningExperiments/displays_opengl_camera.png)
+
+* **OpenGL**: this pane provides several options in terms of visualization that are allowed by the OpenGL technology (image below illustrates the following two options).
+  * **View as wireframe**: display all the agents with only the wireframe of their aspect.
+  * **Split layers**: each layer of the current display will be displayed at a different elevation.
+  * **Split distance**: set the distance between 2 layers when they are split.
+
+![Main characteristics of the OpenGL camera in GAMA.](resources/images/runningExperiments/displays_opengl_options.png)
+
+* **Keystone**: the keystone allows to modify the location of the 4 corner points of the environment bounding box. This is really important when the simulation is projected on a screen or a 3D map as the projector can introduce some image distortions.
+  * A **Copy as facet** button can also be clicked to save the values of the keystone configuration in the clipboard encoded in **a GAML facet**. This can then be [pasted in the `display` of your model](Defining3DDisplays) to reuse this configuration at the next experiment run.
+
 
 In addition, the bottom overlay bar provides the Camera position in 3D.
 

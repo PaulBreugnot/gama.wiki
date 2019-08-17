@@ -1,11 +1,11 @@
-# Menus and Commands
+# Controls of experiments
 
 The simulation perspective adds on the user interface a number of new menus and commands (i.e. buttons) that are specific to experiment-related tasks.
 
 
 ## Table of contents 
 
-* [Menus and Commands](#menus-and-commands)
+* [Controls of experiments](#controls-of-experiments)
   * [Experiment Menu](#experiment-menu)
   * [Agents Menu](#agents-menu)
   * [General Toolbar](#general-toolbar)
