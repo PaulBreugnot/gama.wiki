@@ -62,6 +62,11 @@ When the View is displayed in **fullscreen mode**, the toolbar is now located in
 
 ## OpenGL displays
 
+The OpenGL displays displaying any kind of content can be manipulated via the mouse (if no mouse event has been defined):
+  * same behaviors with left-click, right-click and wheel than in the Java2D displays.
+  * `command` pressed (on Mac OS) or `Ctrl` (on Windows and Linux) + `Left-Click` pressed + mouse move: it controls the camera and modify its location/target/orientation in a way that depends on the camera type (ArcBall or FreeFly).  
+
+
 ![The sidebar of OpenGL displays provides additional options and controls.](resources/images/runningExperiments/displays_opengl_sidebar.png)
 
 
@@ -89,8 +94,28 @@ Any OpenGL display has the same menu and buttons as the classical Java2D display
 * **Keystone**: the keystone allows to modify the location of the 4 corner points of the environment bounding box. This is really important when the simulation is projected on a screen or a 3D map as the projector can introduce some image distortions.
   * A **Copy as facet** button can also be clicked to save the values of the keystone configuration in the clipboard encoded in **a GAML facet**. This can then be [pasted in the `display` of your model](Defining3DDisplays) to reuse this configuration at the next experiment run.
 
+### ArcBall camera commands
 
-In addition, the bottom overlay bar provides the Camera position in 3D.
+| **Key** | **Function** |
+|:--------------------------|:-----------------------------------------------------------|
+| **Double Click** | Zoom Fit     |
+| **+**   | Zoom In      |
+| **-**   | Zoom Out     |
+| **Up**  | Vertical movement to the top|
+| **Down**| Vertical movement to the bottom|
+| **Left**| Horizontal movement to the left |
+| **Right**| Horizontal movement to the right|
+| **SHIFT+Up**| Rotate the model up (decrease the phi angle of the spherical coordinates)|
+| **SHIFT+Down**| Rotate the model down (increase the phi angle of the spherical coordinates)|
+| **SHIFT+Left**| Rotate the model left (increase the theta angle of the spherical coordinates)|
+| **SHIFT+Right**| Rotate the model right (decrease the theta angle of the spherical coordinates)|
+| **SPACE** | Reset the pivot to the center of the envelope |
+| **KEYPAD 2,4,6,8**| Quick rotation (increase/decrease phi/theta by 30°)|
+| **CMD+MOUSE1** | Makes the camera rotate around the model |
+| **ALT+LEFT_MOUSE**| Enables ROI Agent Selection |
+| **SHIFT+LEFT_MOUSE**| Enables ROI Zoom |
+| **SCROLL**| Zoom-in/out to the current target (center of the sphere)|
+| **WHEEL CLICK** | Reset the pivot to the center of the envelope |
 
 ### FreeFly camera commands
 
@@ -109,26 +134,3 @@ In addition, the bottom overlay bar provides the Camera position in 3D.
 | **SHIFT+Right**| Look right   |
 | **MOUSE**| Makes the camera look up, down, left and right |
 | **MouseWheel**| Zoom-in/out to the current target (center of the screen)|
-
-### ArcBall camera commands
-
-| **Key** | **Function** |
-|:--------------------------|:-----------------------------------------------------------|
-| **Double Click** | Zoom Fit     |
-| **+**   | Zoom In      |
-| **-**   | Zoom Out     |
-| **Up**  | Horizontal movement to the top|
-| **Down**| Horizontal movement to the bottom|
-| **Left**| Horizontal movement to the left |
-| **Right**| Horizontal movement to the right|
-| **SHIFT+Up**| Rotate the model up (decrease the phi angle of the spherical coordinates)|
-| **SHIFT+Down**| Rotate the model down (increase the phi angle of the spherical coordinates)|
-| **SHIFT+Left**| Rotate the model left (increase the theta angle of the spherical coordinates)|
-| **SHIFT+Right**| Rotate the model right (decrease the theta angle of the spherical coordinates)|
-| **SPACE** | Reset the pivot to the center of the envelope |
-| **KEYPAD 2,4,6,8**| Quick rotation (increase/decrease phi/theta by 30°)|
-| **CMD+MOUSE1** | Makes the camera rotate around the model |
-| **ALT+LEFT_MOUSE**| Enables ROI Agent Selection |
-| **SHIFT+LEFT_MOUSE**| Enables ROI Zoom |
-| **SCROLL**| Zoom-in/out to the current target (center of the sphere)|
-| **WHEEL CLICK** | Reset the pivot to the center of the envelope |
