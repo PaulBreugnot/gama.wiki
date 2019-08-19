@@ -25,7 +25,7 @@ The header of a model file begins with the declaration of the name of the model.
 ```
 model name_of_the_model
 ```
-The name of the model is not necessarily the same as the name of the file. It must conform to the general rule for naming species, i.e. be a valid identifier (beginning with a letter, containing only letters, digits and dashes). This name will be used for building the name of the model species, from which _simulations_ will be instantiated. For instance, the following declaration:
+The name of the model is not necessarily the same as the name of the file. It must conform to the general rule for naming species, i.e. be a valid identifier (beginning with a letter, containing only letters, digits, and dashes). This name will be used for building the name of the model species, from which _simulations_ will be instantiated. For instance, the following declaration:
 ```
 model dummy
 ```
@@ -44,7 +44,7 @@ The second one, called _usage import_, is declared as follows:
 import "relative_path_to_a_model_file" as model_identifier
 ```
 When importing models using the first form, all the declarations of the model(s) imported will be merged with those of the current model (in the order with which the import statements are declared, i.e. the latest definitions of global attributes or behaviors superseding the previous ones).
-The second form is reserved for using models as _micro-models_ of the current model. This possibility is still experimental in the current version of GAMA.
+The second form is reserved for [using models as _micro-models_ of the current model](Comodel). This possibility is still experimental in the current version of GAMA.
 
 The last part of the _header_ is the definition of the [`global` species](GlobalSpecies), which is the actual definition of the _model species_ itself.
 ```
@@ -53,7 +53,7 @@ global {
 }
 ```
 
-Note that neither the imports nor the definition of `global` are mandatory. Only the `model` statement is.
+Note that neither the imports nor the definition of `global` is mandatory. Only the `model` statement is.
 
 
 
@@ -61,16 +61,16 @@ Note that neither the imports nor the definition of `global` are mandatory. Only
 
 The header is followed by the declaration of the different species of agents that populate the model.
 
-The [special species `global`](GlobalSpecies) is the world species. You will declare here all the global attributes/actions/behaviors. The global species does not have name, and is unique in your model.
+The [special species `global`](GlobalSpecies) is the world species. You will declare here all the global attributes/actions/behaviors. The global species does not have a name, and is unique in your model.
 ```
 global {
     // definition of global attributes, actions, behaviors
 }
 ```
-[Regular species](RegularSpecies) can be declared with the keyword `species`. You can declare several regular species, and they all have to be named.
+[Regular species](RegularSpecies) can be declared with the keyword `species`. You can declare several regular species, and they all have to be named. A species defines its [attributes](RegularSpecies#declaration), [actions and behaviors](DefiningActionsAndBehaviors) and [aspects](RegularSpecies#the-aspect-statement).
 ```
 species nameOfSpecies {
-	// definition of your [species attributes](RegularSpecies#declaration), [actions and behaviors](DefiningActionsAndBehaviors)
+	// definition of your species attributes, actions and behaviors and aspects
 }
 ```
 Note that the possibility to define the species _after_ the `global` definition is actually a convenience: these species are micro-species of the model species and, hence, could be perfectly defined as nested species of `global`. For instance:
@@ -97,7 +97,7 @@ global {
 
 ## Experiment declarations
 
-Experiments are usually declared at the end of the file. They start with the keyword `experiment`. They contains the [simulation parameters](DefiningParameters), and the definition of the output (such as [displays](DefiningDisplaysGeneralities), [monitors or inspectors](DefiningMonitorsAndInspectors)). You can declare as much experiments as you want.
+Experiments are usually declared at the end of the file. They start with the keyword `experiment`. They contains the [simulation parameters](DefiningParameters), and the definition of the output (such as [displays](DefiningDisplaysGeneralities), [monitors or inspectors](DefiningMonitorsAndInspectors)). You can declare as many experiments as you want.
 
 ```
 experiment first_experiment {
@@ -116,7 +116,7 @@ experiment second_experiment {
 
 Note that you have four types of experiments:
 
-* A [GUI experiment](DefiningGUIExperiment) allows to display a graphical interface with input parameters and outputs. It is declared with the following structure:
+* A [GUI experiment](DefiningGUIExperiment) allows you to display a graphical interface with input parameters and outputs. It is declared with the following structure:
 ```
 experiment gui_experiment type:gui {
    [parameters]
@@ -125,7 +125,7 @@ experiment gui_experiment type:gui {
 }
 ```
 
-* A [Batch experiment](BatchExperiments) allows to execute numerous successive simulation runs (often used for model exploration). It is declared with the following structure :
+* A [Batch experiment](BatchExperiments) allows you to execute numerous successive simulation runs (often used for model exploration). It is declared with the following structure:
 ```
 experiment batch_experiment type:batch {
    [parameters]
@@ -134,7 +134,7 @@ experiment batch_experiment type:batch {
 }
 ``` 
 
-* A [Test experiment](Writing_Tests) allows to store each step of the simulation in memory and to backtrack to previous steps. It is declared with the following structure:
+* A [Test experiment](Writing_Tests) allows you to write unit tests on a model (used to ensure its quality). It is declared with the following structure:
 ```
 experiment test_experiment type:test autorun: true {
    [setup]
@@ -143,7 +143,7 @@ experiment test_experiment type:test autorun: true {
 }
 ```
 
-* A [memorize experiment](Save-and-restore-simulations) allows to write unit tests on a model (used to ensure its quality). It is declared with the following structure:
+* A [memorize experiment](Save-and-restore-simulations) allows you to store each step of the simulation in memory and to backtrack to previous steps. It is declared with the following structure:
 ```
 experiment test_experiment type:memorize {
    [parameters]
@@ -163,10 +163,10 @@ global {
 }
 
 species my_specie {
-	// definition of attributes, actions, behaviours
+	// definition of attributes, actions, behaviors
 }
 
-experiment my_experiment /* + specify the type : "type:gui" or "type:batch" */
+experiment my_experiment /* + specify the type : "type:gui", "type:batch", "type:test", or "test:memorize" */
 {
 	// here the definition of your experiment, with...
 	// ... your inputs
@@ -175,6 +175,6 @@ experiment my_experiment /* + specify the type : "type:gui" or "type:batch" */
 	}
 }
 ```
-Don't forget this structure ! This will be the basis for all the models you will create from now.
+Don't forget this structure! This will be the basis for all the models you will create from now.
 
 [//]: # (endConcept|model_structure)
