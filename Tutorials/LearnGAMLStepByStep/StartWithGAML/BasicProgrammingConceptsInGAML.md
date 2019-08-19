@@ -23,8 +23,8 @@ We will overfly quickly all those basic programming concepts, admitting that you
 
 ## Variables
 
-Variables are declared very easily in GAML, starting with the keyword for the type, following by the name you want for your variable. 
-NB: The declaration has to be inside the `global` scope, or inside the `species` scope.
+Variables are declared very easily in GAML, starting with the keyword for [the type](DataTypes), following by the name you want for your variable. 
+NB: The declaration has to be inside the `global`, the `experiment`, or the `species` scope.
 
 ```
 typeName myVariableName;
@@ -37,7 +37,7 @@ typeName myVariableName;
 [//]: # (keyword|type_string)
 [//]: # (keyword|type_bool)
 [//]: # (keyword|operator_<-)
-All the "basic" types are present in GAML:`int`, `float`, `string`, `bool`.
+All the "basic" types are present in GAML:`int`, `float`, `string`, `bool` (see [the data type page](DataTypes) for information about all the available datatype).
 The operator for the affectation in GAML is `<-` (the operator `=` is used to test the equality).
 
 ```
@@ -48,64 +48,65 @@ bool booleanVariable <- true; // or false
 ```
 
 [//]: # (keyword|concept_write)
-To follow the behavior of variable, we can write their value in the console. Let's go back to our basic skeleton of a model, and let's create a reflex in the global scope (to be short, a reflex is a function that is executed in each step. We will come back to this concept later). The `write` function works very easily, simply writing down the keyword `write` and the name of the variable we want to be displayed.
+To follow the behavior of a variable, we can `write` their value in the console. Let's go back to our basic skeleton of a model, and let's create a reflex in the global scope (to be short, a reflex is a procedure that is executed in each step. We will [come back to this concept later](DefiningActionsAndBehaviors)). The `write` statement works very easily, simply writing down the keyword `write` and the name of the variable we want to be displayed.
 
 ```
 model firstModel
 
 global {
-	int integerVariable <- 3;
-	float floatVariable <- 2.5;
-	string stringVariable <- "test"; // you can also write simple ' : <- 'test'
-	bool booleanVariable <- true; // or false
-	reflex writeDebug {
-		write integerVariable;
-		write floatVariable;
-		write stringVariable;
-		write booleanVariable;
-	}
+    int integerVariable <- 3;
+    float floatVariable <- 2.5;
+    string stringVariable <- "test"; // you can also write simple ' : <- 'test'
+    bool booleanVariable <- true; // or false
+    
+    reflex writeDebug {
+	 write integerVariable;
+	 write floatVariable;
+	 write stringVariable;
+	 write booleanVariable;
+    }
 }
 
 experiment myExperiment {}
 ```
 
-The function `write` is overloaded for each type of variable (even for the more complex type, such as containers).
+The statement `write` is overloaded for each type of variable (even for the more complex type, such as containers).
 
 [//]: # (keyword|concept_nil)
 Note that before being initialized, a variable has the value `nil`.
 
 ```
 reflex update {
-	string my_string;
-	write my_string; // this will write "nil".
-	int my_int;
-	write my_int; // this will write "0", which is the default value for int.
+    string my_string;
+    write my_string; // this will write "nil".
+    int my_int;
+    write my_int; // this will write "0", which is the default value for int.
 }
 ```
 
-`nil` is also a literal you can use to initialize your variable (you can learn more about the concept of literal in this [page](Literals)).
+`nil` is also a literal you can use to initialize your variables (you can learn more about the concept of literal in this [page](Literals)).
 
 ```
 reflex update {
-	string my_string <- "a string";
-	my_string <- nil;
-	write my_string; // this will write "nil".
-	int my_int <- 6;
-	my_int <- nil;
-	write my_int; // this will write "0", which is the default value for int.
+    string my_string <- "a string";
+    my_string <- nil;
+    write my_string; // this will write "nil".
+    int my_int <- 6;
+    my_int <- nil;
+    write my_int; // this will write "0", which is the default value for int.
 }
 ```
 
 [//]: # (keyword|type_point)
 ### The point type
 
-Another variable type you should know is the point variable. This type of variable is used to describe coordinates. It is in fact a complex variable, composed of two float variables (or three if you are working in 3D). To declare it, you have to use the curly bracket `{`:
+Another variable type you should know is the `point` type. This type of variable is used to describe coordinates. It is in fact a complex variable, composed of two float variables (or three if you are working in 3D). To declare it, you have to use the curly bracket `{`:
 
 ```
 point p <- {0.2,2.4};
 ```
 
-The first field is related to the x value, and the second, to the y value. You can easily get this value as follows:
+The first field is related to the `x` value, and the second one to the `y` value. You can easily get this value as follows:
 
 ```
 point p <- {0.2,2.4};
@@ -113,7 +114,7 @@ write p.x; // the output will be 0.2
 write p.y; // the output will be 2.4
 ```
 
-You can't modify directly the value. But if you want, you can do a simple operation to get what you want:
+You cannot modify directly the value. But if you want, you can do a simple operation to get what you want:
 
 ```
 point p <- {0.2,2.4};
@@ -124,7 +125,7 @@ write p.y; // the output will be 3.4
 [//]: # (keyword|concept_dimension)
 ### A world about dimensions
 
-When manipulating float values, you can specify the dimension of your value. Dimensions are preceded by # or ° (exactly the same).
+When manipulating float values, you can specify the dimension (also [called unit](UnitsAndConstants)) of your value. Dimensions are preceded by # or ° (exactly the same).
 
 ```
 float a <- 5°m;
@@ -135,7 +136,7 @@ float c <- a + b; // c is equal to 5.0399999 (it's not equal to 5.04 because it 
 [//]: # (keyword|concept_facet)
 ## Declare variables using facet
 
-Facets are used to describe the behavior of a variable during its declaration, by adding the keyword `facet` just after the variable name, followed by the value you want for the facet (or also just after the initial value).
+Facets are used to describe the behavior of a variable during its declaration, by adding the keyword `facet` just after the variable name, followed by the value you want for the facet (or also just after the initial value). See [the page related to the variable declaration for all the facets](Statements#variable_number). 
 
 ```
 type variableName <- initialValue facet1:valueForFacet1 facet2:valueForFacet2;
@@ -145,17 +146,17 @@ variableName <- initialValue;
 ```
 
 [//]: # (keyword|concept_update)
-You can use the facet `update` if you want to change the value of your variable. For example, to increment your integer variable each step, you can do as follow:
+You can use the facet `update` if you want the value of your variable to change at every simulation step. For example, to increment your integer variable each step, you can do as follow:
 
 ```
-int integerVariable <- 3 min:0 max:10 update:integerVariable+1;
+int integerVariable <- 3 min: 0 max: 10 update: integerVariable+1;
 // nb: the operator "++" doesn't exist in gaml.
 ```
 
-You can use the facet `min` and `max` to constraint the value in a specific range of values:
+You can use the facets `min` and `max` to constraint the value in a specific range of values:
 
 ```
-int integerVariable <- 3 min:0 max:10 update:integerVariable+1;
+int integerVariable <- 3 min: 0 max: 10 update: integerVariable+1;
 // the result will be 3 - 4 - 5 - 6 - 7 - 8 - 9 - 10 - 10 - 10 - ...
 ```
 
@@ -163,24 +164,29 @@ int integerVariable <- 3 min:0 max:10 update:integerVariable+1;
 The facet `among` can also be useful (that can be seen as an enum):
 
 ```
-string fruits <- "banana" among:["pear","apple","banana"];
+string fruits <- "banana" among: ["pear","apple","banana"];
 ```
 
 [//]: # (keyword|concept_operator)
 ## Operators in GAMA
 
-In GAML language, you can use a lot of different operators. They are all listed in this [page](Operators), but here are the most useful ones:
+In GAML language, you can use a lot of different operators. **An operator is a function, i.e. a way to get the result of a computation.** All of them are listed in this [page](Operators), but here are the most useful ones:
 
 [//]: # (keyword|operator_+)
 [//]: # (keyword|operator_-)
 [//]: # (keyword|operator_*)
 [//]: # (keyword|operator_/)
 [//]: # (keyword|operator_^)
-**-	Mathematical operators**
+### Mathematical operators
 
 The basic arithmetical operators, such as `+`(add), `-`(substract), `*`(multiply), `/`(divide), `^`(power) are used this way: 
 
-FirstOperand Operator SecondOperand --> ex: 5 * 3; // return 15
+```
+// FirstOperand BinaryOperator SecondOperand 
+//   --> ex: 5 * 3; // return 15
+
+int fif <- 5 * 3;
+```
 
 [//]: # (keyword|operator_cos)
 [//]: # (keyword|operator_sin)
@@ -190,7 +196,10 @@ FirstOperand Operator SecondOperand --> ex: 5 * 3; // return 15
 Some other operators, such as `cos`(cosinus), `sin`(sinus), `tan`(tangent), `sqrt`(square root), `round`(rounding) etc... are used this way:
 
 ```
-Operator(Operand) --> ex: sqrt(49); // return 7
+// UnaryOperator(Operand) 
+//   --> ex: sqrt(49); // return 7.0
+
+float sq <- sqrt(49);
 ```
 
 ###	Logical operators
@@ -202,8 +211,11 @@ Operator(Operand) --> ex: sqrt(49); // return 7
 Logical operators such as `and`(and), `or`(inclusive or) are used the same way as basic arithmetical operators. The operator `!`(negation) has to be placed just before the operand. They return a boolean result.
 
 ```
-FirstOperand Operator SecondOperand --> ex: true or false; // return true
-NegationOperator Operand --> ex: !(true or false); // return false
+// FirstOperand Operator SecondOperand 
+//   --> ex: true or false; // return true
+
+// NegationOperator Operand 
+//   --> ex: !(true or false); // return false
 ```
 
 [//]: # (keyword|operator_!=)
@@ -215,7 +227,10 @@ NegationOperator Operand --> ex: !(true or false); // return false
 The comparison operators `!=`(different than), `<`(smaller than), `<=`(smaller of equal), `=`(equal), `>`(bigger than), `>=`(bigger or equal) are used the same way as basic arithmetical operators:
 
 ```
-FirstOperand Operator SecondOperand --> ex: 5 < 3; // return false
+// FirstOperand Operator SecondOperand 
+//   --> ex: 5 < 3; // return false
+
+bool cmp <- 5 < 3;
 ```
 
 [//]: # (keyword|concept_cast)
@@ -225,7 +240,10 @@ FirstOperand Operator SecondOperand --> ex: 5 < 3; // return false
 You can cast an operand to a special type using casting operator:
 	
 ```
-Operator(Operand); --> ex: int(2.1); // return 2
+// Operator(Operand); 
+//  --> ex: int(2.1); // return 2
+
+int intTwo <- int(2.1);
 ```
 
 ### Other operators
