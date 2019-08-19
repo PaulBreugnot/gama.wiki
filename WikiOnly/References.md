@@ -53,6 +53,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2019
 
+* [Taillandier, P., Salliou, N., Thomopoulos, R. Coupling agent-based models and argumentation framework to simulate opinion dynamics: application to vegetarian diet diffusion. Social Simulation Conference 2019, Sep 2019, Mainz, Germany. ffhal-02265765f](https://hal.inria.fr/hal-02265765/document)
 * [Adam, C., Taillandier, F.. Games ready to use: A serious game for teaching natural risk management.](https://halshs.archives-ouvertes.fr/halshs-02115959/document) Simulation and Gaming, SAGE Publications, 2018. 
 * [Mancheva, L., Adam, C., & Dugdale, J., 2019. Multi-agent geospatial simulation of human interactions and behaviour in bushfires.](https://www.researchgate.net/profile/Lyuba_Mancheva2/publication/333429109_Multi-agent_geospatial_simulation_of_human_interactions_and_behaviour_in_bushfires/links/5ced3774299bf109da75498d/Multi-agent-geospatial-simulation-of-human-interactions-and-behaviour-in-bushfires.pdf) In International Conference on Information Systems for Crisis Response and Management. In ISCRAM 2019 conference, Valencia, Spain.
 * [Daudé, E., Chapuis, K., Taillandier, P., Tranouez, P., Caron, C., Drogoul, A., Gaudou, B., Rey-Coyrehourq, S., Saval, A., Zucker, J. D., 2019. ESCAPE: Exploring by Simulation Cities Awareness on Population Evacuation. In ISCRAM 2019 conference, Valencia, Spain.](https://hal.archives-ouvertes.fr/hal-02130387/document)
