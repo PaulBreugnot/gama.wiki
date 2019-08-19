@@ -205,6 +205,40 @@ These preferences pertain to the use of external libraries or data with GAMA.
 
 ## Manage preferences in GAML
 
+All these preferences can be accessed (set or read) directly in a GAML model. To share your preferences with others (e.g. when you [report an issue](Troubleshooting#submitting-an-issue)), you can simply export your preferences in a GAML model. Importing preferences will set your preferences from an external GAML file.
+
+![Import or export the preferences from/in a GAML model.](resources/images/preferences/pref_other options.png)
+
+When you export your preferences, the GAML file will look like the following code. It contains 2 experiments: one to display all the preferences in the console and the other one to set your preferences will the values written in the model.
+
+```
+model preferences
+
+experiment 'Display Preferences' type: gui {
+init {
+	//Append the name of simulations to their outputs
+	write sample(gama.pref_append_simulation_name);
+
+	//Display grid lines
+	write sample(gama.pref_chart_display_gridlines);
+
+	//Monitor memory and emit a warning if it is low
+	write sample(gama.pref_check_memory);
+
+	//Max. number of characters to keep when paused (-1 = unlimited)
+	write sample(gama.pref_console_buffer);
+
+	//Max. number of characters to display (-1 = unlimited)
+	write sample(gama.pref_console_size);
+
+	//Wrap long lines (can slow down output)
+	write sample(gama.pref_console_wrap);
+
+	//Custom date pattern (https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#patterns)
+	write sample(gama.pref_date_custom_formatter);
+
+// ...
+```
 
 ## Advanced Preferences
 
