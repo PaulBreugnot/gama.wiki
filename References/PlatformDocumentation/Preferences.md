@@ -28,7 +28,7 @@ To open the preferences dialog of GAMA, either click on the small "form" button 
 
 The Interface pane gathers all the preferences related to the appearance and behavior of the elements of the Graphical User Interface of GAMA.
 
-![images/UI.png](resources/images/preferences/pref_interface.png)
+![Interface pane in Preferences.](resources/images/preferences/pref_interface.png)
 
 * **Startup**
   * **Display welcome page**: if true, and if no editors are opened, the [welcome page](Launching#Welcome_Page) is displayed when opening GAMA.
@@ -61,7 +61,7 @@ The Interface pane gathers all the preferences related to the appearance and beh
 
 Most of the settings and preferences regarding editors can also be found in the [advanced preferences](#advanced-preferences).
 
-![images/editor.png](resources/images/preferences/pref_editors.png)
+![Editors pane in Preferences.](resources/images/preferences/pref_editors.png)
 
 
 * **Options**
@@ -80,23 +80,21 @@ Most of the settings and preferences regarding editors can also be found in the 
   * **Turn on colorization of code sections**: if true, it activates the colorization of code blocks in order to improve the visual understanding of the code structure.
   * **Font of editors**
   * **Background color of editors**
-  * **Mark occurrences of symbols**: if true, when a symbol is selected, all its other occurences are also highligthed.
-
+  * **Mark occurrences of symbols**: if true, when a symbol is selected, all its other occurrences are also highlighted.
 * **Syntax coloring**: this section allows the modeler to set the font and color of each GAML keyword kind in the syntax coloring (in any GAMA editor).
   
 
 ## Execution
 
-This pane gathers all the preferences related to the execution of experiments, the memory management, the errors management, and the parallelism.
+This pane gathers all the preferences related to the execution of experiments, memory management, the errors management, and the parallelism.
 
-![images/simulation.png](resources/images/preferences/pref_execution.png)
+![Execution pane in Preferences.](resources/images/preferences/pref_execution.png)
 
 * **Experiments**: various settings regarding the execution of experiments.
   * **Auto-run experiments when they are launched**: see [this page](LaunchingExperiments#Running_Experiments_Automatically).
   * **Ask to close the previous simulation before launching a new one**: if false, previous simulations (if any) will be closed without warning.
   * **Ask to go to fullscreen mode**: if true, ask the modeler before switching to the fullscreen mode.
   * **Synchronize outputs with the simulation**: if true, simulation cycles will wait for the displays to have finished their rendering before passing to the next cycle (this setting can be changed on an individual basis dynamically [here](Displays)).
-
 * **Tests**
   * **Sorts the results of tests by severity**
   * **Run tests at each start of the platform**
@@ -127,7 +125,7 @@ This pane gathers all the preferences related to the execution of experiments, t
 
 ## Displays
 
-![images/display.png](resources/images/preferences/pref_displays.png)
+![Displays pane in Preferences.](resources/images/preferences/pref_displays.png)
 
 * **Presentation and Behavior of Graphical Display Views**
   * **Default layout of display views**: among [None, stacked, Split, Horizontal, Vertical]. When an experiment defines several displays, they are by default (layout None) opened in the same View. This preference can set automatically this layout. A `layout` statement can also be used in `experiment` to redefine programmatically the layout of display views.
@@ -168,7 +166,7 @@ This pane gathers all the preferences related to the execution of experiments, t
 
 These preferences pertain to the use of external libraries or data with GAMA.
 
-![images/external.png](resources/images/preferences/pref_data_and_operators.png)
+![The Data and Operators pane in Preferences.](resources/images/preferences/pref_data_and_operators.png)
 
 * **Http connections**
   * **Connection timeout (in ms)**: set the connection timeout when the model tries to access a resource on the web. This value is used to decide when to give up the connection try to an HTTP server in case of response absence.
@@ -214,9 +212,9 @@ The set of preferences described above are specific to GAMA. But there are other
 
 These "advanced" preferences are accessible by clicking on the "Advanced..." button in the Preferences view.
 
-![images/advanced.png](resources/images/preferences/advanced.png)
+![Open the advanced preferences.](resources/images/preferences/pref_open_advanced.png)
 
 
-Depending on what is installed, the second view that appears will contain a tree of options on the left and preference pages on the right. **Contrary to the first set of preferences, please note that these preferences will be saved in the current workspace**, which means that changing workspace will revert them to their default values. It is however possible to import them in the new workspace using of the wizards provided in the standard "Import..." command (see [here](ImportingModels)).
+Depending on what is installed, the second view that appears will contain a tree of options on the left and preference pages on the right. **Contrary to the first set of preferences, please note that these preferences will be saved in the current workspace**, which means that changing workspace will revert them to their default values. It is, however, possible to import them in the new workspace using of the wizards provided in the standard "Import..." command (see [here](ImportingModels)).
 
-![images/advanced_2.png](resources/images/preferences/pref_advanced.png)
+![The advanced preferences available from the Preferences window.](resources/images/preferences/pref_advanced.png)
