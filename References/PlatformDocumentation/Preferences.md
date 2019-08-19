@@ -9,10 +9,12 @@ Please note that the preferences specific to GAMA will be shared, on a same mach
 
 * [Preferences](#preferences)
   * [Opening Preferences](#opening-preferences)
-  * [Simulation](#simulation)
-  * [Display](#display) 
-  * [Editor](#editor)
-  * [External](#external)
+  * [Interfaces](#interfaces)
+  * [Editors](#editors)
+  * [Execution](#execution)
+  * [Displays](#displays) 
+  * [Data and Operators](#data-and-operators)
+  * [Manage preferences in GAML](#manage-preferences-in-gaml)
   * [Advanced Preferences](#advanced-preferences)
 
 
