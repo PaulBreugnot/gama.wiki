@@ -155,9 +155,9 @@ This pane gathers all the preferences related to the execution of experiments, t
 * **OpenGL Rendering Properties**: various properties specific to OpenGL-based displays
   * **Draw 3D axes**: if true, the shape of the world and the 3 axes are drawn
   * **Draw rotation axes**: if true, a sphere appears when rotating the scene to illustrate the rotations.
-  * **Default line width (facet `width` of `draw`)**
-  * **Number of slices of circular geometries**
-  * **Set the zoom factor (0 for slow, 1 fast)**
+  * **Default line width (facet `width` of `draw`)**: the value is used in [`draw` statement](Statements#draw) that draws a line without specifying the `width` facet.
+  * **Number of slices of circular geometries**: when a circular geometry (circle, sphere, cylinder) is displayed, it needs to be discretized in a given number of slices.
+  * **Set the zoom factor (0 for slow, 1 fast)**: this determines the speed of the zoom (in and out), and thus its precision.
   * **Max. number of frames per second**
   * **Forces textures dimension to a power of 2 (e.g. 16x16. Necessary on some configurations)**
   * **Use OpenGL tesselator (false is more precise, but more CPU intensive)**
@@ -166,10 +166,15 @@ This pane gathers all the preferences related to the execution of experiments, t
 
 ## Data and Operators
 
+These preferences pertain to the use of external libraries or data with GAMA.
+
 ![images/external.png](resources/images/preferences/pref_data_and_operators.png)
 
-
-These preferences pertain to the use of external libraries or data with GAMA.
+* **Http connections**
+  * **Connection timeout (in ms)**
+  * **Read timeout (in ms)**
+  * **Number of times to retry if connection cannot be established**
+  * **Empty the local cache of files downloaded from the web**
 
 * **Random Number Generation**: all the options pertaining to generating random numbers in simulations
   * Random Number Generator: the name of the generator to use by default (if none is specified in the model).
