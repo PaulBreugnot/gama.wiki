@@ -59,31 +59,31 @@ The Interface pane gathers all the preferences related to the appearance and beh
 
 ## Editors
 
+Most of the settings and preferences regarding editors can also be found in the [advanced preferences](#advanced-preferences).
+
 ![images/editor.png](resources/images/preferences/pref_editors.png)
 
 
-Most of the settings and preferences regarding editors can be found in the [advanced preferences](#advanced-preferences).
-
 * **Options**
-  * Automatically switch to Modeling Persepective: if true, if a model is edited in the Simulation Perspective, then the perspective is automatically switched to Modeling (_inactive for the moment_)
-  * Automatically close curly brackets ({)
-  * Automatically close square brackets (])
-  * Automatically close parenthesis
-  * Mark occurrences of symbols in models: if true, when a symbol is selected in a model, all its occurrences are also highlighted.
-  * Applying formatting to models on save: if true, every time a model file is saved, its code is formatted.
-  * Save all model files before launching an experiment
-  * Ask before saving each file
-* **Validation**
-  * Show warning markers when editing a model
-  * Show information markers when editing a model
-* **Presentation**
-  * Turn on colorization of code sections by default
-  * Font of editors
-  * Background color of editors
-* **Toolbars**
-  * Show edition toolbar by default
-  * Show other models' experiments in toolbar: if true, you are able to launch other models' experiments from a particular model.
+  * **Show warning markers in the editor**: if false, the warning will only be available from the Validation View.
+  * **Show information markers in the editor**: if false, the information will only be available from the Validation View.
+  * **Save all editors when switching perspectives**
+  * **Hide editors when switching to simulation perspectives (can be overridden in the 'layout' statement)**
+  * **Applying formatting on save**: if true, every time a model file is saved, its code is formatted.
+  * **Save all model files before launching an experiment**
+  * **Drag files and resources as references in GAML files**: a GAML model file is dropped in another file as an import and other resources as the definition of a variable accessing to this resource. 
+  * **Ask before saving each file**
+* **Edition**
+  * **Close curly brackets ({)**
+  * **Close square brackets (])**
+  * **Close parentheses**
+  * **Turn on colorization of code sections**: if true, it activates the colorization of code blocks in order to improve the visual understanding of the code structure.
+  * **Font of editors**
+  * **Background color of editors**
+  * **Mark occurrences of symbols**: if true, when a symbol is selected, all its other occurences are also highligthed.
 
+* **Syntax coloring**: this section allows the modeler to set the font and color of each GAML keyword kind in the syntax coloring (in any GAMA editor).
+  
 
 ## Execution
 
