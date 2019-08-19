@@ -9,7 +9,7 @@ Please note that the preferences specific to GAMA will be shared, on a same mach
 
 * [Preferences](#preferences)
   * [Opening Preferences](#opening-preferences)
-  * [Interfaces](#interfaces)
+  * [Interface](#interface)
   * [Editors](#editors)
   * [Execution](#execution)
   * [Displays](#displays) 
@@ -21,7 +21,7 @@ Please note that the preferences specific to GAMA will be shared, on a same mach
 ## Opening Preferences
 To open the preferences dialog of GAMA, either click on the small "form" button on the top-left corner of the window or select "Preferences..." from the Gama, "Help" or "Views" menu depending on your OS.
 
-![images/open_prefs.png](resources/images/preferences/open_prefs.png)
+![images/open_prefs.png](resources/images/preferences/pref_open_mac.png)
 
 
 ## Interface
