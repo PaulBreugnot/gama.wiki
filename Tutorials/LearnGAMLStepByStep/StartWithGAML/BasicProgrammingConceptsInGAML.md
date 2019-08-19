@@ -66,9 +66,7 @@ global {
 	}
 }
 
-experiment myExperiment
-{
-}
+experiment myExperiment {}
 ```
 
 The function `write` is overloaded for each type of variable (even for the more complex type, such as containers).
@@ -107,7 +105,7 @@ Another variable type you should know is the point variable. This type of variab
 point p <- {0.2,2.4};
 ```
 
-The first field is related to the x value, and the second, to the y value. You can easily get this value as following:
+The first field is related to the x value, and the second, to the y value. You can easily get this value as follows:
 
 ```
 point p <- {0.2,2.4};
@@ -357,7 +355,7 @@ bool isEmpty <- empty("stuff"); // will return false
 [//]: # (keyword|operator_at)
 **How to get an element from a list?**
 
-To get an element from a list by its index, you have to use the operator `at` (nb: it is indeed an operator, and not a facet, so no ":" after the keyword).
+To get an element from a list by its index, you have to use the operator `at` (nb: it is indeed an operator and not a facet, so no ":" after the keyword).
 
 ```
 int theFirstElementOfTheList <- [5,4,9,8] at 0; // this will return 5
@@ -434,7 +432,7 @@ loop i over:exampleOfList {
 [//]: # (keyword|concept_filter)
 **How to filter a list?**
 
-If you want to get all the elements of a list that fulfill a particular condition, you need the operator where. In the condition, you can design all the element of a particular list by using the pseudo variable **`each`** as followed:
+If you want to get all the elements of a list that fulfill a particular condition, you need the operator where. In the condition, you can design all the elements of a particular list by using the pseudo variable **`each`** as followed:
 
 ```
 list<int> exampleOfList <- [4,2,3,4,5,4] where (each <= 3); 
