@@ -95,7 +95,8 @@ This pane gathers all the preferences related to the execution of experiments, t
   * **Auto-run experiments when they are launched**: see [this page](LaunchingExperiments#Running_Experiments_Automatically).
   * **Ask to close the previous simulation before launching a new one**: if false, previous simulations (if any) will be closed without warning.
   * **Ask to go to fullscreen mode**: if true, ask the modeler before switching to the fullscreen mode.
-  * **Synchronize outputs with the simulation**: if true, all the displays will be synchronized with the simulation. Each display can be manually synchronized [from its own toolbar](Displays). Synchronization of displays will slow down the execution speed.
+  * **Synchronize outputs with the simulation**: if true, simulation cycles will wait for the displays to have finished their rendering before passing to the next cycle (this setting can be changed on an individual basis dynamically [here](Displays)).
+
 * **Tests**
   * **Sorts the results of tests by severity**
   * **Run tests at each start of the platform**
@@ -128,30 +129,39 @@ This pane gathers all the preferences related to the execution of experiments, t
 
 ![images/display.png](resources/images/preferences/pref_displays.png)
 
-* **Properties**: various properties of displays
-  * Default display method: use either 'Java2D' or 'OpenGL' if nothing is specified in the [declaration of a display](DefiningDisplaysGeneralities).
-  * Synchronize displays with simulations: if true, simulation cycles will wait for the displays to have finished their rendering before passing to the next cycle (this setting can be changed on an individual basis dynamically [here](Displays)).
-  * Show display overlay: if true, the [bottom overlay](Displays) is visible when opening a display.
-  * Show scale bar in overlay: if true, the scale bar is displayed in the bottom overlay.
-  * Apply antialiasing: if true, displays are drawn using antialiasing, which is slower but renders a better quality of image and text (this setting can be changed on an individual basis dynamically [here](Displays)).
-  * Default background color: indicates which color to use when none is specified in the [declaration of a display](DefiningDisplaysGeneralities).
-  * Default highlight color: indicates which color to use for highlighting agents in the displays.
-  * Stack displays on screen...: if true, the [display views](Displays), in case they are stacked on one another, will put the first [display declared in the model](DefiningDisplaysGeneralities) on top of the stack.
-* **Default Aspect**: which aspect to use when an ['agent' or 'species' layer](G__DefiningOtherLayers) does not indicate it
-  * Default shape: a choice between 'shape' (which represents the actual geometrical shape of the agent) and geometrical operators ('square', etc.).
-  * Default size: what size to use. This expression must be a constant.
-  * Default color: what color to use.
-  * Default font to use in text layers or draw statements when none is specified
-* **OpenGL**: various properties specific to OpenGL-based displays
-  * Use improved z positioning: if true, two agents positioned at the same z value will be slightly shifted in z in order to draw them more accurately.
-  * Draw 3D referential: if true, the shape of the world and the 3 axes are drawn
-  * Show number of frames per second
-  * Enable lighting: if true, lights can be defined in the display
-  * Draw normals to objects: if true, the 'normal' of each object is displayed together with it.
-  * Display as a cube: if true, the scene is drawn on all the facets of a cube.
-
-
-
+* **Presentation and Behavior of Graphical Display Views**
+  * **Default layout of display views**: among [None, stacked, Split, Horizontal, Vertical]. When an experiment defines several displays, they are by default (layout None) opened in the same View. This preference can set automatically this layout. A `layout` statement can also be used in `experiment` to redefine programmatically the layout of display views.
+  * **Display a border around display views**
+  * **Continue to draw displays when in Modeling perspective**: if true, when the simulation is running and the modeler chooses to switch to the Modeling perspective the displays are still updated. This is particularly relevant for displays showing plots of data over time.
+  * **Enable fast snapshots (uncomplete when the display is obscured but much faster)**
+  * **Show the display top toolbar**: this could also be configured manually for each display (cf [displays related page](Displays)).
+  * **Show the display bottom overlay**: this could also be configured manually for each display (cf [displays related page](Displays)).
+* **Charts Preferences**
+  * **Display 'flat' histograms**: if false, the histograms are displayed in a 3D style.
+  * **Keep values in memory (to save them as csv)**
+  * **Display grid lines**: in charts (and in particular [`series`](DefiningCharts)), if true, a grid is displayed in background.
+* **Default Rendering Properties**: various properties of displays
+  * **Default rendering method (JavaED fro 2D, Opengl for 3D): use either 'Java2D' or 'OpenGL' if nothing is specified in the [declaration of a display](DefiningDisplaysGeneralities).
+  * **Apply antialiasing**: if true, displays are drawn using antialiasing, which is slower but renders a better quality of image and text (this setting can be changed on an individual basis dynamically [here](Displays)).
+  * **Default background color**: indicates which color to use when none is specified in the [declaration of a display](DefiningDisplaysGeneralities).
+  * **Default highlight color**: indicates which color to use for highlighting agents in the displays.
+  * **Default shape of agents**: a choice between `shape` (which represents the actual geometrical shape of the agent) and geometrical operators (`circle`, `square`, `triangle`, `point`, `cube`, `sphere` etc.) as default shape to display agents when no `aspect` is defined. 
+  * **Default size of agents**: what size to use. This expression must be constant.
+  * **Default color of agents**: what color to use.
+  * **Default font to use in 'draw'**
+* **Advanced**:
+  * **Only display visible agents (faster, may create visual oddities)**
+  * **Disable acceleration for Java2D (necessary on some configurations)**
+* **OpenGL Rendering Properties**: various properties specific to OpenGL-based displays
+  * **Draw 3D axes**: if true, the shape of the world and the 3 axes are drawn
+  * **Draw rotation axes**: if true, a sphere appears when rotating the scene to illustrate the rotations.
+  * **Default line width (facet `width` of `draw`)**
+  * **Number of slices of circular geometries**
+  * **Set the zoom factor (0 for slow, 1 fast)**
+  * **Max. number of frames per second**
+  * **Forces textures dimension to a power of 2 (e.g. 16x16. Necessary on some configurations)**
+  * **Use OpenGL tesselator (false is more precise, but more CPU intensive)**
+  * **Use Numeric Keypad (2,4,6,8) for camera interaction**: use these numeric keys to [make quick rotations](Displays#arcball-camera-commands).
 
 
 ## Data and Operators
