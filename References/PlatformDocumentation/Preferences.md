@@ -1,8 +1,8 @@
 # Preferences
 
-Various preferences are accessible in GAMA to allow users and modelers to personalize their working environment. This section review the different preference tabs available in the current version of GAMA, as well as how to access the preferences and settings inherited by GAMA from Eclipse.
+Various preferences are accessible in GAMA to allow users and modelers to personalize their working environment. This section reviews the different preference tabs available in the current version of GAMA, as well as how to access the preferences and settings inherited by GAMA from Eclipse.
 
-Please note that the preferences specific to GAMA will be shared, on a same machine, and for a same user, among all the workspaces managed by GAMA. [Changing workspace](ChangingWorkspace) will not alter them. If you happen to run several instances of GAMA, they will also share these preferences.
+Please note that the preferences specific to GAMA will be shared, on the same machine, and for the same user, among all the workspaces managed by GAMA. [Changing workspace](ChangingWorkspace) will not alter them. If you happen to run several instances of GAMA, they will also share these preferences.
 
 
 ## Table of contents 
@@ -87,7 +87,7 @@ Most of the settings and preferences regarding editors can also be found in the 
 
 ## Execution
 
-This pane gathers all the preferences related to the execution of experiments, the memory management, the errors management and the parallelism.
+This pane gathers all the preferences related to the execution of experiments, the memory management, the errors management, and the parallelism.
 
 ![images/simulation.png](resources/images/preferences/pref_execution.png)
 
@@ -141,7 +141,7 @@ This pane gathers all the preferences related to the execution of experiments, t
   * **Keep values in memory (to save them as csv)**
   * **Display grid lines**: in charts (and in particular [`series`](DefiningCharts)), if true, a grid is displayed in background.
 * **Default Rendering Properties**: various properties of displays
-  * **Default rendering method (JavaED fro 2D, Opengl for 3D): use either 'Java2D' or 'OpenGL' if nothing is specified in the [declaration of a display](DefiningDisplaysGeneralities).
+  * **Default rendering method (JavaED fro 2D, OpenGL for 3D): use either 'Java2D' or 'OpenGL' if nothing is specified in the [declaration of a display](DefiningDisplaysGeneralities).
   * **Apply antialiasing**: if true, displays are drawn using antialiasing, which is slower but renders a better quality of image and text (this setting can be changed on an individual basis dynamically [here](Displays)).
   * **Default background color**: indicates which color to use when none is specified in the [declaration of a display](DefiningDisplaysGeneralities).
   * **Default highlight color**: indicates which color to use for highlighting agents in the displays.
@@ -171,30 +171,39 @@ These preferences pertain to the use of external libraries or data with GAMA.
 ![images/external.png](resources/images/preferences/pref_data_and_operators.png)
 
 * **Http connections**
-  * **Connection timeout (in ms)**
-  * **Read timeout (in ms)**
+  * **Connection timeout (in ms)**: set the connection timeout when the model tries to access a resource on the web. This value is used to decide when to give up the connection try to an HTTP server in case of response absence.
+  * **Read timeout (in ms)**: similar to connection timeout, but related to the time GAMA will wait for a response in case of reading demand.
   * **Number of times to retry if connection cannot be established**
-  * **Empty the local cache of files downloaded from the web**
-
+  * **Empty the local cache of files downloaded from the web**: if true, after having downloaded the files and used them in the model, the files will be deleted.
 * **Random Number Generation**: all the options pertaining to generating random numbers in simulations
-  * Random Number Generator: the name of the generator to use by default (if none is specified in the model).
-  * Define a default seed: whether or not a default seed should be used if none is specified in the model  (otherwise it is chosen randomly by GAMA)
-  * Default Seed value: the value of this default seed
-  * Include in the parameters of models: whether the choice of generator and seed is included by default in the [parameters views](ParametersView) of experiments or not.
-
-
-
-* **Paths**
-  * Path to Spatialite: the path to the Spatialite library (http://www.gaia-gis.it/gaia-sins/) in the system.
-  * Path to RScript: the path to the RScript library (http://www.r-project.org) in the system.
-* **GIS Coordinate Reference Systems**: settings about CRS to use when loading or saving GIS files
-  * Let GAMA decide which CRS to use to project GIS data: if true, GAMA will decide which CRS, based on input, should be used to project GIS data. Default is false (i.e. only one CRS, entered below, is used to project data in the models)
-  * ...or use the following CRS (EPSG code): choose a CRS that will be applied to all GIS data when projected in the models. Please refer to http://spatialreference.org/ref/epsg/ for a list of EPSG codes.
-  * When no .prj file or CRS is supplied, consider GIS data to be already projected: if true, GIS data that is not accompanied by a CRS information will be considered as projected using the above code.
-  * ...or use the following CRS (EPSG code): choose a CRS that will represent the default code for loading uninformed GIS data.
-  * When no CRS is provided, save the GIS data with the current CRS: if true, saving GIS data will use the projected CRS unless a CRS is provided.
-  * ...or use the following CRS (EPSG code): otherwise, you might enter a CRS to use to save files.
-
+  * **Default random number generator**: the name of the generator to use by default (if none is specified in the model).
+  * **Define a default seed**: whether or not a default seed should be used if none is specified in the model  (otherwise it is chosen randomly by GAMA)
+  * **Default seed value (0 is undefined)**: the value of this default seed
+  * **Include in the parameter**: whether the choice of generator and seed is included by default in the [parameters views](ParametersView) of experiments or not.
+* **Optimizations**
+  * **Optimize constant expressions (experimental)**
+  * **Optimize agents memory**
+  * **Optimize the 'at_distance' operator**
+  * **Optimize the path computation operators and goto action (but with possible 'jump' issues)**
+  * **Optimize spatial queries: add agents only when necessary in the quadtree (still experimental)**
+  * **Forces the spatial index to synchronize its operations. Useful for interactive models where the user may interfere.**
+  * **Use object pooling to reduce memory usage (still experimental)**
+  * **Tolerance for the comparison of points**: depending on the way they are computed, 2 points who should be the same, could not be equals. This preference allows to be more tolerant in the way points are compared. 
+* **External libraries support**
+  * **Path to Spatialite (http://www.gaia-gis.it/gaia-sins/)**: the path toward the spatial extension for the SQLite database. 
+  * **Path to JRI library ($R_HOME/library/rJava/jri/libjri.jnilib) (http://www.r-project.org)**: when we need to couple GAMA and R, we need to set properly the path toward this file.
+* **GIS Coordinate Reference Systems (http://spatialreference.org/ref/epsg/ for EPSG codes)**: settings about CRS to use when loading or saving GIS files
+  * **Let GAMA decide which CRS to use to project GIS data**: if true, GAMA will decide which CRS, based on input, should be used to project GIS data. Default is false (i.e. only one CRS, entered below, is used to project data in the models)
+  * **...or use the following CRS (EPSG code)**: choose a CRS that will be applied to all GIS data when projected in the models. Please refer to http://spatialreference.org/ref/epsg/ for a list of EPSG codes.
+  * **When no .prj file or CRS is supplied, consider GIS data to be already projected in the CRS**: if true, GIS data that is not accompanied by a CRS information will be considered as projected using the above code.
+  * **...or use the following CRS (EPSG code)**: choose a CRS that will represent the default code for loading uninformed GIS data.
+  * **When no CRS is provided, save the GIS data with the current CRS**: if true, saving GIS data will use the projected CRS unless a CRS is provided.
+  * **...or use the following CRS (EPSG code)**: otherwise, you might enter a CRS to use to save files.
+* **Management of dates**: some preferences for default values related to [the dates in GAMA](ManipulateDates).
+  * **Custom date pattern (https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimerFormatter.html#patterns)**
+  * **Default date pattern for writing dates (i.e. string(date1))**
+  * **Default starting date of models**: set the default value of the [global variable `starting_date`](ManipulateDates#the-date-variable-type-and-the-use-of-a-real-calendar).
+  * **Default time step of models**: define the default duration of a simulation step, i.e. the value of the variable `step` ([by default, it is set to 1s](ManipulateDates#definition-of-the-step-and-use-of-temporal-unity-values)).
 
 ## Manage preferences in GAML
 
