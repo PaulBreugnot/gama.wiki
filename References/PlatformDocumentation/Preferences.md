@@ -87,23 +87,41 @@ Most of the settings and preferences regarding editors can also be found in the 
 
 ## Execution
 
+This pane gathers all the preferences related to the execution of experiments, the memory management, the errors management and the parallelism.
+
 ![images/simulation.png](resources/images/preferences/pref_execution.png)
 
-* **Random Number Generation**: all the options pertaining to generating random numbers in simulations
-  * Random Number Generator: the name of the generator to use by default (if none is specified in the model).
-  * Define a default seed: whether or not a default seed should be used if none is specified in the model  (otherwise it is chosen randomly by GAMA)
-  * Default Seed value: the value of this default seed
-  * Include in the parameters of models: whether the choice of generator and seed is included by default in the [parameters views](ParametersView) of experiments or not.
-* **Errors**: how to manage and consider simulation errors
-  * Display Errors: whether errors should be displayed or not.
-  * Number of errors to display: how many errors should be displayed at once
-  * Display most recent first: errors will be sorted in the inverse chronological order if true.
-  * Stop simulation at first error: if false, the simulations will display the errors and continue (or try to).
-  * Treat warnings as errors: if true, no more distinction is made between warnings (which do not stop the simulation) and errors (which can potentially stop it.
-* **Runtime**: various settings regarding the execution of experiments.
-  * Default Step for Delay Slider: the number of seconds that one step of the slider used to impose a delay between two cycles of a simulation lasts.
-  * Auto-run experiments when they are launched: see [this page](LaunchingExperiments#Running_Experiments_Automatically).
-  * Ask to close the previous simulation before launching a new one: if false, previous simulations (if any) will be closed without warning.
+* **Experiments**: various settings regarding the execution of experiments.
+  * **Auto-run experiments when they are launched**: see [this page](LaunchingExperiments#Running_Experiments_Automatically).
+  * **Ask to close the previous simulation before launching a new one**: if false, previous simulations (if any) will be closed without warning.
+  * **Ask to go to fullscreen mode**: if true, ask the modeler before switching to the fullscreen mode.
+  * **Synchronize outputs with the simulation**: if true, all the displays will be synchronized with the simulation. Each display can be manually synchronized [from its own toolbar](Displays). Synchronization of displays will slow down the execution speed.
+* **Tests**
+  * **Sorts the results of tests by severity**
+  * **Run tests at each start of the platform**
+  * **Include user-defined tests in the tests suite**
+  * **Only display (in the UI and in headless runs) failed and aborted tests**
+* **Memory**: a given amount of memory (RAM) is allocated to the execution of GAMA (it has to be set in the `Gama.ini` file). The allocated memory size should be chosen in accordance with the requirements of the model that is developed and the other applications running in your OS. 
+  * **Monitor memory and emit a warning if it is low**: a warning will appear during an experiment run when the memory is low.
+  * **Trigger warnings when the percentage of available memory is below**
+  * **Interval (in seconds) at which memory should be monitored**
+  * **If true, when running out of memory, GAMA will try to close the experiment, otherwise it exits**
+* **Runtime errors**: how to manage and consider simulation errors.
+  * **Show execution errors**: whether errors should be displayed or not.
+  * **Show errors thrown in displays and outputs**: the code defined inside the `aspect` block of a species will be executed each time the agents are repainted in a display. In particular, when the displays are not synchronized, some errors can occur due to some inconsistency between the model and the display (e.g. drawing a dead agent). As a consequence, the code executed inside an aspect should be limited as much as possible.
+  * **Number of errors to display**: how many errors should be displayed at once
+  * **Display most recent first**: errors will be sorted in the inverse chronological order if true.
+  * **Stop simulation at first error**: if false, the simulations will display the errors and continue (or try to).
+  * **Treat warnings as errors**: if true, no more distinction is made between warnings (which do not stop the simulation) and errors (which can potentially stop it).
+  * **Automatically open an editor and point at the faulty part of the model if an error or a warning is thrown**
+  * **Text color of errors**
+  * **Text color of warnings**
+* **Parallelism**: various settings regarding the parallel execution of experiments.
+  * **Make experiments run simulations in parallel**: if true, in the case of a multi-simulations experiment, the simulation will be executed in parallel (note that the number of simulations that can be executed in parallel will depend on the number of threads to use).
+  * **Make grids schedule their agents in parallel**: the agents of grid species will be executed in parallel. Depending on the model, this could increase the simulation speed, but the modeler cannot have any control over the execution order of the agents.
+  * **Make species schedule their agents in parallel**
+  * **Number under which agents are executed sequentially**
+  * **Max. number of threads to use (available processors: 8)**
 
 
 ## Displays
@@ -142,6 +160,14 @@ Most of the settings and preferences regarding editors can also be found in the 
 
 
 These preferences pertain to the use of external libraries or data with GAMA.
+
+* **Random Number Generation**: all the options pertaining to generating random numbers in simulations
+  * Random Number Generator: the name of the generator to use by default (if none is specified in the model).
+  * Define a default seed: whether or not a default seed should be used if none is specified in the model  (otherwise it is chosen randomly by GAMA)
+  * Default Seed value: the value of this default seed
+  * Include in the parameters of models: whether the choice of generator and seed is included by default in the [parameters views](ParametersView) of experiments or not.
+
+
 
 * **Paths**
   * Path to Spatialite: the path to the Spatialite library (http://www.gaia-gis.it/gaia-sins/) in the system.
