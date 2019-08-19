@@ -21,30 +21,40 @@ Please note that the preferences specific to GAMA will be shared, on a same mach
 ## Opening Preferences
 To open the preferences dialog of GAMA, either click on the small "form" button on the top-left corner of the window or select "Preferences..." from the Gama, "Help" or "Views" menu depending on your OS.
 
-![images/open_prefs.png](resources/images/preferences/pref_open_mac.png)
+![Open the Preferences from the "Help" menu of the interface.](resources/images/preferences/pref_open_mac.png)
 
 
 ## Interface
 
+The Interface pane gathers all the preferences related to the appearance and behavior of the elements of the Graphical User Interface of GAMA.
+
 ![images/UI.png](resources/images/preferences/pref_interface.png)
 
 * **Startup**
-  * Display welcome page at startup: if true, and if no editors are opened, the [welcome page](Launching#Welcome_Page) is displayed when opening GAMA.
-
+  * **Display welcome page**: if true, and if no editors are opened, the [welcome page](Launching#Welcome_Page) is displayed when opening GAMA.
+  * **Maximize GAMA window**: if true, the GAMA window is open with the maximal dimensions at startup.
+  * **Maintain the state of the navigator across sessions**: if true, the state of the interface (with the opened Views, editors...) will be saved when GAMA is closed. At each GAMA startup, they will be reloaded to set the GUI configuration at its previous state. 
 * **Menus**
-  * Break down agents in menu every: when [inspecting](InspectorsAndMonitors) a large number of agents, how many should be displayed before the decision is made to separate the population in sub-menus.
-  * Sort colors menu by
-  * Sort operators menu by
+  * **Break down agents in menu every**: when [inspecting](InspectorsAndMonitors) a large number of agents, this preference sets how many should be displayed before the decision is made to separate the population in sub-menus.
+  * **Sort operators menu by**: among [category, name], this preference sets how the operators should be displayed in the menu `"Model" > "Operators"` ([available only in Modeling perspective](GamlEditorToolbar#vocabulary-tools-in-the-menu), when a model editor is active).
+  * **Sort colors menu by**: among [RGB value, Name, Brightness, Luminescence], this sets how are sorted the colors in the menu `"Model" > "Colors"` ([available only in Modeling perspective](GamlEditorToolbar#vocabulary-tools-in-the-menu), when a model editor is active).
+  * **Reverse order**: if true, reverse the sort order of colors sets above. 
+  * **Group colors**: if true, the colors in the previous menu are displays in several sub-menus.
 * **Console**
-  * Max. number of characters to display in the console (-1 means no limit)
-  * Max. number of characters to keep in memory when console is paused (-1 means no limit)
-* **Icons**
-  * Icons and buttons dark mode (restart to see the change): Change the highlight for the icons and the button.
-  * Size of icons in the UI (restart to see the change): Size of the icons in pixel
-* **Viewers**
-  * Default shapefile viewer fill color:
-  * Default shapefile viewer line color:
-  * Default image viewer background color: Background color for the image viewer (when you select an image from the model explorer for example)
+  * **Max. number of characters to display in the console (-1 means no limit)**
+  * **Max. number of characters to keep when paused (-1 means no limit)**
+  * **Wrap long lines (can slow down output)**
+* **Simulations**
+  * **Append the name of simulations to their outputs**: if true, the name of the simulation is added after the name of the display or monitor (interesting in case of multi-simulations).
+  * **Color of Simulation X in the UI (console, view tabs)**: each simulation has a specific color. This is particularly interesting in case of a multi-simulations experiment to identify the displays of each simulation and its console messages.
+* **Appearance**
+  * **Highlight in yellow the title of value editors when they change**
+  * **Shapefile viewer fill color**
+  * **Shapefile viewer line color**
+  * **Image viewer background color**: Background color for the image viewer (when you select an image from the model explorer for example)
+  * **Font of buttons and dialogs**
+  * **Display metadata in navigator**: if true, GAMA provides some metadata (orange, in parenthesis) after the name of files in the navigator: for a GAML model, it is the number of experiments; for data files, it depends on the kind of data: (for shapefiles) number of objects, CRS and dimensions of the bounding box, (for csv) the dimensions of the table, the delimiter, the data type ...
+  * **Reduce the height of views' toolbars**:
 
 
 ## Editors
