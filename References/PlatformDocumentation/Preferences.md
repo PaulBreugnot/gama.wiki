@@ -207,7 +207,7 @@ These preferences pertain to the use of external libraries or data with GAMA.
 
 All these preferences can be accessed (set or read) directly in a GAML model. To share your preferences with others (e.g. when you [report an issue](Troubleshooting#submitting-an-issue)), you can simply export your preferences in a GAML model. Importing preferences will set your preferences from an external GAML file.
 
-![Import or export the preferences from/in a GAML model.](resources/images/preferences/pref_other options.png)
+![Import or export the preferences from/in a GAML model.](resources/images/preferences/pref_other_options.png)
 
 When you export your preferences, the GAML file will look like the following code. It contains 2 experiments: one to display all the preferences in the console and the other one to set your preferences will the values written in the model.
 
