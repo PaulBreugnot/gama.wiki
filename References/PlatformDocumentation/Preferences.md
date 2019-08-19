@@ -24,30 +24,12 @@ To open the preferences dialog of GAMA, either click on the small "form" button 
 ![images/open_prefs.png](resources/images/preferences/open_prefs.png)
 
 
-## Simulation
+## Interface
 
-![images/simulation.png](resources/images/preferences/simulation.png)
+![images/UI.png](resources/images/preferences/pref_interface.png)
 
-* **Random Number Generation**: all the options pertaining to generating random numbers in simulations
-  * Random Number Generator: the name of the generator to use by default (if none is specified in the model).
-  * Define a default seed: whether or not a default seed should be used if none is specified in the model  (otherwise it is chosen randomly by GAMA)
-  * Default Seed value: the value of this default seed
-  * Include in the parameters of models: whether the choice of generator and seed is included by default in the [parameters views](ParametersView) of experiments or not.
-* **Errors**: how to manage and consider simulation errors
-  * Display Errors: whether errors should be displayed or not.
-  * Number of errors to display: how many errors should be displayed at once
-  * Display most recent first: errors will be sorted in the inverse chronological order if true.
-  * Stop simulation at first error: if false, the simulations will display the errors and continue (or try to).
-  * Treat warnings as errors: if true, no more distinction is made between warnings (which do not stop the simulation) and errors (which can potentially stop it.
-* **Runtime**: various settings regarding the execution of experiments.
-  * Default Step for Delay Slider: the number of seconds that one step of the slider used to impose a delay between two cycles of a simulation lasts.
-  * Auto-run experiments when they are launched: see [this page](LaunchingExperiments#Running_Experiments_Automatically).
-  * Ask to close the previous simulation before launching a new one: if false, previous simulations (if any) will be closed without warning.
-
-    
-## UI
-
-![images/UI.png](resources/images/preferences/UI.png)
+* **Startup**
+  * Display welcome page at startup: if true, and if no editors are opened, the [welcome page](Launching#Welcome_Page) is displayed when opening GAMA.
 
 * **Menus**
   * Break down agents in menu every: when [inspecting](InspectorsAndMonitors) a large number of agents, how many should be displayed before the decision is made to separate the population in sub-menus.
@@ -65,44 +47,9 @@ To open the preferences dialog of GAMA, either click on the small "form" button 
   * Default image viewer background color: Background color for the image viewer (when you select an image from the model explorer for example)
 
 
-## General
+## Editors
 
-![images/general.png](resources/images/preferences/general.png)
-
-* **Startup**
-  * Display welcome page at startup: if true, and if no editors are opened, the [welcome page](Launching#Welcome_Page) is displayed when opening GAMA.
-
-
-## Display
-
-![images/display.png](resources/images/preferences/display.png)
-
-* **Properties**: various properties of displays
-  * Default display method: use either 'Java2D' or 'OpenGL' if nothing is specified in the [declaration of a display](DefiningDisplaysGeneralities).
-  * Synchronize displays with simulations: if true, simulation cycles will wait for the displays to have finished their rendering before passing to the next cycle (this setting can be changed on an individual basis dynamically [here](Displays)).
-  * Show display overlay: if true, the [bottom overlay](Displays) is visible when opening a display.
-  * Show scale bar in overlay: if true, the scale bar is displayed in the bottom overlay.
-  * Apply antialiasing: if true, displays are drawn using antialiasing, which is slower but renders a better quality of image and text (this setting can be changed on an individual basis dynamically [here](Displays)).
-  * Default background color: indicates which color to use when none is specified in the [declaration of a display](DefiningDisplaysGeneralities).
-  * Default highlight color: indicates which color to use for highlighting agents in the displays.
-  * Stack displays on screen...: if true, the [display views](Displays), in case they are stacked on one another, will put the first [display declared in the model](DefiningDisplaysGeneralities) on top of the stack.
-* **Default Aspect**: which aspect to use when an ['agent' or 'species' layer](G__DefiningOtherLayers) does not indicate it
-  * Default shape: a choice between 'shape' (which represents the actual geometrical shape of the agent) and geometrical operators ('square', etc.).
-  * Default size: what size to use. This expression must be a constant.
-  * Default color: what color to use.
-  * Default font to use in text layers or draw statements when none is specified
-* **OpenGL**: various properties specific to OpenGL-based displays
-  * Use improved z positioning: if true, two agents positioned at the same z value will be slightly shifted in z in order to draw them more accurately.
-  * Draw 3D referential: if true, the shape of the world and the 3 axes are drawn
-  * Show number of frames per second
-  * Enable lighting: if true, lights can be defined in the display
-  * Draw normals to objects: if true, the 'normal' of each object is displayed together with it.
-  * Display as a cube: if true, the scene is drawn on all the facets of a cube.
-
-
-## Editor
-
-![images/editor.png](resources/images/preferences/editor.png)
+![images/editor.png](resources/images/preferences/pref_editors.png)
 
 
 Most of the settings and preferences regarding editors can be found in the [advanced preferences](#advanced-preferences).
@@ -128,10 +75,60 @@ Most of the settings and preferences regarding editors can be found in the [adva
   * Show other models' experiments in toolbar: if true, you are able to launch other models' experiments from a particular model.
 
 
+## Execution
 
-## External
+![images/simulation.png](resources/images/preferences/pref_execution.png)
 
-![images/external.png](resources/images/preferences/external.png)
+* **Random Number Generation**: all the options pertaining to generating random numbers in simulations
+  * Random Number Generator: the name of the generator to use by default (if none is specified in the model).
+  * Define a default seed: whether or not a default seed should be used if none is specified in the model  (otherwise it is chosen randomly by GAMA)
+  * Default Seed value: the value of this default seed
+  * Include in the parameters of models: whether the choice of generator and seed is included by default in the [parameters views](ParametersView) of experiments or not.
+* **Errors**: how to manage and consider simulation errors
+  * Display Errors: whether errors should be displayed or not.
+  * Number of errors to display: how many errors should be displayed at once
+  * Display most recent first: errors will be sorted in the inverse chronological order if true.
+  * Stop simulation at first error: if false, the simulations will display the errors and continue (or try to).
+  * Treat warnings as errors: if true, no more distinction is made between warnings (which do not stop the simulation) and errors (which can potentially stop it.
+* **Runtime**: various settings regarding the execution of experiments.
+  * Default Step for Delay Slider: the number of seconds that one step of the slider used to impose a delay between two cycles of a simulation lasts.
+  * Auto-run experiments when they are launched: see [this page](LaunchingExperiments#Running_Experiments_Automatically).
+  * Ask to close the previous simulation before launching a new one: if false, previous simulations (if any) will be closed without warning.
+
+
+## Displays
+
+![images/display.png](resources/images/preferences/pref_displays.png)
+
+* **Properties**: various properties of displays
+  * Default display method: use either 'Java2D' or 'OpenGL' if nothing is specified in the [declaration of a display](DefiningDisplaysGeneralities).
+  * Synchronize displays with simulations: if true, simulation cycles will wait for the displays to have finished their rendering before passing to the next cycle (this setting can be changed on an individual basis dynamically [here](Displays)).
+  * Show display overlay: if true, the [bottom overlay](Displays) is visible when opening a display.
+  * Show scale bar in overlay: if true, the scale bar is displayed in the bottom overlay.
+  * Apply antialiasing: if true, displays are drawn using antialiasing, which is slower but renders a better quality of image and text (this setting can be changed on an individual basis dynamically [here](Displays)).
+  * Default background color: indicates which color to use when none is specified in the [declaration of a display](DefiningDisplaysGeneralities).
+  * Default highlight color: indicates which color to use for highlighting agents in the displays.
+  * Stack displays on screen...: if true, the [display views](Displays), in case they are stacked on one another, will put the first [display declared in the model](DefiningDisplaysGeneralities) on top of the stack.
+* **Default Aspect**: which aspect to use when an ['agent' or 'species' layer](G__DefiningOtherLayers) does not indicate it
+  * Default shape: a choice between 'shape' (which represents the actual geometrical shape of the agent) and geometrical operators ('square', etc.).
+  * Default size: what size to use. This expression must be a constant.
+  * Default color: what color to use.
+  * Default font to use in text layers or draw statements when none is specified
+* **OpenGL**: various properties specific to OpenGL-based displays
+  * Use improved z positioning: if true, two agents positioned at the same z value will be slightly shifted in z in order to draw them more accurately.
+  * Draw 3D referential: if true, the shape of the world and the 3 axes are drawn
+  * Show number of frames per second
+  * Enable lighting: if true, lights can be defined in the display
+  * Draw normals to objects: if true, the 'normal' of each object is displayed together with it.
+  * Display as a cube: if true, the scene is drawn on all the facets of a cube.
+
+
+
+
+
+## Data and Operators
+
+![images/external.png](resources/images/preferences/pref_data_and_operators.png)
 
 
 These preferences pertain to the use of external libraries or data with GAMA.
@@ -148,6 +145,7 @@ These preferences pertain to the use of external libraries or data with GAMA.
   * ...or use the following CRS (EPSG code): otherwise, you might enter a CRS to use to save files.
 
 
+## Manage preferences in GAML
 
 
 ## Advanced Preferences
@@ -161,4 +159,4 @@ These "advanced" preferences are accessible by clicking on the "Advanced..." but
 
 Depending on what is installed, the second view that appears will contain a tree of options on the left and preference pages on the right. **Contrary to the first set of preferences, please note that these preferences will be saved in the current workspace**, which means that changing workspace will revert them to their default values. It is however possible to import them in the new workspace using of the wizards provided in the standard "Import..." command (see [here](ImportingModels)).
 
-![images/advanced_2.png](resources/images/preferences/advanced_2.png)
+![images/advanced_2.png](resources/images/preferences/pref_advanced.png)
