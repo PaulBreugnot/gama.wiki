@@ -13,10 +13,10 @@ This orientation has several conceptual consequences among which at least two ar
 ## Table of contents 
 
 * [Key Concepts (Under construction)](#key-concepts-under-construction)
-	* [Lexical semantics of GAML](#lexical-semantics-of-gaml)
-	* [Translation into a concrete syntax](#translation-into-a-concrete-syntax)
-	* [Vocabulary correspondance with the object-oriented paradigm as in Java](#vocabulary-correspondance-with-the-object-oriented-paradigm-as-in-java)
-	* [Vocabulary correspondance with the agent-based paradigm as in NetLogo](#vocabulary-correspondance-with-the-agent-based-paradigm-as-in-netlogo)
+  * [Lexical semantics of GAML](#lexical-semantics-of-gaml)
+  * [Translation into a concrete syntax](#translation-into-a-concrete-syntax)
+  * [Vocabulary correspondance with the object-oriented paradigm as in Java](#vocabulary-correspondance-with-the-object-oriented-paradigm-as-in-java)
+  * [Vocabulary correspondance with the agent-based paradigm as in NetLogo](#vocabulary-correspondance-with-the-agent-based-paradigm-as-in-netlogo)
 
 
 
@@ -30,16 +30,18 @@ The vocabulary of GAML is described in the following sentences, in which the mea
 1. Given that all **agents** are specified by a **species**, **simulations** and **experiments** are then instances of two species which are, respectively, called **model** and **experiment plan**. Think of them as "specialized" categories of species.
 1. The relationships between **species**, **models** and **experiment plans** are codified in the meta-model of GAML in the form of a framework composed of three abstract species respectively called **agent** (direct or indirect parent of all **species**), **model** (parent of all **species** that define a model) and **experiment** (parent of all **species** that define an experiment plan). In this meta-model, instances of the children of **agent** know the instance of the child of **model** in which they are hosted as their **world**, while the instance of **experiment plan** identifies the same agent as one of the **simulations** it is in charge of. The following diagram summarizes this framework:
 
-![framework.png](resources/images/introduction/framework.png)
+![GAML meta-model.](resources/images/introduction/framework.png)
 
 Putting this all together, writing a model in GAML then consists in defining a species which inherits from **model**, in which other **species**, inheriting (directly or not) from **agent** and representing the entities that populate this model, will be nested, and which is itself nested in one or several **experiment plans** among which a user will be able to choose which **experiment** he/she wants to execute.
 
-![user_model.png](resources/images/introduction/user_model.png)
+![Instanciation of the GAML meta-model in a User model.](resources/images/introduction/user_model.png)
 
-At the operational level, i.e. when _running_ an experiment in GAMA,
+At the operational level, i.e. when _running_ an experiment in GAMA, an _experiment_ agent is created. Its behavior, specified by its _experiment plan_, will create simulations agents (instance of the user _model_) and execute them. Recursively, the initialization of a simulation agent will create the agent population of the species defined in the model. Each of these agents, when they are created, can create the population of their micro-species...
+
 
 ## Translation into a concrete syntax
-The concepts presented above are expressed in GAML using a syntax which bears resemblances with mainstream programming languages like Java, while reusing some structures from Smalltalk (namely, the syntax of _facets_ or the infix notation of _operators_). While this syntax is fully described in the subsequent sections of the documentation, we summarize here the meaning of its most prominent structures and their correspondance (when it exists) with the ones used in Java and NetLogo.
+
+The concepts presented above are expressed in GAML using a syntax which bears resemblances with mainstream programming languages like Java, while reusing some structures from Smalltalk (namely, the syntax of _facets_ or the infix notation of _operators_). While this syntax is fully described in the subsequent sections of the documentation, we summarize here the meaning of its most prominent structures and their correspondence (when it exists) with the ones used in Java and NetLogo.
 
 1. A **model** is composed of a **header**, in which it can refer to other **models**, and a sequence of **species** and **experiments** declarations, in the form of special **declarative statements** of the language.
 1. A **statement** can be either a **declaration** or a **command**. It is always composed of a **keyword** followed by an optional **expression**, followed by a sequence of **facets**, each of them composed of a **keyword** (terminated by a ‘:’) and an **expression**.
