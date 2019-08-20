@@ -8,6 +8,7 @@ Regular species are composed of attributes, actions, reflex, aspect, etc... They
 
 * [Declaration](#declaration)
 * [Built-in Attributes](#built-in-attributes)
+* [Species built-in Attributes](#species-built-in-attributes)
 * [Built-in Actions](#built-in-actions)
 * [The init statement](#the-init-statement)
 * [The aspect statement](#the-aspect-statement)
@@ -39,29 +40,25 @@ species my_specie {
 As for the global species, some attributes exist already by default in a regular species. Here is the list of built-in attributes:
 
 * **name** (type: string) is used to name your agent. By default, the name is equal to the name of your species + an incremental number. This name is the one visible on the species inspector.
-* **location** (type: point) is used to control the position of your agent. It refers to the center of the envelop of the shape associated to the agent.
-* **shape** (type: geometry) is used to describe the geometry of your agent. If you want to use some intersection operator between agents for instance, it is this geometry that is computed (nb : it can be totally different from the aspect you want to display for your agent !). By default, the shape is a point.
+* **location** (type: point) is used to control the position of your agent. It refers to the center of the envelope of the shape associated with the agent.
+* **shape** (type: geometry) is used to describe the geometry of your agent. If you want to use some intersection operator between agents, for instance, it is this geometry that is computed (nb: it can be totally different from the aspect you want to display for your agent!). By default, the shape is a point.
 * **host** (type: agent) is used when your agent is part of another agent. We will see this concept a bit further, in the topic [multi-level architecture](MultiLevelArchitecture).
 
 All those 4 built-in attributes can be accessed in both reading and writing very easily:
 
 ```
 species my_species {
-	init {
-		name <- "custom_name";
-		location <- {0,1};
-		shape <- rectangle(5,1);
-	}
+    init {
+        name <- "custom_name";
+	location <- {0,1};
+	shape <- rectangle(5,1);
+    }
 }
 ```
 
-All those built-in attributes are attributes of an agent (an instance of a species). Species has also their own attributes, which can be accessed with the following syntax (read only) :
+All those built-in attributes are attributes of an agent (an instance of a species). 
 
-```
-name_of_your_species.attribute_you_want
-```
-
-Notice that the world agent is also an agent ! It has all the built-in attributes declared above. The world agent is defined inside the `global` scope. From the `global` scope then, you can for example access to the center of the envelop of the world shape :
+Notice that the `world` agent is also an agent! It has all the built-in attributes declared above. The world agent is defined inside the `global` scope. From the `global` scope then, you can for example access to the center of the envelope of the world shape:
 
 ```
 global
@@ -72,18 +69,75 @@ global
 }
 ```
 
+## Species built-in Attributes
+
+**Species** have also their own attributes, which can be accessed with the following syntax (read-only) :
+
+```
+name_of_your_species.attribute_you_want
+```
+
 Here is the list of those attributes:
 
-* **name** (type: string) returns the name of your species
-* **attributes** (type: list of string) returns the list of the names of the attributes of your species
-* **population** (type: list) returns the list of agent that belong to it 
-* **subspecies** (type: list of string) returns the list of species that inherit directly from this species (we will talk about the concept of [inheritance](Inheritance) later)
+* **name**: (type: string) returns the name of your species.
+* **attributes**: (type: list of string) returns the list of the names of the attributes of your species.
+* **actions**: (type: list of string) returns the list of the names of the actions defined in your species.
+* **aspects**: (type: list of string) returns the list of the names of the aspects defined in your species.
+* **population**: (type: list) returns the list of agents that belong to this species.
+* **subspecies**: (type: list of string) returns the list of species that inherit directly from this species (we will talk about the concept of [inheritance](Inheritance) later)
 * **parent** (type: species) returns its parent species if it belongs to the model, or `nil` otherwise (we will talk about the concept of [inheritance](Inheritance) later)
+
+As an example, the following code illustrates all these attributes:
+```
+model NewModel
+
+global {
+    init {
+	create my_species ;
+    }
+}
+
+species my_species {
+    int att1;
+	
+    init {
+	create my_micro_species;
+		
+	write species(self).name;        // write in the console: my_species
+	write species(self).attributes;  
+        // write in the console: ['name','shape','location','peers','host','agents','members','att1','my_micro_species']
+	write species(self).actions;     
+        // write in the console: ['a1','a2','die','debug','_step_','tell','_init_','error','write']
+	write species(self).aspects;     
+        // write in the console: ['asp1]
+	write species(self).population;  
+        // write in the console: [my_species(0)]
+	write species(self).subspecies;  
+        // write in the console: []
+	write species(self).microspecies;
+        // write in the console: [my_micro_species]		
+	write species(self).parent;      
+        // write in the console: nil
+    }
+	
+    reflex r1 {}
+    reflex r2 {}
+	
+    action a1 {}
+    action a2 {}
+	
+    species my_micro_species {}
+	
+    aspect asp1 {}
+}
+
+experiment name type: gui {}
+```
 
 [//]: # (keyword|concept_action)
 ## Built-in actions
 
-Some actions are define by default for a minimal agent. We already saw quickly the action `write`, used to display a message in the console.
+Some actions are defined by default for a minimal agent. We already saw quickly the action `write`, used to display a message in the console.
 Another very useful built-in action is the action `die`, used to destroy an agent.
 
 ```
