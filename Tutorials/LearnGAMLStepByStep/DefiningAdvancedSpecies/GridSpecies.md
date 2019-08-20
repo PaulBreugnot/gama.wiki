@@ -101,7 +101,7 @@ grid my_grid {
 The **`grid_value`** built-in variable is used when initializing a grid from grid file (see later). It contains the value stored in the data file for the associated cell. It is also used for the 3D representation of DEM. 
 
 
-### Missing attribute
+### "Missing" attribute
 
 [//]: # (keyword|operator_inside)
 Information that is commonly asked a cell agent is the set of agents located inside it. 
@@ -116,51 +116,50 @@ This information is not stored in the agent, but can be computed using the `insi
 
 ## Access to a cell
 
-there are several ways to access to a specific cell:
+There are several ways to access a specific cell:
 
-  * by a location: by casting a location to a cell (the unity (`#m`, `#cm`, etc...) is defined when you choose your environment size, in the [global species](GlobalSpecies).
-
-```
-   global {
-         init {
-             write "cell at {57.5, 45} :" + cell({57.5, 45});
-         }
-   }
-
-   grid cell width: 10 height: 10 neighbors: 4 {
-   }
-```
-
-  * by the row and column indexes: like matrix, it is possible to directly access to a cell from its indexes
+* by a location: by casting a location variable (of type `point`) to a cell, GAMA will compute the cell that covers the given location:
 
 ```
-   global {
-         init {
-             write "cell [5,8] :" + cell[5,8];
-         }
-   }
-   grid cell width: 10 height: 10 neighbors: 4 {
-   }
+global {
+    init {
+        write "cell at {57.5, 45} :" + cell({57.5, 45});
+    }
+}
+
+grid cell width: 10 height: 10 neighbors: 4 { }
+```
+
+* by the row and column indexes: like matrix, it is possible to directly access to a cell from its indexes
+
+```
+global {
+    init {
+	write "cell [5,8] :" + cell[5, 8];
+    }
+}
+
+grid cell width: 10 height: 10 neighbors: 4 { }
 ```
 
 [//]: # (keyword|operator_grid_at)
-The operator `grid_at` also exists to get a particular cell. You just have to specify the index of the cell you want (in x and y):
+* The operator `grid_at` also exists to get a particular cell. You just have to specify the index of the cell you want (in x and y):
 
 ```
-   global {
-         init {
-             agent cellAgent <- cell grid_at {5,8};
-             write "cell [5,8] :" + cellAgent;
-         }
-   }
-   grid cell width: 10 height: 10 neighbors: 4 {
-   }
+global {
+    init {
+	agent cellAgent <- cell grid_at {5, 8};
+	write "cell [5,8] :" + cellAgent;
+    }
+}
+
+grid cell width: 10 height: 10 neighbors: 4 { }
 ```
 
 
 ## Display Grid
 
-You can easily display your grid in your experiment as followed :
+You can easily display your grid in your experiment as followed:
 
 ```
 experiment MyExperiment type: gui {
@@ -172,13 +171,15 @@ experiment MyExperiment type: gui {
 }
 ```
 
-The grid will be displayed, using the color you defined for each cell (with the "color" built-in attribute). You can also show border of each cell by using the facet "lines:" and choosing a rgb color:
+The grid will be displayed, using the color you defined for each cell (with the `color` built-in attribute). You can also show the border of each cell by using the facet `lines` and choosing a color:
 
 ```
-grid MyGrid lines:#black;
+display MyDisplay type: opengl {
+    grid MyGrid lines: #black;
+}
 ```
 
-An other way to display a grid will be to define an aspect in your grid agent (the same way as for a [regular species](RegularSpecies)), and define your grid as a regular species then in your experiment, choosing your aspect : 
+Another way to display a grid will be to define an aspect in your grid agent (the same way as for a [regular species](RegularSpecies)), and add your grid as a regular species in the display of in your experiment and thus by specifying its aspect: 
 
 ```
 grid MyGrid {
@@ -193,13 +194,13 @@ grid MyGrid {
 experiment MyExperiment type: gui {
     output {
         display MyDisplay type: opengl {
-            species MyGrid aspect:firstAspect;
+            species MyGrid aspect: firstAspect;
         }
     }
 }
 ```
 
-Beware: don't use this second display when you have large grids: it's much slower.
+Beware: do not use this second display when you have large grids: it is much slower.
 
 [//]: # (keyword|type_matrix)
 [//]: # (keyword|concept_matrix)
@@ -209,12 +210,12 @@ An easy way to load some values in a grid is to use matrix data. A `matrix` is a
 
 ```
 global {
-  init {
-    matrix data <- matrix([[0,1,1],[1,2,0]]);
-    ask cell {
-      grid_value <- float(data[grid_x, grid_y]);
-    } 
-  }
+    init {
+        matrix data <- matrix([[0,1,1],[1,2,0]]);
+        ask cell {
+            grid_value <- float(data[grid_x, grid_y]);
+        } 
+    }
 }
 ```
 
@@ -240,7 +241,7 @@ You can try to read the following csv :
 0,0,0,0,0,0,0,0,0,0,0
 ```
 
-With the following model :
+With the following model:
 
 ```
 model import_csv
