@@ -382,7 +382,7 @@ ___________________________________________________________
 
 _The following text has been automatically generated from "mainCheckConcepts"_
 
-______________ _last update : 2019/08/19 07:20:51_
+______________ _last update : 2019/08/20 07:21:35_
 
 **List of concepts to use for model library (except Syntax):**
 
@@ -454,7 +454,7 @@ arithmetic, attribute, cast, condition, container, filter, list, logical, loop, 
 | graphic_unit | 1 | 132 | _ | 133 |
 | grid | 4 | 198 | 33 | 235 |
 | gui | 3 | 198 | 24 | 225 |
-| halt | 1 | _ | _ | 1 |
+| halt | 0 | _ | _ | 0 |
 | headless | 0 | 88 | 0 | 88 |
 | hydrology | 0 | 0 | 1 | 1 |
 | image | 0 | 88 | 0 | 88 |
