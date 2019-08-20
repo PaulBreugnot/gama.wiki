@@ -265,20 +265,20 @@ FirstOperand Operator SecondOperand --> ex: 2[6,4,5] contains(5);
 [//]: # (keyword|statement_else)
 ## Conditional structures
 
-You can write if/else if/else in GAML:
+You can write conditionals with [if/else](Statements#if) in GAML:
 
 ```
 if (integerVariable<0) {
-	write "my value is negative !! The exact value is " + integerVariable;
+    write "my value is negative !! The exact value is " + integerVariable;
 }
 else if (integerVariable>0) {
-	write "my value is positive !! The exact value is " + integerVariable;
+    write "my value is positive !! The exact value is " + integerVariable;
 }
 else if (integerVariable=0) {
-	write "my value is equal to 0 !!";
+    write "my value is equal to 0 !!";
 }
 else {
-	write "hey... This is not possible, right ?";
+    write "hey... This is not possible, right ?";
 }
 ```
 
@@ -293,44 +293,51 @@ stringVariable <- (booleanVariable) ? "booleanVariable = true" : "booleanVariabl
 [//]: # (keyword|statement_loop)
 ## Loop
 
-Loops in GAML are designed by the keyword `loop`. As for variables, a loop have multiple facet to determine its behavior:
+Loops in GAML are designed by the [keyword `loop`](Statements#loop). As for variables, a loop have multiple facets to determine its behavior:
 
--	The facet `times`, to repeat a fixed number of times a set of statements:
+* The facet `times`, to repeat a fixed number of times a set of statements:
 
 ```
 loop times: 2 {
-write "helloWorld";
+    write "helloWorld";
 } 
 // the output will be helloWorld - helloWorld
 ```
 
--	The facet `while`, to repeat a set of statements while a condition is true:
+* The facet `while`, to repeat a set of statements while a condition is true:
 
 ```
-loop while: (true) {
+loop while: true {
 }
 // infinity loop
 ```
 
--	The facet `from` / `to`, to repeat a set of statements while an index iterates over a range of values with a fixed step of 1:
+* The facet `from` / `to`, to repeat a set of statements while an index iterates over a range of values with a fixed step of 1:
 
 ```
-loop i from:0 to: 5 { // or loop name:i from:0 to:5 -> the name is also a facet
-	write i;
+loop i from: 0 to: 5 { 
+    write i;
 }
 // the output will be 0 - 1 - 2 - 3 - 4 - 5
 ```
 
--	The facet `from` / `to` combine with the facet `step` to choose the step:
+* The facet `from` / `to` combine with the facet `step` to choose the step:
 
 ```
-loop i from:0 to: 5 step: 2 {
-	write i;
+loop i from: 0 to: 5 step: 2 {
+    write i;
 }
 // the output will be 0 - 2 - 4
 ```
 
--	The facet over to browse containers, as we will see in the next part.
+* The facet `over` to browse containers, as we will see in the next part.
+
+```
+loop i over: [0, 2, 4] {
+    write i;
+}
+// the output will be 0 - 2 - 4
+```
 
 [//]: # (keyword|statement_break)
 Nb: you can interrupt a loop at any time by using the `break` statement.
@@ -339,7 +346,7 @@ Nb: you can interrupt a loop at any time by using the `break` statement.
 [//]: # (keyword|type_list)
 ## Manipulate containers
 
-We saw in the previous parts "simple" types of variable. You also have a multiple containers types, such as list, matrix, map, pair... In this section, we will only focus on the container `list` (you can learn the other by reading the [section about datatypes](DataTypes#complex-built-in-types)).
+We saw in the previous parts "simple" types of variable. You also have multiple containers types, such as list, matrix, map, pair... In this section, we will only focus on the container `list` (you can learn the other by reading the [section about datatypes](DataTypes#complex-built-in-types)).
 
 **How to declare a list?**
 
@@ -354,7 +361,7 @@ list listWithoutType <- [2,4.6,"oij",["hoh",0.0]];
 [//]: # (keyword|operator_empty)
 **How to know the number of elements of a list?**
 
-To know the number of element of a list, you can use the operator `length` that returns the number of elements (note that this operator also works with strings).
+To know the number of elements of a list, you can use the operator `length` that returns the number of elements (note that this operator also works with strings).
 
 ```
 int numberOfElements <- length([12,13]); // will return 2
@@ -362,7 +369,7 @@ int numberOfElements <- length([]); // will return 0
 int numberOfElements <- length("stuff"); // will return 5
 ```
 
-There is an other operator, `empty`, that returns you a boolean telling you if the list is empty or not.
+There is another operator, `empty`, that returns you a boolean telling you if the list is empty or not.
 
 ```
 bool isEmpty <- empty([12,13]); // will return false
@@ -406,22 +413,35 @@ bool result <- [{1,2}, {3,4}, {5,6}] contains {3,4};  // result equals true
 [//]: # (keyword|statement_put)
 **How to insert/remove an element to/from a list?**
 
-For those operation, no operator are available, but you can use a statement instead. The statements `add` and `put` are used to insert/modify an element, while the statement `remove` is used to remove an element. Here are some example of how to use those 3 statements with the most common facets:
+For those operation, you can use dedicated statements. The statements `add` and `put` are used to insert/modify an element, while the statement `remove` is used to remove an element. Here are some examples of how to use those 3 statements with the most common facets:
 
 ```
 list<int> list_int <- [1,5,7,6,7];
+
 remove from:list_int index:1; // remove the 2nd element of the list
 write list_int; // the output is : [1,7,6,7]
 remove item:7 from:list_int; // remove the 1st occurrence of 7
 write list_int; // the output is : [1,6,7]
+
 add item:9 to: list_int at: 2; // add 9 in the 3rd position
 write list_int; // the output is : [1,6,9,7]
 add 0 to: list_int; // add 0 in the last position
 write list_int; // the output is : [1,6,9,7,0]
+
 put 3 in: list_int at: 0; // put 3 in the 1st position
 write list_int; // the output is : [3,6,9,7,0]
 put 2 in: list_int key: 2; // put 2 in the 3rd position
 write list_int; // the output is : [3,6,2,7,0]
+```
+
+Note that the `+` and `-` operators can be used to add an element at the end of a list and to remove the last element of a list:
+```
+list<int> list_int <- [1,5,7,6,7];
+
+list_int <- list_int + 8;
+write list_int;  // the output is : [1,5,7,6,7,8]
+list_int <- list_int - 7;
+write list_int;  // the output is : [1,5,7,6,8]
 ```
 
 **How to add 2 lists?**
@@ -441,7 +461,7 @@ You can use the facet `over` of a loop:
 
 ```
 list<int> exampleOfList <- [4,2,3,4,5,4];
-loop i over:exampleOfList {
+loop i over: exampleOfList {
 	write i;
 }
 // the output will be 4 - 2 - 3 - 4 - 5 - 4
@@ -450,7 +470,7 @@ loop i over:exampleOfList {
 [//]: # (keyword|concept_filter)
 **How to filter a list?**
 
-If you want to get all the elements of a list that fulfill a particular condition, you need the operator where. In the condition, you can design all the elements of a particular list by using the pseudo variable **`each`** as followed:
+If you want to get all the elements of a list that fulfill a particular condition, you need the operator where. In the condition, you can design all the elements of a particular list by using the pseudo-variable **`each`** as followed:
 
 ```
 list<int> exampleOfList <- [4,2,3,4,5,4] where (each <= 3); 
@@ -473,12 +493,12 @@ To get a random value in a range of value, use the operator [`rnd`](Operators#rn
 ```
 int var0 <- rnd (2);    // var0 equals 0, 1 or 2
 float var1 <- rnd (1000) / 1000;    // var1 equals a float between 0 and 1 with a precision of 0.001
-point var2 <- rnd ({2.0, 4.0}, {2.0, 5.0, 10.0}, 1);    // var2 equals a point with x = 2.0, y equal to 2.0, 3.0 or 4.0 and z between 0.0 and 10.0 every 1.0
-float var3 <- rnd (2.0, 4.0, 0.5);  // var3 equals a float number between 2.0 and 4.0 every 0.5
-float var4 <- rnd(3.4);     // var4 equals a random float between 0.0 and 3.4
-int var5 <- rnd (2, 12, 4);     // var5 equals 2, 6 or 10
-point var6 <- rnd ({2.5,3, 0.0});   // var6 equals {x,y} with x in [0.0,2.0], y in [0.0,3.0], z = 0.0
-int var7 <- rnd (2, 4);     // var7 equals 2, 3 or 4
+float var2 <- rnd(3.4);     // var4 equals a random float between 0.0 and 3.4
+point var3 <- rnd ({2.0, 4.0}, {2.0, 5.0, 10.0}, 1);    // var2 equals a point with x = 2.0, y equal to 2.0, 3.0 or 4.0 and z between 0.0 and 10.0 every 1.0
+float var4 <- rnd (2.0, 4.0, 0.5);  // var3 equals a float number between 2.0 and 4.0 every 0.5
+int var5 <- rnd (2, 4);     // var7 equals 2, 3 or 4
+int var6 <- rnd (2, 12, 4);     // var5 equals 2, 6 or 10
+point var7 <- rnd ({2.5,3, 0.0});   // var6 equals {x,y} with x in [0.0,2.0], y in [0.0,3.0], z = 0.0
 point var8 <- rnd ({2.0, 4.0}, {2.0, 5.0, 10.0});   // var8 equals a point with x = 2.0, y between 2.0 and 4.0 and z between 0.0 and 10.0
 float var9 <- rnd (2.0, 4.0);   // var9 equals a float number between 2.0 and 4.0
 ```
