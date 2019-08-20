@@ -65,6 +65,10 @@ Like the other attributes of the global species, global built-in attributes can 
 
 * represents the sole instance of the model species (i.e. the one defined in the `global` section). It is accessible from everywhere (including experiments) and gives access to built-in or user-defined global attributes and actions.
 
+### `experiment`
+
+* contains the `experiment` agent that has created this simulation agent.
+
 [//]: # (keyword|concept_cycle)
 ### `cycle`
 
@@ -101,7 +105,7 @@ global {
 
 To learn more about time, please read the [recipe about dates](ManipulateDates).
 
-### `starting\_date` and `current_date`
+### `starting_date` and `current_date`
 
 * date, represent the starting date (resp. the current date) of the simulation. The `current_date` is updated from the `starting_date` by the value `step` at each simulation step.
 
@@ -111,19 +115,23 @@ To learn more about time, please read the [recipe about dates](ManipulateDates).
 
 * string, read-only, represents the value that is equal to the duration **in real machine time** of the last cycle.
 
-### `total\_duration`
+### `total_duration`
 
 * string, read-only, represents the sum of duration since the beginning of the simulation.
 
-### `average\_duration`
+### `average_duration`
 
 * string, read-only, represents the average of duration since the beginning of the simulation.
 
 [//]: # (keyword|concept_system)
-### `machine\_time`
-
+### `machine_time`
 
 * float, read-only, represents the current machine time in milliseconds.
+
+### `seed`
+
+* float, the seed of the random number generator. It will influence the set of random numbers that will be generated all over the simulation. 2 simulations of a model with the same parameters' values should behave identically when the seed is set to the same value. If it is not redefined by the modeler, it will be chosen randomly.
+
 
 ### `agents`
 
@@ -178,7 +186,7 @@ global {
 ```
 
 [//]: # (keyword|concept_init)
-## The init statement
+## The `init` statement
 
 After declaring all the global attributes and defining your environment size, you can define an initial state (before launching the simulation). Here, you normally initialize your global variables, and you instantiate your species. We will see in the next session how to initialize a regular species. 
 
