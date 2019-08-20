@@ -2,7 +2,7 @@
 [//]: # (keyword|concept_species)
 # Regular species
 
-Regular species are composed of attributes, actions, reflex, aspect etc... They describes the behavior of our agents. You can instantiate as much as you want agents from a regular species, and you can define as much as you want different regular species. You can see a species as a "class" in OOP.
+Regular species are composed of attributes, actions, reflex, aspect, etc... They describe the behavior of our agents. You can instantiate as much as you want agents from a regular species, and you can define as much as you want different regular species. You can see a species as a "class" in OOP.
 
 ## Index
 
@@ -22,19 +22,13 @@ species my_specie {
 }
 ```
 
-or:
-
-```
-species name:my_specie {
-}
-```
 
 [//]: # (keyword|concept_attribute)
 Directly in the "species" scope, you have to declare all your attributes (or "member" in OOP). You declare them exactly the way you declare basic variables. Those attributes are accessible wherever you want inside the species scope.
 
 ```
 species my_specie {
-	int variableA;
+    int variableA;
 }
 ```
 
@@ -87,7 +81,7 @@ Here is the list of those attributes:
 * **parent** (type: species) returns its parent species if it belongs to the model, or `nil` otherwise (we will talk about the concept of [inheritance](Inheritance) later)
 
 [//]: # (keyword|concept_action)
-## Built-in action
+## Built-in actions
 
 Some actions are define by default for a minimal agent. We already saw quickly the action `write`, used to display a message in the console.
 Another very useful built-in action is the action `die`, used to destroy an agent.
