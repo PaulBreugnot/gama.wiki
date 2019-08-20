@@ -160,7 +160,7 @@ Note that any agent has the `agents` attribute, representing the agents it conta
 The global species is provided with two specific actions.
 
 [//]: # (keyword|concept_pause)
-### pause
+### `pause`
 * pauses the simulation, which can then be continued by the user.
 
 ```
@@ -173,7 +173,7 @@ global {
 ```
 
 [//]: # (keyword|concept_die)
-### die
+### `die`
 * stops the simulation (in fact it kills the simulation).
 
 ```
@@ -184,6 +184,9 @@ global {
     }
 }
 ```
+
+Other built-in actions are defined for the model species, just as in [any other regular species](RegularSpecies#built-in-action). 
+
 
 [//]: # (keyword|concept_init)
 ## The `init` statement
