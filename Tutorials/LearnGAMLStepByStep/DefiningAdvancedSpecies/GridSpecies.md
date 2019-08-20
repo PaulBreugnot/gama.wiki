@@ -59,7 +59,7 @@ grid cell width: 10 height: 10 neighbors: 4 {
 }
 ```
 
-### grid\_y
+### `grid_y`
 This variable stores the row index of a cell.
 ```
 grid cell width: 10 height: 10 neighbors: 4 {
@@ -69,37 +69,25 @@ grid cell width: 10 height: 10 neighbors: 4 {
 }
 ```
 
-### agents
-
-return the set of agents located inside the cell. Note the use of this variable is deprecated.
-It is preferable to use the `inside` operator:
-[//]: # (keyword|operator_inside)
-
-```
- grid cell width: 10 height: 10 neighbors: 4 { 
-        list<bug> bugs_inside -> {bug inside self};
-   }
-```
-
 [//]: # (keyword|concept_color)
-### color
-The **color** built-in variable is used by the optimized grid display. Indeed, it is possible to use for grid agents an optimized aspect by using in a display the **grid** keyword. In this case, the grid will be displayed using the color defined by the **color** variable. The border of the cells can be displayed with a specific color by using the **lines** facet.
+### `color`
+The **`color`** built-in variable is used by the optimized grid display. Indeed, it is possible to use for grid agents an optimized aspect by using in a display the **`grid`** keyword. In this case, the grid will be displayed using the color defined by the **`color`** variable. The border of the cells can be displayed with a specific color by using the **`lines`** facet.
 
 Here an example of the display of a grid species named **cell** with black border.
 
 ```
 experiment main_xp type: gui{
-	output {
-		display map {
-			grid cell lines: rgb("black") ;
-		}
+    output {
+	display map {
+	    grid cell lines: #black ;
 	}
+    }
 }
 ```
 
 [//]: # (keyword|concept_neighbors)
-### neighbors
-The **neighbors** built-in variable returns the list of cells at a distance of 1.
+### `neighbors`
+The **neighbors** built-in variable returns the list of cells at a distance of 1. This list obviously depends on the neighbor type defined in the `grid` statement (4,6, or 8).
 
 ```
 grid my_grid {
@@ -109,8 +97,22 @@ grid my_grid {
 }
 ```
 
-### grid\_value
-The **grid\_value** built-in variable is used when initializing a grid from grid file (see later). It is also used for the 3D representation of DEM.
+### `grid_value`
+The **`grid_value`** built-in variable is used when initializing a grid from grid file (see later). It contains the value stored in the data file for the associated cell. It is also used for the 3D representation of DEM. 
+
+
+### Missing attribute
+
+[//]: # (keyword|operator_inside)
+Information that is commonly asked a cell agent is the set of agents located inside it. 
+This information is not stored in the agent, but can be computed using the `inside` operator:
+
+```
+ grid cell width: 10 height: 10 neighbors: 4 { 
+        list<bug> bugs_inside -> {bug inside self};
+   }
+```
+
 
 ## Access to a cell
 
@@ -154,6 +156,7 @@ The operator `grid_at` also exists to get a particular cell. You just have to sp
    grid cell width: 10 height: 10 neighbors: 4 {
    }
 ```
+
 
 ## Display Grid
 
