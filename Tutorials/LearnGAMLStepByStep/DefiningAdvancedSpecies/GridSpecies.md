@@ -3,69 +3,72 @@
 # Grid Species
 [//]: # (keyword|concept_topology)
 
-A grid is a particular species of agents. Indeed, a grid is a set of agents that share a grid topology (until now, we only saw species with continuous topology). As other agents, a grid species can have attributes, attributes, behaviors, aspects
-However, contrary to regular species, grid agents are created automatically at the beginning of the simulation. It is thus not necessary to use the create statement to create them.
-Moreover, in addition to classic built-in variables, grid a provided with a set of additional built-in variables.
+A grid is a particular species of agents. Indeed, a grid is a set of agents that share a grid topology (until now, we only saw species with continuous topology). Like other agents, a grid species can have attributes, attributes, behaviors, aspects.
+However, contrary to regular species, **grid agents are created automatically at the beginning of the simulation**. It is thus not necessary to use the `create` statement to create them.
+Moreover, in addition to classic built-in variables, `grid` comes with a set of additional built-in variables.
 
 ## Index
 
 * [Declaration](#declaration)
 * [Built-in attributes](#built-in-attributes)
-* [Access to cells](#access-to-cells)
+* [Access to a cell](#access-to-a-cell)
 * [Display grid](#display-grid)
-* [Grid with matrix](#grid-with-matrix)
+* [Grid from a matrix](#grid-from-a-matrix)
 * [Example](#example)
+
 
 ## Declaration
 
-Instead of using the `species` keyword, use the keyword `grid` to declare a grid species. The grid species has exactly the same facets of the regular species, plus some others.
-To declare a grid, you have to specify the number of columns and rows first. You can do it two different ways:
+Instead of using the `species` keyword, use the keyword `grid` to declare a grid species. The grid species has exactly the same facets as the regular species, plus some others.
+To declare a grid, you can specify the number of columns and rows first (another possibility to declare the `grid` is detailed below when (we create a grid from a matrix)[GridSpecies#grid-from-a-matrix]). You can do it in two different ways:
 
-Using the two facets `width:` and `height:` to fix the number of cells (the size of each cells will be determined thanks to the environment dimension).
+* Using the two facets `width` and `height` to fix the number of cells (the size of each cell will be determined thanks to the environment dimension).
 
 ```
-grid my_grid width:8 height:10 {
-// my_grid has 8 columns and 10 rows
+grid my_grid width: 8 height: 10 {
+    // my_grid has 8 columns and 10 rows
 }
 ```
 
-Using the two facets `cell_width:` and `cell_height:` to fix the size of each cells (the number cells will be determined thanks to the environment dimension).
+* Using the two facets `cell_width` and `cell_height` to fix the size of each cell (the number of cells will be determined thanks to the environment dimension).
 
 ```
-grid my_grid cell_width:3 cell_height:2 {
-// my_grid has cells with dimension 3m width by 2m height
+grid my_grid cell_width: 3 cell_height: 2 {
+    // my_grid has cells with dimension 3m width by 2m height
 }
 ```
 
-By default, a grid is composed by 100 rows and 100 columns.
+By default, a grid is composed of 100 rows and 100 columns.
 
-Another facet exists for grid only, very useful. It is the `neighbors` facet, used to determine how many neighbors has each cell. You can choose among 3 values: 4 (Von Neumann), 6 (hexagon) or 8 (Moore).
+Another facet exists for grid only, very useful. It is the `neighbors` facet, used to determine how many neighbors each cell has. You can choose among 3 values: 4 (Von Neumann), 6 (hexagon) or 8 (Moore).
 
 ![images/grid_neighbors.png](resources/images/definingAdvancedSpecies/grid_neighbors.png)
 
-A grid can also be provided with specific facets that allows to optimize the computation time and the memory space, such as `use_regular_agents`, `use_indivitual_shapes` and `use_neighbors_cache`. Please refer to the GAML Reference for more explanation about those particular facets.
+A grid can also be provided with specific facets that allow to optimize the computation time and the memory space, such as `use_regular_agents`, `use_indivitual_shapes` and `use_neighbors_cache`. Please refer to [the GAML Reference for more explanation about those particular facets](Statements#species).
 
 ## Built-in attributes
 
-### grid\_x
+### `grid_x`
+
 This variable stores the column index of a cell.
 ```
-   grid cell width: 10 height: 10 neighbors: 4 {
-        init {
-             write "my column index is:" + grid_x;
-        }
-   }
+grid cell width: 10 height: 10 neighbors: 4 {
+    init {
+        write "my column index is:" + grid_x;
+    }
+}
 ```
 
 ### grid\_y
 This variable stores the row index of a cell.
 ```
-   grid cell width: 10 height: 10 neighbors: 4 {
-        init {
-             write "my row index is:" + grid_y;
-        }
-   }
+grid cell width: 10 height: 10 neighbors: 4 {
+    init {
+        write "my row index is:" + grid_y;
+    }
+}
 ```
+
 ### agents
 
 return the set of agents located inside the cell. Note the use of this variable is deprecated.
@@ -193,7 +196,7 @@ experiment MyExperiment type: gui {
 }
 ```
 
-Beware : don't use this second display when you have large grids : it's much slower.
+Beware: don't use this second display when you have large grids: it's much slower.
 
 [//]: # (keyword|type_matrix)
 [//]: # (keyword|concept_matrix)
