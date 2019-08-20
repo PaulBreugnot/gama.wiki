@@ -275,6 +275,9 @@ experiment main type: gui{
 
 For more complicated models, you can read some other files, such as ASCII files (asc), DEM files...
 
+
+create my_grid from: my_file !!!
+
 [//]: # (endConcept|grid)
 
 ## Example
