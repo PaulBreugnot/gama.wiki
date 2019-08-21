@@ -2,7 +2,7 @@
 [//]: # (keyword|concept_mirror)
 # Mirror species
 
-A mirror species is a species whose population is automatically managed with respect to another species. Whenever an agent is created or destroyed from the other species, an instance of the mirror species is created or destroyed. Each of these 'mirror agents' has access to its reference agent (called its target).
+A mirror species is a species whose population is automatically managed with respect to another species. Whenever an agent is created or destroyed from the other species, an instance of the mirror species is created or destroyed. Each of these 'mirror agents' has access to its reference agent (called its `target`).
 Mirror species can be used in different situations but the one we describe here is more oriented towards visualization purposes.
 
 ## Index
@@ -12,16 +12,15 @@ Mirror species can be used in different situations but the one we describe here 
 
 ## Declaration
 
-A mirror species can be defined using the `mirrors` keyword as following:
+A mirror species can be defined using the `mirrors` facet as following:
 
 ```
-species B mirrors: A{
-}
+species B mirrors: A { }
 ```
 
 In this case, the species B mirrors the species A.
 
-By default, the location of the species B will be random but in many cases, once want to place the mirror agent at the same location of the reference species. This can be achieved by simply adding the following lines in the mirror species : 
+By default, the location of the species B will be random but in many cases, one wants to place the mirror agent at the same location as the reference species. This can be achieved by simply adding the following lines in the mirror species: 
 
 ```
 species B mirrors: A{
@@ -31,7 +30,7 @@ species B mirrors: A{
 
 **`target`** is a built-in attribute of a mirror species. It refers to the instance of the species tracked.
 
-In the same spirit any attribute of a reference species can be reached using the same syntax. For instance, if the species A has an attribute called `attribute1` of type `int` it is possible to get this attribute from the mirror species B using the following syntax: 
+In the same spirit, any attribute of a reference species can be reached using the same syntax. For instance, if the species A has an attribute called `attribute1` of type `int` it is possible to get this attribute from the mirror species B using the following syntax: 
 
 ```
 int value <- target.attribute1;
@@ -41,11 +40,11 @@ int value <- target.attribute1;
 
 ## Example
 
-To practice a bit with the mirror notion, we will now build a simple model displaying a species A (aspect: white circle) moving randomly, and another species B (aspect: blue sphere) with the species A location on x and y, with an upper value for the z axis.
+To practice a bit with the mirror notion, we will now build a simple model displaying a species A (aspect: white circle) moving randomly, and another species B (aspect: blue sphere) with the species A location on x and y, with an upper value for the z-axis.
 
-![images/mirror_model.png](resources/images/definingAdvancedSpecies/mirror_model.png)
+![Illustration of mirror species: blue sphere agents are mirroring the white circle species.](resources/images/definingAdvancedSpecies/mirror_model.png)
 
-Here is an example of implementation for this model:
+Here is an example of an implementation for this model:
 
 ```
 model Mirror
