@@ -105,15 +105,15 @@ Any OpenGL display has the same menu and buttons as the classical Java2D display
 | **Down**| Vertical movement to the bottom|
 | **Left**| Horizontal movement to the left |
 | **Right**| Horizontal movement to the right|
-| **CTRL (or CMD) + Up**| Rotate the model up (decrease the phi angle of the spherical coordinates)|
-| **CTRL (or CMD) + Down**| Rotate the model down (increase the phi angle of the spherical coordinates)|
-| **CTRL (or CMD) + Left**| Rotate the model left (increase the theta angle of the spherical coordinates)|
-| **CTRL (or CMD) + Right**| Rotate the model right (decrease the theta angle of the spherical coordinates)|
+| **CTRL or CMD + Up**| Rotate the model up (decrease the phi angle of the spherical coordinates)|
+| **CTRL or CMD + Down**| Rotate the model down (increase the phi angle of the spherical coordinates)|
+| **CTRL or CMD + Left**| Rotate the model left (increase the theta angle of the spherical coordinates)|
+| **CTRL or CMD + Right**| Rotate the model right (decrease the theta angle of the spherical coordinates)|
 | **SPACE** | Reset the pivot to the center of the envelope |
 | **KEYPAD 2,4,6,8**| Quick rotation (increase/decrease phi/theta by 30°)|
-| **CMD+MOUSE1** | Makes the camera rotate around the model |
-| **ALT+LEFT_MOUSE**| Enables ROI Agent Selection |
-| **SHIFT+LEFT_MOUSE**| Enables ROI Zoom |
+| **CTRL or CMD + LEFT_MOUSE** | Makes the camera rotate around the model |
+| **ALT+LEFT_MOUSE**| Begins Agent Selection using an ROI (Region of Interest) |
+| **SHIFT+LEFT_MOUSE**| Draws an ROI on the display, allowing to maintain it across frames |
 | **SCROLL**| Zoom-in/out to the current target (center of the sphere)|
 | **WHEEL CLICK** | Reset the pivot to the center of the envelope |
 
