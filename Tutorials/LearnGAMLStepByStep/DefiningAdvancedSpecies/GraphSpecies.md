@@ -409,9 +409,9 @@ You can add a map of weight for the edges that compose the graph. Use the operat
 my_graph <- my_graph with_weights (my_graph.edges as_map (each::geometry(each).perimeter));
 ```
 
-The calculation of shortest path can change according to the weight you choose for your edges. For example, here is the result of the calculation of the shortest path when all the edges have 1 as weight value (it is the default graph topology), and when the edges have their length as weight.
+The calculation of the shortest path can change according to the weight you choose for your edges. For example, here is the result of the calculation of the shortest path when all the edges have 1 as weight value (it is the default graph topology), and when the edges have their length as weight.
 
-![path_weight.png](resources/images/definingAdvancedSpecies/path_weight.png)
+![Illustration of different shortest paths depending on edge weights.](resources/images/definingAdvancedSpecies/path_weight.png)
 
 Here is an example of implementation:
 
