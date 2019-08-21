@@ -8,6 +8,14 @@ To visualize results and make analysis about your model, you will certainly have
 * [Define a chart](#define-a-chart)
 * [Data definition](#data-definition)
 * [Various types of charts](#various-types-of-charts)
+  * [pie](#pie)
+  * [series](#series)
+  * [histogram](#histogram)
+  * [xy](#xy)
+  * [heatmap](#heatmap)
+  * [radar](#radar)
+  * [scatter](#scatter)
+  * [box_whisker](#box_whisker)
 
 ## Define a chart
 
@@ -148,6 +156,8 @@ experiment my_experiment type: gui {
 
 ![Illustration of the histogram charts to plot the age distribution in an agent population.](resources/images/definingGUIExperiment/charts_histogram_distribution.png)
 
+Note that the facet `reverse_axes` (with `true` value) can be added to the `chart` statement to display horizontal bars.
+
 
 ### `xy`
 
@@ -198,13 +208,15 @@ experiment my_experiment type: gui {
     output {
 	display "my_display" {
 	    chart "my_chart" type: histogram {
-		datalist (distribution_of(people collect each.age, 20, 0, 100) at "legend") value: (distribution_of(people collect each.age, 20, 0, 100) at "values");
+		datalist (distribution_of(people collect each.age, 20, 0, 100) at "legend") 
+                    value: (distribution_of(people collect each.age, 20, 0, 100) at "values");
 	    }
 	}
 
 	display DistributionPosition {
-	    chart "Distribution of age" type: heatmap x_serie_labels: (distribution_of(people collect each.age, 20, 0, 100) at "legend") {
-		data "Agedistrib" value: (distribution_of(people collect each.age, 20, 0, 100) at "values") color: #red;
+	    chart "Distribution of age" type: heatmap 
+                  x_serie_labels: (distribution_of(people collect each.age, 20, 0, 100) at "legend") {
+		data "Agedistrib" value: (distribution_of(people collect each.age, 20, 0, 100) at "values") color: #red; 
 	    }
 	}
     }
@@ -242,9 +254,26 @@ experiment my_experiment type: gui {
 
 ### `scatter`
 
+The scatter chart allows us to represent in a 2D space the "spatial distribution" of a set of values. As an example, it allows us to plot the `age` of all the `people` agents: the X-axis represents the possible age value and not the time as in a `series` charts.
+
+Here is an example of a chart of type `scatter`:
+
+```
+experiment my_experiment type: gui {
+    output {
+	display "my_display" {
+	    chart "my_chart" type: scatter {
+		data "Avg age" value: (people collect each.age) accumulate_values: true line_visible:false ;
+	    }
+	}		
+    }
+}
+```  
+
+![Display of the age distribution using a scatter chart.](resources/images/definingGUIExperiment/charts_scatter.png)
+
+
 ### `box_whisker`
-
-
 
 [TODO]
 
