@@ -151,17 +151,99 @@ experiment my_experiment type: gui {
 
 ### `xy`
 
+The `xy` displays are used when we want to display a value in function of another one (instead of plotting a value in function of the time): in this case, the x-axis does not represent the time in general. It can be used for example to plot a phase portrait, e.g. in the Lotka-Volterra model (prey-predator model) in which we want to plot the number of preys according to the number of predators. The code for the chart is then:
+
+```
+display PhasePortrait  {																		 
+    chart "Lotka Volterra Phase Portrait" type: xy {							
+        data 'Preys/Predators' value: {first(LotkaVolterra_agent).nb_prey, first(LotkaVolterra_agent).nb_predator} color: #black ;		
+    }
+}
+```
+
+![Use of the xy chart in order to display the phase portrait of the Lotka-Volterra model (number of prey according to the number of predators).](resources/images/definingGUIExperiment/charts_xy.png)
+
 ### `heatmap`
 
+The heatmap in GAMA is close to a stack of histograms charts (allowing to keep a view of the evolution of values over time), representing the height of the bars by color in a gradient. 
+
+Let consider the model of a human population characterized by their age. We had a population dynamic: at each step, their age is incremented by 1. They also have a probability to die at each step (that increases with their age). When an agent dies, it creates a new agent with an age equals to 0.
+
+```
+model NewModel
+
+global {
+    init {
+	create people number: 10000;
+    }
+}
+
+species people {
+    float age <- gauss(40.0, 15.0);
+
+    reflex older {
+	age <- age + 1;
+    }
+
+    reflex die when: flip(age / 1000) {
+	create people {
+	    age <- 0.0;
+	}
+
+	do die;
+    }
+}
+
+experiment my_experiment type: gui {
+    output {
+	display "my_display" {
+	    chart "my_chart" type: histogram {
+		datalist (distribution_of(people collect each.age, 20, 0, 100) at "legend") value: (distribution_of(people collect each.age, 20, 0, 100) at "values");
+	    }
+	}
+
+	display DistributionPosition {
+	    chart "Distribution of age" type: heatmap x_serie_labels: (distribution_of(people collect each.age, 20, 0, 100) at "legend") {
+		data "Agedistrib" value: (distribution_of(people collect each.age, 20, 0, 100) at "values") color: #red;
+	    }
+	}
+    }
+}
+```
+
+We thus displayed the evolution of the age distribution using both a histogram chart (for the instantaneous distribution) and a heatmap display to key a track of the evolution over time. In the heatmap, the left Y-axis represents the time (the simulation step number); as a consequence 1 line represents the state at 1 simulation step. The x-axis represents the various ranges of the distribution (same meaning as for histograms). The right Y-axis shows the meaning of the color gradient.
+
+![Distribution of the age in an agent population and its evolution in a heatmap.](resources/images/definingGUIExperiment/charts_heatmap.png)
+
 ### `radar`
+
+A `radar` chart displays the evolution of expression over time in a kind of circular representation: the radar representation. If reuse the example describes previously and used in the previous types of charts, we get the following adapted model:
+
+```
+global {
+    int numberA <- 2 update: numberA*2;
+    int numberB <- 10000 update: numberB-1000;
+}
+
+experiment my_experiment type: gui {
+    output {
+	display "my_display" {
+	    chart "my_chart" type: radar background: #white axes:#black {
+		data "numberA" value: numberA color: #red accumulate_values: true;
+		data "numberB" value: numberB color: #blue accumulate_values: true;
+	    }
+	}
+    }
+}
+```
+
+![Simple example of a radar representation for 2 data series.](resources/images/definingGUIExperiment/charts_radar.png)
+
 
 ### `scatter`
 
 ### `box_whisker`
 
-
-
-The histograms:
 
 
 [TODO]
