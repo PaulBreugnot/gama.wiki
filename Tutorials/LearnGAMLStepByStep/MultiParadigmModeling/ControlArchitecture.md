@@ -24,6 +24,10 @@ GAMA integrates several agent control architectures that can be used in addition
   * [user\_first](#user_only-user_first-user_last): allows users to take control over an agent during the course of the simulation. With this architecture, the user actions are executed before the agent reflexes.
   * [user\_last](#user_only-user_first-user_last): allows users to take control over an agent during the course of the simulation. With this architecture, the user actions are executed after the agent reflexes.
   
+
+An [exhaustive list of the architectures available with GAMA](BuiltInArchitectures) provides all the variables and additional actions provided by an architecture.
+
+
 ## Index
 
 * [Finite State Machine](#finite-state-machine)
