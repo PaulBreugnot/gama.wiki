@@ -2,7 +2,7 @@
 [//]: # (keyword|concept_scheduler)
 # Runtime Concepts
 
-When a model is being simulated, a number of algorithms are applied, for instance to determine the order in which to run the different agents, or the order in which the initialization of agents is performed, etc. This section details some of them, which can be important when building models and understanding how they will be effectively simulated.
+When a model is being simulated, a number of algorithms are applied, for instance, to determine the order in which to run the different agents, or the order in which the initialization of agents is performed, etc. This section details some of them, which can be important when building models and understanding how they will be effectively simulated.
 
 
 ## Table of contents 
@@ -14,14 +14,13 @@ When a model is being simulated, a number of algorithms are applied, for instanc
 
 
 ## Simulation initialization
-Once the user launches an experiment, GAMA starts the initialization of the simulation.
-First it creates a [`world` agent](GlobalSpecies).
+Once the user launches an experiment, GAMA starts by creating an experiment agent that will manage the initialization of the simulation(s). For each simulation, first, it creates a [`world` agent](GlobalSpecies).
 
-It initializes all its attributes with their init values. This includes its shape (that will be used as environment of the simulation).
+It initializes all its attributes with their init values. This includes its `shape` (that will be used as the environment of the simulation).
 
-If a species of type [grid](GridSpecies) exists in the model, agents of species are created.
+If a species of type [grid](GridSpecies) exists in the model, agents of this species are created.
 
-Finally the `init` statement is executed. It should include the creation of all the other agents of [regular species](RegularSpecies) of the simulation. After their creation and initialization, they are added in the list `members` the `world` (that contains all the micro-agent of the `world`).
+Finally, the `init` statement of the `global` is executed. It should include the creation of all the other agents of [regular species](RegularSpecies) of the simulation. After their creation and initialization, they are added in the list `members` the `world` (that contains all the micro-agent of the `world`).
 
 [//]: # (keyword|concept_optimization)
 [//]: # (keyword|statement_create)
@@ -33,14 +32,18 @@ If no explicit initialization exists for an attribute, it will get the default v
 
 The initialization of an attribute can be located at several places in the code; they are executed in the following order (which means that, if several ways are used, the attribute will finally have the value of the last applied one):
 
-* using the `from:` facet of the `create` statement;
-* in the embedded block of the `create` statement;
-* in the attribute declaration, using the `init` facet;
+* in the attribute declaration, using the `init` or `<-` facet.
+* using the `from:` or `with` facet of the `create` statement.
 * in the `init` block of the species.
+* in the embedded block of the `create` statement.
 
 [//]: # (keyword|concept_cycle)
 ## Agents Step
-When an agent is asked to _step_, it means that it is expected to update its variables, run its behaviors and then _step_ its micro-agents (if any).
+When an agent is asked to _step_, it means that it is expected to:
+
+* update its variables (facet `update` in the variable declaration), 
+* run its behaviors (reflex, state...),
+* _step_ its micro-agents (if any).
 
 ```
 step of agent agent_a
@@ -57,23 +60,28 @@ step of agent agent_a
             ask each agent_b of sub-agents to step //... recursive call...
         }
     }
-
 ```
+
+Notice that, using architecture to manage the behavior of agents, is only a possibility provided by GAMA to ease the development of a model. Modelers who need precise control on the agents' step can:
+
+* redefine the `_step_` action of the species, in order to explicit how the agents will behave,
+* implement no behavior in the species (but only `action`). The execution of agents can thus be controlled from a reflex of the `global` that can control the execution of each of them.
+
 
 ## Schedule Agents
 
 The global scheduling of agents is then simply the application of this previous _step_ to the _experiment agent_, keeping in mind that this agent has only one micro-population (of simulation agents, each instance of the model species), and that the simulation(s) inside this population contain(s), in turn, all the "regular" populations of agents of the model.
 
-To influence this schedule, then, one possible way is to change the way populations compute their lists of agents to schedule, which can be done in a model by providing custom definitions to the "schedules:" facet of one or several species.
+To influence this schedule, then, one possible way is to change the way populations compute their lists of agents to schedule, which can be done in a model by providing custom definitions to the `schedules` facet of one or several species.
 
 [//]: # (keyword|concept_random)
-A practical application of this facet is to reduce simulation artifacts created by the default scheduling of populations, which is sequential (i.e. their agents are executed in turn in their order of creation). To enable a pseudo-parallel scheduling based on a random scheduling recomputed at each step, one has simply to define the corresponding species like in the following example:
+A practical application of this facet is to reduce simulation artifacts created by the default scheduling of populations, which is sequential (i.e. their agents are executed in turn in their order of creation). To enable pseudo-parallel scheduling based on a random scheduling recomputed at each step, one has simply to define the corresponding species like in the following example:
 
 ```
 species A schedules: shuffle(A) {...}
 ```
 
-Moving further, it is possible to enable a completely random scheduling that will eliminate the sequential scheduling of populations:
+Moving further, it is possible to enable completely random scheduling that will eliminate the sequential scheduling of populations:
 
 ```
 global schedules: [world] + shuffle(A + B + C) {...}
@@ -113,7 +121,7 @@ Be aware that enabling a custom scheduling can potentially end up in non-functio
 ```
 global schedules: [] {}; // the world is NEVER scheduled
  
-species my_scheduler schedules: [world] ; // so its micro-species 'my_scheduler' is NOT scheduled either. 
+species my_scheduler schedules: [world];// so its micro-species 'my_scheduler' is NOT scheduled either. 
 ```
 
 and this one will result in an **infinite loop** (which will trigger a stack overflow at some point):
