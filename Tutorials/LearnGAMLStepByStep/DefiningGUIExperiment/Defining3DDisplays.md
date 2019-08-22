@@ -142,24 +142,83 @@ In a 3D scene once can define light sources. The way how light sources and 3D ob
 
 In the real world, the color that we see depend on the interaction between color material surfaces, the light sources and the position of the viewer. There are four kinds of lighting called _ambient_, _diffuse_, _specular_ and _emissive_.
 
-Gama handles _ambient_ and _diffuse_ lights with the following facets on `display`: 
+Gama handles _ambient_ light with the following facets on `display`: 
 
 * `ambient_light`: Allows to define the value of the ambient light either using an int (`ambient_light: 125`) or a rgb color (`ambient_light: rgb(255,255,255)`). Default is `rgb(125,125,125)`.
-* `draw_diffuse`_light`: Allows to enable/disable the drawing of the diffuse light. Default is `false`.
+
+Additional lights can be added in each display using the `light` statement. GAMA provides 3 types of light, each of them with a `color` (expecting an rgb expression) and a `draw_light` (expecting a boolean expression, it will display a representation of the light) facet:
+
+* `point`, similarly to a camera, it is characterized by its location (`position`) and its orientation (`direction`).
+* `spot`: it is only characterized by a location, diffusing the light in all the directions.
+* `direction`: it is only characterized by a direction.
+
+```
+model Tuto3D
+
+global {
+    int environmentSize <- 100;
+    geometry shape <- cube(environmentSize);
+
+    init {
+	create cells number: 100 {
+	    location <- {rnd(environmentSize), rnd(environmentSize), rnd(environmentSize)};
+	}
+    }
+}
+
+species cells skills: [moving3D] {
+    aspect default {
+	draw sphere(environmentSize * 0.01) color: #white;
+    }
+}
+
+experiment Tuto3D type: gui {
+    output {
+	display LigthSpot type: opengl background: rgb(10, 40, 55) ambient_light: 0 {
+	    light id: 1 type: point
+	        position: {environmentSize * (0.5 + cos(cycle + 180)), environmentSize * (0.5 + sin(cycle + 180)), environmentSize / 2}  
+	        color: #red 
+	        draw_light: true;				
+	    
+            graphics "env" {
+		draw cube(environmentSize) color: #black empty: true;
+	    }
+
+	    species cells;
+	}
+	display LightPoint type: opengl background: rgb(10, 40, 55) ambient_light: 0 {
+	    light id: 1 type: spot
+		position: {environmentSize * (0.5 + cos(cycle + 180)), environmentSize * (0.5 + sin(cycle + 180)), environmentSize / 2}  
+		direction: {1,1,1} 
+		color: #blue 
+		draw_light: true;			
+	    graphics "env" {
+		draw cube(environmentSize) color: #black empty: true;
+	    }
+
+	    species cells;
+	}
+		
+	display LightDirection type: opengl background: rgb(10, 40, 55) ambient_light: 0 {
+	    light id: 1 type: direction
+		direction: {1,1,1} 
+		color: #green 
+		draw_light: true;			
+	    graphics "env" {
+		draw cube(environmentSize) color: #black empty: true;
+	    }
+
+	    species cells;
+	}		
+    }
+}
+```
+
+![Illustration of the three kinds of lights.](resources/images/definingGUIExperiment/displays3D_light.png)
 
 
 Here is an example using all the available facet to define a diffuse light that rotates around the world.
 
 [![Demonstration of the various possibilities of lighting.](resources/images/definingGUIExperiment/displays3D_lighting_youtube_image.jpg)](http://www.youtube.com/watch?feature=player_embedded&v=op56elmEEYs)
-
-```
-display View1  type: opengl 
-    draw_diffuse_light: true 
-    ambient_light: 0 
-    diffuse_light: 255 
-    diffuse_light_pos: {50+ 150*sin(time*2),50,150*cos(time*2)} {
-        ...
-}
-```
 
 [//]: # (endConcept|3d_displays)
