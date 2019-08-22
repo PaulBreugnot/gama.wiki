@@ -2,12 +2,12 @@
 [//]: # (keyword|concept_batch)
 # Exploration Methods
 
-Several batch methods are currently available. Each is described below.
+Several exploration methods are currently available in GAMA and described below.
 
 
 ## Table of contents 
 
-* [The method element](#the-method-element)
+* [The `method` statement](#the-method-statement)
 * [Exhaustive exploration of the parameter space](#exhaustive-exploration-of-the-parameter-space)
 * [Hill Climbing](#hill-climbing)
 * [Simulated Annealing](#simulated-annealing)
@@ -16,29 +16,32 @@ Several batch methods are currently available. Each is described below.
 * [Genetic Algorithm](#genetic-algorithm)
 
 [//]: # (keyword|concept_algorithm)
-## The method element
-The optional method element controls the algorithm which drives the batch.
+## The `method` statement
+The optional `method` statement controls the algorithm which drives the batch.
 
-If this element is omitted, the batch will run in a classical way, changing one parameter value at each step until all the possible combinations of parameter values have been covered. See the Exhaustive exploration of the parameter space for more details.
+If this element is omitted, the batch will run using the `exhaustive` method, changing one parameter value at each step until all the possible combinations of parameter values have been covered. See the Exhaustive exploration of the parameter space for more details.
 
 When used, this element must contain at least a name attribute to specify the algorithm to use. It has theses facets:
 
-* minimize or a maximize (mandatory for optimization method): a attribute defining the expression to be optimized.
-* aggregation (optional): possible values ("min", "max"). Each combination of parameter values is tested **repeat** times. The aggregated fitness of one combination is by default the average of fitness values obtained with those repetitions. This facet can be used to tune this aggregation function and to choose to compute the aggregated fitness value as the minimum or the maximum of the obtained fitness values.
-* other parameters linked to exploration method (optional) : see below for a description of these parameters.
+* `minimize` or `maximize` (mandatory for optimization methods): an facet defining the expression to be optimized.
+* `aggregation` (optional): the possible values are `min` or `max`. Each combination of parameter values is tested `repeat` times. The aggregated fitness of one combination is by default the average of fitness values obtained with those repetitions. This facet can be used to tune this aggregation function and to choose to compute the aggregated fitness value as the minimum or the maximum of the obtained fitness values.
+* other parameters linked to the exploration method (optional): see below for a description of these factes.
 
-Exemples of use of the method elements:
+Examples of the use of the `method` statement:
 ```
 method exhaustive minimize: nb_infected ;
-
-method genetic pop_dim: 3 crossover_prob: 0.7 mutation_prob: 0.1 nb_prelim_gen: 1 max_gen: 5  minimize: nb_infected aggregation: "max";
+```
+or
+```
+method genetic 
+    pop_dim: 3 crossover_prob: 0.7 mutation_prob: 0.1 
+    nb_prelim_gen: 1 max_gen: 5  
+    minimize: nb_infected 
+    aggregation: "max";
 ```
 
 [//]: # (keyword|concept_parameter)
-## Exhaustive exploration of the parameter space
-
-Parameter definitions accepted: List with step and Explicit List.
-Parameter type accepted: all.
+## Exhaustive exploration of the parameter space: `exhaustive`
 
 This is the standard batch method. The exhaustive mode is defined by default when there is no method element present in the batch section. It explores all the combination of parameter values in a sequential way.
 
@@ -71,13 +74,9 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
 ```
 
 
-## Hill Climbing
+## Hill Climbing: `hill_climbing`
 
-Name: hill\_climbing
-Parameter definitions accepted: List with step and Explicit List.
-Parameter type accepted: all.
-
-This algorithm is an implementation of the Hill Climbing algorithm. See the wikipedia article.
+This algorithm is an implementation of the Hill Climbing algorithm. See the Wikipedia article.
 
 Algorithm:
 
@@ -110,12 +109,9 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
 ```
 
 
-## Simulated Annealing
-Name: annealing
-Parameter definitions accepted: List with step and Explicit List.
-Parameter type accepted: all.
+## Simulated Annealing: `annealing`
 
-This algorithm is an implementation of the Simulated Annealing algorithm. See the wikipedia article.
+This algorithm is an implementation of the Simulated Annealing algorithm. See the Wikipedia article.
 
 Algorithm:
 
@@ -160,12 +156,9 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
 ```
 
 
-## Tabu Search
-Name: tabu
-Parameter definitions accepted: List with step and Explicit List.
-Parameter type accepted: all.
+## Tabu Search: `tabu`
 
-This algorithm is an implementation of the Tabu Search algorithm. See the wikipedia article.
+This algorithm is an implementation of the Tabu Search algorithm. See the Wikipedia article.
 
 Algorithm:
 
@@ -203,13 +196,9 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
 
 
 
-## Reactive Tabu Search
+## Reactive Tabu Search: `reactive_tabu`
 
-Name: reactive\_tabu
-Parameter definitions accepted: List with step and Explicit List.
-Parameter type accepted: all.
-
-This algorithm is a simple implementation of the Reactive Tabu Search algorithm ((Battiti et al., 1993)). This Reactive Tabu Search is an enhance version of the Tabu search. It adds two new elements to the classic Tabu Search. The first one concerns the size of the tabu list: in the Reactive Tabu Search, this one is not constant anymore but it dynamically evolves according to the context. Thus, when the exploration process visits too often the same solutions, the tabu list is extended in order to favor the diversification of the search process. On the other hand, when the process has not visited an already known solution for a high number of iterations, the tabu list is shortened in order to favor the intensification of the search process. The second new element concerns the adding of cycle detection capacities. Thus, when a cycle is detected, the process applies random movements in order to break the cycle.
+This algorithm is a simple implementation of the Reactive Tabu Search algorithm ((Battiti et al., 1993)). This Reactive Tabu Search is an enhanced version of the Tabu search. It adds two new elements to the classic Tabu Search. The first one concerns the size of the tabu list: in the Reactive Tabu Search, this one is not constant anymore but it dynamically evolves according to the context. Thus, when the exploration process visits too often the same solutions, the tabu list is extended in order to favor the diversification of the search process. On the other hand, when the process has not visited an already known solution for a high number of iterations, the tabu list is shortened in order to favor the intensification of the search process. The second new element concerns the adding of cycle detection capacities. Thus, when a cycle is detected, the process applies random movements in order to break the cycle.
 
 Method parameters:
 
@@ -230,16 +219,13 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
 ```
 
 
-## Genetic Algorithm
-Name: genetic
-Parameter definitions accepted: List with step and Explicit List.
-Parameter type accepted: all.
+## Genetic Algorithm: `genetic`
 
-This is a simple implementation of Genetic Algorithms (GA). See the wikipedia article. The principle of GA is to search an optimal solution by applying evolution operators on an initial population of solutions There are three types of evolution operators:
+This is a simple implementation of Genetic Algorithms (GA). See the Wikipedia article. The principle of GA is to search an optimal solution by applying evolution operators on an initial population of solutions There are three types of evolution operators:
 
 * Crossover: Two solutions are combined in order to produce new solutions
 * Mutation: a solution is modified
-* Selection: only a part of the population is kept. Different techniques can be applied for this selection. Most of them are based on the solution quality (fitness).
+* Selection: only a part of the population is kept. Different techniques can be applied to this selection. Most of them are based on solution quality (fitness).
 
 Representation of the solutions:
 
