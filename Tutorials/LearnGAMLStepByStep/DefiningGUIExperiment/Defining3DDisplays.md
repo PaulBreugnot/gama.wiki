@@ -81,10 +81,6 @@ GAMA platform provides 2 ways of controlling the camera: [Arcball Camera](Displa
 [![Demonstration of the various camera possibilities of the GAMA Platform.](resources/images/definingGUIExperiment/displays3D_camera_youtube_image.jpg)](http://www.youtube.com/watch?feature=player_embedded&v=rMIVQlul1Ag)
 
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=rMIVQlul1Ag' target='_blank'><img src='http://img.youtube.com/vi/rMIVQlul1Ag/0.jpg' width='425' height=344 /></a>
-
-
-
 ## Dynamic camera
 
 Users have the possibility to set dynamically the parameters of the camera (observer). The [basic camera properties](Displays#opengl-displays) are its **position**, the **direction** in which is pointing, and its **orientation**. Those 3 parameters can be set dynamically at each iteration of the simulation.
@@ -106,24 +102,24 @@ The default value is `{0,1,0}`.
 
 Here are some examples that can be done using those 3 parameters. You can test it by running the following model:
 
+[![Demonstration of the various possibilities of camera controls from the simulation.](resources/images/definingGUIExperiment/displays3D_camera_simu_youtube_image.jpg)](http://www.youtube.com/watch?feature=player_embedded&v=lQVGD8aDKZY)
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=lQVGD8aDKZY' target='_blank'><img src='http://img.youtube.com/vi/lQVGD8aDKZY/0.jpg' width='425' height=344 /></a>
 
 #### Default view
 ```
-display RealBoids   type:opengl{
-...		
+display RealBoids type: opengl {
+    ...		
 }
 ```
 
 #### First person view
 You can set the position as a first person shooter video game using:
 ```
-display FirstPerson  type:opengl 
-camera_pos:{boids(1).location.x,-boids(1).location.y,10} 
-camera_look_pos:{cos(boids(1).heading)*world.shape.width,-sin(boids(1).heading)*world.shape.height,0} 
-camera_up_vector:{0.0,0.0,1.0}{
-...
+display FirstPerson type: opengl
+    camera_pos: {boids(1).location.x,-boids(1).location.y,10} 
+    camera_look_pos: {cos(boids(1).heading)*world.shape.width,-sin(boids(1).heading)*world.shape.height,0} 
+    camera_up_vector: {0.0,0.0,1.0}  {
+       ...
 }
 ```
 
@@ -131,8 +127,10 @@ camera_up_vector:{0.0,0.0,1.0}{
 You can follow an agent during a simulation by positioning the camera above it using:
 
 ```
-display ThirdPerson  type:opengl camera_pos:{boids(1).location.x,-boids(1).location.y,250}  camera_look_pos:{boids(1).location.x,-boids(1).location.y,boids(1).location.z}{
-...
+display ThirdPerson type: opengl 
+    camera_pos:{boids(1).location.x,-boids(1).location.y,250}  
+    camera_look_pos:{boids(1).location.x,-boids(1).location.y,boids(1).location.z}  {
+        ...
 } 
 ```
 
@@ -142,26 +140,28 @@ display ThirdPerson  type:opengl camera_pos:{boids(1).location.x,-boids(1).locat
 
 In a 3D scene once can define light sources. The way how light sources and 3D object interact is called lighting. Lighting is an important factor to render realistic scenes.
 
-In a real world, the color that we see depend on the interaction between color material surfaces, the light sources and the position of the viewer. There are four kinds of lighting called _ambient_, _diffuse_, _specular_ and _emissive_.
+In the real world, the color that we see depend on the interaction between color material surfaces, the light sources and the position of the viewer. There are four kinds of lighting called _ambient_, _diffuse_, _specular_ and _emissive_.
 
-Gama handle _ambient_ and _diffuse_ light.
+Gama handles _ambient_ and _diffuse_ lights with the following facets on `display`: 
 
-
-
-* **ambient\_light**: Allows to define the value of the ambient light either using an int (ambient\_light:(125)) or a rgb color ((ambient\_light:rgb(255,255,255)). default is rgb(125,125,125).
-* **diffuse\_light**: Allows to define the value of the diffuse light either using an int (diffuse\_light:(125)) or a rgb color ((diffuse\_light:rgb(255,255,255)). default is rgb(125,125,125).
-* **diffuse\_light\_pos**: Allows to define the position of the diffuse light either using an point (diffuse\_light\_pos:{x,y,z}). default is {world.shape.width/2,world.shape.height/2,world.shape.width`*`2}.
-* **is\_light\_on**: Allows to enable/disable the light. Default is true.
-* **draw\_diffuse\_light**: Allows to enable/disable the drawing of the diffuse light. Default is false")),
+* `ambient_light`: Allows to define the value of the ambient light either using an int (`ambient_light: 125`) or a rgb color (`ambient_light: rgb(255,255,255)`). Default is `rgb(125,125,125)`.
+* `diffuse_light`: Allows to define the value of the diffuse light either using an int (`diffuse_light: 125`) or a rgb color (`diffuse_light: rgb(255,255,255)`). Default is `rgb(125,125,125)`.
+* `diffuse_light_pos`: Allows to define the position of the diffuse light using a point (`diffuse_light_pos: {x,y,z}`). Default is `{world.shape.width/2, world.shape.height/2, world.shape.width * 2}`.
+* `is_light_on`: Allows to enable/disable the light. Default is `true`.
+* `draw_diffuse`_light`: Allows to enable/disable the drawing of the diffuse light. Default is `false`.
 
 
 Here is an example using all the available facet to define a diffuse light that rotate around the world.
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=op56elmEEYs' target='_blank'><img src='http://img.youtube.com/vi/op56elmEEYs/0.jpg' width='425' height=344 /></a>
+[![Demonstration of the various possibilities of lighting.](resources/images/definingGUIExperiment/displays3D_lighting_youtube_image.jpg)](http://www.youtube.com/watch?feature=player_embedded&v=op56elmEEYs)
 
 ```
-display View1  type:opengl draw_diffuse_light:true ambient_light:(0) diffuse_light:(255) diffuse_light_pos:{50+ 150*sin(time*2),50,150*cos(time*2){
-...
+display View1  type: opengl 
+    draw_diffuse_light: true 
+    ambient_light: 0 
+    diffuse_light: 255 
+    diffuse_light_pos: {50+ 150*sin(time*2),50,150*cos(time*2)} {
+        ...
 }
 ```
 
