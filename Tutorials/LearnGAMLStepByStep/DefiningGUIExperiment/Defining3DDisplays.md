@@ -145,13 +145,10 @@ In the real world, the color that we see depend on the interaction between color
 Gama handles _ambient_ and _diffuse_ lights with the following facets on `display`: 
 
 * `ambient_light`: Allows to define the value of the ambient light either using an int (`ambient_light: 125`) or a rgb color (`ambient_light: rgb(255,255,255)`). Default is `rgb(125,125,125)`.
-* `diffuse_light`: Allows to define the value of the diffuse light either using an int (`diffuse_light: 125`) or a rgb color (`diffuse_light: rgb(255,255,255)`). Default is `rgb(125,125,125)`.
-* `diffuse_light_pos`: Allows to define the position of the diffuse light using a point (`diffuse_light_pos: {x,y,z}`). Default is `{world.shape.width/2, world.shape.height/2, world.shape.width * 2}`.
-* `is_light_on`: Allows to enable/disable the light. Default is `true`.
 * `draw_diffuse`_light`: Allows to enable/disable the drawing of the diffuse light. Default is `false`.
 
 
-Here is an example using all the available facet to define a diffuse light that rotate around the world.
+Here is an example using all the available facet to define a diffuse light that rotates around the world.
 
 [![Demonstration of the various possibilities of lighting.](resources/images/definingGUIExperiment/displays3D_lighting_youtube_image.jpg)](http://www.youtube.com/watch?feature=player_embedded&v=op56elmEEYs)
 
