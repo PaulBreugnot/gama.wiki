@@ -78,7 +78,7 @@ experiment main_experiment type:gui{
 GAMA platform provides 2 ways of controlling the camera: [Arcball Camera](Displays#arcball-camera-commands)
  and [FreeFly Camera](Displays#freefly-camera-commands), that can be activated from the [Preferences window](#Preferences) or from the display sidebar.
 
-[![Demonstration of the various camera possibilities of the GAMA Platform.](displays3D_camera_youtube_image)](http://www.youtube.com/watch?feature=player_embedded&v=rMIVQlul1Ag)
+[![Demonstration of the various camera possibilities of the GAMA Platform.](resources/images/definingGUIExperiment/displays3D_camera_youtube_image.png)](http://www.youtube.com/watch?feature=player_embedded&v=rMIVQlul1Ag)
 
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=rMIVQlul1Ag' target='_blank'><img src='http://img.youtube.com/vi/rMIVQlul1Ag/0.jpg' width='425' height=344 /></a>
