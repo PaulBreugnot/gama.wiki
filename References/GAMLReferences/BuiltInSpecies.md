@@ -8,7 +8,7 @@
 ## Agent Built-in
 ----
 
-As described in the [presentation of GAML](Introduction), the species hierarchy derives from a single built-in species called `agent`. All its components (attributes, actions) will then be inherited by all direct or indirect children species (including [`model`](#ModelBuilt-in) and [`experiment`](ExperimentBuiltIn)), with the exception of species that explicitly mention `use_minimal_agents: true` as a facet, which inherit from a stripped-down version of `agent`.
+As described in the [presentation of GAML](Introduction), the species hierarchy derives from a single built-in species called `agent`. All its components (attributes, actions) will then be inherited by all direct or indirect children species (including [`model`](#Model-Built-in) and [`experiment`](ExperimentBuiltIn)), with the exception of species that explicitly mention `use_minimal_agents: true` as a facet, which inherit from a stripped-down version of `agent`.
 
 
 
