@@ -7,7 +7,7 @@
 ----
 
 
-## INTRODUCTION
+## Introduction
 
 ----
 
