@@ -282,5 +282,27 @@ experiment my_experiment type: gui {
 
 ## Other charts possibilities
 
+The `chart`, `data` and `datalist` come with a huge number of additional facets, allowing you to design advanced result display. We can mention here some of them.
+
+### Error values 
+
+Just as a box plot, drawing error values around a value, allows the user to visually identify a value (e.g. a mean value) and the distribution of this value around it. The `y_err_values` facet of `data` can be used to show in the data plot and a range around it (e.g. the min and max value of an expression in the agent population). 
+
+In this example, we plot the average age of agents in the population, with the minimum and maximum value. Here is only the experiment code related to the model shown in [the previous parts](#heatmap).
+```
+experiment my_experiment type: gui {
+    output {
+	display "my_display" {
+	    chart "my_chart" type: series {
+		data "average age" value: people mean_of each.age color: #red 
+                           y_err_values: [people min_of each.age,people max_of each.age];
+	    }
+	}
+    }
+}
+```
+
+ ![Display of the mean of the age distribution with vertical min and max values.](resources/images/definingGUIExperiment/charts_error.png)
+
 
 [//]: # (endConcept|defining_charts)
