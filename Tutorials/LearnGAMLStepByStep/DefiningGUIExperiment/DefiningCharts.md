@@ -16,6 +16,7 @@ To visualize results and make analysis about your model, you will certainly have
   * [radar](#radar)
   * [scatter](#scatter)
   * [box_whisker](#box_whisker)
+* [Other charts possibilities](#other-charts-possibilities)
 
 ## Define a chart
 
@@ -173,6 +174,31 @@ display PhasePortrait  {
 
 ![Use of the xy chart in order to display the phase portrait of the Lotka-Volterra model (number of prey according to the number of predators).](resources/images/definingGUIExperiment/charts_xy.png)
 
+### `radar`
+
+A `radar` chart displays the evolution of expression over time in a kind of circular representation: the radar representation. If reuse the example describes previously and used in the previous types of charts, we get the following adapted model:
+
+```
+global {
+    int numberA <- 2 update: numberA*2;
+    int numberB <- 10000 update: numberB-1000;
+}
+
+experiment my_experiment type: gui {
+    output {
+	display "my_display" {
+	    chart "my_chart" type: radar background: #white axes:#black {
+		data "numberA" value: numberA color: #red accumulate_values: true;
+		data "numberB" value: numberB color: #blue accumulate_values: true;
+	    }
+	}
+    }
+}
+```
+
+![Simple example of a radar representation for 2 data series.](resources/images/definingGUIExperiment/charts_radar.png)
+
+
 ### `heatmap`
 
 The heatmap in GAMA is close to a stack of histograms charts (allowing to keep a view of the evolution of values over time), representing the height of the bars by color in a gradient. 
@@ -227,36 +253,12 @@ We thus displayed the evolution of the age distribution using both a histogram c
 
 ![Distribution of the age in an agent population and its evolution in a heatmap.](resources/images/definingGUIExperiment/charts_heatmap.png)
 
-### `radar`
-
-A `radar` chart displays the evolution of expression over time in a kind of circular representation: the radar representation. If reuse the example describes previously and used in the previous types of charts, we get the following adapted model:
-
-```
-global {
-    int numberA <- 2 update: numberA*2;
-    int numberB <- 10000 update: numberB-1000;
-}
-
-experiment my_experiment type: gui {
-    output {
-	display "my_display" {
-	    chart "my_chart" type: radar background: #white axes:#black {
-		data "numberA" value: numberA color: #red accumulate_values: true;
-		data "numberB" value: numberB color: #blue accumulate_values: true;
-	    }
-	}
-    }
-}
-```
-
-![Simple example of a radar representation for 2 data series.](resources/images/definingGUIExperiment/charts_radar.png)
-
 
 ### `scatter`
 
 The scatter chart allows us to represent in a 2D space the "spatial distribution" of a set of values. As an example, it allows us to plot the `age` of all the `people` agents: the X-axis represents the possible age value and not the time as in a `series` charts.
 
-Here is an example of a chart of type `scatter`:
+Here is an example of a chart of type `scatter` on the previous model example:
 
 ```
 experiment my_experiment type: gui {
@@ -276,5 +278,9 @@ experiment my_experiment type: gui {
 ### `box_whisker`
 
 [TODO]
+
+
+## Other charts possibilities
+
 
 [//]: # (endConcept|defining_charts)
