@@ -16,7 +16,7 @@ experiment exp_title type: batch until: condition {
 ## Table of contents 
 
 * [The batch experiment facets](#the-batch-experiment-facets)
-* [Action `_step_` and reflexes](#action-_step_and-reflexes)
+* [Action `_step_` and reflexes](#action-_step_-and-reflexes)
 * [Permanent](#permanent)
 
 
