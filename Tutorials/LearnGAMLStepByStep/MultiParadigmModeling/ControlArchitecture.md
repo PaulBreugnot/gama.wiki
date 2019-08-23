@@ -1,14 +1,14 @@
 [//]: # (keyword|concept_architecture)
 # Control Architectures
 
-GAMA allows to attach built-in control architecture to agents.
+GAMA allows the modeler to attach built-in control architecture to agents.
 
 [//]: # (keyword|concept_behavior)
 These control architectures will give the possibility to the modeler to use for a species a specific control architecture in addition to the [common behavior structure](DefiningActionsAndBehaviors#Behaviour). Note that only one control architecture can be used per species.
 
 The attachment of a control architecture to a species is done through the facets `control`.
 
-For example, the given code allows to attach the `fsm` control architecture to the dummy species.
+For example, the given code attaches the `fsm` control architecture to the dummy species.
 ```
 species dummy control: fsm {
 }
@@ -16,13 +16,13 @@ species dummy control: fsm {
 
 GAMA integrates several agent control architectures that can be used in addition to the common behavior structure:
 
-  * [fsm](#finite-state-machine): finite state machine based behavior model. During its life cycle, the agent can be in several states. At any given time step, it is in one single state. Such an agent needs to have one initial state (the state in which it will be at its initialization)
-  * [weighted\_tasks](#task-based): task-based control architecture. At any given time, only the task only the task with the maximal weight is executed.
-  * [sorted\_tasks](#task-based): task-based control architecture. At any given time, the tasks are all executed in the order specified by their weights (highest first).
-  * [probabilistic\_tasks](#task-based): task-based control architecture. This architecture uses the weights as a support for making a weighted probabilistic choice among the different tasks. If all tasks have the same weight, one is randomly chosen at each step.
-  * [user\_only](#user_only-user_first-user_last): allows users to take control over an agent during the course of the simulation. With this architecture, only the user control the agents (no reflexes).
-  * [user\_first](#user_only-user_first-user_last): allows users to take control over an agent during the course of the simulation. With this architecture, the user actions are executed before the agent reflexes.
-  * [user\_last](#user_only-user_first-user_last): allows users to take control over an agent during the course of the simulation. With this architecture, the user actions are executed after the agent reflexes.
+* [fsm](#finite-state-machine): finite state machine based behavior model. During its life cycle, the agent can be in several states. At any given time step, it is in one single state. Such an agent needs to have one initial state (the state in which it will be at its initialization)
+* [weighted\_tasks](#task-based): task-based control architecture. At any given time, only the task with the maximal weight is executed.
+* [sorted\_tasks](#task-based): task-based control architecture. At any given time, the tasks are all executed in the order specified by their weights (highest first).
+* [probabilistic\_tasks](#task-based): task-based control architecture. This architecture uses the weights as a support for making a weighted probabilistic choice among the different tasks. If all tasks have the same weight, one is randomly chosen at each step.
+* [user\_only](#user_only-user_first-user_last): allows users to take control over an agent during the course of the simulation. With this architecture, only the user control the agents (no reflexes).
+* [user\_first](#user_only-user_first-user_last): allows users to take control over an agent during the course of the simulation. With this architecture, the user actions are executed before the agent reflexes.
+* [user\_last](#user_only-user_first-user_last): allows users to take control over an agent during the course of the simulation. With this architecture, the user actions are executed after the agent reflexes.
   
 
 An [exhaustive list of the architectures available with GAMA](BuiltInArchitectures) provides all the variables and additional actions provided by an architecture.
@@ -32,7 +32,7 @@ An [exhaustive list of the architectures available with GAMA](BuiltInArchitectur
 
 * [Finite State Machine](#finite-state-machine)
   * [Declaration](#declaration)
-  * [State](#state)
+  * [`state` statement](#state-statement)
 * [Task Based](#task-based)
   * [Declaration](#declaration)
   * [Task](#task)
@@ -47,15 +47,15 @@ An [exhaustive list of the architectures available with GAMA](BuiltInArchitectur
 [//]: # (keyword|concept_fsm)
 ## Finite State Machine
 
-**FSM (Finite State Machine)** is a finite state machine based behavior model. During its life cycle, the agent can be in several states. At any given time step, it is in one single state. Such an agent needs to have one initial state (the state in which it will be at its initialization).
+**FSM (Finite State Machine)** is a finite state machine-based behavior model. During its life cycle, the agent can be in several states. At any given time step, it is in one single state. Such an agent needs to have one initial state (the state in which it will be at its initialization).
 
 At each time step, the agent will:
 
-  * first (only if he just entered in its current state) execute statement embedded in the `enter` statement,
-  * then all the statements in the state statement
-  * it will evaluate the condition of each embedded transition statements. If one condition is fulfilled, the agent execute the embedded statements
+* first (only if he just entered in its current state) execute statement embedded in the `enter` statement,
+* then all the statements in the `state` statement,
+* it will evaluate the condition of each embedded `transition` statements. If one condition is fulfilled, the agent executes the embedded statements.
 
-Note that an agent executes only one state at each step.
+**Note that an agent executes only one state at each step**.
 
 ### Declaration
 
@@ -67,18 +67,18 @@ species dummy control: fsm {
 }
 ```
 
-### State
+### `state` statement
 
-#### Attributes
+#### Facets
 
-* initial: a boolean expression, indicates the initial state of agent.
-* final: a boolean expression, indicates the final state of agent.
+* `initial`: a boolean expression, indicates the initial state of the agent (only one state with `initial` set to true is allowed in a species).
+* `final`: a boolean expression, indicates the final state of the agent.
 
 #### Sub Statements
 
-* enter: a sequence of statements to execute upon entering the state.
-* exit: a sequence of statements to execute right before exiting the state. Note that the `exit` statement will be executed even if the fired transition points to the same state (the FSM architecture in GAMA does not implement 'internal transitions' like the ones found in UML state charts: all transitions, even "self-transitions", follow the same rules).
-* transition: allows to define a condition that, when evaluated to true, will designate the next state of the life cycle. Note that the evaluation of transitions is short-circuited: the first one that evaluates to true, in the order in which they have been defined, will be followed. I.e., if two transitions evaluate to true during the same time step, only the first one will be triggered.
+* `enter`: a sequence of statements to execute upon entering the state.
+* `exit`: a sequence of statements to execute right before exiting the state. Note that the `exit` statement will be executed even if the fired transition points to the same state (the FSM architecture in GAMA does not implement 'internal transitions' like the ones found in UML state charts: all transitions, even "self-transitions", follow the same rules).
+* `transition`: allows to define a condition that, when evaluated to true, will designate the next state of the life cycle. Note that the evaluation of transitions is short-circuited: the first one that evaluates to true, in the order in which they have been defined, will be followed. I.e., if two transitions evaluate to true during the same time step, only the first one will be triggered.
 
 Things worth to be mentioned regarding these sub-statements:
 
@@ -157,9 +157,9 @@ Here a possible result that can be obtained with one dummy agent:
 
 GAMA integrated several **task-based** control architectures. Species can define any number of tasks within their body. At any given time, only one or several tasks are executed according to the architecture chosen:
 
-  * **weighted\_tasks **: in this architecture, only the task with the maximal weight is executed.
-  * **sorted\_tasks **: in this architecture, the tasks are all executed in the order specified by their weights (biggest first)
-  * **probabilistic\_tasks**: this architecture uses the weights as a support for making a weighted probabilistic choice among the different tasks. If all tasks have the same weight, one is randomly chosen each step.
+* **weighted\_tasks **: in this architecture, only the task with the maximal weight is executed.
+* **sorted\_tasks **: in this architecture, the tasks are all executed in the order specified by their weights (biggest first)
+* **probabilistic\_tasks**: this architecture uses the weights as a support for making a weighted probabilistic choice among the different tasks. If all tasks have the same weight, one is randomly chosen each step.
 
 
 ### Declaration
@@ -194,7 +194,7 @@ species dummy control: probabilistic_tasks {
 #### Sub elements
 Besides a sequence of statements like reflex, a task contains the following sub elements:
 
-  * weight: Mandatory. The priority level of the task.
+* weight: Mandatory. The priority level of the task.
 
 #### Definition
 As reflex, a task is a sequence of statements that can be executed, at each time step, by the agent. If an agent owns several tasks, the scheduler chooses a task to execute based on its current priority weight value.
@@ -249,7 +249,7 @@ If the control chosen is `user_last`, it is the contrary.
 
 ### user\_panel
 
-This control architecture is a specialization of the Finite State Machine Architecture where the "behaviors" of agents can be defined by using new constructs called `user_panel` (and one `user_init`), mixed with "states" or "reflexes". This `user_panel` translates, in the interface, in a semi-modal view that awaits the user to choose action buttons, change attributes of the controlled agent, etc. Each `user_panel`, like a `state` in FSM, can have a `enter` and `exit` sections, but it is only defined in terms of a set of `user_command`s which describe the different action buttons present in the panel.
+This control architecture is a specialization of the Finite State Machine Architecture where the "behaviors" of agents can be defined by using new constructs called `user_panel` (and one `user_init`), mixed with "states" or "reflexes". This `user_panel` translates, in the interface, in a semi-modal view that awaits the user to choose action buttons, change attributes of the controlled agent, etc. Each `user_panel`, like a `state` in FSM, can have an `enter` and `exit` sections, but it is only defined in terms of a set of `user_command`s which describe the different action buttons present in the panel.
 
 user\_commands can also accept inputs, in order to create more interesting commands for the user. This uses the `user_input` statement (and not operator), which is basically the same as a temporary variable declaration whose value is asked to the user. Example:
 
@@ -257,7 +257,7 @@ As `user_panel` is a specialization of `state`, the modeler has the possibility 
   * either adding `transitions` to the user\_panels,
   * or setting the `state` attribute to a new value, from inside or from another agent.
 
-This ensures a great flexibility for the design of the user interface proposed to the user, as it can be adapted to the different stages of the simulation, etc...
+This ensures great flexibility for the design of the user interface proposed to the user, as it can be adapted to the different stages of the simulation, etc...
 
 Follows a simple example, where, every 10 steps, and depending on the value of an attribute called "advanced", either the basic or the advanced panel is proposed. (The full model is provided in the GAMA model library.)
 
