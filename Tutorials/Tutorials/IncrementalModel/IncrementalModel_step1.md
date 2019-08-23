@@ -1,22 +1,15 @@
 # 1. Simple SI Model
+
 This first step Illustrates how to write a model in GAMA. In particular, it describes how to structure a model and how to define species - that are the key components of GAMA models.
-
-
-
-
-
 
 ## Formulation
 
-* Definition of the **people** species with a variable (is\_infected) , an aspect (base) and two behaviors (move and infect)
-* Definition of **nb\_infected\_init**, **distance\_infection** and **proba\_infection** parameters
-* Creation of **500** **people** agents randomly located in the environment (size: 500x500)
+* Definition of the **`people`** species with a variable (`is_infected`) , an aspect (`base`) and two behaviors (`move` and `infect`).
+* Definition of `nb_infected_init`, `distance`_infection` and `proba_infection` parameters.
+* Creation of **500** `people` agents randomly located in the environment (size: 500x500).
 * Definition a display to visualize the people agents.
 
-![images/Incremental_model1.jpg](resources/images/tutorials/Incremental_model1.jpg)
-
-
-
+![Incremental model 1: display of people agents taking into account the infectious state of the agents.](resources/images/tutorials/Incremental_model1.jpg)
 
 
 ## Model Definition
@@ -24,14 +17,14 @@ This first step Illustrates how to write a model in GAMA. In particular, it desc
 ### model structure
 A GAMA model is composed of three types of sections:
 
-* **global **: this section, that is unique, defines the "world" agent, a special agent of a GAMA model. It represents all that is global to the model: dynamics, variables, actions. In addition, it allows to initialize the simulation (init block).
-* **species **: these sections define the species of agents composing the model.
-* **experiment **: these sections define a context of execution of the simulations. In particular, it defines the input (parameters) and output (displays, files...) of a model.
+* **`global`**: this section, that is unique, defines the "world" agent, a special agent of a GAMA model. It represents all that is global to the model: dynamics, variables, actions. In addition, it allows to initialize the simulation (init block).
+* **`species`**: these sections define the species of agents composing the model.
+* **`experiment`**: these sections define a context of the execution of the simulations. In particular, it defines the input (parameters) and output (displays, files...) of a model.
 
 More details about the different sections of a GAMA model can be found [here](ModelOrganization).
 
 ### species
-A [species](RegularSpecies) represents a «prototype» of agents: it defines their common properties.
+A [species](RegularSpecies) represents a "prototype" of agents: it defines their common properties.
 
 A species includes several sub-definitions:
 
@@ -39,63 +32,64 @@ A species includes several sub-definitions:
 * their behavior
 * how they are displayed (aspects)
 
-GAMA provides as well the possibility to give **skills** to species of agents. A skill is a module integrating variables and actions coded in Java.
+GAMA provides as well the possibility to give additional **skills** to agents species. A skill is a module integrating variables and actions coded in Java.
 
-Concerning our model, we will give the **moving** skill to the **people** agents: it will give to the people agents supplementary variables (speed, heading, destination) and actions (follow, goto, move, wander).
+Concerning our model, we will give the **`moving`** skill to the `people` agents: it will give to the people agents supplementary attributes (`speed`, `heading`, `destination`) and actions (`follow`, `goto`, `move`, `wander`).
 
 ```
-species people skills:[moving]{
+species people skills: [moving]{
 }
 ```
 
 Concerning the internal state, a [attribute](RegularSpecies#declaration) is defined as follows: type of the attribute (int (integer), float (floating point number), string, bool (boolean, true or false), point (coordinates), list, pair, map, file, matrix, agent species, rgb (color), graph, path...) + name
 
-* Optional facets: <- (initial value), update (value recomputed at each step of the simulation), function:{..} (value computed each time the variable is used), min, max
+* Optional facets: `<-` (initial value), `update` (value recomputed at each step of the simulation), `function:{..}` (value computed each time the variable is used), `min`, `max`.
 
 Note that all the species inherit from predefined built-in variables:
 
-* A name (_name_)
-* A shape (_shape_)
-* A location (_location_): the centroid of its shape.
+* A name (`name`)
+* A shape (`shape`)
+* A location (`location`): the centroid of its shape.
 
-We will give a variable to **people** agents: **is\_infected** (bool):
+We will give a variable to `people` agents: `is_infected` (bool):
 ```
 species people skills:[moving]{		
-	bool is_infected <- false;
+    bool is_infected <- false;
 }
 ```
 
-Concerning the display of an agent, [aspects](RegularSpecies#the-aspect-statement) have to be defined. An aspect represents a possible way to display the agents of a species : aspect aspect\_name {...}
-In the block of an aspect, it is possible to draw:
+Concerning the display of an agent, [aspects](RegularSpecies#the-aspect-statement) have to be defined. An aspect represents a possible way to display the agents of a species: `aspect aspect_name {...}`.
+In the block of an aspect, it is possible to `draw`:
 
-* A geometry: for instance, the shape of the agent
-* An image: to draw icons
-* A text: to draw a text
+* A geometry: for instance, the shape of the agent.
+* An image: to draw icons.
+* A text: to draw a text.
 
-We define an aspect for this species. In this model, we want to display for each people agent a circle of radius 5 and red or green according to the value of is\_infected (if infected: red, green otherwise). We then use the keyword **draw** with a circle shape. To define the color that depends on is\_infected, we use the tertiary operator **condition ? val1 : val2**. If the condition is true, this operator will return **val1**, otherwise **val2**. Note that it is possible to get a color value by using the symbol _#_ + color name: e.g. #blue, #red, #white, #yellow, #magenta, #pink...
+We define an aspect for this species. In this model, we want to display for each people agent a circle of radius 5 and red or green according to the value of `is_infected` (if infected: red, green otherwise). We then use the keyword **`draw`** with a `circle` shape. To define the color that depends on `is_infected`, we use the tertiary operator **`condition ? val1 : val2`**. If the condition is true, this operator will return `val1`, otherwise `val2`. Note that it is possible to get a color value by using the symbol `#` + color name: e.g. `#blue`, `#red`, `#white`, `#yellow`, `#magenta`, `#pink`...
 
 ```
 species people skills:[moving]{		
-	...
-	aspect circle{
-		draw circle(5) color:is_infected ? #red : #green;
-	}
+    ...
+    aspect circle{
+	draw circle(5) color:is_infected ? #red : #green;
+    }
 }
 ```
-Concerning the behavior of agents, the simplest way to define it is through reflexes. A reflex is a block of statements (that can be defined in global or any species) that will be automatically executed at each simulation step if its condition is true. A reflex is defined as follows:
+
+Concerning the behavior of agents, the simplest way to define it is through reflexes. A `reflex` is a block of statements (that can be defined in global or any species) that will be automatically executed at each simulation step if its condition is true. A reflex is defined as follows:
 ```
-   reflex reflex_name when: condition {...}
+    reflex reflex_name when: condition {...}
 ```
 
-The **when** facet is optional: when it is omitted, the reflex is activated at each time step. Note that if several reflexes are defined for a species, the reflexes will be activated following their definition order.
+The **`when`** facet is optional: when it is omitted, the reflex is activated at each time step. Note that if several reflexes are defined for a species, the reflexes will be activated following their definition order.
 
-We define a first reflex called **move** that allows the people agents to move using the **wander** action (provided by the **moving** skill) that allows to randomly move (with taking into account the agent **speed**)
+We define a first reflex called **`move`** that allows the people agents to move using the **`wander`** action (provided by the `moving` skill) that allows to randomly move (with taking into account the agent **`speed`**).
 ```
-species people {
-        ...
-        reflex move{
-		do wander;
-	}
+species people skills[moving]{
+    ...
+    reflex move{
+	do wander;
+    }
 }
 ```
 
