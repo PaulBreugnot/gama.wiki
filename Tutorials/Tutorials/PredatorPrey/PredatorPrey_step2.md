@@ -69,7 +69,7 @@ In order to relate our prey agents to the vegetation cell grid, we add them with
 ```
 species prey {
     ...
-    vegetation_cell myCell <- one_of (vegetation_cell) ;
+    vegetation_cell my_cell <- one_of (vegetation_cell) ;
 } 
 ```
 
@@ -80,7 +80,7 @@ We linked each prey agent to a `vegetation_cell` but we need to locate them onto
 species prey {
     ...
     init {
-        location <- myCell.location;
+        location <- my_cell.location;
     }
 }
 ```
@@ -116,10 +116,10 @@ global {
 species prey {
     float size <- 1.0 ;
     rgb color <- #blue;
-    vegetation_cell myCell <- one_of (vegetation_cell) ;
+    vegetation_cell my_cell <- one_of (vegetation_cell) ;
 		
     init {
-	location <- myCell.location;
+	location <- my_cell.location;
     }
 		
     aspect base {
