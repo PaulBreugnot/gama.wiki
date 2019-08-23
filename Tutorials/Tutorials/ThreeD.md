@@ -6,7 +6,7 @@ This tutorial introduces the 3D features offered by GAMA.
 
 ## Model Overview
 
-[![Result of the 3D tutorial.](resources/images/tutorials/3D_model_3)](http://www.youtube.com/watch?feature=player_embedded&v=6ZlBU6xTcfw)
+[![Result of the 3D tutorial.](resources/images/tutorials/3D_model_3.png)](http://www.youtube.com/watch?feature=player_embedded&v=6ZlBU6xTcfw)
 
 
 ## Step List
