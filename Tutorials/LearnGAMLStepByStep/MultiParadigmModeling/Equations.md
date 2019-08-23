@@ -6,13 +6,13 @@
 
 ## Introduction
 
-ODEs (Ordinary Differential Equations) are often used in ecology or in epidemiology to describe the macroscopic evolution over time of a population. Generally the whole population is split into several compartments. The state of the population is described by the number of individuals in each compartment. Each equation of the ODE system describes the evolution of the number of individual in a compartment. In such an approach individuals are not taken into account individually, with own features and behaviors. In contrary they are aggregated in a compartment and reduced to a number.
+ODEs (Ordinary Differential Equations) are often used in ecology or in epidemiology to describe the macroscopic evolution over time of a population. Generally, the whole population is split into several compartments. The state of the population is described by the number of individuals in each compartment. Each equation of the ODE system describes the evolution of the number of individual in a compartment. In such an approach individuals are not taken into account individually, with own features and behaviors. In contrary, they are aggregated in a compartment and reduced to a number.
 
 A classical example is the SIR epidemic model representing the spreading of a disease in a population. The population is split into 3 compartments: S (Susceptible), I (Infected), R (Recovered). (see below for the equation)
 
-In general the ODE systems cannot be analytically solved, i.e. it is not possible to find the equation describing the evolution of the number of S, I or R. But these systems can be numerically integrated in order to get the evolution. A numerical integration computes step after step the value of S, I and R. Several integration methods exist (e.g. Euler, Runge-Kutta...), each of them being a compromise between accuracy and computation time. The length of the integration step has also a huge impact on precision. These models are deterministic.
+In general, the ODE systems cannot be analytically solved, i.e. it is not possible to find the equation describing the evolution of the number of S, I or R. But these systems can be numerically integrated in order to get the evolution. A numerical integration computes step after step the value of S, I and R. Several integration methods exist (e.g. Euler, Runge-Kutta...), each of them being a compromise between accuracy and computation time. The length of the integration step has also a huge impact on precision. These models are deterministic.
 
-This approach makes a lot of strong hypotheses. The model does not take into account space. The population is considered has infinite and homogeneously mixed, so that any agent can interact with any other one.
+This approach makes a lot of strong hypotheses. The model does not take into account space. The population is considered as infinite and homogeneously mixed, so that any agent can interact with any other one.
 
 ## Example of a SIR model 
 
@@ -36,13 +36,13 @@ Integrating this system using the Runge-Kutta 4 method provides the evolution of
 ![SIR-result.png](resources/images/multiParadigmModeling/SIR-result.png)
 
 
-## Why and when can we use ODE in agent-based models ?
+## Why and when can we use ODE in agent-based models?
 
 These hypotheses are very strong and cannot be fulfilled in agent-based models. 
 
-But in some multi-scale models, some entities can be close. For example if we want to implement a model describing the worldwide epidemic spread and the impact of air traffic on it, we cannot simulate the 7 billions people. But we can represent only cities with airports and airplanes as agents. In this case, cities are entities with a population of millions inhabitants, that will not been spatially located. As we are only interested in the disease spread, we are only interested in the number of infected people in the cities (and susceptibles and recovered too). As a consequence, it appears particularly relevant to describe the evolution of the disease in the city using a ODE system.
+But in some multi-scale models, some entities can be close. For example, if we want to implement a model describing the worldwide epidemic spread and the impact of air traffic on it, we cannot simulate the 7 billion people. But we can represent only cities with airports and airplanes as agents. In this case, cities are entities with a population of millions of inhabitants, that will not be spatially located. As we are only interested in the disease spread, we are only interested in the number of infected people in the cities (and susceptibles and recovered too). As a consequence, it appears particularly relevant to describe the evolution of the disease in the city using an ODE system.
 
-In addition these models have the advantage to not be sensible to population size in the integration process. Dozens or billions people does not bring a computation time increase, contrarily to agent-based models.
+In addition, these models have the advantage to not be sensible to population size in the integration process. Dozens of billions of people do not bring a computation time increase, contrarily to agent-based models.
 
 ## Use of ODE in a GAML model
 
@@ -174,11 +174,13 @@ With a bigger integration step, the integration will be faster but less accurate
 
 ### Details about the `solve` statement
 
-The `solve` statement can have a huge set of facets (see [S_Statements#solve] for more details). The basic use of the `solve` statement requires only the equation identifier. By default, the integration method is Runge-Kutta 4 with an integration step of `1`, which means that at each simulation step the equation integration is made over 1 unit of time (which is implicitly defined by the system parameter value).
+The `solve` statement can have a huge set of facets (see (this page)[Statements#solve] for more details). The basic use of the `solve` statement requires only the equation identifier. By default, the integration method is Runge-Kutta 4 with an integration step of `1`, which means that at each simulation step the equation integration is made over 1 unit of time (which is implicitly defined by the system parameter value).
 
 ``` 
 solve eqSI ;
 ```
+
+#### Integration method with the `method` facet
 
 Several integration methods can be used in the `method` facet. Here are the 3 most common ones:
 
@@ -186,7 +188,7 @@ Several integration methods can be used in the `method` facet. Here are the 3 mo
 * `method: #dp853` will use [the Dorman-Prince 8(5,3) integration method](https://en.wikipedia.org/wiki/Dormand%E2%80%93Prince_method). The advantage of this method compared to Runge-Kutta is that it has an evaluation of the error and can use it to adapt the integration step size.
 * `method: #Euler` will use [the Euler integration methode](https://en.wikipedia.org/wiki/Euler_method). This method is perhaps the simplest one but suffers from precision issues.
 
-GAMA relies on the [Apache Commons Math library](http://commons.apache.org/math/) to solve the equations; it thus provides access to the various solvers integrated into the library. The list of all the solver is detailed [in this page, section 15.4 Available integrators](http://commons.apache.org/proper/commons-math/userguide/ode.html). The GAML constants associated to each of them (to use in the `method` statement) are:
+GAMA relies on the [Apache Commons Math library](http://commons.apache.org/math/) to solve the equations; it thus provides access to the various solvers integrated into the library. The list of all the solver is detailed [in this page, section 15.4 Available integrators](http://commons.apache.org/proper/commons-math/userguide/ode.html). The GAML constants associated with each of them (to use in the `method` statement) are:
 
 * Fixed Step Integrators
   * `#Euler` for [Euler](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/EulerIntegrator.html)
@@ -204,53 +206,70 @@ GAMA relies on the [Apache Commons Math library](http://commons.apache.org/math/
   * `#AdamsMoulton` for [Adams-Moulton](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/AdamsMoultonIntegrator.html)
 
 
-In order to synchronize the simulation step and the equation integration step, 2 facets can be used:
+#### Integration steps
 
-* `step: number`
-* `cycle_length: number` 
+In order to improve the precision of the integration or its speed, the integration step can be set using the `step_size` facet. Its default value is `1`, but classical use is to set it to `0.01`.
 
+* `step_size` (float): integration step, use with most integrator methods (default value: 1)
 
-cycle_length (int): length of simulation cycle which will be synchronized with step of the integrator (default value: 1)
-step (float): integration step, use with most integrator methods (default value: 1)
+This value is very important in some solvers, the Fixed Step Integrators, that keep the same integration step value all over the integration. One drawback is that the integration does not require the same precision all over its computation: a high precision is needed in part with a lot of variations, whereas in a quite stable part a low precision could be enough. The interest of the Adaptive Stepsize Integrators (e.g. `#dp853`) is that their integration step is not constant. Such integrators require thus more information, through the following mandatory facets:
 
-time_final (float): target time for the integration (can be set to a value smaller than t0 for backward integration)
-time_initial (float): initial time
-discretizing_step (int): number of discret beside 2 step of simulation (default value: 0)
-integrated_times (list): time interval inside integration process
-integrated_values (list): list of variables's value inside integration process
+* `min_step`, `max_step` (float): these 2 values define the range of variation for the integration step. As an example, we can use: `min_step:0.01 max_step:0.1`.
+* `scalAbsoluteTolerance` and `scalRelativeTolerance` (float): they defined the allowed absolute (resp. relative) error. As an example, we can use: `scalAbsoluteTolerance:0.0001 scalRelativeTolerance:0.0001`.
 
 
-Some facets are specific to the DP853 integration methods: `max_step`, `min_step`, `scalAbsoluteTolerance` and `scalRelativeTolerance`.
+#### Synchronization between simulation and integration
+
+**The simulation and the integration are synchronized**: if one simulation step represents 1 second, then one call of the `solve` statement will integrate over 1s in the ODE system. This means that the `step` attribute of the `global` has an impact on the integration. See below to observe this influence. 
+
+It is thus important to specify the unit of the parameters used in the ODE system (in particular relatively to time).
+
+It is also important to notice that the integration step `step_size` will only control the precision of the integration. If `step` (of the `global`) is `1#s`, then after 1 call of `solve`, `1#s` has flowed in the equation system. If `step_size` is set to `1#s` or to `0.01#s` will not impact this fact. The only difference is that in the latter case, the solver made 100x more computations than in the former one (increasing the precision of the final result).
+
+
+#### Additional facets
+
+Here are additional facets that be added to the `solve` statement:
+
+* `integrated_times` (list): time interval inside integration process
+* `integrated_values` (list): list of variables's value inside integration process
+* `t0` (float): the first bound of the integration interval (default value: cycle*step, the time at the beginning of the current cycle.)
+* `tf` (float): the second bound of the integration interval. Can be smaller than t0 for a backward integration (default value: cycle*step, the time at the beginning of the current cycle.)
+
 
 ### Example of the influence of the integration step
 
-The `step` and `cycle_length` facets of the integration method may have a huge influence on the results. `step` has an impact on the result accuracy. In addition, it is possible to synchronize the step of the (agent-based) simulation and the (equation) integration step in various ways (depending on the modeler purpose) using the `cycle_length` facet: e.g. `cycle_length: 10` means that 10 simulation steps are equivalent to 1 unit of time of the integration method.
+The `step` (of the `global`) and `step_size (of `solve) facets may have a huge influence on the results. `step_size` has an impact on the result accuracy. In addition, as mentioned previously, simulation and integration steps are synchronized: altering the `step` value, impact the integration.
 
-* `solve SIR method: "rk4" step: 1.0 cycle_length: 1.0 ; `
-![SIR-results-h1.png](resources/images/multiParadigmModeling/SIR-results-h1.png)
+The following image illustrates this impact, by calling (with 3 different values of `step)`:
+```
+reflex solving {		
+    solve eqSIR method: #rk4 step_size: 0.01 ;
+}
+```
+![Impact of the `step` of the simulation on an ODE integration.](resources/images/multiParadigmModeling/SIR-results-step-influence.png)
 
-* `solve SIR method: "rk4" step: 0.1 cycle_length: 10.0 ; `
-![SIR-results-h0.1.png](resources/images/multiParadigmModeling/SIR-results-h0.1.png)
-
-* `solve SIR method: "rk4" step: 0.01 cycle_length: 100.0 ; `
-![SIR-results-h0.01.png](resources/images/multiParadigmModeling/SIR-results-h0.01.png)
 
 ### List of built-in ODE systems
 Several built-in equations have been defined.
 
-#### `equation eqBuiltInSI type: SI vars: [S,I,t] params: [N,beta];`
+#### SI
 
-This system is equivalent to:
+The system:
+```
+equation eqBuiltInSI type: SI vars: [S,I,t] params: [N,beta];
+```
+is equivalent to:
 ```
 equation eqSI {
-	diff(S,t) = -beta * S * I / N ;
-	diff(I,t) = beta * S * I / N ;
+   diff(S,t) = -beta * S * I / N ;
+   diff(I,t) = beta * S * I / N ;
 }
 ```	
 
-![SI-compartment.png](resources/images/multiParadigmModeling/SI-compartment.png)
+![SI compartiment representation.](resources/images/multiParadigmModeling/SI-compartment.png)
 
-![SI-equations.png](resources/images/multiParadigmModeling/SI-equations.png)
+![SI equations system.](resources/images/multiParadigmModeling/SI-equations.png)
 
 The results are provided using the Runge-Kutta 4 method using following initial values:
 
@@ -259,20 +278,25 @@ The results are provided using the Runge-Kutta 4 method using following initial 
 * beta = 0.4
 * h = 0.1
 
-![SI-result.png](resources/images/multiParadigmModeling/SI-result.png)
+![Result of the integration of the SI system.](resources/images/multiParadigmModeling/SI-result.png)
 
-#### `equation eqSIS type: SIS vars: [S,I,t] params: [N,beta,gamma];`
 
-This system is equivalent to:
+#### SIS
+
+The system:
+```
+equation eqSIS type: SIS vars: [S,I,t] params: [N,beta,gamma];
+```
+is equivalent to:
 ```
 equation eqSIS {
-	diff(S,t) = -beta * S * I / N + gamma * I;
-	diff(I,t) = beta * S * I / N - gamma * I;
+    diff(S,t) = -beta * S * I / N + gamma * I;
+    diff(I,t) = beta * S * I / N - gamma * I;
 }
 ```
-![SIS-compartment.png](resources/images/multiParadigmModeling//SIS-compartment.png)
+![SIS compartment representation.](resources/images/multiParadigmModeling//SIS-compartment.png)
 
-![SIS-equations.png](resources/images/multiParadigmModeling/SIS-equations.png)
+![SIS equations system.](resources/images/multiParadigmModeling/SIS-equations.png)
 
 The results are provided using the Runge-Kutta 4 method using following initial values:
 
@@ -282,22 +306,26 @@ The results are provided using the Runge-Kutta 4 method using following initial 
 * gamma = 0.1 
 * h = 0.1
 
-![SIS-result.png](resources/images/multiParadigmModeling/SIS-result.png)
+![Result of the integration of the SIS system.](resources/images/multiParadigmModeling/SIS-result.png)
 
-#### `equation eqSIR type:SIR vars:[S,I,R,t] params:[N,beta,gamma] ;`
+#### 
 
-This system is equivalent to:
+The system:
+```
+equation eqSIR type:SIR vars:[S,I,R,t] params:[N,beta,gamma] ;
+```
+is equivalent to:
 ```
 equation eqSIR {
-	diff(S,t) = (- beta * S * I / N);
-	diff(I,t) = (beta * S * I / N) - (gamma * I);
-	diff(R,t) = (gamma * I);
+    diff(S,t) = (- beta * S * I / N);
+    diff(I,t) = (beta * S * I / N) - (gamma * I);
+    diff(R,t) = (gamma * I);
 }
 ```
 
-![SIR-compartment.png](resources/images/multiParadigmModeling/SIR-compartment.png)
+![SIR compartment representation.](resources/images/multiParadigmModeling/SIR-compartment.png)
 
-![SIR-equations.png](resources/images/multiParadigmModeling/SIR-equations.png)
+![SIR equations system.](resources/images/multiParadigmModeling/SIR-equations.png)
 
 The results are provided using the Runge-Kutta 4 method using following initial values:
 
@@ -308,23 +336,27 @@ The results are provided using the Runge-Kutta 4 method using following initial 
 * gamma = 0.1 
 * h = 0.1
 
-![SIR-result.png](resources/images/multiParadigmModeling/SIR-result.png)
+![Result of the integration of the SIR system.](resources/images/multiParadigmModeling/SIR-result.png)
 
 
-#### `equation eqSIRS type: SIRS vars: [S,I,R,t] params: [N,beta,gamma,omega,mu] ;`
+#### SIRS
 
-This system is equivalent to:
+The system:
+```
+equation eqSIRS type: SIRS vars: [S,I,R,t] params: [N,beta,gamma,omega,mu] ;
+```
+is equivalent to:
 ```
 equation eqSIRS {
-	 diff(S,t) = mu * N + omega * R + - beta * S * I / N - mu * S ;
-	 diff(I,t) = beta * S * I / N - gamma * I - mu * I ;
-	 diff(R,t) = gamma * I - omega * R - mu * R ;
+    diff(S,t) = mu * N + omega * R + - beta * S * I / N - mu * S ;
+    diff(I,t) = beta * S * I / N - gamma * I - mu * I ;
+    diff(R,t) = gamma * I - omega * R - mu * R ;
 }
 ```
 
-![SIRS-compartment.png](resources/images/multiParadigmModeling/SIRS-compartment.png)
+![SIRS compartment representation.](resources/images/multiParadigmModeling/SIRS-compartment.png)
 
-![SIRS-equations.png](resources/images/multiParadigmModeling/SIRS-equations.png)
+![SIRS equations system.](resources/images/multiParadigmModeling/SIRS-equations.png)
 
 The results are provided using the Runge-Kutta 4 method using following initial values:
 
@@ -337,12 +369,16 @@ The results are provided using the Runge-Kutta 4 method using following initial 
 * mu = 0.01 
 * h = 0.1
 
-![SIRS-result.png](resources/images/multiParadigmModeling/SIRS-result.png)
+![Result of the integration of the SIRD system.](resources/images/multiParadigmModeling/SIRS-result.png)
 
 
-#### `equation eqSEIR type: SEIR vars: [S,E,I,R,t] params: [N,beta,gamma,sigma,mu] ;`
+#### SEIR
 
-This system is equivalent to:
+The system:
+```
+equation eqSEIR type: SEIR vars: [S,E,I,R,t] params: [N,beta,gamma,sigma,mu] ;
+```
+is equivalent to:
 ```
 equation eqSEIR {
 	diff(S,t) = mu * N - beta * S * I / N - mu * S ;
@@ -352,9 +388,9 @@ equation eqSEIR {
 }
 ```
 
-![SEIR-compartment.png](resources/images/multiParadigmModeling/SEIR-compartment.png)
+![SEIR compartment representation.](resources/images/multiParadigmModeling/SEIR-compartment.png)
 
-![SEIR-equations.png](resources/images/multiParadigmModeling/SEIR-equations.png)
+![SEIR equations system.](resources/images/multiParadigmModeling/SEIR-equations.png)
 
 The results are provided using the Runge-Kutta 4 method using following initial values:
 
@@ -368,12 +404,16 @@ The results are provided using the Runge-Kutta 4 method using following initial 
 * mu = 0.01 
 * h = 0.1
 
-![SEIR-result.png](resources/images/multiParadigmModeling/SEIR-result.png)
+![Result of the integration of the SEIR system.](resources/images/multiParadigmModeling/SEIR-result.png)
 
 
-#### `equation eqLV type: LV vars: [x,y,t] params: [alpha,beta,delta,gamma] ;`
+#### LV
 
-This system is equivalent to:
+The system:
+```
+equation eqLV type: LV vars: [x,y,t] params: [alpha,beta,delta,gamma] ;
+```
+is equivalent to:
 ```
 equation eqLV { 
 	diff(x,t) =   x * (alpha - beta * y);
@@ -381,7 +421,7 @@ equation eqLV {
 }	
 ```
 
-![LV-equations.png](resources/images/multiParadigmModeling/LV-equations.png)
+![LV equations system.](resources/images/multiParadigmModeling/LV-equations.png)
 
 The results are provided using the Runge-Kutta 4 method using following initial values:
 
@@ -393,6 +433,6 @@ The results are provided using the Runge-Kutta 4 method using following initial 
 * delta = 0.85
 * h = 0.1
 
-![LV-result.png](resources/images/multiParadigmModeling/LV-result.png)
+![Result of the integration of the LV system.](resources/images/multiParadigmModeling/LV-result.png)
 
 [//]: # (endConcept|equation)
