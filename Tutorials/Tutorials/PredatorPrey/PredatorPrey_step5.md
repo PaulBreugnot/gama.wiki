@@ -74,7 +74,7 @@ species generic_species {
     float max_transfert;
     float energy_consum;
     vegetation_cell my_cell <- one_of (vegetation_cell) ;
-    float energy <- (rnd(1000) / 1000) * max_energy  update: energy - energy_consum max: max_energy ;
+    float energy update: energy - energy_consum max: max_energy ;
 	
     init {
 	location <- my_cell.location;
