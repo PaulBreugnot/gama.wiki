@@ -46,36 +46,38 @@ In addition these models have the advantage to not be sensible to population siz
 
 ## Use of ODE in a GAML model
 
-A stereotypical use of ODE in a GAMA agent-based model is to describe species where some agents attributes evolution is described using an ODE system.
+A stereotypical use of ODE in a GAMA agent-based model is to describe species where some agents attribute evolution is described using an ODE system.
 
 As a consequence, the GAML language has been increased by two main concepts (as two statements):
 
-* equations can be written with the ``equation`` statement. An ``equation`` block is composed of a set of ``diff`` statement describing the evolution of species attributes.
-* an equation can be numerically integrated using the ``solve`` statement
+* equations can be written with the `equation` statement. An `equation` block is composed of a set of `diff` statement describing the evolution of species attributes.
+* an equation can be numerically integrated using the `solve` statement
 
-## ``equation``
+## `equation`
+
 ### Defining an ODE system
-Defining a new ODE system needs to define a new ``equation`` block in a species. As an example, the following ``eqSI`` system describes the evolution of a population with 2 compartments (S and I) and the flow from S to I compartment: 
+
+Defining a new ODE system needs to define a new `equation` block in a species. As an example, the following `eqSI` system describes the evolution of a population with 2 compartments (S and I) and the flow from S to I compartments: 
 
 ``` 
 species userSI {
-	float t ;
-	float I ; 
-	float S ; 
-	int N ;
-	float beta<-0.4 ;
-	float h ;
+    float t ;
+    float I ; 
+    float S ; 
+    int N ;
+    float beta<-0.4 ;
+    float h ;
 	
-	equation eqSI {
-		diff(S,t) = -beta * S * I / N ;
-		diff(I,t) = beta * S * I / N ;
-	}
+    equation eqSI {
+	diff(S,t) = -beta * S * I / N ;
+	diff(I,t) = beta * S * I / N ;
+    }
 }			
 ```
 
-This equation has to be defined in a species with ``t``, ``S`` and ``I`` attributes. ``beta`` (and other similar parameters) can be defined either in the specific species (if it is specific to each agent) or in the ``global`` if it is a constant.
+This equation has to be defined in a species with `t`, `S` and `I` attributes. `beta` (and other similar parameters) can be defined either in the specific species (if it is specific to each agent) or in the `global` if it is a constant.
 
-Note: the ``t`` attribute will be automatically updated using the ``solve`` statement; it contains the time elapsed in the equation integration.
+Note: the `t` attribute will be automatically updated using the `solve` statement; it contains the time elapsed in the equation integration.
 
 ### Using a built-in ODE system
 In order to ease the use of very classical ODE system, some built-in systems have been implemented in GAMA. For example, the previous SI system can be written as follows. Three additional facets are used to define the system:
@@ -94,52 +96,58 @@ An equation system can be split into several species and each part of the system
 
 For example, the SI system presented above can be defined in two different species `S_agt` (containing the equation defining the evolution of the S value) and `I_agt` (containing the equation defining the evolution of the I value). These two equations are linked using the `simultaneously` facet of the `equation` statement. This facet expects a set of agents. The integration is called only once in a simulation step, e.g. in the `S_agt` agent.
 ```
+global {	
+    int N <- 1000;
+    float hRK4 <- 0.01;
+}
+
 species S_agt {
-	float t ;		
-	float Ssize ;
+    float t ;		
+    float Ssize ;
 	
-	equation evol simultaneously: [ I_agt ] {
-		diff(Ssize, t) = (- sum(I_agt accumulate [each.beta * each.Isize]) * self.Ssize / N);
-	}
+    equation evol simultaneously: [ I_agt ] {
+	diff(Ssize, t) = (- sum(I_agt accumulate [each.beta * each.Isize]) * self.Ssize / N);
+    }
 	
-	reflex solving {solve evol method : rk4 step : hKR4 ;}	
+    reflex solving {solve evol method: #rk4 step_size: hRK4 ;}	
 }
 
 species I_agt {
-	float t ;
-	float Isize ; // number of infected	
-	float beta ;
+    float t ;
+    float Isize ; // number of infected	
+    float beta ;
 
-	equation evol simultaneously : [ S_agt ] {
-		diff(Isize, t) = (beta * first(S_agt).Ssize * Isize / N);
-	}
+    equation evol simultaneously: [ S_agt ] {
+	diff(Isize, t) = (beta * first(S_agt).Ssize * Isize / N);
+    }
 }
 ```
+
 The interest is that the modeler can create several agents for each compartment, which different values. For example in the SI model, the modeler can choose to create 1 agent `S_agt` and 2 agents `I_agt`. The `beta` attribute will have different values in the two agents, in order to represent 2 different strains.
 
 ```
 global {
-	int number_S <- 495 ; // The number of susceptible
-	int number_I <- 5   ; // The number of infected
-	int nb_I <- 2;
-	float gbeta  <- 0.3  ; // The parameter Beta
+    int number_S <- 495 ; // The number of susceptible
+    int number_I <- 5   ; // The number of infected
+    int nb_I <- 2;
+    float gbeta  <- 0.3  ; // The parameter Beta
 	
-	int N <- number_S + nb_I * number_I ;
-	float hKR4 <- 0.1 ;
+    int N <- number_S + nb_I * number_I ;
+    float hRK4 <- 0.1 ;
 
-	init {
-		create S_agt {
-			Ssize <- float(number_S) ;
-		}
-		create I_agt number: nb_I {
-			Isize <- float(number_I) ;
-			self.beta <- myself.gbeta + rnd(0.5) ;
-		}
+    init {
+	create S_agt {
+	    Ssize <- float(number_S) ;
 	}
+	create I_agt number: nb_I {
+	    Isize <- float(number_I) ;
+	    self.beta <- myself.gbeta + rnd(0.5) ;
+	}
+    }
 }
 ``` 
 
-The results are computed using the RK4 method with:
+The results are computed using the RK4 (Runge-Kutta 4) method with:
 
 * number_S = 495 
 * number_I = 5  
@@ -150,30 +158,51 @@ The results are computed using the RK4 method with:
 ![SI-split-results.png](resources/images/multiParadigmModeling/SI-split-results.png)
 
 
-## ``solve`` an equation
-The `solve` statement has been added in order to integrate numerically the equation system. It should be added into a reflex. At each simulation step, a step of the integration is executed, the length of the integration step is defined in the `step` facet. The `solve` statement will update the variables used in the equation system. The chosen integration method (defined in `method`) is Runge-Kutta 4 (which is very often a good choice of integration method in terms of accuracy).
+## `solve` an equation
+
+The `solve` statement has been added in order to integrate numerically the equation system. It should be executed into a `reflex`. At each simulation step, a step of the integration is executed, the length of the integration step is defined in the `step_size` facet. The `solve` statement will update the variables used in the equation system. The integration method (defined in `method`) can be chosen among the ones provided, e.g. Runge-Kutta 4 (which is very often a good choice of integration method in terms of accuracy).
+
 ```
 reflex solving {
-	solve eqSI method:rk4 step:h;
+    solve eqSI method: #rk4 step_size: h;
 }
 ```
-With a smaller integration step, the integration will be faster but less accurate.
+With a bigger integration step, the integration will be faster but less accurate.
 
 
 ## More details
 
 ### Details about the `solve` statement
 
-The `solve` statement can have a huge set of facets (see [S_Statements#solve] for more details). The basic use of the `solve` statement requiers only the equation identifier. By default, the integration method is Runge-Kutta 4 with an integration step of `1`, which means that at each simulation step the equation integration is made over 1 unit of time (which is implicitly defined by the system parameter value).
+The `solve` statement can have a huge set of facets (see [S_Statements#solve] for more details). The basic use of the `solve` statement requires only the equation identifier. By default, the integration method is Runge-Kutta 4 with an integration step of `1`, which means that at each simulation step the equation integration is made over 1 unit of time (which is implicitly defined by the system parameter value).
 
 ``` 
 solve eqSI ;
 ```
 
-2 integration methods can be used: 
+Several integration methods can be used in the `method` facet. Here are the 3 most common ones:
 
-* `method: rk4` will use [the Runge-Kutta 4 integration method](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods)
-* `method: dp853` will use [the Dorman-Prince 8(5,3) integration method](https://en.wikipedia.org/wiki/Dormand%E2%80%93Prince_method). The advantage of this method compared to Runge-Kutta is that it has an evaluation of the error and can use it to adapt the integration step size.
+* `method: #rk4` will use [the Runge-Kutta 4 integration method](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods)
+* `method: #dp853` will use [the Dorman-Prince 8(5,3) integration method](https://en.wikipedia.org/wiki/Dormand%E2%80%93Prince_method). The advantage of this method compared to Runge-Kutta is that it has an evaluation of the error and can use it to adapt the integration step size.
+* `method: #Euler` will use [the Euler integration methode](https://en.wikipedia.org/wiki/Euler_method). This method is perhaps the simplest one but suffers from precision issues.
+
+GAMA relies on the [Apache Commons Math library](http://commons.apache.org/math/) to solve the equations; it thus provides access to the various solvers integrated into the library. The list of all the solver is detailed [in this page, section 15.4 Available integrators](http://commons.apache.org/proper/commons-math/userguide/ode.html). The GAML constants associated to each of them (to use in the `method` statement) are:
+
+* Fixed Step Integrators
+  * `#Euler` for [Euler](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/EulerIntegrator.html)
+  * `#Midpoint` for [Midpoint](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/MidpointIntegrator.html)
+  * `#rk4` for [Runge-Kutta 4](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/ClassicalRungeKuttaIntegrator.html)
+  * `#Gill` for [Gill](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/GillIntegrator.html)
+  * `#ThreeEighthes` for [3/8](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/ThreeEighthesIntegrator.html)
+  * `#Luther` for [Luther](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/LutherIntegrator.html)
+* Adaptive Stepsize Integrators
+  * `#HighamHall54` for [Higham and Hall](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/HighamHall54Integrator.html)
+  * `#DormandPrince54` for [Dormand-Prince 5(4)](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/DormandPrince54Integrator.html)
+  * `#dp853` for [Dormand-Prince 8(5,3)](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/DormandPrince853Integrator.html)
+  * `#GraggBulirschStoer` for [Gragg-Bulirsch-Stoer](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/GraggBulirschStoerIntegrator.html)
+  * `#AdamsBashforth` for [Adams-Bashforth](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/AdamsBashforthIntegrator.html)
+  * `#AdamsMoulton` for [Adams-Moulton](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/AdamsMoultonIntegrator.html)
+
 
 In order to synchronize the simulation step and the equation integration step, 2 facets can be used:
 
