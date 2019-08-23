@@ -308,7 +308,7 @@ The results are provided using the Runge-Kutta 4 method using following initial 
 
 ![Result of the integration of the SIS system.](resources/images/multiParadigmModeling/SIS-result.png)
 
-#### 
+#### SIR
 
 The system:
 ```
@@ -381,10 +381,10 @@ equation eqSEIR type: SEIR vars: [S,E,I,R,t] params: [N,beta,gamma,sigma,mu] ;
 is equivalent to:
 ```
 equation eqSEIR {
-	diff(S,t) = mu * N - beta * S * I / N - mu * S ;
-	diff(E,t) = beta * S * I / N - mu * E - sigma * E ;
-	diff(I,t) = sigma * E - mu * I - gamma * I;
-	diff(R,t) = gamma * I - mu * R ;
+    diff(S,t) = mu * N - beta * S * I / N - mu * S ;
+    diff(E,t) = beta * S * I / N - mu * E - sigma * E ;
+    diff(I,t) = sigma * E - mu * I - gamma * I;
+    diff(R,t) = gamma * I - mu * R ;
 }
 ```
 
@@ -416,8 +416,8 @@ equation eqLV type: LV vars: [x,y,t] params: [alpha,beta,delta,gamma] ;
 is equivalent to:
 ```
 equation eqLV { 
-	diff(x,t) =   x * (alpha - beta * y);
-	diff(y,t) = - y * (delta - gamma * x);
+    diff(x,t) =   x * (alpha - beta * y);
+    diff(y,t) = - y * (delta - gamma * x);
 }	
 ```
 
