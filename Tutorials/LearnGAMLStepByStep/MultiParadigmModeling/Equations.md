@@ -18,11 +18,11 @@ This approach makes a lot of strong hypotheses. The model does not take into acc
 
 In the SIR model, the population is split into 3 compartments: S (Susceptible), I (Infected), R (Recovered). This can be represented by the following Forrester diagram: boxes represent stocks (i.e. compartments) and arrows are flows. Arrows hold the rate of a compartment population flowing to another compartment.
 
-![SIR-compartment.png](resources/images/multiParadigmModeling/SIR-compartment.png)
+![SIR compartment representation.](resources/images/multiParadigmModeling/SIR-compartment.png)
 
 The corresponding ODE system contains one equation per stock. For example, the I compartment evolution is influenced by an inner (so positive) flow from the S compartment and an outer (so negative) flow to the R compartment.
 
-![SIR-equations.png](resources/images/multiParadigmModeling/SIR-equations.png)
+![SIR equation system.](resources/images/multiParadigmModeling/SIR-equations.png)
 
 Integrating this system using the Runge-Kutta 4 method provides the evolution of S, I and R over time. The initial values are:
 
@@ -33,7 +33,7 @@ Integrating this system using the Runge-Kutta 4 method provides the evolution of
 * gamma = 0.1 
 * h = 0.1
 
-![SIR-result.png](resources/images/multiParadigmModeling/SIR-result.png)
+![Plot of SIR system integration.](resources/images/multiParadigmModeling/SIR-result.png)
 
 
 ## Why and when can we use ODE in agent-based models?
