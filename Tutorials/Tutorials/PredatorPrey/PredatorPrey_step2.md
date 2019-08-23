@@ -33,17 +33,17 @@ With:
 In our model, we define a grid species, called **vegetation\_cell** composed of 50x50 cells and with a Von Neumann neighborhood.
 In order for each grid agents (or cell of the grid) to represent the vegetation, we provide them with four variables:
 
-* `maxFood`: maximum food that a cell can contain -> type: `float` ; init value: `1.0`.
-* `foodProd`: food produced at each simulation step -> type: `float` ; init value: random number between 0 and 0.01.
-* `food`: current quantity of food -> type: `float` ; init value: random number between 0 and 1.0; at each simulation step: food <- food + foodProd.
+* `max_food`: maximum food that a cell can contain -> type: `float` ; init value: `1.0`.
+* `food_prod`: food produced at each simulation step -> type: `float` ; init value: random number between 0 and 0.01.
+* `food`: current quantity of food -> type: `float` ; init value: random number between 0 and 1.0; at each simulation step: food <- food + food_prod.
 * `color`: color of the cell -> type: `rgb` ; init value: color computed according to the food value: more the food value is close to 1.0, greener the color is, more the food value is close to 0,  whiter the color is; update: computation of the new color depending on the current level of food (at each simulation step).
 
 The `update` facet allows to give a behavior to the agents. Indeed, at each simulation step, each agent is activated (by default, in its creation order) and first applies for each dynamic variable (in their definition order) its update expression. In the present case, it allows us to link the displayed color of the cell to its food level.
 ```
 grid vegetation_cell width: 50 height: 50 neighbors: 4 {
-    float maxFood <- 1.0 ;
-    float foodProd <- (rnd(1000) / 1000) * 0.01 ;
-    float food <- (rnd(1000) / 1000) update: food + foodProd max: maxFood;
+    float max_food <- 1.0 ;
+    float food_prod <- (rnd(1000) / 1000) * 0.01 ;
+    float food <- (rnd(1000) / 1000) update: food + food_prod max: max_food;
     rgb color <- rgb(int(255 * (1 - food)), 255, int(255 * (1 - food))) 
          update: rgb(int(255 * (1 - food)), 255, int(255 * (1 - food))) ;
 }
@@ -128,9 +128,9 @@ species prey {
 }
 
 grid vegetation_cell width: 50 height: 50 neighbors: 4 {
-    float maxFood <- 1.0 ;
-    float foodProd <- (rnd(1000) / 1000) * 0.01 ;
-    float food <- (rnd(1000) / 1000) max: maxFood update: food + foodProd ;
+    float max_food <- 1.0 ;
+    float food_prod <- (rnd(1000) / 1000) * 0.01 ;
+    float food <- (rnd(1000) / 1000) max: max_food update: food + food_prod ;
     rgb color <- rgb(int(255 * (1 - food)), 255, int(255 * (1 - food))) 
          update: rgb(int(255 * (1 - food)), 255, int(255 * (1 - food))) ;
 }
