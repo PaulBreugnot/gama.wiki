@@ -105,7 +105,7 @@ global {
     int nb_people_infected <- nb_infected_init update: people count (each.is_infected);
     int nb_people_not_infected <- nb_people - nb_infected_init update: nb_people - nb_people_infected;
 	
-    float infected_rate update: nb_people_infected/length(people);
+    float infected_rate update: nb_people_infected / nb_people;
     
     init {
 	create road from: roads_shapefile;
