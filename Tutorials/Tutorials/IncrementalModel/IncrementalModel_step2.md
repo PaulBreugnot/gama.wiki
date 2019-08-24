@@ -131,6 +131,7 @@ model SI_city
 
 global {
     int nb_people <- 500;
+    float agent_speed <- 5.0 #km / #h;
     float step <- 1 #minutes;
     geometry shape <- envelope(square(500 #m));
     float infection_distance <- 2.0 #m;
@@ -142,7 +143,7 @@ global {
 
     init {
 	create people number: nb_people {
-	    speed <- 5.0 #km / #h;
+	    speed <- agent_speed;
 	}
 
 	ask nb_infected_init among people {
