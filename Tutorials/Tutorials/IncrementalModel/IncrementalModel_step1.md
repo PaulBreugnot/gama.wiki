@@ -61,9 +61,9 @@ In the block of an aspect, it is possible to `draw`:
 We define here one aspect of this species. In this model, we want to display for each people agent a circle of radius 5 and red or green according to the value of `is_infected` (if infected: red, green otherwise). We then use the keyword **`draw`** with a `circle` shape. To define the color that depends on `is_infected`, we use the tertiary operator **`condition ? val1 : val2`**. If the condition is true, this operator will return `val1`, otherwise `val2`. Note that it is possible to get a color value by using the symbol `#` + color name: e.g. `#blue`, `#red`, `#white`, `#yellow`, `#magenta`, `#pink`...
 
 ```
-species people skills:[moving]{		
+species people skills:[moving] {		
     ...
-    aspect circle{
+    aspect default {
 	draw circle(5) color: is_infected ? #red : #green;
     }
 }
@@ -103,7 +103,7 @@ do action_name arg1: v1 arg2: v2;
 my_var <- self action_name (arg1:v1, arg2:v2);
 ```
 
-The second reflex we have to define is the **`infect`** one. This reflex will be activated only if **`is_infected`** is true. This reflex consists is asking all the people agents at a distance lower or equal to **`infection_distance`** to become infected with a probability **`proba_infection`**.
+The second reflex we have to define is the **`infect`** one. This reflex will be activated only if `is_infected` is true. This reflex consists is asking all the people agents at a distance lower or equal to `infection_distance` to become infected with a probability `proba_infection`.
 
 ```
 species people skills:[moving]{		
@@ -121,6 +121,7 @@ species people skills:[moving]{
 
 Note that we used the **`ask`** statement. This statement allows to make a remote agent executes a list of statements. We used as well the **`flip`** operator that allows to test a probability.
 
+
 ### global section
 
 The `global` section represents the definition of the species of a specific agent (called `world`).
@@ -128,10 +129,11 @@ The world agent represents everything that is global to the model: dynamics, var
 It allows to init simulations (`init` block): the world is always created and initialized first when a simulation is launched. The geometry (shape) of the world agent is by default a square with 100m for side size, but can be redefined if necessary. In the same way, the modeler can redefine the **`step`** variable that represents the duration of a simulation step and that is by default 1 second.
 
 #### global variables
-For our model, we define 4 global variables: **`nb_people`** (int, init value: 500), **`infection_distance`** (float value, init value: 2 meters), **`proba_infection`** (float, init value: 0.05) and **`nb_infected_init`** (int, init value: 5). In addition, we redefine the geometry of the world by a square of 500 meters size and a simulation step of 1 minute.
+For our model, we define 5 global variables: **`nb_people`** (int, init value: 500), **`infection_distance`** (float value, init value: 2 meters), **`proba_infection`** (float, init value: 0.05), **`nb_infected_init`** (int, init value: 5) and **`agent_speed`** (float, init value: 5 #km/#h). In addition, we redefine the geometry of the world by a square of 500 meters size and a simulation step of 1 minute.
 ```
 global { 
     int nb_people <- 500;
+    float agent_speed <- 5.0 #km/#h;
     float infection_distance <- 2.0 #m;
     float proba_infection <- 0.05;
     int nb_infected_init <- 5;
@@ -148,7 +150,7 @@ The statement `create` allows to create agents of a specific species: `create sp
 * `from`: GIS file to use to create the agents (string or file)
 * `returns`: list of created agents (list)
 
-For our model, the definition of the init block in order to create **`nb_people`** people agents. We set the init value of the **`speed`** variable (given by the `moving` skill) to 5km/h.
+For our model, the definition of the `init` block in order to create `nb_people` people agents. We set the init value of the **`speed`** variable (given by the `moving` skill) to the value of the global variable `agent_speed` (i.e. 5km/h).
 
 In addition, we ask `nb_infected_init` people to become infected (use of the **`nb among list`** to randomly draw nb elements of the list).
 ```
@@ -156,7 +158,7 @@ global{
     ...
     init{
 	create people number:nb_people {
-	    speed <- 5.0 #km/#h;
+	    speed <- agent_speed;
 	}
 	ask nb_infected_init among people {
 	    is_infected <- true;
@@ -210,27 +212,24 @@ The **`output`** block is defined in an experiment and defines how to visualize 
 
 Each display can include different layers (like in a GIS):
 
-* Agents lists: `**agents** layer_name value: agents_list aspect: my_aspect;`.
-* Agents species: **species**  my\_species aspect: my\_aspect
-* Images: **image** layer\_name file: image\_file;
-* Texts: **texte** layer\_name value: my\_text;
+* All the agents of a species: `species  my_species aspect: my_aspect;`.
+* Agents lists: `agents layer_name value: agents_list aspect: my_aspect;`.
+* Images: `image image_file_name;`.
 * Charts: see later.
 
-Note that it is possible to define a [opengl display](G__3DSpecificInstructions) (for 3D display) by using the facet **type: opengl**.
+Note that it is possible to define a [opengl display](G__3DSpecificInstructions) (for 3D display) by using the facet **`type: opengl`**.
 
-In our model, we define a display to draw the **people** agents with their **circle** aspect.
+In our model, we define a display to draw the `people` agents with their `default` aspect. (note that, if the `aspect` facet is omitted, the aspect named `default` will be used)
 ```
-experiment main_experiment type:gui{
-	...
-        output {
-		display map {
-			species people aspect:circle;			
-		}
+experiment main_experiment type: gui{
+    ...
+    output {
+	display map {
+	    species people ; // 'default' aspect is used automatically			
 	}
+    }
 }
 ```
-
-
 
 
 
@@ -239,50 +238,55 @@ experiment main_experiment type:gui{
 ```
 model SI_city
 
-global{ 
-	int nb_people <- 500;
-	float agent_speed <- 5.0 #km/#h;
-	float infection_distance <- 2.0 #m;
-	float proba_infection <- 0.05;
-	int nb_infected_init <- 5;
-	float step <- 1 #minutes;
-	geometry shape<-square(500 #m);
-	
-	init{
-		create people number:nb_people;
-		ask nb_infected_init among people {
-			is_infected <- true;
-		}
+global {
+    int nb_people <- 500;
+    float agent_speed <- 5.0 #km/#h;	
+    float infection_distance <- 2.0 #m;
+    float proba_infection <- 0.05;
+    int nb_infected_init <- 5;
+    float step <- 1 #minutes;
+    geometry shape <- envelope(square(500 #m));
+
+    init {
+	create people number: nb_people {
+	    speed <- agent_speed;
 	}
-	
+
+	ask nb_infected_init among people {
+	    is_infected <- true;
+	}
+    }
 }
 
-species people skills:[moving]{		
-	float speed <- agent_speed;
-	bool is_infected <- false;
-	reflex move{
-		do wander;
+species people skills: [moving] {
+    bool is_infected <- false;
+
+    reflex move {
+	do wander;
+    }
+
+    reflex infect when: is_infected {
+	ask people at_distance infection_distance {
+	    if (flip(proba_infection)) {
+		is_infected <- true;
+	    }
 	}
-	reflex infect when: is_infected{
-		ask people at_distance infection_distance {
-			if flip(proba_infection) {
-				is_infected <- true;
-			}
-		}
-	}
-	aspect circle{
-		draw circle(5) color:is_infected ? #red : #green;
-	}
+    }
+
+    aspect default {
+	draw circle(5) color: is_infected ? #red : #green;
+    }
 }
 
-experiment main_experiment type:gui{
-	parameter "Infection distance" var: infection_distance;
-	parameter "Proba infection" var: proba_infection min: 0.0 max: 1.0;
-	parameter "Nb people infected at init" var: nb_infected_init ;
-	output {
-		display map {
-			species people aspect:circle;			
-		}
+experiment main_experiment type: gui {
+    parameter "Infection distance" var: infection_distance;
+    parameter "Proba infection" var: proba_infection min: 0.0 max: 1.0;
+    parameter "Nb people infected at init" var: nb_infected_init;
+	
+    output {
+	display map {
+	    species people; // 'default' aspect is used automatically			
 	}
+    }
 }
 ```
