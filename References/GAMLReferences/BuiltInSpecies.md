@@ -67,7 +67,7 @@ create cluster_builder returns: clusterer;
 
 
 ## `AgentDB`	
-
+AgentDB is an abstract species that can be extended to provide agents with capabilities to access databases
  
 
 ### Variables
@@ -80,20 +80,21 @@ create cluster_builder returns: clusterer;
 	  
 	 
 #### **`close`**
-	
+	Close the established database connection.
 	
 	
 * returns: unknown  
 	 
 #### **`connect`**
-	
+	Establish a database connection.
 	
 	
 * returns: unknown 			
 * **`params`** (map): Connection parameters  
 	 
 #### **`executeUpdate`**
-	
+	- Make a connection to DBMS - Executes the SQL statement in this PreparedStatement object, which must be an SQL
+	 INSERT, UPDATE or DELETE statement; or an SQL statement that returns nothing, such as a DDL statement.
 	
 	
 * returns: int 			
@@ -101,13 +102,13 @@ create cluster_builder returns: clusterer;
 * **`values`** (list): List of values that are used to replace question mark  
 	 
 #### **`getParameter`**
-	
+	Returns the list used parameters to make a connection to DBMS (dbtype, url, port, database, user and passwd).
 	
 	
 * returns: unknown  
 	 
 #### **`insert`**
-	
+	- Make a connection to DBMS - Executes the insert statement.
 	
 	
 * returns: int 			
@@ -116,13 +117,13 @@ create cluster_builder returns: clusterer;
 * **`values`** (list): List of values that are used to insert into table. Columns and values must have same size  
 	 
 #### **`isConnected`**
-	
+	To check if connection to the server was successfully established or not.
 	
 	
 * returns: bool  
 	 
 #### **`select`**
-	
+	Make a connection to DBMS and execute the select statement.
 	
 	
 * returns: list 			
@@ -130,21 +131,21 @@ create cluster_builder returns: clusterer;
 * **`values`** (list): List of values that are used to replace question marks  
 	 
 #### **`setParameter`**
-	
+	Sets the parameters to use in order to make a connection to the DBMS (dbtype, url, port, database, user and passwd).
 	
 	
 * returns: unknown 			
 * **`params`** (map): Connection parameters  
 	 
 #### **`testConnection`**
-	
+	To test a database connection .
 	
 	
 * returns: bool 			
 * **`params`** (map): Connection parameters  
 	 
 #### **`timeStamp`**
-	
+	Get the current time of the system.
 	
 	
 * returns: float
@@ -156,7 +157,7 @@ create cluster_builder returns: clusterer;
 
 
 ## `base_edge`	
-
+A built-in species for agents representing the edges of a graph, from which one can inherit
  
 
 ### Variables
@@ -175,7 +176,8 @@ create cluster_builder returns: clusterer;
 
 
 ## `experiment`	
-Experiments that declare a graphical user interface
+An experiment is a declaration of a graphical user interface. Any experiment attached to a model is a species (introduced by the keyword 'experiment' which directly or indirectly inherits from an abstract species called 'experiment' itself. This abstract species (sub-species of 'agent') defines several attributes and actions that can then be used in any experiment.
+ 'experiment' defines several attributes, which, in addition to the attributes inherited from agent, form the minimal set of knowledge any experiment will have access to.
  
 
 ### Variables
@@ -187,8 +189,8 @@ Experiments that declare a graphical user interface
 * **`rng`** (`string`): The random number generator to use for this simulation. Three different ones are at the disposal of the modeler: mersenne represents the default generator, based on the Mersenne-Twister algorithm. Very reliable; cellular is a cellular automaton based generator that should be a bit faster, but less reliable; and java invokes the standard Java generator   
 * **`rng_usage`** (`int`): Returns the number of times the random number generator of the experiment has been drawn   
 * **`seed`** (`float`): The seed of the random number generator   
-* **`simulation`** (`-27`): contains a reference to the current simulation being run by this experiment   
-* **`simulations`** (`list`): contains the list of currently running simulations   
+* **`simulation`** (`-27`): Contains a reference to the current simulation being run by this experiment   
+* **`simulations`** (`list`): Contains the list of currently running simulations   
 * **`warnings`** (`boolean`): The value of the preference 'Consider warnings as errors'   
 * **`workspace_path`** (`string`): Contains the absolute path to the workspace of GAMA 
  	
@@ -215,7 +217,7 @@ Experiments that declare a graphical user interface
 
 
 ## `graph_edge`	
-
+A species that represents an edge of a graph made of agents. The source and the target of the edge should be agents
  
 
 ### Variables
@@ -234,7 +236,7 @@ Experiments that declare a graphical user interface
 
 
 ## `graph_node`	
-
+A base species to use as a parent for species representing agents that are nodes of a graph
  
 
 ### Variables
