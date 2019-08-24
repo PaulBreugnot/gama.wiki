@@ -251,8 +251,8 @@ experiment road_traffic type: gui {
 	
     output {
 	display city_display type: opengl {
-	    species building aspect: base refresh: false;
-	    species road aspect: base refresh: false;
+	    species building aspect: base ;
+	    species road aspect: base ;
 	    species people aspect: base ;
 	}
     }
