@@ -25,7 +25,7 @@ We add 3 new global variables:
 
 * **`nb_people_infected`** (int): nb of people with `is_infected` is `true` (use of the **`list count condition`** operator that count the number of elements of the list for which the condition is true)
 * **`nb_people_not_infected`** (int): `nb_people - nb_people_infected`
-* **`infected_rate`** (float): `nb_people_infected / length(people)` (`length(people) computing the number of people agents)
+* **`infected_rate`** (float): `nb_people_infected / nb_people` 
 
 ```
 global{
@@ -139,7 +139,7 @@ global {
     int nb_infected_init <- 5;
     int nb_people_infected <- nb_infected_init update: people count (each.is_infected);
     int nb_people_not_infected <- nb_people - nb_infected_init update: nb_people - nb_people_infected;
-    float infected_rate update: nb_people_infected / length(people);
+    float infected_rate update: nb_people_infected / nb_people;
 
     init {
 	create people number: nb_people {
