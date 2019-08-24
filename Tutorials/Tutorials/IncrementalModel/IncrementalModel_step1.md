@@ -24,32 +24,25 @@ A GAMA model is composed of three types of sections:
 More details about the different sections of a GAMA model can be found [here](ModelOrganization).
 
 ### species
-A [species](RegularSpecies) represents a "prototype" of agents: it defines their common properties.
+A [species](RegularSpecies) represents a «prototype» of agents: it defines their common properties.
 
-A species includes several sub-definitions:
-
+A species definition requires the definition of three different elements :
+ 
 * the internal state of its agents (attributes)
 * their behavior
 * how they are displayed (aspects)
 
-GAMA provides as well the possibility to give additional **skills** to agents species. A skill is a module integrating variables and actions coded in Java.
+#### Internal state
+An [attribute](RegularSpecies#declaration) is defined as follows: the type of the attribute and name. Numerous types of attributes are available: `int` (integer), `float` (floating-point number), `string`, `bool` (boolean, `true` or `false`), `point` (coordinates), `list`, `pair`, `map`, `file`, `matrix`, species of agents, `rgb` (color), `graph`, `path`...
 
-Concerning our model, we will give the **`moving`** skill to the `people` agents: it will give to the people agents supplementary attributes (`speed`, `heading`, `destination`) and actions (`follow`, `goto`, `move`, `wander`).
+* Optional facets: `<-` (initial value), `update` (value recomputed at each step of the simulation), `function:{..}` (value computed each time the variable is used), `min`, `max`
 
-```
-species people skills: [moving]{
-}
-```
+In addition to the attributes the modeler explicitly defines, species "inherits" other attributes called "built-in" variables:
 
-Concerning the internal state, a [attribute](RegularSpecies#declaration) is defined as follows: type of the attribute (int (integer), float (floating point number), string, bool (boolean, true or false), point (coordinates), list, pair, map, file, matrix, agent species, rgb (color), graph, path...) + name
-
-* Optional facets: `<-` (initial value), `update` (value recomputed at each step of the simulation), `function:{..}` (value computed each time the variable is used), `min`, `max`.
-
-Note that all the species inherit from predefined built-in variables:
-
-* A name (`name`)
-* A shape (`shape`)
+* A name (`name`): the identifier of the species.
+* A shape (`shape`): the default shape of the agents to be constructed after the species. It can be _a point, a polygon, etc._.
 * A location (`location`): the centroid of its shape.
+
 
 We will give a variable to `people` agents: `is_infected` (bool):
 ```
@@ -65,13 +58,13 @@ In the block of an aspect, it is possible to `draw`:
 * An image: to draw icons.
 * A text: to draw a text.
 
-We define an aspect for this species. In this model, we want to display for each people agent a circle of radius 5 and red or green according to the value of `is_infected` (if infected: red, green otherwise). We then use the keyword **`draw`** with a `circle` shape. To define the color that depends on `is_infected`, we use the tertiary operator **`condition ? val1 : val2`**. If the condition is true, this operator will return `val1`, otherwise `val2`. Note that it is possible to get a color value by using the symbol `#` + color name: e.g. `#blue`, `#red`, `#white`, `#yellow`, `#magenta`, `#pink`...
+We define here one aspect of this species. In this model, we want to display for each people agent a circle of radius 5 and red or green according to the value of `is_infected` (if infected: red, green otherwise). We then use the keyword **`draw`** with a `circle` shape. To define the color that depends on `is_infected`, we use the tertiary operator **`condition ? val1 : val2`**. If the condition is true, this operator will return `val1`, otherwise `val2`. Note that it is possible to get a color value by using the symbol `#` + color name: e.g. `#blue`, `#red`, `#white`, `#yellow`, `#magenta`, `#pink`...
 
 ```
 species people skills:[moving]{		
     ...
     aspect circle{
-	draw circle(5) color:is_infected ? #red : #green;
+	draw circle(5) color: is_infected ? #red : #green;
     }
 }
 ```
@@ -85,9 +78,9 @@ The **`when`** facet is optional: when it is omitted, the reflex is activated at
 
 We define a first reflex called **`move`** that allows the people agents to move using the **`wander`** action (provided by the `moving` skill) that allows to randomly move (with taking into account the agent **`speed`**).
 ```
-species people skills[moving]{
+species people skills: [moving] {
     ...
-    reflex move{
+    reflex move {
 	do wander;
     }
 }
@@ -110,69 +103,70 @@ do action_name arg1: v1 arg2: v2;
 my_var <- self action_name (arg1:v1, arg2:v2);
 ```
 
-The second reflex we have to define is the **infect** one. This reflex will be activated only if **is\_infected** is true. This reflex consists is asking all the people agents at a distance lower or equal to **infection\_distance** to become infected with a probability **proba\_infection**.
+The second reflex we have to define is the **`infect`** one. This reflex will be activated only if **`is_infected`** is true. This reflex consists is asking all the people agents at a distance lower or equal to **`infection_distance`** to become infected with a probability **`proba_infection`**.
 
 ```
 species people skills:[moving]{		
-	...
-	reflex infect when: is_infected{
-		ask people at_distance infection_distance {
-			if flip(proba_infection) {
-				is_infected <- true;
-			}
-		}
+    ...
+    reflex infect when: is_infected{
+	ask people at_distance infection_distance {
+	    if flip(proba_infection) {
+	        is_infected <- true;
+	    }
 	}
-	...
+    }
+    ...
 }
 ```
 
-Note that we used the **ask** statement. This statement allows to make a remote agent executes a list of statements. We used as well the **flip** operator that allows to test a probability.
+Note that we used the **`ask`** statement. This statement allows to make a remote agent executes a list of statements. We used as well the **`flip`** operator that allows to test a probability.
 
 ### global section
 
-The global section represents the definition of the species of a specific agent (called world).
+The `global` section represents the definition of the species of a specific agent (called `world`).
 The world agent represents everything that is global to the model: dynamics, variables...
-It allows to init simulations (init block): the world is always created and initialized first when a simulation is launched. The geometry (shape) of the world agent is by default a square with 100m for side size, but can be redefined if necessary. In the same way, the modeler can redefine the **step** variable that represents the duration of a simulation step and that is by default 1 second.
+It allows to init simulations (`init` block): the world is always created and initialized first when a simulation is launched. The geometry (shape) of the world agent is by default a square with 100m for side size, but can be redefined if necessary. In the same way, the modeler can redefine the **`step`** variable that represents the duration of a simulation step and that is by default 1 second.
 
-#### global variable
-For our model, we define 4 global variables: **nb\_people** (int, init value: 500), **infection distance** (float value, init value: 2 meters), **proba\_infection** (float, init value: 0.05) and nb\_infected\_init (int, init value: 5). In addition, we redefine the geometry of the world by a square of 500 meters size and a simulation step of 1 minute.
+#### global variables
+For our model, we define 4 global variables: **`nb_people`** (int, init value: 500), **`infection_distance`** (float value, init value: 2 meters), **`proba_infection`** (float, init value: 0.05) and **`nb_infected_init`** (int, init value: 5). In addition, we redefine the geometry of the world by a square of 500 meters size and a simulation step of 1 minute.
 ```
-global{ 
-	int nb_people <- 500;
-	float infection_distance <- 2.0 #m;
-	float proba_infection <- 0.05;
-	int nb_infected_init <- 5;
-	float step <- 1 #minutes;
-	geometry shape<-square(500 #m);
+global { 
+    int nb_people <- 500;
+    float infection_distance <- 2.0 #m;
+    float proba_infection <- 0.05;
+    int nb_infected_init <- 5;
+    float step <- 1 #minutes;
+    geometry shape<-square(500 #m);
 }
 ```
 
 #### Model initialization
 The init section of the global block allows to initialize the model.
-The statement _create_ allows to create agents of a specific species: **create** species\_name + :
+The statement `create` allows to create agents of a specific species: `create species\_name` + :
 
-* number: number of agents to create (int, 1 by default)
-* from: GIS file to use to create the agents (string or file)
-* returns: list of created agents (list)
+* `number`: number of agents to create (int, 1 by default)
+* `from`: GIS file to use to create the agents (string or file)
+* `returns`: list of created agents (list)
 
-For our model, the definition of the init block in order to create **nb\_people** people agents. We set the init value of the **speed** variable (given by the **moving** skill) to 5km/h.
-> In addition we ask **nb\_infected\_init** people to become infected (use of the **nb among list** to randomly draw nb elements of the list).
+For our model, the definition of the init block in order to create **`nb_people`** people agents. We set the init value of the **`speed`** variable (given by the `moving` skill) to 5km/h.
+
+In addition, we ask `nb_infected_init` people to become infected (use of the **`nb among list`** to randomly draw nb elements of the list).
 ```
 global{ 
-	...
-	init{
-		create people number:nb_people {
-			speed <- 5.0 #km/#h;
-		}
-		ask nb_infected_init among people {
-			is_infected <- true;
-		}
+    ...
+    init{
+	create people number:nb_people {
+	    speed <- 5.0 #km/#h;
 	}
+	ask nb_infected_init among people {
+	    is_infected <- true;
+	}
+    }
 }
 ```
 
 ### experiment
-An experiment block defines how a model can be simulated (executed). Several experiments can be defined for a model. They are defined using : **experiment** exp\_name type: gui/batch {`[input]` `[output]`}
+An **`experiment`** block defines how a model can be simulated (executed). Several experiments can be defined for a model. They are defined using : `experiment exp\_name type: gui/batch {`[input]` `[output]`}`.
 
 * gui: experiment with a graphical interface, which displays its input parameters and outputs.
 * batch: Allows to setup a series of simulations (w/o graphical interface).
@@ -188,33 +182,35 @@ Experiments can define (input) parameters. A parameter definition allows to make
 
 A parameter is defined as follows:
 
-**parameter** title var: global\_var category: cat;
-
-* **title** : string to display
-* **var** : reference to a global variable (defined in the global section)
-* **category** : string used to «store» the operators on the UI - optional
-* **<-** : init value - optional
-* **min** : min value - optional
-* **max** : min value - optional
-
-Note that the init, min and max values can be defined in the global variable definition.
-
-In the experiment, definition of three parameters from the the global variable **infection\_distance**, **proba\_infection** and **nb\_infected\_init** :
 ```
-experiment main_experiment type:gui{
-	parameter "Infection distance" var: infection_distance;
-	parameter "Proba infection" var: proba_infection min: 0.0 max: 1.0;
-	parameter "Nb people infected at init" var: nb_infected_init ;
-	...
+parameter title var: global_var category: cat;
+```
+
+* `title`: string to display
+* `var`: reference to a global variable (defined in the global section)
+* `category`: string used to «store» the operators on the UI - optional
+* `<-`: init value - optional
+* `min`: min value - optional
+* `max`: min value - optional
+
+Note that the `init`, `min` and `max` values can be defined in the global variable definition.
+
+In the experiment, we define three parameters from the global variables `infection_distance`, `proba_infection` and `nb_infected_init`:
+```
+experiment main_experiment type: gui{
+    parameter "Infection distance" var: infection_distance;
+    parameter "Proba infection" var: proba_infection min: 0.0 max: 1.0;
+    parameter "Nb people infected at init" var: nb_infected_init ;
+    ...
 }
 ```
 
 #### output
-Output blocks are defined in an experiment and define how to visualize a simulation (with one or more display blocks that define separate windows). Each display can be refreshed independently by defining the facet **refresh\_every:** nb (int) (the display will be refreshed every nb steps of the simulation).
+The **`output`** block is defined in an experiment and defines how to visualize a simulation (with one or more **`display`** blocks that define separate windows). Each display can be refreshed independently by defining the facet **`refresh`** (expecting a boolean expression, the display will be refreshed every time the expression is evaluated to true. This expression can be described in terms of nb of simulation, with e.g. `every(5#cycle)`).
 
 Each display can include different layers (like in a GIS):
 
-* Agents lists: **agents** layer\_name value: agents\_list aspect: my\_aspect;
+* Agents lists: `**agents** layer_name value: agents_list aspect: my_aspect;`.
 * Agents species: **species**  my\_species aspect: my\_aspect
 * Images: **image** layer\_name file: image\_file;
 * Texts: **texte** layer\_name value: my\_text;
