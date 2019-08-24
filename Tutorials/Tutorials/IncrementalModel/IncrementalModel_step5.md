@@ -28,7 +28,7 @@ species building {
 ```
 
 ### road
-Concerning the road,  we add a new variable (**`display_shape`**) of type geometry that correspond to the shape of the road with a buffer of 2 meters. Then we modify the aspect in order to display this geometry instead of the shape of the agent. In order to avoid "z-fighting" problems, we add a depth to the geometry (of 3 meters).
+Concerning the road,  we add a new variable (**`display_shape`**) of type geometry that corresponds to the shape of the road with a buffer of 2 meters. Then we modify the aspect in order to display this geometry instead of the shape of the agent. In order to avoid "z-fighting" problems, we add depth to the geometry (of 3 meters).
 ```
 species road {
     geometry display_shape <- shape + 2.0;
