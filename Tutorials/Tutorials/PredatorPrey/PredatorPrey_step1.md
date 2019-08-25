@@ -7,33 +7,35 @@ This first step Illustrates how to write a model in GAMA. In particular, it desc
 
 ## Formulation
 
-* Definition of the **prey** species
-* Definition of a **nb\_prey\_init** parameter
-* Creation of **nb\_prey\_init** **prey** agents randomly located in the environment (size: 100x100)
+* Definition of the **`prey`** species
+* Definition of a **`nb_prey_ini`t** parameter
+* Creation of `nb_prey_init` `prey` agents randomly located in the environment (size: 100x100)
 
 
 ## Model Definition
 
 ### Model structure
-A GAMA model is composed of three types of section:
+A GAMA model is composed of three types of sections:
 
-* **global **: this section, that is unique, defines the "world" agent, a special agent of a GAMA model. It represents all that is global to the model: dynamics, variables, actions. In addition, it allows to initialize the simulation (init block).
-* **species** and **grid**: these sections define the species of agents composing the model. Grid is defined in the following model step "vegetation dynamic";
-* **experiment **: these sections define a context of execution of the simulations. In particular, it defines the input (parameters) and output (displays, files...) of a model.
+* **`global`**: this section, that is unique, defines the "world" agent, a special agent of a GAMA model. It represents all that is global to the model: dynamics, variables, actions. In addition, it allows to initialize the simulation (`init` block).
+* **`species`** and **`grid`**: these sections define the species of agents composing the model. Grid is defined in the following model step "vegetation dynamic";
+* **`experiment`**: these sections define the execution context of the simulations. In particular, it defines the input (parameters) and output (displays, files...) of a model.
 
 
 More details about the different sections of a GAMA model can be found [here](ModelOrganization).
 
-### Species
-A [species](RegularSpecies) represents a «prototype» of agents: it defines their common properties.
 
-A species definition requires the definition of three different elements :
+### Species
+A [species](RegularSpecies) represents a "prototype" of agents: it defines their common properties.
+
+A species definition requires the definition of three different elements:
  
 * the internal state of its agents (attributes)
 * their behavior
 * how they are displayed (aspects)
 
 #### Internal state
+
 An [attribute](RegularSpecies#declaration) is defined as follows: the type of the attribute and name. Numerous types of attributes are available: `int` (integer), `float` (floating-point number), `string`, `bool` (boolean, `true` or `false`), `point` (coordinates), `list`, `pair`, `map`, `file`, `matrix`, species of agents, `rgb` (color), `graph`, `path`...
 
 * Optional facets: `<-` (initial value), `update` (value recomputed at each step of the simulation), `function:{..}` (value computed each time the variable is used), `min`, `max`
@@ -45,7 +47,7 @@ In addition to the attributes the modeler explicitly defines, species "inherits"
 * A location (`location`): the centroid of its shape.
 
 #### Behavior
-In this first model, we define one species of agents: the **prey** agents. For the moment, these agents will not have a particular behavior, they will just exist and be displayed.
+In this first model, we define one species of agents: the **`prey`** species. For the moment, the agents of this species will not have any particular behavior, they will just exist and be displayed.
 
 #### Display
 An agent [aspects](RegularSpecies#the-aspect-statement) have to be defined. An aspect is a way to display the agents of a species: `aspect aspect_name {...}`.
@@ -57,11 +59,11 @@ In the block of an aspect, it is possible to draw:
 
 In order to display our prey agents we define two attributes:
 
-* `size` of type float, with for initial value:1.0`
+* `size` of type float, with for initial value:1.0
 * `color` of type `rgb`, with for initial value: `#blue`. It is possible to get a color value by using the symbol _#_ + color name: e.g. `#blue`, `#red`, `#white`, `#yellow`, `#magenta`, `#pink`...
 
 #### Prey species code
-For the moment, we only define an aspect for this species. We want to display for each prey agent a circle of radius `size` and color `color`. We then use the statement `draw` with a circle shape.
+For the moment, we only define an aspect for this species. We want to display for each prey agent a circle of radius `size` and color `color`. We then use the statement **`draw`** with a circle shape.
 
 ```
 species prey {
@@ -99,18 +101,18 @@ The `init` section of the global block allows initializing the model which is ex
 
 Definition of the init block in order to create `nb_preys_init` prey agents:
 ```
-   init {
-       create prey number: nb_preys_init ;
-   }
+init {
+    create prey number: nb_preys_init ;
+}
 ```
 
 ### experiment
-An `experiment` block defines how a model can be simulated (executed). Several experiments can be defined for a given model. They are defined using : `**experiment** exp_name type: gui/batch { [input] [output]}`
+An `experiment` block defines how a model can be simulated (executed). Several experiments can be defined for a given model. They are defined using : `experiment exp_name type: gui/batch { [input] [output]}`
 
 * `gui`: experiment with a graphical interface, which displays its input parameters and outputs.
 * `batch`: Allows to set up a series of simulations (w/o graphical interface).
 
-In our model, we define a gui experiment called `prey_predator`  :
+In our model, we define a gui experiment called `prey_predator` :
 ```
 experiment prey_predator type: gui {
 }
@@ -136,7 +138,7 @@ Note that the init, min and max values can be defined in the global variable def
 In the experiment, the definition of a parameter from the global variable `nb_preys_init`:
 ```
 experiment prey_predator type: gui {
-   parameter "Initial number of preys: " var: nb_preys_init min: 1 max: 1000 category: "Prey" ;
+    parameter "Initial number of preys: " var: nb_preys_init min: 1 max: 1000 category: "Prey" ;
 }
 ```
 
@@ -145,21 +147,20 @@ Output blocks are defined in an experiment and define how to visualize a simulat
 
 Each display can include different layers (like in a GIS):
 
-* Agents lists : **agents** layer\_name value: agents\_list aspect: my\_aspect;
-* Agents species : **species**  my\_species aspect: my\_aspect
-* Images: **image** layer\_name file: image\_file;
-* Texts : **texte** layer\_name value: my\_text;
-* Charts : see later.
+* Agents species: `species my_species aspect: my_aspect;`
+* Agents lists: `agents layer_name value: agents_list aspect: my_aspect;`
+* Images: `image image_file;`
+* Charts: see later.
 
 Note that it is possible to define a [opengl display](Defining3DDisplays) (for 3D display) by using the facet `type: opengl`.
 
 In our model, we define a display to draw the `prey` agents.
 ```
-    output {
-        display main_display {
-            species prey aspect: base ;
-        }
+output {
+    display main_display {
+        species prey aspect: base ;
     }
+}
 ```
 
 
