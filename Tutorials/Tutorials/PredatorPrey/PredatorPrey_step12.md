@@ -45,12 +45,6 @@ init {
 }
 ```
 
-
-## Conclusion
-Congratulations, you have completed your first GAMA models! Now, you have enough knowledge to create many models that includes: dynamic grid-based environment, moving and interacting agents and the needed visualization to make good use of your simulation. Feel free to use this knowledge to create your very own models! Or perhaps you want to continue your study with the more advanced [tutorials](Tutorials)?
-
-
-
 ## Complete Model
 
 ```
