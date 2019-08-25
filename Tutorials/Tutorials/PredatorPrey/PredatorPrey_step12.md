@@ -1,34 +1,31 @@
 # 12. Image loading
+
 This 12th step illustrates how to load an image file and to use it to initialize a grid.
 
 
-
-
-
-
-
 ## Formulation
-* Building of the initial environment (food and foodProd of the cells) from a image file
 
-
-
+* Building of the initial environment (`food` and `food_prod` of the cells) from an image file.
 
 
 ## Model Definition
+
 ### global variable
 
-We add a new global variable: the image file:
+We add a new global variable to store the image data:
 ```
 file map_init <- image_file("../images/predator_prey_raster_map.png");
 ```
 
-The image file is here: ![images/predator_prey_raster_map.png](resources/images/tutorials/predator_prey_raster_map.png)
+The image file is here: [![Image to initialize the Prey Predator tutorial model.](resources/images/tutorials/predator_prey_raster_map.png)](resources/images/tutorials/predator_prey_raster_map.png)
 
-You have to copy it in your project folder: images/
+You have to copy it in your project folder: `includes/data/`.
 
-### model initialization
-In order to have a more complex environment, we want to use this image as the initialization of the environment. The food level available in a vegetation\_cell will be based on the green level of the corresponding pixel in the image. You will be able to use such process to represent existing real environment in your model.
-We modify the global init of the model in order to cast the image file in a matrix. We use for that the **file as\_matrix  {nb\_cols, nb\_lines}** operator that allows to convert a file (image, csv) to a matrix composed of **nb\_cols** columns and **nb\_lines** lines.
+### Model initialization
+
+In order to have a more complex environment, we want to use this image as the initialization of the environment. The food level available in a `vegetation_cell` will be based on the green level of the corresponding pixel in the image. You will be able to use such a process to represent an existing real environment in your model.
+
+We modify the global `init` of the model in order to cast the image file in a matrix. We use for that the **file as\_matrix  {nb\_cols, nb\_lines}** operator that allows to convert a file (image, csv) to a matrix composed of **nb\_cols** columns and **nb\_lines** lines.
 
 Concerning the manipulation of matrix, it is possible to obtain the element [i,j] of a matrix by using **my\_matrix [i,j]**.
 
