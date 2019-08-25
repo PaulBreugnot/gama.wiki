@@ -25,11 +25,13 @@ You have to copy it in your project folder: `includes/data/`.
 
 In order to have a more complex environment, we want to use this image as the initialization of the environment. The food level available in a `vegetation_cell` will be based on the green level of the corresponding pixel in the image. You will be able to use such a process to represent an existing real environment in your model.
 
-We modify the global `init` of the model in order to cast the image file in a matrix. We use for that the **file as\_matrix  {nb\_cols, nb\_lines}** operator that allows to convert a file (image, csv) to a matrix composed of **nb\_cols** columns and **nb\_lines** lines.
+We modify the global `init` of the model in order to cast the image file in a matrix. 
 
-Concerning the manipulation of matrix, it is possible to obtain the element [i,j] of a matrix by using **my\_matrix [i,j]**.
+First of all, when the variable `map_init` is defined from an image file (or a csv file), it can be manipulated directly as a matrix, with the dimensions of the image (here it is a 50x50 image, which matches with the grid size). In the case we need to resize the image, we can use the **`file as_matrix  {nb`_cols, nb_lines}`** operator that allows converting a file (image, csv) to a matrix composed of `nb_cols` columns and `nb_lines` lines.
 
-A  grid can be view as spatial matrix: each cell of a grid has two built-in variables **grid\_x** and **grid\_y** that represent the column and line indexes of the cell.
+Concerning the manipulation of a matrix, it is possible to obtain the element [i,j] of a matrix by using **`my_matrix [i,j]`**.
+
+A grid can be view as a spatial matrix: each cell of a grid has two built-in variables **`grid_x`** and **`grid_y`** that represent the column and line indexes of the cell.
 
 ```
   init {
