@@ -1,47 +1,48 @@
 # 3. Prey Agent Behavior
-This third step Illustrates how to define the behaviors of prey agents and the concept of spatial topology.
+This third step illustrates how to define the behaviors of prey agents and the concept of spatial topology.
 
 
 ## Formulation
 
 * Random movement of the prey agents to a distance of 2 cells (Von Neumann neighborhood).
 * At each step, the prey agents loss energy.
-* At each step, the prey agents eat food if there is food on the cell on which they are localized (with a max of max\_transfer) and gain energy.
+* At each step, the prey agents eat food if there is food on the cell on which they are localized (with a max of `max_transfer`) and gain energy.
 * If a prey agent has no more energy, it dies.
 
 
 ## Model Definition
 
 ### Parameters
-To define a behavior for the prey agents we add them three new parameters:
+To define the behavior for the prey agents, we add to them three new parameters:
 
 * The max energy of the prey agents.
 * The maximum energy that can a prey agent consume from vegetation per step.
 * The energy used by a prey agent at each time step.
 
-As we consider these parameters to be global to all prey, we define them in the `global` section as follows:
+As we consider these parameters to be global to all preys, we define them in the `global` section as follows:
 
 ```
-    float prey_max_energy <- 1.0;
-    float prey_max_transfer <- 0.1;
-    float prey_energy_consum <- 0.05;
+float prey_max_energy <- 1.0;
+float prey_max_transfer <- 0.1;
+float prey_energy_consum <- 0.05;
 ```
 
 Yet we may allow the user to change their values through the user interface. To do so, we add the following definition of parameters within the `experiment` section:
 ```
-    parameter "Prey max energy: " var: prey_max_energy category: "Prey" ;
-    parameter "Prey max transfer: " var: prey_max_transfer  category: "Prey" ;
-    parameter "Prey energy consumption: " var: prey_energy_consum  category: "Prey" ;
+parameter "Prey max energy: " var: prey_max_energy category: "Prey" ;
+parameter "Prey max transfer: " var: prey_max_transfer  category: "Prey" ;
+parameter "Prey energy consumption: " var: prey_energy_consum  category: "Prey" ;
 ```
 
-### vegetation\_cell grid
+### `vegetation_cell` grid
+
 We add a new variable for the `vegetation_cell` grid called `neighbors2`, that contains for each vegetation cell the list of the neighbor vegetation cells (at a distance of 2 - Von Neumann neighborhood). We will use these neighbors list for the movement of the prey. Note that the attribute `neighbors` is a built-in attribute of any grid agent (it contains the agents of the grid at a distance 1).
 
 ```
-  grid vegetation_cell width: 50 height: 50 neighbors: 4 {
-      ...
-      list<vegetation_cell> neighbors2 <- self neighbors_at 2;
-   }
+grid vegetation_cell width: 50 height: 50 neighbors: 4 {
+    ...
+    list<vegetation_cell> neighbors2 <- self neighbors_at 2;
+}
 ```
 
 Note that the result of the operator `neighbors_at dist` depends on the type of topology of the agent applying this operator:
@@ -69,19 +70,19 @@ The energy used by each prey at each timestep is randomly computed initially (wi
 ```
 species prey {
     ...
-    float energy <- (rnd(1000) / 1000) * max_energy  update: energy - energy_consum max: max_energy ;
+    float energy <- rnd(max_energy) update: energy - energy_consum max: max_energy ;
     ...
 }    
 ```
 
 In order to define the movement behavior of preys, we will add a `reflex`. A reflex is a block of statements (that can be defined in global or any species) that will be automatically executed at each simulation step if its condition is true, it is defined as follows:
 ```
-   reflex reflex_name when: condition {...}
+reflex reflex_name when: condition {...}
 ```
 
 The `when` facet is optional: when it is omitted, the reflex is activated at each time step. Note that if several reflexes are defined for a species, the reflexes will be activated following their definition order.
 
-We define a first reflex called `basic_move` that allows the prey agents to choose (randomly) a new vegetation\_cell in the neighborhood of `my_cell` and to move to this cell.
+We define a first reflex called `basic_move` that allows the prey agents to choose (randomly) a new `vegetation_cell` in the neighborhood of `my_cell` and to move to this cell.
 ```
 species prey {
     ...
@@ -161,7 +162,7 @@ species prey {
     float energy_consum <- prey_energy_consum ;
 		
     vegetation_cell my_cell <- one_of (vegetation_cell) ; 
-    float energy <- (rnd(1000) / 1000) * max_energy  update: energy - energy_consum max: max_energy ;
+    float energy <- rnd(max_energy) update: energy - energy_consum max: max_energy ;
 		
     init { 
         location <- my_cell.location;
@@ -187,8 +188,8 @@ species prey {
 
 grid vegetation_cell width: 50 height: 50 neighbors: 4 {
     float max_food <- 1.0 ;
-    float food_prod <- (rnd(1000) / 1000) * 0.01 ;
-    float food <- (rnd(1000) / 1000) max: max_food update: food + food_prod ;
+    float food_prod <- rnd(0.01) ;
+    float food <- rnd(1.0) max: max_food update: food + food_prod ;
     rgb color <- rgb(int(255 * (1 - food)), 255, int(255 * (1 - food))) update: rgb(int(255 * (1 - food)), 255, int(255 *(1 - food))) ;
     list<vegetation_cell> neighbors2  <- (self neighbors_at 2);
 }
