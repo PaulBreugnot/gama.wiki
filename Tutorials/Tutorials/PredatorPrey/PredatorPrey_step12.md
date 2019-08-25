@@ -14,7 +14,7 @@ This 12th step illustrates how to load an image file and to use it to initialize
 
 We add a new global variable to store the image data:
 ```
-file map_init <- image_file("../images/predator_prey_raster_map.png");
+file map_init <- image_file("../includes/data/raster_map.png");
 ```
 
 The image file is here: [![Image to initialize the Prey Predator tutorial model.](resources/images/tutorials/predator_prey_raster_map.png)](resources/images/tutorials/predator_prey_raster_map.png)
@@ -34,21 +34,20 @@ Concerning the manipulation of a matrix, it is possible to obtain the element [i
 A grid can be view as a spatial matrix: each cell of a grid has two built-in variables **`grid_x`** and **`grid_y`** that represent the column and line indexes of the cell.
 
 ```
-  init {
-      create prey number: nb_preys_init ;
-      create predator number: nb_predators_init ;
-      matrix init_data <- map_init as_matrix {50,50};
-      ask vegetation_cell {
-         color <- rgb (init_data[grid_x,grid_y]) ;
-         food <- 1 - ((color as list)[0] / 255) ;
-         foodProd <- food / 100 ;
-      }
-   }
+init {
+    create prey number: nb_preys_init ;
+    create predator number: nb_predators_init ;
+    ask vegetation_cell {
+	color <- rgb (map_init at {grid_x,grid_y}) ;
+	food <- 1 - (((color as list) at 0) / 255) ;
+	food_prod <- food / 100 ; 
+    }
+}
 ```
 
 
 ## Conclusion
-Congratulations, you have complete your first GAMA models! Now, you have enough knowledge to create many models that includes: dynamic grid-based environment, moving and interacting agents and the needed visualization to make good use of your simulation. Feel free to use this knowledge to create your very own models! Or perhaps you want to continue your study with the more advanced [tutorials](Tutorials)?
+Congratulations, you have completed your first GAMA models! Now, you have enough knowledge to create many models that includes: dynamic grid-based environment, moving and interacting agents and the needed visualization to make good use of your simulation. Feel free to use this knowledge to create your very own models! Or perhaps you want to continue your study with the more advanced [tutorials](Tutorials)?
 
 
 
