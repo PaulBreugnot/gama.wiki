@@ -18,12 +18,12 @@ We add the **`destroy`** parameter.
 
 In the global section, we define the `destroy` variable:
 ```
-    float destroy <- 0.02;
+float destroy <- 0.02;
 ```
 
 In the experiment section, we add a parameter:
 ```
-    parameter "Value of destruction when a people agent takes a road" var: destroy category: "Road" ;
+parameter "Value of destruction when a people agent takes a road" var: destroy category: "Road" ;
 ```
 
 We define a new reflex that updates the graph at each simulation step. For that, we use the `with_weights` operator. This operator allows to update the weights of an existing graph.
