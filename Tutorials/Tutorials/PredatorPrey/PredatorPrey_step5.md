@@ -36,19 +36,19 @@ global {
 
 We define then the four corresponding parameters in the `experiment`:
 ```
-    parameter "Initial number of predators: " var: nb_predators_init min: 0 max: 200 category: "Predator" ;
-    parameter "Predator max energy: " var: predator_max_energy category: "Predator" ;
-    parameter "Predator energy transfer: " var: predator_energy_transfer  category: "Predator" ;
-    parameter "Predator energy consumption: " var: predator_energy_consum  category: "Predator" ;
+parameter "Initial number of predators: " var: nb_predators_init min: 0 max: 200 category: "Predator" ;
+parameter "Predator max energy: " var: predator_max_energy category: "Predator" ;
+parameter "Predator energy transfer: " var: predator_energy_transfer  category: "Predator" ;
+parameter "Predator energy consumption: " var: predator_energy_consum  category: "Predator" ;
 ```
 
 ### parent species
 
 A species can have a parent species: it automatically gets all the variables, skill and actions/reflex of the parent species.
 
-We define a species called **`generic_species`** that is the parent of the species **`prey`** and **`predator`**:
+We define a species called **`generic_species`** that is the parent of the species `prey` and `predator`:
 
-![images/parent_species.png](resources/images/tutorials/parent_species.png)
+![Relationship between `generic_species`, `prey` and `predator` species.](resources/images/tutorials/parent_species.png)
 
 This species integrates all of the common feature between the `prey` and `predator` species:
   
@@ -74,7 +74,7 @@ species generic_species {
     float max_transfert;
     float energy_consum;
     vegetation_cell my_cell <- one_of (vegetation_cell) ;
-    float energy update: energy - energy_consum max: max_energy ;
+    float energy <- rnd(max_energy) update: energy - energy_consum max: max_energy ;
 	
     init {
 	location <- my_cell.location;
@@ -144,10 +144,14 @@ species predator parent: generic_species {
 Note that we used the **`ask`** statement. This statement allows to make a remote agent executes a list of statements.
 Use of the ask statement as follows:
 ```
-ask one_agent or ask agents_list
+ask one_agent { }
+```
+or
+```
+ask agents_list { }
 ```
 
-We used as well the `species/agent list **inside** geometry/agent` operator. This operator returns all the agents of the specified species (or from the specified agent list) that are inside the given geometry or agent geometry.
+We used as well the `species/agent list inside geometry/agent` operator. This operator returns all the agents of the specified species (or from the specified agent list) that are inside the given geometry or agent geometry.
 
 ### global init block
 Like in the previous model, in the init block of the model, we create `nb_predators_init`.
@@ -220,7 +224,7 @@ species generic_species {
     float max_transfert;
     float energy_consum;
     vegetation_cell my_cell <- one_of (vegetation_cell) ;
-    float energy <- (rnd(1000) / 1000) * max_energy  update: energy - energy_consum max: max_energy ;
+    float energy <- rnd(max_energy) update: energy - energy_consum max: max_energy ;
 	
     init {
 	location <- my_cell.location;
@@ -261,7 +265,7 @@ species predator parent: generic_species {
     list<prey> reachable_preys update: prey inside (my_cell);
 		
     reflex eat when: ! empty(reachable_preys) {
-	ask one_of (reachable_preys) {
+	ask one_of(reachable_preys) {
   	    do die ;
 	}
 	energy <- energy + energy_transfert ;
@@ -270,8 +274,8 @@ species predator parent: generic_species {
 	
 grid vegetation_cell width: 50 height: 50 neighbors: 4 {
     float max_food <- 1.0 ;
-    float food_prod <- (rnd(1000) / 1000) * 0.01 ;
-    float food <- (rnd(1000) / 1000) max: max_food update: food + food_prod ;
+    float food_prod <- rnd(0.01) ;
+    float food <- rnd(1.0) max: max_food update: food + food_prod ;
     rgb color <- rgb(int(255 * (1 - food)), 255, int(255 * (1 - food))) update: rgb(int(255 * (1 - food)), 255, int(255 *(1 - food))) ;
     list<vegetation_cell> neighbors2  <- (self neighbors_at 2); 
 }
