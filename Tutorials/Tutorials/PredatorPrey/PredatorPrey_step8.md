@@ -1,49 +1,41 @@
 # 8. Complex Behavior
-This eighth step Illustrates how to define and call actions and how to use conditional statements.
-
-
-
-
-
+This eighth step illustrates how to define and call actions and how to use conditional statements.
 
 
 ## Formulation
 
 * Definition of more complex behaviors for prey and predator agents:
-  * The preys agents are moving to the cell containing the highest quantity of food
-  * The predator agents are moving if possible to a cell that contains preys; otherwise random cell
-
-
+  * The preys agents are moving to the cell containing the highest quantity of food.
+  * The predator agents are moving if possible to a cell that contains preys, otherwise to random cell.
 
 
 
 ## Model Definition
 
 ### parent species
-We modify the **basic\_move** reflex of the **generic\_species** in order to give the **prey** and **predator** a more complex behaviors: instead of choose a random vegetation cell in the neighborhood, the agent will choose a vegetation cell (still in the neighborhood) thanks to a **choose\_cell** action.
-This action will be specialized for each species.
+We modify the `basic_move` reflex of the `generic_species` in order to give the `prey` and `predator` a more complex behaviors: instead of choosing a random vegetation cell in the neighborhood, the agents will choose a vegetation cell (still in the neighborhood) thanks to a **`choose_cell`** action. This action will return an empty (`nil`) value in the parent species and will be specialized for each species. 
 
 ```
-   species generic_species {
-        ...
-        reflex basic_move {
-		myCell <- choose_cell();
-		location <- myCell.location; 
-	} 
+species generic_species {
+    ...
+    reflex basic_move {
+	my_cell <- choose_cell();
+	location <- my_cell.location; 
+    } 
 	
-	vegetation_cell choose_cell {
-		return nil;
-	}
-        ...
-   }
+    vegetation_cell choose_cell {
+	return nil;
+    }
+    ...
+}
 ```
 
-We remind that an action is a capability available to the agents of a species (what they can do). It is a block of statements that can be used and reused whenever needed.
+We remind that an action is a capability available to the agents (what they can do). It is a block of statements that can be used and reused whenever needed.
 
 * An action can accept arguments.
-* An action can return a result (statement return)
+* An action can return a result (statement return).
 
-There are two ways to call an action: using a statement or as part of an expression
+There are two ways of calling an action: using a statement `do` or as part of an expression:
 
 * for actions that do not return a result:
 ```
@@ -51,72 +43,72 @@ do action_name (arg1: v1 arg2: v2);
 do action_name (v1, v2);
 ```
 
-* for actions that return a result (which is stored in _my\_var_):
+* for actions that return a result (which is stored in `my_var`):
 ```
 my_var <- action_name (arg1:v1, arg2:v2);
 my_var <- action_name (v1, v2);
 ```
 
 ### prey species
-We specialize the **choose\_cell** species for the **prey** species: the agent will choose the vegetation cell of the neighborhood (list myCell.neighbors) that maximizes the quantity of food.
+We specialize the **`choose_cell`** action for the `prey` species: the agent will choose the vegetation cell of the neighborhood (list `my_cell.neighbors2`) that maximizes the quantity of food.
 
 Note that GAMA offers numerous operators to manipulate lists and containers:
 
-* Unary operators : min, max, sum...
-* Binary operators :
-  * where : returns a sub-list where all the elements verify the condition defined in the right operand.
-  * first\_with : returns the first element of the list that verifies the condition defined in the right operand.
+* Unary operators: `min`, `max`, `sum`...
+* Binary operators:
+  * `where`: returns a sub-list where all the elements verify the condition defined in the right operand.
+  * `first_with`: returns the first element of the list that verifies the condition defined in the right operand.
   * ...
   
-In the case of binary operators, each element (of the first operand list) can be accessed with the keyword **each**
+In the case of binary operators, each element (of the first operand list) can be accessed with the pseudo-variable **`each`**.
 
-Thus the **choose\_cell** action of the **prey** species is defined by:
+Thus the `choose_cell` action of the `prey` species is defined by:
 ```
-   species prey parent: generic_species {
-      ...  
-      vegetation_cell choose_cell {
-	  return (myCell.neighbors) with_max_of (each.food);
-      }
-      ...
-   }
+species prey parent: generic_species {
+    ...  
+    vegetation_cell choose_cell {
+        return (my_cell.neighbors2) with_max_of (each.food);
+    }
+    ...
+}
 ```
 
 ### predator species
-We specialize the **choose\_cell** species for the **predator** species: the agent will choose, if possible, a vegetation cell of the neighborhood (list myCell.neighbors) that contains at least a **prey** agent; otherwise it will choose a random cell.
+We specialize the **`choose_cell`** species for the `predator` species: the agent will choose, if possible, a vegetation cell of the neighborhood (list `my_cell.neighbors2`) that contains at least a `prey` agent; otherwise it will choose a random cell.
 
-We use for this action the **first\_with** operator on the list neighbor vegetation cells (myCell.neighbors) with the following condition: the list of **prey** agents contained in the cell is not empty. Note that we use the **shuffle** operator to randomize the order of the list of neighbor cell.
+We use for this action the **`first_with`** operator on the list of neighbor vegetation cells (`my_cell.neighbors2`) with the following condition: the list of `prey` agents contained in the cell is not empty. Note that we use the **`shuffle`** operator to randomize the order of the list of the neighbor cells.
 
-If all the neighbor cells are empty (myCell\_tmp = nil, **nil** is the null value), then the agent choosse a random cell in the neighborhood (one\_of (myCell.neighbors)).
+If all the neighbor cells are empty, then the agent chooses a random cell in the neighborhood (`one_of (my_cell.neighbors2)`).
 
-GAMA contains statements that allow to execute blocks depending on some conditions:
+GAMA contains statements that allow executing blocks depending on some conditions:
 ```
-   if condition1 {...} 
-   else if condition2{...} 
-   ... 
-   else {...} 
-```
-
-This statement means that if condition1 = true then the first block is executed; otherwise if condition2 = true, then it is the second block, etc. When no conditions are satisfied and an else block is defined (it is optional), this latter is executed.
-
-We then write the **choose\_cell** action as follows:
-```
-   species predator parent: generic_species {
-      ...
-      vegetation_cell choose_cell {
-	  vegetation_cell myCell_tmp <- shuffle(myCell.neighbors) first_with (!(empty (prey inside (each))));
-	  if myCell_tmp != nil {
-		return myCell_tmp;
-	  } else {
-		return one_of (myCell.neighbors);
-	  } 
-      }
-      ...
-   }
+if condition1 {...} 
+else if condition2{...} 
+... 
+else {...} 
 ```
 
-Note there is ternary operator allowing to directly use a condition structure to evaluate a variable:
+This statement means that if condition1 = true then the first block is executed; otherwise, if condition2 = true, then it is the second block, etc. When no conditions are satisfied and an else block is defined (it is optional), this latter is executed.
+
+We then write the `choose_cell` action as follows:
 ```
-   condition ? value1 : value2
+species predator parent: generic_species {
+    ...
+    vegetation_cell choose_cell {
+        vegetation_cell my_cell_tmp <- shuffle(my_cell.neighbors2) first_with (!(empty (prey inside (each))));
+	if my_ell_tmp != nil {
+	    return my_cell_tmp;
+	} else {
+	    return one_of (my_cell.neighbors2);
+	} 
+    }
+    ...
+}
+```
+
+Note there is ternary operator allowing to directly use a conditioned structure to evaluate a variable:
+```
+condition ? value1 : value2
 ```
 if condition is true, then returns value1; otherwise, returns value2.
 
