@@ -1,5 +1,5 @@
 # 7. Agent Aspect
-In this seventh step we will focus on the display and more specifically the aspects of the agents: how they are represented. It can be a simple shape (circle, square, etc.), an icon, a polygon (see later GIS support).
+In this seventh step, we will focus on the display and more specifically the aspects of the agents: how they are represented. It can be a simple shape (circle, square, etc.), an icon, a polygon (see later GIS support).
 
 
 ## Formulation
@@ -45,14 +45,14 @@ We specialize the `prey` species from the `generic_species` species as follows:
 ```
 species prey parent: generic_species {
     ...  
-    image_file my_icon <- image_file("../images/predator_prey_sheep.png") ;
+    image_file my_icon <- image_file("../includes/data/predator_prey_sheep.png") ;
     ...
 }
 ```
 
 The image file is here: [![Icon for the prey agents.](resources/images/tutorials/predator_prey_sheep.png)](resources/images/tutorials/predator_prey_sheep.png).
 
-You have to copy it in your project folder: `images/`.
+You have to copy it in your project folder: `includes/data/`.
 
 ### predator species
 As done for the `prey` species, we specialize the `predator` species from the `generic_species` species:
@@ -62,14 +62,14 @@ As done for the `prey` species, we specialize the `predator` species from the `g
 ```
 species predator parent: generic_species {
     ...
-    image_file my_icon <- image_file("../images/predator_prey_wolf.png") ;
+    image_file my_icon <- image_file("../includes/data/predator_prey_wolf.png") ;
     ...
 }
 ```
 
 The image file is here: [![Icon for the predator species.](resources/images/tutorials/predator_prey_wolf.png)](resources/images/tutorials/predator_prey_wolf.png).
 
-You have to copy it in your project folder: `images/`.
+You have to copy it in your project folder: `includes/data/`.
 
 ### display
 We change the default aspect of the prey and predator agents to `icon` aspect.
