@@ -14,3 +14,20 @@ To write a typical GAML unit test, we can follow three steps:
 3. Write assertions. 
 
 The aim of using unit test is to observe the resulting behaviour of some parts of our model. If the observed behaviour is consistent with the expectations, the unit test passes, otherwise, it fails, indicating that there is a problem concerning the tested part of the model. 
+
+## How to write a GAML `test`
+
+To write a unit test in GAML, we start by add an `experiment` with `type` set to `test`. The following code shows an example.
+
+`experiment MyTest type: test autorun: true { 
+	setup {
+		/** Insert any initialization to run before each of the tests */
+	}
+}`
+
+Let's consider the following GAML code:
+
+
+
+ Suppose we have a defined action, called `isGreater`, which returns `true` if a parameter `p1` is greater than a parameter `p2` and `false` if not. 
+ 
