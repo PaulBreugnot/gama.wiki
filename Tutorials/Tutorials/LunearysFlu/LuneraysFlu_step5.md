@@ -1,7 +1,7 @@
 # 5. Definition of 3D displays
 This fifth step illustrates how to define 3D displays.
 
-![Result of the Luneray Flu model 5](resources/images/tutorials/luneray5.png)
+![Result of the Luneray Flu model 5.](resources/images/tutorials/luneray5.png)
 
 
 ## Formulation
