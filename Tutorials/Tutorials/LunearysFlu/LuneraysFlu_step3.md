@@ -1,7 +1,7 @@
 # 3. Importation of GIS data
 This third step illustrates how to load GIS data and to agentify them.
 
-![Result of the Luneray Flu model 3](resources/images/tutorials/luneray3.png)
+![Result of the Luneray Flu model 3.](resources/images/tutorials/luneray3.png)
 
 
 ## Formulation
