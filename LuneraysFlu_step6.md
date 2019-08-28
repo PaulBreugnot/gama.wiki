@@ -2,9 +2,6 @@
 This final step illustrates how to explore the model through the introduction of batch experiments.
 
 
-![Result of the Luneray Flu model 6.](resources/images/tutorials/luneray6.png)
-
-
 ## Formulation
 
 * Add an experiment to launch 10 simulations to analyze the sensitivity toward stochasticity.
