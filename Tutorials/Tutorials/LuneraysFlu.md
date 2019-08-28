@@ -7,17 +7,17 @@ The importation of models is described [here](ImportingModels)
 
 
 ## Model Overview
-The model built in this tutorial concerns the spreading of a flu in the city of Luneray (Normandie, France).
+The model built in this tutorial concerns the flu spreading in the city of Luneray (Normandie, France).
 
-![images/Luneray.jpg](resources/images/tutorials/Luneray.jpg)
+![Introduction to the Luneray's flu tutorial models.](resources/images/tutorials/Luneray.jpg)
 
-Two layers of GIS data are used: a road layer (polylines) and a building layer (polygons). In this model, people agents are moving from building to building using the road network. Each infected people can infect the neighbor people.
+Two layers of GIS data are used: a road layer (polylines) and a building layer (polygons). In this model, people agents are moving from building to building using the road network. Each infected people can infect their neighbor people.
 
 Some data collected concerning Luneray and the disease:
 
-* Number of inhabitants: 2147 (source : wikipedia)
-* Mean speed of the inhabitants (while moving on the road) : 2-5 km/h
-* The disease - non lethal - is spreading (by air) from people to people
+* Number of inhabitants: 2147 (source: wikipedia)
+* Mean speed of the inhabitants (while moving on the road): 2-5 km/h
+* The disease - non-lethal - is spreading (by air) from people to people
 * Time to cure the disease: more than 100 days
 * Infection distance: 10 meters
 * Infection probability (when two people are at infection distance) : 0.05/ 5 minutes
