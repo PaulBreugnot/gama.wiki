@@ -1,7 +1,7 @@
 # 4. Use of a graph to constraint the movements of people
 This fourth step illustrates how to use a graph to constraint the movements of agents
 
-![Result of the Luneray Flu model 4](resources/images/tutorials/luneray4.png)
+![Result of the Luneray Flu model 4.](resources/images/tutorials/luneray4.png)
 
 
 ## Formulation
