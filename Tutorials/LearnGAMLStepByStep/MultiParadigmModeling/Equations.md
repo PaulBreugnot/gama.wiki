@@ -6,13 +6,13 @@
 
 ## Introduction
 
-ODEs (Ordinary Differential Equations) are often used in ecology or in epidemiology to describe the macroscopic evolution over time of a population. Generally, the whole population is split into several compartments. The state of the population is described by the number of individuals in each compartment. Each equation of the ODE system describes the evolution of the number of individual in a compartment. In such an approach individuals are not taken into account individually, with own features and behaviors. In contrary, they are aggregated in a compartment and reduced to a number.
+ODEs (Ordinary Differential Equations) are often used in ecology or in epidemiology to describe the macroscopic evolution over time of a population. Generally, the whole population is split into several compartments. The state of the population is described by the number of individuals in each compartment. Each equation of the ODE system describes the evolution of the number of individual in a compartment. In such an approach individuals are not taken into account individually, with own features and behaviors. On the contrary, they are aggregated in a compartment and reduced to a number.
 
 A classical example is the SIR epidemic model representing the spreading of a disease in a population. The population is split into 3 compartments: S (Susceptible), I (Infected), R (Recovered). (see below for the equation)
 
-In general, the ODE systems cannot be analytically solved, i.e. it is not possible to find the equation describing the evolution of the number of S, I or R. But these systems can be numerically integrated in order to get the evolution. A numerical integration computes step after step the value of S, I and R. Several integration methods exist (e.g. Euler, Runge-Kutta...), each of them being a compromise between accuracy and computation time. The length of the integration step has also a huge impact on precision. These models are deterministic.
+In general, the ODE systems cannot be analytically solved, i.e. it is not possible to find the equation describing the evolution of the number of S, I or R. But these systems can be numerically integrated to get the evolution. A numerical integration computes step after step the value of S, I and R. Several integration methods exist (e.g. Euler, Runge-Kutta...), each of them being a compromise between accuracy and computation time. The length of the integration step has also a huge impact on precision. These models are deterministic.
 
-This approach makes a lot of strong hypotheses. The model does not take into account space. The population is considered as infinite and homogeneously mixed, so that any agent can interact with any other one.
+This approach makes a lot of strong hypotheses. The model does not take into account space. The population is considered as infinite and homogeneously mixed so that any agent can interact with any other one.
 
 ## Example of a SIR model 
 
@@ -231,11 +231,46 @@ It is also important to notice that the integration step `step_size` will only c
 
 Here are additional facets that be added to the `solve` statement:
 
-* `integrated_times` (list): time interval inside integration process
-* `integrated_values` (list): list of variables's value inside integration process
 * `t0` (float): the first bound of the integration interval (default value: cycle*step, the time at the beginning of the current cycle.)
 * `tf` (float): the second bound of the integration interval. Can be smaller than t0 for a backward integration (default value: cycle*step, the time at the beginning of the current cycle.)
 
+
+#### Intermediate results
+
+In one simulation step, if the statement `resolve` is called one time, several integration steps will be done internally. If we want to get the intermediate computation results, we can use the notation: `var[]` that returns the list of intermediate values of the variable `var` involved in an equation. As an example, with a SIR equation:
+
+```
+species agent_with_SIR_dynamic {
+    int N <- 1500 ;
+    int iInit <- 1;		
+    float t;  
+    float S <- N - float(iInit); 	      
+    float I <- float(iInit); 
+    float R <- 0.0; 
+	
+    float alpha <- 0.2 min: 0.0 max: 1.0;
+    float beta <- 0.8 min: 0.0 max: 1.0;
+    float h <- 0.01;
+   
+    equation SIR{ 
+	diff(S,t) = (- beta * S * I / N);
+	diff(I,t) = (beta * S * I / N) - (alpha * I);
+	diff(R,t) = (alpha * I);
+    }
+  
+    reflex solving {
+        solve SIR method: #rk4 step_size: h ;
+    	
+    	write S[];
+      	write I[];
+      	write R[];
+    	write t[];
+    }  
+}
+``` 
+
+We can use `S[]`, `I[]`, `R[]` and `t[]` to access the list of intermediate variables of these 4 variables. As `S[]` is a list, if we want to access the first element, we need to write `S[][0]`.
+We can also note that the current value of a variable, i.e. `S`, equals to the last value of the list `S[]`: `S` = `last(S[])`.
 
 ### Example of the influence of the integration step
 
