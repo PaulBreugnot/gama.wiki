@@ -1,7 +1,7 @@
 # 1. Creation of a first basic disease spreading model
 This first step illustrates how to create simple agents and make them move in their environment.
 
-![Result of the Luneray Flu model 1](resources/images/tutorials/luneray1.png)
+![Result of the Luneray Flu model 1.](resources/images/tutorials/luneray1.png)
 
 ## Formulation
 
