@@ -21,7 +21,7 @@ This tutorial is composed of 12 incremental steps corresponding to 12 models. Fo
 1. [Dynamic of the vegetation (grid)](PredatorPrey_step2)
 1. [Behavior of the prey agent](PredatorPrey_step3)
 1. [Use of Inspectors/monitors](PredatorPrey_step4)
-1. [predator agents (parent species)](PredatorPrey_step5)
+1. [Predator agents (parent species)](PredatorPrey_step5)
 1. [Breeding of prey and predator agents](PredatorPrey_step6)
 1. [Agent display (aspect)](PredatorPrey_step7)
 1. [Complex behaviors for the preys and predators](PredatorPrey_step8)
