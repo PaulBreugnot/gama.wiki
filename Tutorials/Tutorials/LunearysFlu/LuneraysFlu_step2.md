@@ -2,7 +2,7 @@
 This second step illustrates how to create monitors and charts to follows the evolution of variables and to add an ending condition to the simulation.
 
 
-![Result of the Luneray Flu model 2](resources/images/tutorials/luneray2.png)
+![Result of the Luneray Flu model 2.](resources/images/tutorials/luneray2.png)
 
 
 ## Formulation
