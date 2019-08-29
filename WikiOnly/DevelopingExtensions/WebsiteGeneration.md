@@ -382,7 +382,7 @@ ___________________________________________________________
 
 _The following text has been automatically generated from "mainCheckConcepts"_
 
-______________ _last update : 2019/08/28 07:26:58_
+______________ _last update : 2019/08/29 07:26:47_
 
 **List of concepts to use for model library (except Syntax):**
 
@@ -479,7 +479,7 @@ arithmetic, attribute, cast, condition, container, filter, list, logical, loop, 
 | multi_level | 1 | 66 | 9 | 76 |
 | multi_simulation | 1 | 0 | 2 | 3 |
 | neighbors | 1 | 110 | 1 | 112 |
-| network | 0 | 22 | 0 | 22 |
+| network | 1 | 22 | 0 | 23 |
 | nil | 1 | 0 | 0 | 1 |
 | node | 1 | 462 | 1 | 464 |
 | obj | 0 | 0 | 2 | 2 |
