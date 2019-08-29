@@ -1,15 +1,6 @@
 [//]: # (keyword|concept_bdi)
 # Using BDI with BEN
 
-## An introduction to cognitive BDI agent
-
-The belief-desire-intention software model (usually referred to simply, but ambiguously, as BDI) is a software model developed for programming intelligent agents.
-
-* **Belief**: State of the agent.
-* **Desire**: Objectives that the agent would like to accomplish.
-* **Intention**: What the agent has chosen to do.
-* **Plan**: Sequences of actions that an agent can perform to achieve one or more of its intentions.
-
 ## Introduction to BEN
 
 BEN (Behavior with Emotions and Norms) is an agent architecture providing social agents with cognition, emotions, emotional contagion, personality, social relations, and norms. This work has been done during the Ph.D. of Mathieu Bourgais, funded by the ANR ACTEUR.
@@ -34,9 +25,9 @@ The Activity diagram below shows the order in which each module and each process
 
 In BEN, an agent represents its environment through the concept of predicates.
 
-A predicate represents information about the world. This means it may represent a situation, an event or an action, depending on the context. As the goal is to create behaviors for agents in a social environment, that is to say taking actions performed by other agents into account with facts from the environment in the decision making process, an information _P_ caused by an agent _j_ with an associated list of value _V_ is represented by **P<sub>j</sub>(V)**. A predicate **P** represents an information caused by any or none agent, with no particular value associated. The opposite of a predicate _P_ is defined as **not P**.
+A predicate represents information about the world. This means it may represent a situation, an event or an action, depending on the context. As the goal is to create behaviors for agents in a social environment, that is to say taking actions performed by other agents into account with facts from the environment in the decision making process, an information _P_ caused by an agent _j_ with an associated list of value _V_ is represented by **P<sub>j</sub>(V)**. A predicate **P** represents information caused by any or none agent, with no particular value associated. The opposite of a predicate _P_ is defined as **not P**.
 
-In GAML, the simple_bdi architecture adds a new type called _predicate_ which is made of a name (mandatory), a map of values (optional) an agent causing it (optional) and a truth value (optional, by default at true). To manipulate these predicates, there are operators like **set_agent_cause**, **set_truth**, **with_values** and **add_values** to modify the corresponding attribute of a given predicate (with_value changes all the map of values while add_values enables to add a new value without changing the rest of the map). These values can be accessed with operators **get_agent_cause**, **get_truth**, **get_values**. An operator **not** is also defined for predicates.
+In GAML, the simple_bdi architecture adds a new type called `predicate` which is made of a name (mandatory), a map of values (optional) an agent causing it (optional) and a truth value (optional, by default at true). To manipulate these predicates, there are operators like **`set_agent_cause`**, **`set_truth`**, **`with_values`** and **`add_values`** to modify the corresponding attribute of a given predicate (with_value changes all the map of values while `add_values` enables to add a new value without changing the rest of the map). These values can be accessed with operators **`get_agent_cause`**, **`get_truth`**, **`get_values`**. An operator **`not`** is also defined for predicates.
 
 Below is an example of how to define predicates in GAML: 
 
@@ -50,7 +41,7 @@ predicate d <- new_predicate("test",agenBob,false);
 
 ### Cognitive mental states
 
-Through the architecture, an agent manipulates cognitive mental states to make a decision; they constitute the agent's mind. A cognitive mental state possessed by the agent $i$ is represented by **M<sub>i</sub>(PMEm,Val,Li)** with the following meaning: 
+Through the architecture, an agent manipulates cognitive mental states to make a decision; they constitute the agent's mind. A cognitive mental state possessed by the agent _i_ is represented by **M<sub>i</sub>(PMEm,Val,Li)** with the following meaning: 
 
 * **M**: the modality indicating the type of the cognitive mental state (e.g. a belief).
 * **PMEm**: the object with which the cognitive mental state relates. It can be a predicate, another cognitive mental state, or an emotion.
@@ -60,7 +51,7 @@ Through the architecture, an agent manipulates cognitive mental states to make a
 
 A cognitive mental state with no particular value and no particular lifetime is written **M<sub>i</sub>(PMEm)**. **Val[M<sub>i</sub>(PMEm)]** represents the value attached to a particular cognitive mental state and **Li[M<sub>i</sub>(PMEm)]** represents its lifetime.
 
-The cognitive part of BEN is based on the BDI paradigm \cite{bratman1987Intentions} in which agents have a belief base, a desire base and an intention base to store the cognitive mental states about the world. In order to connect cognition with other social features, the architecture outlines a total of 6 different modalities which are defined as follows:
+The cognitive part of BEN is based on the BDI paradigm (Bratman, 1987) in which agents have a belief base, a desire base and an intention base to store the cognitive mental states about the world. In order to connect cognition with other social features, the architecture outlines a total of 6 different modalities which are defined as follows:
 
 * **Belief**: represents what the agent knows about the world. The value attached to this mental state indicates the strength of the belief.
 * **Uncertainty**: represents an uncertain information about the world. The value attached to this mental state indicates the importance of the uncertainty.
@@ -69,8 +60,8 @@ The cognitive part of BEN is based on the BDI paradigm \cite{bratman1987Intentio
 * **Ideal**: represents an information socially judged by the agent. The value attached to this mental state indicates the praiseworthiness value of the ideal about P. It can be positive (the ideal about P is praiseworthy) or negative (the ideal about P is blameworthy).
 * **Obligation**: represents a state of the world the agent has to achieve. The value attached to this mental state indicates the priority of the obligation.
 
-In GAML, mental states are manipulated thanks to add, remove and get actions related to each modality: **add_belief**, **remove_belief**, **get_belief**, **add_desire**, **remove_desire** ...
-Then, operators enables to acces or modify each attribute of a given mental state: **get_predicate**, **set_predicate**, **get_strength**, **set_strength**, **get_lifetime**, **set_lifetime**, etc.
+In GAML, mental states are manipulated thanks to add, remove and get actions related to each modality: **`add_belief`**, **`remove_belief`**, **`get_belief`**, **`add_desire`**, **`remove_desire`** ...
+Then, operators enables to acces or modify each attribute of a given mental state: **`get_predicate`**, **`set_predicate`**, **`get_strength`**, **`set_strength`**, **`get_lifetime`**, **`set_lifetime`**, etc.
 
 Below is an example of code in GAML concerning cognitive mental states: 
 
@@ -94,7 +85,7 @@ Thus, an emotion is represented by **Em<sub>i</sub>(P,Ag,I,De)** with the follow
 * **I**: the intensity of the emotion.
 * **De**: the decay withdrawal from the emotion's intensity at each time step.
 
-An emotion with any intensity and any decay is represented by \textbf{Em$_{i}$(P,Ag)} and an emotion caused by any agent is written **{Em<sub>i</sub>(P)**. **I[Em<sub>i</sub>(P,Ag)]** stands for the intensity of a particular emotion and **De[Em<sub>i</sub>(P,Ag)]** stands for its decay value.
+An emotion with any intensity and any decay is represented by **Em<sub>i</sub>(P,Ag)** and an emotion caused by any agent is written **Em<sub>i</sub>(P)**. **I[Em<sub>i</sub>(P,Ag)]** stands for the intensity of a particular emotion and **De[Em<sub>i</sub>(P,Ag)]** stands for its decay value.
 
 In GAML, emotions are manipulated thanks to add_emotion, remove_emotion and get_emotion actions and attributes of an emotion are manipulated with set and get operators (set_intensity, set_about, set_decay, set_agent_cause, get_intensity, get_about, get_decay, get_agent_cause)
 
@@ -111,14 +102,14 @@ reflex testEmotion{
 
 ### Social relations
 
-As people create social relations when living with other people and change their behavior based on these relationships, BEN architecture makes it possible to describe social relations in order to use them in agents' behavior. Based on the research carried out by Svennevig (2000), a social relation is described by using a finite set of variables. Svennevig identifies a minimal set of four variables: liking, dominance, solidarity, and familiarity. A trust variable is added to interact with the enforcement of social norms. Therefore, in BEN, a social relation between agent _i_ and agent _j_ is expressed as **R<sub>i,j</sub>(L,D,S,F,T)** with the following elements:
+As people create social relations when living with other people and change their behavior based on these relationships, BEN architecture makes it possible to describe social relations in order to use them in agents' behavior. Based on the research carried out by (Svennevig, 2000), a social relation is described by using a finite set of variables. Svennevig identifies a minimal set of four variables: liking, dominance, solidarity, and familiarity. A trust variable is added to interact with the enforcement of social norms. Therefore, in BEN, a social relation between agent _i_ and agent _j_ is expressed as **R<sub>i,j</sub>(L,D,S,F,T)** with the following elements:
 
 * **R**: the identifier of the social relation.
 * **L**: a real value between -1 and 1 representing the degree of liking with the agent concerned by the link. A value of -1 indicates that agent _j_ is hated, a value of 1 indicates that agent _j_ is liked.
 * **D**: a real value between -1 and 1 representing the degree of power exerted on the agent concerned by the link. A value of -1 indicates that agent _j_ is dominating, a value of 1 indicates that agent _j_ is dominated.
 * **S**: a real value between 0 and 1 representing the degree of solidarity with the agent concerned by the link. A value of 0 indicates that there is no solidarity with agent _j_, a value of 1 indicates a complete solidarity with agent _j_.
 * **F**: a real value between 0 and 1 representing the degree of familiarity with the agent concerned by the link. A value of 0 indicates that there is no familiarity with agent _j_, a value of 1 indicates a complete familiarity with agent _j_.
-* **T**: a real value between -1 and 1 representing the degree of trust with the agent _j_. A value of -1 indicates doubts about agent _j_ while a value of 1 indicates complete trust with agent _j_. The trust value does not evolve automatically in accordance with emotions.
+* **T**: a real value between -1 and 1 representing the degree of trust with the agent _j_. A value of -1 indicates doubts about agent _j_ while a value of 1 indicates complete trust with agent _j_. The trust value does not evolve automatically following emotions.
 
 With this definition, a social relation is not necessarily symmetric, which means R<sub>i,j</sub>(L,D,S,F,T) is not equal by definition to R<sub>i,j</sub>(L,D,S,F,T). **L[R<sub>i,j</sub>]** stands for the liking value of the social relation between agent _i_ and agent _j_, **D[<sub>i,j</sub>]** stands for its dominance value, **S[R<sub>i,j</sub>]** for its solidarity value, **F[R<sub>i,j</sub>]** represents its familiarity value and **T[R<sub>i,j</sub>]** its trust value.
 
@@ -137,7 +128,7 @@ reflex testSocialRelations{
 
 ### Personality and additional variables
 
-In order to define personality traits, BEN relies on the OCEAN model (McCrae, 1992), also known as the big five factors model.
+To define personality traits, BEN relies on the OCEAN model (McCrae, 1992), also known as the big five factors model.
 In the BEN architecture, this model is represented through a vector of five values between 0 and 1, with 0.5 as the neutral value. The five personality traits are:
 
 * **O**: represents the openness of someone. A value of 0 stands for someone narrow-minded, a value of 1 stands for someone open-minded.
@@ -146,7 +137,7 @@ In the BEN architecture, this model is represented through a vector of five valu
 * **A**: represents the agreeableness of someone. A value of 0 stands for someone hostile, a value of 1 stands for someone friendly.
 * **N**: represents the degree of control someone has on his/her emotions, called neurotism. A value of 0 stands for someones neurotic, a value of 1 stands for someone calm.
 
-In GAML, these variables are build-in attributes of agents using the simple_bdi control architecture. They are called _openness_, _conscientiousness_, _extroversion_, _agreeableness_ and _neurotism_. To use this personality to automaticaly parametrize the other modules, a modeler needs to indicate it as shown in the GAML example below: 
+In GAML, these variables are build-in attributes of agents using the simple_bdi control architecture. They are called _openness_, _conscientiousness_, _extroversion_, _agreeableness_ and _neurotism_. To use this personality to automatically parametrize the other modules, a modeler needs to indicate it as shown in the GAML example below: 
 
 ```
 species miner control:simple_bdi {
@@ -410,7 +401,7 @@ The initial decay value for each of these twenty emotions is computed according 
 
 De[Em<sub>i</sub>(P)] = N x I[Em<sub>i</sub>(P)] x D<sub>elta</sub>t
 
-To use this automatic computation of emotion, a modeler need to activate it as shown in the GAML example below : 
+To use this automatic computation of emotion, a modeler needs to activate it as shown in the GAML example below: 
 
 ```
 species miner control:simple_bdi {
@@ -473,7 +464,7 @@ species miner control:simple_bdi {
 
 The third part of the architecture is the only one mandatory as it is where the agent makes a decision. A cognitive engine can be coupled with a normative engine to chose an intention and a plan to execute. The complete engine is summed up in  the figure below:
 
-![cognitive engine](resources/images/recipes/BENcognitiveengine.png)
+![BEN architecture cognitive engine.](resources/images/recipes/BENcognitiveengine.png)
 
 The decision-making process can be divided into seven steps: 
 
@@ -492,9 +483,9 @@ In GAML, a modeler may indicate the use of a probabilistic or deterministic cogn
 
 ```
 species miner control:simple_bdi {
-...
-bool probabilistic_choice <- true;
-...
+    ...
+    bool probabilistic_choice <- true;
+    ...
 }
 ```
 
@@ -508,42 +499,40 @@ The modeler needs to define action plans which are used by the cognitive engine,
 * **Pr**: a priority value used to choose between multiple plans relevant at the same time. If two plans are relevant to the same priority, one is chosen at random.
 * **B**: the behavior, as a sequence of instructions, to execute if the plan is chosen by the agent.
 
-The context of a plan is a particular state of the world in which this plan should be considered by the agent making a decision. This feature enables to define multiple plans answering the same intention, but activated in various contexts.
+The context of a plan is a particular state of the world in which this plan should be considered by the agent making a decision. This feature enables to define multiple plans answering the same intention but activated in various contexts.
 
 Below is an example for the definition of two plans answering the same intention in different contexts in GAML: 
 
 ```
 species miner control:simple_bdi {
-...
-plan evacuationFast intention: in_shelter emotion: fearConfirmed priority:2 {
-		color <- #yellow;
-		speed <- 60 #km/#h;
-		if (target = nil or noTarget) {
-			target <- (shelter with_min_of (each.location distance_to location)).location;
-			noTarget <- false;
-		}
-		else  {
-			do goto target: target on: road_network move_weights: current_weights recompute_path: false;
-			if (target = location)  {
-				do die;
-			}		
-		}
-	}	
+    ...
+    plan evacuationFast intention: in_shelter emotion: fearConfirmed priority:2 {
+        color <- #yellow;
+        speed <- 60 #km/#h;
+        if (target = nil or noTarget) {
+	    target <- (shelter with_min_of (each.location distance_to location)).location;
+	    noTarget <- false;
+        } else  {
+	    do goto target: target on: road_network move_weights: current_weights recompute_path: false;
+	    if (target = location)  {
+	        do die;
+	    }		
+        }
+    }	
 	
-	plan evacuation intention: in_shelter finished_when: has_emotion(fearConfirmed){
-		color <-#darkred;
-		if (target = nil or noTarget) {
-			target <- (shelter with_min_of (each.location distance_to location)).location;
-			noTarget <- false;
-		}
-		else  {
-			do goto target: target on: road_network move_weights: current_weights recompute_path: false;
-			if (target = location)  {
-				do die;
-			}		
-		}
+    plan evacuation intention: in_shelter finished_when: has_emotion(fearConfirmed){
+	color <- #darkred;
+	if (target = nil or noTarget) {
+	    target <- (shelter with_min_of (each.location distance_to location)).location;
+	    noTarget <- false;
+	} else  {
+	    do goto target: target on: road_network move_weights: current_weights recompute_path: false;
+	    if (target = location)  {
+		do die;
+	    }		
 	}
-...
+    }
+    ...
 }
 ```
 
@@ -551,7 +540,7 @@ plan evacuationFast intention: in_shelter emotion: fearConfirmed priority:2 {
 
 A normative engine may be used within the cognitive engine, as it has been explained above. This normative engine means choosing an obligation as the current intention and selecting a set of actions to answer this intention. Also, the concept of social norms is modeled as a set of action answering an intention, which an agent could disobey.
 
-In BEN, this concept of a behavior which may be disobeyed is formally represented by a norm possessed by agent _i_  **No<sub>i</sub>(Int,Cont,Ob,Pr,B,Vi)** with:
+In BEN, this concept of behavior which may be disobeyed is formally represented by a norm possessed by agent _i_  **No<sub>i</sub>(Int,Cont,Ob,Pr,B,Vi)** with:
 
 * **No**: the name of the norm.
 * **Int**: the intention which triggers this norm.
@@ -565,53 +554,53 @@ In GAML, a norm is defined as follows:
 
 ```
 species miner control:simple_bdi {
-...
-//this first norm answer an intention coming from an obligation
-norm doingJob obligation:has_gold finished_when: has_belief(has_gold) threshold:thresholdObligation{
-		if (target = nil) {
-			do add_subintention(has_gold,choose_goldmine, true);
-			do current_intention_on_hold();
+    ...
+    //this first norm answer an intention coming from an obligation
+    norm doingJob obligation:has_gold finished_when: has_belief(has_gold) threshold:thresholdObligation{
+	if (target = nil) {
+	    do add_subintention(has_gold,choose_goldmine, true);
+	    do current_intention_on_hold();
+	} else {
+	    do goto target: target ;
+	    if (target = location)  {
+		goldmine current_mine<- goldmine first_with (target = each.location);
+		if current_mine.quantity > 0 {
+		    gold_transported <- gold_transported+1;
+		    do add_belief(has_gold);
+		    ask current_mine {quantity <- quantity - 1;}	
 		} else {
-			do goto target: target ;
-			if (target = location)  {
-				goldmine current_mine<- goldmine first_with (target = each.location);
-				if current_mine.quantity > 0 {
-					gold_transported <- gold_transported+1;
-				 	do add_belief(has_gold);
-					ask current_mine {quantity <- quantity - 1;}	
-				} else {
-					do add_belief(new_predicate(empty_mine_location, ["location_value"::target]));
-					do remove_belief(new_predicate(mine_at_location, ["location_value"::target]));
-				}
-				target <- nil;
-			}
-		}	
-	}
+		    do add_belief(new_predicate(empty_mine_location, ["location_value"::target]));
+		    do remove_belief(new_predicate(mine_at_location, ["location_value"::target]));
+		}
+		target <- nil;
+	    }
+	}	
+    }
 
-//this norm may be seen as a "social norm" as it answers an intention not coming from an obligation but may be disobeyed
-norm share_information intention:share_information threshold:thresholdNorm instantaneous: true{
-		list<miner> my_friends <- list<miner>((social_link_base where (each.liking > 0)) collect each.agent);
-		loop known_goldmine over: get_beliefs_with_name(mine_at_location) {
-			ask my_friends {
-				do add_belief(known_goldmine);
-			}
-		}
-		loop known_empty_goldmine over: get_beliefs_with_name(empty_mine_location) {
-			ask my_friends {
-				do add_belief(known_empty_goldmine);
-			}
-		}
-		
-		do remove_intention(share_information, true); 
+    //this norm may be seen as a "social norm" as it answers an intention not coming from an obligation but may be disobeyed
+    norm share_information intention:share_information threshold:thresholdNorm instantaneous: true{
+	list<miner> my_friends <- list<miner>((social_link_base where (each.liking > 0)) collect each.agent);
+	loop known_goldmine over: get_beliefs_with_name(mine_at_location) {
+	    ask my_friends {
+	        do add_belief(known_goldmine);
+	    }
 	}
-...
+	loop known_empty_goldmine over: get_beliefs_with_name(empty_mine_location) {
+	    ask my_friends {
+		do add_belief(known_empty_goldmine);
+	    }
+	}
+		
+	do remove_intention(share_information, true); 
+    }
+    ...
 }
 ```
 
 ## Dynamic knowledge
 The final part of the architecture is used to create a temporal dynamic to the agent's behavior, useful in a simulation context. To do so, this module automatically degrades mental states and emotions and updates the status of each norm.
 
-The **degradation of mental states** consists in reducing their lifetime. When the lifetime is null, the mental state is removed from its base. The **degradation of emotions** consists in reducing the intensity of each emotion stored by its decay value. When the intensity of an emotion is null, the emotion is removed from the emotional base.
+The **degradation of mental states** consists of reducing their lifetime. When the lifetime is null, the mental state is removed from its base. The **degradation of emotions** consists of reducing the intensity of each emotion stored by its decay value. When the intensity of an emotion is null, the emotion is removed from the emotional base.
 
 In GAML, if a mental state has a lifetime value or if an emotion has an intensity and a decay value, this degradation process is done automatically.
 
