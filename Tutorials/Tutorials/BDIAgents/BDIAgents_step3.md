@@ -38,10 +38,10 @@ We add a new perceive statement for the miner agents. This perceive will allow c
 For each of these miner agents, the agents create a new social relation using the **`socialize`** statement with a liking value that depends on the color of the agents: more the agents are close, higher will be the liking value.
 
 ```
-species miner skills: [moving] control:simple_bdi {
+species miner skills: [moving] control: simple_bdi {
     ...
-    perceive target:miner in:viewdist {
-	socialize liking: 1 -  point(mycolor.red, mycolor.green, mycolor.blue) distance_to point(myself.mycolor.red, myself.mycolor.green, myself.mycolor.blue) / 255;
+    perceive target: miner in: view_dist {
+	socialize liking: 1 -  point(my_color.red, my_color.green, my_color.blue) distance_to point(myself.my_color.red, myself.my_color.green, myself.my_color.blue) / 255;
     }
 }
 ```
@@ -50,7 +50,7 @@ We also modify the perceive statement previously defined in order to add the des
 ```
 species miner skills: [moving] control:simple_bdi {
     ...
-    perceive target:goldmine where (each.quantity > 0) in:view_dist {
+    perceive target: gold_mine where (each.quantity > 0) in: view_dist {
 	focus mine_at_location var:location;
 	ask myself {
 	    do add_desire(predicate:share_information, strength: 5.0);
@@ -69,14 +69,14 @@ species miner skills: [moving] control: simple_bdi {
     ...
     plan share_information_to_friends intention: share_information instantaneous: true{
 	list<miner> my_friends <- list<miner>((social_link_base where (each.liking > 0)) collect each.agent);
-	loop known_goldmine over: get_beliefs_with_name(mine_at_location) {
+	loop known_gold_mine over: get_beliefs_with_name(mine_at_location) {
 	    ask my_friends {
-		do add_belief(known_goldmine);
+		do add_belief(known_gold_mine);
 	    }
 	}
-	loop known_empty_goldmine over: get_beliefs_with_name(empty_mine_location) {
+	loop known_empty_gold_mine over: get_beliefs_with_name(empty_mine_location) {
 	    ask my_friends {
-		do add_belief(known_empty_goldmine);
+		do add_belief(known_empty_gold_mine);
 	    }
 	}
 		
