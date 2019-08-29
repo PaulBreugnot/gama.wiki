@@ -1,5 +1,14 @@
 [//]: # (keyword|concept_bdi)
-# Using BEN (simple_bdi)
+# Using BDI with BEN
+
+## An introduction to cognitive BDI agent
+
+The belief-desire-intention software model (usually referred to simply, but ambiguously, as BDI) is a software model developed for programming intelligent agents.
+
+* **Belief**: State of the agent.
+* **Desire**: Objectives that the agent would like to accomplish.
+* **Intention**: What the agent has chosen to do.
+* **Plan**: Sequences of actions that an agent can perform to achieve one or more of its intentions.
 
 ## Introduction to BEN
 
