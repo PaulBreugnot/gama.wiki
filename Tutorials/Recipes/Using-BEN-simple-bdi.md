@@ -241,7 +241,7 @@ The intensity and decay value of the emotion acquired by contagion are automatic
 In GAML, _emotional\_contagion_ statement helps to define an emotional contagion during a perception, as shown below: 
 
 ```
-perceive target:otherHumanAgents in: 10{
+perceive target: otherHumanAgents in: 10{
     emotional_contagion emotion_detected:fearFire threshold:contagionThreshold;
     //creates the detected emotion, if detected, in the agent doing the perception.
     emotional_contagion emotion_detected:joyDance emotion_created:joyPartying;
@@ -270,42 +270,42 @@ Below is an example of how to define an enforcement in GAML:
 
 ```
 species miner skills: [moving] control:simple_bdi {
-	...
-	perceive target:miner in:viewdist {
-		myself.agent_perceived<-self;
-		enforcement norm:"share_information" sanction:"sanctionToNorm" reward:"rewardToNorm";
-	}
+    ...
+    perceive target: miner in: viewdist {
+	myself.agent_perceived<-self;
+	enforcement norm:"share_information" sanction:"sanctionToNorm" reward:"rewardToNorm";
+    }
 		
-	sanction sanctionToNorm{
-		do change_liking(agent_perceived,-0.1);
-	}	
+    sanction sanctionToNorm{
+	do change_liking(agent_perceived,-0.1);
+    }	
 	
-	sanction rewardToNorm{
-		do change_liking(agent_perceived,0.1);
-	}
+    sanction rewardToNorm{
+	do change_liking(agent_perceived,0.1);
+    }
 }
 ```
 
-## Managing knowledges
-The second step of the architecture, corresponding to the module number 2, consists in managing the agent's knowledge. This means updating the knowledge bases according to the latest perceptions, adding new desires, new obligations, new emotions or updating social relations, for example.
+## Managing knowledge bases
+
+The second step of the architecture, corresponding to the module number 2, consists of managing the agent's knowledge. This means updating the knowledge bases according to the latest perceptions, adding new desires, new obligations, new emotions or updating social relations, for example.
 
 Modelers have to use **inference rules** for this purpose. Theses rules are triggered by a new belief, a new uncertainty or a new emotion, in a certain context, and may add or remove any cognitive mental state or emotion indicated by the user. Using multiple inference rules helps the agent to adapt its mind to the situation perceived without removing all its older cognitive mental states or emotions, thus enabling the creation of a cognitive behavior. These inference rules enable to link manually the various dimensions of an agent, for example creating desires depending on emotions, social relations and personality.
 
 In GAML, the _rule_ statement enables to define inference rules: 
 
 ```
-species miner skills: [moving] control:simple_bdi {
+species miner skills: [moving] control: simple_bdi {
+    ...
+    perceive target: miner in: viewdist {
 	...
-    perceive target:miner in:viewdist {
-		...
     }
-	...
-    rule belief:new_predicate("testA") new_desire:new_predicate("testB");
-	
+    ...
+    rule belief: new_predicate("testA") new_desire: new_predicate("testB");
 }
 ```
 
-Using the same idea, modelers can define **laws**. These laws enable the creation of obligations in a given context based on the newest beliefs created by the agent through its perception or its inference rules. The modelers also needs to indicate an obedience threshold and if the agent's obedience value is below that threshold, the law is violated. If the law is activated, the obligation is added to the agent's cognitive mental state bases. The definition of laws makes it possible to create a behavior based on obligations imposed upon the agent.
+Using the same idea, modelers can define **laws**. These laws enable the creation of obligations in a given context based on the newest beliefs created by the agent through its perception or its inference rules. The modeler also needs to indicate an obedience threshold and if the agent's obedience value is below that threshold, the law is violated. If the law is activated, the obligation is added to the agent's cognitive mental state bases. The definition of laws makes it possible to create a behavior based on obligations imposed upon the agent.
 
 Below is an example of the definition of a _law_ statement in GAML:
 
@@ -314,6 +314,7 @@ law belief: new_predicate("testA") new_obligation:new_predicate("testB") thresho
 ```
 
 ### Emotional engine
+
 BEN enables the agent to get emotions about its cognitive mental states. This **addition of emotions** is based on the OCC model (Ortony, 1990) and its logical formalism (Adam, 2007), which has been proposed to integrate the OCC model in a BDI formalism.
 
 According to the OCC theory, emotions can be split into three groups: emotions linked to events, emotions linked to people and actions performed by people, and emotions linked to objects.
@@ -330,7 +331,7 @@ The emotions about beliefs are joy and sadness and are expressed this way:
 
 Their initial intensity is computed according to the following equation with N the neurotism component from the OCEAN model:
 
-I[Em<sub>i</sub>(P)] = V[Belief<sub>i</sub>(P)] x V[Desire<sub>i</sub>(P)] x (1+(0,5-N))
+* I[Em<sub>i</sub>(P)] = V[Belief<sub>i</sub>(P)] x V[Desire<sub>i</sub>(P)] x (1+(0,5-N))
 
 The emotions about uncertainties are fear and hope and are defined this way:
 
@@ -339,7 +340,7 @@ The emotions about uncertainties are fear and hope and are defined this way:
 
 Their initial intensity is computed according to the following equation:
 
-I[Em<sub>i</sub>(P)] = V[Uncertainty<sub>i</sub>(P)] x V[Desire<sub>i</sub>(P)] x (1+(0,5-N))
+* I[Em<sub>i</sub>(P)] = V[Uncertainty<sub>i</sub>(P)] x V[Desire<sub>i</sub>(P)] x (1+(0,5-N))
 
 Combined emotions about uncertainties are emotions built upon fear and hope. They appear when an uncertainty is replaced by a belief, transforming fear and hope into satisfaction, disappointment, relief or fear confirmed and they are defined this way:
 
@@ -350,7 +351,7 @@ Combined emotions about uncertainties are emotions built upon fear and hope. The
 
 Their initial intensity is computed according to the following equation with Em'<sub>i</sub>(P) the emotion of fear/hope.
 
-I[Em<sub>i</sub>(P)] = V[Belief<sub>i</sub>(P)] x I[Em'<sub>i</sub>(P)]
+* I[Em<sub>i</sub>(P)] = V[Belief<sub>i</sub>(P)] x I[Em'<sub>i</sub>(P)]
 
 On top of that, according to the logical formalism (Adam, 2007), four inference rules are triggered by these emotions:
 
@@ -366,7 +367,7 @@ The emotions about other agents with a positive liking value are emotions relate
 
 Their initial intensity is computed according to the following equation with A the agreeableness value from the OCEAN model.
 
-I[Em<sub>i</sub>(P)] = I[Em<sub>j</sub>(P)] x L[R<sub>i,j</sub>] x (1-(0,5-A))
+* I[Em<sub>i</sub>(P)] = I[Em<sub>j</sub>(P)] x L[R<sub>i,j</sub>] x (1-(0,5-A))
 
 Emotions about other agents with a negative liking value are close to the previous definitions, however, they are related to the emotions of other agents which are in the social relation base with a negative liking value. These emotions are resentment and gloating and have the following definition:
 
@@ -375,7 +376,7 @@ Emotions about other agents with a negative liking value are close to the previo
 
 Their initial intensity is computed according to the following equation. This equation can be seen as the inverse of Equation \eqref{eqIntensEmo4}, and means that the intensity of resentment or gloating is greater if the agent has a low level of agreeableness contrary to the intensity of "happy for" and "sorry for".
 
-I[Em<sub>i</sub>(P)] = I[Em<sub>j</sub>(P)] x |L[R<sub>i,j</sub>]| x (1+(0,5-A))
+* I[Em<sub>i</sub>(P)] = I[Em<sub>j</sub>(P)] x |L[R<sub>i,j</sub>]| x (1+(0,5-A))
 
 Emotions about ideals are related to the agent's ideal base which contains, at the start of the simulation, all the actions about which the agent has a praiseworthiness value to give. These ideals can be praiseworthy (their praiseworthiness value is positive) or blameworthy (their praiseworthiness value is negative). The emotions coming from these ideals are pride, shame, admiration and reproach and have the following definition:
 
@@ -386,7 +387,7 @@ Emotions about ideals are related to the agent's ideal base which contains, at t
 
 Their initial intensity is computed according to the following equation with O the openness value from the OCEAN model:
 
-I[Em<sub>i</sub>(P)] = V[Belief<sub>i</sub>(P)] x |V[Ideal<sub>i</sub>(P)]| x (1+(0,5-O))
+* I[Em<sub>i</sub>(P)] = V[Belief<sub>i</sub>(P)] x |V[Ideal<sub>i</sub>(P)]| x (1+(0,5-O))
 
 Finally, combined emotions about ideals are emotions built upon pride, shame, admiration and reproach. They appear when joy or sadness appear with an emotion about ideals. They are gratification, remorse, gratitude and anger which are defined as follows: 
 
@@ -397,27 +398,27 @@ Finally, combined emotions about ideals are emotions built upon pride, shame, ad
 
 Their initial intensity is computed according to the following equation with Em'<sub>i</sub>(P) the emotion about ideals and Em"<sub>i</sub>(P) the emotion about beliefs.
 
-I[Em<sub>i</sub>(P)] = I[Em'<sub>i</sub>(P)] x I[Em"<sub>i</sub>(P)]
+* I[Em<sub>i</sub>(P)] = I[Em'<sub>i</sub>(P)] x I[Em"<sub>i</sub>(P)]
 
 In order to keep the initial intensity of each emotion between 0 and 1, each equation is truncated between 0 an 1 if necessary.
 
 The initial decay value for each of these twenty emotions is computed according to the same equation with D<sub>elta</sub>t a time step which enables to define that an emotion does not last more than a given time: 
 
-De[Em<sub>i</sub>(P)] = N x I[Em<sub>i</sub>(P)] x D<sub>elta</sub>t
+* De[Em<sub>i</sub>(P)] = N x I[Em<sub>i</sub>(P)] x D<sub>elta</sub>t
 
 To use this automatic computation of emotion, a modeler need to activate it as shown in the GAML example below : 
 
 ```
 species miner control:simple_bdi {
-...
-bool use_emotions_architecture <- true;
-...
+    ...
+    bool use_emotions_architecture <- true;
+    ...
 }
 ```
 
 ### Social Engine
 
-When an agent already known is perceived (i.e. there is already a social link with it), the social relation with this agent is updated automatically by BEN. This update is based on the work of (Ochs, 2009) and takes the agent's cognitive mental states and emotions into account. In this section, the **automatic update of each variable of a social link** R<sub>i,j</sub>(L,D,S,F,T) by the architecture is described in details; the trust variable of the link is however not updated automatically.
+When an agent already known is perceived (i.e. there is already a social link with it), the social relationship with this agent is updated automatically by BEN. This update is based on the work of (Ochs, 2009) and takes the agent's cognitive mental states and emotions into account. In this section, the **automatic update of each variable of a social link** R<sub>i,j</sub>(L,D,S,F,T) by the architecture is described in details; the trust variable of the link is however not updated automatically.
 
 * **Liking**: according to (Ortony, 1991), the degree of liking between two agents depends on the valence (positive or negative) of the emotions induced by the corresponding agent. In the emotional model of the architecture, _joy_ and _hope_ are considered as positive emotions (_satisfaction_ and _relief_ automatically raise _joy_ with the emotional engine) while _sadness_ and _fear_ are considered as negative emotions (_fear confirmed_ and _disappointment_ automatically raise _sadness_ with the emotional engine). So, if an agent _i_ has a positive (resp. negative) emotion caused by an agent _j_, this will increase (resp. decrease) the value of appreciation in the social link from _i_ concerning _j_. 
 
@@ -425,42 +426,42 @@ Moreover, research has shown that the degree of liking is influenced by the soli
 
 The computation formula is described with the following equation with mPos the mean value of all positive emotions caused by agent _j_, mNeg the mean value of all negative emotions caused by agent _j_ and _a<sub>L</sub>_ a coefficient depending of the agent's personality, indicating the importance of emotions in the process, and which is described below.
 
-L[R<sub>i,j</sub>]=L[R<sub>i,j</sub>]+|L[R<sub>i,j</sub>]|(1-|L[R<sub>i,j</sub>]|)S[R<sub>i,j</sub>] + a<sub>L</sub> (1-|L[R<sub>i,j</sub>]|)(mPos-mNeg)
+* L[R<sub>i,j</sub>]=L[R<sub>i,j</sub>]+|L[R<sub>i,j</sub>]|(1-|L[R<sub>i,j</sub>]|)S[R<sub>i,j</sub>] + a<sub>L</sub> (1-|L[R<sub>i,j</sub>]|)(mPos-mNeg)
 
-a<sub>L</sub> = 1-N
+* a<sub>L</sub> = 1-N
 
 * **Dominance** :  (Keltner, 2001) and  (Shiota, 2004) explain that an emotion of fear or sadness caused by another agent represent an inferior status. But (Knutson, 1996) explains that perceiving fear and sadness in others increases the sensation of power over those persons. 
 
 The computation formula is described by the following equation with mSE the mean value of all negative emotions caused by agent _i_ to agent _j_, mOE the mean value of all negative emotions caused by agent _j_ to agent _i_ and _a<sub>D</sub>_ a coefficient depending on the agent's personality, indicating the importance of emotions in the process.
 
-D[R<sub>i,j</sub>]=D[R<sub>i,j</sub>] + a<sub>D</sub> (1-|D[R<sub>i,j</sub>]|)(mSE-mOE)
+* D[R<sub>i,j</sub>]=D[R<sub>i,j</sub>] + a<sub>D</sub> (1-|D[R<sub>i,j</sub>]|)(mSE-mOE)
 
-a<sub>D</sub> = 1-N
+* a<sub>D</sub> = 1-N
 
-* **Solidarity**: The solidarity represents the degree of similarity of desires, beliefs and uncertainties between two agents. In BEN, the evolution of the solidarity value depends on the ratio of similarity between the desires, beliefs and uncertainties of agent _i_ and those of agent _j_.
+* **Solidarity**: The solidarity represents the degree of similarity of desires, beliefs, and uncertainties between two agents. In BEN, the evolution of the solidarity value depends on the ratio of similarity between the desires, beliefs, and uncertainties of agent _i_ and those of agent _j_.
 To compute the similarities and oppositions between agent _i_ and agent _j_, agent _i_ needs to have beliefs about agent _j_'s cognitive mental states. Then it compares these cognitive mental states with its own to detect similar or opposite knowledge.
 
 On top of that, negative emotions tend to decrease the value of solidarity between two people. The computation formula is described by the following equation with sim the number of cognitive mental states similar between agent _i_ and agent _j_, opp the number of opposite cognitive mental states between agent _i_ and agent _j_, NbKnow the number of cognitive mental states in common between agent _i_ and agent _j_, mNeg the mean value of all negative emotions caused by agent _j_, a<sub>S1</sub> a coefficient depending of the agent's personality, indicating the importance of similarities and oppositions in the process, and a<sub>S2</sub> a coefficient depending of the agent's personality, indicating the importance of emotions in the process.
 
-S[R<sub>i,j</sub>]=S[R<sub>i,j</sub>] + S[R<sub>i,j</sub>] x (1-S[R<sub>i,j</sub>]) x (a<sub>S1</sub> (sim-opp)/(NbKnow) - a<sub>S2</sub> mNeg))
+* S[R<sub>i,j</sub>]=S[R<sub>i,j</sub>] + S[R<sub>i,j</sub>] x (1-S[R<sub>i,j</sub>]) x (a<sub>S1</sub> (sim-opp)/(NbKnow) - a<sub>S2</sub> mNeg))
 
-a<sub>S1</sub> = 1-O
+* a<sub>S1</sub> = 1-O
 
-a<sub>S2</sub> = 1-N
+* a<sub>S2</sub> = 1-N
 
 * **Familiarity**: In psychology, emotions and cognition do not seem to impact the familiarity. However, (Collins, 1994) explains that people tend to be more familiar with people whom they appreciate. This notion is modeled by basing the evolution of the familiarity value on the liking value between two agents. The computation formula is defined by the following equation.
 
-F[R<sub>i,j</sub>]=F[R<sub>i,j</sub>] x (1+L[R<sub>i,j</sub>])
+* F[R<sub>i,j</sub>]=F[R<sub>i,j</sub>] x (1+L[R<sub>i,j</sub>])
 
 The trust value is not evolving automatically in BEN, as there is no clear and automatic link with cognition or emotions. However, this value can evolve manually, especially with sanctions and rewards to social norms where the modeler can indicate a modification of the trust value during the enforcement process.
 
-To use this automatic update of social relations, a modeler need to activate it as shown in the GAML example below : 
+To use this automatic update of social relations, a modeler need to activate it as shown in the GAML example below: 
 
 ```
-species miner control:simple_bdi {
-...
-bool use_social_architecture <- true;
-...
+species miner control: simple_bdi {
+    ...
+    bool use_social_architecture <- true;
+    ...
 }
 ```
 
@@ -468,7 +469,7 @@ bool use_social_architecture <- true;
 
 The third part of the architecture is the only one mandatory as it is where the agent makes a decision. A cognitive engine can be coupled with a normative engine to chose an intention and a plan to execute. The complete engine is summed up in  the figure below:
 
-![cognitive engine](resources/images/recipes/BENcognitiveengine.png)
+![Diagram activity of cognitive engine (decision-making process) of the BEN architecture.](resources/images/recipes/BENcognitiveengine.png)
 
 The decision-making process can be divided into seven steps: 
 
@@ -481,64 +482,62 @@ The decision-making process can be divided into seven steps:
 * **Step 7**: the behavior associated with the current plan/norm is executed.
 
 
-Steps 4, 5 and 6 do not have to be deterministic; they may be probabilistic. In this case, the priority value associated to obligations, desires, plans and norms serves as a probability.
+Steps 4, 5 and 6 do not have to be deterministic; they may be probabilistic. In this case, the priority value associated with obligations, desires, plans, and norms serves as a probability.
 
 In GAML, a modeler may indicate the use of a probabilistic or deterministic cognitive engine with the variable probabilistic\_choice, as shown in the example code below: 
 
 ```
-species miner control:simple_bdi {
-...
-bool probabilistic_choice <- true;
-...
+species miner control: simple_bdi {
+    ...
+    bool probabilistic_choice <- true;
+    ...
 }
 ```
 
 ### Defining plans
 
-The modeler needs to define action plans wich are used by the cognitive engine, as explained earlier. These plans are a set of behaviors executed in a certain context in response to an intention. In BEN, a plan owned by agent _i_ is represented by **Pl<sub>i</sub>(Int,Cont,Pr,B)** with:
+The modeler needs to define action plans which are used by the cognitive engine, as explained earlier. These plans are a set of behaviors executed in a certain context in response to an intention. In BEN, a plan owned by agent _i_ is represented by **Pl<sub>i</sub>(Int,Cont,Pr,B)** with:
 
 * **Pl**: the name of the plan.
 * **Int**: the intention triggering this plan.
 * **Cont**: the context in which this plan may be applied.
-* **Pr**: a priority value used to choose between multiple plans relevant at the same time. If two plans are relevant with the same priority, one is chosen at random.
+* **Pr**: a priority value used to choose between multiple plans relevant at the same time. If two plans are relevant to the same priority, one is chosen at random.
 * **B**: the behavior, as a sequence of instructions, to execute if the plan is chosen by the agent.
 
-The context of a plan is a particular state of the world in which this plan should be considered by the agent making a decision. This feature enables to define multiple plans answering the same intention, but activated in various contexts.
+The context of a plan is a particular state of the world in which this plan should be considered by the agent making a decision. This feature enables to define multiple plans answering the same intention but activated in various contexts.
 
 Below is an example for the definition of two plans answering the same intention in different contexts in GAML: 
 
 ```
-species miner control:simple_bdi {
-...
-plan evacuationFast intention: in_shelter emotion: fearConfirmed priority:2 {
-		color <- #yellow;
-		speed <- 60 #km/#h;
-		if (target = nil or noTarget) {
-			target <- (shelter with_min_of (each.location distance_to location)).location;
-			noTarget <- false;
-		}
-		else  {
-			do goto target: target on: road_network move_weights: current_weights recompute_path: false;
-			if (target = location)  {
-				do die;
-			}		
-		}
-	}	
-	
-	plan evacuation intention: in_shelter finished_when: has_emotion(fearConfirmed){
-		color <-#darkred;
-		if (target = nil or noTarget) {
-			target <- (shelter with_min_of (each.location distance_to location)).location;
-			noTarget <- false;
-		}
-		else  {
-			do goto target: target on: road_network move_weights: current_weights recompute_path: false;
-			if (target = location)  {
-				do die;
-			}		
-		}
+species miner control: simple_bdi {
+    ...
+    plan evacuationFast intention: in_shelter emotion: fearConfirmed priority:2 {
+	color <- #yellow;
+	speed <- 60 #km/#h;
+	if (target = nil or noTarget) {
+	    target <- (shelter with_min_of (each.location distance_to location)).location;
+	    noTarget <- false;
+	} else  {
+	    do goto target: target on: road_network move_weights: current_weights recompute_path: false;
+	    if (target = location)  {
+		do die;
+	    }		
 	}
-...
+    }	
+	
+    plan evacuation intention: in_shelter finished_when: has_emotion(fearConfirmed){
+	color <-#darkred;
+	if (target = nil or noTarget) {
+	    target <- (shelter with_min_of (each.location distance_to location)).location;
+	    noTarget <- false;
+	} else  {
+	    do goto target: target on: road_network move_weights: current_weights recompute_path: false;
+	    if (target = location)  {
+		do die;
+	    }		
+	}
+    }
+    ...
 }
 ```
 
@@ -546,7 +545,7 @@ plan evacuationFast intention: in_shelter emotion: fearConfirmed priority:2 {
 
 A normative engine may be used within the cognitive engine, as it has been explained above. This normative engine means choosing an obligation as the current intention and selecting a set of actions to answer this intention. Also, the concept of social norms is modeled as a set of action answering an intention, which an agent could disobey.
 
-In BEN, this concept of a behavior which may be disobeyed is formally represented by a norm possessed by agent _i_  **No<sub>i</sub>(Int,Cont,Ob,Pr,B,Vi)** with:
+In BEN, this concept of behavior which may be disobeyed is formally represented by a norm possessed by agent _i_  **No<sub>i</sub>(Int,Cont,Ob,Pr,B,Vi)** with:
 
 * **No**: the name of the norm.
 * **Int**: the intention which triggers this norm.
@@ -559,54 +558,55 @@ In BEN, this concept of a behavior which may be disobeyed is formally represente
 In GAML, a norm is defined as follows: 
 
 ```
-species miner control:simple_bdi {
-...
+species miner control: simple_bdi {
+    ...
 //this first norm answer an intention coming from an obligation
-norm doingJob obligation:has_gold finished_when: has_belief(has_gold) threshold:thresholdObligation{
-		if (target = nil) {
-			do add_subintention(has_gold,choose_goldmine, true);
-			do current_intention_on_hold();
+    norm doingJob obligation:has_gold finished_when: has_belief(has_gold) threshold:thresholdObligation{
+        if (target = nil) {
+	    do add_subintention(has_gold,choose_goldmine, true);
+	    do current_intention_on_hold();
+        } else {
+	    do goto target: target ;
+	    if (target = location)  {
+		goldmine current_mine<- goldmine first_with (target = each.location);
+		if current_mine.quantity > 0 {
+		    gold_transported <- gold_transported+1;
+	 	    do add_belief(has_gold);
+		    ask current_mine {quantity <- quantity - 1;}	
 		} else {
-			do goto target: target ;
-			if (target = location)  {
-				goldmine current_mine<- goldmine first_with (target = each.location);
-				if current_mine.quantity > 0 {
-					gold_transported <- gold_transported+1;
-				 	do add_belief(has_gold);
-					ask current_mine {quantity <- quantity - 1;}	
-				} else {
-					do add_belief(new_predicate(empty_mine_location, ["location_value"::target]));
-					do remove_belief(new_predicate(mine_at_location, ["location_value"::target]));
-				}
-				target <- nil;
-			}
-		}	
-	}
+		    do add_belief(new_predicate(empty_mine_location, ["location_value"::target]));
+		    do remove_belief(new_predicate(mine_at_location, ["location_value"::target]));
+		}
+		target <- nil;
+	    }
+	}	
+    }
 
 //this norm may be seen as a "social norm" as it answers an intention not coming from an obligation but may be disobeyed
-norm share_information intention:share_information threshold:thresholdNorm instantaneous: true{
-		list<miner> my_friends <- list<miner>((social_link_base where (each.liking > 0)) collect each.agent);
-		loop known_goldmine over: get_beliefs_with_name(mine_at_location) {
-			ask my_friends {
-				do add_belief(known_goldmine);
-			}
-		}
-		loop known_empty_goldmine over: get_beliefs_with_name(empty_mine_location) {
-			ask my_friends {
-				do add_belief(known_empty_goldmine);
-			}
-		}
-		
-		do remove_intention(share_information, true); 
+    norm share_information intention:share_information threshold:thresholdNorm instantaneous: true{
+	list<miner> my_friends <- list<miner>((social_link_base where (each.liking > 0)) collect each.agent);
+	loop known_goldmine over: get_beliefs_with_name(mine_at_location) {
+	    ask my_friends {
+		do add_belief(known_goldmine);
+	    }
 	}
-...
+	loop known_empty_goldmine over: get_beliefs_with_name(empty_mine_location) {
+	    ask my_friends {
+		do add_belief(known_empty_goldmine);
+	    }
+	}
+		
+	do remove_intention(share_information, true); 
+    }
+    ...
 }
 ```
 
 ## Dynamic knowledge
+
 The final part of the architecture is used to create a temporal dynamic to the agent's behavior, useful in a simulation context. To do so, this module automatically degrades mental states and emotions and updates the status of each norm.
 
-The **degradation of mental states** consists in reducing their lifetime. When the lifetime is null, the mental state is removed from its base. The **degradation of emotions** consists in reducing the intensity of each emotion stored by its decay value. When the intensity of an emotion is null, the emotion is removed from the emotional base.
+The **degradation of mental states** consists of reducing their lifetime. When the lifetime is null, the mental state is removed from its base. The **degradation of emotions** consists of reducing the intensity of each emotion stored by its decay value. When the intensity of an emotion is null, the emotion is removed from the emotional base.
 
 In GAML, if a mental state has a lifetime value or if an emotion has an intensity and a decay value, this degradation process is done automatically.
 
@@ -616,6 +616,7 @@ These last steps enable the agent's behavior's components to automatically evolv
 
 
 ## Conclusion
+
 The BEN architecture is already implemented in GAMA and may be accessed by adding the simple_bdi control architecture to the definition of a species.
 
 A tutorial may be found with the [BDI Tutorial](BDIAgents).
