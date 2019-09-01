@@ -101,7 +101,7 @@ experiment MyTest type: test autorun: true { }
 
 In this example, the defined action, `isGreater`, returns `true` if a parameter `p1` is greater than a parameter `p2` and `false` if not. So to test it, we declare a unit test using `test` and add inside several `assert` statements. For instance, `assert isGreater(5, 6) = false;` will return `true` if the result of `isGreater(5, 6)` is really false and `false` if not. So, if the action `isGreater` is well-defined, it should return `false`. Considering that "greater" and "greater and equal" should be two different functions, we add a test to check that `isGreater` does not return true in case of equality of its 2 operands. In this case, as the action is not-well implemented the test fails. 
 
-The following picture illustrates the GUI dashboard for unit tests. 
+The following picture illustrates the GUI dashboard for unit tests, showing for each test and even each assert whether it passes or fails. Clicking on the button will display in the GAML editor the code line.
 
 ![Interface for unit tests execution.](resources/images/recipes/unit_tests_isgreater.png)
 
