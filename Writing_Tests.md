@@ -38,7 +38,8 @@ With the above statements, the modeler states the `1+1` is equal to `2`, `isGrea
 
 `assert` can be used in any behavior statement (as an example in a `reflex`, a `state` or in a `test`. Note that, if they are written outside of a `test` and that the test is not fulfilled, then an exception is thrown during their execution.
 
-As an example, the following model throws the exception: `Assert failed 3>4.`.
+As an example, the following model throws the exception: `Assert failed 3>4` (as obviously 3 is not greater than 4 and that the GAML `>` operator is properly implemented on this case).
+
 ```
 model NewModel
 
@@ -77,129 +78,124 @@ global {
 }
 
 species test_agent {
-    action isGreater (int p1, int p2) {
-	if (p1 > p2) {
+    bool isGreater (int p1, int p2) {
+	if (p1 >= p2) {
 	    return true;
 	} else {
 	    return false;
 	}
     }
 
-    test {
+    test testsOK {
 	assert isGreater(5, 6) = false;
-	assert isGreater(6, 6) = false;
 	assert isGreater(6, 5) = true;
     }
+    
+    test failingTests {
+	assert ! isGreater(6, 6);
+    }        
 }
 
 experiment MyTest type: test autorun: true { }
 ````
 
-In this example, the defined action, `isGreater`, returns `true` if a parameter `p1` is greater than a parameter `p2` and `false` if not. So to test it, we declare a unit test by `test`. This is done by mean of the statement `assert`. For instance, `assert isGreater(5, 6) = false;` will return `true` if really the result of `isGreater(5, 6)` is false and `false` if not. So, if the action `isGreater` is well defined, it should return `false`. 
+In this example, the defined action, `isGreater`, returns `true` if a parameter `p1` is greater than a parameter `p2` and `false` if not. So to test it, we declare a unit test using `test` and add inside several `assert` statements. For instance, `assert isGreater(5, 6) = false;` will return `true` if the result of `isGreater(5, 6)` is really false and `false` if not. So, if the action `isGreater` is well-defined, it should return `false`. Considering that "greater" and "greater and equal" should be two different functions, we add a test to check that `isGreater` does not return true in case of equality of its 2 operands. In this case, as the action is not-well implemented the test fails. 
 
-It is also possible to write a test in the `experiment`. Let's consider the following GAML code, which aims to test several GAML operators, related to the graphs:
+The following picture illustrates the GUI dashboard for unit tests. 
+
+![Interface for unit tests execution.](resources/images/recipes/unit_tests_isgreater.png)
+
+## Use of the `setup` statement
+
+In a species where we want to execute several tests, it is common to want to have the same initial states, in order to prevent the previous tests to have modified the tested object and thus altering the unit test results. To this purpose, we can add the `setup` statement in the species and use it to set the expected initial state of the object to be tested. It will be called before every `test`.
+
+As an example, in the following model, we want to test the operator `translated_by` and `translated_to` on a point. As each of them will modify the point object to be tested, wed add a `setup` to reinitialize it.
+
+```
+model TestModel
+
+global {
+    geometry loc <- {0,0};
+	
+    setup {
+	loc <- {0,0};	
+    }
+
+    test translate_to {
+	loc <- loc translated_to {10,10};
+	loc <- loc translated_to {10,10};
+	assert loc.location = {10,10};
+    }
+	
+    test translated_by {
+	loc <- loc translated_by {10,10};
+	loc <- loc translated_by {10,10};
+	assert loc.location = {20,20};
+    }
+}
+
+experiment MyTest type: test autorun: true { }
+```
+
+
+## The test experiment
+
+It is also possible to write tests in the `experiment`. The main idea is here to totally separate the model and its tests. 
+As an example let's consider the following GAML code, which aims to test several GAML operators, related to the graph datatype:
 
 ````
 model TestGraphs
 
 global {
-	graph the_graph;
+    graph the_graph;
 
-	init {
-		int i <- 10;
-		create node_agent number: 7 {
-			location <- {i, i + ((i / 10) mod 2) * 10};
-			i <- i + 10;
-		}
-
-		the_graph <- as_distance_graph(node_agent, 30.0);
+    init {
+	int i <- 10;
+	create node_agent number: 7 {
+	    location <- {i, i + ((i / 10) mod 2) * 10};
+	    i <- i + 10;
 	}
 
+	the_graph <- as_distance_graph(node_agent, 30.0);
+    }
 }
 
 species edge_agent {
-
-	aspect default {
-		draw shape color: #black;
-	}
-
+    aspect default {
+	draw shape color: #black;
+    }
 }
 
 species node_agent {
-
-	init {
+    aspect default {
+	draw circle(1) color: #red;
+	loop neigh over: the_graph neighbors_of self {
+	    draw line([self.location, agent(neigh).location]) color: #black;
 	}
-
-	aspect default {
-		draw circle(1) color: #red;
-		loop neigh over: the_graph neighbors_of self {
-			draw line([self.location, agent(neigh).location]) color: #black;
-		}
-
-	}
-
+    }
 }
 
 experiment loadgraph type: gui {
-	output {
-		display map type: opengl {
-			species edge_agent;
-			species node_agent;
-		}
-
+    output {
+	display map type: opengl {
+	    species edge_agent;
+	    species node_agent;
 	}
-
+    }
 }
 
 experiment MyTest type: test autorun: true {
-	setup {
-	/** Insert any initialization to run before each of the tests */
-	}
-
-	test "MyFirstTest" {
-		write the_graph;
-		write (node_agent[2]);
-		write ("Degrees");
-		write (the_graph in_degree_of (node_agent[2]));
-		write (the_graph out_degree_of (node_agent[2]));
-		write (the_graph degree_of (node_agent[2]));
-		assert the_graph in_degree_of (node_agent[2]) = 4;
-		write (the_graph out_degree_of (node_agent[2]));
-		assert the_graph out_degree_of (node_agent[2]) = 4;
-		assert the_graph degree_of (node_agent[2]) = 8;
-		write ("out_edges_of");
-		write (the_graph out_edges_of (node_agent[2]));
-		write (the_graph in_edges_of (node_agent[2]));
-		assert length(the_graph out_edges_of (node_agent[2])) = 4;
-		write ("neighbors of node");
-		write (the_graph neighbors_of (node_agent[2]));
-		assert length(the_graph neighbors_of (node_agent[2])) = 8;
-		assert length(remove_duplicates(the_graph neighbors_of (node_agent[2]))) = 4;
-		write (the_graph predecessors_of (node_agent[2]));
-		assert length(the_graph predecessors_of (node_agent[2])) = 4;
-		write (the_graph successors_of (node_agent[2]));
-		assert length(the_graph successors_of (node_agent[2])) = 4;
-		point node8 <- {50.0, 50.0};
-		write (the_graph add_node (node8));
-		write (node_agent[4] remove_node_from (the_graph));
-		write ("");
-		write ("Contains edges");
-		write (the_graph contains_vertex (node_agent[2]));
-		assert the_graph contains_vertex (node_agent[2]);
-		write (the_graph contains_edge (link(node_agent[2], node_agent[5])));
-		write (the_graph contains_edge (link(node_agent[2], node_agent[4])));
-		write (the_graph contains_edge (link(node_agent[2], node_agent[3])));
-		assert the_graph contains_edge (link(node_agent[2], node_agent[5])) = false;
-		assert the_graph contains_edge (link(node_agent[2], node_agent[3]));
-		write (the_graph contains_vertex (node_agent[4]));
-		assert the_graph contains_vertex (node_agent[4]) = false;
-		write (the_graph source_of (link(node_agent[2], node_agent[3])));
-		assert the_graph source_of (link(node_agent[2], node_agent[3])) = node_agent[2];
-		assert the_graph target_of (link(node_agent[2], node_agent[3])) = node_agent[3];
-	}
-
+    test "MyFirstTest" {
+	write the_graph;
+	write (node_agent[2]);
+	write ("Degrees");
+	write (the_graph in_degree_of (node_agent[2]));
+	write (the_graph out_degree_of (node_agent[2]));
+	write (the_graph degree_of (node_agent[2]));
+	assert the_graph in_degree_of (node_agent[2]) = 4;
+	write (the_graph out_degree_of (node_agent[2]));
+	assert the_graph out_degree_of (node_agent[2]) = 4;
+	assert the_graph degree_of (node_agent[2]) = 8;
+    }
 }
-
-
 ````
-
