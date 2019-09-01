@@ -216,22 +216,24 @@ The first process in this perception consists of **adding beliefs** about the wo
 In GAML, the _focus_ statement eases the use of this process. Below is an example that adds a belief and an uncertainty with the focus statement during a perception: 
 
 ```
-perceive target:fireArea in: 10{
-	focus id:"fireLocation" var:location strength:10.0;
-        //is equivalent to ask myself {do add_belief(new_predicate("fireLocation",["location_value"::myself.location],10.0);}
-	focus id:"hazardLocation" var:location strength:1.0 is_uncertain:true;
-        //is equivalent to ask myself {do add_uncertainty(new_predicate("hazardLocation",["location_value"::myself.location],1.0);}
+perceive target: fireArea in: 10{
+    focus id:"fireLocation" var:location strength:10.0;
+    //is equivalent to ask myself {do add_belief(new_predicate("fireLocation",["location_value"::myself.location],10.0);}
+    focus id:"hazardLocation" var:location strength:1.0 is_uncertain:true;
+    //is equivalent to ask myself {do add_uncertainty(new_predicate("hazardLocation",["location_value"::myself.location],1.0);}
 }
 ```
 
 The **emotional contagion** enables the agent to update its emotions according to the emotions of other agents perceived. The modeler has to indicate the emotion triggering the contagion, the emotion created in the perceiving agent and the threshold of this contagion; the charisma (Ch) and receptivity (R) values are automatically computed as explained previously. The contagion from agent _i_ to agent _j_ occurs only if _Ch<sub>i</sub> x R<sub>j</sub>_ is superior or equal to the threshold, which value is 0.25 by default. Then, the presence of the trigger emotion in the perceived agent is checked in order to create the emotion indicated.
 
-The intensity and decay value of the emotion acquired by contagion are automaticaly computed. 
+The intensity and decay value of the emotion acquired by contagion are automatically computed. 
 
 * If Em<sub>j</sub>(P) already exists: 
   * _I[Em<sub>j</sub>(P)] = I[Em<sub>j</sub>(P)] + I[Em<sub>i</sub>(P)] x Ch<sub>i</sub> x R<sub>j</sub>_ 
-  * _De[Em<sub>j</sub>(P)] = De[Em<sub>i</sub>(P)] pEm<sub>i</sub>(P)] > I[Em<sub>j</sub>(P)]_ or _De[Em<sub>j</sub>(P)] = De[Em<sub>j</sub>(P)] if I[Em<sub>j</sub>(P)] > I[Em<sub>i</sub>(P)]_. 
-
+  * if _pEm<sub>i</sub>(P)] > I[Em<sub>j</sub>(P)]_: 
+    * _De[Em<sub>j</sub>(P)] = De[Em<sub>i</sub>(P)]_  
+  * if _I[Em<sub>j</sub>(P)] > I[Em<sub>i</sub>(P)]_:
+    * _De[Em<sub>j</sub>(P)] = De[Em<sub>j</sub>(P)]_
 * If Em<sub>j</sub>(P) does not already exist: 
   * _I[Em<sub>j</sub>(P)] = I[Em<sub>i</sub>(P)] x Ch<sub>i</sub> x R<sub>j</sub>_ 
   * _De[Em<sub>j</sub>(P)] = De[Em<sub>i</sub>(P)]_.
