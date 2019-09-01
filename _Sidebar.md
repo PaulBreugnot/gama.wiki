@@ -66,7 +66,7 @@
   2. [Defining Equations](Equations)
 
 ## [Recipes](Recipes)
-1. [Manipulate OSM Datas](ManipulateOSMDatas)
+1. [Manipulate OSM Data](ManipulateOSMDatas)
 2. [Diffusion](Diffusion)
 3. [Using Database](UsingDatabase)
 4. [Calling R](CallingR)
