@@ -3,23 +3,23 @@
 
 ## Introduction to BEN
 
-BEN (Behavior with Emotions and Norms) is an agent architecture providing social agents with cognition, emotions, emotional contagion, personality, social relations, and norms. This work has been done during the PhD of Mathieu Bourgais, funded by the ANR ACTEUR.
+BEN (Behavior with Emotions and Norms) is an agent architecture providing social agents with cognition, emotions, emotional contagion, personality, social relations, and norms. This work has been done during the Ph.D. of Mathieu Bourgais, funded by the ANR ACTEUR.
 
-The BEN architecture is accessible in GAMA through the use of the simple_bdi architecture when defining agents. This page indicates the theoretical running of BEN as well as the practicle way it has been implemented in GAMA.
+The BEN architecture is accessible in GAMA through the use of the `simple_bdi` architecture when defining agents. This page indicates the theoretical running of BEN as well as the practical way it has been implemented in GAMA.
 
-This page features all the descriptions for the running of the BEN architecture. This page is updated with the version of BEN implemented in GAMA. To get more details on its implementation in GAMA, see operators related to BDI, BDI tutorials or GAML References/build-in architecture/BDI.
+This page features all the descriptions for the running of the BEN architecture. This page is updated with the version of BEN implemented in GAMA. To get more details on its implementation in GAMA, see [operators related to BDI](OperatorsAA#bdi), [BDI tutorial](BDIAgents) or [BDI built-in architecture reference](BuiltInArchitectures#simple_bdi).
 
 ## The BEN architecture
 
 The BEN Architecture used by agents to make a decision at each time step is represented by the image right below: 
 
-![architectureBEN](resources/images/recipes/BEN2019Angl.png)
+![Architecture of the BEN architecture.](resources/images/recipes/BEN2019Angl.png)
 
 Each social agent has its own instance of the BEN architecture to make a decision. The architecture is composed of 4 main parts connected to the agent's knowledge bases, seated on the agent's personnality. Each part is made up of processes that are automatically computed (in blue) or which need to be manually defined by the modeler (in pink). Some of these processes are mandatory (in solid line) and some others are optional (in dotted line). This modularity enables each modeler to only use components that seem pertinent to the studied situation without creating heavy and useless computations.
 
 The Activity diagram bellow shows the order in which each module and each process is activated. The rest of this page explains in details how each process from each module works and what is the difference between the theoretical architecture and its implementation.
 
-![activityDiagram](resources/images/recipes/BENactivity2019.png)
+![Activity diagram illustrating the activation order of the BEN architecture.](resources/images/recipes/BENactivity2019.png)
 
 ## Predicates, knowledge and personality
 
@@ -27,7 +27,7 @@ In BEN, an agent represents its environment through the concept of predicates.
 
 A predicate represents information about the world. This means it may represent a situation, an event or an action, depending on the context. As the goal is to create behaviors for agents in a social environment, that is to say taking actions performed by other agents into account with facts from the environment in the decision making process, an information _P_ caused by an agent _j_ with an associated list of value _V_ is represented by **P<sub>j</sub>(V)**. A predicate **P** represents an information caused by any or none agent, with no particular value associated. The opposite of a predicate _P_ is defined as **not P**.
 
-In GAML, the simple_bdi architecture adds a new type called _predicate_ which is made of a name (mandatory), a map of values (optional) an agent causing it (optional) and a truth value (optional, by default at true). To manipulate these predicates, there are operators like **set_agent_cause**, **set_truth**, **with_values** and **add_values** to modify the corresponding attribute of a given predicate (with_value chages all the map of values while add_values enables to add a new value without changing the rest of the map). These values can be accessed with operators **get_agent_cause**, **get_truth**, **get_values**. An operator **not** is also edfine for predicates.
+In GAML, the simple_bdi architecture adds a new type called _predicate_ which is made of a name (mandatory), a map of values (optional) an agent causing it (optional) and a truth value (optional, by default at true). To manipulate these predicates, there are operators like **`set_agent_cause`**, **`set_truth`**, **`with_values`** and **`add_values`** to modify the corresponding attribute of a given predicate (`with_values` changes all the map of values while `add_values` enables to add a new value without changing the rest of the map). These values can be accessed with operators **`get_agent_cause`**, **`get_truth`**, **`get_values`**. An operator **`not`** is also defined for predicates.
 
 Below is an example of how to define predicates in GAML: 
 
@@ -51,7 +51,7 @@ Through the architecture, an agent manipulates cognitive mental states to make a
 
 A cognitive mental state with no particular value and no particular lifetime is written **M<sub>i</sub>(PMEm)**. **Val[M<sub>i</sub>(PMEm)]** represents the value attached to a particular cognitive mental state and **Li[M<sub>i</sub>(PMEm)]** represents its lifetime.
 
-The cognitive part of BEN is based on the BDI paradigm \cite{bratman1987Intentions} in which agents have a belief base, a desire base and an intention base to store the cognitive mental states about the world. In order to connect cognition with other social features, the architecture outlines a total of 6 different modalities which are defined as follows:
+The cognitive part of BEN is based on the BDI paradigm (Bratman, 1987) in which agents have a belief base, a desire base and an intention base to store the cognitive mental states about the world. In order to connect cognition with other social features, the architecture outlines a total of 6 different modalities which are defined as follows:
 
 * **Belief**: represents what the agent knows about the world. The value attached to this mental state indicates the strength of the belief.
 * **Uncertainty**: represents an uncertain information about the world. The value attached to this mental state indicates the importance of the uncertainty.
@@ -60,8 +60,8 @@ The cognitive part of BEN is based on the BDI paradigm \cite{bratman1987Intentio
 * **Ideal**: represents an information socially judged by the agent. The value attached to this mental state indicates the praiseworthiness value of the ideal about P. It can be positive (the ideal about P is praiseworthy) or negative (the ideal about P is blameworthy).
 * **Obligation**: represents a state of the world the agent has to achieve. The value attached to this mental state indicates the priority of the obligation.
 
-In GAML, mental states are manipulated thanks to add, remove and get actions related to each modality: **add_belief**, **remove_belief**, **get_belief**, **add_desire**, **remove_desire** ...
-Then, operators enables to acces or modify each attribute of a given mental state: **get_predicate**, **set_predicate**, **get_strength**, **set_strength**, **get_lifetime**, **set_lifetime**, etc.
+In GAML, mental states are manipulated thanks to add, remove and get actions related to each modality: **`add_belief`**, **`remove_belief`**, **`get_belief`**, **`add_desire`**, **`remove_desire`** ...
+Then, operators enables to acces or modify each attribute of a given mental state: **`get_predicate`**, **`set_predicate`**, **`get_strength`**, **`set_strength`**, **`get_lifetime`**, **`set_lifetime`**, etc.
 
 Below is an exemple of code in GAML concerning cognitive mental states: 
 
@@ -85,9 +85,9 @@ Thus, an emotion is represented by **Em<sub>i</sub>(P,Ag,I,De)** with the follow
 * **I**: the intensity of the emotion.
 * **De**: the decay withdrawal from the emotion's intensity at each time step.
 
-An emotion with any intensity and any decay is represented by \textbf{Em$_{i}$(P,Ag)} and an emotion caused by any agent is written **{Em<sub>i</sub>(P)**. **I[Em<sub>i</sub>(P,Ag)]** stands for the intensity of a particular emotion and **De[Em<sub>i</sub>(P,Ag)]** stands for its decay value.
+An emotion with any intensity and any decay is represented by **Em<sub>i</sub>(P,Ag)** and an emotion caused by any agent is written **Em<sub>i</sub>(P)**. **I[Em<sub>i</sub>(P,Ag)]** stands for the intensity of a particular emotion and **De[Em<sub>i</sub>(P,Ag)]** stands for its decay value.
 
-In GAML, emotions are manipulated thanks to add_emotion, remove_emotion and get_emotion actions and attributes of an emotion are manipulated with set and get operators (set_intensity, set_about, set_decay, set_agent_cause, get_intensity, get_about, get_decay, get_agent_cause)
+In GAML, emotions are manipulated thanks to **`add_emotion`**, **`remove_emotion`** and **`get_emotion`** actions and attributes of an emotion are manipulated with set and get operators (**`set_intensity`**, **`set_about`**, **`set_decay`**, **`set_agent_cause`**, **`get_intensity`**, **`get_about`**, **`get_decay`**, **`get_agent_cause`**).
 
 Below is an exemple of code in GAML concerning cognitive mental states: 
 
@@ -102,7 +102,7 @@ reflex testEmotion{
 
 ### Social relations
 
-As people create social relations when living with other people and change their behavior based on these relationships, the BEN architecture makes it possible to describe social relations in order to use them in agents' behavior. Based on the research carried out by Svennevig (2000), a social relation is described by using a finite set of variables. Svennevig identifies a minimal set of four variables : liking, dominance, solidarity and familiarity. A trust variable is added to interact with the enforcement of social norms. Therefore, in BEN, a social relation between agent _i_ and agent _j_ is expressed as **R<sub>i,j</sub>(L,D,S,F,T)** with the following elements:
+As people create social relations when living with other people and change their behavior based on these relationships, BEN architecture makes it possible to describe social relations in order to use them in agents' behavior. Based on the research carried out by (Svennevig, 2000), a social relation is described by using a finite set of variables. Svennevig identifies a minimal set of four variables: liking, dominance, solidarity, and familiarity. A trust variable is added to interact with the enforcement of social norms. Therefore, in BEN, a social relation between agent _i_ and agent _j_ is expressed as **R<sub>i,j</sub>(L,D,S,F,T)** with the following elements:
 
 * **R**: the identifier of the social relation.
 * **L**: a real value between -1 and 1 representing the degree of liking with the agent concerned by the link. A value of -1 indicates that agent _j_ is hated, a value of 1 indicates that agent _j_ is liked.
@@ -141,14 +141,14 @@ In GAML, these variables are build-in attributes of agents using the simple_bdi 
 
 ```
 species miner control:simple_bdi {
-...
-bool use_personality <- true;
-float openness <- 0.1;
-float conscientiousness <- 0.2;
-float extroversion <- 0.3;
-float agreeableness <- 0.4;
-float neurotism <- 0.5;
-...
+    ...
+    bool use_personality <- true;
+    float openness <- 0.1;
+    float conscientiousness <- 0.2;
+    float extroversion <- 0.3;
+    float agreeableness <- 0.4;
+    float neurotism <- 0.5;
+    ...
 }
 ```
 
@@ -162,35 +162,33 @@ With BEN, the agent has variables related to some of the social features. The id
 
 With the cognition, the agent has two parameters representing the probability to randomly remove the current plan or the current intention in order to check whether there could be a better plan or a better intention in the current context. These two values are connected to the consciousness components of the OCEAN model as it describes the tendency of the agent to prepare its actions (with a high value) or act impulsively (with a low value).
 
-Probability Keeping Plans = C<sup>1/2<sup>
-
-Probability Keeping Intentions = C<sup>1/2<sup>
+* Probability Keeping Plans = C<sup>1/2<sup>
+* Probability Keeping Intentions = C<sup>1/2<sup>
 
 For the emotional contagion, the process (presented later) requires charisma (Ch) and emotional receptivity (R) to be defined for each agent. In BEN, charisma is related to the capacity of expression, which is related to the extroversion of the OCEAN model, while the emotional receptivity is related to the capacity to control the emotions, which is expressed with the neurotism value of OCEAN.
 
-Ch = E 
+* Ch = E 
+* R = 1 - N
 
-R = 1-N
+With the concept of norms, the agent has a value of obedience between 0 and 1, which indicates its tendency to follow laws, obligations, and norms. According to research in psychology, which tried to explain the behavior of people participating in a recreation of the Milgram's experiment (Begue, 2015), obedience is linked with the notions of consciousness and agreeableness which gives the following equation:
 
-With the concept of norms, the agent has a value of obedience between 0 and 1, which indicates its tendency to follow laws, obligations and norms. According to research in psychology, which tried to explain the behavior of people participating in a recreation of the Milgram's experiment (Begue, 2015), obedience is linked with the notions of consciousness and agreeableness which gives the following equation:
-
-obedience = ((C+A)/2)<sup>1/2</sup>
+* obedience = ((C+A)/2)<sup>1/2</sup>
 
 With the same idea, all the parameters required by each process are linked to the OCEAN model.
 
 If a modeler wants to put a different value to one of these variables, he/she just need to indicate a new value manualy. For the probability to keep the current plan and the probability to keep the current intention, he/she also has to indicates it with a particular boolean value, as shown in the GAML example below: 
 
 ```
-species miner control:simple_bdi {
-...
-bool use_personality <- true;
-bool use_persistence <- true;
-float plan_persistence <- 0.3;
-float intention_persistence <- 0.4;
-float obedience <- 0.2;
-float charisma <- 0.3
-float receptivity <- 0.6;
-...
+species miner control: simple_bdi {
+    ...
+    bool use_personality <- true;
+    bool use_persistence <- true;
+    float plan_persistence <- 0.3;
+    float intention_persistence <- 0.4;
+    float obedience <- 0.2;
+    float charisma <- 0.3
+    float receptivity <- 0.6;
+    ...
 }
 ```
 
@@ -201,12 +199,12 @@ The first step of BEN is the perception of the environment. This module is used 
 Below is an example of code to define a perception in GAML: 
 
 ```
-perceive target:fireArea in: 10{
-	...
+perceive target: fireArea in: 10{
+    ...
 }
 ```
 
-The first process in this perception consists in **adding beliefs** about the world. During this phase, information from the environment is transformed into predicates which are included in beliefs or uncertainties and then added to the agent's knowledge bases. This process enables the agent to update its knowledge about the world. From the modeler's point of view, it is only necessary to specify which information is transformed into which predicate. The addition of a belief _Belief<sub>A</sub>(X)_ triggers multiple processes : 
+The first process in this perception consists of **adding beliefs** about the world. During this phase, information from the environment is transformed into predicates which are included in beliefs or uncertainties and then added to the agent's knowledge bases. This process enables the agent to update its knowledge about the world. From the modeler's point of view, it is only necessary to specify which information is transformed into which predicate. The addition of a belief _Belief<sub>A</sub>(X)_ triggers multiple processes : 
 
 * it removes _Belief<sub>A</sub>(not X)_.
 * it removes _Intention<sub>A</sub>(X)_.
@@ -230,9 +228,13 @@ The **emotional contagion** enables the agent to update its emotions according t
 
 The intensity and decay value of the emotion acquired by contagion are automaticaly computed. 
 
-If Em<sub>j</sub>(P) already exists : _I[Em<sub>j</sub>(P)] = I[Em<sub>j</sub>(P)] + I[Em<sub>i</sub>(P)] x Ch<sub>i</sub> x R<sub>j</sub>_ and _De[Em<sub>j</sub>(P)] = De[Em<sub>i</sub>(P)] if I[Em<sub>i</sub>(P)] > I[Em<sub>j</sub>(P)]_ or _De[Em<sub>j</sub>(P)] = De[Em<sub>j</sub>(P)] if I[Em<sub>j</sub>(P)] > I[Em<sub>i</sub>(P)]_. 
+* If Em<sub>j</sub>(P) already exists: 
+  * _I[Em<sub>j</sub>(P)] = I[Em<sub>j</sub>(P)] + I[Em<sub>i</sub>(P)] x Ch<sub>i</sub> x R<sub>j</sub>_ 
+  * _De[Em<sub>j</sub>(P)] = De[Em<sub>i</sub>(P)] pEm<sub>i</sub>(P)] > I[Em<sub>j</sub>(P)]_ or _De[Em<sub>j</sub>(P)] = De[Em<sub>j</sub>(P)] if I[Em<sub>j</sub>(P)] > I[Em<sub>i</sub>(P)]_. 
 
-If Em<sub>j</sub>(P) does not already exist : _I[Em<sub>j</sub>(P)] = I[Em<sub>i</sub>(P)] x Ch<sub>i</sub> x R<sub>j</sub>_ and _De[Em<sub>j</sub>(P)] = De[Em<sub>i</sub>(P)]_.
+* If Em<sub>j</sub>(P) does not already exist: 
+  * _I[Em<sub>j</sub>(P)] = I[Em<sub>i</sub>(P)] x Ch<sub>i</sub> x R<sub>j</sub>_ 
+  * _De[Em<sub>j</sub>(P)] = De[Em<sub>i</sub>(P)]_.
 
 In GAML, _emotional\_contagion_ statement helps to define an emotional contagion during a perception, as shown below: 
 
