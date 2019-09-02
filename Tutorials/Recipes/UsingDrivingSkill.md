@@ -10,17 +10,17 @@ The use of the advanced driving skill requires to use 3 skills:
 
 * **Advanced driving skill**: dedicated to the definition of the driver species. It provides the driver agents with variables and actions allowing to move an agent on a graph network and to tune its behavior.
 * **Road skill**: dedicated to the definition of roads. It provides the road agents with variables and actions allowing to registers agents on the road.
-* **RoadNode skill**: dedicated to the definition of nodes. It provides the node agents with variables allowing to take into account the intersection of roads and the traffic signals.
+* **Road node skill**: dedicated to the definition of nodes. It provides the node agents with variables allowing to take into account the intersection of roads and the traffic signals.
 
 ## Table of contents 
 
 * [Advanced Driving Skill](#advanced-driving-skill)
-  * [Structure of the network: road and roadNode skills](#structure-of-the-network-road-and-roadnode-skills)
+  * [Structure of the network: road and road node skills](#structure-of-the-network-road-and-road-node-skills)
   * [Advanced driving skill](#advanced-driving-skill)
   * [Application example](#application-example)
 
 
-## Structure of the network: road and roadNode skills
+## Structure of the network: road and road_node skills
 
 The advanced driving skill is versatile enough to be usable with most of classic road GIS data, in particular, OSM data. We use a classic format for the roads and nodes. Each road is a polyline composed of road sections (segments). Each road has a target node and a source node. Each node knows all its input and output roads. A road is considered as directed. For bidirectional roads, 2 roads have to be defined corresponding to both directions. Each road will be the **`linked_road`** of the other. Note that for some GIS data, only one road is defined for bidirectional roads, and the nodes are not explicitly defined. In this case, it is very easy, using the GAML language, to create the reverse roads and the corresponding nodes (it only requires a few lines of GAML).
 
@@ -48,7 +48,7 @@ It provides as well the road agents with read-only variables:
 
 
 
-The **roadNode skill** (`skill_road_node`) provides the road node agents with several variables that will define the road node properties:
+The **road node skill** (`skill_road_node`) provides the road node agents with several variables that will define the road node properties:
 
 * **`roads_in`**: list of road agents; the list of road agents that have this node for target node.
 * **`roads_out`**: list of road agents; the list of road agents that have this node for source node.
@@ -56,7 +56,7 @@ The **roadNode skill** (`skill_road_node`) provides the road node agents with se
 * **`priority_roads`**: list of road agents: the list of priority roads.
 
 
-It provides as well the road agents with one read only variable:
+It provides as well the road agents with one read-only variable:
 
 * **`block`**: map: key: driver agent, value: list of road agents; the list of driver agents blocking the node, and for each agent, the list of concerned roads.
 
@@ -139,21 +139,21 @@ We propose a simple model to illustrate the driving skill. We define a driver sp
 The following code shows the definition of species to represent the road infrastructure:
 ```
 species road skills: [skill_road] { 
-  string oneway;
+    string oneway;
 }
 
 species road_node skills: [skill_road_node] {
-  bool is_traffic_signal;
-  int time_to_change <- 100;
-  int counter <- rnd (time_to_change) ;
+    bool is_traffic_signal;
+    int time_to_change <- 100;
+    int counter <- rnd (time_to_change) ;
 	
-  reflex dynamic when: is_traffic_signal {
-    counter <- counter + 1;
-    if (counter >= time_to_change) { 
-      counter <- 0;
-      stop[0] <-empty(stop[0])? roads_in : [];
-    } 
-  }
+    reflex dynamic when: is_traffic_signal {
+        counter <- counter + 1;
+        if (counter >= time_to_change) { 
+            counter <- 0;
+            stop[0] <- empty(stop[0])? roads_in : [];
+        } 
+    }
 }
 ```
 
@@ -163,7 +163,7 @@ In order to use our driving skill, we just have to add the `skill_road_node` to 
 * **`time_to_change`**: integer; represents for the traffic lights the time to pass from the red light to the green light (and vice versa).
 * **`counter`**: integer; number of simulation steps since the last change of light color (used by the traffic light nodes).
 
-In addition, we defined for the **road_node** species a reflex (behavior) called **`dynamic`** that will be activated only for traffic light nodes and that will increment the `counter` value. If this counter is higher than `time_to_change`, this variable is set to 0, and the node change the value of the `stop` variable: if the traffic light was green (i.e. there is no road concerns by this stop sign), the list of block roads is set by all the roads that enter the node; if the traffic light was red (i.e. there is at least one road concerns by this stop sign), the list of block roads is set to an empty list.
+In addition, we defined for the `road_node` species a reflex (behavior) called **`dynamic`** that will be activated only for traffic light nodes and that will increment the `counter` value. If this counter is higher than `time_to_change`, this variable is set to 0, and the node change the value of the `stop` variable: if the traffic light was green (i.e. there are no road concerns by this stop sign), the list of block roads is set by all the roads that enter the node; if the traffic light was red (i.e. there is at least one road concerned by this stop sign), the list of block roads is set to an empty list.
 
 The following code shows the definition of driver species:
 
