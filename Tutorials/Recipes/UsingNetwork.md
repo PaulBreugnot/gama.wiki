@@ -31,7 +31,7 @@ As a consequence, when TCP or UDP protocols are used, a model creating a server 
 To create agents able to communicate through a network, their species should have the skill `network`:
 ```
 species Networking_Client skills: [network] {
-   ...
+    ...
 }
 ```
 
@@ -52,31 +52,42 @@ create Networking_Client {
 Each protocol has its specificities regarding the connection:
 
 * **TCP**: 
-  * **protocol**: the 2 possibles keywords are `tcp_server` or `tcp_client`, depending on the wanted role of the agent in the communication.
-  * **port**: traditionally the port `3001` is used.
+  * **`protocol`**: the 2 possibles keywords are `tcp_server` or `tcp_client`, depending on the wanted role of the agent in the communication.
+  * **`port`**: traditionally the port `3001` is used.
 * **UDP**: 
-  * **protocol**: the 2 possibles keywords are `udp_server` or `udp_emitter`, depending on the wanted role of the agent in the communication.
-  * **port**: traditionally the port `9876` is used.
+  * **`protocol`**: the 2 possibles keywords are `udp_server` or `udp_emitter`, depending on the wanted role of the agent in the communication.
+  * **`port`**: traditionally the port `9876` is used.
 * **MQTT**: 
-  * **protocol**: MQTT is the default protocol value (if no value is given, MQTT will be used)
+  * **`protocol`**: MQTT is the default protocol value (if no value is given, MQTT will be used)
+  * **`port`**: traditionally the port `1883` is used (when ActiveMQ is used as the server application)
+  * **`admin`** and **`password`**: traditionally the default login and password are "admin" (when ActiveMQ is used as the server application)
 
+Note: if no connection information is provided with the MQTT protocol (no `port`), then GAMA connects to an MQTT server provided by the GAMA community (for test purpose only!).
 
 ## Sending messages
 
 To send any message, the agent has to use the `send` action:
 ```		
-    do send to: "send" contents: name + " " + cycle + " sent to server";
+do send to: "server" contents: name + " " + cycle + " sent to server";
+```
+
+The network skill in GAMA allows the modeler to send simple string messages between agents but also to send more complex objects (and in particular agents). In this case, the use of the MQTT protocol is highly recommended.
+
+```
+do send to: "receiver" contents: (9 among NetworkingAgent);	
 ```
 
 ## Receiving messages
 
-The messages sent by other agents are received in the `mailbox` attribute of each agent. So to get its new message, the agent has simply to check whether it has new messages (with action `has_more_message()` ) and fetch it (that is get it and remove it from the mailing box) with the action `fetch_message()`.
+The messages sent by other agents are received in the `mailbox` attribute of each agent. So to get its new message, the agent has simply to check whether it has a new message (with action `has_more_message()` ) and fetch it (that gets it and remove it from the mailing box) with the action `fetch_message()`.
 ```
 reflex fetch when: has_more_message() {	
     message mess <- fetch_message();
     write name + " fecth this message: " + mess.contents;	
 }
 ```
+
+Note that when an agent is received, the fetch of the message will recreate the agent in the current simulation.
 
 Alternatively, the `mailbox` attribute can be directly accessed (notice that the `mailbox` is a list of messages):
 ```
@@ -88,9 +99,9 @@ reflex receive {
 ```
 
 
-## Broadcasting a message to all the agents members of a given group
+## Broadcasting a message to all the agents' members of a given group
 
-Each time an agent create a connection to another agent as a client, a way to communicate with it is stored in the `network_groups` attribute. 
+Each time an agent creates a connection to another agent as a client, a way to communicate with it is stored in the `network_groups` attribute. 
 So an agent can use this attribute to broadcast messages to all the agents with whose it can communicate: 
 ```
 reflex broad {
@@ -102,6 +113,6 @@ reflex broad {
 
 To go further:
 
-* [network skill peference page](BuiltInSkills#network).
-* examples model can be found in the GAMA model library, in: `Plugin models > Network`.
+* [network skill reference page](BuiltInSkills#network).
+* example models can be found in the GAMA model library, in: `Plugin models > Network`.
 
