@@ -10,7 +10,7 @@ The use of the advanced driving skill requires to use 3 skills:
 
 * **Advanced driving skill**: dedicated to the definition of the driver species. It provides the driver agents with variables and actions allowing to move an agent on a graph network and to tune its behavior.
 * **Road skill**: dedicated to the definition of roads. It provides the road agents with variables and actions allowing to registers agents on the road.
-* **RoadNode skill**: dedicated to the definition of node. It provides the node agents with variables allowing to take into account the intersection of roads and the traffic signals.
+* **RoadNode skill**: dedicated to the definition of nodes. It provides the node agents with variables allowing to take into account the intersection of roads and the traffic signals.
 
 ## Table of contents 
 
@@ -21,35 +21,39 @@ The use of the advanced driving skill requires to use 3 skills:
 
 
 ## Structure of the network: road and roadNode skills
-The advanced driving skill is versatile enough to be usable with most of classic road GIS data, in particular OSM data. We use a classic format for the roads and nodes. Each road is a polyline composed of road sections (segments). Each road has a target node and a source node. Each node knows all its input and output roads. A road is considered as directed. For bidirectional roads, 2 roads have to be defined corresponding to both directions. Each road will be the **linked\_road** of the other. Note that for some GIS data, only one road is defined for bidirectional roads, and the nodes are not explicitly defined. In this case, it is very easy, using the GAML language, to create the reverse roads and the corresponding nodes (it only requires few lines of GAML).
+
+The advanced driving skill is versatile enough to be usable with most of classic road GIS data, in particular, OSM data. We use a classic format for the roads and nodes. Each road is a polyline composed of road sections (segments). Each road has a target node and a source node. Each node knows all its input and output roads. A road is considered as directed. For bidirectional roads, 2 roads have to be defined corresponding to both directions. Each road will be the **`linked_road`** of the other. Note that for some GIS data, only one road is defined for bidirectional roads, and the nodes are not explicitly defined. In this case, it is very easy, using the GAML language, to create the reverse roads and the corresponding nodes (it only requires a few lines of GAML).
 
 
-[images/roads_structure.PNG](resources/images/recipes/roads_structure.PNG) 
+![Road structure in the Driving Skill](resources/images/recipes/roads_structure.PNG) 
 
 A lane can be composed of several lanes and the vehicles will be able to change at any time its lane. Another property of the road that will be taken into account is the maximal authorized speed on it. Note that even if the user of the plug-in has no information about these values for some of the roads (the OSM data are often incomplete), it is very easy using the GAML language to fill the missing value by a default value. It is also possible to change these values dynamically during the simulation (for example, to take into account that after an accident, a lane of a road is closed or that the speed of a road is decreased by the authorities).
 
 
-[images/roads.PNG](resources/images/recipes/roads.PNG) 
+![Roads representation in the driving skill.](resources/images/recipes/roads.PNG) 
 
-The **road skill** provides the road agents with several variables that will define the road properties:
+The **road skill** (`skill_road`) provides the road agents with several variables that will define the road properties:
 
-* **lanes**: integer, number of lanes.
-* **maxspeed**: float; maximal authorized speed on the road.
-* **linked\_road**: road agent; reverse road (if there is one).
-* **source\_node**: node agent; source node of the road.
-* **target\_node**: node agent; target node of the road.
-
-
-It provides as well the road agents with one read only variable:$
-
-* **agents\_on**: list of list (of driver agents); for each lane, the list of driver agents on the road.
+* **`lanes`**: integer, number of lanes.
+* **`maxspeed`**: float; maximal authorized speed on the road.
+* **`linked_road`**: road agent; reverse road (if there is one).
+* **`source_node`**: node agent; source node of the road.
+* **`target_node`**: node agent; target node of the road.
 
 
-The **roadNode skill** provides the road agents with several variables that will define the road properties:
+It provides as well the road agents with read-only variables:
 
-* **roads\_in**: list of road agents; the list of road agents that have this node for target node.
-* **roads\_out**: list of road agents; the list of road agents that have this node for source node.
-* **stop**: list of list of road agents; list of stop signals, and for each stop signal, the list of concerned roads.**
+* **`agents_on`**: list of list (of driver agents); for each lane, the list of driver agents on the road.
+* **`all_agents`**: list (of driver agents): the list of agents on the road.
+
+
+
+The **roadNode skill** (`skill_road_node`) provides the road node agents with several variables that will define the road node properties:
+
+* **`roads_in`**: list of road agents; the list of road agents that have this node for target node.
+* **`roads_out`**: list of road agents; the list of road agents that have this node for source node.
+* **`stop`**: list of list of road agents; list of stop signals, and for each stop signal, the list of concerned roads.
+* **`priority_roads`**: list of road agents: the list of priority roads.
 
 
 It provides as well the road agents with one read only variable:
