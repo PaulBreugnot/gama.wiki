@@ -32,6 +32,10 @@ import <path to the GAML model> as <identifier>
 ```
 The identifier is then become the new name of the micro-model.
 
+As an example taken from the model library, we can write:
+```
+import "Prey Predator Adapter.gaml" as Organism
+```
 
 ### Instantiation of a micro-model
 
@@ -39,17 +43,37 @@ After the importation and giving an identifier, micro-model must be explicitly i
 ```
 create <micro-model identifier> . <experiment name> [optional parameter];
 ```
-The `<exeperiment name>` is an expriment inside micro-model. This syntax will generate an experiment agent and attach an implicit simulation. 
+The `<exeperiment name>` is an experiment inside micro-model. This syntax will generate some experiment agents and attach an implicit simulation. 
 
-Note: Creation of multi-instant is not create multi-simulation, but multi-experiment. Modelers could create an experiment with multi-simulation by explicitly do the init inside the experiment scope.
+Note: The creation of several instances is not multi-simulation, but multi-experiment. Modelers could create an experiment with multi-simulation by explicitly do the init inside the experiment scope.
+
+As an example taken from the model library, we can write:
+```
+global {
+    init {
+        //instantiate three instant of micro-model PreyPredator
+        create Organism.Simple number: 3 with: [shape::square(100), preyinit::10, predatorinit::1] ;
+    }
+}
+```
 
 ### Control micro-model life-cycle
-A micro-model can be controlled as the normal agent by asking the corresponding identifier, and also be destroyed by the `do die;` statement. As fact, it can be recreated any time we need.
 
+A micro-model can be controlled as any normal agent by asking the corresponding identifier, and also be destroyed by the `do die;` statement. And it can be recreated any time we need.
 
 ```
 ask (<micro-model identifier> . <experiment name>  at <number> ) . simulation {
-		...
+    ...
+}
+```
+
+More generally, to schedule all the created simulations, we can do:
+```
+reflex simulate_micro_models {
+    // ask all simulation do their job
+    ask (Organism.Simple collect each.simulation) {
+        do _step_;
+    }
 }
 ```
 
@@ -62,6 +86,13 @@ The micro-model species could display in comodel with the support of agent layer
 agents "name of layer" value: (<micro-model> . <experiment name> at <number>).<get List of agents>;
 ```
 
+As an example:
+```
+display "Comodel display" {
+    agents "agentprey" value: (Organism.Simple accumulate each.get_prey());
+    agents "agentpredator" value: (Organism.Simple accumulate each.get_predator());
+}
+```
 
 
 ## More details
@@ -87,7 +118,7 @@ Toy Models/Flood Simulation/models/Hydrological Model.gaml
 
 ![Co-modeling example: the flood model.](resources/images/comodel/hydro_model_display.png)
 
-The comodel explores the effect of a flood on evacuation plan:
+The comodel explores the effect of a flood on an evacuation plan:
 
 ![Co-modeling example: coupling of the flood and evacuation models.](resources/images/comodel/comodel_disp_Flood_Evacuation.png)
 
