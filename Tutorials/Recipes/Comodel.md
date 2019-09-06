@@ -39,7 +39,7 @@ After the importation and giving an identifier, micro-model must be explicitly i
 ```
 create <micro-model identifier> . <experiment name> [optional parameter];
 ```
-THe <exeperiment name> is an expriment inside micro-model. This syntax will generate an experiment agent and attach an implicit simulation. 
+The `<exeperiment name>` is an expriment inside micro-model. This syntax will generate an experiment agent and attach an implicit simulation. 
 
 Note: Creation of multi-instant is not create multi-simulation, but multi-experiment. Modelers could create an experiment with multi-simulation by explicitly do the init inside the experiment scope.
 
