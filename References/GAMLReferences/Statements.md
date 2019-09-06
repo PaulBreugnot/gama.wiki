@@ -829,8 +829,8 @@ display chart_display {
 ### conscious_contagion 
 #### Facets 
   
-* **`emotion_created`** (546706): the emotion that will be created with the contagion  
-* **`emotion_detected`** (546706): the emotion that will start the contagion
+* **`emotion_created`** (emotion): the emotion that will be created with the contagion  
+* **`emotion_detected`** (emotion): the emotion that will start the contagion
 * `name` (an identifier), (omissible) : the identifier of the unconscious contagion
 * `charisma` (float): The charisma value of the perceived agent (between 0 and 1)
 * `decay` (float): The decay value of the emotion added to the agent
@@ -868,45 +868,45 @@ conscious_contagion emotion_detected:fear emotion_created:fearConfirmed charisma
 #### Facets 
 
 * `name` (an identifier), (omissible) : The name of the rule
-* `belief` (546704): The mandatory belief
+* `belief` (predicate): The mandatory belief
 * `beliefs` (list): The mandatory beliefs
-* `desire` (546704): The mandatory desire
+* `desire` (predicate): The mandatory desire
 * `desires` (list): The mandatory desires
-* `emotion` (546706): The mandatory emotion
+* `emotion` (emotion): The mandatory emotion
 * `emotions` (list): The mandatory emotions
-* `ideal` (546704): The mandatory ideal
+* `ideal` (predicate): The mandatory ideal
 * `ideals` (list): The mandatory ideals
 * `lifetime` (int): the lifetime value of the mental state created
-* `new_belief` (546704): The belief that will be added
+* `new_belief` (predicate): The belief that will be added
 * `new_beliefs` (list): The belief that will be added
-* `new_desire` (546704): The desire that will be added
+* `new_desire` (predicate): The desire that will be added
 * `new_desires` (list): The desire that will be added
-* `new_emotion` (546706): The emotion that will be added
+* `new_emotion` (emotion): The emotion that will be added
 * `new_emotions` (list): The emotion that will be added
-* `new_ideal` (546704): The ideal that will be added
+* `new_ideal` (predicate): The ideal that will be added
 * `new_ideals` (list): The ideals that will be added
 * `new_uncertainties` (list): The uncertainty that will be added
-* `new_uncertainty` (546704): The uncertainty that will be added
-* `obligation` (546704): The mandatory obligation
+* `new_uncertainty` (predicate): The uncertainty that will be added
+* `obligation` (predicate): The mandatory obligation
 * `obligations` (list): The mandatory obligations
 * `parallel` (any type in [boolean, int]): setting this facet to 'true' will allow 'perceive' to use concurrency with a parallel_bdi architecture; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is true by default.
-* `remove_belief` (546704): The belief that will be removed
+* `remove_belief` (predicate): The belief that will be removed
 * `remove_beliefs` (list): The belief that will be removed
-* `remove_desire` (546704): The desire that will be removed
+* `remove_desire` (predicate): The desire that will be removed
 * `remove_desires` (list): The desire that will be removed
-* `remove_emotion` (546706): The emotion that will be removed
+* `remove_emotion` (emotion): The emotion that will be removed
 * `remove_emotions` (list): The emotion that will be removed
-* `remove_ideal` (546704): The ideal that will be removed
+* `remove_ideal` (predicate): The ideal that will be removed
 * `remove_ideals` (list): The ideals that will be removed
-* `remove_intention` (546704): The intention that will be removed
-* `remove_obligation` (546704): The obligation that will be removed
+* `remove_intention` (predicate): The intention that will be removed
+* `remove_obligation` (predicate): The obligation that will be removed
 * `remove_obligations` (list): The obligation that will be removed
 * `remove_uncertainties` (list): The uncertainty that will be removed
-* `remove_uncertainty` (546704): The uncertainty that will be removed
+* `remove_uncertainty` (predicate): The uncertainty that will be removed
 * `strength` (any type in [float, int]): The stregth of the mental state created
 * `threshold` (float): Threshold linked to the emotion.
 * `uncertainties` (list): The mandatory uncertainties
-* `uncertainty` (546704): The mandatory uncertainty
+* `uncertainty` (predicate): The mandatory uncertainty
 * `when` (boolean):  
  	
 #### Definition
@@ -1460,9 +1460,9 @@ do name_of_action_or_primitive {
 * `depth` (float): (only if the display type is opengl) Add an artificial depth to the geometry previously defined (a line becomes a plan, a circle becomes a cylinder, a square becomes a cube, a polygon becomes a polyhedron with height equal to the depth value). Note: This only works if the geometry is not a point
 * `empty` (boolean): a condition specifying whether the geometry is empty or full
 * `end_arrow` (any type in [int, float]): the size of the arrow, located at the end of the drawn geometry
-* `font` (any type in [19, string]): the font used to draw the text, if any. Applying this facet to geometries or images has no effect. You can construct here your font with the operator "font". ex : font:font("Helvetica", 20 , #plain)
+* `font` (any type in [font, string]): the font used to draw the text, if any. Applying this facet to geometries or images has no effect. You can construct here your font with the operator "font". ex : font:font("Helvetica", 20 , #plain)
 * `lighted` (boolean): Whether the object should be lighted or not (only applicable in the context of opengl displays)
-* `material` (25): Set a particular material to the object (only if you use it in an "opengl2" display).
+* `material` (material): Set a particular material to the object (only if you use it in an "opengl2" display).
 * `perspective` (boolean): Whether to render the text in perspective or facing the user. Default is true.
 * `rotate` (any type in [float, int, pair]): orientation of the shape/text/icon; can be either an int/float (angle) or a pair float::point (angle::rotation axis). The rotation axis, when expressed as an angle, is by defaut {0,0,1}
 * `size` (any type in [float, point]): Size of the shape/icon/image to draw, expressed as a bounding box (width, height, depth; if expressed as a float, represents the box as a cube). Does not apply to texts: use a font with the required size instead
@@ -1543,11 +1543,11 @@ This statement cannot be used alone
 ### emotional_contagion 
 #### Facets 
   
-* **`emotion_detected`** (546706): the emotion that will start the contagion
+* **`emotion_detected`** (emotion): the emotion that will start the contagion
 * `name` (an identifier), (omissible) : the identifier of the emotional contagion
 * `charisma` (float): The charisma value of the perceived agent (between 0 and 1)
 * `decay` (float): The decay value of the emotion added to the agent
-* `emotion_created` (546706): the emotion that will be created with the contagion
+* `emotion_created` (emotion): the emotion that will be created with the contagion
 * `intensity` (float): The intensity value of the emotion created to the agent
 * `receptivity` (float): The receptivity value of the current agent (between 0 and 1)
 * `threshold` (float): The threshold value to make the contagion
@@ -1585,7 +1585,7 @@ emotional_contagion emotion_detected:fear emotion_created:fearConfirmed charisma
 * `name` (an identifier), (omissible) : the identifier of the enforcement
 * `law` (string): The law to enforce
 * `norm` (string): The norm to enforce
-* `obligation` (546704): The obligation to enforce
+* `obligation` (predicate): The obligation to enforce
 * `reward` (string): The positive sanction to apply if the norm has been followed
 * `sanction` (string): The sanction to apply if the norm is violated
 * `when` (boolean): A boolean value to enforce only with a certain condition 
@@ -1737,7 +1737,7 @@ error 'This is an error raised by ' + self;
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : the type of event captured: can be  "mouse_up", "mouse_down", "mouse_move", "mouse_exit", "mouse_enter" or a character  
-* **`action`** (26): Either a block of statements to execute in the context of the experiment or the identifier of the action to be executed in the context of the simulation. This action needs to be defined in 'global' or in the current experiment, without any arguments. The location of the mouse in the world can be retrieved in this action with the pseudo-constant #user_location
+* **`action`** (action): Either a block of statements to execute in the context of the experiment or the identifier of the action to be executed in the context of the simulation. This action needs to be defined in 'global' or in the current experiment, without any arguments. The location of the mouse in the world can be retrieved in this action with the pseudo-constant #user_location
 * `type` (string): Type of peripheric used to generate events. Defaults to 'default', which encompasses keyboard and mouse
 * `unused` (an identifier), takes values in: {mouse_up, mouse_down, mouse_move, mouse_enter, mouse_exit}: an unused facet that serves only for the purpose of declaring the string values 
  	
@@ -1908,17 +1908,17 @@ Declaration of a particular type of agent that can manage simulations
 #### Facets 
 
 * `agent_cause` (agent): the agentCause value of the created belief (can be nil
-* `belief` (546704): The predicate to focus on the beliefs of the other agent
-* `desire` (546704): The predicate to focus on the desires of the other agent
-* `emotion` (546706): The emotion to focus on the emotions of the other agent
+* `belief` (predicate): The predicate to focus on the beliefs of the other agent
+* `desire` (predicate): The predicate to focus on the desires of the other agent
+* `emotion` (emotion): The emotion to focus on the emotions of the other agent
 * `expression` (any type): an expression that will be the value kept in the belief
 * `id` (string): the identifier of the focus
-* `ideal` (546704): The predicate to focus on the ideals of the other agent
+* `ideal` (predicate): The predicate to focus on the ideals of the other agent
 * `is_uncertain` (boolean): a boolean to indicate if the mental state created is an uncertainty
 * `lifetime` (int): the lifetime value of the created belief
 * `strength` (any type in [float, int]): The priority of the created predicate
 * `truth` (boolean): the truth value of the created belief
-* `uncertainty` (546704): The predicate to focus on the uncertainties of the other agent
+* `uncertainty` (predicate): The predicate to focus on the uncertainties of the other agent
 * `var` (any type in [any type, list, container]): the variable of the perceived agent you want to add to your beliefs
 * `when` (boolean): A boolean value to focus only with a certain condition 
  	
@@ -2318,10 +2318,10 @@ inspect "my_inspector" value: ant attributes: ["name", "location"];
 
 * `name` (an identifier), (omissible) : The name of the law
 * `all` (boolean): add an obligation for each belief
-* `belief` (546704): The mandatory belief
+* `belief` (predicate): The mandatory belief
 * `beliefs` (list): The mandatory beliefs
 * `lifetime` (int): the lifetime value of the mental state created
-* `new_obligation` (546704): The predicate that will be added as an obligation
+* `new_obligation` (predicate): The predicate that will be added as an obligation
 * `new_obligations` (list): The list of predicates that will be added as obligations
 * `parallel` (any type in [boolean, int]): setting this facet to 'true' will allow 'perceive' to use concurrency with a parallel_bdi architecture; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is true by default.
 * `strength` (any type in [float, int]): The stregth of the mental state created
@@ -2682,9 +2682,9 @@ monitor "nb preys" value: length(prey as list) refresh_every: 5;
 * `name` (an identifier), (omissible) : the name of the norm
 * `finished_when` (boolean): the boolean condition when the norm is finished
 * `instantaneous` (boolean): indicates if the norm is instananeous
-* `intention` (546704): the intention triggering the norm
+* `intention` (predicate): the intention triggering the norm
 * `lifetime` (int): the lifetime of the norm
-* `obligation` (546704): the obligation triggering of the norm
+* `obligation` (predicate): the obligation triggering of the norm
 * `priority` (float): the priority value of the norm
 * `threshold` (float): the threshold to trigger the norm
 * `when` (boolean): the boolean condition when the norm is active 
@@ -2869,7 +2869,7 @@ parameter 'Value of titi:' var: titi min: 1 max: 100 step: 2;
 * **`target`** (any type in [container, agent]): the list of the agent you want to perceive
 * `name` (an identifier), (omissible) : the name of the perception
 * `as` (species): an expression that evaluates to a species
-* `emotion` (546706): The emotion needed to do the perception
+* `emotion` (emotion): The emotion needed to do the perception
 * `in` (any type in [float, geometry]): a float or a geometry. If it is a float, it's a radius of a detection area. If it is a geometry, it is the area of detection of others species.
 * `parallel` (any type in [boolean, int]): setting this facet to 'true' will allow 'perceive' to use concurrency with a parallel_bdi architecture; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is true by default.
 * `threshold` (float): Threshold linked to the emotion.
@@ -2944,10 +2944,10 @@ permanent {
 #### Facets 
 
 * `name` (an identifier), (omissible) : 
-* `emotion` (546706): 
+* `emotion` (emotion): 
 * `finished_when` (boolean): 
 * `instantaneous` (boolean): 
-* `intention` (546704): 
+* `intention` (predicate): 
 * `priority` (float): 
 * `threshold` (float): 
 * `when` (boolean):  
@@ -3109,7 +3109,7 @@ reflex my_reflex when: flip (0.5){ 		//Only executed when flip returns true
 ### release 
 #### Facets 
   
-* **`target`** (any type in [agent, list, 27]), (omissible) : an expression that is evaluated as an agent/a list of the agents to be released or an agent saved as a map
+* **`target`** (any type in [agent, list, attributes]), (omissible) : an expression that is evaluated as an agent/a list of the agents to be released or an agent saved as a map
 * `as` (species): an expression that is evaluated as a species in which the micro-agent will be released
 * `in` (agent): an expression that is evaluated as an agent that will be the macro-agent in which micro-agent will be released, i.e. their new host
 * `returns` (a new identifier): a new variable containing a list of the newly released agent(s) 
@@ -3339,45 +3339,45 @@ A simple definition of a rule (set of statements which execution depend on a con
 
 * `name` (an identifier), (omissible) : The name of the rule
 * `all` (boolean): add a desire for each belief
-* `belief` (546704): The mandatory belief
+* `belief` (predicate): The mandatory belief
 * `beliefs` (list): The mandatory beliefs
-* `desire` (546704): The mandatory desire
+* `desire` (predicate): The mandatory desire
 * `desires` (list): The mandatory desires
-* `emotion` (546706): The mandatory emotion
+* `emotion` (emotion): The mandatory emotion
 * `emotions` (list): The mandatory emotions
-* `ideal` (546704): The mandatory ideal
+* `ideal` (predicate): The mandatory ideal
 * `ideals` (list): The mandatory ideals
 * `lifetime` (int): the lifetime value of the mental state created
-* `new_belief` (546704): The belief that will be added
+* `new_belief` (predicate): The belief that will be added
 * `new_beliefs` (list): The belief that will be added
-* `new_desire` (546704): The desire that will be added
+* `new_desire` (predicate): The desire that will be added
 * `new_desires` (list): The desire that will be added
-* `new_emotion` (546706): The emotion that will be added
+* `new_emotion` (emotion): The emotion that will be added
 * `new_emotions` (list): The emotion that will be added
-* `new_ideal` (546704): The ideal that will be added
+* `new_ideal` (predicate): The ideal that will be added
 * `new_ideals` (list): The ideals that will be added
 * `new_uncertainties` (list): The uncertainty that will be added
-* `new_uncertainty` (546704): The uncertainty that will be added
-* `obligation` (546704): The mandatory obligation
+* `new_uncertainty` (predicate): The uncertainty that will be added
+* `obligation` (predicate): The mandatory obligation
 * `obligations` (list): The mandatory obligations
 * `parallel` (any type in [boolean, int]): setting this facet to 'true' will allow 'perceive' to use concurrency with a parallel_bdi architecture; setting it to an integer will set the threshold under which they will be run sequentially (the default is initially 20, but can be fixed in the preferences). This facet is true by default.
-* `remove_belief` (546704): The belief that will be removed
+* `remove_belief` (predicate): The belief that will be removed
 * `remove_beliefs` (list): The belief that will be removed
-* `remove_desire` (546704): The desire that will be removed
+* `remove_desire` (predicate): The desire that will be removed
 * `remove_desires` (list): The desire that will be removed
-* `remove_emotion` (546706): The emotion that will be removed
+* `remove_emotion` (emotion): The emotion that will be removed
 * `remove_emotions` (list): The emotion that will be removed
-* `remove_ideal` (546704): The ideal that will be removed
+* `remove_ideal` (predicate): The ideal that will be removed
 * `remove_ideals` (list): The ideals that will be removed
-* `remove_intention` (546704): The intention that will be removed
-* `remove_obligation` (546704): The obligation that will be removed
+* `remove_intention` (predicate): The intention that will be removed
+* `remove_obligation` (predicate): The obligation that will be removed
 * `remove_obligations` (list): The obligation that will be removed
 * `remove_uncertainties` (list): The uncertainty that will be removed
-* `remove_uncertainty` (546704): The uncertainty that will be removed
+* `remove_uncertainty` (predicate): The uncertainty that will be removed
 * `strength` (any type in [float, int]): The stregth of the mental state created
 * `threshold` (float): Threshold linked to the emotion.
 * `uncertainties` (list): The mandatory uncertainties
-* `uncertainty` (546704): The mandatory uncertainty
+* `uncertainty` (predicate): The mandatory uncertainty
 * `when` (boolean):  
  	
 #### Definition
@@ -3721,7 +3721,7 @@ solve SIR method: #rk4 step:0.001;
 * `cell_height` (float): (grid only), the height of the cells of the grid
 * `cell_width` (float): (grid only), the width of the cells of the grid
 * `compile` (boolean): 
-* `control` (22): defines the architecture of the species (e.g. fsm...)
+* `control` (skill): defines the architecture of the species (e.g. fsm...)
 * `edge_species` (species): In the case of a species defining a graph topology for its instances (nodes of the graph), specifies the species to use for representing the edges
 * `file` (file): (grid only), a bitmap file that will be loaded at runtime so that the value of each pixel can be assigned to the attribute 'grid_value'
 * `files` (list): (grid only), a list of bitmap file that will be loaded at runtime so that the value of each pixel of each file can be assigned to the attribute 'bands'
@@ -4156,7 +4156,7 @@ catch {
 ### unconscious_contagion 
 #### Facets 
   
-* **`emotion`** (546706): the emotion that will be copied with the contagion
+* **`emotion`** (emotion): the emotion that will be copied with the contagion
 * `name` (an identifier), (omissible) : the identifier of the unconscious contagion
 * `charisma` (float): The charisma value of the perceived agent (between 0 and 1)
 * `decay` (float): The decay value of the emotion added to the agent
@@ -4193,7 +4193,7 @@ unconscious_contagion emotion:fearConfirmed charisma: 0.5 receptivity: 0.5;
 #### Facets 
   
 * **`name`** (a label), (omissible) : the identifier of the user_command
-* `action` (26): the identifier of the action to be executed. This action should be accessible in the context in which the user_command is defined (an experiment, the global section or a species). A special case is allowed to maintain the compatibility with older versions of GAMA, when the user_command is declared in an experiment and the action is declared in 'global'. In that case, all the simulations managed by the experiment will run the action in response to the user executing the command
+* `action` (action): the identifier of the action to be executed. This action should be accessible in the context in which the user_command is defined (an experiment, the global section or a species). A special case is allowed to maintain the compatibility with older versions of GAMA, when the user_command is declared in an experiment and the action is declared in 'global'. In that case, all the simulations managed by the experiment will run the action in response to the user executing the command
 * `category` (a label): a category label, used to group parameters in the interface
 * `color` (rgb): The color of the button to display
 * `continue` (boolean): Whether or not the button, when clicked, should dismiss the user panel it is defined in. Has no effect in other contexts (menu, parameters, inspectors)

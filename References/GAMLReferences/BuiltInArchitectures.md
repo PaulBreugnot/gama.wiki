@@ -142,7 +142,7 @@ this architecture enables to define a behaviour using BDI. It is an implementati
 add the predicate in the belief base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to add as a belief 			
+* **`predicate`** (predicate): predicate to add as a belief 			
 * **`strength`** (float): the stregth of the belief 			
 * **`lifetime`** (int): the lifetime of the belief  
 	 
@@ -151,7 +151,7 @@ add the predicate in the belief base.
 add the belief about an emotion in the belief base.
 
 * returns: bool 			
-* **`emotion`** (546706): emotion to add as a belief 			
+* **`emotion`** (emotion): emotion to add as a belief 			
 * **`strength`** (float): the stregth of the belief 			
 * **`lifetime`** (int): the lifetime of the belief  
 	 
@@ -160,7 +160,7 @@ add the belief about an emotion in the belief base.
 add the predicate in the belief base.
 
 * returns: bool 			
-* **`mental_state`** (546708): predicate to add as a belief 			
+* **`mental_state`** (mental_state): predicate to add as a belief 			
 * **`strength`** (float): the stregth of the belief 			
 * **`lifetime`** (int): the lifetime of the belief  
 	 
@@ -169,72 +169,72 @@ add the predicate in the belief base.
 adds the predicates is in the desire base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to add as a desire 			
+* **`predicate`** (predicate): predicate to add as a desire 			
 * **`strength`** (float): the stregth of the belief 			
 * **`lifetime`** (int): the lifetime of the belief 			
-* **`todo`** (546704): add the desire as a subintention of this parameter  
+* **`todo`** (predicate): add the desire as a subintention of this parameter  
 	 
 #### **`add_desire_emotion`**
 
 adds the emotion in the desire base.
 
 * returns: bool 			
-* **`emotion`** (546706): emotion to add as a desire 			
+* **`emotion`** (emotion): emotion to add as a desire 			
 * **`strength`** (float): the stregth of the desire 			
 * **`lifetime`** (int): the lifetime of the desire 			
-* **`todo`** (546704): add the desire as a subintention of this parameter  
+* **`todo`** (predicate): add the desire as a subintention of this parameter  
 	 
 #### **`add_desire_mental_state`**
 
 adds the mental state is in the desire base.
 
 * returns: bool 			
-* **`mental_state`** (546708): mental_state to add as a desire 			
+* **`mental_state`** (mental_state): mental_state to add as a desire 			
 * **`strength`** (float): the stregth of the desire 			
 * **`lifetime`** (int): the lifetime of the desire 			
-* **`todo`** (546704): add the desire as a subintention of this parameter  
+* **`todo`** (predicate): add the desire as a subintention of this parameter  
 	 
 #### **`add_directly_belief`**
 
 add the belief in the belief base.
 
 * returns: bool 			
-* **`belief`** (546708): belief to add in th belief base  
+* **`belief`** (mental_state): belief to add in th belief base  
 	 
 #### **`add_directly_desire`**
 
 add the desire in the desire base.
 
 * returns: bool 			
-* **`desire`** (546708): desire to add in th belief base  
+* **`desire`** (mental_state): desire to add in th belief base  
 	 
 #### **`add_directly_ideal`**
 
 add the ideal in the ideal base.
 
 * returns: bool 			
-* **`ideal`** (546708): ideal to add in the ideal base  
+* **`ideal`** (mental_state): ideal to add in the ideal base  
 	 
 #### **`add_directly_uncertainty`**
 
 add the uncertainty in the uncertainty base.
 
 * returns: bool 			
-* **`uncertainty`** (546708): uncertainty to add in the uncertainty base  
+* **`uncertainty`** (mental_state): uncertainty to add in the uncertainty base  
 	 
 #### **`add_emotion`**
 
 add the emotion to the emotion base.
 
 * returns: bool 			
-* **`emotion`** (546706): emotion to add to the base  
+* **`emotion`** (emotion): emotion to add to the base  
 	 
 #### **`add_ideal`**
 
 add a predicate in the ideal base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to add as an ideal 			
+* **`predicate`** (predicate): predicate to add as an ideal 			
 * **`praiseworthiness`** (float): the praiseworthiness value of the ideal 			
 * **`lifetime`** (int): the lifetime of the ideal  
 	 
@@ -243,7 +243,7 @@ add a predicate in the ideal base.
 add a predicate in the ideal base.
 
 * returns: bool 			
-* **`emotion`** (546706): emotion to add as an ideal 			
+* **`emotion`** (emotion): emotion to add as an ideal 			
 * **`praiseworthiness`** (float): the praiseworthiness value of the ideal 			
 * **`lifetime`** (int): the lifetime of the ideal  
 	 
@@ -252,7 +252,7 @@ add a predicate in the ideal base.
 add a predicate in the ideal base.
 
 * returns: bool 			
-* **`mental_state`** (546708): mental state to add as an ideal 			
+* **`mental_state`** (mental_state): mental state to add as an ideal 			
 * **`praiseworthiness`** (float): the praiseworthiness value of the ideal 			
 * **`lifetime`** (int): the lifetime of the ideal  
 	 
@@ -261,7 +261,7 @@ add a predicate in the ideal base.
 check if the predicates is in the desire base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to check 			
+* **`predicate`** (predicate): predicate to check 			
 * **`strength`** (float): the stregth of the belief 			
 * **`lifetime`** (int): the lifetime of the belief  
 	 
@@ -270,7 +270,7 @@ check if the predicates is in the desire base.
 check if the predicates is in the desire base.
 
 * returns: bool 			
-* **`emotion`** (546706): emotion to add as an intention 			
+* **`emotion`** (emotion): emotion to add as an intention 			
 * **`strength`** (float): the stregth of the belief 			
 * **`lifetime`** (int): the lifetime of the belief  
 	 
@@ -279,7 +279,7 @@ check if the predicates is in the desire base.
 check if the predicates is in the desire base.
 
 * returns: bool 			
-* **`mental_state`** (546708): predicate to add as an intention 			
+* **`mental_state`** (mental_state): predicate to add as an intention 			
 * **`strength`** (float): the stregth of the belief 			
 * **`lifetime`** (int): the lifetime of the belief  
 	 
@@ -288,7 +288,7 @@ check if the predicates is in the desire base.
 add a predicate in the ideal base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to add as an obligation 			
+* **`predicate`** (predicate): predicate to add as an obligation 			
 * **`strength`** (float): the strength value of the obligation 			
 * **`lifetime`** (int): the lifetime of the obligation  
 	 
@@ -297,15 +297,15 @@ add a predicate in the ideal base.
 add the social link to the social link base.
 
 * returns: bool 			
-* **`social_link`** (546707): social link to add to the base  
+* **`social_link`** (social_link): social link to add to the base  
 	 
 #### **`add_subintention`**
 
 adds the predicates is in the desire base.
 
 * returns: bool 			
-* **`predicate`** (546708): the intention that receives the sub_intention 			
-* **`subintentions`** (546704): the predicate to add as a subintention to the intention 			
+* **`predicate`** (mental_state): the intention that receives the sub_intention 			
+* **`subintentions`** (predicate): the predicate to add as a subintention to the intention 			
 * **`add_as_desire`** (boolean): add the subintention as a desire as well (by default, false)  
 	 
 #### **`add_uncertainty`**
@@ -313,7 +313,7 @@ adds the predicates is in the desire base.
 add a predicate in the uncertainty base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to add 			
+* **`predicate`** (predicate): predicate to add 			
 * **`strength`** (float): the stregth of the belief 			
 * **`lifetime`** (int): the lifetime of the belief  
 	 
@@ -322,7 +322,7 @@ add a predicate in the uncertainty base.
 add a predicate in the uncertainty base.
 
 * returns: bool 			
-* **`emotion`** (546706): emotion to add as an uncertainty 			
+* **`emotion`** (emotion): emotion to add as an uncertainty 			
 * **`strength`** (float): the stregth of the belief 			
 * **`lifetime`** (int): the lifetime of the belief  
 	 
@@ -331,7 +331,7 @@ add a predicate in the uncertainty base.
 add a predicate in the uncertainty base.
 
 * returns: bool 			
-* **`mental_state`** (546708): mental state to add as an uncertainty 			
+* **`mental_state`** (mental_state): mental state to add as an uncertainty 			
 * **`strength`** (float): the stregth of the belief 			
 * **`lifetime`** (int): the lifetime of the belief  
 	 
@@ -435,21 +435,21 @@ puts the current intention on hold until the specified condition is reached or a
 return the belief about the predicate in the belief base (if several, returns the first one).
 
 * returns: mental_state 			
-* **`predicate`** (546704): predicate to get  
+* **`predicate`** (predicate): predicate to get  
 	 
 #### **`get_belief_emotion`**
 
 return the belief about the emotion in the belief base (if several, returns the first one).
 
 * returns: mental_state 			
-* **`emotion`** (546706): emotion about which the belief to get is  
+* **`emotion`** (emotion): emotion about which the belief to get is  
 	 
 #### **`get_belief_mental_state`**
 
 return the belief about the mental state in the belief base (if several, returns the first one).
 
 * returns: mental_state 			
-* **`mental_state`** (546708): mental state to get  
+* **`mental_state`** (mental_state): mental state to get  
 	 
 #### **`get_belief_with_name`**
 
@@ -463,14 +463,14 @@ get the predicates is in the belief base (if several, returns the first one).
 get the list of predicates in the belief base
 
 * returns: list<mental_state> 			
-* **`predicate`** (546704): predicate to check  
+* **`predicate`** (predicate): predicate to check  
 	 
 #### **`get_beliefs_metal_state`**
 
 get the list of bliefs in the belief base containing the mental state
 
 * returns: list<mental_state> 			
-* **`mental_state`** (546708): mental state to check  
+* **`mental_state`** (mental_state): mental state to check  
 	 
 #### **`get_beliefs_with_name`**
 
@@ -496,14 +496,14 @@ get the current plan.
 get the predicates is in the desire base (if several, returns the first one).
 
 * returns: mental_state 			
-* **`predicate`** (546704): predicate to check  
+* **`predicate`** (predicate): predicate to check  
 	 
 #### **`get_desire_mental_state`**
 
 get the mental state is in the desire base (if several, returns the first one).
 
 * returns: mental_state 			
-* **`mental_state`** (546708): mental state to check  
+* **`mental_state`** (mental_state): mental state to check  
 	 
 #### **`get_desire_with_name`**
 
@@ -517,14 +517,14 @@ get the predicates is in the belief base (if several, returns the first one).
 get the list of predicates is in the desire base
 
 * returns: list<mental_state> 			
-* **`predicate`** (546704): name of the predicates to check  
+* **`predicate`** (predicate): name of the predicates to check  
 	 
 #### **`get_desires_mental_state`**
 
 get the list of mental states is in the desire base
 
 * returns: list<mental_state> 			
-* **`mental_state`** (546708): name of the mental states to check  
+* **`mental_state`** (mental_state): name of the mental states to check  
 	 
 #### **`get_desires_with_name`**
 
@@ -538,7 +538,7 @@ get the list of predicates is in the belief base with the given name.
 get the emotion in the emotion base (if several, returns the first one).
 
 * returns: emotion 			
-* **`emotion`** (546706): emotion to get  
+* **`emotion`** (emotion): emotion to get  
 	 
 #### **`get_emotion_with_name`**
 
@@ -552,28 +552,28 @@ get the emotion is in the emotion base (if several, returns the first one).
 get the ideal about the predicate in the ideal base (if several, returns the first one).
 
 * returns: mental_state 			
-* **`predicate`** (546704): predicate to check ad an ideal  
+* **`predicate`** (predicate): predicate to check ad an ideal  
 	 
 #### **`get_ideal_mental_state`**
 
 get the mental state in the ideal base (if several, returns the first one).
 
 * returns: mental_state 			
-* **`mental_state`** (546708): mental state to return  
+* **`mental_state`** (mental_state): mental state to return  
 	 
 #### **`get_intention`**
 
 get the predicates in the intention base (if several, returns the first one).
 
 * returns: mental_state 			
-* **`predicate`** (546704): predicate to check  
+* **`predicate`** (predicate): predicate to check  
 	 
 #### **`get_intention_mental_state`**
 
 get the mental state is in the intention base (if several, returns the first one).
 
 * returns: mental_state 			
-* **`mental_state`** (546708): mental state to check  
+* **`mental_state`** (mental_state): mental state to check  
 	 
 #### **`get_intention_with_name`**
 
@@ -587,14 +587,14 @@ get the predicates is in the belief base (if several, returns the first one).
 get the list of predicates is in the intention base
 
 * returns: list<mental_state> 			
-* **`predicate`** (546704): name of the predicates to check  
+* **`predicate`** (predicate): name of the predicates to check  
 	 
 #### **`get_intentions_mental_state`**
 
 get the list of mental state is in the intention base
 
 * returns: list<mental_state> 			
-* **`mental_state`** (546708): mental state to check  
+* **`mental_state`** (mental_state): mental state to check  
 	 
 #### **`get_intentions_with_name`**
 
@@ -608,7 +608,7 @@ get the list of predicates is in the belief base with the given name.
 get the predicates in the obligation base (if several, returns the first one).
 
 * returns: mental_state 			
-* **`predicate`** (546704): predicate to return  
+* **`predicate`** (predicate): predicate to return  
 	 
 #### **`get_plan`**
 
@@ -628,7 +628,7 @@ get the list of plans.
 get the social link (if several, returns the first one).
 
 * returns: social_link 			
-* **`social_link`** (546707): social link to check  
+* **`social_link`** (social_link): social link to check  
 	 
 #### **`get_social_link_with_agent`**
 
@@ -642,28 +642,28 @@ get the social link with the agent concerned (if several, returns the first one)
 get the predicates is in the uncertainty base (if several, returns the first one).
 
 * returns: mental_state 			
-* **`predicate`** (546704): predicate to return  
+* **`predicate`** (predicate): predicate to return  
 	 
 #### **`get_uncertainty_mental_state`**
 
 get the mental state is in the uncertainty base (if several, returns the first one).
 
 * returns: mental_state 			
-* **`mental_state`** (546708): mental state to return  
+* **`mental_state`** (mental_state): mental state to return  
 	 
 #### **`has_belief`**
 
 check if the predicates is in the belief base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to check  
+* **`predicate`** (predicate): predicate to check  
 	 
 #### **`has_belief_mental_state`**
 
 check if the mental state is in the belief base.
 
 * returns: bool 			
-* **`mental_state`** (546708): mental state to check  
+* **`mental_state`** (mental_state): mental state to check  
 	 
 #### **`has_belief_with_name`**
 
@@ -677,14 +677,14 @@ check if the predicate is in the belief base.
 check if the predicates is in the desire base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to check  
+* **`predicate`** (predicate): predicate to check  
 	 
 #### **`has_desire_mental_state`**
 
 check if the mental state is in the desire base.
 
 * returns: bool 			
-* **`mental_state`** (546708): mental state to check  
+* **`mental_state`** (mental_state): mental state to check  
 	 
 #### **`has_desire_with_name`**
 
@@ -698,7 +698,7 @@ check if the prediate is in the desire base.
 check if the emotion is in the belief base.
 
 * returns: bool 			
-* **`emotion`** (546706): emotion to check  
+* **`emotion`** (emotion): emotion to check  
 	 
 #### **`has_emotion_with_name`**
 
@@ -712,14 +712,14 @@ check if the emotion is in the emotion base.
 check if the predicates is in the ideal base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to check  
+* **`predicate`** (predicate): predicate to check  
 	 
 #### **`has_ideal_mental_state`**
 
 check if the mental state is in the ideal base.
 
 * returns: bool 			
-* **`mental_state`** (546708): mental state to check  
+* **`mental_state`** (mental_state): mental state to check  
 	 
 #### **`has_ideal_with_name`**
 
@@ -733,14 +733,14 @@ check if the predicate is in the ideal base.
 check if the predicates is in the obligation base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to check  
+* **`predicate`** (predicate): predicate to check  
 	 
 #### **`has_social_link`**
 
 check if the social link base.
 
 * returns: bool 			
-* **`social_link`** (546707): social link to check  
+* **`social_link`** (social_link): social link to check  
 	 
 #### **`has_social_link_with_agent`**
 
@@ -754,14 +754,14 @@ check if the social link base.
 check if the predicates is in the uncertainty base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to check  
+* **`predicate`** (predicate): predicate to check  
 	 
 #### **`has_uncertainty_mental_state`**
 
 check if the mental state is in the uncertainty base.
 
 * returns: bool 			
-* **`mental_state`** (546708): mental state to check  
+* **`mental_state`** (mental_state): mental state to check  
 	 
 #### **`has_uncertainty_with_name`**
 
@@ -775,14 +775,14 @@ check if the predicate is in the uncertainty base.
 check if the predicates is the current intention (last entry of intention base).
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to check  
+* **`predicate`** (predicate): predicate to check  
 	 
 #### **`is_current_intention_mental_state`**
 
 check if the mental state is the current intention (last entry of intention base).
 
 * returns: bool 			
-* **`mental_state`** (546708): mental state to check  
+* **`mental_state`** (mental_state): mental state to check  
 	 
 #### **`is_current_plan`**
 
@@ -796,63 +796,63 @@ tell if the current plan has the same name as tested
 removes the predicates from the belief base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to remove  
+* **`predicate`** (predicate): predicate to remove  
 	 
 #### **`remove_belief`**
 
 removes the predicate from the belief base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to remove  
+* **`predicate`** (predicate): predicate to remove  
 	 
 #### **`remove_belief_mental_state`**
 
 removes the mental state from the belief base.
 
 * returns: bool 			
-* **`mental_state`** (546708): mental state to remove  
+* **`mental_state`** (mental_state): mental state to remove  
 	 
 #### **`remove_desire`**
 
 removes the predicates from the desire base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to remove from desire base  
+* **`predicate`** (predicate): predicate to remove from desire base  
 	 
 #### **`remove_desire_mental_state`**
 
 removes the mental state from the desire base.
 
 * returns: bool 			
-* **`mental_state`** (546708): mental state to remove from desire base  
+* **`mental_state`** (mental_state): mental state to remove from desire base  
 	 
 #### **`remove_emotion`**
 
 removes the emotion from the emotion base.
 
 * returns: bool 			
-* **`emotion`** (546706): emotion to remove  
+* **`emotion`** (emotion): emotion to remove  
 	 
 #### **`remove_ideal`**
 
 removes the predicates from the ideal base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to remove  
+* **`predicate`** (predicate): predicate to remove  
 	 
 #### **`remove_ideal_mental_state`**
 
 removes the mental state from the ideal base.
 
 * returns: bool 			
-* **`mental_state`** (546708): metal state to remove  
+* **`mental_state`** (mental_state): metal state to remove  
 	 
 #### **`remove_intention`**
 
 removes the predicates from the intention base.
 
 * returns: bool 			
-* **`predicate`** (546704): intention's predicate to remove 			
+* **`predicate`** (predicate): intention's predicate to remove 			
 * **`desire_also`** (boolean): removes also desire  
 	 
 #### **`remove_intention_mental_state`**
@@ -860,7 +860,7 @@ removes the predicates from the intention base.
 removes the mental state from the intention base.
 
 * returns: bool 			
-* **`mental_state`** (546708): intention's mental state to remove 			
+* **`mental_state`** (mental_state): intention's mental state to remove 			
 * **`desire_also`** (boolean): removes also desire  
 	 
 #### **`remove_obligation`**
@@ -868,14 +868,14 @@ removes the mental state from the intention base.
 removes the predicates from the obligation base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to remove  
+* **`predicate`** (predicate): predicate to remove  
 	 
 #### **`remove_social_link`**
 
 removes the social link from the social relation base.
 
 * returns: bool 			
-* **`social_link`** (546707): social link to remove  
+* **`social_link`** (social_link): social link to remove  
 	 
 #### **`remove_social_link_with_agent`**
 
@@ -889,22 +889,22 @@ removes the social link from the social relation base.
 removes the predicates from the uncertainty base.
 
 * returns: bool 			
-* **`predicate`** (546704): predicate to remove  
+* **`predicate`** (predicate): predicate to remove  
 	 
 #### **`remove_uncertainty_mental_state`**
 
 removes the mental state from the uncertainty base.
 
 * returns: bool 			
-* **`mental_state`** (546708): mental state to remove  
+* **`mental_state`** (mental_state): mental state to remove  
 	 
 #### **`replace_belief`**
 
 replace the old predicate by the new one.
 
 * returns: bool 			
-* **`old_predicate`** (546704): predicate to remove 			
-* **`predicate`** (546704): predicate to add
+* **`old_predicate`** (predicate): predicate to remove 			
+* **`predicate`** (predicate): predicate to add
 
 ----
 
