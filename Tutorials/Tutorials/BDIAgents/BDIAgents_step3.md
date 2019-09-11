@@ -62,7 +62,7 @@ species miner skills: [moving] control:simple_bdi {
 
 ### plan
 At last, we add a new plan for the miner agents called `share_information_to_friends` to achieve the intention `share_information` that is instantaneous.
-In this plan, the miner agent first defines its list of friends, i.e. the miners with which it has a social link and that it likes (linking higher than 0). then for each friend, it shares its list of known mines (beliefs about their location), then its knowledge about the mines that are empty (beliefs about their location). At last, it removes the desire and intention to `share_information`.
+In this plan, the miner agent first defines its list of friends, i.e. the miners with which it has a social link and that it likes (liking higher than 0). then for each friend, it shares its list of known mines (beliefs about their location), then its knowledge about the mines that are empty (beliefs about their location). At last, it removes the desire and intention to `share_information`.
 
 ```
 species miner skills: [moving] control: simple_bdi {
