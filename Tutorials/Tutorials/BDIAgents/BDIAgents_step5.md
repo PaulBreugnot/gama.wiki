@@ -161,6 +161,21 @@ species policeman skills: [moving] control:simple_bdi {
 }
 ```
 
+### Modification of the chart
+
+We add to the output chart displayed the data coming from the policeman.
+
+```
+display chart {
+	    chart "Money" type: series {
+		datalist legend: miner accumulate each.name value: miner accumulate each.gold_sold color: miner accumulate each.my_color;
+                data "policeman" value: fine color: #red;
+		}
+	}
+
+```
+
+
 ## Complete Model
 
 ```
@@ -452,6 +467,14 @@ experiment GoldBdi type: gui {
             species miner;
             species policeman aspect:base;
         }    
+
+        display chart {
+	    chart "Money" type: series {
+		datalist legend: miner accumulate each.name value: miner accumulate each.gold_sold color: miner accumulate each.my_color;
+                data "policeman" value: fine color: #red;
+		}
+	}
+
     }
 }
 ```
