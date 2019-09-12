@@ -256,6 +256,7 @@ global {
 ## Map display
 
 We add to the map display the miner species.
+We also create a chart showing the gold sold of each miner.
 ```
 experiment GoldBdi type: gui {
     output {
@@ -264,6 +265,13 @@ experiment GoldBdi type: gui {
 	    species gold_mine ;
 	    species miner;
 	}
+
+        display chart {
+	    chart "Disease spreading" type: series {
+		datalist legend: miner accumulate each.name value: miner accumulate each.gold_sold color: miner accumulate each.my_color;
+		}
+	}
+
     }
 }
 ```
