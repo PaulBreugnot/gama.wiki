@@ -234,7 +234,7 @@ We define two new global variables:
 
 In the global `init`, after creating the gold mines and the market, we create the gold miner agents.
 
-At last, we define a global reflex `end_simulation` that is activated when all the gold mines are empty and no more miner has a gold nugget and that pauses the simulation.
+At last, we define a global reflex `end_simulation` that is activated when all the gold mines are empty and no more miner has a gold nugget and that pauses the simulation and display the gold sold by each miner.
 
 ```
 global {
@@ -249,6 +249,9 @@ global {
 	
     reflex end_simulation when: sum(gold_mine collect each.quantity) = 0 and empty(miner where each.has_belief(has_gold)){
 	do pause;
+        ask miner {
+		write name + " : " +gold_sold;
+	}
     }
 }
 ```
