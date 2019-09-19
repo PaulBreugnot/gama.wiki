@@ -49,7 +49,7 @@ To use emotions (and to activate the automatic emotion generation process), we j
 
 To be able to define the parameter of a BDI agent through the OCEAN model, we have to set the value of the built-in variable `use_personality` to true (false by default). In this model, we chose to use the default value of the _O_, _C_, _E_, _A_ and _N_ variables (default value: 0.5). The interest of using the personality in our case is to allow the emotion engine to give a lifetime to the created emotions (otherwise, the emotions would have an infinite lifetime).
 
-In this model, we only use the emotions to define if the miner agents are going to share or not its knowledge about the gold mines. We consider that the miner only shares information if it has a joy emotion.
+In this model, we only use the emotions to define if the miner agents are going to share or not its knowledge about the gold mines. We consider that the miner only shares information if it has a joy emotion (and the agent tells that it is joyfous).
 ```
 species miner skills: [moving] control: simple_bdi {
     ...
@@ -60,6 +60,7 @@ species miner skills: [moving] control: simple_bdi {
 	focus mine_at_location var:location;
 	ask myself {
 	    if (has_emotion(joy)) { 
+                write self.name + " is joyous";
                 do add_desire(predicate:share_information, strength: 5.0);
             }
 	    do remove_intention(find_gold, false);
@@ -176,6 +177,7 @@ species miner skills: [moving] control:simple_bdi {
         focus id: mine_at_location var: location;
         ask myself {
             if (has_emotion(joy)) {
+                write self.name + " is joyous";
                 do add_desire(predicate:share_information, strength: 5.0);
             }
             do remove_intention(find_gold, false);
