@@ -85,6 +85,58 @@ species miner skills: [moving] control: simple_bdi {
 }
 ```
 
+### display
+To show the new social link, we propose to create a new agent used to display these links (the display is done in the global section): 
+```
+global{
+...
+reflex display_social_links{
+		loop tempMiner over: miner{
+				loop tempDestination over: tempMiner.social_link_base{
+					if (tempDestination !=nil){
+						bool exists<-false;
+						loop tempLink over: socialLinkRepresentation{
+							if((tempLink.origin=tempMiner) and (tempLink.destination=tempDestination.agent)){
+								exists<-true;
+							}
+						}
+						if(not exists){
+							create socialLinkRepresentation number: 1{
+								origin <- tempMiner;
+								destination <- tempDestination.agent;
+								if(get_liking(tempDestination)>0){
+									my_color <- #green;
+								} else {
+									my_color <- #red;
+								}
+							}
+						}
+					}
+				}
+			}
+	}
+
+}
+
+species socialLinkRepresentation{
+	miner origin;
+	agent destination;
+	rgb my_color;
+	
+	aspect base{
+		draw line([origin,destination],50.0) color: my_color;
+	}
+}
+
+experiment{
+...
+        display socialLinks type: opengl{
+		species socialLinkRepresentation aspect: base;
+	}
+...
+}
+
+```
 
 ## Complete Model
 
@@ -119,8 +171,37 @@ global {
         create miner number: nb_miners;
     }
     
+    reflex display_social_links{
+		loop tempMiner over: miner{
+				loop tempDestination over: tempMiner.social_link_base{
+					if (tempDestination !=nil){
+						bool exists<-false;
+						loop tempLink over: socialLinkRepresentation{
+							if((tempLink.origin=tempMiner) and (tempLink.destination=tempDestination.agent)){
+								exists<-true;
+							}
+						}
+						if(not exists){
+							create socialLinkRepresentation number: 1{
+								origin <- tempMiner;
+								destination <- tempDestination.agent;
+								if(get_liking(tempDestination)>0){
+									my_color <- #green;
+								} else {
+									my_color <- #red;
+								}
+							}
+						}
+					}
+				}
+			}
+	}
+
     reflex end_simulation when: sum(gold_mine collect each.quantity) = 0 and empty(miner where each.has_belief(has_gold)){
         do pause;
+        ask miner {
+		write name + " : " +gold_sold;
+	}
     }
 }
 
@@ -234,6 +315,15 @@ species miner skills: [moving] control:simple_bdi {
     }
 }
 
+species socialLinkRepresentation{
+	miner origin;
+	agent destination;
+	rgb my_color;
+	
+	aspect base{
+		draw line([origin,destination],50.0) color: my_color;
+	}
+}
 
 experiment GoldBdi type: gui {
     output {
@@ -242,6 +332,10 @@ experiment GoldBdi type: gui {
             species gold_mine ;
             species miner;
         }
+
+        display socialLinks type: opengl{
+		species socialLinkRepresentation aspect: base;
+	}
 
         display chart {
             chart "Money" type: series {
