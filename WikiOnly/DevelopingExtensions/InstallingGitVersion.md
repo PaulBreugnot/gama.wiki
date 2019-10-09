@@ -1,6 +1,6 @@
 # Installing the GIT version
 
-Tested on MacOS X (10.14.4)
+Tested on MacOS X (10.14.4) and Ubuntu 18.04.3 LTS
 
 _**Important note:** the current Git version is **not** compatible with the **GAMA 1.6.1 release** and  **neither** with the **GAMA 1.7RC2 release**._
 
