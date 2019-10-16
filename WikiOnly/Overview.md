@@ -80,3 +80,5 @@ A complete list of references (papers and PhD theses on or using GAMA) is availa
 To get in touch with the GAMA developers team, please sign in for the [gama-platform@googlegroups.com mailing list](http://groups.google.com/group/gama-platform). If you wish to contribute to the platform, you might want, instead or in addition, to sign in for the [gama-dev@googlegroups.com mailing list](http://groups.google.com/group/gama-dev). On both lists, we generally answer quite quickly to requests.
 
 Finally, to report bugs in GAMA or ask for a new feature, please refer to  [these instructions](Troubleshooting#Submitting_an_Issue) to do so.
+
+![CC BY-SA](https://i.creativecommons.org/l/by-sa/4.0/88x31.png)
