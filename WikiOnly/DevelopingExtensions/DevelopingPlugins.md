@@ -91,7 +91,6 @@ Here are detailled steps to create and configure a new feature.
 
 
 
-
 ## Addition of a feature to the product
 
 In the product, e.g. `gama.product` in the `ummisco.gama.product` project:
@@ -105,6 +104,17 @@ In the product, e.g. `gama.product` in the `ummisco.gama.product` project:
 
 
 
+
+## Create examples model
+
+In order to make your plugin usable by everyone, it is very important to bring potential users model examples to introduce new gaml primitives, statements and operators. This way, modelers can easily get into the plugin you developed in a practical way.
+
+The process is twofold:
+   * Mount your plugin into your GAMA (see below or use the Git version)
+   * Create a new project in the user model folder. Put your GAMA model examples there.
+   * Move your project into a folder called "models" at the root of the plugin  
+
+Hence this is done, you can update your Plugin models library folder and have access to the plugin models
 
 
 ## How to make a plug-in available at GAMA update site for the GAMA release 
