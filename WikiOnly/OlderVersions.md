@@ -166,4 +166,4 @@ Documentation:
 
 ![images/splash_1_1.png](resources/images/splashscreens/splash_1_1.png)
 
-![CC BY-SA](https://i.creativecommons.org/l/by-sa/4.0/88x31.png)
+![CC BY](https://i.creativecommons.org/l/by/4.0/88x31.png)
