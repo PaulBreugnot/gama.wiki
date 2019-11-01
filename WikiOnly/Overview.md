@@ -81,4 +81,4 @@ To get in touch with the GAMA developers team, please sign in for the [gama-plat
 
 Finally, to report bugs in GAMA or ask for a new feature, please refer to  [these instructions](Troubleshooting#Submitting_an_Issue) to do so.
 
-![CC BY-SA](https://i.creativecommons.org/l/by-sa/4.0/88x31.png)
+![CC BY](https://i.creativecommons.org/l/by/4.0/88x31.png)
