@@ -53,6 +53,11 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ## Research papers that use GAMA as modeling/simulation support
 
+### 2020
+* [Baeza, J.L., Noennig, J.R., Weber, V., Grignard, A., Noyman, A., Larson, K., Saxe, S. and Baldauf, U., 2020. Mobility Solutions for Cruise Passenger Transfer: An Exploration of Scenarios Using Agent-Based Simulation Models. In Towards User-Centric Transport in Europe 2 (pp. 89-101). Springer, Cham.](https://link.springer.com/chapt…/10.1007/978-3-030-38028-1_7)
+* [Galimberti, A., Alyokhin, A., Qu, H. and Jason, R.O.S.E., 2020. Simulation modelling of potato virus Y spread in relation to initial inoculum and vector activity. Journal of Integrative Agriculture, 19(2), pp.376-388.](https://www.sciencedirect.com/science/article/pii/S2095311919626560)
+* [Daudé, É. and Tranouez, P., 2020. ESCAPE–SG: un simulateur d’évacuation massive de population pour la formation des acteurs à la gestion de crise. Netcom. Réseaux, communication et territoires.](https://journals.openedition.org/netcom/4340)
+
 ### 2019
 * [Humann, J. and Pollard, K.A., 2019. Human Factors in the Scalability of Multirobot Operation: A Review and Simulation. In 2019 IEEE International Conference on Systems, Man and Cybernetics (SMC) (pp. 700-707). IEEE.](https://ieeexplore.ieee.org/document/8913876)
 * [Lammoglia, A., Leturcq, S., Delay, E., 2019. The VitiTerroir model to simulate the spatial dynamics of vineyards on the long term (1836-2014). Example of application in the department of Indre-et-Loire. Cybergeo: European Journal of Geography. 2019 Dec 8.](https://journals.openedition.org/cybergeo/33636)
