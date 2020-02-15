@@ -54,8 +54,6 @@ The Interface pane gathers all the preferences related to the appearance and beh
   * **Image viewer background color**: Background color for the image viewer (when you select an image from the model explorer for example)
   * **Font of buttons and dialogs**
   * **Display metadata in navigator**: if true, GAMA provides some metadata (orange, in parenthesis) after the name of files in the navigator: for a GAML model, it is the number of experiments; for data files, it depends on the kind of data: (for shapefiles) number of objects, CRS and dimensions of the bounding box, (for csv) the dimensions of the table, the delimiter, the data type ...
-  * **Reduce the height of views' toolbars**:
-
 
 ## Editors
 
