@@ -578,7 +578,8 @@ The network skill provides new features to let agents exchange message through n
 * **`login`** (string): login for the connection to the server 			
 * **`password`** (string): password associated to the login 			
 * **`force_network_use`** (boolean): force the use of the network even interaction between local agents 			
-* **`to`** (string): server URL (localhost or a server URL)  
+* **`to`** (string): server URL (localhost or a server URL) 			
+* **`size_packet`** (int): For UDP connection, it sets the maximum size of received packets (deafault = 1024bits).  
 	 
 #### **`execute`**
 	

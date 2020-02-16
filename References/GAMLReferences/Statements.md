@@ -1183,7 +1183,7 @@ diffuse var: phero on: cells proportion: 1/9 radius: 1;
   
 * **`name`** (a label), (omissible) : the identifier of the display
 * `ambient_light` (any type in [int, rgb]): Allows to define the value of the ambient light either using an int (ambient_light:(125)) or a rgb color ((ambient_light:rgb(255,255,255)). default is rgb(127,127,127,255)
-* `autosave` (any type in [boolean, point]): Allows to save this display on disk. A value of true/false will save it at a resolution of 500x500. A point can be passed to personalize these dimensions
+* `autosave` (any type in [boolean, point]): Allows to save this display on disk. A value of true/false will save it at a resolution of 500x500. A point can be passed to personalize these dimensions. Note that setting autosave to true (or to any other value than false) in a display will synchronize all the displays defined in the experiment
 * `background` (rgb): Allows to fill the background of the display with a specific color
 * `camera_interaction` (boolean): If false, the user will not be able to modify the position and the orientation of the camera, and neither using the ROI. Default is true.
 * `camera_lens` (int): Allows to define the lens of the camera
@@ -1880,7 +1880,7 @@ In an FSM architecture, `exit` introduces a sequence of statements to execute ri
  	
 #### Definition
 
-Declaration of a particular type of agent that can manage simulations
+Declaration of a particular type of agent that can manage simulations. If the experiment directly imports a model using the 'model:' facet, this facet *must* be the first one after the name of the experiment
 
 #### Usages
 
@@ -3669,8 +3669,6 @@ socialize;
 #### Facets 
   
 * **`equation`** (an identifier), (omissible) : the equation system identifier to be numerically solved
-* `integrated_times` (list): time interval inside integration process
-* `integrated_values` (list): list of variables's value inside integration process
 * `max_step` (float): maximal step, (used with dp853 method only), (sign is irrelevant, regardless of integration direction, forward or backward), the last step can be smaller than this value
 * `method` (string): integration method (can be one of "Euler", "ThreeEighthes", "Midpoint", "Gill", "Luther", "rk4" or "dp853", "AdamsBashforth", "AdamsMoulton", "DormandPrince54", "GraggBulirschStoer",  "HighamHall54") (default value: "rk4") or the corresponding constant
 * `min_step` (float): minimal step, (used with dp853 method only), (sign is irrelevant, regardless of integration direction, forward or backward), the last step can be smaller than this value
