@@ -45,7 +45,7 @@ After this operation, the question mark should change to a plus symbol.
 
 To set certain folders or files to be ignored by Git, right click them and select Team -> Ignore. The ignored items will be stored in a file called gitignore, which you should add to the repository. The last thing to do is commit the project by right clicking the project node and selecting Team -> Commit… from the context menu. In the Commit wizard, all files should be selected automatically. Enter a commit message and hit the Commit button. If the commit was successful, the plus symbols will have turned into repository icons.
 
-![Icons Changed after add](resources/images/recipes/ChangeIconsAfterAddGit.png)
+![Icons Changed after add](resources/images/recipes/FirstCommitLocalRepo.png)
 
 
 
