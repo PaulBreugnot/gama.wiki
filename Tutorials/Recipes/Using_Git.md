@@ -9,6 +9,9 @@ In the tree view that appears, select Git folder and click on Git Repositories
 
 ![Show View Window](resources/images/recipes/ShowViewWindow.png)
 
+
+![Git Repositories](resources/images/recipes/GitRepositoriesView.png)
+
 ....
 ...
 .
