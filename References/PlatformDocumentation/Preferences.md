@@ -33,7 +33,7 @@ The Interface pane gathers all the preferences related to the appearance and beh
 * **Startup**
   * **Display welcome page**: if true, and if no editors are opened, the [welcome page](Launching#Welcome_Page) is displayed when opening GAMA.
   * **Maximize GAMA window**: if true, the GAMA window is open with the maximal dimensions at startup.
-  * **Maintain the state of the navigator across sessions**: if true, the state of the interface (with the opened Views, editors...) will be saved when GAMA is closed. At each GAMA startup, they will be reloaded to set the GUI configuration at its previous state. 
+  * **Maintain the state of the navigator across sessions**: if true, the context of the navigator (project opened, file selected...) will be saved when GAMA is closed and reloaded next start.  
 * **Menus**
   * **Break down agents in menu every**: when [inspecting](InspectorsAndMonitors) a large number of agents, this preference sets how many should be displayed before the decision is made to separate the population in sub-menus.
   * **Sort operators menu by**: among [category, name], this preference sets how the operators should be displayed in the menu `"Model" > "Operators"` ([available only in Modeling perspective](GamlEditorToolbar#vocabulary-tools-in-the-menu), when a model editor is active).
@@ -177,14 +177,14 @@ These preferences pertain to the use of external libraries or data with GAMA.
   * **Default seed value (0 is undefined)**: the value of this default seed
   * **Include in the parameter**: whether the choice of generator and seed is included by default in the [parameters views](ParametersView) of experiments or not.
 * **Optimizations**
-  * **Optimize constant expressions (experimental)**
-  * **Optimize agents memory**
-  * **Optimize the 'at_distance' operator**
+  * **Optimize constant expressions (experimental)**: whether expressions considered as constants should be computed and replaced by their value when compiling models. Allows to save memory and speed, but may cause some problems with complex expressions.
+  * **Optimize agents memory**: whether the memory used by agents is reduced (or not) when their structure appears to be simple: no sub-agents, for instance, because no sub-species is defined. 
+  * **Optimize the 'at_distance' operator**: an optimisation that considers the number of elements on each side and changes the loop to consider the fastest case.
   * **Optimize the path computation operators and goto action (but with possible 'jump' issues)**
-  * **Optimize spatial queries: add agents only when necessary in the quadtree (still experimental)**
-  * **Forces the spatial index to synchronize its operations. Useful for interactive models where the user may interfere.**
-  * **Use object pooling to reduce memory usage (still experimental)**
-  * **Tolerance for the comparison of points**: depending on the way they are computed, 2 points who should be the same, could not be equals. This preference allows to be more tolerant in the way points are compared. 
+  * **Optimize spatial queries: add agents only when necessary in the quadtree (still experimental)**: if no queries is conducted against a species of agents, then it is not necessary to maintain them in the global quad tree. 
+  * **Forces the spatial index to synchronize its operations. Useful for interactive models where the user may interfere.**: when true, forces the quadtree to use concurrent data structures and to synchronize reads and writes, allowing users to interact with the simulation without raising concurrent modification errors.
+  * **Use object pooling to reduce memory usage (still experimental)**: when true, tries to reuse the same common objects (lists, maps, etc.) over and over rather than creating new ones. 
+  * **Tolerance for the comparison of points**: depending on the way they are computed, 2 points who should be the same, could not be equal. This preference allows to be more tolerant in the way points are compared. 
 * **External libraries support**
   * **Path to Spatialite (http://www.gaia-gis.it/gaia-sins/)**: the path toward the spatial extension for the SQLite database. 
   * **Path to JRI library ($R_HOME/library/rJava/jri/libjri.jnilib) (http://www.r-project.org)**: when we need to couple GAMA and R, we need to set properly the path toward this file.
