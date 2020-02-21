@@ -49,6 +49,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ## PhD theses that use GAMA as modeling/simulation support
 * **Julius Bañgate**, "Multi-Agent Modelling of seismic crisis", Université Grenoble Alpes, defended December 18th, 2019.
+* **Johan Arcile**, "Conception, modélisation et vérification formelle d’un système temps-réel d’agents coopératifs Application aux véhicules autonomes communicants", Université Paris-Saclay, defended December 13th, 2019.
 * **Allan Lao**, ["Agent-Based Mesoscopic Pedestrian Modeling and Simulation"](https://www.researchgate.net/publication/337889032_Agent_Based_Mesoscopic_Pedestrian_Modeling_and_Simulation?fbclid=IwAR0TpRdp_NjSmOGggOjnJmVpsmFx2gh8bwRSXzgUpHHYdPBBdvCYal9cO7k), University of the Cordilleras, defended in February 2019.
 * **Myriam Grillot**, "Modélisation multi-agents et pluri-niveaux de la réorganisation du cycle de l’azote dans des systèmes agro-sylvo-pastoraux en transition : Le cas du bassin arachidier au Sénégal", IRD, defended March 16th 2018.
 
@@ -104,6 +105,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2017
 
+* [Arcile, J., Sobieraj, J., Klaudel, H., & Hutzler, G. (2017). Combination of simulation and model-checking for the analysis of autonomous vehicles’ behaviors: A case study. In Multi-Agent Systems and Agreement Technologies (pp. 292-304). Springer, Cham.](https://link.springer.com/chapter/10.1007/978-3-030-01713-2_21)
 * [Cura, R., Tannier, C., Leturcq, S., Zadora-Rio, E., Lorans, E., & Rodier, X. (2017). Transition 8: 800-1100. Fixation, polarisation et hiérarchisation de l'habitat rural en Europe du Nord-Ouest (chap. 11).](https://hal.archives-ouvertes.fr/hal-01666498/) (https://simfeodal.github.io/)
 * [Becu, N., Amalric, M., Anselme, B., Beck, E., Bertin, X., Delay, E., Long, N., Marilleau, N., Pignon-Mussaud, C., Rousseaux, F., 2017. Participatory simulation to foster social learning on coastal flooding prevention. Environ. Model. Softw. 98, 1–11. https://doi.org/10.1016/j.envsoft.2017.09.003](https://www.sciencedirect.com/science/article/pii/S1364815216310477)
 * [Adam, C., Gaudou, B., 2017. Modelling Human Behaviours in Disasters from Interviews: Application to Melbourne Bushfires. J. Artif. Soc. Soc. Simul. 20, 12. https://doi.org/10.18564/jasss.3395](http://jasss.soc.surrey.ac.uk/20/3/12.html)
