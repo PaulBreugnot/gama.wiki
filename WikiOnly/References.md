@@ -49,7 +49,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ## PhD theses that use GAMA as modeling/simulation support
 * **Julius Bañgate**, "Multi-Agent Modelling of seismic crisis", Université Grenoble Alpes, defended December 18th, 2019.
-* **Johan Arcile**, "Conception, modélisation et vérification formelle d’un système temps-réel d’agents coopératifs Application aux véhicules autonomes communicants", Université Paris-Saclay, defended December 13th, 2019.
+* **Johan Arcile**, ["Conception, modélisation et vérification formelle d’un système temps-réel d’agents coopératifs Application aux véhicules autonomes communicants"](file:///Users/ben/Downloads/2019SACLE029.pdf), Université Paris-Saclay, defended December 13th, 2019.
 * **Allan Lao**, ["Agent-Based Mesoscopic Pedestrian Modeling and Simulation"](https://www.researchgate.net/publication/337889032_Agent_Based_Mesoscopic_Pedestrian_Modeling_and_Simulation?fbclid=IwAR0TpRdp_NjSmOGggOjnJmVpsmFx2gh8bwRSXzgUpHHYdPBBdvCYal9cO7k), University of the Cordilleras, defended in February 2019.
 * **Myriam Grillot**, "Modélisation multi-agents et pluri-niveaux de la réorganisation du cycle de l’azote dans des systèmes agro-sylvo-pastoraux en transition : Le cas du bassin arachidier au Sénégal", IRD, defended March 16th 2018.
 
