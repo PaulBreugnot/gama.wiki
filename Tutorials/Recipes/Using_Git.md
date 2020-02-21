@@ -52,7 +52,7 @@ After changing files in your project, a “>” sign will appear right after the
 
 ![Changes to commit](resources/images/recipes/gitWithGama/gitChangesToCommit.png)
 
-If you want to commit the changes to your repository, right click the project (or the files you want to commit) and select Team => Commit… . Enter a commit message and click Commit to commit the selected files to your repository. 
+If you want to commit the changes to your repository, right click the project (or the files you want to commit) and select Team -> Commit… . Enter a commit message and click Commit to commit the selected files to your repository. 
 
 ## Adding Files
 
