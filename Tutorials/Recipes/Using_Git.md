@@ -4,17 +4,16 @@
 To use Git in GAMA select Views -> Other... -> Show View -> Other... 
 
 In the tree view that appears click on Git Repositories
-<div style="text-align:center">
+
 ![Show View Window](resources/images/recipes/gitWithGama/ShowViewWindow.png)
-</div>
+
 ## Creating Local Repository
 
 With Git you can easily create local repositories to version your work locally. First, you have to create a GAMA project (e.g ***GitNewProject***) that you want to share via your local repository. 
 
 After you have created your GAMA project, go to the Git Repository view and click on Create a new local Git repository. 
-<div style="text-align:center">
+
 ![Create New Local Git Repository](resources/images/recipes/gitWithGama/CreateLocalGitRepository.png)
-</div>
 
 In the following window specify the directory for the new repository (select the folder of the created GAMA project in the last step - ***GitNewProject*** -), throught the button Browse...
 
@@ -36,7 +35,7 @@ After this operation, the question mark should change to a plus symbol.
 
 ![Icons Changed after add](resources/images/recipes/gitWithGama/ChangeIconsAfterAddGit.png)
 
-To set certain folders or files to be ignored by Git, right click them and select Team -> Ignore. The ignored items will be stored in a file called gitignore, which you should add to the repository.
+To set certain folders or files to be ignored by Git, right click them and select Team -> Ignore. The ignored items will be stored in a file called .gitignore, which you should add to the repository.
 
 
 ## Commit
