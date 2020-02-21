@@ -40,7 +40,7 @@ To set certain folders or files to be ignored by Git, right click them and selec
 
 ## Commit
 
-Now you can modify files in your project, save changes made in your workspace to your repository and commit them. You can do commit the projec by right clicking the project node and selecting Team -> Commit… from the context menu. In the Commit wizard, all files should be selected automatically. Enter a commit message and hit the Commit button. 
+Now you can modify files in your project, save changes made in your workspace to your repository and commit them. You can do commit the project by right clicking the project node and selecting Team -> Commit… from the context menu. In the Commit wizard, all files should be selected automatically. Enter a commit message and hit the Commit button. 
 
 ![Icons Changed after add](resources/images/recipes/gitWithGama/FirstCommitLocalRepo.png)
 
