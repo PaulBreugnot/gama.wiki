@@ -76,7 +76,7 @@ Right click the file you want to revert and select Compare With -> HEAD Revision
 
 ### Revert via Reset
 
-To reset all changes made to your project, right click the project node and navigate to Team -> Reset… . Select the branch you want to reset to (if you haven’t created any other branches, there will be just one). Click the reset button. All changes will be reset to this branch’s last commit. Be careful with this option as all changes in your GamaProject will be lost.
+To reset all changes made to your project, right click the project node and navigate to Team -> Reset… . Select the branch you want to reset to (if you haven’t created any other branches, there will be just one). Click the reset button. All changes will be reset to this branch’s last commit. Be careful with this option as all last changes in your Gama Project will be lost.
 
 ![Revert by Reset](resources/images/recipes/gitWithGama/ResetGit.png)
 
