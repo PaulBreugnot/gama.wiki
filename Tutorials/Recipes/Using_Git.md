@@ -1,23 +1,22 @@
 
 # Using Git from GAMA to version and share models
 
-To use Git in GAMA go to Views -> Other... -> Show View -> Other...
-
-
+To use Git in GAMA select Views -> Other... -> Show View -> Other... 
 
 In the tree view that appears click on Git Repositories
-
+<div style="text-align:center">
 ![Show View Window](resources/images/recipes/gitWithGama/ShowViewWindow.png)
-
+</div>
 ## Creating Local Repository
 
-With Git you can easily create local repositories to version your work locally. First, you have to create a GAMA project (e.g *GitNewProject*) that you want to share via your local repository. 
+With Git you can easily create local repositories to version your work locally. First, you have to create a GAMA project (e.g ***GitNewProject***) that you want to share via your local repository. 
 
 After you have created your GAMA project, go to the Git Repository view and click on Create a new local Git repository. 
-
+<div style="text-align:center">
 ![Create New Local Git Repository](resources/images/recipes/gitWithGama/CreateLocalGitRepository.png)
+</div>
 
-In the following window specify the directory for the new repository (select the folder of the created GAMA project in the last step - *GitNewProject* -), throught the button Browse...
+In the following window specify the directory for the new repository (select the folder of the created GAMA project in the last step - ***GitNewProject*** -), throught the button Browse...
 
 ![Select folder new local Repository](resources/images/recipes/gitWithGama/SelectRepositoryFolder.png)
 
@@ -125,26 +124,54 @@ The projects should now appear in the Models Explorer. (Note the repository symb
 
 ## Creating Branches
 
+To create a new branch in your repository, right click your project and navigate to Team -> Switch to -> New Branch… from the context menu. Select the branch you want to create a new branch from, hit New branch and enter a name for the new branch.
+
+![Create new branch](resources/images/recipes/gitWithGama/CreateNewBranch.png)
+
+The new branch (NewBranch) should appear in the branch selection window.
+
+![Created new branch](resources/images/recipes/gitWithGama/GamaProjectNewBranch.png)
+
+You can see all the branches in the Git Repositories view.
+
+![New branches view](resources/images/recipes/gitWithGama/BranchesView.png)
+
+ If you would like to checkout the a branch, select it and click Checkout.
+ 
+![Check out a branch](resources/images/recipes/gitWithGama/CheckOutBranch.png)
+
+
 ## Merge
 
-## Resolving Conflicts
+To merge one branch into another, right click the project node and navigate to Team -> Merge… 
+
+![Merge a branch](resources/images/recipes/gitWithGama/GitMerge.png)
+
+The merge will execute and a window will pop-up with the results. The possible results are Already-up-to-date, Fast-forward, Merged, Conflicting, Failed. 
+
+![Merge a branch](resources/images/recipes/gitWithGama/MergePopUp.png)
+
+Note that a conflicting result will leave the merge process incomplete. You will have to resolve the conflicts and try again. When there are conflicting changes in the working project, the merge will fail.
+
 
 ## Fetch and Pull 
 
-## Push
+To update the remote branches when cloning remote repositories (Git creates copies of the branches as local branches and as remote branches) you will have to use Fetch. To perform a Fetch, select Team -> Fetch From… from the project’s context menu. 
 
-## Synchronize
+To update your local branches, you will have to perform a Merge operation after fetching.
+
+## Pull
+
+Pull combines Fetch and Merge. Select Team -> Pull.
+
+## Push 
+
+Local changes made to your local branches can be pushed to remote repositories causing a merge from your branches into the branches of the remote repository (X pulls from Y is the same as Y pushes to X). The Push wizard is pretty much the same as the Fetch wizard. 
+
+![Git Push](resources/images/recipes/gitWithGama/GitPush.png)
 
 ## History View
 
-## Creating Patches
+To show the repository history, right click it and select Team -> Show in History. This will open the History View, giving an overview of the commits and allowing you to perform several actions (creating branches/tags, revert, reset…). 
 
-## Repository View
-
-## Index
-
-
-
-....
-...
-.
+![Git Push](resources/images/recipes/gitWithGama/HisrtoryView.png)
