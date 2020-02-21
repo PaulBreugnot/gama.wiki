@@ -23,7 +23,7 @@ then hit the Create button.
 
 ![Create Button](resources/images/recipes/gitWithGama/CreateRepositoryButton.png)
 
-Now your local repository is created, you can add models and files into your GAMA project. As you  selected the folder of the new created GAMA Project, the repository will not be empty. So, it will be initialized with all the folders and files of the GAMA projet. Note the changed icons: the project node will have a repository icon, the child nodes will have an icon with a question mark.
+Now your local repository is created, you can add models and files into your GAMA project. As you  selected the folder of the new created GAMA Project, the repository will not be empty. So, it will be initialized with all the folders and files of the GAMA project. Note the changed icons: the project node will have a repository icon, the child nodes will have an icon with a question mark.
 
 ![Changed icons](resources/images/recipes/gitWithGama/ChangedIcons.png)
 
