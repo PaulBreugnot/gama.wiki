@@ -15,7 +15,7 @@ After you have created your GAMA project, go to the Git Repository view and clic
 
 ![Create New Local Git Repository](resources/images/recipes/gitWithGama/CreateLocalGitRepository.png)
 
-In the following window specify the directory for the new repository (select the folder of the created GAMA project in the last step - ***GitNewProject*** -), throught the button Browse...
+In the following window specify the directory for the new repository (select the folder of the created GAMA project - ***GitNewProject*** -), throught the button Browse...
 
 ![Select folder new local Repository](resources/images/recipes/gitWithGama/SelectRepositoryFolder.png)
 
