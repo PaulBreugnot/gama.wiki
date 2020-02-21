@@ -60,7 +60,7 @@ To add a new file to the repository, you need to create it in your shared GAMA p
 
 ![New file added to project](resources/images/recipes/gitWithGama/AddNewFileGit.png)
 
-Right click it and navigate to Team => Add to Index. The question mark will turn into a plus symbol and the file will be tracked by Git, but it is not yet committed. In the next commit, the file will be added to the repository and the plus symbol will turn into a repository icon. 
+Right click it and navigate to Team -> Add to Index. The question mark will turn into a plus symbol and the file will be tracked by Git, but it is not yet committed. In the next commit, the file will be added to the repository and the plus symbol will turn into a repository icon. 
 
 ![Commit new added file](resources/images/recipes/gitWithGama/AddedFileCommitGit.png)
 
