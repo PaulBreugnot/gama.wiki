@@ -3,7 +3,7 @@
 
 To use Git in GAMA select Views -> Other... -> Show View -> Other... 
 
-In the Show view window that appears select Git -> Git Repositories and click on *Open*
+In the Show view window that appears select Git -> Git Repositories and click on *Open*.
 
 ![Show View Window](resources/images/recipes/gitWithGama/ShowViewWindow.png)
 
@@ -11,7 +11,7 @@ In the Show view window that appears select Git -> Git Repositories and click on
 
 With Git you can easily create local repositories to version your work locally. First, you have to create a GAMA project (e.g ***GitNewProject***) that you want to share via your local repository. 
 
-After you have created your GAMA project, go to the Git Repository view and click on Create a new local Git repository. 
+After you have created your GAMA project, go to the Git Repository view and click on *Create a new local Git repository*. 
 
 ![Create New Local Git Repository](resources/images/recipes/gitWithGama/CreateLocalGitRepository.png)
 
