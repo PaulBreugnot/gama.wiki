@@ -90,7 +90,7 @@ Select Git -> Projects from Git and click Next.
 
 ![Import git project - Next](resources/images/recipes/gitWithGama/nextImportGitProject.png)
 
-Select “Clone URI” and click next. 
+Select “Clone URI” and click Next. 
 
 ![Repository URI](resources/images/recipes/gitWithGama/cloneURIGitProject.png)
 
