@@ -3,7 +3,7 @@
 
 To use Git in GAMA select Views -> Other... -> Show View -> Other... 
 
-In the tree view that appears click on Git Repositories
+In the Show view window that appears select Git -> Git Repositories and click on *Open*
 
 ![Show View Window](resources/images/recipes/gitWithGama/ShowViewWindow.png)
 
