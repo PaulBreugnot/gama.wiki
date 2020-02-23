@@ -3445,7 +3445,7 @@ declare the actions an agent execute when enforcing norms of others during a per
 #### Facets 
 
 * `data` (any type), (omissible) : the data that will be saved to the file
-* `attributes` (map): Allows to specify the attributes of a shape file where agents are saved. Must be expressed as a literal map. The keys of the map are the names of the attributes that will be present in the file, the values are whatever expressions neeeded to define their value
+* `attributes` (map): Allows to specify the attributes of a shape file or GeoJson file where agents are saved. Must be expressed as a literal map. The keys of the map are the names of the attributes that will be present in the file, the values are whatever expressions neeeded to define their value.
 * `crs` (any type): the name of the projection, e.g. crs:"EPSG:4326" or its EPSG id, e.g. crs:4326. Here a list of the CRS codes (and EPSG id): http://spatialreference.org
 * `header` (boolean): an expression that evaluates to a boolean, specifying whether the save will write a header if the file does not exist
 * `rewrite` (boolean): a boolean expression specifying whether to erase the file if it exists or append data at the end of it. Only applicable to "text" or "csv" files. Default is true
