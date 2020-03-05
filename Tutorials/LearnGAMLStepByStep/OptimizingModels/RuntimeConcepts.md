@@ -81,30 +81,33 @@ A practical application of this facet is to reduce simulation artifacts created 
 species A schedules: shuffle(A) {...}
 ```
 
-Moving further, it is possible to enable completely random scheduling that will eliminate the sequential scheduling of populations:
+Moving further, it is possible to enable completely random scheduling, that will eliminate the sequential scheduling of populations, by defining a custom species acting as a scheduler of the agents (that will be executed after the `world` agent):
 
 ```
-global schedules: [world] + shuffle(A + B + C) {...}
+global {...}
+
+species scheduler schedules: shuffle(A + B + C);
 
 species A schedules: [] {...}
 species B schedules: [] {...}
 species C schedules: [] {...}
 ```
 
-It is important to (1) explicitly invoke the scheduling of the world (although it doesn't have to be the first); (2) suppress the population-based scheduling to avoid having agent being scheduled 2 times (one time in the custom definition, one time by their population).
+It is important to suppress the population-based scheduling to avoid having agents being scheduled 2 times (one time in the custom definition, one time by their population). Note that it is not necessary to create a scheduler agent.
 
 Other schemes are possible. For instance, the following definition will completely suppress the default scheduling mechanism to replace it with a custom scheduler that will execute the world, then all agents of species A in a random way and then all agents of species B in their order of creation:
 
 ```
-global schedules: [world] + shuffle(A) + B {...} // explicit scheduling in the world
+global {...} 
+
+species scheduler schedules: shuffle(A) + B; // explicit scheduling in the world
 
 species A schedules [];
-
 species B schedules: [];
 
 ```
 
-Complex conditions can be used to express which agents need to be scheduled each step. For instance, in the following definition, only agents of A that return true to a particular condition are scheduled:
+Complex conditions can be used to express which agents need to be scheduled at each step. For instance, in the following definition, only agents of A that return true to a particular condition are scheduled:
 
 ```
 species A schedules: A where each.can_be_scheduled() {
@@ -116,20 +119,14 @@ species A schedules: A where each.can_be_scheduled() {
 }
 ```
 
-Be aware that enabling a custom scheduling can potentially end up in non-functional simulations. For example, the following definitions will result in a simulation that will **never be executed**:
-
-```
-global schedules: [] {}; // the world is NEVER scheduled
- 
-species my_scheduler schedules: [world];// so its micro-species 'my_scheduler' is NOT scheduled either. 
-```
-
-and this one will result in an **infinite loop** (which will trigger a stack overflow at some point):
+Be aware that enabling a custom scheduling can potentially end up in non-functional simulations. For example, the following definition will result in an **infinite loop** (which will trigger a stack overflow at some point):
 
 ```
 global {} // The world is normally scheduled...
 
 species my_scheduler schedules: [world]; // ... but schedules itself again as a consequence of scheduling the micro-species 'my_scheduler'
 ```
+
+Note that `schedules` facet will not be taken into account when it is added to the `global`. It is thus not possible to unschedule the `world` agent.
 
 [//]: # (endConcept|runtime_and_schedulers)
