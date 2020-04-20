@@ -60,6 +60,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2020
 
+* [Taj, F., Klein11, M. C., & van Halteren, A., 2020. Towards a generic framework for a health behaviour change support agent.](https://www.researchgate.net/profile/Fawad_Taj/publication/339904892_Towards_a_Generic_Framework_for_a_Health_Behaviour_Change_Support_Agent/links/5e85e289a6fdcca789e96980/Towards-a-Generic-Framework-for-a-Health-Behaviour-Change-Support-Agent.pdf)
 * [Thierry, H. and Rogers, H., 2020. Where to rewild? A conceptual framework to spatially optimize ecological function. Proceedings of the Royal Society B, 287(1922), p.20193017.](https://royalsocietypublishing.org/doi/pdf/10.1098/rspb.2019.3017)
 * [Baeza, J.L., Noennig, J.R., Weber, V., Grignard, A., Noyman, A., Larson, K., Saxe, S. and Baldauf, U., 2020. Mobility Solutions for Cruise Passenger Transfer: An Exploration of Scenarios Using Agent-Based Simulation Models. In Towards User-Centric Transport in Europe 2 (pp. 89-101). Springer, Cham.](https://link.springer.com/chapt…/10.1007/978-3-030-38028-1_7)
 * [Galimberti, A., Alyokhin, A., Qu, H. and Jason, R.O.S.E., 2020. Simulation modelling of potato virus Y spread in relation to initial inoculum and vector activity. Journal of Integrative Agriculture, 19(2), pp.376-388.](https://www.sciencedirect.com/science/article/pii/S2095311919626560)
