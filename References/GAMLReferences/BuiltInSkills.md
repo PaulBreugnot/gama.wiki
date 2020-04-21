@@ -116,6 +116,12 @@ if speed = 5 {
 * **`source`** (agent): the source node (optional, if not defined, closest node to the agent location) 			
 * **`on_road`** (agent): the road on which the agent is located (optional)  
 	 
+#### **`die`**
+	remove the driving agent from its current road and make it die
+	
+	
+* returns: void  
+	 
 #### **`drive`**
 	action to drive toward the final target
 	
@@ -679,7 +685,14 @@ The network skill provides new features to let agents exchange message through n
 	
 	
 * returns: void 			
-* **`agent`** (agent): the agent to unregister on the road.
+* **`agent`** (agent): the agent to unregister on the road.  
+	 
+#### **`update_lanes`**
+	change the number of lanes of the road
+	
+	
+* returns: void 			
+* **`lanes`** (int): the new number of lanes.
     	
 ----
 
