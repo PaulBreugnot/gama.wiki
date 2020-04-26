@@ -352,7 +352,7 @@ list var <- g.edges; // var equals [polyline({1.0,5.0}::{12.0,45.0}),polyline({1
 * `selectable` (boolean): Indicates whether the agents present on this layer are selectable by the user. Default is true
 * `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
 * `trace` (any type in [boolean, int]): Allows to aggregate the visualization of agents at each timestep on the display. Default is false. If set to an int value, only the last n-th steps will be visualized. If set to true, no limit of timesteps is applied.
-* `transparency` (float): the transparency applied to this layer between 0 (solid) and 1 (totally transparent) 
+* `transparency` (float): the transparency level of the layer (between 0 -- opaque -- and 1 -- fully transparent) 
  	
 #### Definition
 
@@ -1257,7 +1257,7 @@ display gridWithElevationTriangulated type: opengl ambient_light: 100 {
 * `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
 * `text` (boolean): specify whether the attribute used to compute the elevation is displayed on each cells (false by default)
 * `texture` (file): Either file  containing the texture image to be applied on the grid or, if not specified, the use of the image composed by the colors of the cells
-* `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency)
+* `transparency` (float): the transparency level of the layer (between 0 -- opaque -- and 1 -- fully transparent)
 * `triangulation` (boolean): specifies whther the cells will be triangulated: if it is false, they will be displayed as horizontal squares at a given elevation, whereas if it is true, cells will be triangulated and linked to neighbors in order to have a continuous surface (false by default) 
  	
 #### Definition
@@ -1308,7 +1308,7 @@ display my_display {
 * `selectable` (boolean): Indicates whether the agents present on this layer are selectable by the user. Default is true
 * `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
 * `trace` (any type in [boolean, int]): Allows to aggregate the visualization of agents at each timestep on the display. Default is false. If set to an int value, only the last n-th steps will be visualized. If set to true, no limit of timesteps is applied.
-* `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency) 
+* `transparency` (float): the transparency level of the layer (between 0 -- opaque -- and 1 -- fully transparent) 
  	
 #### Definition
 
@@ -2024,7 +2024,7 @@ method genetic maximize: food_gathered pop_dim: 5 crossover_prob: 0.7 mutation_p
 * `refresh` (boolean): (openGL only) specify whether the display of the species is refreshed. (true by default, usefull in case of agents that do not move)
 * `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
 * `trace` (any type in [boolean, int]): Allows to aggregate the visualization at each timestep on the display. Default is false. If set to an int value, only the last n-th steps will be visualized. If set to true, no limit of timesteps is applied.
-* `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency) 
+* `transparency` (float): the transparency level of the layer (between 0 -- opaque -- and 1 -- fully transparent) 
  	
 #### Definition
 
@@ -2212,7 +2212,7 @@ else {
 * `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
 * `refresh` (boolean): (openGL only) specify whether the image display is refreshed or not. (false by default, true should be used in cases of images that are modified over the simulation)
 * `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
-* `transparency` (float): the transparency rate of the agents (between 0 and 1, 1 means no transparency) 
+* `transparency` (float): the transparency level of the layer (between 0 -- opaque -- and 1 -- fully transparent) 
  	
 #### Definition
 
@@ -2775,7 +2775,7 @@ Represents an output that writes the result of expressions into a file
 * `right` (any type): an expression that will be evaluated and displayed in the right section of the bottom overlay
 * `rounded` (boolean): Whether or not the rectangular shape of the overlay should be rounded. True by default
 * `size` (point): extent of the layer in the view from its position. Coordinates in [0,1[ are treated as percentages of the total surface of the view, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Unlike  'position', no elevation can be provided with the z coordinate
-* `transparency` (float): the transparency rate of the overlay (between 0 and 1, 1 means no transparency) when it is displayed inside the view. The bottom overlay will remain at 0.75 
+* `transparency` (float): the transparency rate of the overlay (between 0 -- opaque and 1 -- fully transparent) when it is displayed inside the view. The bottom overlay will remain at 0.75 
  	
 #### Definition
 
