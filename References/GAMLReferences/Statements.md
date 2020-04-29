@@ -4244,10 +4244,10 @@ Used in the user control architecture, user_init is executed only once when the 
 ### user_input 
 #### Facets 
   
+* **`init`** (any type): the init value  
 * **`returns`** (a new identifier): a new local variable containing the value given by the user
 * `name` (a label), (omissible) : the displayed name
-* `among` (list): the set of acceptable values for the variable
-* `init` (any type): the init value
+* `among` (list): the set of acceptable values, only for string inputs
 * `max` (float): the maximum value
 * `min` (float): the minimum value
 * `slider` (boolean): Whether to display a slider or not when applicable
