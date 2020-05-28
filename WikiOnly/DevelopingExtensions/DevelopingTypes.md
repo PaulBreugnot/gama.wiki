@@ -11,7 +11,7 @@ Developing a new type allows, then, to add a new data structure to GAML.
 
 
 ## Implementation
-Developing a new type requiers the implementation of 2 Java files:
+Developing a new type requires the implementation of 2 Java files:
 
   * the first one that describes the data structure (e.g.: `GamaColor.java` to define a type color)
   * the second one that implements the type itself, wrapping the data structure file (e.g.: `GamaColorType.java`), and providing accessors to data structure attributes.
@@ -20,12 +20,33 @@ Developing a new type requiers the implementation of 2 Java files:
 
 The class representing the data structure is a Java class annotated by:
 
-  * a [@vars](DevelopingIndexAnnotations#@vars) annotation to describe the attributes of a complex type. The `@vars` annotation contains a set of `@var` elements.
+  * a [@vars](DevelopingIndexAnnotations#@vars) annotation to describe the attributes of a complex type. The `@vars` annotation contains a set of `@variable` elements.
 ```
-@vars({ @var(name = IKeyword.COLOR_RED, type = IType.INT), @var(name = IKeyword.COLOR_GREEN, type = IType.INT),
-	@var(name = IKeyword.COLOR_BLUE, type = IType.INT), @var(name = IKeyword.ALPHA, type = IType.INT),
-	@var(name = IKeyword.BRIGHTER, type = IType.COLOR), @var(name = IKeyword.DARKER, type = IType.COLOR) })
-public class GamaColor extends Color implements IValue {
+@vars ({ @variable (
+		name = IKeyword.COLOR_RED,
+		type = IType.INT,
+		doc = { @doc ("Returns the red component of the color (between 0 and 255)") }),
+	@variable (
+		name = IKeyword.COLOR_GREEN,
+		type = IType.INT,
+		doc = { @doc ("Returns the green component of the color (between 0 and 255)") }),
+	@variable (
+		name = IKeyword.COLOR_BLUE,
+		type = IType.INT,
+		doc = { @doc ("Returns the blue component of the color (between 0 and 255)") }),
+	@variable (
+		name = IKeyword.ALPHA,
+		type = IType.INT,
+		doc = { @doc ("Returns the alpha component (transparency) of the color (between 0 for transparent and 255 for opaque)") }),
+	@variable (
+		name = IKeyword.BRIGHTER,
+		type = IType.COLOR,
+		doc = { @doc ("Returns a lighter color (with increased luminance)") }),
+	@variable (
+		name = IKeyword.DARKER,
+		type = IType.COLOR,
+		doc = { @doc ("Returns a darker color (with decreased luminance)") }) })
+public class GamaColor extends Color implements IValue, Comparable<Color> {
 ```
 
 It can contain setter and/or getter for each of its attributes. Setters and getters are methods annotated by the [@getter](DevelopingIndexAnnotations#@getter) or [@setter](DevelopingIndexAnnotations#@setter) annotations.
@@ -36,7 +57,7 @@ public Integer red() {
 }
 ```
 
-In addition it is recommended that this class implements the `IValue` interface. It provides a clean way to give a string representation of the type and thus eases good serialization of the object.
+In addition, it is recommended that this class implements the `IValue` interface. It provides a clean way to give a string representation of the type and thus eases good serialization of the object.
 To this purpose the following method needs to be implemented:
 ```
 public abstract String stringValue(IScope scope) throws GamaRuntimeException;
@@ -52,7 +73,14 @@ The class representing the type is a Java class such that:
 
 Example (from [GamaFloatType.java](https://github.com/gama-platform/gama/tree/master/msi.gama.core/src/msi/gaml/types/GamaFloatType.java)):
 ```
-@type(name = IKeyword.FLOAT, id = IType.FLOAT, wraps = { Double.class, double.class }, kind = ISymbolKind.Variable.NUMBER)
+@type(
+	name = IKeyword.FLOAT, 
+	id = IType.FLOAT, wraps = { Double.class,double.class }, 
+	kind = ISymbolKind.Variable.NUMBER, 
+	doc = {
+		@doc("Represents floating point numbers (equivalent to Double in Java)") }, 
+	concept = { IConcept.TYPE })
+public class GamaFloatType extends GamaType<Double> {
 ```
 
 ### Inheritance from the `GamaType<T>` class
