@@ -77,7 +77,8 @@ The XML input file contains for example:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <Experiment_plan>
- <Simulation id="2" sourcePath="./predatorPrey/predatorPrey.gaml" finalStep="1000" experiment="predPrey">
+ <Simulation id="2" sourcePath="./predatorPrey/predatorPrey.gaml" finalStep="1000" until="length(predator) = 1"  
+ experiment="predPrey">
   <Parameters>
     <Parameter name="nb_predator_init" type="INT" value="53" />
     <Parameter name="nb_preys_init" type="INT" value="621" />
@@ -96,13 +97,15 @@ Note that several simulations could be determined in one experiment plan. These 
 ### Heading
 
 ```
-<Simulation id="2" sourcePath="./predatorPrey/predatorPrey.gaml" finalStep="1000" experiment="predPrey">
+<Simulation id="2" sourcePath="./predatorPrey/predatorPrey.gaml" finalStep="1000" until="length(predator) = 1"  
+ experiment="predPrey">
 ```
 
 * with:
   * `id`: permits to prefix output files for experiment plan with huge simulations.
   * `sourcePath`: contains the relative or absolute path to read the gaml model.
   * `finalStep`: determines the number of simulation step you want to run.
+  * `until`: defines a stop condition. It can be combined with the `finalStep` facet (in this case a simulation when the stop condition is fulfilled or when the final step is reached. 
   * `experiment`: determines which experiment should be run on the model. This experiment should exist, otherwise, the headless mode will exit.
 
 ### Parameters
