@@ -11,12 +11,15 @@ This first step illustrates how to create simple agents and make them move in th
 
 
 
-## Model Definition
+## Diagram Definition
 
-### Project and model
+### Project and diagram
 The first step of this tutorial consists of launching GAMA and choosing a workspace, then to define a new project or to import the existing one. For people that do not want to re-write all the models but just to follow the model construction, they can just download the model project here and the follow this [procedure](ImportingModels) to import it into GAMA. For the other, the project and model creation procedures are detailed [here](GamlEditorGeneralities). 
 
 Note that the concepts of workspace and projects are explained [here](WorkspaceProjectsAndModels).
+
+
+![images/graphical_editor/create_diagram.gif](resources/images/graphicalEditor/create_diagram.gif)
 
 
 ### diagram structure
@@ -29,6 +32,9 @@ A GAMA diagram is composed of three main types of elements:
 More details about the different sections of a GAMA model can be found [here](ModelOrganization).
 
 ### species
+
+![images/graphical_editor/create_people.gif](resources/images/graphicalEditor/create_people.gif)
+
 A [species](RegularSpecies) represents a «prototype» of agents: it defines their common properties.
 
 Three different elements can be defined in a species:
@@ -55,6 +61,9 @@ In our model, we define 2 new attributes to our people agents:
 
 
 #### Behavior
+
+![images/graphical_editor/create_reflex.gif](resources/images/graphicalEditor/create_reflex.gif)
+
 GAMA proposes several ways to define the behavior of a species: dynamic variables (update facet), reflexes...
 
 A [reflex](DefiningActionsAndBehaviors#behaviors) is a elements (that can be defined to the world or any species) that will be automatically executed at each simulation step if its condition is true. The condition is optional: when it is omitted, the reflex is activated at each time step. 
@@ -76,7 +85,12 @@ ask people at_distance 5 {
 
 The [ask](Statements#ask) allows an agent to ask other agents to do something (i.e. to execute a sequence of statements). The [at_distance](Operators#at_distance) operator allows to get the list of agents (here of people agents) that are located at a distance lower or equal to the given distance (here 5m). The [flip](Operators#flip) operator allows to test a probability.
 
+
+
 #### Display
+
+![images/graphical_editor/create_aspect.gif](resources/images/graphicalEditor/create_aspect.gif)
+
 An agent [aspects](RegularSpecies#the-aspect-statement) have to be defined. An aspect is a way to display the agents of a species.
 
 In an aspect, it is possible to draw:
@@ -92,6 +106,8 @@ The world agent represents everything that is global to the model: dynamics, var
 It allows to initialize simulations (init block): the world is always created and initialized first when a simulation is launched (before any other agents). The geometry (shape) of the world agent is by default a square with 100m for side size but can be redefined if necessary. The _step_ attribute of the world agent allows to specify the duration of one simulation step (by default, 1 step = 1 seconde).
 
 #### Model initialization
+
+![images/graphical_editor/init_sim.gif](resources/images/graphicalEditor/init_sim.gif)
 
 The init section of the world allows to initialize the define what will happen at the initialization of a simulation, for instance, to create agents. We use the statement _create_  to create agents of a specific species: **create** species\_name + :
 
@@ -116,6 +132,8 @@ An experiment defines how a model can be simulated (executed). Several experimen
 In our model, a gui experiment called _main\_experiment_ is already defined.
 
 #### output
+![images/graphical_editor/define_display.gif](resources/images/graphicalEditor/define_display.gif)
+
 [Output](DefiningGUIExperiment) blocks are defined in an experiment and define how to visualize a simulation (with one or more [display](DefiningDisplaysGeneralities) blocks that define separate windows). Each display can be refreshed independently by defining the facet **refresh\_every:** nb (int) (the display will be refreshed every nb steps of the simulation).
 
 Each display can include different layers (like in a GIS):
@@ -128,3 +146,12 @@ Each display can include different layers (like in a GIS):
 Note that it is possible to define a [opengl display](Defining3DDisplays) (for 3D display or just to optimize the display) by using the facet `type: opengl`.
 
 In our model, we add a layer for the people species with the circle aspect.
+
+![images/graphical_editor/run_sim.gif](resources/images/graphicalEditor/run_sim.gif)
+
+
+![images/graphical_editor/create_chart.gif](resources/images/graphicalEditor/create_chart.gif)
+
+
+![images/graphical_editor/sim_with_chart.gif](resources/images/graphicalEditor/sim_with_chart.gif)
+
