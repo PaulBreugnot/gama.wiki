@@ -1,5 +1,5 @@
 # Creation of a basic disease spreading model
-This first step illustrates how to create simple agents and make them move in their environment.
+This tutorial illustrates how to create simple agents and make them move in their environment.
 
 ## Formulation
 
@@ -9,27 +9,20 @@ This first step illustrates how to create simple agents and make them move in th
 * Add the people species to a display
 * Add a chart display to follow the evolution of the number of infected people
 
-
-
 ## Diagram Definition
 
 ### Project and diagram
-The first step of this tutorial consists of launching GAMA and choosing a workspace, then to define a new project or to import the existing one. For people that do not want to re-write all the models but just to follow the model construction, they can just download the model project here and the follow this [procedure](ImportingModels) to import it into GAMA. For the other, the project and model creation procedures are detailed [here](GamlEditorGeneralities). 
-
-Note that the concepts of workspace and projects are explained [here](WorkspaceProjectsAndModels).
-
+The first step of this tutorial consists in defining a new project, then in defining a new model from a skeleton (choose "skeleton" in "Choose a diagram".
 
 ![images/graphical_editor/create_diagram.gif](resources/images/graphicalEditor/create_diagram.gif)
 
 
 ### diagram structure
 A GAMA diagram is composed of three main types of elements:
-
-* **world **: this element, created at the creation of the diagram, that is unique, defines the "world" agent, a special agent of a GAMA model. It represents all that is global to the model: dynamics, variables, actions. In addition, it allows to initialize the simulation (init block).
+* **world **: this element, generated at the creation of the diagram, that is unique, defines the "world" agent, a special agent of a GAMA model. It represents all that is global to the model: dynamics, variables, actions. In addition, it allows to initialize the simulation (init block).
 * **species** and **grid**: these elements define the species of agents composing the model.
 * **experiment **: these elements define a context of the execution of the simulations. In particular, it defines the input (parameters) and output (displays, files...) of a model.
 
-More details about the different sections of a GAMA model can be found [here](ModelOrganization).
 
 ### species
 
@@ -37,7 +30,7 @@ More details about the different sections of a GAMA model can be found [here](Mo
 
 A [species](RegularSpecies) represents a «prototype» of agents: it defines their common properties.
 
-Three different elements can be defined in a species:
+Three main elements can be defined in a species:
 
 * the internal state of its agents (attributes)
 * their behavior
@@ -66,7 +59,7 @@ In our model, we define 2 new attributes to our people agents:
 
 GAMA proposes several ways to define the behavior of a species: dynamic variables (update facet), reflexes...
 
-A [reflex](DefiningActionsAndBehaviors#behaviors) is a elements (that can be defined to the world or any species) that will be automatically executed at each simulation step if its condition is true. The condition is optional: when it is omitted, the reflex is activated at each time step. 
+A [reflex](DefiningActionsAndBehaviors#behaviors) is a element (that can be defined to the world or any species) that will be automatically executed at each simulation step if its condition is true. The condition is optional: when it is omitted, the reflex is activated at each time step. 
 
 We define a first reflex called **move** that is activated at each simulation step (no condition) and that makes the people move randomly using the wander action from the [moving](BuiltInSkills#moving) skill with an amplitude of 30°.
 ```
@@ -75,8 +68,8 @@ do wander amplitude: 30.0;
 
 We define a second reflex called **infect** that is activated only when the agent is infected (is_infected = true) and that ask all the people at a distance of 5m to test a probability to be infected.
 ```
-ask people at_distance 5 {
-     if flip(0.01) {
+ask people at_distance 5.0 {
+     if flip(0.1) {
 	is_infected <- true;
         color <- #red;
      }
@@ -84,8 +77,6 @@ ask people at_distance 5 {
 ```
 
 The [ask](Statements#ask) allows an agent to ask other agents to do something (i.e. to execute a sequence of statements). The [at_distance](Operators#at_distance) operator allows to get the list of agents (here of people agents) that are located at a distance lower or equal to the given distance (here 5m). The [flip](Operators#flip) operator allows to test a probability.
-
-
 
 #### Display
 
@@ -117,7 +108,7 @@ The init section of the world allows to initialize the define what will happen a
 
 For our model, we define the init block in order to create _nb\_people_ _people_ agents and ask _nb\_infected\_init_ of them to be infected:
 ```
-create people number:nb_people;
+create people number: nb_people;
 ask one_of(people) {
    is_infected <- true;
    color <- #red;
@@ -129,7 +120,7 @@ An experiment defines how a model can be simulated (executed). Several experimen
 * gui: experiment with a graphical interface, which displays its input parameters and outputs.
 * batch: Allows to setup a series of simulations (w/o graphical interface).
 
-In our model, a gui experiment called _main\_experiment_ is already defined.
+In our model, a gui experiment called _my\_GUI\_xp_ is already defined.
 
 #### output
 ![images/graphical_editor/define_display.gif](resources/images/graphicalEditor/define_display.gif)
@@ -145,13 +136,16 @@ Each display can include different layers (like in a GIS):
 
 Note that it is possible to define a [opengl display](Defining3DDisplays) (for 3D display or just to optimize the display) by using the facet `type: opengl`.
 
-In our model, we add a layer for the people species with the circle aspect.
+In our model, we add to the existing display _my\_display_ a layer for the people species with the circle aspect.
 
+#### Run simulation
+To run the simulation, just click on the button corresponding to the existing experiment (in our case _my_GUI_xp_)
 ![images/graphical_editor/run_sim.gif](resources/images/graphicalEditor/run_sim.gif)
 
+#### Define a chart
+It is possible to define a chart layer in a display. In our model, we add a new display called _chart_ in which we define a layer of type chart to display the evolution of the number of infected and susceptible people.
 
 ![images/graphical_editor/create_chart.gif](resources/images/graphicalEditor/create_chart.gif)
-
 
 ![images/graphical_editor/sim_with_chart.gif](resources/images/graphicalEditor/sim_with_chart.gif)
 
