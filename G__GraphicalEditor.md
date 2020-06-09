@@ -229,8 +229,6 @@ The Plan feature allows the modeler to define a plan for a BDI species, i.e. a s
   * **source**:  a species with a BDI architecture
   * **target**: -
 
-![images/graphical_editor/Frame_plan.png](resources/images/graphicalEditor/Frame_plan.png)
-
 #### Rule
 
 ![images/graphical_editor/rule.png](resources/images/graphicalEditor/rule.png)
@@ -240,8 +238,6 @@ The Rule feature allows the modeler to define a rule for a BDI species, i.e. a f
   * **source**:  a species with a BDI architecture
   * **target**: -
 
-![images/graphical_editor/Frame_rule.png](resources/images/graphicalEditor/Frame_rule.png)
-
 #### Perception
 
 ![images/graphical_editor/perception.png](resources/images/graphicalEditor/perception.png)
@@ -250,8 +246,6 @@ The Perception feature allows the modeler to define a perception for a BDI speci
 
   * **source**:  a species with a BDI architecture
   * **target**: -
-
-![images/graphical_editor/Frame_perception.png](resources/images/graphicalEditor/Frame_perception.png)
 
 ### Finite State Machine Architecture
 #### State
@@ -263,7 +257,6 @@ The State feature allows the modeler to define a state for a FSM species, i.e. s
   * **source**:  a species with a finite state machine architecture
   * **target**: -
 
-![images/graphical_editor/Frame_state.png](resources/images/graphicalEditor/Frame_state.png)
 
 ### Task-based Architecture
 #### Task
@@ -274,8 +267,6 @@ The Task feature allows the modeler to define a task for a Tasked-based species,
 
   * **source**:  a species with a task-based architecture
   * **target**: -
-
-![images/graphical_editor/Frame_task.png](resources/images/graphicalEditor/Frame_task.png)
 
 
 
