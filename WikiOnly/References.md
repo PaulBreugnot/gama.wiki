@@ -61,6 +61,10 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2020
 
+* [Farias, G., Leitzke, B., Born, M., Aguiar, M. and Adamatti, D., 2020. Water Resources Analysis: An Approach based on Agent-Based Modeling. Revista de Informática Teórica e Aplicada, 27(2), pp.81-95.](https://www.seer.ufrgs.br/rita/article/view/RITA_VOL27_NR2_81/pdf)
+* [Baeza, J.L., Noennig, J.R., Weber, V., Grignard, A., Noyman, A., Larson, K., Saxe, S. and Baldauf, U., 2020. Mobility Solutions for Cruise Passenger Transfer: An Exploration of Scenarios Using Agent-Based Simulation Models. In Towards User-Centric Transport in Europe 2 (pp. 89-101). Springer, Cham.](https://link.springer.com/chapter/10.1007/978-3-030-38028-1_7)
+* [Jindal, A. and Rao, S., 2020. Lockdowns to Contain COVID-19 Increase Risk and Severity of Mosquito-Borne Disease Outbreaks. medRxiv.](https://www.medrxiv.org/content/10.1101/2020.04.11.20061143v1.full.pdf)
+* [Haddad, H., Bouyahia, Z. and Jabeur, N., 2020. Socially-Structured Vanpooling: A Case Study in Salalah, Oman. IEEE Intelligent Transportation Systems Magazine.](https://ieeexplore.ieee.org/abstract/document/9085331)
 * [Mariano, D.J.K. and Alves, C.D.M.A., 2020. The application of role-playing games and agent-based modelling to the collaborative water management in peri-urban communities. RBRH, 25.](https://www.scielo.br/scielo.php?pid=S2318-03312020000100225&script=sci_arttext)
 * [Emery, J., Marilleau, N., Martiny, N., & Thévenin, T., 2020. Le modèle SCAUP: Simulation multi-agents à partir de données de CApteurs Urbains pour la Pollution atmosphérique automobile. Cybergeo: European Journal of Geography.](https://journals.openedition.org/cybergeo/34767)
 * [Taj, F., Klein11, M. C., & van Halteren, A., 2020. Towards a generic framework for a health behaviour change support agent.](https://www.researchgate.net/profile/Fawad_Taj/publication/339904892_Towards_a_Generic_Framework_for_a_Health_Behaviour_Change_Support_Agent/links/5e85e289a6fdcca789e96980/Towards-a-Generic-Framework-for-a-Health-Behaviour-Change-Support-Agent.pdf)
