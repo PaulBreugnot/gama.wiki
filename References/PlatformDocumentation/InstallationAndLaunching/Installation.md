@@ -1,6 +1,6 @@
 # Installation
 
-We made efforts to make the last release of GAMA (1.8.0) as easy as possible to install, by providing a version with an embedded Java JDK, limiting the installation to a 3-steps procedure: download, extract and launch.
+We made efforts to make the last release of GAMA (1.8.1) as easy as possible to install, by providing a version with an embedded Java JDK, limiting the installation to a 3-steps procedure: download, extract and launch.
 
 
 ## Table of contents 
@@ -18,7 +18,7 @@ We made efforts to make the last release of GAMA (1.8.0) as easy as possible to 
 
 ## Download GAMA
 
-GAMA 1.8.0 (the last release) comes in 6 different versions:
+GAMA 1.8.1 (the last release) comes in 6 different versions:
 
 * 2 versions for each of the 3 environments (by default in 64 bits) Windows, MacOS X and Linux (tested mainly on Ubuntu),
 * For each OS, one version includes the Java JDK (1.8.0_161 in 64 bits) and one does not.
@@ -38,7 +38,7 @@ After having downloaded the chosen GAMA version from the [Downloads page](https:
 
 ## System Requirements
 
-GAMA 1.8.0 requires approximately 540MB of disk space (resp. 120MB in its version without Java JDK) and a minimum of 4GB of RAM (to increase the portion of memory usable by GAMA, please refer to [these instructions](Troubleshooting#Memory_problems)). 
+GAMA 1.8.1 requires approximately 540MB of disk space (resp. 120MB in its version without Java JDK) and a minimum of 4GB of RAM (to increase the portion of memory usable by GAMA, please refer to [these instructions](Troubleshooting#Memory_problems)). 
 
 The version with JDK does not require the installation of any other software and in particular the Java JDK.
 
