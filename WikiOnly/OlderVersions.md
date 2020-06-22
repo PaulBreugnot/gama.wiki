@@ -6,9 +6,18 @@ GAMA exists since 2007 and has undergone a number of changes since its first rel
 
 
 
+## GAMA 1.8.1 (June 2020)
+
+Version 1.8.1 is the current version of GAMA. It improves many features over version 1.8. You can check the related changelog on the [release description](https://github.com/gama-platform/gama/releases/tag/1.8.1)
+
+* Documentation: [Documentation in PDF](https://github.com/gama-platform/gama/wiki/resources/pdf/docGAMAv1.8.1.pdf)
+
+
+![images/splash_1_8_1.png](resources/images/splashscreens/splash_1_8_1.png)
+
 ## GAMA 1.8 (July 2019)
 
-Version 1.8 is the current version of GAMA. It improves many features over version 1.7.
+Version 1.8 improved many features over version 1.7.
 
 * Documentation: [Documentation in PDF](https://github.com/gama-platform/gama/wiki/resources/pdf/docGAMAv1.8.0.pdf)
 
