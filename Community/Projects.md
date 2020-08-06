@@ -18,6 +18,8 @@ Contact: Franck Taillandier
 **Website:** [https://comokit.org/](https://comokit.org/)
 **Contact:** Alexis Drogoul
 
+![HKA visualisation](resources/images/project/COMOKIT.jpg)  
+
 ### ESCAPE: Exploring by Simulation Cities Awareness on Population Evacuation (2016-2020)
 
 **Description:**
@@ -27,6 +29,9 @@ A summary is available on the [ANR website](https://anr.fr/Project-ANR-16-CE39-0
 * [Daudé, E., Chapuis, K., Taillandier, P., Tranouez, P., Caron, C., Drogoul, A., Gaudou, B., Rey-Coyrehourq, S., Saval, A., Zucker, J. D., 2019. ESCAPE: Exploring by Simulation Cities Awareness on Population Evacuation. In ISCRAM 2019 conference, Valencia, Spain.](https://hal.archives-ouvertes.fr/hal-02130387/document)
 
 **Contact:** Eric Daudé
+
+![HKA visualisation](resources/images/project/ESCAPE_hanoi.jpg)  
+
 
 ### HoanKiemAir (2019-2020)
 
