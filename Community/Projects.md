@@ -35,6 +35,9 @@ A summary is available on the [ANR website](https://anr.fr/Project-ANR-16-CE39-0
 
 **Contact:** Benoit Gaudou
 
+![HKA visualisation](resources/images/project/HKA_visual.JPG)  
+
+
 ### Genstar
 
 **Publication:**
