@@ -48,13 +48,14 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 
 ## PhD theses that use GAMA as modeling/simulation support
+* ** Robin Cura**, "Modéliser des systèmes de peuplement en interdisciplinarité. Co-construction et exploration visuelle d'un modèle de simulation", Université Paris 1 Panthéon-Sorbonne, defended March 6th, 2020.
 * **Julius Bañgate**, "Multi-Agent Modelling of seismic crisis", Université Grenoble Alpes, defended December 18th, 2019.
 * **Johan Arcile**, ["Conception, modélisation et vérification formelle d’un système temps-réel d’agents coopératifs Application aux véhicules autonomes communicants"](https://www.biblio.univ-evry.fr/theses/2019/2019SACLE029.pdf), Université Paris-Saclay, defended December 13th, 2019.
 * **Mélodie DUBOIS**, ["Effets combinés de la pêche et des perturbations naturelles sur la dynamique des écosystèmes coralliens"](https://tel.archives-ouvertes.fr/tel-02873651/), Université de recherche Paris Sciences et Lettres, defended Mai  24th, 2019.
 * **Allan Lao**, ["Agent-Based Mesoscopic Pedestrian Modeling and Simulation"](https://www.researchgate.net/publication/337889032_Agent_Based_Mesoscopic_Pedestrian_Modeling_and_Simulation?fbclid=IwAR0TpRdp_NjSmOGggOjnJmVpsmFx2gh8bwRSXzgUpHHYdPBBdvCYal9cO7k), University of the Cordilleras, defended in February, 2019.
 * **Myriam Grillot**, [Modélisation multi-agents et pluri-niveaux de la réorganisation du cycle de l’azote dans des systèmes agro-sylvo-pastoraux en transition : Le cas du bassin arachidier au Sénégal](http://agritrop.cirad.fr/593105/1/ID593105.pdf), IRD, defended March 16th, 2018.
 * **Mahefa Rakotoarisoa**, [Les risques hydrologiques dans les bassins versants sous contrôle anthropique : modélisation de l'aléa, de la vulnérabilité et des conséquences sur les sociétés. : Cas de la région Sud-ouest de Madagascar](https://tel.archives-ouvertes.fr/tel-02066645/document), Univeristé d'Angers et Université de Tuléa, defended in December, 2017.
-* **Justin Emery**, [La ville sous électrodes : de la mesure à l'évaluation de la pollution atmosphérique automobile. : vers une simulation multi-agents du trafic routier en milieu urbain](), Université de Bourgogne-Franche-Comté, defended December 16th, 2016.
+* **Justin Emery**, [La ville sous électrodes : de la mesure à l'évaluation de la pollution atmosphérique automobile. : vers une simulation multi-agents du trafic routier en milieu urbain](https://tel.archives-ouvertes.fr/tel-01436123v2), Université de Bourgogne-Franche-Comté, defended December 16th, 2016.
 * **Hugo Thierry**, ["Élaboration d'un modèle spatialisé pour favoriser le contrôle biologique de ravageurs de cultures par gestion du paysage agricole"](https://oatao.univ-toulouse.fr/14665/1/thierry.pdf), INPT, defended November 11th, 2015. 
 * **Inès Hassoumi**, [Approche multi-agents de couplage de modèles pour la modélisation des systèmes complexes spatiaux. Application à l'aménagement urbain de la ville de Métouia](https://tel.archives-ouvertes.fr/tel-01212713/document), Université Pierre et Marie Curie – Paris VI et université de Tunis, defended December, 2014.
 
@@ -63,6 +64,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2020
 
+*  [Tannier C., Cura R., Leturcq S. and Zadora-Rio E., 2020. An agent-based model for exploring the combined effects of social and demographic changes on the concentration and hierarchy of rural settlement patterns in North-Western Europe during the Middle Ages (800–1200 CE). Journal of Anthropological Archaeology, vol. 59.](https://doi.org/10.1016/j.jaa.2020.101204)
 * [Wallentin, G., Kaziyeva, D., Reibersdorfer-Adelsberger, E., 2020. COVID-19 Intervention Scenarios for a Long-term Disease Management, International Journal of Health Policy and Management, (), pp. -.](https://www.ijhpm.com/article_3866.html)
 * [Duc, P.M., Chapuis, K., Drogoul, A., Gaudou, B., Grignard, A., Marilleau, N. and Nguyen-Huu, T., 2020. HoanKiemAir: simulating impacts of urban management practices on traffic and air pollution using a tangible agent-based model. In 2020 RIVF International Conference on Computing and Communication Technologies (RIVF) (pp. 1-7). IEEE.](https://ieeexplore.ieee.org/abstract/document/9140787)
 * [Laatabi, A., Becu, N., Marilleau, N., Pignon-Mussaud, C., Amalric, M., Bertin, X., Anselme, B. and Beck, E., 2020. Mapping and Describing Geospatial Data to Generalize Complex Models: The Case of LittoSIM-GEN. International Journal of Geospatial and Environmental Research, 7(1), p.6.](https://dc.uwm.edu/cgi/viewcontent.cgi?article=1125&context=ijger)
@@ -79,6 +81,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 * [Daudé, É. and Tranouez, P., 2020. ESCAPE–SG: un simulateur d’évacuation massive de population pour la formation des acteurs à la gestion de crise. Netcom. Réseaux, communication et territoires.](https://journals.openedition.org/netcom/4340)
 
 ### 2019
+* [Cura R., 2019. « Model Visualization ». In Pumain D. (dir), Geographical Modeling: Cities and Territories, John Wiley & Sons, Ltd, pp. 151‑91.](https://doi.org/10.1002/9781119687290.ch6)
 * [Humann, J. and Pollard, K.A., 2019. Human Factors in the Scalability of Multirobot Operation: A Review and Simulation. In 2019 IEEE International Conference on Systems, Man and Cybernetics (SMC) (pp. 700-707). IEEE.](https://ieeexplore.ieee.org/document/8913876)
 * [Lammoglia, A., Leturcq, S., Delay, E., 2019. The VitiTerroir model to simulate the spatial dynamics of vineyards on the long term (1836-2014). Example of application in the department of Indre-et-Loire. Cybergeo: European Journal of Geography. 2019 Dec 8.](https://journals.openedition.org/cybergeo/33636)
 * [Taillandier, P., Salliou, N., Thomopoulos, R., 2019. Coupling agent-based models and argumentation framework to simulate opinion dynamics: application to vegetarian diet diffusion. Social Simulation Conference 2019, Sep 2019, Mainz, Germany. ffhal-02265765f](https://hal.inria.fr/hal-02265765/document)
