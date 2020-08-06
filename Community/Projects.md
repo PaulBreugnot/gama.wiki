@@ -18,7 +18,7 @@ Contact: Franck Taillandier
 **Website:** [https://comokit.org/](https://comokit.org/)
 **Contact:** Alexis Drogoul
 
-![HKA visualisation](resources/images/project/COMOKIT.jpg)  
+![COMOKIT visualisation](resources/images/project/COMOKIT.jpg)  
 
 ### ESCAPE: Exploring by Simulation Cities Awareness on Population Evacuation (2016-2020)
 
@@ -30,7 +30,7 @@ A summary is available on the [ANR website](https://anr.fr/Project-ANR-16-CE39-0
 
 **Contact:** Eric Daudé
 
-![HKA visualisation](resources/images/project/ESCAPE_hanoi.jpg)  
+![ESCAPE Hanoi visualisation](resources/images/project/ESCAPE_hanoi.jpg)  
 
 
 ### HoanKiemAir (2019-2020)
@@ -64,4 +64,4 @@ Currently, this platform allows to handle at fine spatio-temporal scales the int
 
 **Contact:** Olivier Thérond
 
-![HKA visualisation](resources/images/project/MAELIA.png)  
+![MAELIA visualisation](resources/images/project/MAELIA.png)  
