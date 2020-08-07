@@ -35,6 +35,8 @@ A summary is available on the [ANR website](https://anr.fr/Project-ANR-16-CE39-0
 
 ### HoanKiemAir (2019-2020)
 
+**Description:**
+
 **Publication:** 
 * [Duc, P.M., Chapuis, K., Drogoul, A., Gaudou, B., Grignard, A., Marilleau, N. and Nguyen-Huu, T., 2020. HoanKiemAir: simulating impacts of urban management practices on traffic and air pollution using a tangible agent-based model. In 2020 RIVF International Conference on Computing and Communication Technologies (RIVF) (pp. 1-7). IEEE.](https://ieeexplore.ieee.org/abstract/document/9140787)
 
@@ -43,10 +45,16 @@ A summary is available on the [ANR website](https://anr.fr/Project-ANR-16-CE39-0
 ![HKA visualisation](resources/images/project/HKA_visual.JPG)  
 
 
-### Genstar
+### Genstar  (ANR 2014-2016)
+
+**Description:**
+
+The Gen* project has the ambition to propose tools and methods to generate realistic synthetic populations for agent-based social simulation: it aims at combining applied mathematics and computer science approaches in order to incorporate arbitrary data and to generate statistically valid populations of artificial agents.
 
 **Publication:**
 * [Chapuis, K., Taillandier, P., Renaud, M., Drogoul, A. (2018) "Gen*: a generic toolkit to generate spatially explicit synthetic populations". International Journal of Geographical Information Science 32 (6), 1194-1210](https://www.tandfonline.com/doi/full/10.1080/13658816.2018.1440563)
+
+**Website:** http://www.irit.fr/genstar/
 
 **Contact:** Alexis  Drogoul & Kevin Chapuis
 
