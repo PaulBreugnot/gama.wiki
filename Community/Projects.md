@@ -27,6 +27,11 @@ Transport infrastructures play a large part in defining the city of the future, 
 ![COMOKIT visualisation](resources/images/project/COMOKIT.jpg)  
 
 
+### LittoSim / LittoGEN
+
+**Contact:** Nicolas Bécu and Marion Amalric
+
+
 ### ESCAPE: Exploring by Simulation Cities Awareness on Population Evacuation (ANR 2016-2020)
 
 **Description:**
