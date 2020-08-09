@@ -137,7 +137,7 @@ This pane gathers all the preferences related to the execution of experiments, m
   * **Keep values in memory (to save them as csv)**
   * **Display grid lines**: in charts (and in particular [`series`](DefiningCharts)), if true, a grid is displayed in background.
 * **Default Rendering Properties**: various properties of displays
-  * **Default rendering method (JavaED fro 2D, OpenGL for 3D): use either 'Java2D' or 'OpenGL' if nothing is specified in the [declaration of a display](DefiningDisplaysGeneralities).
+  * **Default rendering method (JavaED fro 2D, OpenGL for 3D)**: use either 'Java2D' or 'OpenGL' if nothing is specified in the [declaration of a display](DefiningDisplaysGeneralities).
   * **Apply antialiasing**: if true, displays are drawn using antialiasing, which is slower but renders a better quality of image and text (this setting can be changed on an individual basis dynamically [here](Displays)).
   * **Default background color**: indicates which color to use when none is specified in the [declaration of a display](DefiningDisplaysGeneralities).
   * **Default highlight color**: indicates which color to use for highlighting agents in the displays.
