@@ -12,8 +12,8 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 * [Papers about GAMA](#papers-about-gama)
 * [HDR theses](#hdr-theses)
 * [PhD theses](#phd-theses)
-* [PhD theses that use GAMA as modeling/simulation support](phd-theses-that-use-gama-as-modelingsimulation-support)
-* [Research papers that use GAMA as modeling/simulation support](research-papers-that-use-gama-as-modelingsimulation-support)
+* [PhD theses that use GAMA as modeling/simulation support](#phd-theses-that-use-gama-as-modelingsimulation-support)
+* [Research papers that use GAMA as modeling/simulation support](#research-papers-that-use-gama-as-modelingsimulation-support)
 
 ## Papers about GAMA
 
