@@ -126,6 +126,7 @@ Indeed, GAMA integrates specific operators corresponding to different types of f
 ## Text File
 ### Extensions
 Here the list of possible extensions for text file:
+
   * "txt"
   * "data"
   * "csv"
@@ -159,6 +160,7 @@ sepallength,sepalwidth,petallength,petalwidth,type
 
 ### Operators
 List of operators related to text files:
+
   * **text\_file(string path)**: load a file (with an authorized extension) as a text file.
   * **text\_file(string path, list content)**: load a file (with an authorized extension) as a text file and fill it with the given content.
   * **is\_text(op)**: tests whether the operand is a text file
@@ -169,6 +171,7 @@ List of operators related to text files:
 ## CSV File
 ### Extensions
 Here the list of possible extensions for csv file:
+
     * "csv"
     * "tsv"
 
@@ -208,27 +211,24 @@ Iris-setosa
 
 ### Operators
 List of operators related to csv files:
+
   * **csv\_file(string path)**: load a file (with an authorized extension) as a csv file with default separator (",").
   * **csv\_file(string path, string separator)**: load a file (with an authorized extension) as a csv file with the given separator.
 ```
 file my_file <- csv_file("../includes/data.csv", ";");
 ```
-
   * **csv\_file(string path, matrix content)**: load a file (with an authorized extension) as a csv file and fill it with the given content.
   * **is\_csv(op)**: tests whether the operand is a csv file
 
 
 
-
-
-
 ## Shapefile
 Shapefiles are classical GIS data files. A shapefile is not simple file, but a set of several files (source: wikipedia):
+
   * Mandatory files :
     * .shp — shape format; the feature geometry itself
     * .shx — shape index format; a positional index of the feature geometry to allow seeking forwards and backwards quickly
     * .dbf — attribute format; columnar attributes for each shape, in dBase IV format
-
   * Optional files :
     * .prj — projection format; the coordinate system and projection information, a plain text file describing the projection using well-known text format
     * .sbn and .sbx — a spatial index of the features
@@ -244,6 +244,7 @@ More details about shapefiles can be found [here](http://en.wikipedia.org/wiki/S
 
 ### Extensions
 Here the list of possible extension for shapefile:
+
   * "shp"
 
 ### Content
@@ -272,7 +273,7 @@ Polygon
 ...
 ```
 
-Note that the attributes of each object of the shapefile is stored in their corresponding GAMA geometry. The operator "get" (or "read") allows to get the value of a corresponding attributes.
+Note that the attributes of each object of the shapefile are stored in their corresponding GAMA geometry. The operator "get" (or "read") allows to get the value of corresponding attributes.
 
 For example:
 ```
@@ -286,18 +287,15 @@ loop el over: my_file {
 
 ### Operators
 List of operators related to shapefiles:
+
   * **shape\_file(string path)**: load a file (with an authorized extension) as a shapefile with default projection (if a prj file is defined, use it, otherwise use the default projection defined in the preference).
   * **shape\_file(string path, string code)**: load a file (with an authorized extension) as a shapefile with the given projection (GAMA will automatically decode the code. For a list of the possible projections see: http://spatialreference.org/ref/)
   * **shape\_file(string path, int EPSG\_ID)**: load a file (with an authorized extension) as a shapefile with the given projection (GAMA will automatically decode the epsg code. For a list of the possible projections see: http://spatialreference.org/ref/)
 ```
 file my_file <- shape_file("../includes/data.shp", "EPSG:32601");
 ```
-
   * **shape\_file(string path, list content)**: load a file (with an authorized extension) as a shapefile and fill it with the given content.
   * **is\_shape(op)**: tests whether the operand is a shapefile
-
-
-
 
 
 ## OSM File
@@ -307,13 +305,14 @@ More details about OSM data can be found [here](http://wiki.openstreetmap.org/wi
 
 ### Extensions
 Here the list of possible extension for shapefile:
+
   * "osm"
   * "pbf"
   * "bz2"
   * "gz"
 
 ### Content
-The content of a OSM data is a list of geometries corresponding to the objects of the OSM file.
+The content of an OSM data is a list of geometries corresponding to the objects of the OSM file.
 For example:
 ```
 global {
@@ -341,18 +340,19 @@ Polygon
 ...
 ```
 
-Note that like for shapefiles, the attributes of each object of the osm file is stored in their corresponding GAMA geometry. The operator "get" (or "read") allows to get the value of a corresponding attributes.
+Note that like for shapefiles, the attributes of each object of the osm file is stored in their corresponding GAMA geometry. The operator "get" (or "read") allows to get the value of corresponding attributes.
 
 
 ### Operators
 List of operators related to osm file:
-  * **osm\_file(string path)**: load a file (with an authorized extension) as a osm file with default projection (if a prj file is defined, use it, otherwise use the default projection defined in the preference). In this case, all the nodes and ways of the OSM file will becomes a geometry.
-  * **osm\_file(string path, string code)**: load a file (with an authorized extension) as a osm file with the given projection (GAMA will automatically decode the code. For a list of the possible projections see: http://spatialreference.org/ref/). In this case, all the nodes and ways of the OSM file will becomes a geometry.
-  * **osm\_file(string path, int EPSG\_ID)**: load a file (with an authorized extension) as a osm file with the given projection (GAMA will automatically decode the epsg code. For a list of the possible projections see: http://spatialreference.org/ref/). In this case, all the nodes and ways of the OSM file will becomes a geometry.
+
+  * **osm\_file(string path)**: load a file (with an authorized extension) as an osm file with default projection (if a prj file is defined, use it, otherwise use the default projection defined in the preference). In this case, all the nodes and ways of the OSM file will become a geometry.
+  * **osm\_file(string path, string code)**: load a file (with an authorized extension) as an osm file with the given projection (GAMA will automatically decode the code. For a list of the possible projections see: http://spatialreference.org/ref/). In this case, all the nodes and ways of the OSM file will become a geometry.
+  * **osm\_file(string path, int EPSG\_ID)**: load a file (with an authorized extension) as an osm file with the given projection (GAMA will automatically decode the epsg code. For a list of the possible projections see: http://spatialreference.org/ref/). In this case, all the nodes and ways of the OSM file will become a geometry.
 ```
 file my_file <- osm_file("../includes/data.gz", "EPSG:32601");
 ```
-  * **osm\_file(string path, map filter)**: load a file (with an authorized extension) as a osm file with default projection (if a prj file is defined, use it, otherwise use the default projection defined in the preference). In this case, only the elements with the defined values are loaded from the file.
+  * **osm\_file(string path, map filter)**: load a file (with an authorized extension) as an osm file with default projection (if a prj file is defined, use it, otherwise use the default projection defined in the preference). In this case, only the elements with the defined values are loaded from the file.
 ```
 //map used to filter the object to build from the OSM file according to attributes. 
 map filtering <- map(["highway"::["primary", "secondary", "tertiary", "motorway", "living_street","residential", "unclassified"], "building"::["yes"]]);
