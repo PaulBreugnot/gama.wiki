@@ -1,7 +1,5 @@
 # References
 
-
-
 This page contains a subset of the scientific papers that have been written either about GAMA or using the platform as an experimental/modeling support.
 
 If you happen to publish a paper that uses or discusses GAMA, please let us know, so that we can include it in this list.
@@ -10,6 +8,12 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 * [Taillandier, P., Gaudou, P. Grignard, A. Huynh, Q.N., Marilleau, N., Caillou, P., Philippon, D., Drogoul, A. (2018) Building, Composing and Experimenting Complex Spatial Models with the GAMA Platform. GeoInformatica, Dec. 2018. https://doi.org/10.1007/s10707-018-00339-6.](https://link.springer.com/article/10.1007/s10707-018-00339-6)
 
+## Table of Contents
+* [Papers about GAMA](#papers-about-gama)
+* [HDR theses](#hdr-theses)
+* [PhD theses](#phd-theses)
+* [PhD theses that use GAMA as modeling/simulation support](phd-theses-that-use-gama-as-modelingsimulation-support)
+* [Research papers that use GAMA as modeling/simulation support](research-papers-that-use-gama-as-modelingsimulation-support)
 
 ## Papers about GAMA
 
