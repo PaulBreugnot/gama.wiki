@@ -453,7 +453,7 @@ A simple skill that provides agents with a mailbox than can be filled with messa
 	
 	
 	
-* returns: msi.gama.extensions.messaging.GamaMessage 			
+* returns: message 			
 * **`to`** (any type): The agent, or server, to which this message will be sent to 			
 * **`contents`** (any type): The contents of the message, an arbitrary object
     	
@@ -598,7 +598,7 @@ The network skill provides new features to let agents exchange message through n
 	
 	
 	
-* returns: msi.gama.extensions.messaging.GamaMessage  
+* returns: message  
 	 
 #### **`has_more_message`**
 	
