@@ -39,7 +39,20 @@ COMOKIT aims at supporting deciders in answering the most pressing of these ques
 ![COMOKIT visualisation](resources/images/project/COMOKIT.jpg)  
 
 
-### LittoSim / LittoGEN
+### LittoSIM / LittoGEN / LittoKong
+
+**Description:**
+
+LittoSIM is a participatory simulation platform for local actors. The serious game is presented in the form of a simulation integrating both a model of marine submersion, the modeling of actors acting on the territory (defense association, State services, etc.), and game actions performed in situ by elected officials and technicians (municipalities and inter-municipal authorities). The simulation focuses on the southwestern tip of the island of Oléron and offers a reflection on the effects of types of land use planning on the management of the risk of submersion (frontal defenses, modes of urbanization, soft defenses, withdrawal strategic). The game aims to explore different scenarios for managing the risks of submersion, the course of which is induced both by the players' layout choices and by the simulation as such, thus constraining the trajectories of the game.
+
+This companion modeling is an opportunity to provide testimony on the learning effects that the game allows for elected officials and managers, and therefore on the apprehension of space and territory in situ by the actors of the development.
+
+The LittoSIM project has been extended on several other case studies in France (through the LittoGEN project) and in Vietnam (through the LittoKONG project).
+
+**Publication:** 
+* [Becu, N., Amalric, M., Anselme, B., Beck, E., Bertin, X., Delay, E., Long, N., Marilleau, N., Pignon-Mussaud, C., Rousseaux, F., 2017. Participatory simulation to foster social learning on coastal flooding prevention. Environ. Model. Softw. 98, 1–11. https://doi.org/10.1016/j.envsoft.2017.09.003](https://www.sciencedirect.com/science/article/pii/S1364815216310477)
+
+**Website:** [https://littosim.hypotheses.org/](https://littosim.hypotheses.org/)
 
 **Contact:** Nicolas Bécu and Marion Amalric
 
