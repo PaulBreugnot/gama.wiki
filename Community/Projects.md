@@ -20,6 +20,18 @@ Transport infrastructures play a large part in defining the city of the future, 
 
 ### COMOKIT (2020- )
 
+**Description:**
+
+Since its emergence in China, the COVID-19 pandemic has spread rapidly around the world. Faced with this unknown disease, public health authorities were forced to experiment, in a short period of time, with various combinations of interventions at different scales. However, as the pandemic progresses, there is an urgent need for tools and methodologies to quickly analyze the effectiveness of responses against COVID-19 in different communities and contexts. In this perspective, computer modelling appears to be an invaluable lever as it allows for the in silico exploration of a range of intervention strategies prior to the potential field implementation phase. More specifically, we argue that, in order to take into account important dimensions of policy actions, such as the heterogeneity of the individual response or the spatial aspect of containment strategies, the branch of computer modeling known as agent-based modelling is of immense interest. We present in this paper an agent-based modelling framework called COVID-19 Modelling Kit (COMOKIT), designed to be generic, scalable, and thus portable in a variety of social and geographical contexts. COMOKIT combines models of person-to-person and environmental transmission, a model of individual epidemiological status evolution, an agenda-based one-hour time step model of human mobility, and an intervention model. It is designed to be modular and flexible enough to allow modellers and users to represent different strategies and study their impacts in multiple social, epidemiological or economic scenarios. 
+
+COMOKIT aims at supporting deciders in answering the most pressing of these questions using an integrated model that combines:
+* A sub-model of individual clinical dynamics and epidemiological status
+* A sub-model of direct transmission of the infection from agent to agent
+* A sub-model of environmental transmission through the built environment
+* A sub-model of policy and interventions design and implementation
+* An agenda-based model of people activities at a one-hour time step
+
+
 **Website:** [https://comokit.org/](https://comokit.org/)
 
 **Contact:** Alexis Drogoul
