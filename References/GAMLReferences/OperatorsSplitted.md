@@ -9490,8 +9490,8 @@ Returns the kurtosis (aka excess) of a data sequence
 
 #### Examples: 
 ``` 
-float var0 <- kurtosis(3,12) with_precision(4); // var0 equals -2.9999 
-float var1 <- kurtosis([13,2,1,4,1,2]) with_precision(4); // var1 equals 4.8083
+float var0 <- kurtosis([13,2,1,4,1,2]) with_precision(4); // var0 equals 4.8083 
+float var1 <- kurtosis(3,12) with_precision(4); // var1 equals -2.9999
 ```
   
     	
@@ -11079,18 +11079,18 @@ list var2 <- graphFromMap neighbors_of node({12,45}); // var2 equals [{1.0,5.0},
 
 #### Possible uses: 
   * **`new_emotion`** (`string`) --->  `emotion`
+  * `string` **`new_emotion`** `float` --->  `emotion`
+  * **`new_emotion`** (`string` , `float`) --->  `emotion`
   * `string` **`new_emotion`** `predicate` --->  `emotion`
   * **`new_emotion`** (`string` , `predicate`) --->  `emotion`
   * `string` **`new_emotion`** `agent` --->  `emotion`
   * **`new_emotion`** (`string` , `agent`) --->  `emotion`
-  * `string` **`new_emotion`** `float` --->  `emotion`
-  * **`new_emotion`** (`string` , `float`) --->  `emotion`
-  * **`new_emotion`** (`string`, `predicate`, `agent`) --->  `emotion`
   * **`new_emotion`** (`string`, `float`, `predicate`) --->  `emotion`
   * **`new_emotion`** (`string`, `float`, `float`) --->  `emotion`
+  * **`new_emotion`** (`string`, `predicate`, `agent`) --->  `emotion`
   * **`new_emotion`** (`string`, `float`, `agent`) --->  `emotion`
-  * **`new_emotion`** (`string`, `float`, `predicate`, `float`) --->  `emotion`
   * **`new_emotion`** (`string`, `float`, `predicate`, `agent`) --->  `emotion`
+  * **`new_emotion`** (`string`, `float`, `predicate`, `float`) --->  `emotion`
   * **`new_emotion`** (`string`, `float`, `float`, `agent`) --->  `emotion`
   * **`new_emotion`** (`string`, `float`, `predicate`, `float`, `agent`) --->  `emotion` 
 
@@ -11098,6 +11098,29 @@ list var2 <- graphFromMap neighbors_of node({12,45}); // var2 equals [{1.0,5.0},
 a new emotion with the given properties (at least its name, and eventually intensity, parameters...)
 
 #### Special cases:     
+  * Various combinations are possible to create the emotion: (name,intensity,about), (name,about,cause), (name,intensity,cause)...  
+  
+``` 
+new_emotion("joy",12.3,eatFood) 
+new_emotion("joy",eatFood,agent1) 
+new_emotion("joy",12.3,agent1)
+``` 
+
+    
+  * a new emotion with a name and an initial intensity:  
+  
+``` 
+new_emotion("joy",12.3)
+``` 
+
+    
+  * A decay value value can be added to define a new emotion. 
+  
+``` 
+new_emotion("joy",12.3,4.0)
+``` 
+
+    
   * a new emotion with a given name and the predicate it is about  
   
 ``` 
@@ -11112,38 +11135,15 @@ new_emotion("joy",agent1)
 new_emotion("joy",agent1)
 ``` 
 
-    
-  * Various combinations are possible to create the emotion: (name,intensity,about), (name,about,cause), (name,intensity,cause)...  
-  
-``` 
-new_emotion("joy",12.3,eatFood) 
-new_emotion("joy",eatFood,agent1) 
-new_emotion("joy",12.3,agent1)
-``` 
-
-    
-  * A decay value value can be added to define a new emotion. 
-  
-``` 
-new_emotion("joy",12.3,4.0)
-``` 
-
-    
-  * a new emotion with a name and an initial intensity:  
-  
-``` 
-new_emotion("joy",12.3)
-``` 
-
 
 
 #### Examples: 
 ``` 
-new_emotion("joy",12.3,eatFood,4.0) 
 new_emotion("joy",12.3,eatFood,agent1) 
 new_emotion("joy") 
-emotion("joy", 12.3, 4, agent1) 
-emotion("joy",12.3,eatFood,4,agent1)
+new_emotion("joy",12.3,eatFood,4.0) 
+emotion("joy",12.3,eatFood,4,agent1) 
+emotion("joy", 12.3, 4, agent1)
 ```
   
     	
@@ -11185,30 +11185,30 @@ file dirNewT <- new_folder("incl/");   	// dirNewT represents the repository "..
 
 #### Possible uses: 
   * **`new_mental_state`** (`string`) --->  `mental_state`
-  * `string` **`new_mental_state`** `mental_state` --->  `mental_state`
-  * **`new_mental_state`** (`string` , `mental_state`) --->  `mental_state`
-  * `string` **`new_mental_state`** `predicate` --->  `mental_state`
-  * **`new_mental_state`** (`string` , `predicate`) --->  `mental_state`
   * `string` **`new_mental_state`** `emotion` --->  `mental_state`
   * **`new_mental_state`** (`string` , `emotion`) --->  `mental_state`
+  * `string` **`new_mental_state`** `predicate` --->  `mental_state`
+  * **`new_mental_state`** (`string` , `predicate`) --->  `mental_state`
+  * `string` **`new_mental_state`** `mental_state` --->  `mental_state`
+  * **`new_mental_state`** (`string` , `mental_state`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `mental_state`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `predicate`, `agent`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `predicate`, `float`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `mental_state`, `float`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `emotion`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `mental_state`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `mental_state`, `int`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `predicate`, `int`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `emotion`, `int`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `emotion`, `float`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `predicate`, `float`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `predicate`, `float`, `int`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `emotion`, `int`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `predicate`, `int`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `predicate`, `float`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `mental_state`, `int`, `agent`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `emotion`, `float`, `agent`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `predicate`, `int`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `mental_state`, `float`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `mental_state`, `float`, `int`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `predicate`, `float`, `int`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `emotion`, `float`, `int`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `predicate`, `float`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `emotion`, `int`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `predicate`, `int`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `emotion`, `float`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `predicate`, `float`, `int`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `mental_state`, `float`, `int`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `emotion`, `float`, `int`, `agent`) --->  `mental_state` 
@@ -11218,31 +11218,31 @@ creates a new mental state with a given modality (e.g. belief or desire) and var
 
 #### Examples: 
 ``` 
-new_mental_state("belief", mental_state1) 
-new_mental_state("belief", raining) 
-new_mental_state("belief", raining, 12.4, 10) 
-new_mental_state("belief", mental_state1, 10, agent1) 
-new_mental_state("belief") 
+new_mental_state("belief", mental_state1, agent1) 
+new_mental_state("belief", raining, agent1) 
 new_mental_state("belief",raining, 12.3, 10, agent1) 
 new_mental_state("belief", my_joy) 
-new_mental_state("belief", raining, agent1) 
-new_mental_state("belief", mental_state1, 12.3) 
-new_mental_state("belief", mental_state1, 12.2, agent1) 
-new_mental_state("belief", my_joy, agent1) 
-new_mental_state("belief", mental_state1, 12.3, 10, agent1) 
-new_mental_state("belief", mental_state1, 12.3, 10) 
-new_mental_state("belief", my_joy, 12.3, 10) 
-new_mental_state("belief", raining, 12.3, agent1) 
-new_mental_state("belief", my_joy, 10, agent1) 
-new_mental_state("belief", my_joy, 12.3, 10, agent1) 
-new_mental_state("belief", mental_state1, agent1) 
-new_mental_state("belief", mental_state1, 10) 
-new_mental_state("belief", raining, 10) 
-new_mental_state("belief",  my_joy, 10) 
-new_mental_state("belief", my_joy, 12.3) 
 new_mental_state("belief", raining, 0.5) 
+new_mental_state("belief", mental_state1, 12.3) 
+new_mental_state("belief", my_joy, agent1) 
+new_mental_state("belief", raining, 12.3, agent1) 
+new_mental_state("belief", mental_state1, 10) 
+new_mental_state("belief", mental_state1, 10, agent1) 
+new_mental_state("belief", my_joy, 12.3, agent1) 
+new_mental_state("belief", my_joy, 12.3) 
+new_mental_state("belief", mental_state1, 12.3, 10, agent1) 
+new_mental_state("belief", my_joy, 12.3, 10, agent1) 
 new_mental_state("belief", raining, 10, agent1) 
-new_mental_state("belief", my_joy, 12.3, agent1)
+new_mental_state("belief", mental_state1, 12.2, agent1) 
+new_mental_state("belief", mental_state1, 12.3, 10) 
+new_mental_state("belief", raining) 
+new_mental_state("belief", raining, 12.4, 10) 
+new_mental_state("belief", my_joy, 12.3, 10) 
+new_mental_state("belief",  my_joy, 10) 
+new_mental_state("belief") 
+new_mental_state("belief", raining, 10) 
+new_mental_state("belief", mental_state1) 
+new_mental_state("belief", my_joy, 10, agent1)
 ```
   
     	
@@ -11256,12 +11256,12 @@ new_mental_state("belief", my_joy, 12.3, agent1)
 
 #### Possible uses: 
   * **`new_predicate`** (`string`) --->  `predicate`
-  * `string` **`new_predicate`** `agent` --->  `predicate`
-  * **`new_predicate`** (`string` , `agent`) --->  `predicate`
-  * `string` **`new_predicate`** `map` --->  `predicate`
-  * **`new_predicate`** (`string` , `map`) --->  `predicate`
   * `string` **`new_predicate`** `bool` --->  `predicate`
   * **`new_predicate`** (`string` , `bool`) --->  `predicate`
+  * `string` **`new_predicate`** `map` --->  `predicate`
+  * **`new_predicate`** (`string` , `map`) --->  `predicate`
+  * `string` **`new_predicate`** `agent` --->  `predicate`
+  * **`new_predicate`** (`string` , `agent`) --->  `predicate`
   * **`new_predicate`** (`string`, `map`, `agent`) --->  `predicate`
   * **`new_predicate`** (`string`, `map`, `bool`) --->  `predicate`
   * **`new_predicate`** (`string`, `map`, `bool`, `agent`) --->  `predicate` 
@@ -11271,13 +11271,13 @@ creates a new predicate with a given name and adidtional properties (values, age
 
 #### Examples: 
 ``` 
-new_predicate("people to meet", agent1) 
+new_predicate("hasWater", true) 
 new_predicate("people to meet") 
 new_predicate("people to meet", map(["val1"::23]) ) 
-new_predicate("people to meet", ["time"::10], true, agentA) 
 new_predicate("people to meet", ["time"::10], agentA) 
-new_predicate("hasWater", true) 
-new_predicate("people to meet", ["time"::10], true)
+new_predicate("people to meet", agent1) 
+new_predicate("people to meet", ["time"::10], true) 
+new_predicate("people to meet", ["time"::10], true, agentA)
 ```
   
     	
@@ -14425,16 +14425,16 @@ list<geometry> var0 <- skeletonize(self); // var0 equals the list of geometries 
   * **`skew`** (`float` , `float`) --->  `float` 
 
 #### Result: 
-Returns the skew of a data sequence, which is moment(data,3,mean) / standardDeviation3
-Returns the skew of a data sequence when the 3rd moment has already been computed.  
+Returns the skew of a data sequence when the 3rd moment has already been computed.
+Returns the skew of a data sequence, which is moment(data,3,mean) / standardDeviation3  
 
 #### Comment: 
 In R moment(c(1, 3, 5, 6, 9, 11, 12, 13), order=3,center=TRUE) is -10.125 and sd(c(1,3,5,6,9,11,12,13)) = 4.407785The value of the skewness tested here is different because there are different types of estimatorJoanes and Gill (1998) discuss three methods for estimating skewness:Type 1: g_1 = m_3 / m_2^(3/2). This is the typical definition used in many older textbooks.Type 2: G_1 = g_1 * sqrt(n(n-1)) / (n-2). Used in SAS and SPSS.Type 3: b_1 = m_3 / s^3 = g_1 ((n-1)/n)^(3/2). Used in MINITAB and BMDP.In R skewness(c(1, 3, 5, 6, 9, 11, 12, 13),type=3) is -0.1182316
 
 #### Examples: 
 ``` 
-float var0 <- skew([1,3,5,6,9,11,12,13]) with_precision(2); // var0 equals -0.14 
-float var1 <- skew(-10.125,4.407785) with_precision(2); // var1 equals -0.12
+float var0 <- skew(-10.125,4.407785) with_precision(2); // var0 equals -0.12 
+float var1 <- skew([1,3,5,6,9,11,12,13]) with_precision(2); // var1 equals -0.14
 ```
   
     	
@@ -16254,16 +16254,16 @@ float var0 <- variance ([4.5, 3.5, 5.5, 7.0]); // var0 equals 1.671875
   * **`variance`** (`int`, `float`, `float`) --->  `float` 
 
 #### Result: 
-Returns the variance of a data sequence. That is (sumOfSquares - mean*sum) / size with mean = sum/size.
-Returns the variance from a standard deviation.  
+Returns the variance from a standard deviation.
+Returns the variance of a data sequence. That is (sumOfSquares - mean*sum) / size with mean = sum/size.  
 
 #### Comment: 
 In the example we consider variance of [1,3,5,7]. The size is 4, the sum is 1+3+5+7=16 and the sum of squares is 84.The variance is (84- 16^2/4)/4. CQFD.
 
 #### Examples: 
 ``` 
-int var0 <- int(variance(4,16,84)); // var0 equals 5 
-int var1 <- int(variance([1,3,5,6,9,11,12,13])); // var1 equals 17
+int var0 <- int(variance([1,3,5,6,9,11,12,13])); // var0 equals 17 
+int var1 <- int(variance(4,16,84)); // var1 equals 5
 ```
   
     	
