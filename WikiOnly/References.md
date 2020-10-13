@@ -75,6 +75,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2020
 
+* [Bucchiarone, A., De Sanctis, M. and Bencomo, N., 2020. Agent-Based Framework for Self-Organization of Collective and Autonomous Shuttle Fleets. IEEE Transactions on Intelligent Transportation Systems.](https://doi.org/10.1109/TITS.2020.3021592)
 * [Iskandar, R., Allaw, K., Dugdale, J., Beck, E., Adjizian-Gérard, J., Cornou, C., Harb, J., Lacroix, P., Badaro-Saliba, N., Cartier, S. and Zaarour, R., 2020, Agent-Based simulation of pedestrians’earthquake evacuation; application to Beirut, Lebanon. In 17th World Conference on Earthquake Engineering, 17WCEE, Sendai, Japan](https://www.researchgate.net/profile/Rouba_Iskandar/publication/344439660_AGENT-BASED_SIMULATION_OF_PEDESTRIANS'_EARTHQUAKE_EVACUATION_APPLICATION_TO_BEIRUT_LEBANON/links/5f76e16ea6fdcc0086502b54/AGENT-BASED-SIMULATION-OF-PEDESTRIANS-EARTHQUAKE-EVACUATION-APPLICATION-TO-BEIRUT-LEBANON.pdf)
 * [Lee, L.W.F. and Mohd, M.H., 2020, October. Stochastic modelling of the biodiversity effect on sin nombre virus (SNV) prevalence. In AIP Conference Proceedings (Vol. 2266, No. 1, p. 050017). AIP Publishing LLC.](https://doi.org/10.1063/5.0018102)
 * [Ngom, B., Diallo, M. and Marilleau, N., 2020, September. MEDART-MAS: MEta-model of Data Assimilation on Real-Time Multi-Agent Simulation. In 2020 IEEE/ACM 24th International Symposium on Distributed Simulation and Real Time Applications (DS-RT) (pp. 1-7). IEEE.](https://doi.org/10.1109/DS-RT50469.2020.9213694)
