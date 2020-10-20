@@ -75,6 +75,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2020
 
+* [Taj, F., Klein, M. and van Halteren, A., 2020, October. An Agent-Based Framework for Persuasive Health Behavior Change Intervention. In International Conference on Health Information Science (pp. 157-168). Springer, Cham.](https://doi.org/10.1007/978-3-030-61951-0_15)
 * [Gaudou, B., Huynh, N.Q., Philippon, D., Brugière, A., Chapuis, K., Taillandier, P., Larmande, P. and Drogoul, A., 2020. COMOKIT: a modeling kit to understand, analyze and compare the impacts of mitigation policies against the COVID-19 epidemic at the scale of a city. Frontiers in Public Health, 8, p.587.](https://doi.org/10.3389/fpubh.2020.563247)
 * [Drogoul, A., Taillandier, P., Gaudou, B., Choisy, M., Chapuis, K., Huynh, Q.N., Nguyen, N.D., Philippon, D., Brugière, A. and Larmande, P., Designing social simulation to (seriously) support decision-making: COMOKIT, an agent-based modelling toolkit to analyse and compare the impacts of public health interventions against COVID-19. Review of Artificial Societies and Social Simulation, 27th April 2020.](https://rofasss.org/2020/04/27/comokit/)
 * [Bucchiarone, A., De Sanctis, M. and Bencomo, N., 2020. Agent-Based Framework for Self-Organization of Collective and Autonomous Shuttle Fleets. IEEE Transactions on Intelligent Transportation Systems.](https://doi.org/10.1109/TITS.2020.3021592)
