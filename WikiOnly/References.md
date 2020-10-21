@@ -13,7 +13,9 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 * [HDR theses](#hdr-theses)
 * [PhD theses](#phd-theses)
 * [PhD theses that use GAMA as modeling/simulation support](#phd-theses-that-use-gama-as-modelingsimulation-support)
+* [Master theses that use GAMA as modeling/simulation support](#masster-theses-that-use-gama-as-modelingsimulation-support)
 * [Research papers that use GAMA as modeling/simulation support](#research-papers-that-use-gama-as-modelingsimulation-support)
+
 
 ## Papers about GAMA
 
@@ -65,12 +67,17 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 * **Hugo Thierry**, ["Élaboration d'un modèle spatialisé pour favoriser le contrôle biologique de ravageurs de cultures par gestion du paysage agricole"](https://oatao.univ-toulouse.fr/14665/1/thierry.pdf), INPT, defended November 11th, 2015. 
 * **Inès Hassoumi**, [Approche multi-agents de couplage de modèles pour la modélisation des systèmes complexes spatiaux. Application à l'aménagement urbain de la ville de Métouia](https://tel.archives-ouvertes.fr/tel-01212713/document), Université Pierre et Marie Curie – Paris VI et université de Tunis, defended December, 2014.
 
+## Master theses that use GAMA as modeling/simulation support
+
+### 2020
+* [Doelman, V. J. "An agent-based approach to the assessment of carrying capacity in Amsterdam", Master's thesis, GIMA program, Utrecht University, 2020.](https://dspace.library.uu.nl/bitstream/handle/1874/399964/Thesis_Vince_Doelman.pdf)
+* [de Maat, N.B., 2020. "Improving traffic system performance by combining tolling and intention-based prediction: an agent-based model", Master's thesis, GIMA program, Utrecht University, 2020.](http://dspace.library.uu.nl/bitstream/handle/1874/399960/Nino_de_Maat_final_thesis.pdf)
 
 ## Research papers that use GAMA as modeling/simulation support
 
 ### 2021
 
-*  [Chapizanis, D., Karakitsios, S., Gotti, A. and Sarigiannis, D.A., 2021. Assessing personal exposure using Agent Based Modelling informed by sensors technology. Environmental Research, Volume 192, p.110141.](https://doi.org/10.1016/j.envres.2020.110141)
+* [Chapizanis, D., Karakitsios, S., Gotti, A. and Sarigiannis, D.A., 2021. Assessing personal exposure using Agent Based Modelling informed by sensors technology. Environmental Research, Volume 192, p.110141.](https://doi.org/10.1016/j.envres.2020.110141)
 * [Hutzler G., Klaudel H., Sali A. (2021) Filtering Distributed Information to Build a Plausible Scene for Autonomous and Connected Vehicles. In: Dong Y., Herrera-Viedma E., Matsui K., Omatsu S., González Briones A., Rodríguez González S. (eds) Distributed Computing and Artificial Intelligence, 17th International Conference. DCAI 2020. Advances in Intelligent Systems and Computing, vol 1237. Springer, Cham.](https://doi.org/10.1007/978-3-030-53036-5_10)
 
 ### 2020
