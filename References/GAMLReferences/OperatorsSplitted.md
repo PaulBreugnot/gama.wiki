@@ -6761,17 +6761,17 @@ get_agent(social_link1)
 ### `get_agent_cause`
 
 #### Possible uses: 
-  * **`get_agent_cause`** (`predicate`) --->  `agent`
-  * **`get_agent_cause`** (`emotion`) --->  `agent` 
+  * **`get_agent_cause`** (`emotion`) --->  `agent`
+  * **`get_agent_cause`** (`predicate`) --->  `agent` 
 
 #### Result: 
-evaluate the agent_cause value of a predicate
 get the agent cause value of the given emotion
+evaluate the agent_cause value of a predicate
 
 #### Examples: 
 ``` 
-get_agent_cause(pred1) 
-get_agent_cause(emotion)
+get_agent_cause(emotion) 
+get_agent_cause(pred1)
 ```
   
     	
@@ -11078,18 +11078,18 @@ list var3 <- topology(self) neighbors_of self; // var3 equals returns all the ag
 
 #### Possible uses: 
   * **`new_emotion`** (`string`) --->  `emotion`
-  * `string` **`new_emotion`** `agent` --->  `emotion`
-  * **`new_emotion`** (`string` , `agent`) --->  `emotion`
-  * `string` **`new_emotion`** `predicate` --->  `emotion`
-  * **`new_emotion`** (`string` , `predicate`) --->  `emotion`
   * `string` **`new_emotion`** `float` --->  `emotion`
   * **`new_emotion`** (`string` , `float`) --->  `emotion`
-  * **`new_emotion`** (`string`, `float`, `predicate`) --->  `emotion`
-  * **`new_emotion`** (`string`, `float`, `float`) --->  `emotion`
+  * `string` **`new_emotion`** `predicate` --->  `emotion`
+  * **`new_emotion`** (`string` , `predicate`) --->  `emotion`
+  * `string` **`new_emotion`** `agent` --->  `emotion`
+  * **`new_emotion`** (`string` , `agent`) --->  `emotion`
   * **`new_emotion`** (`string`, `predicate`, `agent`) --->  `emotion`
+  * **`new_emotion`** (`string`, `float`, `predicate`) --->  `emotion`
   * **`new_emotion`** (`string`, `float`, `agent`) --->  `emotion`
-  * **`new_emotion`** (`string`, `float`, `predicate`, `float`) --->  `emotion`
+  * **`new_emotion`** (`string`, `float`, `float`) --->  `emotion`
   * **`new_emotion`** (`string`, `float`, `float`, `agent`) --->  `emotion`
+  * **`new_emotion`** (`string`, `float`, `predicate`, `float`) --->  `emotion`
   * **`new_emotion`** (`string`, `float`, `predicate`, `agent`) --->  `emotion`
   * **`new_emotion`** (`string`, `float`, `predicate`, `float`, `agent`) --->  `emotion` 
 
@@ -11097,26 +11097,19 @@ list var3 <- topology(self) neighbors_of self; // var3 equals returns all the ag
 a new emotion with the given properties (at least its name, and eventually intensity, parameters...)
 
 #### Special cases:     
+  * a new emotion with a name and an initial intensity:  
+  
+``` 
+new_emotion("joy",12.3)
+``` 
+
+    
   * Various combinations are possible to create the emotion: (name,intensity,about), (name,about,cause), (name,intensity,cause)...  
   
 ``` 
 new_emotion("joy",12.3,eatFood) 
 new_emotion("joy",eatFood,agent1) 
 new_emotion("joy",12.3,agent1)
-``` 
-
-    
-  * a new emotion with a given name and the agent which has caused this emotion  
-  
-``` 
-new_emotion("joy",agent1)
-``` 
-
-    
-  * A decay value value can be added to define a new emotion. 
-  
-``` 
-new_emotion("joy",12.3,4.0)
 ``` 
 
     
@@ -11128,21 +11121,28 @@ new_emotion("joy",agent1)
 ``` 
 
     
-  * a new emotion with a name and an initial intensity:  
+  * A decay value value can be added to define a new emotion. 
   
 ``` 
-new_emotion("joy",12.3)
+new_emotion("joy",12.3,4.0)
+``` 
+
+    
+  * a new emotion with a given name and the agent which has caused this emotion  
+  
+``` 
+new_emotion("joy",agent1)
 ``` 
 
 
 
 #### Examples: 
 ``` 
-new_emotion("joy",12.3,eatFood,4.0) 
 emotion("joy", 12.3, 4, agent1) 
+new_emotion("joy",12.3,eatFood,4.0) 
 new_emotion("joy",12.3,eatFood,agent1) 
-emotion("joy",12.3,eatFood,4,agent1) 
-new_emotion("joy")
+new_emotion("joy") 
+emotion("joy",12.3,eatFood,4,agent1)
 ```
   
     	
@@ -11190,24 +11190,24 @@ file dirNewT <- new_folder("incl/");   	// dirNewT represents the repository "..
   * **`new_mental_state`** (`string` , `emotion`) --->  `mental_state`
   * `string` **`new_mental_state`** `predicate` --->  `mental_state`
   * **`new_mental_state`** (`string` , `predicate`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `mental_state`, `int`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `predicate`, `float`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `emotion`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `emotion`, `int`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `mental_state`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `emotion`, `float`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `mental_state`, `float`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `mental_state`, `int`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `predicate`, `agent`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `emotion`, `agent`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `mental_state`, `float`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `emotion`, `int`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `predicate`, `int`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `mental_state`, `int`, `agent`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `emotion`, `float`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `mental_state`, `agent`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `emotion`, `float`, `int`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `predicate`, `int`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `emotion`, `float`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `predicate`, `float`, `int`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `mental_state`, `int`, `agent`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `mental_state`, `float`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `mental_state`, `float`, `int`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `emotion`, `int`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `emotion`, `float`, `int`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `predicate`, `float`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `mental_state`, `float`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `mental_state`, `float`, `int`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `emotion`, `float`, `int`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `predicate`, `float`, `int`, `agent`) --->  `mental_state` 
@@ -11217,31 +11217,31 @@ creates a new mental state with a given modality (e.g. belief or desire) and var
 
 #### Examples: 
 ``` 
-new_mental_state("belief", mental_state1, 10, agent1) 
-new_mental_state("belief", raining, 10, agent1) 
-new_mental_state("belief", mental_state1, 10) 
-new_mental_state("belief", my_joy, 12.3, agent1) 
-new_mental_state("belief", raining, 0.5) 
-new_mental_state("belief", raining, 12.4, 10) 
-new_mental_state("belief", mental_state1, 12.3, 10) 
-new_mental_state("belief", my_joy, 10, agent1) 
 new_mental_state("belief", mental_state1) 
-new_mental_state("belief", mental_state1, 12.3, 10, agent1) 
-new_mental_state("belief", my_joy, agent1) 
-new_mental_state("belief", my_joy, 12.3, 10) 
-new_mental_state("belief",  my_joy, 10) 
-new_mental_state("belief", mental_state1, agent1) 
-new_mental_state("belief") 
 new_mental_state("belief", my_joy) 
-new_mental_state("belief", my_joy, 12.3) 
-new_mental_state("belief", raining, 12.3, agent1) 
-new_mental_state("belief", mental_state1, 12.3) 
-new_mental_state("belief", raining, agent1) 
+new_mental_state("belief") 
+new_mental_state("belief", my_joy, 12.3, 10) 
+new_mental_state("belief", raining, 0.5) 
+new_mental_state("belief", mental_state1, 10) 
+new_mental_state("belief", mental_state1, 12.3, 10, agent1) 
 new_mental_state("belief", my_joy, 12.3, 10, agent1) 
-new_mental_state("belief", raining, 10) 
+new_mental_state("belief", raining, 10, agent1) 
+new_mental_state("belief", raining, agent1) 
+new_mental_state("belief", my_joy, agent1) 
 new_mental_state("belief",raining, 12.3, 10, agent1) 
+new_mental_state("belief", my_joy, 12.3, agent1) 
+new_mental_state("belief", mental_state1, 12.3) 
 new_mental_state("belief", raining) 
-new_mental_state("belief", mental_state1, 12.2, agent1)
+new_mental_state("belief", raining, 12.4, 10) 
+new_mental_state("belief", mental_state1, 10, agent1) 
+new_mental_state("belief",  my_joy, 10) 
+new_mental_state("belief", raining, 10) 
+new_mental_state("belief", mental_state1, 12.2, agent1) 
+new_mental_state("belief", mental_state1, 12.3, 10) 
+new_mental_state("belief", my_joy, 12.3) 
+new_mental_state("belief", mental_state1, agent1) 
+new_mental_state("belief", my_joy, 10, agent1) 
+new_mental_state("belief", raining, 12.3, agent1)
 ```
   
     	
@@ -11255,14 +11255,14 @@ new_mental_state("belief", mental_state1, 12.2, agent1)
 
 #### Possible uses: 
   * **`new_predicate`** (`string`) --->  `predicate`
-  * `string` **`new_predicate`** `bool` --->  `predicate`
-  * **`new_predicate`** (`string` , `bool`) --->  `predicate`
   * `string` **`new_predicate`** `agent` --->  `predicate`
   * **`new_predicate`** (`string` , `agent`) --->  `predicate`
   * `string` **`new_predicate`** `map` --->  `predicate`
   * **`new_predicate`** (`string` , `map`) --->  `predicate`
-  * **`new_predicate`** (`string`, `map`, `bool`) --->  `predicate`
+  * `string` **`new_predicate`** `bool` --->  `predicate`
+  * **`new_predicate`** (`string` , `bool`) --->  `predicate`
   * **`new_predicate`** (`string`, `map`, `agent`) --->  `predicate`
+  * **`new_predicate`** (`string`, `map`, `bool`) --->  `predicate`
   * **`new_predicate`** (`string`, `map`, `bool`, `agent`) --->  `predicate` 
 
 #### Result: 
@@ -11270,13 +11270,13 @@ creates a new predicate with a given name and adidtional properties (values, age
 
 #### Examples: 
 ``` 
+new_predicate("people to meet", ["time"::10], agentA) 
+new_predicate("people to meet", agent1) 
 new_predicate("people to meet", ["time"::10], true, agentA) 
 new_predicate("people to meet", ["time"::10], true) 
-new_predicate("people to meet", ["time"::10], agentA) 
 new_predicate("people to meet") 
-new_predicate("hasWater", true) 
-new_predicate("people to meet", agent1) 
-new_predicate("people to meet", map(["val1"::23]) )
+new_predicate("people to meet", map(["val1"::23]) ) 
+new_predicate("hasWater", true)
 ```
   
     	
@@ -13817,19 +13817,19 @@ social_link set_agent agentA
 ### `set_agent_cause`
 
 #### Possible uses: 
-  * `emotion` **`set_agent_cause`** `agent` --->  `emotion`
-  * **`set_agent_cause`** (`emotion` , `agent`) --->  `emotion`
   * `predicate` **`set_agent_cause`** `agent` --->  `predicate`
-  * **`set_agent_cause`** (`predicate` , `agent`) --->  `predicate` 
+  * **`set_agent_cause`** (`predicate` , `agent`) --->  `predicate`
+  * `emotion` **`set_agent_cause`** `agent` --->  `emotion`
+  * **`set_agent_cause`** (`emotion` , `agent`) --->  `emotion` 
 
 #### Result: 
-change the agentCause value of the given emotion
 change the agentCause value of the given predicate
+change the agentCause value of the given emotion
 
 #### Examples: 
 ``` 
-new_emotion set_agent_cause agentA 
-predicate set_agent_cause agentA
+predicate set_agent_cause agentA 
+new_emotion set_agent_cause agentA
 ```
   
     	
