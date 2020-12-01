@@ -436,9 +436,9 @@ A polygon that is equivalent to the surface of the texture
 #### Examples: 
 ``` 
 geometry var0 <- dem(dem); // var0 equals returns a geometry as a rectangle of width and height equal to the texture. 
-geometry var1 <- dem(dem,z_factor); // var1 equals a geometry as a rectangle of weight and height equal to the texture. 
-geometry var2 <- dem(dem,texture); // var2 equals a geometry as a rectangle of weight and height equal to the texture. 
-geometry var3 <- dem(dem,texture,z_factor); // var3 equals a geometry as a rectangle of width and height equal to the texture.
+geometry var1 <- dem(dem,texture,z_factor); // var1 equals a geometry as a rectangle of width and height equal to the texture. 
+geometry var2 <- dem(dem,z_factor); // var2 equals a geometry as a rectangle of weight and height equal to the texture. 
+geometry var3 <- dem(dem,texture); // var3 equals a geometry as a rectangle of weight and height equal to the texture.
 ```
   
     	
@@ -618,10 +618,10 @@ float var0 <- my_topology distance_between [ag1, ag2, ag3]; // var0 equals the d
 ### `distance_to`
 
 #### Possible uses: 
-  * `geometry` **`distance_to`** `geometry` --->  `float`
-  * **`distance_to`** (`geometry` , `geometry`) --->  `float`
   * `point` **`distance_to`** `point` --->  `float`
-  * **`distance_to`** (`point` , `point`) --->  `float` 
+  * **`distance_to`** (`point` , `point`) --->  `float`
+  * `geometry` **`distance_to`** `geometry` --->  `float`
+  * **`distance_to`** (`geometry` , `geometry`) --->  `float` 
 
 #### Result: 
 A distance between two geometries (geometries, agents or points) considering the topology of the agent applying the operator.
@@ -691,9 +691,9 @@ Discretize two lists of values into n bins (computes the bins from a numerical v
 
 #### Examples: 
 ``` 
-map var0 <- distribution2d_of([1,1,2,12.5],10); // var0 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]]) 
+map var0 <- distribution2d_of([1,1,2,12.5]); // var0 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]]) 
 map var1 <- distribution2d_of([1,1,2,12.5],10); // var1 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]]) 
-map var2 <- distribution2d_of([1,1,2,12.5]); // var2 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]])
+map var2 <- distribution2d_of([1,1,2,12.5],10); // var2 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]])
 ```
       
 
@@ -709,12 +709,12 @@ map var2 <- distribution2d_of([1,1,2,12.5]); // var2 equals map(['values'::[2,1,
 ### `div`
 
 #### Possible uses: 
-  * `int` **`div`** `int` --->  `int`
-  * **`div`** (`int` , `int`) --->  `int`
   * `float` **`div`** `float` --->  `int`
   * **`div`** (`float` , `float`) --->  `int`
   * `float` **`div`** `int` --->  `int`
   * **`div`** (`float` , `int`) --->  `int`
+  * `int` **`div`** `int` --->  `int`
+  * **`div`** (`int` , `int`) --->  `int`
   * `int` **`div`** `float` --->  `int`
   * **`div`** (`int` , `float`) --->  `int` 
 
@@ -726,9 +726,9 @@ Returns the truncation of the division of the left-hand operand by the right-han
 
 #### Examples: 
 ``` 
-int var0 <- 40 div 3; // var0 equals 13 
-int var1 <- 40.1 div 4.5; // var1 equals 8 
-int var2 <- 40.5 div 3; // var2 equals 13 
+int var0 <- 40.1 div 4.5; // var0 equals 8 
+int var1 <- 40.5 div 3; // var1 equals 13 
+int var2 <- 40 div 3; // var2 equals 13 
 int var3 <- 40 div 4.1; // var3 equals 9
 ```
       
@@ -759,13 +759,13 @@ int var3 <- 40 div 4.1; // var3 equals 9
   * **`dtw`** (`list`, `list`, `int`) --->  `float` 
 
 #### Result: 
-returns the dynamic time warping between the two series of values (step pattern used: symetric1) with Sakoe-Chiba band (radius: the window width of Sakoe-Chiba band)
 returns the dynamic time warping between the two series of values (step pattern used: symetric1)
+returns the dynamic time warping between the two series of values (step pattern used: symetric1) with Sakoe-Chiba band (radius: the window width of Sakoe-Chiba band)
 
 #### Examples: 
 ``` 
-float var0 <- dtw([10.0,5.0,1.0, 3.0],[1.0,10.0,5.0,1.0], 2); // var0 equals 11.0 
-float var1 <- dtw([32.0,5.0,1.0,3.0],[1.0,10.0,5.0,1.0]); // var1 equals 38.0
+float var0 <- dtw([32.0,5.0,1.0,3.0],[1.0,10.0,5.0,1.0]); // var0 equals 38.0 
+float var1 <- dtw([10.0,5.0,1.0, 3.0],[1.0,10.0,5.0,1.0], 2); // var1 equals 11.0
 ```
   
     	
@@ -837,19 +837,19 @@ file f <- dxf_file("file.dxf",#m);
   * **`edge`** (`unknown`) --->  `unknown`
   * `unknown` **`edge`** `int` --->  `unknown`
   * **`edge`** (`unknown` , `int`) --->  `unknown`
-  * `pair` **`edge`** `int` --->  `unknown`
-  * **`edge`** (`pair` , `int`) --->  `unknown`
+  * `pair` **`edge`** `float` --->  `unknown`
+  * **`edge`** (`pair` , `float`) --->  `unknown`
   * `unknown` **`edge`** `float` --->  `unknown`
   * **`edge`** (`unknown` , `float`) --->  `unknown`
   * `unknown` **`edge`** `unknown` --->  `unknown`
   * **`edge`** (`unknown` , `unknown`) --->  `unknown`
-  * `pair` **`edge`** `float` --->  `unknown`
-  * **`edge`** (`pair` , `float`) --->  `unknown`
+  * `pair` **`edge`** `int` --->  `unknown`
+  * **`edge`** (`pair` , `int`) --->  `unknown`
+  * **`edge`** (`unknown`, `unknown`, `int`) --->  `unknown`
   * **`edge`** (`unknown`, `unknown`, `unknown`) --->  `unknown`
-  * **`edge`** (`unknown`, `unknown`, `float`) --->  `unknown`
   * **`edge`** (`pair`, `unknown`, `int`) --->  `unknown`
   * **`edge`** (`pair`, `unknown`, `float`) --->  `unknown`
-  * **`edge`** (`unknown`, `unknown`, `int`) --->  `unknown`
+  * **`edge`** (`unknown`, `unknown`, `float`) --->  `unknown`
   * **`edge`** (`unknown`, `unknown`, `unknown`, `int`) --->  `unknown`
   * **`edge`** (`unknown`, `unknown`, `unknown`, `float`) --->  `unknown` 
 
@@ -1089,21 +1089,21 @@ bool var1 <- empty ('abced'); // var1 equals false
 ### `enter`
 
 #### Possible uses: 
-  * `string` **`enter`** `float` --->  `unknown`
-  * **`enter`** (`string` , `float`) --->  `unknown`
-  * `string` **`enter`** `unknown` --->  `unknown`
-  * **`enter`** (`string` , `unknown`) --->  `unknown`
-  * `string` **`enter`** `any GAML type` --->  `unknown`
-  * **`enter`** (`string` , `any GAML type`) --->  `unknown`
   * `string` **`enter`** `bool` --->  `unknown`
   * **`enter`** (`string` , `bool`) --->  `unknown`
-  * `string` **`enter`** `string` --->  `unknown`
-  * **`enter`** (`string` , `string`) --->  `unknown`
+  * `string` **`enter`** `float` --->  `unknown`
+  * **`enter`** (`string` , `float`) --->  `unknown`
   * `string` **`enter`** `int` --->  `unknown`
   * **`enter`** (`string` , `int`) --->  `unknown`
+  * `string` **`enter`** `any GAML type` --->  `unknown`
+  * **`enter`** (`string` , `any GAML type`) --->  `unknown`
+  * `string` **`enter`** `unknown` --->  `unknown`
+  * **`enter`** (`string` , `unknown`) --->  `unknown`
+  * `string` **`enter`** `string` --->  `unknown`
+  * **`enter`** (`string` , `string`) --->  `unknown`
   * **`enter`** (`string`, `any GAML type`, `unknown`) --->  `unknown`
-  * **`enter`** (`string`, `int`, `int`, `int`) --->  `unknown`
   * **`enter`** (`string`, `float`, `float`, `float`) --->  `unknown`
+  * **`enter`** (`string`, `int`, `int`, `int`) --->  `unknown`
   * **`enter`** (`string`, `float`, `float`, `float`, `float`) --->  `unknown`
   * **`enter`** (`string`, `int`, `int`, `int`, `int`) --->  `unknown` 
 
@@ -1111,20 +1111,20 @@ bool var1 <- empty ('abced'); // var1 equals false
 Allows the user to enter a string by specifying a title and an initial value
 
 #### Special cases:     
+  * When the second operand is the boolean type or a boolean value, the GUI is then a switch 
+  
+``` 
+map<string,unknown> m <- user_input(enter("Title",true)); 
+map<string,unknown> m2 <- user_input(enter("Title",bool));
+``` 
+
+    
   * The GUI is then a slider when an init value, a min (int or float), a max (int or float) (and eventually a  step (int or float) ) operands. 
   
 ``` 
 map resMinMax <- user_input([enter("Title",5,0)]) 
 map resMinMax <- user_input([enter("Title",5,0,10)]) 
 map resMMStepFF <- user_input([enter("Title",5,0.1,10.1,0.5)]);
-``` 
-
-    
-  * When the second operand is the boolean type or a boolean value, the GUI is then a switch 
-  
-``` 
-map<string,unknown> m <- user_input(enter("Title",true)); 
-map<string,unknown> m2 <- user_input(enter("Title",bool));
 ``` 
 
 
@@ -1250,16 +1250,16 @@ bool var1 <- even(-12); // var1 equals true
 #### Possible uses: 
   * **`every`** (`int`) --->  `bool`
   * **`every`** (`any expression`) --->  `bool`
-  * `list` **`every`** `int` --->  `list`
-  * **`every`** (`list` , `int`) --->  `list`
   * `list` **`every`** `any expression` --->  `list<date>`
-  * **`every`** (`list` , `any expression`) --->  `list<date>` 
+  * **`every`** (`list` , `any expression`) --->  `list<date>`
+  * `list` **`every`** `int` --->  `list`
+  * **`every`** (`list` , `int`) --->  `list` 
 
 #### Result: 
 true every operand * cycle, false otherwise
-Retrieves elements from the first argument every `step` (second argument) elements. Raises an error if the step is negative or equal to zero
+expects a frequency (expressed in seconds of simulated time) as argument. Will return true every time the current_date matches with this frequency
 applies a step to an interval of dates defined by 'date1 to date2'
-expects a frequency (expressed in seconds of simulated time) as argument. Will return true every time the current_date matches with this frequency  
+Retrieves elements from the first argument every `step` (second argument) elements. Raises an error if the step is negative or equal to zero  
 
 #### Comment: 
 the value of the every operator depends on the cycle. It can be used to do something every x cycle.Used to do something at regular intervals of time. Can be used in conjunction with 'since', 'after', 'before', 'until' or 'between', so that this computation only takes place in the temporal segment defined by these operators. In all cases, the starting_date of the model is used as a reference starting point
@@ -1268,14 +1268,14 @@ the value of the every operator depends on the cycle. It can be used to do somet
 ``` 
 if every(2#cycle) {write "the cycle number is even";} 
 	     else {write "the cycle number is odd";} 
-(date('2000-01-01') to date('2010-01-01')) every (#month) // builds an interval between these two dates which contains all the monthly dates starting from the beginning of the interval 
 reflex when: every(2#days) since date('2000-01-01') { .. } 
-state a { transition to: b when: every(2#mn);} state b { transition to: a when: every(30#s);} // This oscillatory behavior will use the starting_date of the model as its starting point in time
+state a { transition to: b when: every(2#mn);} state b { transition to: a when: every(30#s);} // This oscillatory behavior will use the starting_date of the model as its starting point in time 
+(date('2000-01-01') to date('2010-01-01')) every (#month) // builds an interval between these two dates which contains all the monthly dates starting from the beginning of the interval
 ```
       
 
 
-**See also:** [to](OperatorsSZ#to), [since](OperatorsSZ#since), [after](OperatorsAA#after), 
+**See also:** [since](OperatorsSZ#since), [after](OperatorsAA#after), [to](OperatorsSZ#to), 
     	
 ----
 
@@ -1325,8 +1325,8 @@ int var1 <- evidence_theory_DM([[1.0, 7.0],[4.0,2.0],[3.0, 3.0]], [["name"::"uti
 ### `exp`
 
 #### Possible uses: 
-  * **`exp`** (`int`) --->  `float`
-  * **`exp`** (`float`) --->  `float` 
+  * **`exp`** (`float`) --->  `float`
+  * **`exp`** (`int`) --->  `float` 
 
 #### Result: 
 Returns Euler's number e raised to the power of the operand.
@@ -2020,17 +2020,17 @@ gamma_trunc_rnd(2,3,5,true)
   * **`gauss`** (`float` , `float`) --->  `float` 
 
 #### Result: 
-The operator can be used with an operand of type point {meand,standardDeviation}.
 A value from a normally distributed random variable with expected value (mean as first operand) and variance (standardDeviation as second operand). The probability density function of such a variable is a Gaussian.
+The operator can be used with an operand of type point {meand,standardDeviation}.
 
 #### Special cases:     
-  * when the operand is a point, it is read as {mean, standardDeviation}    
-  * when standardDeviation value is 0.0, it always returns the mean value
+  * when standardDeviation value is 0.0, it always returns the mean value    
+  * when the operand is a point, it is read as {mean, standardDeviation}
 
 #### Examples: 
 ``` 
-float var0 <- gauss({0,0.3}); // var0 equals 0.22354 
-float var1 <- gauss(0,0.3); // var1 equals 0.22354
+float var0 <- gauss(0,0.3); // var0 equals 0.22354 
+float var1 <- gauss({0,0.3}); // var1 equals 0.22354
 ```
       
 
@@ -2125,13 +2125,13 @@ graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph(
 ``` 
 
     
-  * "vertices_specy": the species of vertices; "edges_species": the species of edges; "size": the graph will contain size nodes; "synchronized": is the graph and the species of vertices and edges synchronized? 
+  * "vertices_specy": the species of vertices; "edges_species": the species of edges; "size": the graph will contain size nodes; "layoutRadius": nodes of the graph will be located on a circle with radius layoutRadius and centered in the environment;"synchronized": is the graph and the species of vertices and edges synchronized? 
   
 ``` 
 graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph( 
 			myVertexSpecy, 
 			myEdgeSpecy, 
-			10, 
+			10, 25, 
 		true);
 ``` 
 
@@ -2146,13 +2146,13 @@ graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph(
 ``` 
 
     
-  * "vertices_specy": the species of vertices; "edges_species": the species of edges; "size": the graph will contain size nodes; "layoutRadius": nodes of the graph will be located on a circle with radius layoutRadius and centered in the environment;"synchronized": is the graph and the species of vertices and edges synchronized? 
+  * "vertices_specy": the species of vertices; "edges_species": the species of edges; "size": the graph will contain size nodes; "synchronized": is the graph and the species of vertices and edges synchronized? 
   
 ``` 
 graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph( 
 			myVertexSpecy, 
 			myEdgeSpecy, 
-			10, 25, 
+			10, 
 		true);
 ``` 
 
@@ -2352,6 +2352,7 @@ geometry var0 <- geometry_collection([{0,0}, {0,10}, {10,10}, {10,0}]); // var0 
 
 
 ### `get`
+   Same signification as [read](OperatorsNR#read)
 
 #### Possible uses: 
   * `agent` **`get`** `string` --->  `unknown`
@@ -3861,8 +3862,8 @@ the center of the hexagon is by default the location of the current agent in whi
 
 #### Examples: 
 ``` 
-geometry var0 <- hexagon(10,5); // var0 equals a geometry as a hexagon of width of 10 and height of 5. 
-geometry var1 <- hexagon(10); // var1 equals a geometry as a hexagon of width of 10 and height of 10. 
+geometry var0 <- hexagon(10); // var0 equals a geometry as a hexagon of width of 10 and height of 10. 
+geometry var1 <- hexagon(10,5); // var1 equals a geometry as a hexagon of width of 10 and height of 5. 
 geometry var2 <- hexagon({10,5}); // var2 equals a geometry as a hexagon of width of 10 and height of 5.
 ```
       
@@ -3921,8 +3922,8 @@ Creates a horizontal layout node (a sash). Sashes can contain any number (> 1) o
 
 #### Possible uses: 
   * **`hsb`** (`float`, `float`, `float`) --->  `rgb`
-  * **`hsb`** (`float`, `float`, `float`, `int`) --->  `rgb`
-  * **`hsb`** (`float`, `float`, `float`, `float`) --->  `rgb` 
+  * **`hsb`** (`float`, `float`, `float`, `float`) --->  `rgb`
+  * **`hsb`** (`float`, `float`, `float`, `int`) --->  `rgb` 
 
 #### Result: 
 Converts hsb (h=hue, s=saturation, b=brightness) value to Gama color  
