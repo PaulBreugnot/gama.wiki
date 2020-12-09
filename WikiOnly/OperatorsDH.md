@@ -424,10 +424,10 @@ int var1 <- graphFromMap degree_of (node(3)); // var1 equals 3
 
 #### Possible uses: 
   * **`dem`** (`file`) --->  `geometry`
-  * `file` **`dem`** `float` --->  `geometry`
-  * **`dem`** (`file` , `float`) --->  `geometry`
   * `file` **`dem`** `file` --->  `geometry`
   * **`dem`** (`file` , `file`) --->  `geometry`
+  * `file` **`dem`** `float` --->  `geometry`
+  * **`dem`** (`file` , `float`) --->  `geometry`
   * **`dem`** (`file`, `file`, `float`) --->  `geometry` 
 
 #### Result: 
@@ -435,9 +435,9 @@ A polygon that is equivalent to the surface of the texture
 
 #### Examples: 
 ``` 
-geometry var0 <- dem(dem,z_factor); // var0 equals a geometry as a rectangle of weight and height equal to the texture. 
+geometry var0 <- dem(dem,texture); // var0 equals a geometry as a rectangle of weight and height equal to the texture. 
 geometry var1 <- dem(dem,texture,z_factor); // var1 equals a geometry as a rectangle of width and height equal to the texture. 
-geometry var2 <- dem(dem,texture); // var2 equals a geometry as a rectangle of weight and height equal to the texture. 
+geometry var2 <- dem(dem,z_factor); // var2 equals a geometry as a rectangle of weight and height equal to the texture. 
 geometry var3 <- dem(dem); // var3 equals returns a geometry as a rectangle of width and height equal to the texture.
 ```
   
@@ -663,9 +663,9 @@ Discretize a list of values into n bins (computes the bins from a numerical vari
 
 #### Examples: 
 ``` 
-map var0 <- distribution_of([1,1,2,12.5]); // var0 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]]) 
+map var0 <- distribution_of([1,1,2,12.5],10); // var0 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]]) 
 map var1 <- distribution_of([1,1,2,12.5]); // var1 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]]) 
-map var2 <- distribution_of([1,1,2,12.5],10); // var2 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]])
+map var2 <- distribution_of([1,1,2,12.5]); // var2 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]])
 ```
       
 
@@ -709,14 +709,14 @@ map var2 <- distribution2d_of([1,1,2,12.5],10); // var2 equals map(['values'::[2
 ### `div`
 
 #### Possible uses: 
+  * `float` **`div`** `int` --->  `int`
+  * **`div`** (`float` , `int`) --->  `int`
   * `int` **`div`** `float` --->  `int`
   * **`div`** (`int` , `float`) --->  `int`
   * `float` **`div`** `float` --->  `int`
   * **`div`** (`float` , `float`) --->  `int`
   * `int` **`div`** `int` --->  `int`
-  * **`div`** (`int` , `int`) --->  `int`
-  * `float` **`div`** `int` --->  `int`
-  * **`div`** (`float` , `int`) --->  `int` 
+  * **`div`** (`int` , `int`) --->  `int` 
 
 #### Result: 
 Returns the truncation of the division of the left-hand operand by the right-hand operand.
@@ -726,10 +726,10 @@ Returns the truncation of the division of the left-hand operand by the right-han
 
 #### Examples: 
 ``` 
-int var0 <- 40 div 4.1; // var0 equals 9 
-int var1 <- 40.1 div 4.5; // var1 equals 8 
-int var2 <- 40 div 3; // var2 equals 13 
-int var3 <- 40.5 div 3; // var3 equals 13
+int var0 <- 40.5 div 3; // var0 equals 13 
+int var1 <- 40 div 4.1; // var1 equals 9 
+int var2 <- 40.1 div 4.5; // var2 equals 8 
+int var3 <- 40 div 3; // var3 equals 13
 ```
       
 
@@ -833,25 +833,25 @@ file f <- dxf_file("file.dxf",#m);
 ### `edge`
 
 #### Possible uses: 
-  * **`edge`** (`unknown`) --->  `unknown`
   * **`edge`** (`pair`) --->  `unknown`
-  * `unknown` **`edge`** `unknown` --->  `unknown`
-  * **`edge`** (`unknown` , `unknown`) --->  `unknown`
+  * **`edge`** (`unknown`) --->  `unknown`
   * `pair` **`edge`** `float` --->  `unknown`
   * **`edge`** (`pair` , `float`) --->  `unknown`
   * `unknown` **`edge`** `float` --->  `unknown`
   * **`edge`** (`unknown` , `float`) --->  `unknown`
+  * `unknown` **`edge`** `unknown` --->  `unknown`
+  * **`edge`** (`unknown` , `unknown`) --->  `unknown`
   * `unknown` **`edge`** `int` --->  `unknown`
   * **`edge`** (`unknown` , `int`) --->  `unknown`
   * `pair` **`edge`** `int` --->  `unknown`
   * **`edge`** (`pair` , `int`) --->  `unknown`
-  * **`edge`** (`unknown`, `unknown`, `float`) --->  `unknown`
-  * **`edge`** (`pair`, `unknown`, `float`) --->  `unknown`
   * **`edge`** (`unknown`, `unknown`, `int`) --->  `unknown`
   * **`edge`** (`pair`, `unknown`, `int`) --->  `unknown`
+  * **`edge`** (`unknown`, `unknown`, `float`) --->  `unknown`
+  * **`edge`** (`pair`, `unknown`, `float`) --->  `unknown`
   * **`edge`** (`unknown`, `unknown`, `unknown`) --->  `unknown`
-  * **`edge`** (`unknown`, `unknown`, `unknown`, `int`) --->  `unknown`
-  * **`edge`** (`unknown`, `unknown`, `unknown`, `float`) --->  `unknown` 
+  * **`edge`** (`unknown`, `unknown`, `unknown`, `float`) --->  `unknown`
+  * **`edge`** (`unknown`, `unknown`, `unknown`, `int`) --->  `unknown` 
 
 #### Result: 
 Allows to create a wrapper (of type unknown) that wraps two objects and indicates they should be considered as the source and the target of a new edge of a graph. The third (omissible) parameter indicates which weight this edge should have in the graph  
@@ -1089,21 +1089,21 @@ bool var1 <- empty ('abced'); // var1 equals false
 ### `enter`
 
 #### Possible uses: 
-  * `string` **`enter`** `int` --->  `unknown`
-  * **`enter`** (`string` , `int`) --->  `unknown`
-  * `string` **`enter`** `string` --->  `unknown`
-  * **`enter`** (`string` , `string`) --->  `unknown`
-  * `string` **`enter`** `any GAML type` --->  `unknown`
-  * **`enter`** (`string` , `any GAML type`) --->  `unknown`
   * `string` **`enter`** `float` --->  `unknown`
   * **`enter`** (`string` , `float`) --->  `unknown`
-  * `string` **`enter`** `bool` --->  `unknown`
-  * **`enter`** (`string` , `bool`) --->  `unknown`
   * `string` **`enter`** `unknown` --->  `unknown`
   * **`enter`** (`string` , `unknown`) --->  `unknown`
+  * `string` **`enter`** `any GAML type` --->  `unknown`
+  * **`enter`** (`string` , `any GAML type`) --->  `unknown`
+  * `string` **`enter`** `string` --->  `unknown`
+  * **`enter`** (`string` , `string`) --->  `unknown`
+  * `string` **`enter`** `int` --->  `unknown`
+  * **`enter`** (`string` , `int`) --->  `unknown`
+  * `string` **`enter`** `bool` --->  `unknown`
+  * **`enter`** (`string` , `bool`) --->  `unknown`
   * **`enter`** (`string`, `any GAML type`, `unknown`) --->  `unknown`
-  * **`enter`** (`string`, `int`, `int`, `int`) --->  `unknown`
   * **`enter`** (`string`, `float`, `float`, `float`) --->  `unknown`
+  * **`enter`** (`string`, `int`, `int`, `int`) --->  `unknown`
   * **`enter`** (`string`, `float`, `float`, `float`, `float`) --->  `unknown`
   * **`enter`** (`string`, `int`, `int`, `int`, `int`) --->  `unknown` 
 
@@ -1111,20 +1111,20 @@ bool var1 <- empty ('abced'); // var1 equals false
 Allows the user to enter a string by specifying a title and an initial value
 
 #### Special cases:     
-  * When the second operand is the boolean type or a boolean value, the GUI is then a switch 
-  
-``` 
-map<string,unknown> m <- user_input(enter("Title",true)); 
-map<string,unknown> m2 <- user_input(enter("Title",bool));
-``` 
-
-    
   * The GUI is then a slider when an init value, a min (int or float), a max (int or float) (and eventually a  step (int or float) ) operands. 
   
 ``` 
 map resMinMax <- user_input([enter("Title",5,0)]) 
 map resMinMax <- user_input([enter("Title",5,0,10)]) 
 map resMMStepFF <- user_input([enter("Title",5,0.1,10.1,0.5)]);
+``` 
+
+    
+  * When the second operand is the boolean type or a boolean value, the GUI is then a switch 
+  
+``` 
+map<string,unknown> m <- user_input(enter("Title",true)); 
+map<string,unknown> m2 <- user_input(enter("Title",bool));
 ``` 
 
 
@@ -1248,34 +1248,34 @@ bool var1 <- even(-12); // var1 equals true
 ### `every`
 
 #### Possible uses: 
-  * **`every`** (`int`) --->  `bool`
   * **`every`** (`any expression`) --->  `bool`
+  * **`every`** (`int`) --->  `bool`
   * `list` **`every`** `any expression` --->  `list<date>`
   * **`every`** (`list` , `any expression`) --->  `list<date>`
   * `list` **`every`** `int` --->  `list`
   * **`every`** (`list` , `int`) --->  `list` 
 
 #### Result: 
-applies a step to an interval of dates defined by 'date1 to date2'
-Retrieves elements from the first argument every `step` (second argument) elements. Raises an error if the step is negative or equal to zero
+expects a frequency (expressed in seconds of simulated time) as argument. Will return true every time the current_date matches with this frequency
 true every operand * cycle, false otherwise
-expects a frequency (expressed in seconds of simulated time) as argument. Will return true every time the current_date matches with this frequency  
+applies a step to an interval of dates defined by 'date1 to date2'
+Retrieves elements from the first argument every `step` (second argument) elements. Raises an error if the step is negative or equal to zero  
 
 #### Comment: 
-the value of the every operator depends on the cycle. It can be used to do something every x cycle.Used to do something at regular intervals of time. Can be used in conjunction with 'since', 'after', 'before', 'until' or 'between', so that this computation only takes place in the temporal segment defined by these operators. In all cases, the starting_date of the model is used as a reference starting point
+Used to do something at regular intervals of time. Can be used in conjunction with 'since', 'after', 'before', 'until' or 'between', so that this computation only takes place in the temporal segment defined by these operators. In all cases, the starting_date of the model is used as a reference starting pointthe value of the every operator depends on the cycle. It can be used to do something every x cycle.
 
 #### Examples: 
 ``` 
-(date('2000-01-01') to date('2010-01-01')) every (#month) // builds an interval between these two dates which contains all the monthly dates starting from the beginning of the interval 
+reflex when: every(2#days) since date('2000-01-01') { .. } 
+state a { transition to: b when: every(2#mn);} state b { transition to: a when: every(30#s);} // This oscillatory behavior will use the starting_date of the model as its starting point in time 
 if every(2#cycle) {write "the cycle number is even";} 
 	     else {write "the cycle number is odd";} 
-reflex when: every(2#days) since date('2000-01-01') { .. } 
-state a { transition to: b when: every(2#mn);} state b { transition to: a when: every(30#s);} // This oscillatory behavior will use the starting_date of the model as its starting point in time
+(date('2000-01-01') to date('2010-01-01')) every (#month) // builds an interval between these two dates which contains all the monthly dates starting from the beginning of the interval
 ```
       
 
 
-**See also:** [to](OperatorsSZ#to), [since](OperatorsSZ#since), [after](OperatorsAA#after), 
+**See also:** [since](OperatorsSZ#since), [after](OperatorsAA#after), [to](OperatorsSZ#to), 
     	
 ----
 
@@ -1325,8 +1325,8 @@ int var1 <- evidence_theory_DM([[1.0, 7.0],[4.0,2.0],[3.0, 3.0]], [["name"::"uti
 ### `exp`
 
 #### Possible uses: 
-  * **`exp`** (`float`) --->  `float`
-  * **`exp`** (`int`) --->  `float` 
+  * **`exp`** (`int`) --->  `float`
+  * **`exp`** (`float`) --->  `float` 
 
 #### Result: 
 Returns Euler's number e raised to the power of the operand.
@@ -1464,8 +1464,8 @@ string file_name <-"../includes/buildings.shp";
 ### `first`
 
 #### Possible uses: 
-  * **`first`** (`string`) --->  `string`
   * **`first`** (`container<KeyType,ValueType>`) --->  `ValueType`
+  * **`first`** (`string`) --->  `string`
   * `int` **`first`** `container` --->  `list`
   * **`first`** (`int` , `container`) --->  `list` 
 
@@ -1483,17 +1483,17 @@ the first operator behavior depends on the nature of the operand
   * if it is a matrix, first returns the element at {0,0} in the matrix    
   * for a matrix of int or float, it will return 0 if the matrix is empty    
   * for a matrix of object or geometry, it will return nil if the matrix is empty    
-  * if it is a string, first returns a string composed of its first character 
-  
-``` 
-string var0 <- first ('abce'); // var0 equals 'a'
-``` 
-
-    
   * if it is a list, first returns the first element of the list, or nil if the list is empty 
   
 ``` 
-int var1 <- first ([1, 2, 3]); // var1 equals 1
+int var0 <- first ([1, 2, 3]); // var0 equals 1
+``` 
+
+    
+  * if it is a string, first returns a string composed of its first character 
+  
+``` 
+string var1 <- first ('abce'); // var1 equals 'a'
 ``` 
 
     
@@ -1780,13 +1780,13 @@ fuzzy_kappa([ag1, ag2, ag3, ag4, ag5],[cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2
   * **`fuzzy_kappa_sim`** (`list<agent>`, `list<unknown>`, `list<unknown>`, `list<unknown>`, `list<float>`, `list<unknown>`, `matrix<float>`, `float`, `list<unknown>`) --->  `float` 
 
 #### Result: 
-fuzzy kappa simulation indicator for 2 map comparisons: fuzzy_kappa_sim(agents_list,list_vals1,list_vals2, output_similarity_per_agents,fuzzy_transitions_matrix, fuzzy_distance). Reference: Jasper van Vliet, Alex Hagen-Zanker, Jelle Hurkens, Hedwig van Delden, A fuzzy set approach to assess the predictive accuracy of land use simulations, Ecological Modelling, 24 July 2013, Pages 32-42, ISSN 0304-3800, 
-fuzzy kappa simulation indicator for 2 map comparisons: fuzzy_kappa_sim(agents_list,list_vals1,list_vals2, output_similarity_per_agents,fuzzy_transitions_matrix, fuzzy_distance, weights). Reference: Jasper van Vliet, Alex Hagen-Zanker, Jelle Hurkens, Hedwig van Delden, A fuzzy set approach to assess the predictive accuracy of land use simulations, Ecological Modelling, 24 July 2013, Pages 32-42, ISSN 0304-3800,
+fuzzy kappa simulation indicator for 2 map comparisons: fuzzy_kappa_sim(agents_list,list_vals1,list_vals2, output_similarity_per_agents,fuzzy_transitions_matrix, fuzzy_distance, weights). Reference: Jasper van Vliet, Alex Hagen-Zanker, Jelle Hurkens, Hedwig van Delden, A fuzzy set approach to assess the predictive accuracy of land use simulations, Ecological Modelling, 24 July 2013, Pages 32-42, ISSN 0304-3800, 
+fuzzy kappa simulation indicator for 2 map comparisons: fuzzy_kappa_sim(agents_list,list_vals1,list_vals2, output_similarity_per_agents,fuzzy_transitions_matrix, fuzzy_distance). Reference: Jasper van Vliet, Alex Hagen-Zanker, Jelle Hurkens, Hedwig van Delden, A fuzzy set approach to assess the predictive accuracy of land use simulations, Ecological Modelling, 24 July 2013, Pages 32-42, ISSN 0304-3800,
 
 #### Examples: 
 ``` 
-fuzzy_kappa_sim([ag1, ag2, ag3, ag4, ag5], [cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2,cat1,cat2], similarity_per_agents,[cat1,cat2,cat3],[[1,0,0,0,0,0,0,0,0],[0,1,0,0,0,0,0,0,0],[0,0,1,0,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,0,1,0,0,0,0],[0,0,0,0,0,1,0,0,0],[0,0,0,0,0,0,1,0,0],[0,0,0,0,0,0,0,1,0],[0,0,0,0,0,0,0,0,1]], 2) 
-fuzzy_kappa_sim([ag1, ag2, ag3, ag4, ag5], [cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2,cat1,cat2], similarity_per_agents,[cat1,cat2,cat3],[[1,0,0,0,0,0,0,0,0],[0,1,0,0,0,0,0,0,0],[0,0,1,0,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,0,1,0,0,0,0],[0,0,0,0,0,1,0,0,0],[0,0,0,0,0,0,1,0,0],[0,0,0,0,0,0,0,1,0],[0,0,0,0,0,0,0,0,1]], 2,[1.0,3.0,2.0,2.0,4.0])
+fuzzy_kappa_sim([ag1, ag2, ag3, ag4, ag5], [cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2,cat1,cat2], similarity_per_agents,[cat1,cat2,cat3],[[1,0,0,0,0,0,0,0,0],[0,1,0,0,0,0,0,0,0],[0,0,1,0,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,0,1,0,0,0,0],[0,0,0,0,0,1,0,0,0],[0,0,0,0,0,0,1,0,0],[0,0,0,0,0,0,0,1,0],[0,0,0,0,0,0,0,0,1]], 2,[1.0,3.0,2.0,2.0,4.0]) 
+fuzzy_kappa_sim([ag1, ag2, ag3, ag4, ag5], [cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2,cat1,cat2], similarity_per_agents,[cat1,cat2,cat3],[[1,0,0,0,0,0,0,0,0],[0,1,0,0,0,0,0,0,0],[0,0,1,0,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,0,1,0,0,0,0],[0,0,0,0,0,1,0,0,0],[0,0,0,0,0,0,1,0,0],[0,0,0,0,0,0,0,1,0],[0,0,0,0,0,0,0,0,1]], 2)
 ```
   
     	
@@ -2020,17 +2020,17 @@ gamma_trunc_rnd(2,3,0,5)
   * **`gauss`** (`float` , `float`) --->  `float` 
 
 #### Result: 
-The operator can be used with an operand of type point {meand,standardDeviation}.
 A value from a normally distributed random variable with expected value (mean as first operand) and variance (standardDeviation as second operand). The probability density function of such a variable is a Gaussian.
+The operator can be used with an operand of type point {meand,standardDeviation}.
 
 #### Special cases:     
-  * when the operand is a point, it is read as {mean, standardDeviation}    
-  * when standardDeviation value is 0.0, it always returns the mean value
+  * when standardDeviation value is 0.0, it always returns the mean value    
+  * when the operand is a point, it is read as {mean, standardDeviation}
 
 #### Examples: 
 ``` 
-float var0 <- gauss({0,0.3}); // var0 equals 0.22354 
-float var1 <- gauss(0,0.3); // var1 equals 0.22354
+float var0 <- gauss(0,0.3); // var0 equals 0.22354 
+float var1 <- gauss({0,0.3}); // var1 equals 0.22354
 ```
       
 
@@ -2065,11 +2065,11 @@ returns a random scale-free network (following Barabasi-Albert (BA) model).
 The Barabasi-Albert (BA) model is an algorithm for generating random scale-free networks using a preferential attachment mechanism. A scale-free network is a network whose degree distribution follows a power law, at least asymptotically.Such networks are widely observed in natural and human-made systems, including the Internet, the world wide web, citation networks, and some social networks. [From Wikipedia article]The map operand should includes following elements:
 
 #### Special cases:     
-  * "vertices_specy": the species of vertices; "edges_species": the species of edges ; "size": the graph will contain (size + 1) nodes; "m": the number of edges added per novel node; "synchronized": is the graph and the species of vertices and edges synchronized? 
+  * "agents": list of existing node agents; "edges_species": the species of edges; "size": the graph will contain (size + 1) nodes; "m": the number of edges added per novel node. 
   
 ``` 
 graph<yourNodeSpecy,yourEdgeSpecy> graphEpidemio <- generate_barabasi_albert( 
-		yourNodeSpecy, 
+		yourListOfNodes, 
 		yourEdgeSpecy, 
 		3, 
 		5, 
@@ -2077,11 +2077,11 @@ graph<yourNodeSpecy,yourEdgeSpecy> graphEpidemio <- generate_barabasi_albert(
 ``` 
 
     
-  * "agents": list of existing node agents; "edges_species": the species of edges; "size": the graph will contain (size + 1) nodes; "m": the number of edges added per novel node. 
+  * "vertices_specy": the species of vertices; "edges_species": the species of edges ; "size": the graph will contain (size + 1) nodes; "m": the number of edges added per novel node; "synchronized": is the graph and the species of vertices and edges synchronized? 
   
 ``` 
 graph<yourNodeSpecy,yourEdgeSpecy> graphEpidemio <- generate_barabasi_albert( 
-		yourListOfNodes, 
+		yourNodeSpecy, 
 		yourEdgeSpecy, 
 		3, 
 		5, 
@@ -2125,6 +2125,16 @@ graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph(
 ``` 
 
     
+  * "agents": list of existing node agents; "edges_species": the species of edges; "synchronized": is the graph and the species of vertices and edges synchronized? 
+  
+``` 
+graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph( 
+			myListOfNodes, 
+			myEdgeSpecy, 
+		true);
+``` 
+
+    
   * "vertices_specy": the species of vertices; "edges_species": the species of edges; "size": the graph will contain size nodes; "layoutRadius": nodes of the graph will be located on a circle with radius layoutRadius and centered in the environment;"synchronized": is the graph and the species of vertices and edges synchronized? 
   
 ``` 
@@ -2132,16 +2142,6 @@ graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph(
 			myVertexSpecy, 
 			myEdgeSpecy, 
 			10, 25, 
-		true);
-``` 
-
-    
-  * "agents": list of existing node agents; "edges_species": the species of edges; "synchronized": is the graph and the species of vertices and edges synchronized? 
-  
-``` 
-graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph( 
-			myListOfNodes, 
-			myEdgeSpecy, 
 		true);
 ``` 
 
@@ -2180,18 +2180,6 @@ returns a random small-world network (following Watts-Strogatz model).
 The Watts-Strogatz model is a random graph generation model that produces graphs with small-world properties, including short average path lengths and high clustering.A small-world network is a type of graph in which most nodes are not neighbors of one another, but most nodes can be reached from every other by a small number of hops or steps. [From Wikipedia article]The map operand should includes following elements:
 
 #### Special cases:     
-  * "agents": list of existing node agents; "edges_species": the species of edges; "p": probability to "rewire" an edge  (so it must be between 0 and 1, the parameter is often called beta in the literature);"k": the base degree of each node (k must be greater than 2 and even); "synchronized": is the graph and the species of vertices and edges synchronized. 
-  
-``` 
-graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz( 
-			myListOfNodes, 
-			myEdgeSpecy, 
-			0.3, 
-			2, 
-		true);
-``` 
-
-    
   * "vertices_specy": the species of vertices; "edges_species": the species of edges; "size": the graph will contain (size + 1) nodes (size must be greater than k); "p": probability to "rewire" an edge (so it must be between 0 and 1, the parameter is often called beta in the literature); "k": the base degree of each node (k must be greater than 2 and even); "synchronized": is the graph and the species of vertices and edges synchronized. 
   
 ``` 
@@ -2199,6 +2187,18 @@ graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz(
 			myVertexSpecy, 
 			myEdgeSpecy, 
 			2, 
+			0.3, 
+			2, 
+		true);
+``` 
+
+    
+  * "agents": list of existing node agents; "edges_species": the species of edges; "p": probability to "rewire" an edge  (so it must be between 0 and 1, the parameter is often called beta in the literature);"k": the base degree of each node (k must be greater than 2 and even); "synchronized": is the graph and the species of vertices and edges synchronized. 
+  
+``` 
+graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz( 
+			myListOfNodes, 
+			myEdgeSpecy, 
 			0.3, 
 			2, 
 		true);
@@ -2352,7 +2352,6 @@ geometry var0 <- geometry_collection([{0,0}, {0,10}, {10,10}, {10,0}]); // var0 
 
 
 ### `get`
-   Same signification as [read](OperatorsNR#read)
 
 #### Possible uses: 
   * `geometry` **`get`** `string` --->  `unknown`
@@ -3933,8 +3932,8 @@ h,s and b components should be floating-point values between 0.0 and 1.0 and whe
 
 #### Examples: 
 ``` 
-rgb var0 <- hsb (0.0,1.0,1.0); // var0 equals rgb("red") 
-rgb var1 <- hsb (0.5,1.0,1.0,0.0); // var1 equals rgb("cyan",0)
+rgb var0 <- hsb (0.5,1.0,1.0,0.0); // var0 equals rgb("cyan",0) 
+rgb var1 <- hsb (0.0,1.0,1.0); // var1 equals rgb("red")
 ```
       
 
