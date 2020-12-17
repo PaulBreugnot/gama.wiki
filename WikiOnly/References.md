@@ -55,6 +55,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ## PhD theses that use GAMA as modeling/simulation support
 * **Robin Cura**, ["Modéliser des systèmes de peuplement en interdisciplinarité. Co-construction et exploration visuelle d'un modèle de simulation"](https://tel.archives-ouvertes.fr/tel-02944405/document), Université Paris 1 Panthéon-Sorbonne, defended March 6th, 2020.
+* **Alice Micolier**, ["Development of a methodology for a consistent and integrated evaluation of the health, energy and environmental performance of residential building design solutions"](https://tel.archives-ouvertes.fr/tel-03060399/document), Université de Bordeaux, defended December 13th,2019.
 * **Dimitrios Panagiotis Chapizanis**, ["Exposomic analysis: emerging methodologies for environmental exposure measurements"](https://www.didaktorika.gr/eadd/handle/10442/45788?locale=en), Aristotle University of Thessaloniki, 2019.
 * **Julius Bañgate**, ["Multi-Agent Modelling of seismic crisis"](https://www.researchgate.net/publication/341525622_Multi-agent_modelling_of_seismic_crisis), Université Grenoble Alpes, defended December 18th, 2019.
 * **Johan Arcile**, ["Conception, modélisation et vérification formelle d’un système temps-réel d’agents coopératifs Application aux véhicules autonomes communicants"](https://www.biblio.univ-evry.fr/theses/2019/2019SACLE029.pdf), Université Paris-Saclay, defended December 13th, 2019.
