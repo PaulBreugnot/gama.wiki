@@ -83,6 +83,8 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2020
 
+* [Dang-Huu, T., Gaudou, B., Nguyen-Ngoc, D. and Lê, N.C., 2020, November. An agent-based model for mixed traffic in Vietnam based on virtual local lanes. In 2020 12th International Conference on Knowledge and Systems Engineering (KSE) (pp. 147-152). IEEE.](https://doi.org/10.1109/KSE50997.2020.9287400)
+* [Grignard, A., Nguyen-Huu, T., Gaudou, B., Nguyen-Ngoc, D., Brugière, A., Dang-Huu, T., Nghi, H.Q., Khanh, N.T. and Larson, K., 2020, November. CityScope Hanoi: interactive simulation for water management in the Bac Hung Hai irrigation system. In 2020 12th International Conference on Knowledge and Systems Engineering (KSE) (pp. 153-158). IEEE.](https://doi.org/10.1109/KSE50997.2020.9287831)
 * [da Silva Rodrigues, L., Oliveira, S.G.M., Lopez, L.F. and Sichman, J.S., 2019, May. Agent Based Simulation of the Dengue Virus Propagation. In International Workshop on Multi-Agent Systems and Agent-Based Simulation (pp. 100-111). Springer, Cham.](https://link.springer.com/chapter/10.1007/978-3-030-60843-9_8)
 * [Prudhomme, C., Cruz, C. and Cherifi, H., 2020, An Agent based model for the transmission and control of the COVID-19 in Dijon. In Proc. of The 11th Conference on Network Modeling and Analysis MARAMI, October 14 - 15, 2020](http://ceur-ws.org/Vol-2750/paper10.pdf)
 * [Taj, F., Klein, M. and van Halteren, A., 2020, October. An Agent-Based Framework for Persuasive Health Behavior Change Intervention. In International Conference on Health Information Science (pp. 157-168). Springer, Cham.](https://doi.org/10.1007/978-3-030-61951-0_15)
