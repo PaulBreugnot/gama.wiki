@@ -133,6 +133,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2018
 
+* [Alonso, L., Zhang, Y.R., Grignard, A., Noyman, A., Sakai, Y., ElKatsha, M., Doorley, R. and Larson, K., 2018, July. Cityscope: a data-driven interactive simulation tool for urban design. Use case Volpe. In International conference on complex systems (pp. 253-261). Springer, Cham.](https://link.springer.com/chapter/10.1007/978-3-319-96661-8_27)
 * [Sobieraj, J., Nouveliere, L., Hutzler, G. and Klaudel, H., 2018, October. Modélisation du changement de voie de véhicules autonomes à différents niveaux d'abstraction. Journées Francophones sur les Systèmes Multi-Agents 2018 (JFSMA’2018), Oct 2018, Métabief, France. pp.21–30.](https://hal.archives-ouvertes.fr/hal-02062425)
 * [Tsagkis, P. and Photis, Y.N., 2018. Using Gama platform and Urban Atlas Data to predict urban growth. The case of Athens. 13th International Conference of the Hellenic Geographical Society.](http://www.hellenicgeosociety.org/en/system/files/tsagkis_urban_growth_gama_athens.pdf)
 * [Marilleau, N., Lang, C., Giraudoux, P., 2018. Coupling agent-based with equation-based models to study spatially explicit megapopulation dynamics. Ecol. Model. 384, 34–42. https://doi.org/10.1016/j.ecolmodel.2018.06.011](https://www.sciencedirect.com/science/article/pii/S0304380018302163)
