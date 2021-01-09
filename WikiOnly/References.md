@@ -114,6 +114,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 ### 2019
 
 * [Olszewski, R., Pałka, P., Turek, A., Kietlińska, B., Płatkowski, T. and Borkowski, M., 2019. Spatiotemporal Modeling of the Smart City Residents’ Activity with Multi-Agent Systems. Applied Sciences, 9(10), p.2059.](https://doi.org/10.3390/app9102059) 
+* [Larsen, J.B., 2019. Going beyond BDI for agent-based simulation. Journal of Information and Telecommunication, 3(4), pp.446-464.](https://www.tandfonline.com/doi/full/10.1080/24751839.2019.1620024)
 * [Larsen J.B., 2019. Adding Organizational Reasoning to Agent-Based Simulations in GAMA. In: Weyns D., Mascardi V., Ricci A. (eds) Engineering Multi-Agent Systems. EMAS 2018. LNCS, vol 11375. Springer, Cham.](https://doi.org/10.1007/978-3-030-25693-7_13)
 * [Cura R., 2019. « Model Visualization ». In Pumain D. (dir), Geographical Modeling: Cities and Territories, John Wiley & Sons, Ltd, pp. 151‑91.](https://doi.org/10.1002/9781119687290.ch6)
 * [Humann, J. and Pollard, K.A., 2019. Human Factors in the Scalability of Multirobot Operation: A Review and Simulation. In 2019 IEEE International Conference on Systems, Man and Cybernetics (SMC) (pp. 700-707). IEEE.](https://ieeexplore.ieee.org/document/8913876)
