@@ -113,6 +113,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2019
 
+* [Démare, T., Bertelle, C., Dutot, A. and Fournier, D., 2019. Adaptive behavior modeling in logistic systems with agents and dynamic graphs. ACM Transactions on Autonomous and Adaptive Systems (TAAS), 13(3), pp.1-25.](https://dl.acm.org/doi/fullHtml/10.1145/3313799)
 * [Olszewski, R., Pałka, P., Turek, A., Kietlińska, B., Płatkowski, T. and Borkowski, M., 2019. Spatiotemporal Modeling of the Smart City Residents’ Activity with Multi-Agent Systems. Applied Sciences, 9(10), p.2059.](https://doi.org/10.3390/app9102059) 
 * [Larsen, J.B., 2019. Going beyond BDI for agent-based simulation. Journal of Information and Telecommunication, 3(4), pp.446-464.](https://www.tandfonline.com/doi/full/10.1080/24751839.2019.1620024)
 * [Larsen J.B., 2019. Adding Organizational Reasoning to Agent-Based Simulations in GAMA. In: Weyns D., Mascardi V., Ricci A. (eds) Engineering Multi-Agent Systems. EMAS 2018. LNCS, vol 11375. Springer, Cham.](https://doi.org/10.1007/978-3-030-25693-7_13)
