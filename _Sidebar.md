@@ -144,7 +144,7 @@
 ## [Projects using GAMA](Projects)
 
 ## [Training Session](TrainingSession)
-1. Coding Camp
+1. [Coding Camp](CodingCamp)
   1. [Reorganization](Event__CC15_Reorganization)
 
 ## [Events](Events)
