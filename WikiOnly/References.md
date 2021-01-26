@@ -78,6 +78,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2021
 
+* [Catarino, R., Therond, O., Berthomier, J., Miara, M., Mérot, E., Misslin, R., Vanhove, P., Villerd, J. and Angevin, F., 2021. Fostering local crop-livestock integration via legume exchanges using an innovative integrated assessment and modelling approach based on the MAELIA platform. Agricultural Systems, 189, p.103066.](https://doi.org/10.1016/j.ecolmodel.2021.109455)
 * [Chapizanis, D., Karakitsios, S., Gotti, A. and Sarigiannis, D.A., 2021. Assessing personal exposure using Agent Based Modelling informed by sensors technology. Environmental Research, Volume 192, p.110141.](https://doi.org/10.1016/j.envres.2020.110141)
 * [Hutzler G., Klaudel H., Sali A. (2021) Filtering Distributed Information to Build a Plausible Scene for Autonomous and Connected Vehicles. In: Dong Y., Herrera-Viedma E., Matsui K., Omatsu S., González Briones A., Rodríguez González S. (eds) Distributed Computing and Artificial Intelligence, 17th International Conference. DCAI 2020. Advances in Intelligent Systems and Computing, vol 1237. Springer, Cham.](https://doi.org/10.1007/978-3-030-53036-5_10)
 
