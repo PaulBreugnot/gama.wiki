@@ -83,6 +83,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2020
 
+* [Barthelemy, J., Amirghasemi, M., Arshad, B., Fay, C., Forehead, H., Hutchison, N., Iqbal, U., Li, Y., Qian, Y. and Perez, P., 2020. Problem-Driven and Technology-Enabled Solutions for Safer Communities: The case of stormwater management in the Illawarra-Shoalhaven region (NSW, Australia). Handbook of Smart Cities, pp.1-28.](https://doi.org/10.1007/978-3-030-15145-4_68-1)
 * [Zhong, J. and Hattori, H., 2020. Generation of Traffic Flows in Multi-Agent Traffic Simulation with Agent Behavior Model based on Deep Reinforcement Learning. arXiv preprint arXiv:2101.03230.](https://arxiv.org/pdf/2101.03230.pdf)
 * [Dang-Huu, T., Gaudou, B., Nguyen-Ngoc, D. and Lê, N.C., 2020, November. An agent-based model for mixed traffic in Vietnam based on virtual local lanes. In 2020 12th International Conference on Knowledge and Systems Engineering (KSE) (pp. 147-152). IEEE.](https://doi.org/10.1109/KSE50997.2020.9287400)
 * [Grignard, A., Nguyen-Huu, T., Gaudou, B., Nguyen-Ngoc, D., Brugière, A., Dang-Huu, T., Nghi, H.Q., Khanh, N.T. and Larson, K., 2020, November. CityScope Hanoi: interactive simulation for water management in the Bac Hung Hai irrigation system. In 2020 12th International Conference on Knowledge and Systems Engineering (KSE) (pp. 153-158). IEEE.](https://doi.org/10.1109/KSE50997.2020.9287831)
