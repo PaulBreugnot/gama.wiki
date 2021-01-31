@@ -78,6 +78,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2021
 
+* [Salze, P., Sajous, P. and Bertelle, C., 2021. EM3: A Model to Explore the Effects of Ecomobility Policies on an Urban Area. In Complex Systems, Smart Territories and Mobility (pp. 233-256). Springer, Cham.](https://doi.org/10.1007/978-3-030-59302-5_13)
 * [Zaatour, W., Marilleau, N., Giraudoux, P., Martiny, N., Amara, A.B.H. and Miled, S.B., 2021. An agent-based model of a cutaneous leishmaniasis reservoir host, Meriones shawi. Ecological Modelling, 443, p.109455.](https://doi.org/10.1016/j.ecolmodel.2021.109455)
 * [Catarino, R., Therond, O., Berthomier, J., Miara, M., Mérot, E., Misslin, R., Vanhove, P., Villerd, J. and Angevin, F., 2021. Fostering local crop-livestock integration via legume exchanges using an innovative integrated assessment and modelling approach based on the MAELIA platform. Agricultural Systems, 189, p.103066.](https://doi.org/10.1016/j.ecolmodel.2021.109455)
 * [Chapizanis, D., Karakitsios, S., Gotti, A. and Sarigiannis, D.A., 2021. Assessing personal exposure using Agent Based Modelling informed by sensors technology. Environmental Research, Volume 192, p.110141.](https://doi.org/10.1016/j.envres.2020.110141)
