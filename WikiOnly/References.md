@@ -88,6 +88,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2020
 
+* [Callejas, E., Inostrosa-Psijas, A., Moreno, F., Oyarzún, M. and Carvajal-Schiaffino, R., 2020, November. COVID-19 Transmission During a Tsunami Evacuation in a Lockdown City. In 2020 39th International Conference of the Chilean Computer Science Society (SCCC) (pp. 1-8). IEEE.](https://doi.org/10.1109/SCCC51225.2020.9281149)
 * [Barthelemy, J., Amirghasemi, M., Arshad, B., Fay, C., Forehead, H., Hutchison, N., Iqbal, U., Li, Y., Qian, Y. and Perez, P., 2020. Problem-Driven and Technology-Enabled Solutions for Safer Communities: The case of stormwater management in the Illawarra-Shoalhaven region (NSW, Australia). Handbook of Smart Cities, pp.1-28.](https://doi.org/10.1007/978-3-030-15145-4_68-1)
 * [Zhong, J. and Hattori, H., 2020. Generation of Traffic Flows in Multi-Agent Traffic Simulation with Agent Behavior Model based on Deep Reinforcement Learning. arXiv preprint arXiv:2101.03230.](https://arxiv.org/pdf/2101.03230.pdf)
 * [Dang-Huu, T., Gaudou, B., Nguyen-Ngoc, D. and Lê, N.C., 2020, November. An agent-based model for mixed traffic in Vietnam based on virtual local lanes. In 2020 12th International Conference on Knowledge and Systems Engineering (KSE) (pp. 147-152). IEEE.](https://doi.org/10.1109/KSE50997.2020.9287400)
