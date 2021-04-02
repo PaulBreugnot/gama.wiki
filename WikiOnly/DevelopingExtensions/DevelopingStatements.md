@@ -114,21 +114,21 @@ public SingleStatementExample(final IDescription desc) {
   * the **method privateExecuteIn**: this method is executed each time the statement is called in the model.
 ```
 protected Object privateExecuteIn(IScope scope) throws GamaRuntimeException { 
-	IAgent agent = stack.getAgentScope();
+	IAgent agent = scope.getAgent();
 	String nameStr = null;
-	if ( agent != null && !agent.dead() ) {
-		nameStr = Cast.asString(stack, name.value(stack));
-		if ( nameStr == null ) {
+	if (agent != null && !agent.dead()) {
+		nameStr = Cast.asString(scope, name.value(scope));
+		if (nameStr == null) {
 			nameStr = "nil";
 		}
-		GuiUtils.informConsole(nameStr);
+		scope.getGui().getConsole().informConsole(nameStr, scope.getRoot());
 	}
 	return nameStr;
 }  
 ```
 The variable `scope` of type `IScope` can be used to:
 
-  * get the current agent with: `scope.getAgentScope()`
+  * get the current agent with: `scope.getAgent()`
   * evaluate an expression in the current scope: `Cast.asString(scope, message.value(scope))`
 
 
