@@ -22,45 +22,52 @@ The class representing the data structure is a Java class annotated by:
 
   * a [@vars](DevelopingIndexAnnotations#@vars) annotation to describe the attributes of a complex type. The `@vars` annotation contains a set of `@variable` elements.
 ```
-@vars ({ @variable (
-		name = IKeyword.COLOR_RED,
+@vars ({ 
+    @variable (
+		name = "red",
 		type = IType.INT,
 		doc = { @doc ("Returns the red component of the color (between 0 and 255)") }),
 	@variable (
-		name = IKeyword.COLOR_GREEN,
+		name = "green",
 		type = IType.INT,
 		doc = { @doc ("Returns the green component of the color (between 0 and 255)") }),
 	@variable (
-		name = IKeyword.COLOR_BLUE,
+		name = "blue",
 		type = IType.INT,
 		doc = { @doc ("Returns the blue component of the color (between 0 and 255)") }),
-	@variable (
-		name = IKeyword.ALPHA,
-		type = IType.INT,
-		doc = { @doc ("Returns the alpha component (transparency) of the color (between 0 for transparent and 255 for opaque)") }),
-	@variable (
-		name = IKeyword.BRIGHTER,
-		type = IType.COLOR,
-		doc = { @doc ("Returns a lighter color (with increased luminance)") }),
-	@variable (
-		name = IKeyword.DARKER,
-		type = IType.COLOR,
-		doc = { @doc ("Returns a darker color (with decreased luminance)") }) })
-public class GamaColor extends Color implements IValue, Comparable<Color> {
+})
 ```
 
-It can contain setter and/or getter for each of its attributes. Setters and getters are methods annotated by the [@getter](DevelopingIndexAnnotations#@getter) or [@setter](DevelopingIndexAnnotations#@setter) annotations.
+It is recommended that this class implements the `IValue` interface. It provides a clean way to give a string representation of the type and thus eases good serialization of the object. You will need to implement the `stringValue` method:
 ```
-@getter(IKeyword.COLOR_RED)
-public Integer red() {
-	return super.getRed();
+public class GamaColor implements IValue {
+	@Override
+	public String stringValue(IScope scope) throws GamaRuntimeException {
+		...
+	}
 }
 ```
 
-In addition, it is recommended that this class implements the `IValue` interface. It provides a clean way to give a string representation of the type and thus eases good serialization of the object.
-To this purpose the following method needs to be implemented:
+You should also have some class attributes that correspond to your custom data type's attributes
 ```
-public abstract String stringValue(IScope scope) throws GamaRuntimeException;
+public class GamaColor implements IValue {
+	private int red;
+    private int green;
+    private int blue;
+    ...
+}
+```
+and then you can create setters and/or getters for each of the attributes. Setters and getters are methods annotated by the [@getter](DevelopingIndexAnnotations#@getter) or [@setter](DevelopingIndexAnnotations#@setter) annotations.
+```
+@getter("red")
+public Integer getRed() {
+	return this.red;
+}
+
+@setter("red")
+public void setRed(int red) {
+	this.red = red;
+}
 ```
 
 ## The type file
