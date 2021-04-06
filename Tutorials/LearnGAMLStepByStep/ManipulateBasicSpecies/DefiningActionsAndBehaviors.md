@@ -71,12 +71,14 @@ do my_action argA: 5 argB: 5.1;
 do my_action (5,5.1);
 ```
 
-We invite you to promote the second writing. 
+We encourage you to use the second way. 
 
 To catch the returned value, you have to skip the `do` statement, and store the value directly in a temporary variable:
 
 ```
 int var1 <- my_action(5,5.1);
+// or
+int var1 <- my_action(argA: 5, argB: 5.1);
 ```
 
 ## Behavior
