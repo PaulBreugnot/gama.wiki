@@ -78,6 +78,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2021
 
+* [Taillandier, P., Salliou, N. and Thomopoulos, R., 2021. Introducing the Argumentation Framework Within Agent-Based Models to Better Simulate Agents' Cognition in Opinion Dynamics: Application to Vegetarian Diet Diffusion. Journal of Artificial Societies and Social Simulation, 24(2).](http://jasss.soc.surrey.ac.uk/24/2/6.html)
 * [Kaziyeva, D., Loidl, M. and Wallentin, G., 2021. Simulating Spatio-Temporal Patterns of Bicycle Flows with an Agent-Based Model. ISPRS International Journal of Geo-Information, 10(2), p.88.](https://www.mdpi.com/2220-9964/10/2/88)
 * [Ramos Corchado, F.F., López Fraga, A.C., Salazar Salazar, R., Ramos Corchado, M.A. and Begovich Mendoza, O., 2021. Cognitive Pervasive Service Composition Applied to Predatory Crime Deterrence. Applied Sciences, 11(4), p.1803.](https://www.mdpi.com/2076-3417/11/4/1803)
 * [Salze, P., Sajous, P. and Bertelle, C., 2021. EM3: A Model to Explore the Effects of Ecomobility Policies on an Urban Area. In Complex Systems, Smart Territories and Mobility (pp. 233-256). Springer, Cham.](https://doi.org/10.1007/978-3-030-59302-5_13)
