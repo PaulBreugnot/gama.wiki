@@ -36,7 +36,7 @@ Experiments are also a kind of species. They can thus have variables and behavio
 
 ### Exploration
 
-The aim here is to explore the impact of one parameter over the simulations' result. We keep the same indicator. We add the `parameter` to explore the `experiment` and specify the possible it can take with either the `among` facet or the combination of `min`, `max` and `step` facets.
+The aim here is to explore the impact of one parameter over the simulations' results. We keep the same indicator. We add the `parameter` to explore the `experiment` and specify the possibility it can take with either the `among` facet or the combination of `min`, `max`, and `step` facets.
 
 ```
 experiment explore_model type: batch until: time > 2#h repeat: 2 {
@@ -45,13 +45,13 @@ experiment explore_model type: batch until: time > 2#h repeat: 2 {
     reflex save_results {
 	ask simulations {
 	    write "proba_leave: " + proba_leave + " infected_rate: " + self.infected_rate;
-	    save [proba_leave, self.infected_rate] type: csv to:"results.csv";
+	    save [proba_leave, self.infected_rate] type: csv to:"results.csv" rewrite: (int(self) = 0) ? true : false header: true ;
 	}
     }
 }
 ```
 
-In order to do a deeper investigation, in particular with an external tool, it could be useful to save the values in a file. To this purpose, we use the [`save` statement](Statements#save). In our example, we save a list of values in the csv file (`type: csv`) specified in the `to` facet.
+In order to do a deeper investigation, in particular with an external tool, it could be useful to save the values in a file. For this purpose, we use the [`save` statement](Statements#save). In our example, we save a list of values in the csv file (`type: csv`) specified in the `to` facet.
 
 
 ### Calibration
@@ -210,7 +210,7 @@ experiment explore_model type: batch until: time > 2#h repeat: 2 {
     reflex save_results {
         ask simulations {
             write "proba_leave: " + proba_leave + " infected_rate: " + self.infected_rate;
-            save [proba_leave, self.infected_rate] type: csv to:"results.csv";
+            save [proba_leave, self.infected_rate]  type: csv to:"results.csv" rewrite: (int(self) = 0) ? true : false header: true ;
         }
     }
 }
