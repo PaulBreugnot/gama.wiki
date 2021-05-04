@@ -71,6 +71,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 ## Master theses that use GAMA as modeling/simulation support
 
 ### 2020
+* [Claerhoudt, X. "How opinion leaders can manipulate opinion dynamics in hierarchical social networks", Master's thesis, Ghent University, 2020.](https://libstore.ugent.be/fulltxt/RUG01/002/945/717/RUG01-002945717_2021_0001_AC.pdf)
 * [Doelman, V. J. "An agent-based approach to the assessment of carrying capacity in Amsterdam", Master's thesis, GIMA program, Utrecht University, 2020.](https://dspace.library.uu.nl/bitstream/handle/1874/399964/Thesis_Vince_Doelman.pdf)
 * [de Maat, N.B., 2020. "Improving traffic system performance by combining tolling and intention-based prediction: an agent-based model", Master's thesis, GIMA program, Utrecht University, 2020.](http://dspace.library.uu.nl/bitstream/handle/1874/399960/Nino_de_Maat_final_thesis.pdf)
 
