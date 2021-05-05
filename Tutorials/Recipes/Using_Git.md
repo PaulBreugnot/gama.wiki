@@ -1,5 +1,14 @@
-
 # Using Git from GAMA to version and share models
+
+## Install the Git client [Tested on the GAMA 1.8.2]
+
+The Git client for GAMA needs to be installed as an external plugin.
+1. Help > Install new plugins...
+2. Add the following address in the text field "Work with": `https://download.eclipse.org/egit/updates`. (press Enter key)
+3. In the available plugins to install, choose `Git integration for Eclipse` > `Git integration for Eclipse`
+4. Click on the Next button and follow the instructions (GAMA will be relaunched).
+
+## Open the Git view
 
 To use Git in GAMA select Views -> Other... -> Show View -> Other... 
 
@@ -7,7 +16,7 @@ In the Show view window that appears select Git -> Git Repositories and click on
 
 ![Show View Window](resources/images/recipes/gitWithGama/ShowViewWindow.png)
 
-## Creating Local Repository
+## Create a Local Repository
 
 With Git you can easily create local repositories to version your work locally. First, you have to create a GAMA project (e.g ***GitNewProject***) that you want to share via your local repository. 
 
@@ -54,7 +63,7 @@ After changing files in your project, a “>” sign will appear right after the
 
 If you want to commit the changes to your repository, right click the project (or the files you want to commit) and select Team -> Commit… . Enter a commit message and click Commit to commit the selected files to your repository. 
 
-## Adding Files
+## Add Files
 
 To add a new file to the repository, you need to create it in your shared GAMA project first. Then, the new file will appear with a question mark.
 
@@ -64,7 +73,7 @@ Right click it and navigate to Team -> Add to Index. The question mark will turn
 
 ![Commit new added file](resources/images/recipes/gitWithGama/AddedFileCommitGit.png)
 
-## Reverting Changes
+## Revert Changes
 
 If you want to revert any changes, there are two options. You can compare each file you want to revert with the HEAD revision (or the index, or the previous version) and undo some or all changes done. Second, you can hard reset your project, causing any changes to be reverted.
 
@@ -80,7 +89,7 @@ To reset all changes made to your project, right click the project node and navi
 
 ![Revert by Reset](resources/images/recipes/gitWithGama/ResetGit.png)
 
-## Cloning Repositories
+## Clone Repositories
 
 To checkout a remote project, you will have to clone its repository first. Open the GAMA Import wizard: right click the User models node -> Import... -> Other...
 
@@ -121,7 +130,7 @@ The projects should now appear in the Models Explorer. (Note the repository symb
 ![Imported projects](resources/images/recipes/gitWithGama/ImportedProjectsGit.png)
 
 
-## Creating Branches
+## Create Branches
 
 To create a new branch in your repository, right click your project and navigate to Team -> Switch to -> New Branch… from the context menu. Select the branch you want to create a new branch from, hit New branch and enter a name for the new branch.
 
