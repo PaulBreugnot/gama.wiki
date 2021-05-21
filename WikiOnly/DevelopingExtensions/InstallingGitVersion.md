@@ -30,7 +30,7 @@ The source is to be downloaded from GitHub in two steps: by creating a local clo
     * Other fields will be automatically filled in.
 ![Source GIT repository](resources/images/developpingExtension/GIT_source_git_repository.png)    
   * In **Branch Selection** windows, 
-    * check the `GAMA_1.8.2` branch 
+    * check the `GAMA_1.8.2` branch (and `master` if you want to have both)
     * Next
 
 ![Git branch selection](resources/images/developpingExtension/GIT_branch_selection.png)
