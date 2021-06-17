@@ -929,16 +929,14 @@ float var10 <- 2.5 * 2; // var10 equals 5.0
   * **`+`** (`geometry` , `float`) --->  `geometry`
   * `int` **`+`** `int` --->  `int`
   * **`+`** (`int` , `int`) --->  `int`
-  * `string` **`+`** `unknown` --->  `string`
-  * **`+`** (`string` , `unknown`) --->  `string`
+  * `string` **`+`** `string` --->  `string`
+  * **`+`** (`string` , `string`) --->  `string`
   * `float` **`+`** `matrix` --->  `matrix`
   * **`+`** (`float` , `matrix`) --->  `matrix`
   * `date` **`+`** `int` --->  `date`
   * **`+`** (`date` , `int`) --->  `date`
   * `float` **`+`** `int` --->  `float`
   * **`+`** (`float` , `int`) --->  `float`
-  * `string` **`+`** `string` --->  `string`
-  * **`+`** (`string` , `string`) --->  `string`
   * `float` **`+`** `float` --->  `float`
   * **`+`** (`float` , `float`) --->  `float`
   * `date` **`+`** `float` --->  `date`
@@ -951,6 +949,8 @@ float var10 <- 2.5 * 2; // var10 equals 5.0
   * **`+`** (`matrix<unknown>` , `float`) --->  `matrix`
   * `container` **`+`** `container` --->  `container`
   * **`+`** (`container` , `container`) --->  `container`
+  * `string` **`+`** `unknown` --->  `string`
+  * **`+`** (`string` , `unknown`) --->  `string`
   * `rgb` **`+`** `int` --->  `rgb`
   * **`+`** (`rgb` , `int`) --->  `rgb`
   * `map` **`+`** `map` --->  `map`
@@ -1002,10 +1002,10 @@ int var12 <- 1 + 1; // var12 equals 2
 ``` 
 
     
-  * if the left-hand operand is a string, returns the concatenation of the two operands (the left-hand one beind casted into a string) 
+  * if the left-hand and right-hand operand are a string, returns the concatenation of the two operands 
   
 ``` 
-string var13 <- "hello " + 12; // var13 equals "hello 12"
+string var13 <- "hello " + "World"; // var13 equals "hello World"
 ``` 
 
     
@@ -1016,32 +1016,32 @@ date var14 <- date('2000-01-01') + 86400; // var14 equals date('2000-01-02')
 ``` 
 
     
-  * if the left-hand and right-hand operand are a string, returns the concatenation of the two operands 
-  
-``` 
-string var15 <- "hello " + "World"; // var15 equals "hello World"
-``` 
-
-    
   * if the left-hand operand is a point and the right-hand a number, returns a new point with each coordinate as the sum of the operand coordinate with this number. 
   
 ``` 
-point var16 <- {1, 2} + 4.5; // var16 equals {5.5, 6.5,4.5}
+point var15 <- {1, 2} + 4.5; // var15 equals {5.5, 6.5,4.5}
 ``` 
 
     
   * if one operand is a matrix and the other a number (float or int), performs a normal arithmetic sum of the number with each element of the matrix (results are float if the number is a float. 
   
 ``` 
-matrix var17 <- 3.5 + matrix([[2,5],[3,4]]); // var17 equals matrix([[5.5,8.5],[6.5,7.5]])
+matrix var16 <- 3.5 + matrix([[2,5],[3,4]]); // var16 equals matrix([[5.5,8.5],[6.5,7.5]])
 ``` 
 
     
   * if both operands are list, +returns the concatenation of both lists. 
   
 ``` 
-list<int> var18 <- [1,2,3,4,5,6] + [2,4,9]; // var18 equals [1,2,3,4,5,6,2,4,9] 
-list<int> var19 <- [1,2,3,4,5,6] + [0,8]; // var19 equals [1,2,3,4,5,6,0,8]
+list<int> var17 <- [1,2,3,4,5,6] + [2,4,9]; // var17 equals [1,2,3,4,5,6,2,4,9] 
+list<int> var18 <- [1,2,3,4,5,6] + [0,8]; // var18 equals [1,2,3,4,5,6,0,8]
+``` 
+
+    
+  * if the left-hand operand is a string, returns the concatenation of the two operands (the left-hand one beind casted into a string) 
+  
+``` 
+string var19 <- "hello " + 12; // var19 equals "hello 12"
 ``` 
 
     
