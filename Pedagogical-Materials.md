@@ -4,7 +4,7 @@
 A set of exercices for your first step to algorithms using the graphical tool Scratch: [PDF](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/InitiationtoAlgorithmicswithScratch.pdf?attredirects=0&d=1).
 
 ## Memo GAML
-A summary of the organization of a GAML model, its main parts and the main keywords, statements: [PDF](resources/other/PedagogicalMaterial/1.8.2/MementoAlgoGAML v1.8.2.pdf).
+A summary of the organization of a GAML model, its main parts and the main keywords, statements: [PDF](resources/other/PedagogicalMaterial/1.8.2/MementoAlgoGAMLv1.8.2.pdf).
 
 ## Exercice (*): Firefly synchronization
 From UML diagram, implement a GAMA model.
