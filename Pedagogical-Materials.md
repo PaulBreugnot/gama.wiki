@@ -1,10 +1,17 @@
 # Some pedagogical materials
 
 ## Initiation to algorithms with Scratch
-A set of exercices for your first step to algorithms using the graphical tool Scratch: [PDF](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/InitiationtoAlgorithmicswithScratch.pdf?attredirects=0&d=1).
+A set of exercises for your first step to algorithms using the graphical tool Scratch: [PDF](resources/other/PedagogicalMaterial/InitiationtoAlgorithmicswithScratch.pdf).
 
 ## Memo GAML
-A summary of the organization of a GAML model, its main parts and the main keywords, statements: [PDF](resources/other/PedagogicalMaterial/1.8.2/MementoAlgoGAMLv1.8.2.pdf).
+A summary of the organization of a GAML model, its main parts, and the main keywords, statements: [PDF](resources/other/PedagogicalMaterial/1.8.2/MementoAlgoGAMLv1.8.2.pdf).
+
+## First Exercices (*)
+A set of exercises going from the building of simple models (opinion diffusion) to training exercises about specific modeling aspects (iterators on containers, scheduling...)
+* **Keywords:** grid, displays, plot, containers, iterators, scheduling.
+* **Subject:** [PDF](resources/other/PedagogicalMaterial/1.8.2/PedagogicalMaterials-Exercices-GAMAv1.8.2.pdf)
+* **A model:** [gaml files](resources/other/PedagogicalMaterial/1.8.2/PedagogicalMaterials-Exercices-GAMAv1.8.2.zip)
+
 
 ## Exercice (*): Firefly synchronization
 From UML diagram, implement a GAMA model.
