@@ -14,6 +14,7 @@ This is a set of slides used to introduce GAMA in a practical way to master stud
  3. [A modeling process cycle](resources/other/PedagogicalMaterial/Courses/3-Modeling_process.pdf)
  4. [First steps in GAMA with the Schelling model](resources/other/PedagogicalMaterial/Courses/4-Schelling_model.pdf)
  5. [Introduction of grids in GAMA models with the ChouChevLoup model](resources/other/PedagogicalMaterial/Courses/5-ChouchevLoup.pdf)
+    * **Data file:** [Environment asc file](resources/other/PedagogicalMaterial/Courses/Data/hab10.asc)
  6. [Introduction of GIS data in GAMA models, using a traffic model](resources/other/PedagogicalMaterial/Courses/6-Traffic_model.pdf)
  7. [Application exercise: Evacuation of the Phuc Xa district of Hanoi](resources/other/PedagogicalMaterial/Courses/7-Exercice_model-Evacuation_of_Phuc_Xa.pdf)
 
