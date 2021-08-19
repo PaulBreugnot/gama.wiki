@@ -8,6 +8,7 @@ A summary of the organization of a GAML model, its main parts, and the main keyw
 
 ## Class materials
 This is a set of slides used to introduce GAMA in a practical way to master students in Computer Science. (Only PDF files are provided as the sources can be very heavy. Do not hesitate to ask them if needed).
+
 1. [Introduction to Agent-Based Modeling and simulation](resources/other/PedagogicalMaterial/Courses/1-Intro_ABMS.pdf)
 2. [Introduction to the GAMA Platform](resources/other/PedagogicalMaterial/Courses/2-Intro_GAMA.pdf)
 3. [A modeling process cycle](resources/other/PedagogicalMaterial/Courses/3-Modeling_process.pdf)
