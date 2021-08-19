@@ -59,7 +59,7 @@ Implement the segregation Schelling model on an environment (either a grid or a 
 
 * **Keywords:** grid, GIS data, displays, plot, Graphical modeling, Schelling model.
 * **Subject:** [PDF](resources/other/PedagogicalMaterial/1.8.2/Exercice-Schelling/MISSABMS_2014-Schelling.pdf)
-* **Data file:** [Environment asc file](resources/other/PedagogicalMaterial/1.8.2/Exercice-Schelling/buildings.zip)
+* **Data file:** [Environment files](resources/other/PedagogicalMaterial/1.8.2/Exercice-Schelling/buildings.zip)
 * **A correction:** [gaml file](resources/other/PedagogicalMaterial/1.8.2/Exercice-Schelling/Exercice-Schelling.zip)
 
 
@@ -67,7 +67,7 @@ Implement the segregation Schelling model on an environment (either a grid or a 
 
 * **Keywords:** GIS data, graph, skills, moving skill, displays, plot, mobility model.
 * **Subject:** [PDF](resources/other/PedagogicalMaterial/1.8.2/Exercice-Traffic/MISSABMS2014-Traffic.pdf)
-* **Data file:** [Environment asc file](resources/other/PedagogicalMaterial/1.8.2/Exercice-Traffic/Datafiles.zip)
+* **Data file:** [Environment files](resources/other/PedagogicalMaterial/1.8.2/Exercice-Traffic/Datafiles.zip)
 * **A correction:** [gaml file](resources/other/PedagogicalMaterial/1.8.2/Exercice-Traffic/Exercice-Traffic.zip)
 
 
