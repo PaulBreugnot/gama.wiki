@@ -9,14 +9,18 @@ A summary of the organization of a GAML model, its main parts, and the main keyw
 ## Class materials
 This is a set of slides used to introduce GAMA in a practical way to master students in Computer Science. (Only PDF files are provided as the sources can be very heavy. Do not hesitate to ask them if needed).
 
- 1. [Introduction to Agent-Based Modeling and simulation](resources/other/PedagogicalMaterial/Courses/1-Intro_ABMS.pdf)
- 2. [Introduction to the GAMA Platform](resources/other/PedagogicalMaterial/Courses/2-Intro_GAMA.pdf)
- 3. [A modeling process cycle](resources/other/PedagogicalMaterial/Courses/3-Modeling_process.pdf)
- 4. [First steps in GAMA with the Schelling model](resources/other/PedagogicalMaterial/Courses/4-Schelling_model.pdf)
- 5. [Introduction of grids in GAMA models with the ChouChevLoup model](resources/other/PedagogicalMaterial/Courses/5-ChouchevLoup.pdf)
+1. [Introduction to Agent-Based Modeling and simulation](resources/other/PedagogicalMaterial/Courses/1-Intro_ABMS.pdf)  
+2. [Introduction to the GAMA Platform](resources/other/PedagogicalMaterial/Courses/2-Intro_GAMA.pdf)
+3. [A modeling process cycle](resources/other/PedagogicalMaterial/Courses/3-Modeling_process.pdf)
+4. [First steps in GAMA with the Schelling model](resources/other/PedagogicalMaterial/Courses/4-Schelling_model.pdf)
+    * **A correction:** [gama project](resources/other/PedagogicalMaterial/Courses/Models/Course-Exercice-Schelling.zip)
+5. [Introduction of grids in GAMA models with the ChouChevLoup model](resources/other/PedagogicalMaterial/Courses/5-ChouchevLoup.pdf)
     * **Data file:** [Environment asc file](resources/other/PedagogicalMaterial/Courses/Data/hab10.asc)
- 6. [Introduction of GIS data in GAMA models, using a traffic model](resources/other/PedagogicalMaterial/Courses/6-Traffic_model.pdf)
- 7. [Application exercise: Evacuation of the Phuc Xa district of Hanoi](resources/other/PedagogicalMaterial/Courses/7-Exercice_model-Evacuation_of_Phuc_Xa.pdf)
+6. [Introduction of GIS data in GAMA models, using a traffic model](resources/other/PedagogicalMaterial/Courses/6-Traffic_model.pdf)
+    * **Data files:** [Environment asc file](resources/other/PedagogicalMaterial/Courses/Data/DataTraffic.zip)
+    * **A correction:** [gama project](resources/other/PedagogicalMaterial/Courses/Models/Course-Exercice-Traffic.zip)
+7. [Application exercise: Evacuation of the Phuc Xa district of Hanoi](resources/other/PedagogicalMaterial/Courses/7-Exercice_model-Evacuation_of_Phuc_Xa.pdf)
+    * **Data files:** [Environment asc file](resources/other/PedagogicalMaterial/Courses/Data/DataPhucXa.zip)
 
 ## First Exercices (*)
 A set of exercises going from the building of simple models (opinion diffusion) to training exercises about specific modeling aspects (iterators on containers, scheduling...)
