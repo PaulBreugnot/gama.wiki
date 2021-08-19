@@ -31,23 +31,23 @@ From UML diagram, implement a GAMA model simulating the synchronization of firef
 * **Subject:** [PDF](resources/other/PedagogicalMaterial/1.8.2/Exercice-FireFly/Fireflies-Subject.pdf)
 * **A correction:** [gaml file](resources/other/PedagogicalMaterial/1.8.2/Exercice-FireFly/luciole_on_grid.gaml)
 
+
 ## Exercice (*): Firefighter model
 Implement the model given in the model description file. The guide file helps you to separate the implementation of the structure of the model, its initialization, its dynamics, and ways to visualize it.
 
 * **Keywords:** grid, inheritance, displays, plot, 3D.
 * **Model description**: [PDF](resources/other/PedagogicalMaterial/1.8.2/Exercice-Firefighter/Firefighter-Model-description.pdf)
 * **Guide:** [PDF](resources/other/PedagogicalMaterial/1.8.2/Exercice-Firefighter/Firefighter-Guide.pdf)
-* **A model:** [gaml file](resources/other/PedagogicalMaterial/1.8.2/Exercice-Firefighter/Exercice-Firefighters.zip)
+* **A correction:** [gaml file](resources/other/PedagogicalMaterial/1.8.2/Exercice-Firefighter/Exercice-Firefighters.zip)
 
 
 ## Exercice (**): Wolves, Goats, Cabbages model
-Implement the model given in the model description file. The detailed subject divides the model in 3 steps and contains helps and advices to implement the model.
+Implement an extended version of the Prey-Predator model. It allows you to manipulate grids and inheritance.
 
 * **Keywords:** grid, inheritance, displays, plot, prey-predator model.
-* **Model description**: [PDF](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/Firefighter - Model description.pdf?attredirects=0&d=1)
-* **Detailed subject:** [PDF](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/Coding Practice - subject with notes.pdf?attredirects=0&d=1), [Word](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/Coding Practice - subject with notes.docx?attredirects=0&d=1)
-* **Guide:** [PDF](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/Coding Practice.pptx.pdf?attredirects=0&d=1), [PPTX](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/Coding Practice.pptx.pptx?attredirects=0&d=1)
-* **A model:** [gaml file](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/Wolves-Goat-Cabbages.zip?attredirects=0&d=1)
+* **Detailed model description:** [PDF](resources/other/PedagogicalMaterial/1.8.2/Exercice-ChouChevLoup/ChouchevLoup-DetailledDescription.pdf)
+* **Data file:** [Environment asc file](resources/other/PedagogicalMaterial/1.8.2/Exercice-ChouChevLoup/hab10.asc)
+* **A correction:** [gaml file](resources/other/PedagogicalMaterial/1.8.2/Exercice-ChouChevLoup/Exercice-ChouChevLoup.zip)
 
 ## Exercice (**): Schelling model
 
