@@ -62,8 +62,10 @@ Implement an extended version of the Prey-Predator model. It allows you to manip
 * **Subject:** [PDF](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/MISS ABMS 2014 - Traffic.pdf?attredirects=0&d=1), [Keynote](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/MISS ABMS 2014 - Traffic.key?attredirects=0&d=1), [PPTX](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/MISS ABMS 2014 - Traffic.pptx?attredirects=0&d=1)
 * **A model:** [gaml file](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/traffic.zip?attredirects=0&d=1)
 
-## Exercice (***): Shortest path on grid by distance diffusion
+## Exercice (***): Shortest path on a grid by distance diffusion
+
+An algorithm-oriented exercise to compute shortest paths on a grid.
 
 * **Keywords:** grid, move, displays, diffusion model, algorithm.
-* **Subject:** [PDF](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/Shortest Path on Grid by diffusion.pdf?attredirects=0&d=1), [Word](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/Shortest Path on Grid by diffusion.docx?attredirects=0&d=1)
-* **A model:** [gaml file](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/Exo-ShortestPathDiffusion.zip?attredirects=0&d=1)
+* **Subject:** [PDF](resources/other/PedagogicalMaterial/1.8.2/Exercice-ShortestPathDiffusion/Shortest_Path_on_Grid_by_diffusion.pdf)
+* **A model:** [gaml file](resources/other/PedagogicalMaterial/1.8.2/Exercice-ShortestPathDiffusion/Exercice-ShortestPathDiffusion.zip)
