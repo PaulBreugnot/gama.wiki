@@ -54,15 +54,18 @@ Implement an extended version of the Prey-Predator model. It allows you to manip
 Implement the segregation Schelling model on an environment (either a grid or a shafile).
 
 * **Keywords:** grid, GIS data, displays, plot, Graphical modeling, Schelling model.
-* **Detailed model description:** [PDF](resources/other/PedagogicalMaterial/1.8.2/Exercice-Schelling/MISSABMS_2014-Schelling.pdf)
+* **Subject:** [PDF](resources/other/PedagogicalMaterial/1.8.2/Exercice-Schelling/MISSABMS_2014-Schelling.pdf)
 * **Data file:** [Environment asc file](resources/other/PedagogicalMaterial/1.8.2/Exercice-Schelling/buildings.zip)
 * **A correction:** [gaml file](resources/other/PedagogicalMaterial/1.8.2/Exercice-Schelling/Exercice-Schelling.zip)
 
+
 ## Exercice (**): Traffic model
 
-* **Keywords:** GIS data, graph, skills, moving skill, displays, plot, mobillity model.
-* **Subject:** [PDF](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/MISS ABMS 2014 - Traffic.pdf?attredirects=0&d=1), [Keynote](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/MISS ABMS 2014 - Traffic.key?attredirects=0&d=1), [PPTX](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/MISS ABMS 2014 - Traffic.pptx?attredirects=0&d=1)
-* **A model:** [gaml file](https://sites.google.com/site/benoitgaudou/teaching/gama-exercices/traffic.zip?attredirects=0&d=1)
+* **Keywords:** GIS data, graph, skills, moving skill, displays, plot, mobility model.
+* **Subject:** [PDF](resources/other/PedagogicalMaterial/1.8.2/Exercice-Traffic/MISSABMS2014-Traffic.pdf)
+* **Data file:** [Environment asc file](resources/other/PedagogicalMaterial/1.8.2/Exercice-Traffic/Datafiles.zip)
+* **A correction:** [gaml file](resources/other/PedagogicalMaterial/1.8.2/Exercice-Traffic/Exercice-Traffic.zip)
+
 
 ## Exercice (***): Shortest path on a grid by distance diffusion
 
