@@ -10,7 +10,7 @@ A summary of the organization of a GAML model, its main parts, and the main keyw
 A set of exercises going from the building of simple models (opinion diffusion) to training exercises about specific modeling aspects (iterators on containers, scheduling...)
 * **Keywords:** grid, displays, plot, containers, iterators, scheduling.
 * **Subject:** [PDF](resources/other/PedagogicalMaterial/1.8.2/PedagogicalMaterials-Exercices-GAMAv1.8.2.pdf)
-* **A model:** [gaml files](resources/other/PedagogicalMaterial/1.8.2/PedagogicalMaterials-Exercices-GAMAv1.8.2.zip)
+* **A correction:** [gaml files](resources/other/PedagogicalMaterial/1.8.2/PedagogicalMaterials-Exercices-GAMAv1.8.2.zip)
 
 
 ## Exercice (*): Firefly synchronization
