@@ -97,7 +97,7 @@ species generic_species {
     float size <- 1.0;
     rgb color  ;
     float max_energy;
-    float max_transfert;
+    float max_transfer;
     float energy_consum;
     vegetation_cell my_cell <- one_of (vegetation_cell) ;
     float energy <- rnd(max_energy) update: energy - energy_consum max: max_energy ;
@@ -135,22 +135,22 @@ species generic_species {
 We specialize the `prey` species from the `generic_species` species:
 
 * definition of the initial value of the agent variables.
-* definition of the specific `eat` action: if the current cell contains some food, the prey agent will take either all this food or the `max_transfert` value (if the amount of food is greater than the maximum value the prey can take).
+* definition of the specific `eat` action: if the current cell contains some food, the prey agent will take either all this food or the `max_transfer` value (if the amount of food is greater than the maximum value the prey can take).
 
 ```
 species prey parent: generic_species {
     rgb color <- #blue; 
     float max_energy <- prey_max_energy ;
-    float max_transfert <- prey_max_transfert ;
+    float max_transfer <- prey_max_transfer ;
     float energy_consum <- prey_energy_consum ;
 		
     float energy_from_eat {
-	float energy_transfert <- 0.0;
+	float energy_transfer <- 0.0;
 	if(my_cell.food > 0) {
-	    energy_transfert <- min([max_transfert, my_cell.food]);
-	    my_cell.food <- my_cell.food - energy_transfert;
+	    energy_transfer <- min([max_transfer, my_cell.food]);
+	    my_cell.food <- my_cell.food - energy_transfer;
 	} 			
-	return energy_transfert;
+	return energy_transfer;
     }
 }
 ```
@@ -159,13 +159,13 @@ species prey parent: generic_species {
 As done for the `prey` species, we specialize the `predator` species from the `generic_species` species:
 
 * definition of the initial value of the agent variables.
-* definition of the specific `eat` action: first, the agent computes the list of prey agents contained by `my_cell` (`reachable_preys` variable); if it is not empty, it chooses one of the elements of this list, it kills it (i.e. asks it to die) and returns the `energy_transfert` variable (that will be added to its own energy).
+* definition of the specific `eat` action: first, the agent computes the list of prey agents contained by `my_cell` (`reachable_preys` variable); if it is not empty, it chooses one of the elements of this list, it kills it (i.e. asks it to die) and returns the `energy_transfer` variable (that will be added to its own energy).
 
 ```
 species predator parent: generic_species {
     rgb color <- #red ;
     float max_energy <- predator_max_energy ;
-    float energy_transfert <- predator_energy_transfert ;
+    float energy_transfer <- predator_energy_transfer ;
     float energy_consum <- predator_energy_consum ;
 
     float energy_from_eat {
@@ -174,7 +174,7 @@ species predator parent: generic_species {
 	    ask one_of (reachable_preys) {
 		do die;
 	    }
-	    return energy_transfert;
+	    return energy_transfer;
 	}
 	return 0.0;
     }
@@ -243,10 +243,10 @@ global {
     int nb_preys_init <- 200;
     int nb_predators_init <- 20;
     float prey_max_energy <- 1.0;
-    float prey_max_transfert <- 0.1;
+    float prey_max_transfer <- 0.1;
     float prey_energy_consum <- 0.05;
     float predator_max_energy <- 1.0;
-    float predator_energy_transfert <- 0.5;
+    float predator_energy_transfer <- 0.5;
     float predator_energy_consum <- 0.02;
     int nb_preys -> {length(prey)};
     int nb_predators -> {length(predator)};
@@ -261,7 +261,7 @@ species generic_species {
     float size <- 1.0;
     rgb color;
     float max_energy;
-    float max_transfert;
+    float max_transfer;
     float energy_consum;
     vegetation_cell my_cell <- one_of (vegetation_cell);
     float energy <- rnd(max_energy) update: energy - energy_consum max: max_energy;
@@ -295,23 +295,23 @@ species generic_species {
 species prey parent: generic_species {
     rgb color <- #blue;
     float max_energy <- prey_max_energy;
-    float max_transfert <- prey_max_transfert;
+    float max_transfer <- prey_max_transfer;
     float energy_consum <- prey_energy_consum;
 	
     float energy_from_eat {
-	float energy_transfert <- 0.0;
+	float energy_transfer <- 0.0;
 	if(my_cell.food > 0) {
-	    energy_transfert <- min([max_transfert, my_cell.food]);
-	    my_cell.food <- my_cell.food - energy_transfert;
+	    energy_transfer <- min([max_transfer, my_cell.food]);
+	    my_cell.food <- my_cell.food - energy_transfer;
 	} 			
-	return energy_transfert;
+	return energy_transfer;
     }
 }
 
 species predator parent: generic_species {
     rgb color <- #red;
     float max_energy <- predator_max_energy;
-    float energy_transfert <- predator_energy_transfert;
+    float energy_transfer <- predator_energy_transfer;
     float energy_consum <- predator_energy_consum;
 		
     float energy_from_eat {
@@ -320,7 +320,7 @@ species predator parent: generic_species {
 	    ask one_of (reachable_preys) {
 		do die;
 	    }
-	    return energy_transfert;
+	    return energy_transfer;
 	}
 	return 0.0;
     }		
@@ -337,11 +337,11 @@ grid vegetation_cell width: 50 height: 50 neighbors: 4 {
 experiment prey_predator type: gui {
     parameter "Initial number of preys: " var: nb_preys_init min: 0 max: 1000 category: "Prey";
     parameter "Prey max energy: " var: prey_max_energy category: "Prey";
-    parameter "Prey max transfert: " var: prey_max_transfert category: "Prey";
+    parameter "Prey max transfer: " var: prey_max_transfer category: "Prey";
     parameter "Prey energy consumption: " var: prey_energy_consum category: "Prey";
     parameter "Initial number of predators: " var: nb_predators_init min: 0 max: 200 category: "Predator";
     parameter "Predator max energy: " var: predator_max_energy category: "Predator";
-    parameter "Predator energy transfert: " var: predator_energy_transfert category: "Predator";
+    parameter "Predator energy transfer: " var: predator_energy_transfer category: "Predator";
     parameter "Predator energy consumption: " var: predator_energy_consum category: "Predator";
 	
     output {
