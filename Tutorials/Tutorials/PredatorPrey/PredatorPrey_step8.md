@@ -6,14 +6,14 @@ This eighth step illustrates how to define more complex actions, how to use cond
 
 * Definition of more complex behaviors for prey and predator agents:
   * The preys agents are moving to the cell containing the highest quantity of food.
-  * The predator agents are moving if possible to a cell that contains preys, otherwise to random cell.
+  * The predator agents are moving if possible to a cell that contains preys, otherwise to a random cell.
 
 
 
 ## Model Definition
 
 ### parent species
-We modify the `basic_move` reflex of the `generic_species` in order to give the `prey` and `predator` a more complex behaviors: instead of choosing a random vegetation cell in the neighborhood, the agents will choose a vegetation cell (still in the neighborhood) thanks to a **`choose_cell`** action. This action will return an empty (`nil`) value in the parent species and will be specialized for each species. 
+We modify the `basic_move` reflex of the `generic_species` in order to give the `prey` and `predator` more complex behaviors: instead of choosing a random vegetation cell in the neighborhood, the agents will choose a vegetation cell (still in the neighborhood) thanks to a **`choose_cell`** action. This action will return an empty (`nil`) value in the parent species and will be specialized for each species. 
 
 ```
 species generic_species {
@@ -77,7 +77,7 @@ species predator parent: generic_species {
     ...
     vegetation_cell choose_cell {
         vegetation_cell my_cell_tmp <- shuffle(my_cell.neighbors2) first_with (!(empty (prey inside (each))));
-	if my_ell_tmp != nil {
+	if my_cell_tmp != nil {
 	    return my_cell_tmp;
 	} else {
 	    return one_of (my_cell.neighbors2);
@@ -103,10 +103,10 @@ global {
     int nb_preys_init <- 200;
     int nb_predators_init <- 20;
     float prey_max_energy <- 1.0;
-    float prey_max_transfert <- 0.1;
+    float prey_max_transfer <- 0.1;
     float prey_energy_consum <- 0.05;
     float predator_max_energy <- 1.0;
-    float predator_energy_transfert <- 0.5;
+    float predator_energy_transfer <- 0.5;
     float predator_energy_consum <- 0.02;
     float prey_proba_reproduce <- 0.01;
     int prey_nb_max_offsprings <- 5;
@@ -127,7 +127,7 @@ species generic_species {
     float size <- 1.0;
     rgb color;
     float max_energy;
-    float max_transfert;
+    float max_transfer;
     float energy_consum;
     float proba_reproduce;
     int nb_max_offsprings;
@@ -189,7 +189,7 @@ species generic_species {
 species prey parent: generic_species {
     rgb color <- #blue;
     float max_energy <- prey_max_energy;
-    float max_transfert <- prey_max_transfert;
+    float max_transfer <- prey_max_transfer;
     float energy_consum <- prey_energy_consum;
     float proba_reproduce <- prey_proba_reproduce;
     int nb_max_offsprings <- prey_nb_max_offsprings;
@@ -197,12 +197,12 @@ species prey parent: generic_species {
     image_file my_icon <- image_file("../includes/data/sheep.png");
 
     float energy_from_eat {
-        float energy_transfert <- 0.0;
+        float energy_transfer <- 0.0;
         if(my_cell.food > 0) {
-            energy_transfert <- min([max_transfert, my_cell.food]);
-            my_cell.food <- my_cell.food - energy_transfert;
+            energy_transfer <- min([max_transfer, my_cell.food]);
+            my_cell.food <- my_cell.food - energy_transfer;
         }             
-        return energy_transfert;
+        return energy_transfer;
     }
 
     vegetation_cell choose_cell {
@@ -213,7 +213,7 @@ species prey parent: generic_species {
 species predator parent: generic_species {
     rgb color <- #red;
     float max_energy <- predator_max_energy;
-    float energy_transfert <- predator_energy_transfert;
+    float energy_transfer <- predator_energy_transfer;
     float energy_consum <- predator_energy_consum;
     float proba_reproduce <- predator_proba_reproduce;
     int nb_max_offsprings <- predator_nb_max_offsprings;
@@ -226,7 +226,7 @@ species predator parent: generic_species {
             ask one_of (reachable_preys) {
                 do die;
             }
-            return energy_transfert;
+            return energy_transfer;
         }
         return 0.0;
     }
@@ -252,11 +252,11 @@ grid vegetation_cell width: 50 height: 50 neighbors: 4 {
 experiment prey_predator type: gui {
     parameter "Initial number of preys: " var: nb_preys_init min: 0 max: 1000 category: "Prey";
     parameter "Prey max energy: " var: prey_max_energy category: "Prey";
-    parameter "Prey max transfert: " var: prey_max_transfert category: "Prey";
+    parameter "Prey max transfer: " var: prey_max_transfer category: "Prey";
     parameter "Prey energy consumption: " var: prey_energy_consum category: "Prey";
     parameter "Initial number of predators: " var: nb_predators_init min: 0 max: 200 category: "Predator";
     parameter "Predator max energy: " var: predator_max_energy category: "Predator";
-    parameter "Predator energy transfert: " var: predator_energy_transfert category: "Predator";
+    parameter "Predator energy transfer: " var: predator_energy_transfer category: "Predator";
     parameter "Predator energy consumption: " var: predator_energy_consum category: "Predator";
     parameter 'Prey probability reproduce: ' var: prey_proba_reproduce category: 'Prey';
     parameter 'Prey nb max offsprings: ' var: prey_nb_max_offsprings category: 'Prey';
@@ -267,13 +267,13 @@ experiment prey_predator type: gui {
 
     output {
         display main_display {
-            grid vegetation_cell lines: #black;
+            grid vegetation_cell border: #black;
             species prey aspect: icon;
             species predator aspect: icon;
         }
 
         display info_display {
-            grid vegetation_cell lines: #black;
+            grid vegetation_cell border: #black;
             species prey aspect: info;
             species predator aspect: info;
         }
