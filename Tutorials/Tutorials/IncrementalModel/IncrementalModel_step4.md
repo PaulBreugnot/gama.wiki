@@ -58,7 +58,7 @@ If the agents decide to leave, it computes a new target as a random point inside
 ```
 species people skills: [moving] {		
     ...
-    reflex stay when: target = nil {
+    reflex staying when: target = nil {
 	staying_counter <- staying_counter + 1;
 	if flip(staying_counter / staying_coeff) {
 	    target <- any_location_in (one_of(building));
