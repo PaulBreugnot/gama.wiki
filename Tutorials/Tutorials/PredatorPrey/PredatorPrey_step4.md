@@ -1,6 +1,6 @@
 # 4. Inspectors and Monitors
 
-This fourth step illustrates how to monitor more precisely the simulation. Practically, we will define monitors to follow the evolution of specific variables (or expression) whereas inspectors allow the user to follow the state of a given agent (or a species).
+This fourth step illustrates how to monitor more precisely the simulation. Practically, we will define monitors to follow the evolution of specific variables (or expressions) whereas inspectors allow the user to follow the state of a given agent (or a species).
 
 
 ## Formulation
@@ -24,14 +24,14 @@ int nb_preys -> {length (prey)};
 ```
 
 ### monitor
-A monitor allows to follow the value of an arbitrary expression in GAML. It has to be defined in an output section. A monitor is defined as follows:
+A monitor allows users to follow the value of an arbitrary expression in GAML. It has to be defined in an output section. A monitor is defined as follows:
 ```
 monitor monitor_name value: an_expression refresh: every(nb_steps);
 ```
 
 With:
 
-* `value`: mandatory, its that value will be displayed in the monitor.
+* `value`: mandatory, that value will be displayed in the monitor.
 * `refresh`: bool, optional: if the expression is true, compute (default is true).
 
 In this model, we define a monitor to follow the value of the variable **nb\_preys**:
@@ -47,7 +47,7 @@ Inspectors allow to obtain information about a species or an agent. There are tw
 
 ![images/browser_table.png](resources/images/tutorials/predator_prey_browser.png)
 
-* **Agent inspector**: provides information about one specific agent. Also allows to change the values of its variables during the simulation. Available from the Agents menu, by right\_clicking on a display, in the species inspector or when inspecting another agent. It provides also the possibility to «highlight» the inspected agent.
+* **Agent inspector**: provides information about one specific agent. Also allows to change the values of its variables during the simulation. Available from the Agents menu, by right\_clicking on a display, in the species inspector, or when inspecting another agent. It provides also the possibility to «highlight» the inspected agent.
 
 ![images/inspector.png](resources/images/tutorials/predator_prey_inspector.png)
 
@@ -117,7 +117,7 @@ experiment prey_predator type: gui {
     parameter "Prey energy consumption: " var: prey_energy_consum  category: "Prey" ;
     output {
 	display main_display {
-	    grid vegetation_cell lines: #black ;
+	    grid vegetation_cell border: #black ;
 	    species prey aspect: base ;
 	}
 	monitor "Number of preys" value: nb_preys ;
