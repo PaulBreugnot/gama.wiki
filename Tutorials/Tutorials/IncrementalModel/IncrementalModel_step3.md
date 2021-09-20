@@ -40,8 +40,8 @@ GAMA allows to automatically read GIS data that are formatted as shapefiles. In 
 Definition of the two global variables of type `file` representing the GIS files:
 ```
 global {
-    file shape_file_buildings <- file("../includes/building.shp");
-    file shape_file_roads <- file("../includes/road.shp");
+    file buildings_shapefile <- file("../includes/building.shp");
+    file roads_shapefile <- file("../includes/road.shp");
 }
 ```
 
@@ -49,7 +49,7 @@ global {
 
 In GAMA, the agentification of GIS data is very straightforward: it only requires to use the `create` command with the **`from`** facet with the shapefile. Each object of the shapefile will be directly used to instantiate one agent of the specified species.
 
-We modify the init section of the global block in order to create `road` and `building` agents from the shapefiles. Then, we define the initial location of people as a point inside one of the building.
+We modify the init section of the global block in order to create `road` and `building` agents from the shapefiles. Then, we define the initial location of people as a point inside one of the buildings.
 ```
 global {
     ...
@@ -67,7 +67,7 @@ global {
 } 
 ```
 
-Note that the name of a species can be used to obtain all the agents of a species (here `building` returns the list of all the buildings). We can thus us the `one_of` operator on `building` to pick a random building agent. The **`any\_location\_in`** operator returns a random point inside a geometry or an agent geometry.
+Note that the name of a species can be used to obtain all the agents of a species (here `building` returns the list of all the buildings). We can thus use the `one_of` operator on `building` to pick a random building agent. The **`any_location_in`** operator returns a random point inside a geometry or an agent geometry.
 
 ### environment
 Building a GIS environment in GAMA requires nothing special, just to define the bounds of the environment, i.e. the geometry of the `world` agent. It is possible to use a shapefile to automatically define it by computing its envelope. In this model, we use the road shapefile to define it.
@@ -75,7 +75,7 @@ Building a GIS environment in GAMA requires nothing special, just to define the 
 ```
 global {
     ...
-    geometry shape <- envelope(shape_file_roads); 
+    geometry shape <- envelope(roads_shapefile); 
     ...
 }
 ```
