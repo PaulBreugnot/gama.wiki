@@ -1,11 +1,11 @@
 # 1. Simple SI Model
 
-This first step Illustrates how to write a model in GAMA. In particular, it describes how to structure a model and how to define species - that are the key components of GAMA models.
+This first step Illustrates how to write a model in GAMA. In particular, it describes how to structure a model and how to define species - which are the key components of GAMA models.
 
 ## Formulation
 
-* Definition of the **`people`** species with a variable (`is_infected`) , an aspect (`base`) and two behaviors (`move` and `infect`).
-* Definition of `nb_infected_init`, `distance`_infection` and `proba_infection` parameters.
+* Definition of the **`people`** species with a variable (`is_infected`) , an aspect (`default`) and two behaviors (`move` and `infect`).
+* Definition of `nb_infected_init`, `infection_distance` and `proba_infection` parameters.
 * Creation of **500** `people` agents randomly located in the environment (size: 500x500).
 * Definition a display to visualize the people agents.
 
@@ -17,7 +17,7 @@ This first step Illustrates how to write a model in GAMA. In particular, it desc
 ### model structure
 A GAMA model is composed of three types of sections:
 
-* **`global`**: this section, that is unique, defines the "world" agent, a special agent of a GAMA model. It represents all that is global to the model: dynamics, variables, actions. In addition, it allows to initialize the simulation (init block).
+* **`global`**: this section, which is unique, defines the "world" agent, a special agent of a GAMA model. It represents all that is global to the model: dynamics, variables, actions. In addition, it allows to initialize the simulation (init block).
 * **`species`**: these sections define the species of agents composing the model.
 * **`experiment`**: these sections define a context of the execution of the simulations. In particular, it defines the input (parameters) and output (displays, files...) of a model.
 
@@ -26,7 +26,7 @@ More details about the different sections of a GAMA model can be found [here](Mo
 ### species
 A [species](RegularSpecies) represents a «prototype» of agents: it defines their common properties.
 
-A species definition requires the definition of three different elements :
+A species definition requires the definition of three different elements:
  
 * the internal state of its agents (attributes)
 * their behavior
@@ -110,7 +110,7 @@ species people skills:[moving]{
     ...
     reflex infect when: is_infected{
 	ask people at_distance infection_distance {
-	    if flip(proba_infection) {
+	    if (flip(proba_infection)) {
 	        is_infected <- true;
 	    }
 	}
