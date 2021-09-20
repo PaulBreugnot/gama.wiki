@@ -79,11 +79,11 @@ species prey {
 ```
 
 ### display
-In order to visualize the vegetation, we need to add it to the display. We use for that the statement `grid` with the optional facet `lines` to draw the border of the cells. Note that grid agents have built-in aspect thus it is not necessary to define one: it is a square with the `color` attribute as value.
+In order to visualize the vegetation, we need to add it to the display. We use for that the statement `grid` with the optional facet `border` to draw the border of the cells. Note that grid agents have built-in aspect thus it is not necessary to define one: it is a square with the `color` attribute as value.
 ```
    output {
        display main_display {
-           grid vegetation_cell lines: #black;
+           grid vegetation_cell border: #black;
            species prey aspect: base ;
        }
    }
