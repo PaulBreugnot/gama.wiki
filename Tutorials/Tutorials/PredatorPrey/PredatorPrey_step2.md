@@ -43,7 +43,7 @@ The `update` facet allows to give a behavior to the agents. Indeed, at each simu
 grid vegetation_cell width: 50 height: 50 neighbors: 4 {
     float max_food <- 1.0 ;
     float food_prod <- rnd(0.01) ;
-    float food <- rnd(1.0) update: food + food_prod max: max_food;
+    float food <- rnd(1.0) max: max_food update: food + food_prod;
     rgb color <- rgb(int(255 * (1 - food)), 255, int(255 * (1 - food))) 
          update: rgb(int(255 * (1 - food)), 255, int(255 * (1 - food))) ;
 }
