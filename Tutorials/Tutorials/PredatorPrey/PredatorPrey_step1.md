@@ -8,8 +8,8 @@ This first step Illustrates how to write a model in GAMA. In particular, it desc
 ## Formulation
 
 * Definition of the **`prey`** species
-* Definition of a **`nb_prey_init`** parameter
-* Creation of `nb_prey_init` `prey` agents randomly located in the environment (size: 100x100)
+* Definition of a **`nb_preys_init`** parameter
+* Creation of `nb_preys_init` `prey` agents randomly located in the environment (size: 100x100)
 
 
 ## Model Definition
