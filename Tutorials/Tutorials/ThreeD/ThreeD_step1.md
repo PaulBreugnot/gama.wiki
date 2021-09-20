@@ -89,7 +89,8 @@ This model is available in the model library (under Tutorials > 3D) and the GIT 
 model Tuto3D
 
 global {
-    int nb_cells <- 100;	
+    int nb_cells <- 100;
+	
     init { 
         create cell number: nb_cells { 
             location <- {rnd(100), rnd(100), rnd(100)};       
