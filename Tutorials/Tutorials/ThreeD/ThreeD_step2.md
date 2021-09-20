@@ -73,7 +73,7 @@ The experiment is the same as the previous one except that we will display the b
 
 ```
 graphics "env" {
-    draw cube(environment_size) color: #black empty: true;	
+    draw cube(environment_size) color: #black wireframe: true;	
 }
 ```
 
@@ -82,7 +82,7 @@ graphics "env" {
 output {
     display View1 type:opengl{
         graphics "env"{
-            draw cube(environment_size) color: #black empty: true;	
+            draw cube(environment_size) color: #black wireframe: true;	
         }
         species cell;  
     }
