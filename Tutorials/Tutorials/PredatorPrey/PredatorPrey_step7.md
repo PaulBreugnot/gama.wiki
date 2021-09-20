@@ -45,7 +45,7 @@ We specialize the `prey` species from the `generic_species` species as follows:
 ```
 species prey parent: generic_species {
     ...  
-    image_file my_icon <- image_file("../includes/data/predator_prey_sheep.png") ;
+    image_file my_icon <- image_file("../includes/data/sheep.png") ;
     ...
 }
 ```
@@ -62,7 +62,7 @@ As done for the `prey` species, we specialize the `predator` species from the `g
 ```
 species predator parent: generic_species {
     ...
-    image_file my_icon <- image_file("../includes/data/predator_prey_wolf.png") ;
+    image_file my_icon <- image_file("../includes/data/wolf.png") ;
     ...
 }
 ```
