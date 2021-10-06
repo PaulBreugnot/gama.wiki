@@ -307,7 +307,7 @@ Then you run the experiment, you may find something strange...
 
 ![resources/images/exploringModel/same_simulation_2_species.png](resources/images/exploringModel/same_simulation_2_species.png)
 
-Even if the first step seems ok (the greed agent and one of the two red agent is initialized with the same location), the simulation differs completly. You should have expected to have the same behavior for the greed agent in both of the simulation, but it is not the case. The explaination of this behavior is that a random number generator has generated more random numbers in the second simulation than in the first one.
+Even if the first step seems ok (the green agent and one of the two red agent is initialized with the same location), the simulation differs completely. You should have expected to have the same behavior for the green agent in both of the simulation, but it is not the case. The explanation of this behavior is that a random number generator has generated more random numbers in the second simulation than in the first one.
 
 If you don't understand, here is a short example that may help you to understand better :
 
