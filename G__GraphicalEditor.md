@@ -179,8 +179,6 @@ The equation feature allows the modeler to define an equation for a species.
   * **source**: a species (owner of the equation)
   * **target**: -
 
-![images/graphical_editor/Frame_Equation.png](resources/images/graphicalEditor/Frame_Equation.png)
-
 ### experiment
 #### GUI experiment
 
