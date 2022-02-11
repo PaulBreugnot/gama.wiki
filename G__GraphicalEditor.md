@@ -41,7 +41,7 @@ The graphical editor that allows defining a GAMA model through a graphical inter
 ## Installing the graphical editor
 Using the graphical editor requires to install the graphical modeling plug-in. See [here](InstallingPlugins) for information about plug-ins and their installation.
 
-The graphical editor plug-in is called **Graphical\_modeling** and is directly available from the GAMA update site **http://updates.gama-platform.org/graphical_modeling**
+The graphical editor plug-in is called **Graphical\_modeling** and is directly available from the GAMA update site **http://updates.gama-platform.org/graphical_modeling/1.8.2**
 
 
 ![install](resources/images/graphicalEditor/installing_graphical_editor.JPG)
