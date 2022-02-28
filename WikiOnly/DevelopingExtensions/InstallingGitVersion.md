@@ -2,7 +2,7 @@
 
 **Important note:** the current Git version contains 2 main branches:
   * `master`: contains the source code of the 1.8.1 release version (it works with **JDK 1.8** and **Eclipse 2019-03**)
-  * `GAMA_1.8.2`: that contains the code of the future GAMA release (GAMA 1.8.2) (it works with **JDK 11** and **Eclipse 2021-03**).
+  * `GAMA_1.8.2`: that contains the code of the future GAMA release (GAMA 1.8.2) (it works with **JDK 17 LTS* and **Eclipse 2021-03**).
 
 *The branch that is currently developed is the `GAMA_1.8.2` branch.* 
 The following tutorial describes the installation for this version.
@@ -12,7 +12,7 @@ The following tutorial describes the installation for this version.
 
 Download the ["Installer of 2021-03"](https://www.eclipse.org/downloads/packages/release/2021-03/r) and choose to install the **Eclipse DSL TOOLS** version. This is the latest version under which GAMA is certified to work. 
 
-Regarding Java, we **strongly** recommend to install the Java Oracle 11 JDK [that can be downloaded here](https://www.oracle.com/fr/java/technologies/javase-jdk11-downloads.html). 
+Regarding Java, we embed the Adoptium (ex _Adopt-OpenJDK_) 17 LTS (HotSpot) [which can be downloaded here](https://adoptium.net/releases.html?variant=openjdk17&jvmVariant=hotspot). 
 
 
 ## Install GAMA source code
@@ -80,7 +80,7 @@ _**Note:** contrarily to previous Eclipse versions, import project from the Git 
 
 
 ### If you have errors...
-If errors continue to show on in the different projects, be sure to correctly set the JDK used in the Eclipse preferences. GAMA (version 1.8.2) is targeting JDK 11, and Eclipse could produce errors if it not found in your environment. So, either you set the compatibility to 11 by default (in Preferences > Java > Compiler > Compiler Compliance Level) or you change the error produced by Eclipse to a warning only (in Preferences > Java > Compiler > Building > "No strictly compatible JRE for execution environment available).
+If errors continue to show on in the different projects, be sure to correctly set the JDK used in the Eclipse preferences. GAMA (version 1.8.2) is targeting JDK 17, and Eclipse could produce errors if it not found in your environment. So, either you set the compatibility to 17 by default (in Preferences > Java > Compiler > Compiler Compliance Level) or you change the error produced by Eclipse to a warning only (in Preferences > Java > Compiler > Building > "No strictly compatible JRE for execution environment available).
 
 ### Run GAMA
 1. In the `ummisco.gama.product` plugin, open the `gama.runtime.product` file (`gama.product` is used to produce the release).
