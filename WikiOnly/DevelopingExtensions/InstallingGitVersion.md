@@ -2,15 +2,15 @@
 
 **Important note:** the current Git version contains 2 main branches:
   * `master`: contains the source code of the 1.8.1 release version (it works with **JDK 1.8** and **Eclipse 2019-03**)
-  * `GAMA_1.8.2`: that contains the code of the future GAMA release (GAMA 1.8.2) (it works with **JDK 17 LTS** and **Eclipse 2021-03**).
+  * `GAMA_1.8.2`: that contains the code of the future GAMA release (GAMA 1.8.2) (it works with **JDK 17 LTS** and **Eclipse 2022-03**).
 
 *The branch that is currently developed is the `GAMA_1.8.2` branch.* 
 The following tutorial describes the installation for this version.
 
 
-## Install Eclipse **2021-03**
+## Install Eclipse **2022-03**
 
-Download the ["Installer of 2021-03"](https://www.eclipse.org/downloads/packages/release/2021-03/r) and choose to install the **Eclipse DSL TOOLS** version. This is the latest version under which GAMA is certified to work. 
+Download the ["Installer of 2022-03"](https://www.eclipse.org/downloads/packages/release/2022-03/r) and choose to install the **Eclipse DSL TOOLS** version. This is the latest version under which GAMA is certified to work. 
 
 Regarding Java, we embed the Adoptium (ex _Adopt-OpenJDK_) 17 LTS (HotSpot) [which can be downloaded here](https://adoptium.net/releases.html?variant=openjdk17&jvmVariant=hotspot). 
 
