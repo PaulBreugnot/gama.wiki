@@ -45,7 +45,7 @@ Data can be specified with:
 * several [`data` statements](Statements#data) to specify each series.
 * one [`datalist` statement](Statements#datalist) to give a list of series. It can be useful if the number of series is unknown, variable or too high.
  
-The `data` statement is used to specify which expression will be displayed. You have to give your data a name (that will be displayed in your chart), the value of the expression you want to follow (using the `value` facet). You can add come optional facets such as `color` to specify the color of your data.
+The `data` statement is used to specify which expression will be displayed. You have to give your data a name (that will be displayed in your chart), the value of the expression you want to follow (using the `value` facet). You can add some optional facets such as `color` to specify the color of your data.
 
 ``` 
 global {
