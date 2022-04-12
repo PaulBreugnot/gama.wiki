@@ -29,7 +29,7 @@ species road {
 }
 ```
 
-Concerning the building species, we define an aspect called `geom3D` that draws the shape of the building with a depth of 20 meters and with using a texture "texture.jpg" for the face and a texture for the roof "roof\_top.png".
+Concerning the building species, we define an aspect called `geom3D` that draws the shape of the building with a depth of 20 meters and with using a texture "texture.jpg" for the face and a texture for the roof "roof\_top.jpg".
 
 ![Building image for Luneray's Flu model.](resources/images/tutorials/buildings_display.png)
 
@@ -37,7 +37,7 @@ Concerning the building species, we define an aspect called `geom3D` that draws 
 species building {
     //....
     aspect geom3D {
-	draw shape depth: 20 #m border: #black texture: ["../includes/roof_top.png","../includes/texture.jpg"];
+	draw shape depth: 20 #m border: #black texture: ["../includes/roof_top.jpg","../includes/texture.jpg"];
     }
 }
 ```
