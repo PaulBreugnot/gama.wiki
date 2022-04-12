@@ -62,7 +62,7 @@ species miner skills: [moving] control:simple_bdi {
 
 ### plan
 At last, we add a new plan for the miner agents called `share_information_to_friends` to achieve the intention `share_information` that is instantaneous.
-In this plan, the miner agent first defines its list of friends, i.e. the miners with which it has a social link and that it likes (liking higher than 0). then for each friend, it shares its list of known mines (beliefs about their location), then its knowledge about the mines that are empty (beliefs about their location). As these information are already bealiefs, we use the _add_directly_belief_ action. At last, it removes the desire and intention to `share_information`.
+In this plan, the miner agent first defines its list of friends, i.e. the miners with which it has a social link and that it likes (liking higher than 0). then for each friend, it shares its list of known mines (beliefs about their location), then its knowledge about the mines that are empty (beliefs about their location). As these information are already beliefs, we use the _add_directly_belief_ action. At last, it removes the desire and intention to `share_information`.
 
 ```
 species miner skills: [moving] control: simple_bdi {
@@ -70,14 +70,14 @@ species miner skills: [moving] control: simple_bdi {
     plan share_information_to_friends intention: share_information instantaneous: true{
 	list<miner> my_friends <- list<miner>((social_link_base where (each.liking > 0)) collect each.agent);
 	loop known_gold_mine over: get_beliefs_with_name(mine_at_location) {
-	    ask my_friends {
-		do add_diectly_belief(known_gold_mine);
-	    }
+		ask my_friends {
+			do add_directly_belief(known_gold_mine);
+		}
 	}
 	loop known_empty_gold_mine over: get_beliefs_with_name(empty_mine_location) {
-	    ask my_friends {
-		do add_directly_belief(known_empty_gold_mine);
-	    }
+		ask my_friends {
+			do add_directly_belief(known_empty_gold_mine);
+		}
 	}
 		
 	do remove_intention(share_information, true); 
