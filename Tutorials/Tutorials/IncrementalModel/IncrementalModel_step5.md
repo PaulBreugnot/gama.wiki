@@ -64,7 +64,8 @@ species people skills:[moving]{
 ### display
 The element that we have to modify is the display. We change its name to **map\_3D** to better reflect its visual aspect.
 
-In order to get a 3D aspect, we specify that this display will be an OpenGL one. For that, we just have to add the facet **`type: opengl`**. In addition, to get a different light between night and day, we add a `light` statement inside the `display`. We can change up to 7 lights, called through the facet "id". The default light is white light, directional, with the id=1. You can set the intensity of the light through the facet `color` (you can pass a color or an integer between 0 and 255). To have a nice effect night/day, we will set the intensity of the light to 50 during the night, and 255 for the day. To learn more about light, please read this [page](ManipulateLight).
+In order to get a 3D aspect, we specify that this display will be an OpenGL one. For that, we just have to add the facet **`type: opengl`**. In addition, 
+we first add an ambient light with a `light` statement inside the `display` with the id `#ambient` and an `intensity` set to 20. To get a different light between night and day, we add one more `light` statement with the `#default` id and to have a nice effect night/day, we will set the intensity of the light to 50 during the night, and 127 for the day. To learn more about light, please read this [page](ManipulateLight).
 
 Then, we add a new layer that consists of an image (soil.jpg) by using the **`image`** statement.
 
@@ -76,11 +77,12 @@ experiment main_experiment type:gui{
     output {
 	...
 	display map_3D type: opengl {
-	    light 1 color:(is_night ? 50 : 255);
-	    image "../includes/soil.jpg";
-	    species road;
-	    species people aspect: sphere3D;			
-	    species building transparency: 0.5;
+		light #ambient intensity: 20;
+		light #default intensity:(is_night ? 0 : 127);
+		image "../includes/soil.jpg";
+		species road ;
+		species people aspect:sphere3D;			
+		species building  transparency: 0.5;
 	}
 	...
     }
