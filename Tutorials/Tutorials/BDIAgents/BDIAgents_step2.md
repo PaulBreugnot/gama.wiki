@@ -87,7 +87,7 @@ We then define a miner species with the `moving` skill and the `simple_bdi` cont
 
 We define the init block of the species such as to add at the creation of the agent the desire to find gold nuggets (`find_gold` predicate). we use for that the `add_desire` action provides with the BDI architecture.
 
-At last, we define an aspect in which we draw the agent with its `my_color` color and with a depth that depends on the number of gold nuggets collected.
+At last, we define an aspect in which we draw the agent with its `my_color` color and with a depth that depends on the number of gold nuggets collected. We then add a circle around the miner of radius `view_dist` to visualize the distance of perception of each agent, we set the `wireframe` facet to true in order to draw only its border. 
 
 ```	
 species miner skills: [moving] control:simple_bdi {
@@ -102,6 +102,7 @@ species miner skills: [moving] control:simple_bdi {
     }
     aspect default {
         draw circle(200) color: my_color border: #black depth: gold_sold;
+        draw circle(view_dist) color: my_color border: #black depth: gold_sold wireframe: true;
     }
 }
 ```
@@ -314,8 +315,8 @@ global {
     reflex end_simulation when: sum(gold_mine collect each.quantity) = 0 and empty(miner where each.has_belief(has_gold)){
         do pause;
         ask miner {
-		write name + " : " +gold_sold;
-	}
+			write name + " : " +gold_sold;
+		}
     }
 }
 
@@ -354,6 +355,7 @@ species miner skills: [moving] control:simple_bdi {
     
     rule belief: mine_location new_desire: has_gold strength: 2.0;
     rule belief: has_gold new_desire: sell_gold strength: 3.0;
+    
         
     plan lets_wander intention: find_gold  {
         do wander;
@@ -401,22 +403,25 @@ species miner skills: [moving] control:simple_bdi {
 
     aspect default {
       draw circle(200) color: my_color border: #black depth: gold_sold;
+      draw circle(view_dist) color: my_color border: #black depth: gold_sold wireframe: true;
     }
 }
 
 experiment GoldBdi type: gui {
+
     output {
         display map type: opengl {
             species market ;
             species gold_mine ;
             species miner;
         }
+        
         display chart {
-	    chart "Money" type: series {
-		datalist legend: miner accumulate each.name value: miner accumulate each.gold_sold color: miner accumulate each.my_color;
-	    }
-	}
-
+			chart "Money" type: series {
+				datalist legend: miner accumulate each.name value: miner accumulate each.gold_sold color: miner accumulate each.my_color;
+			}
+		}
+        
     }
 }
 ```
