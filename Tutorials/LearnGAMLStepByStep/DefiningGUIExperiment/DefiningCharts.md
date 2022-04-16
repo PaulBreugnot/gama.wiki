@@ -322,7 +322,7 @@ experiment my_experiment type: gui {
 }
 ```
 
-![Illustration of the box_whisker charts.](resources/images/definingGUIExperiment/box_whisker.png)
+![Illustration of the box_whisker charts.](resources/images/definingGUIExperiment/charts_box_whisker.png)
 
 Note that the facet `series_label_position` (with `yaxis` value) int the `chart` statement is used to display the serie label ("age") on the y axis. With more series, we can display the labels as a legend (with the 'legend' value).
 
