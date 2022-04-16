@@ -277,7 +277,54 @@ experiment my_experiment type: gui {
 
 ### `box_whisker`
 
-[TODO]
+The `box_whisker` charts represent the distribution of a value. A circle for the average, a horizontal line for the median, a filled bar (the "box") for the top 75% and the bottom 25% and a line (the "whisker") for the maximum and minimum values.
+
+For example, let consider again a population of agents representing human beings with an `age` attribute (with an aging mechanism). The following model illustrates the plot of the age distribution over the population.  
+
+```
+model NewModel
+
+global {
+    init {
+	create people number: 100;
+    }
+}
+
+species people {
+    float age <- gauss(40.0, 15.0);
+    reflex older {
+	age <- age + 1;
+    }
+
+    reflex die when: flip(age / 1000) {
+	create people {
+	    age <- 0.0;
+	}
+	do die;
+	}
+}
+
+experiment my_experiment type: gui {
+    output {
+	display "chart age" {
+	    chart "age" type: box_whisker 
+	    series_label_position:yaxis
+	    {
+		data "age"
+		   value: [mean(people collect each.age),median(people collect each.age),
+		   	quantile((people sort_by each.age) collect each.age,0.25),quantile((people sort_by each.age)collect each.age,0.75),
+		   	min(people collect each.age),max(people collect each.age)]
+		   	color: #green
+			accumulate_values: true;
+	    } 
+	  }
+    }
+}
+```
+
+![Illustration of the box_whisker charts.](resources/images/definingGUIExperiment/box_whisker.png)
+
+Note that the facet `series_label_position` (with `yaxis` value) int the `chart` statement is used to display the serie label ("age") on the y axis. With more series, we can display the labels as a legend (with the 'legend' value).
 
 
 ## Other charts possibilities
