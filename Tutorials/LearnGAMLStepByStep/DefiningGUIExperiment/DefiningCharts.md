@@ -81,6 +81,40 @@ display "my_display2" {
 `datalist` is particularly suitable in the case where the number of data series to plot can change during the simulation. As an example, when we want to plot the evolution of an attribute value for each agent (and new agents are created), we need to use this statement. As an example, in the following model, we want to plot the `energy` of each `people` agent. Each simulation step one agent is created.
 
 ```
+
+global {
+    
+    init {
+	create people number:15;    	
+    }
+    
+    reflex population_growth {
+    	create people number:1;
+    }
+
+}
+
+species people {
+	
+        int energy 	<- rnd(100) min:0;
+	rgb color 	<- rnd_color(255);
+	
+	reflex aging {
+	    energy <- energy - 3;
+	}
+}
+
+experiment my_experiment type: gui {
+    output {
+		
+	display "my_display" {
+	    chart "my_chart" type: series {
+		datalist people collect (each.name) value:  people collect (each.energy) color: people collect (each.color) ;
+	    }
+	}
+    }
+}
+
 ```
 
 ![Illustration of the datalist statement when the number of series to plot change during the simulation.](resources/images/definingGUIExperiment/charts_datalist.png)
