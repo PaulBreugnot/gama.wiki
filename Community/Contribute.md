@@ -11,7 +11,27 @@ GAMA is a free opensource software and we take pride in sharing the source code 
 
 ## Developer documentation
 
-A complete documentation exists on Github at the following address : [https://github.com/gama-platform/gama/wiki](https://github.com/gama-platform/gama/wiki). You can find here the latest version of the documentation (the documentation of the latest git version) and also a [developer documentation](https://github.com/gama-platform/gama/wiki/DevelopingExtensions) (which is not available on the "regular" website).
+You saw an error on the website and you want to correct it. The first thing is to check which page should be updated !
+
+### Editing `wiki`
+
+Let's start by taking a look at the URL. For example :
+
+```
+https://gama-platform.github.io/wiki/Home
+                                ^^^^
+```
+
+If in the URL you have the keyword `wiki`, you should modify the _GAMA wiki_ and the correction will appear in the website after the next build done by Travis CI.
+
+To keep the same example, the file to edit will be here :
+
+```
+https://gama-platform.github.io/wiki/Home
+                                ^^^^ ^^^^
+=FILE-TO-EDIT=> https://github.com/gama-platform/gama/wiki/Home
+                                                      ^^^^ ^^^^
+```
 
 ## Source Code
 
