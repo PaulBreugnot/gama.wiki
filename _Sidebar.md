@@ -1,7 +1,5 @@
 ## [Home](Home)
 ## [Introduction](Overview)
-## [Changes from 1.6.1 to 1.8](New-Version-Changes)
-## [Moving to 1.9](Next-Version-Goals)
 ## [Platform](PlatformDocumentation)
 1. [Installation and Launching](InstallationAndLaunching)
 1. [Installation](Installation)
