@@ -137,7 +137,6 @@
 2. [IScope](DevelopingIScope)
 3. [Creating a release of GAMA](CreatingAReleaseOfGama)
 4. [Documentation generation](Documentation)
-5. [Website generation](WebsiteGeneration)
 
 ## [Scientific References](References)
 
