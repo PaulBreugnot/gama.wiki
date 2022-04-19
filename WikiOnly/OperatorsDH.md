@@ -89,7 +89,7 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### 3D
-[box](OperatorsBC#box), [cone3D](OperatorsBC#cone3d), [cube](OperatorsBC#cube), [cylinder](OperatorsBC#cylinder), [dem](OperatorsDH#dem), [hexagon](OperatorsDH#hexagon), [pyramid](OperatorsNR#pyramid), [set_z](OperatorsSZ#set_z), [sphere](OperatorsSZ#sphere), [teapot](OperatorsSZ#teapot), 
+[box](OperatorsBC#box), [cone3D](OperatorsBC#cone3d), [cube](OperatorsBC#cube), [cylinder](OperatorsBC#cylinder), [hexagon](OperatorsDH#hexagon), [pyramid](OperatorsNR#pyramid), [set_z](OperatorsSZ#set_z), [sphere](OperatorsSZ#sphere), [teapot](OperatorsSZ#teapot), 
 
 ----
 
@@ -109,7 +109,7 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### Color-related operators
-[-](OperatorsAA#-), [/](OperatorsAA#/), [*](OperatorsAA#*), [+](OperatorsAA#+), [blend](OperatorsBC#blend), [brewer_colors](OperatorsBC#brewer_colors), [brewer_palettes](OperatorsBC#brewer_palettes), [grayscale](OperatorsDH#grayscale), [hsb](OperatorsDH#hsb), [mean](OperatorsIM#mean), [median](OperatorsIM#median), [rgb](OperatorsNR#rgb), [rnd_color](OperatorsNR#rnd_color), [sum](OperatorsSZ#sum), 
+[-](OperatorsAA#-), [/](OperatorsAA#/), [*](OperatorsAA#*), [+](OperatorsAA#+), [blend](OperatorsBC#blend), [brewer_colors](OperatorsBC#brewer_colors), [brewer_palettes](OperatorsBC#brewer_palettes), [gradient](OperatorsDH#gradient), [grayscale](OperatorsDH#grayscale), [hsb](OperatorsDH#hsb), [mean](OperatorsIM#mean), [median](OperatorsIM#median), [palette](OperatorsNR#palette), [rgb](OperatorsNR#rgb), [rnd_color](OperatorsNR#rnd_color), [scale](OperatorsSZ#scale), [sum](OperatorsSZ#sum), 
 
 ----
 
@@ -119,7 +119,7 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### Containers-related operators
-[-](OperatorsAA#-), [::](OperatorsAA#::), [+](OperatorsAA#+), [accumulate](OperatorsAA#accumulate), [all_match](OperatorsAA#all_match), [among](OperatorsAA#among), [at](OperatorsAA#at), [collect](OperatorsBC#collect), [contains](OperatorsBC#contains), [contains_all](OperatorsBC#contains_all), [contains_any](OperatorsBC#contains_any), [contains_key](OperatorsBC#contains_key), [count](OperatorsBC#count), [empty](OperatorsDH#empty), [every](OperatorsDH#every), [first](OperatorsDH#first), [first_with](OperatorsDH#first_with), [get](OperatorsDH#get), [group_by](OperatorsDH#group_by), [in](OperatorsIM#in), [index_by](OperatorsIM#index_by), [inter](OperatorsIM#inter), [interleave](OperatorsIM#interleave), [internal_integrated_value](OperatorsIM#internal_integrated_value), [last](OperatorsIM#last), [last_with](OperatorsIM#last_with), [length](OperatorsIM#length), [max](OperatorsIM#max), [max_of](OperatorsIM#max_of), [mean](OperatorsIM#mean), [mean_of](OperatorsIM#mean_of), [median](OperatorsIM#median), [min](OperatorsIM#min), [min_of](OperatorsIM#min_of), [mul](OperatorsIM#mul), [none_matches](OperatorsNR#none_matches), [one_matches](OperatorsNR#one_matches), [one_of](OperatorsNR#one_of), [product_of](OperatorsNR#product_of), [range](OperatorsNR#range), [remove_duplicates](OperatorsNR#remove_duplicates), [reverse](OperatorsNR#reverse), [shuffle](OperatorsSZ#shuffle), [sort_by](OperatorsSZ#sort_by), [split](OperatorsSZ#split), [split_in](OperatorsSZ#split_in), [split_using](OperatorsSZ#split_using), [sum](OperatorsSZ#sum), [sum_of](OperatorsSZ#sum_of), [union](OperatorsSZ#union), [variance_of](OperatorsSZ#variance_of), [where](OperatorsSZ#where), [with_max_of](OperatorsSZ#with_max_of), [with_min_of](OperatorsSZ#with_min_of), 
+[-](OperatorsAA#-), [::](OperatorsAA#::), [+](OperatorsAA#+), [accumulate](OperatorsAA#accumulate), [all_match](OperatorsAA#all_match), [among](OperatorsAA#among), [at](OperatorsAA#at), [cartesian_product](OperatorsBC#cartesian_product), [collect](OperatorsBC#collect), [contains](OperatorsBC#contains), [contains_all](OperatorsBC#contains_all), [contains_any](OperatorsBC#contains_any), [contains_key](OperatorsBC#contains_key), [count](OperatorsBC#count), [empty](OperatorsDH#empty), [every](OperatorsDH#every), [first](OperatorsDH#first), [first_with](OperatorsDH#first_with), [get](OperatorsDH#get), [group_by](OperatorsDH#group_by), [in](OperatorsIM#in), [index_by](OperatorsIM#index_by), [inter](OperatorsIM#inter), [interleave](OperatorsIM#interleave), [internal_integrated_value](OperatorsIM#internal_integrated_value), [last](OperatorsIM#last), [last_with](OperatorsIM#last_with), [length](OperatorsIM#length), [max](OperatorsIM#max), [max_of](OperatorsIM#max_of), [mean](OperatorsIM#mean), [mean_of](OperatorsIM#mean_of), [median](OperatorsIM#median), [min](OperatorsIM#min), [min_of](OperatorsIM#min_of), [mul](OperatorsIM#mul), [none_matches](OperatorsNR#none_matches), [one_matches](OperatorsNR#one_matches), [one_of](OperatorsNR#one_of), [product_of](OperatorsNR#product_of), [range](OperatorsNR#range), [remove_duplicates](OperatorsNR#remove_duplicates), [reverse](OperatorsNR#reverse), [shuffle](OperatorsSZ#shuffle), [sort_by](OperatorsSZ#sort_by), [split](OperatorsSZ#split), [split_in](OperatorsSZ#split_in), [split_using](OperatorsSZ#split_using), [sum](OperatorsSZ#sum), [sum_of](OperatorsSZ#sum_of), [union](OperatorsSZ#union), [variance_of](OperatorsSZ#variance_of), [where](OperatorsSZ#where), [with_max_of](OperatorsSZ#with_max_of), [with_min_of](OperatorsSZ#with_min_of), 
 
 ----
 
@@ -138,11 +138,6 @@ Note that due to the fact that actions are written by modelers, the general func
 
 ----
 
-### Driving operators
-[as_driving_graph](OperatorsAA#as_driving_graph), [extract_nodes](OperatorsDH#extract_nodes), 
-
-----
-
 ### edge
 [edge_between](OperatorsDH#edge_between), [strahler](OperatorsSZ#strahler), 
 
@@ -154,7 +149,7 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### Files-related operators
-[crs](OperatorsBC#crs), [csv_file](OperatorsBC#csv_file), [dxf_file](OperatorsDH#dxf_file), [evaluate_sub_model](OperatorsDH#evaluate_sub_model), [file_exists](OperatorsDH#file_exists), [folder](OperatorsDH#folder), [folder_exists](OperatorsDH#folder_exists), [gaml_file](OperatorsDH#gaml_file), [geojson_file](OperatorsDH#geojson_file), [get](OperatorsDH#get), [gif_file](OperatorsDH#gif_file), [gml_file](OperatorsDH#gml_file), [grid_file](OperatorsDH#grid_file), [image_file](OperatorsIM#image_file), [is_csv](OperatorsIM#is_csv), [is_dxf](OperatorsIM#is_dxf), [is_gaml](OperatorsIM#is_gaml), [is_geojson](OperatorsIM#is_geojson), [is_gif](OperatorsIM#is_gif), [is_gml](OperatorsIM#is_gml), [is_grid](OperatorsIM#is_grid), [is_image](OperatorsIM#is_image), [is_json](OperatorsIM#is_json), [is_obj](OperatorsIM#is_obj), [is_osm](OperatorsIM#is_osm), [is_pgm](OperatorsIM#is_pgm), [is_property](OperatorsIM#is_property), [is_R](OperatorsIM#is_r), [is_saved_simulation](OperatorsIM#is_saved_simulation), [is_shape](OperatorsIM#is_shape), [is_svg](OperatorsIM#is_svg), [is_text](OperatorsIM#is_text), [is_threeds](OperatorsIM#is_threeds), [is_xml](OperatorsIM#is_xml), [json_file](OperatorsIM#json_file), [new_folder](OperatorsNR#new_folder), [obj_file](OperatorsNR#obj_file), [osm_file](OperatorsNR#osm_file), [pgm_file](OperatorsNR#pgm_file), [property_file](OperatorsNR#property_file), [R_file](OperatorsNR#r_file), [read](OperatorsNR#read), [saved_simulation_file](OperatorsSZ#saved_simulation_file), [shape_file](OperatorsSZ#shape_file), [step_sub_model](OperatorsSZ#step_sub_model), [svg_file](OperatorsSZ#svg_file), [text_file](OperatorsSZ#text_file), [threeds_file](OperatorsSZ#threeds_file), [writable](OperatorsSZ#writable), [xml_file](OperatorsSZ#xml_file), 
+[crs](OperatorsBC#crs), [csv_file](OperatorsBC#csv_file), [delete_file](OperatorsDH#delete_file), [dxf_file](OperatorsDH#dxf_file), [evaluate_sub_model](OperatorsDH#evaluate_sub_model), [file_exists](OperatorsDH#file_exists), [folder](OperatorsDH#folder), [folder_exists](OperatorsDH#folder_exists), [gaml_file](OperatorsDH#gaml_file), [geojson_file](OperatorsDH#geojson_file), [get](OperatorsDH#get), [gif_file](OperatorsDH#gif_file), [gml_file](OperatorsDH#gml_file), [graph6_file](OperatorsDH#graph6_file), [graphdimacs_file](OperatorsDH#graphdimacs_file), [graphdot_file](OperatorsDH#graphdot_file), [graphgexf_file](OperatorsDH#graphgexf_file), [graphgml_file](OperatorsDH#graphgml_file), [graphml_file](OperatorsDH#graphml_file), [graphtsplib_file](OperatorsDH#graphtsplib_file), [grid_file](OperatorsDH#grid_file), [image_file](OperatorsIM#image_file), [is_csv](OperatorsIM#is_csv), [is_dxf](OperatorsIM#is_dxf), [is_gaml](OperatorsIM#is_gaml), [is_geojson](OperatorsIM#is_geojson), [is_gif](OperatorsIM#is_gif), [is_gml](OperatorsIM#is_gml), [is_graph6](OperatorsIM#is_graph6), [is_graphdimacs](OperatorsIM#is_graphdimacs), [is_graphdot](OperatorsIM#is_graphdot), [is_graphgexf](OperatorsIM#is_graphgexf), [is_graphgml](OperatorsIM#is_graphgml), [is_graphml](OperatorsIM#is_graphml), [is_graphtsplib](OperatorsIM#is_graphtsplib), [is_grid](OperatorsIM#is_grid), [is_image](OperatorsIM#is_image), [is_json](OperatorsIM#is_json), [is_obj](OperatorsIM#is_obj), [is_osm](OperatorsIM#is_osm), [is_pgm](OperatorsIM#is_pgm), [is_property](OperatorsIM#is_property), [is_R](OperatorsIM#is_r), [is_saved_simulation](OperatorsIM#is_saved_simulation), [is_shape](OperatorsIM#is_shape), [is_svg](OperatorsIM#is_svg), [is_text](OperatorsIM#is_text), [is_threeds](OperatorsIM#is_threeds), [is_xml](OperatorsIM#is_xml), [json_file](OperatorsIM#json_file), [new_folder](OperatorsNR#new_folder), [obj_file](OperatorsNR#obj_file), [osm_file](OperatorsNR#osm_file), [pgm_file](OperatorsNR#pgm_file), [property_file](OperatorsNR#property_file), [R_file](OperatorsNR#r_file), [read](OperatorsNR#read), [saved_simulation_file](OperatorsSZ#saved_simulation_file), [shape_file](OperatorsSZ#shape_file), [step_sub_model](OperatorsSZ#step_sub_model), [svg_file](OperatorsSZ#svg_file), [text_file](OperatorsSZ#text_file), [threeds_file](OperatorsSZ#threeds_file), [unzip](OperatorsSZ#unzip), [writable](OperatorsSZ#writable), [xml_file](OperatorsSZ#xml_file), [zip](OperatorsSZ#zip), 
 
 ----
 
@@ -163,18 +158,28 @@ Note that due to the fact that actions are written by modelers, the general func
 
 ----
 
+### GamaMaterialType
+[material](OperatorsIM#material), 
+
+----
+
 ### GamaMetaType
 [type_of](OperatorsSZ#type_of), 
 
 ----
 
+### Gen*
+[add_attribute](OperatorsAA#add_attribute), [add_census_file](OperatorsAA#add_census_file), [add_mapper](OperatorsAA#add_mapper), [add_marginals](OperatorsAA#add_marginals), [add_range_attribute](OperatorsAA#add_range_attribute), [with_generation_algo](OperatorsSZ#with_generation_algo), 
+
+----
+
 ### Graphs-related operators
-[add_edge](OperatorsAA#add_edge), [add_node](OperatorsAA#add_node), [adjacency](OperatorsAA#adjacency), [agent_from_geometry](OperatorsAA#agent_from_geometry), [all_pairs_shortest_path](OperatorsAA#all_pairs_shortest_path), [alpha_index](OperatorsAA#alpha_index), [as_distance_graph](OperatorsAA#as_distance_graph), [as_edge_graph](OperatorsAA#as_edge_graph), [as_intersection_graph](OperatorsAA#as_intersection_graph), [as_path](OperatorsAA#as_path), [beta_index](OperatorsBC#beta_index), [betweenness_centrality](OperatorsBC#betweenness_centrality), [biggest_cliques_of](OperatorsBC#biggest_cliques_of), [connected_components_of](OperatorsBC#connected_components_of), [connectivity_index](OperatorsBC#connectivity_index), [contains_edge](OperatorsBC#contains_edge), [contains_vertex](OperatorsBC#contains_vertex), [degree_of](OperatorsDH#degree_of), [directed](OperatorsDH#directed), [edge](OperatorsDH#edge), [edge_between](OperatorsDH#edge_between), [edge_betweenness](OperatorsDH#edge_betweenness), [edges](OperatorsDH#edges), [gamma_index](OperatorsDH#gamma_index), [generate_barabasi_albert](OperatorsDH#generate_barabasi_albert), [generate_complete_graph](OperatorsDH#generate_complete_graph), [generate_watts_strogatz](OperatorsDH#generate_watts_strogatz), [grid_cells_to_graph](OperatorsDH#grid_cells_to_graph), [in_degree_of](OperatorsIM#in_degree_of), [in_edges_of](OperatorsIM#in_edges_of), [layout_circle](OperatorsIM#layout_circle), [layout_force](OperatorsIM#layout_force), [layout_grid](OperatorsIM#layout_grid), [load_graph_from_file](OperatorsIM#load_graph_from_file), [load_shortest_paths](OperatorsIM#load_shortest_paths), [main_connected_component](OperatorsIM#main_connected_component), [max_flow_between](OperatorsIM#max_flow_between), [maximal_cliques_of](OperatorsIM#maximal_cliques_of), [nb_cycles](OperatorsNR#nb_cycles), [neighbors_of](OperatorsNR#neighbors_of), [node](OperatorsNR#node), [nodes](OperatorsNR#nodes), [out_degree_of](OperatorsNR#out_degree_of), [out_edges_of](OperatorsNR#out_edges_of), [path_between](OperatorsNR#path_between), [paths_between](OperatorsNR#paths_between), [predecessors_of](OperatorsNR#predecessors_of), [remove_node_from](OperatorsNR#remove_node_from), [rewire_n](OperatorsNR#rewire_n), [source_of](OperatorsSZ#source_of), [spatial_graph](OperatorsSZ#spatial_graph), [strahler](OperatorsSZ#strahler), [successors_of](OperatorsSZ#successors_of), [sum](OperatorsSZ#sum), [target_of](OperatorsSZ#target_of), [undirected](OperatorsSZ#undirected), [use_cache](OperatorsSZ#use_cache), [weight_of](OperatorsSZ#weight_of), [with_optimizer_type](OperatorsSZ#with_optimizer_type), [with_weights](OperatorsSZ#with_weights), 
+[add_edge](OperatorsAA#add_edge), [add_node](OperatorsAA#add_node), [adjacency](OperatorsAA#adjacency), [agent_from_geometry](OperatorsAA#agent_from_geometry), [all_pairs_shortest_path](OperatorsAA#all_pairs_shortest_path), [alpha_index](OperatorsAA#alpha_index), [as_distance_graph](OperatorsAA#as_distance_graph), [as_edge_graph](OperatorsAA#as_edge_graph), [as_intersection_graph](OperatorsAA#as_intersection_graph), [as_path](OperatorsAA#as_path), [as_spatial_graph](OperatorsAA#as_spatial_graph), [beta_index](OperatorsBC#beta_index), [betweenness_centrality](OperatorsBC#betweenness_centrality), [biggest_cliques_of](OperatorsBC#biggest_cliques_of), [connected_components_of](OperatorsBC#connected_components_of), [connectivity_index](OperatorsBC#connectivity_index), [contains_edge](OperatorsBC#contains_edge), [contains_vertex](OperatorsBC#contains_vertex), [degree_of](OperatorsDH#degree_of), [directed](OperatorsDH#directed), [edge](OperatorsDH#edge), [edge_between](OperatorsDH#edge_between), [edge_betweenness](OperatorsDH#edge_betweenness), [edges](OperatorsDH#edges), [gamma_index](OperatorsDH#gamma_index), [generate_barabasi_albert](OperatorsDH#generate_barabasi_albert), [generate_complete_graph](OperatorsDH#generate_complete_graph), [generate_random_graph](OperatorsDH#generate_random_graph), [generate_watts_strogatz](OperatorsDH#generate_watts_strogatz), [girvan_newman_clustering](OperatorsDH#girvan_newman_clustering), [grid_cells_to_graph](OperatorsDH#grid_cells_to_graph), [in_degree_of](OperatorsIM#in_degree_of), [in_edges_of](OperatorsIM#in_edges_of), [k_spanning_tree_clustering](OperatorsIM#k_spanning_tree_clustering), [label_propagation_clustering](OperatorsIM#label_propagation_clustering), [layout_circle](OperatorsIM#layout_circle), [layout_force](OperatorsIM#layout_force), [layout_force_FR](OperatorsIM#layout_force_fr), [layout_force_FR_indexed](OperatorsIM#layout_force_fr_indexed), [layout_grid](OperatorsIM#layout_grid), [load_shortest_paths](OperatorsIM#load_shortest_paths), [main_connected_component](OperatorsIM#main_connected_component), [max_flow_between](OperatorsIM#max_flow_between), [maximal_cliques_of](OperatorsIM#maximal_cliques_of), [nb_cycles](OperatorsNR#nb_cycles), [neighbors_of](OperatorsNR#neighbors_of), [node](OperatorsNR#node), [nodes](OperatorsNR#nodes), [out_degree_of](OperatorsNR#out_degree_of), [out_edges_of](OperatorsNR#out_edges_of), [path_between](OperatorsNR#path_between), [paths_between](OperatorsNR#paths_between), [predecessors_of](OperatorsNR#predecessors_of), [remove_node_from](OperatorsNR#remove_node_from), [rewire_n](OperatorsNR#rewire_n), [source_of](OperatorsSZ#source_of), [spatial_graph](OperatorsSZ#spatial_graph), [strahler](OperatorsSZ#strahler), [successors_of](OperatorsSZ#successors_of), [sum](OperatorsSZ#sum), [target_of](OperatorsSZ#target_of), [undirected](OperatorsSZ#undirected), [use_cache](OperatorsSZ#use_cache), [weight_of](OperatorsSZ#weight_of), [with_k_shortest_path_algorithm](OperatorsSZ#with_k_shortest_path_algorithm), [with_shortest_path_algorithm](OperatorsSZ#with_shortest_path_algorithm), [with_weights](OperatorsSZ#with_weights), 
 
 ----
 
 ### Grid-related operators
-[as_4_grid](OperatorsAA#as_4_grid), [as_grid](OperatorsAA#as_grid), [as_hexagonal_grid](OperatorsAA#as_hexagonal_grid), [grid_at](OperatorsDH#grid_at), [path_between](OperatorsNR#path_between), 
+[as_4_grid](OperatorsAA#as_4_grid), [as_grid](OperatorsAA#as_grid), [as_hexagonal_grid](OperatorsAA#as_hexagonal_grid), [cell_at](OperatorsBC#cell_at), [cells_in](OperatorsBC#cells_in), [cells_overlapping](OperatorsBC#cells_overlapping), [field](OperatorsDH#field), [grid_at](OperatorsDH#grid_at), [neighbors_of](OperatorsNR#neighbors_of), [path_between](OperatorsNR#path_between), [points_in](OperatorsNR#points_in), [values_in](OperatorsSZ#values_in), 
 
 ----
 
@@ -203,11 +208,6 @@ Note that due to the fact that actions are written by modelers, the general func
 
 ----
 
-### Material
-[material](OperatorsIM#material), 
-
-----
-
 ### Matrix-related operators
 [-](OperatorsAA#-), [/](OperatorsAA#/), [.](OperatorsAA#.), [*](OperatorsAA#*), [+](OperatorsAA#+), [append_horizontally](OperatorsAA#append_horizontally), [append_vertically](OperatorsAA#append_vertically), [column_at](OperatorsBC#column_at), [columns_list](OperatorsBC#columns_list), [determinant](OperatorsDH#determinant), [eigenvalues](OperatorsDH#eigenvalues), [index_of](OperatorsIM#index_of), [inverse](OperatorsIM#inverse), [last_index_of](OperatorsIM#last_index_of), [row_at](OperatorsNR#row_at), [rows_list](OperatorsNR#rows_list), [shuffle](OperatorsSZ#shuffle), [trace](OperatorsSZ#trace), [transpose](OperatorsSZ#transpose), 
 
@@ -229,7 +229,7 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### Random operators
-[binomial](OperatorsBC#binomial), [flip](OperatorsDH#flip), [gamma_density](OperatorsDH#gamma_density), [gamma_rnd](OperatorsDH#gamma_rnd), [gamma_trunc_rnd](OperatorsDH#gamma_trunc_rnd), [gauss](OperatorsDH#gauss), [lognormal_density](OperatorsIM#lognormal_density), [lognormal_rnd](OperatorsIM#lognormal_rnd), [lognormal_trunc_rnd](OperatorsIM#lognormal_trunc_rnd), [open_simplex_generator](OperatorsNR#open_simplex_generator), [poisson](OperatorsNR#poisson), [rnd](OperatorsNR#rnd), [rnd_choice](OperatorsNR#rnd_choice), [sample](OperatorsSZ#sample), [shuffle](OperatorsSZ#shuffle), [simplex_generator](OperatorsSZ#simplex_generator), [skew_gauss](OperatorsSZ#skew_gauss), [truncated_gauss](OperatorsSZ#truncated_gauss), [weibull_density](OperatorsSZ#weibull_density), [weibull_rnd](OperatorsSZ#weibull_rnd), [weibull_trunc_rnd](OperatorsSZ#weibull_trunc_rnd), 
+[binomial](OperatorsBC#binomial), [flip](OperatorsDH#flip), [gamma_density](OperatorsDH#gamma_density), [gamma_rnd](OperatorsDH#gamma_rnd), [gamma_trunc_rnd](OperatorsDH#gamma_trunc_rnd), [gauss](OperatorsDH#gauss), [generate_terrain](OperatorsDH#generate_terrain), [lognormal_density](OperatorsIM#lognormal_density), [lognormal_rnd](OperatorsIM#lognormal_rnd), [lognormal_trunc_rnd](OperatorsIM#lognormal_trunc_rnd), [poisson](OperatorsNR#poisson), [rnd](OperatorsNR#rnd), [rnd_choice](OperatorsNR#rnd_choice), [sample](OperatorsSZ#sample), [shuffle](OperatorsSZ#shuffle), [skew_gauss](OperatorsSZ#skew_gauss), [truncated_gauss](OperatorsSZ#truncated_gauss), [weibull_density](OperatorsSZ#weibull_density), [weibull_rnd](OperatorsSZ#weibull_rnd), [weibull_trunc_rnd](OperatorsSZ#weibull_trunc_rnd), 
 
 ----
 
@@ -244,7 +244,7 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### Spatial operators
-[-](OperatorsAA#-), [*](OperatorsAA#*), [+](OperatorsAA#+), [add_point](OperatorsAA#add_point), [agent_closest_to](OperatorsAA#agent_closest_to), [agent_farthest_to](OperatorsAA#agent_farthest_to), [agents_at_distance](OperatorsAA#agents_at_distance), [agents_inside](OperatorsAA#agents_inside), [agents_overlapping](OperatorsAA#agents_overlapping), [angle_between](OperatorsAA#angle_between), [any_location_in](OperatorsAA#any_location_in), [arc](OperatorsAA#arc), [around](OperatorsAA#around), [as_4_grid](OperatorsAA#as_4_grid), [as_grid](OperatorsAA#as_grid), [as_hexagonal_grid](OperatorsAA#as_hexagonal_grid), [at_distance](OperatorsAA#at_distance), [at_location](OperatorsAA#at_location), [box](OperatorsBC#box), [centroid](OperatorsBC#centroid), [circle](OperatorsBC#circle), [clean](OperatorsBC#clean), [clean_network](OperatorsBC#clean_network), [closest_points_with](OperatorsBC#closest_points_with), [closest_to](OperatorsBC#closest_to), [cone](OperatorsBC#cone), [cone3D](OperatorsBC#cone3d), [convex_hull](OperatorsBC#convex_hull), [covers](OperatorsBC#covers), [cross](OperatorsBC#cross), [crosses](OperatorsBC#crosses), [crs](OperatorsBC#crs), [CRS_transform](OperatorsBC#crs_transform), [cube](OperatorsBC#cube), [curve](OperatorsBC#curve), [cylinder](OperatorsBC#cylinder), [dem](OperatorsDH#dem), [direction_between](OperatorsDH#direction_between), [disjoint_from](OperatorsDH#disjoint_from), [distance_between](OperatorsDH#distance_between), [distance_to](OperatorsDH#distance_to), [ellipse](OperatorsDH#ellipse), [elliptical_arc](OperatorsDH#elliptical_arc), [envelope](OperatorsDH#envelope), [farthest_point_to](OperatorsDH#farthest_point_to), [farthest_to](OperatorsDH#farthest_to), [geometry_collection](OperatorsDH#geometry_collection), [gini](OperatorsDH#gini), [hexagon](OperatorsDH#hexagon), [hierarchical_clustering](OperatorsDH#hierarchical_clustering), [IDW](OperatorsIM#idw), [inside](OperatorsIM#inside), [inter](OperatorsIM#inter), [intersects](OperatorsIM#intersects), [inverse_rotation](OperatorsIM#inverse_rotation), [line](OperatorsIM#line), [link](OperatorsIM#link), [masked_by](OperatorsIM#masked_by), [moran](OperatorsIM#moran), [neighbors_at](OperatorsNR#neighbors_at), [neighbors_of](OperatorsNR#neighbors_of), [normalized_rotation](OperatorsNR#normalized_rotation), [overlapping](OperatorsNR#overlapping), [overlaps](OperatorsNR#overlaps), [partially_overlaps](OperatorsNR#partially_overlaps), [path_between](OperatorsNR#path_between), [path_to](OperatorsNR#path_to), [plan](OperatorsNR#plan), [points_along](OperatorsNR#points_along), [points_at](OperatorsNR#points_at), [points_on](OperatorsNR#points_on), [polygon](OperatorsNR#polygon), [polyhedron](OperatorsNR#polyhedron), [pyramid](OperatorsNR#pyramid), [rectangle](OperatorsNR#rectangle), [rotated_by](OperatorsNR#rotated_by), [rotation_composition](OperatorsNR#rotation_composition), [round](OperatorsNR#round), [scaled_to](OperatorsSZ#scaled_to), [set_z](OperatorsSZ#set_z), [simple_clustering_by_distance](OperatorsSZ#simple_clustering_by_distance), [simplification](OperatorsSZ#simplification), [skeletonize](OperatorsSZ#skeletonize), [smooth](OperatorsSZ#smooth), [sphere](OperatorsSZ#sphere), [split_at](OperatorsSZ#split_at), [split_geometry](OperatorsSZ#split_geometry), [split_lines](OperatorsSZ#split_lines), [square](OperatorsSZ#square), [squircle](OperatorsSZ#squircle), [teapot](OperatorsSZ#teapot), [to_GAMA_CRS](OperatorsSZ#to_gama_crs), [to_rectangles](OperatorsSZ#to_rectangles), [to_segments](OperatorsSZ#to_segments), [to_squares](OperatorsSZ#to_squares), [to_sub_geometries](OperatorsSZ#to_sub_geometries), [touches](OperatorsSZ#touches), [towards](OperatorsSZ#towards), [transformed_by](OperatorsSZ#transformed_by), [translated_by](OperatorsSZ#translated_by), [triangle](OperatorsSZ#triangle), [triangulate](OperatorsSZ#triangulate), [union](OperatorsSZ#union), [using](OperatorsSZ#using), [voronoi](OperatorsSZ#voronoi), [with_precision](OperatorsSZ#with_precision), [without_holes](OperatorsSZ#without_holes), 
+[-](OperatorsAA#-), [*](OperatorsAA#*), [+](OperatorsAA#+), [add_point](OperatorsAA#add_point), [agent_closest_to](OperatorsAA#agent_closest_to), [agent_farthest_to](OperatorsAA#agent_farthest_to), [agents_at_distance](OperatorsAA#agents_at_distance), [agents_covering](OperatorsAA#agents_covering), [agents_crossing](OperatorsAA#agents_crossing), [agents_inside](OperatorsAA#agents_inside), [agents_overlapping](OperatorsAA#agents_overlapping), [agents_partially_overlapping](OperatorsAA#agents_partially_overlapping), [agents_touching](OperatorsAA#agents_touching), [angle_between](OperatorsAA#angle_between), [any_location_in](OperatorsAA#any_location_in), [arc](OperatorsAA#arc), [around](OperatorsAA#around), [as_4_grid](OperatorsAA#as_4_grid), [as_driving_graph](OperatorsAA#as_driving_graph), [as_grid](OperatorsAA#as_grid), [as_hexagonal_grid](OperatorsAA#as_hexagonal_grid), [at_distance](OperatorsAA#at_distance), [at_location](OperatorsAA#at_location), [box](OperatorsBC#box), [centroid](OperatorsBC#centroid), [circle](OperatorsBC#circle), [clean](OperatorsBC#clean), [clean_network](OperatorsBC#clean_network), [closest_points_with](OperatorsBC#closest_points_with), [closest_to](OperatorsBC#closest_to), [closest_tob](OperatorsBC#closest_tob), [cone](OperatorsBC#cone), [cone3D](OperatorsBC#cone3d), [convex_hull](OperatorsBC#convex_hull), [covering](OperatorsBC#covering), [covers](OperatorsBC#covers), [cross](OperatorsBC#cross), [crosses](OperatorsBC#crosses), [crossing](OperatorsBC#crossing), [crs](OperatorsBC#crs), [CRS_transform](OperatorsBC#crs_transform), [cube](OperatorsBC#cube), [curve](OperatorsBC#curve), [cylinder](OperatorsBC#cylinder), [direction_between](OperatorsDH#direction_between), [disjoint_from](OperatorsDH#disjoint_from), [distance_between](OperatorsDH#distance_between), [distance_to](OperatorsDH#distance_to), [ellipse](OperatorsDH#ellipse), [elliptical_arc](OperatorsDH#elliptical_arc), [envelope](OperatorsDH#envelope), [farthest_point_to](OperatorsDH#farthest_point_to), [farthest_to](OperatorsDH#farthest_to), [geometry_collection](OperatorsDH#geometry_collection), [gini](OperatorsDH#gini), [hexagon](OperatorsDH#hexagon), [hierarchical_clustering](OperatorsDH#hierarchical_clustering), [IDW](OperatorsIM#idw), [inside](OperatorsIM#inside), [inter](OperatorsIM#inter), [intersects](OperatorsIM#intersects), [inverse_rotation](OperatorsIM#inverse_rotation), [line](OperatorsIM#line), [link](OperatorsIM#link), [masked_by](OperatorsIM#masked_by), [moran](OperatorsIM#moran), [neighbors_at](OperatorsNR#neighbors_at), [neighbors_of](OperatorsNR#neighbors_of), [normalized_rotation](OperatorsNR#normalized_rotation), [overlapping](OperatorsNR#overlapping), [overlaps](OperatorsNR#overlaps), [partially_overlapping](OperatorsNR#partially_overlapping), [partially_overlaps](OperatorsNR#partially_overlaps), [path_between](OperatorsNR#path_between), [path_to](OperatorsNR#path_to), [plan](OperatorsNR#plan), [points_along](OperatorsNR#points_along), [points_at](OperatorsNR#points_at), [points_on](OperatorsNR#points_on), [polygon](OperatorsNR#polygon), [polyhedron](OperatorsNR#polyhedron), [pyramid](OperatorsNR#pyramid), [rectangle](OperatorsNR#rectangle), [rotated_by](OperatorsNR#rotated_by), [rotation_composition](OperatorsNR#rotation_composition), [round](OperatorsNR#round), [scaled_to](OperatorsSZ#scaled_to), [set_z](OperatorsSZ#set_z), [simple_clustering_by_distance](OperatorsSZ#simple_clustering_by_distance), [simplification](OperatorsSZ#simplification), [skeletonize](OperatorsSZ#skeletonize), [smooth](OperatorsSZ#smooth), [sphere](OperatorsSZ#sphere), [split_at](OperatorsSZ#split_at), [split_geometry](OperatorsSZ#split_geometry), [split_lines](OperatorsSZ#split_lines), [square](OperatorsSZ#square), [squircle](OperatorsSZ#squircle), [teapot](OperatorsSZ#teapot), [to_GAMA_CRS](OperatorsSZ#to_gama_crs), [to_rectangles](OperatorsSZ#to_rectangles), [to_segments](OperatorsSZ#to_segments), [to_squares](OperatorsSZ#to_squares), [to_sub_geometries](OperatorsSZ#to_sub_geometries), [touches](OperatorsSZ#touches), [touching](OperatorsSZ#touching), [towards](OperatorsSZ#towards), [transformed_by](OperatorsSZ#transformed_by), [translated_by](OperatorsSZ#translated_by), [triangle](OperatorsSZ#triangle), [triangulate](OperatorsSZ#triangulate), [union](OperatorsSZ#union), [using](OperatorsSZ#using), [voronoi](OperatorsSZ#voronoi), [with_precision](OperatorsSZ#with_precision), [without_holes](OperatorsSZ#without_holes), 
 
 ----
 
@@ -254,7 +254,7 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### Spatial queries operators
-[agent_closest_to](OperatorsAA#agent_closest_to), [agent_farthest_to](OperatorsAA#agent_farthest_to), [agents_at_distance](OperatorsAA#agents_at_distance), [agents_inside](OperatorsAA#agents_inside), [agents_overlapping](OperatorsAA#agents_overlapping), [at_distance](OperatorsAA#at_distance), [closest_to](OperatorsBC#closest_to), [farthest_to](OperatorsDH#farthest_to), [inside](OperatorsIM#inside), [neighbors_at](OperatorsNR#neighbors_at), [neighbors_of](OperatorsNR#neighbors_of), [overlapping](OperatorsNR#overlapping), 
+[agent_closest_to](OperatorsAA#agent_closest_to), [agent_farthest_to](OperatorsAA#agent_farthest_to), [agents_at_distance](OperatorsAA#agents_at_distance), [agents_covering](OperatorsAA#agents_covering), [agents_crossing](OperatorsAA#agents_crossing), [agents_inside](OperatorsAA#agents_inside), [agents_overlapping](OperatorsAA#agents_overlapping), [agents_partially_overlapping](OperatorsAA#agents_partially_overlapping), [agents_touching](OperatorsAA#agents_touching), [at_distance](OperatorsAA#at_distance), [closest_to](OperatorsBC#closest_to), [covering](OperatorsBC#covering), [crossing](OperatorsBC#crossing), [farthest_to](OperatorsDH#farthest_to), [inside](OperatorsIM#inside), [neighbors_at](OperatorsNR#neighbors_at), [neighbors_of](OperatorsNR#neighbors_of), [overlapping](OperatorsNR#overlapping), [partially_overlapping](OperatorsNR#partially_overlapping), [touching](OperatorsSZ#touching), 
 
 ----
 
@@ -279,12 +279,12 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### Statistical operators
-[auto_correlation](OperatorsAA#auto_correlation), [beta](OperatorsBC#beta), [binomial_coeff](OperatorsBC#binomial_coeff), [binomial_complemented](OperatorsBC#binomial_complemented), [binomial_sum](OperatorsBC#binomial_sum), [build](OperatorsBC#build), [chi_square](OperatorsBC#chi_square), [chi_square_complemented](OperatorsBC#chi_square_complemented), [corR](OperatorsBC#corr), [correlation](OperatorsBC#correlation), [covariance](OperatorsBC#covariance), [dbscan](OperatorsDH#dbscan), [distribution_of](OperatorsDH#distribution_of), [distribution2d_of](OperatorsDH#distribution2d_of), [dtw](OperatorsDH#dtw), [durbin_watson](OperatorsDH#durbin_watson), [frequency_of](OperatorsDH#frequency_of), [gamma](OperatorsDH#gamma), [gamma_distribution](OperatorsDH#gamma_distribution), [gamma_distribution_complemented](OperatorsDH#gamma_distribution_complemented), [geometric_mean](OperatorsDH#geometric_mean), [gini](OperatorsDH#gini), [harmonic_mean](OperatorsDH#harmonic_mean), [hierarchical_clustering](OperatorsDH#hierarchical_clustering), [incomplete_beta](OperatorsIM#incomplete_beta), [incomplete_gamma](OperatorsIM#incomplete_gamma), [incomplete_gamma_complement](OperatorsIM#incomplete_gamma_complement), [kmeans](OperatorsIM#kmeans), [kurtosis](OperatorsIM#kurtosis), [kurtosis](OperatorsIM#kurtosis), [log_gamma](OperatorsIM#log_gamma), [max](OperatorsIM#max), [mean](OperatorsIM#mean), [mean_deviation](OperatorsIM#mean_deviation), [meanR](OperatorsIM#meanr), [median](OperatorsIM#median), [min](OperatorsIM#min), [moment](OperatorsIM#moment), [moran](OperatorsIM#moran), [mul](OperatorsIM#mul), [normal_area](OperatorsNR#normal_area), [normal_density](OperatorsNR#normal_density), [normal_inverse](OperatorsNR#normal_inverse), [predict](OperatorsNR#predict), [pValue_for_fStat](OperatorsNR#pvalue_for_fstat), [pValue_for_tStat](OperatorsNR#pvalue_for_tstat), [quantile](OperatorsNR#quantile), [quantile_inverse](OperatorsNR#quantile_inverse), [rank_interpolated](OperatorsNR#rank_interpolated), [rms](OperatorsNR#rms), [simple_clustering_by_distance](OperatorsSZ#simple_clustering_by_distance), [skew](OperatorsSZ#skew), [skewness](OperatorsSZ#skewness), [split](OperatorsSZ#split), [split_in](OperatorsSZ#split_in), [split_using](OperatorsSZ#split_using), [standard_deviation](OperatorsSZ#standard_deviation), [student_area](OperatorsSZ#student_area), [student_t_inverse](OperatorsSZ#student_t_inverse), [sum](OperatorsSZ#sum), [variance](OperatorsSZ#variance), [variance](OperatorsSZ#variance), 
+[auto_correlation](OperatorsAA#auto_correlation), [beta](OperatorsBC#beta), [binomial_coeff](OperatorsBC#binomial_coeff), [binomial_complemented](OperatorsBC#binomial_complemented), [binomial_sum](OperatorsBC#binomial_sum), [build](OperatorsBC#build), [chi_square](OperatorsBC#chi_square), [chi_square_complemented](OperatorsBC#chi_square_complemented), [correlation](OperatorsBC#correlation), [covariance](OperatorsBC#covariance), [dbscan](OperatorsDH#dbscan), [distribution_of](OperatorsDH#distribution_of), [distribution2d_of](OperatorsDH#distribution2d_of), [dtw](OperatorsDH#dtw), [durbin_watson](OperatorsDH#durbin_watson), [frequency_of](OperatorsDH#frequency_of), [gamma](OperatorsDH#gamma), [gamma_distribution](OperatorsDH#gamma_distribution), [gamma_distribution_complemented](OperatorsDH#gamma_distribution_complemented), [geometric_mean](OperatorsDH#geometric_mean), [gini](OperatorsDH#gini), [harmonic_mean](OperatorsDH#harmonic_mean), [hierarchical_clustering](OperatorsDH#hierarchical_clustering), [incomplete_beta](OperatorsIM#incomplete_beta), [incomplete_gamma](OperatorsIM#incomplete_gamma), [incomplete_gamma_complement](OperatorsIM#incomplete_gamma_complement), [kmeans](OperatorsIM#kmeans), [kurtosis](OperatorsIM#kurtosis), [log_gamma](OperatorsIM#log_gamma), [max](OperatorsIM#max), [mean](OperatorsIM#mean), [mean_deviation](OperatorsIM#mean_deviation), [median](OperatorsIM#median), [min](OperatorsIM#min), [moment](OperatorsIM#moment), [moran](OperatorsIM#moran), [mul](OperatorsIM#mul), [normal_area](OperatorsNR#normal_area), [normal_density](OperatorsNR#normal_density), [normal_inverse](OperatorsNR#normal_inverse), [predict](OperatorsNR#predict), [pValue_for_fStat](OperatorsNR#pvalue_for_fstat), [pValue_for_tStat](OperatorsNR#pvalue_for_tstat), [quantile](OperatorsNR#quantile), [quantile_inverse](OperatorsNR#quantile_inverse), [rank_interpolated](OperatorsNR#rank_interpolated), [rms](OperatorsNR#rms), [simple_clustering_by_distance](OperatorsSZ#simple_clustering_by_distance), [skewness](OperatorsSZ#skewness), [split](OperatorsSZ#split), [split_in](OperatorsSZ#split_in), [split_using](OperatorsSZ#split_using), [standard_deviation](OperatorsSZ#standard_deviation), [student_area](OperatorsSZ#student_area), [student_t_inverse](OperatorsSZ#student_t_inverse), [sum](OperatorsSZ#sum), [t_test](OperatorsSZ#t_test), [variance](OperatorsSZ#variance), 
 
 ----
 
 ### Strings-related operators
-[+](OperatorsAA#+), [<](OperatorsAA#<), [<=](OperatorsAA#<=), [>](OperatorsAA#>), [>=](OperatorsAA#>=), [at](OperatorsAA#at), [char](OperatorsBC#char), [contains](OperatorsBC#contains), [contains_all](OperatorsBC#contains_all), [contains_any](OperatorsBC#contains_any), [copy_between](OperatorsBC#copy_between), [date](OperatorsDH#date), [empty](OperatorsDH#empty), [first](OperatorsDH#first), [in](OperatorsIM#in), [indented_by](OperatorsIM#indented_by), [index_of](OperatorsIM#index_of), [is_number](OperatorsIM#is_number), [last](OperatorsIM#last), [last_index_of](OperatorsIM#last_index_of), [length](OperatorsIM#length), [lower_case](OperatorsIM#lower_case), [replace](OperatorsNR#replace), [replace_regex](OperatorsNR#replace_regex), [reverse](OperatorsNR#reverse), [sample](OperatorsSZ#sample), [shuffle](OperatorsSZ#shuffle), [split_with](OperatorsSZ#split_with), [string](OperatorsSZ#string), [upper_case](OperatorsSZ#upper_case), 
+[+](OperatorsAA#+), [<](OperatorsAA#<), [<=](OperatorsAA#<=), [>](OperatorsAA#>), [>=](OperatorsAA#>=), [at](OperatorsAA#at), [char](OperatorsBC#char), [contains](OperatorsBC#contains), [contains_all](OperatorsBC#contains_all), [contains_any](OperatorsBC#contains_any), [copy_between](OperatorsBC#copy_between), [date](OperatorsDH#date), [empty](OperatorsDH#empty), [first](OperatorsDH#first), [in](OperatorsIM#in), [indented_by](OperatorsIM#indented_by), [index_of](OperatorsIM#index_of), [is_number](OperatorsIM#is_number), [last](OperatorsIM#last), [last_index_of](OperatorsIM#last_index_of), [length](OperatorsIM#length), [lower_case](OperatorsIM#lower_case), [regex_matches](OperatorsNR#regex_matches), [replace](OperatorsNR#replace), [replace_regex](OperatorsNR#replace_regex), [reverse](OperatorsNR#reverse), [sample](OperatorsSZ#sample), [shuffle](OperatorsSZ#shuffle), [split_with](OperatorsSZ#split_with), [string](OperatorsSZ#string), [upper_case](OperatorsSZ#upper_case), 
 
 ----
 
@@ -294,7 +294,7 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### System
-[.](OperatorsAA#.), [choose](OperatorsBC#choose), [command](OperatorsBC#command), [copy](OperatorsBC#copy), [copy_to_clipboard](OperatorsBC#copy_to_clipboard), [dead](OperatorsDH#dead), [enter](OperatorsDH#enter), [eval_gaml](OperatorsDH#eval_gaml), [every](OperatorsDH#every), [is_error](OperatorsIM#is_error), [is_warning](OperatorsIM#is_warning), [user_input](OperatorsSZ#user_input), 
+[.](OperatorsAA#.), [choose](OperatorsBC#choose), [command](OperatorsBC#command), [copy](OperatorsBC#copy), [copy_to_clipboard](OperatorsBC#copy_to_clipboard), [dead](OperatorsDH#dead), [enter](OperatorsDH#enter), [eval_gaml](OperatorsDH#eval_gaml), [every](OperatorsDH#every), [is_error](OperatorsIM#is_error), [is_warning](OperatorsIM#is_warning), [user_confirm](OperatorsSZ#user_confirm), [user_input_dialog](OperatorsSZ#user_input_dialog), [wizard](OperatorsSZ#wizard), [wizard_page](OperatorsSZ#wizard_page), 
 
 ----
 
@@ -304,12 +304,12 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### Types-related operators
-[action](OperatorsAA#action), [agent](OperatorsAA#agent), [attributes](OperatorsAA#attributes), [BDIPlan](OperatorsBC#bdiplan), [bool](OperatorsBC#bool), [container](OperatorsBC#container), [emotion](OperatorsDH#emotion), [file](OperatorsDH#file), [float](OperatorsDH#float), [gaml_type](OperatorsDH#gaml_type), [geometry](OperatorsDH#geometry), [graph](OperatorsDH#graph), [int](OperatorsIM#int), [kml](OperatorsIM#kml), [list](OperatorsIM#list), [map](OperatorsIM#map), [matrix](OperatorsIM#matrix), [mental_state](OperatorsIM#mental_state), [Norm](OperatorsNR#norm), [pair](OperatorsNR#pair), [path](OperatorsNR#path), [point](OperatorsNR#point), [predicate](OperatorsNR#predicate), [regression](OperatorsNR#regression), [rgb](OperatorsNR#rgb), [Sanction](OperatorsSZ#sanction), [skill](OperatorsSZ#skill), [social_link](OperatorsSZ#social_link), [topology](OperatorsSZ#topology), [unknown](OperatorsSZ#unknown), 
+[action](OperatorsAA#action), [agent](OperatorsAA#agent), [attributes](OperatorsAA#attributes), [BDIPlan](OperatorsBC#bdiplan), [bool](OperatorsBC#bool), [container](OperatorsBC#container), [directory](OperatorsDH#directory), [emotion](OperatorsDH#emotion), [file](OperatorsDH#file), [float](OperatorsDH#float), [gaml_type](OperatorsDH#gaml_type), [gen_population_generator](OperatorsDH#gen_population_generator), [gen_range](OperatorsDH#gen_range), [geometry](OperatorsDH#geometry), [graph](OperatorsDH#graph), [int](OperatorsIM#int), [kml](OperatorsIM#kml), [list](OperatorsIM#list), [map](OperatorsIM#map), [matrix](OperatorsIM#matrix), [mental_state](OperatorsIM#mental_state), [Norm](OperatorsNR#norm), [pair](OperatorsNR#pair), [path](OperatorsNR#path), [point](OperatorsNR#point), [predicate](OperatorsNR#predicate), [regression](OperatorsNR#regression), [rgb](OperatorsNR#rgb), [Sanction](OperatorsSZ#sanction), [skill](OperatorsSZ#skill), [social_link](OperatorsSZ#social_link), [topology](OperatorsSZ#topology), [unknown](OperatorsSZ#unknown), 
 
 ----
 
 ### User control operators
-[choose](OperatorsBC#choose), [enter](OperatorsDH#enter), [user_input](OperatorsSZ#user_input), 
+[choose](OperatorsBC#choose), [enter](OperatorsDH#enter), [user_confirm](OperatorsSZ#user_confirm), [user_input_dialog](OperatorsSZ#user_input_dialog), [wizard](OperatorsSZ#wizard), [wizard_page](OperatorsSZ#wizard_page), 
 	
 ----
 
@@ -420,25 +420,17 @@ int var1 <- graphFromMap degree_of (node(3)); // var1 equals 3
 
 
 
-### `dem`
+### `delete_file`
 
 #### Possible uses: 
-  * **`dem`** (`file`) --->  `geometry`
-  * `file` **`dem`** `file` --->  `geometry`
-  * **`dem`** (`file` , `file`) --->  `geometry`
-  * `file` **`dem`** `float` --->  `geometry`
-  * **`dem`** (`file` , `float`) --->  `geometry`
-  * **`dem`** (`file`, `file`, `float`) --->  `geometry` 
+  * **`delete_file`** (`string`) --->  `bool` 
 
 #### Result: 
-A polygon that is equivalent to the surface of the texture
+delete a file or a folder
 
 #### Examples: 
 ``` 
-geometry var0 <- dem(dem,texture); // var0 equals a geometry as a rectangle of weight and height equal to the texture. 
-geometry var1 <- dem(dem,texture,z_factor); // var1 equals a geometry as a rectangle of width and height equal to the texture. 
-geometry var2 <- dem(dem,z_factor); // var2 equals a geometry as a rectangle of weight and height equal to the texture. 
-geometry var3 <- dem(dem); // var3 equals returns a geometry as a rectangle of width and height equal to the texture.
+bool delete_file_ok <- delete_file(["../includes/my_folder"];
 ```
   
     	
@@ -460,7 +452,7 @@ geometry var3 <- dem(dem); // var3 equals returns a geometry as a rectangle of w
 ### `determinant`
 
 #### Possible uses: 
-  * **`determinant`** (`matrix<unknown>`) --->  `float` 
+  * **`determinant`** (`matrix`) --->  `float` 
 
 #### Result: 
 The determinant of the given matrix
@@ -560,6 +552,20 @@ float var0 <- my_topology direction_between [ag1, ag2]; // var0 equals the direc
 
 
 
+### `directory`
+
+#### Possible uses: 
+  * **`directory`** (`any`) --->  `directory` 
+
+#### Result: 
+casts the operand in a directory object.
+    	
+----
+
+
+
+
+
 ### `disjoint_from`
 
 #### Possible uses: 
@@ -618,10 +624,10 @@ float var0 <- my_topology distance_between [ag1, ag2, ag3]; // var0 equals the d
 ### `distance_to`
 
 #### Possible uses: 
-  * `geometry` **`distance_to`** `geometry` --->  `float`
-  * **`distance_to`** (`geometry` , `geometry`) --->  `float`
   * `point` **`distance_to`** `point` --->  `float`
-  * **`distance_to`** (`point` , `point`) --->  `float` 
+  * **`distance_to`** (`point` , `point`) --->  `float`
+  * `geometry` **`distance_to`** `geometry` --->  `float`
+  * **`distance_to`** (`geometry` , `geometry`) --->  `float` 
 
 #### Result: 
 A distance between two geometries (geometries, agents or points) considering the topology of the agent applying the operator.
@@ -663,9 +669,9 @@ Discretize a list of values into n bins (computes the bins from a numerical vari
 
 #### Examples: 
 ``` 
-map var0 <- distribution_of([1,1,2,12.5]); // var0 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]]) 
+map var0 <- distribution_of([1,1,2,12.5],10); // var0 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]]) 
 map var1 <- distribution_of([1,1,2,12.5]); // var1 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]]) 
-map var2 <- distribution_of([1,1,2,12.5],10); // var2 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]])
+map var2 <- distribution_of([1,1,2,12.5]); // var2 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]])
 ```
       
 
@@ -709,12 +715,12 @@ map var2 <- distribution2d_of([1,1,2,12.5],10); // var2 equals map(['values'::[2
 ### `div`
 
 #### Possible uses: 
-  * `float` **`div`** `float` --->  `int`
-  * **`div`** (`float` , `float`) --->  `int`
   * `int` **`div`** `float` --->  `int`
   * **`div`** (`int` , `float`) --->  `int`
   * `int` **`div`** `int` --->  `int`
   * **`div`** (`int` , `int`) --->  `int`
+  * `float` **`div`** `float` --->  `int`
+  * **`div`** (`float` , `float`) --->  `int`
   * `float` **`div`** `int` --->  `int`
   * **`div`** (`float` , `int`) --->  `int` 
 
@@ -726,9 +732,9 @@ Returns the truncation of the division of the left-hand operand by the right-han
 
 #### Examples: 
 ``` 
-int var0 <- 40.1 div 4.5; // var0 equals 8 
-int var1 <- 40 div 4.1; // var1 equals 9 
-int var2 <- 40 div 3; // var2 equals 13 
+int var0 <- 40 div 4.1; // var0 equals 9 
+int var1 <- 40 div 3; // var1 equals 13 
+int var2 <- 40.1 div 4.5; // var2 equals 8 
 int var3 <- 40.5 div 3; // var3 equals 13
 ```
       
@@ -833,25 +839,25 @@ file f <- dxf_file("file.dxf",#m);
 ### `edge`
 
 #### Possible uses: 
-  * **`edge`** (`pair`) --->  `unknown`
   * **`edge`** (`unknown`) --->  `unknown`
+  * **`edge`** (`pair`) --->  `unknown`
   * `unknown` **`edge`** `unknown` --->  `unknown`
   * **`edge`** (`unknown` , `unknown`) --->  `unknown`
-  * `pair` **`edge`** `int` --->  `unknown`
-  * **`edge`** (`pair` , `int`) --->  `unknown`
+  * `unknown` **`edge`** `float` --->  `unknown`
+  * **`edge`** (`unknown` , `float`) --->  `unknown`
   * `pair` **`edge`** `float` --->  `unknown`
   * **`edge`** (`pair` , `float`) --->  `unknown`
   * `unknown` **`edge`** `int` --->  `unknown`
   * **`edge`** (`unknown` , `int`) --->  `unknown`
-  * `unknown` **`edge`** `float` --->  `unknown`
-  * **`edge`** (`unknown` , `float`) --->  `unknown`
+  * `pair` **`edge`** `int` --->  `unknown`
+  * **`edge`** (`pair` , `int`) --->  `unknown`
   * **`edge`** (`unknown`, `unknown`, `unknown`) --->  `unknown`
-  * **`edge`** (`pair`, `unknown`, `int`) --->  `unknown`
-  * **`edge`** (`unknown`, `unknown`, `float`) --->  `unknown`
-  * **`edge`** (`pair`, `unknown`, `float`) --->  `unknown`
   * **`edge`** (`unknown`, `unknown`, `int`) --->  `unknown`
-  * **`edge`** (`unknown`, `unknown`, `unknown`, `int`) --->  `unknown`
-  * **`edge`** (`unknown`, `unknown`, `unknown`, `float`) --->  `unknown` 
+  * **`edge`** (`pair`, `unknown`, `float`) --->  `unknown`
+  * **`edge`** (`unknown`, `unknown`, `float`) --->  `unknown`
+  * **`edge`** (`pair`, `unknown`, `int`) --->  `unknown`
+  * **`edge`** (`unknown`, `unknown`, `unknown`, `float`) --->  `unknown`
+  * **`edge`** (`unknown`, `unknown`, `unknown`, `int`) --->  `unknown` 
 
 #### Result: 
 Allows to create a wrapper (of type unknown) that wraps two objects and indicates they should be considered as the source and the target of a new edge of a graph. The third (omissible) parameter indicates which weight this edge should have in the graph  
@@ -927,7 +933,7 @@ Allows to create a wrapper (of type list) that wraps a list of objects and indic
 ### `eigenvalues`
 
 #### Possible uses: 
-  * **`eigenvalues`** (`matrix<unknown>`) --->  `list<float>` 
+  * **`eigenvalues`** (`matrix`) --->  `list<float>` 
 
 #### Result: 
 The list of the eigen values of the given matrix
@@ -1040,8 +1046,8 @@ casts the operand in a emotion object.
 ### `empty`
 
 #### Possible uses: 
-  * **`empty`** (`string`) --->  `bool`
-  * **`empty`** (`container<KeyType,ValueType>`) --->  `bool` 
+  * **`empty`** (`container<KeyType,ValueType>`) --->  `bool`
+  * **`empty`** (`string`) --->  `bool` 
 
 #### Result: 
 true if the operand is empty, false otherwise.  
@@ -1056,17 +1062,17 @@ the empty operator behavior depends on the nature of the operand
   * if it is a graph, empty returns true if it contains no vertex and no edge, and false otherwise    
   * if it is a matrix of int, float or object, it will return true if all elements are respectively 0, 0.0 or null, and false otherwise    
   * if it is a matrix of geometry, it will return true if the matrix contains no cell, and false otherwise    
-  * if it is a string, empty returns true if the string does not contain any character, and false otherwise 
-  
-``` 
-bool var0 <- empty ('abced'); // var0 equals false
-``` 
-
-    
   * if it is a list, empty returns true if there is no element in the list, and false otherwise 
   
 ``` 
-bool var1 <- empty([]); // var1 equals true
+bool var0 <- empty([]); // var0 equals true
+``` 
+
+    
+  * if it is a string, empty returns true if the string does not contain any character, and false otherwise 
+  
+``` 
+bool var1 <- empty ('abced'); // var1 equals false
 ``` 
 
 
@@ -1089,18 +1095,18 @@ bool var1 <- empty([]); // var1 equals true
 ### `enter`
 
 #### Possible uses: 
+  * `string` **`enter`** `bool` --->  `unknown`
+  * **`enter`** (`string` , `bool`) --->  `unknown`
+  * `string` **`enter`** `unknown` --->  `unknown`
+  * **`enter`** (`string` , `unknown`) --->  `unknown`
+  * `string` **`enter`** `string` --->  `unknown`
+  * **`enter`** (`string` , `string`) --->  `unknown`
+  * `string` **`enter`** `float` --->  `unknown`
+  * **`enter`** (`string` , `float`) --->  `unknown`
   * `string` **`enter`** `any GAML type` --->  `unknown`
   * **`enter`** (`string` , `any GAML type`) --->  `unknown`
   * `string` **`enter`** `int` --->  `unknown`
   * **`enter`** (`string` , `int`) --->  `unknown`
-  * `string` **`enter`** `string` --->  `unknown`
-  * **`enter`** (`string` , `string`) --->  `unknown`
-  * `string` **`enter`** `bool` --->  `unknown`
-  * **`enter`** (`string` , `bool`) --->  `unknown`
-  * `string` **`enter`** `float` --->  `unknown`
-  * **`enter`** (`string` , `float`) --->  `unknown`
-  * `string` **`enter`** `unknown` --->  `unknown`
-  * **`enter`** (`string` , `unknown`) --->  `unknown`
   * **`enter`** (`string`, `any GAML type`, `unknown`) --->  `unknown`
   * **`enter`** (`string`, `float`, `float`, `float`) --->  `unknown`
   * **`enter`** (`string`, `int`, `int`, `int`) --->  `unknown`
@@ -1248,28 +1254,28 @@ bool var1 <- even(-12); // var1 equals true
 ### `every`
 
 #### Possible uses: 
-  * **`every`** (`any expression`) --->  `bool`
   * **`every`** (`int`) --->  `bool`
+  * **`every`** (`any expression`) --->  `bool`
   * `list` **`every`** `int` --->  `list`
   * **`every`** (`list` , `int`) --->  `list`
   * `list` **`every`** `any expression` --->  `list<date>`
   * **`every`** (`list` , `any expression`) --->  `list<date>` 
 
 #### Result: 
-expects a frequency (expressed in seconds of simulated time) as argument. Will return true every time the current_date matches with this frequency
-Retrieves elements from the first argument every `step` (second argument) elements. Raises an error if the step is negative or equal to zero
 true every operand * cycle, false otherwise
+Retrieves elements from the first argument every `step` (second argument) elements. Raises an error if the step is negative or equal to zero
+expects a frequency (expressed in seconds of simulated time) as argument. Will return true every time the current_date matches with this frequency
 applies a step to an interval of dates defined by 'date1 to date2'  
 
 #### Comment: 
-Used to do something at regular intervals of time. Can be used in conjunction with 'since', 'after', 'before', 'until' or 'between', so that this computation only takes place in the temporal segment defined by these operators. In all cases, the starting_date of the model is used as a reference starting pointthe value of the every operator depends on the cycle. It can be used to do something every x cycle.
+the value of the every operator depends on the cycle. It can be used to do something every x cycle.Used to do something at regular intervals of time. Can be used in conjunction with 'since', 'after', 'before', 'until' or 'between', so that this computation only takes place in the temporal segment defined by these operators. In all cases, the starting_date of the model is used as a reference starting point
 
 #### Examples: 
 ``` 
-reflex when: every(2#days) since date('2000-01-01') { .. } 
-state a { transition to: b when: every(2#mn);} state b { transition to: a when: every(30#s);} // This oscillatory behavior will use the starting_date of the model as its starting point in time 
 if every(2#cycle) {write "the cycle number is even";} 
 	     else {write "the cycle number is odd";} 
+reflex when: every(2#days) since date('2000-01-01') { .. } 
+state a { transition to: b when: every(2#mn);} state b { transition to: a when: every(30#s);} // This oscillatory behavior will use the starting_date of the model as its starting point in time 
 (date('2000-01-01') to date('2010-01-01')) every (#month) // builds an interval between these two dates which contains all the monthly dates starting from the beginning of the interval
 ```
       
@@ -1325,8 +1331,8 @@ int var1 <- evidence_theory_DM([[1.0, 7.0],[4.0,2.0],[3.0, 3.0]], [["name"::"uti
 ### `exp`
 
 #### Possible uses: 
-  * **`exp`** (`float`) --->  `float`
-  * **`exp`** (`int`) --->  `float` 
+  * **`exp`** (`int`) --->  `float`
+  * **`exp`** (`float`) --->  `float` 
 
 #### Result: 
 Returns Euler's number e raised to the power of the operand.
@@ -1342,30 +1348,6 @@ float var0 <- exp (0.0); // var0 equals 1.0
 
 
 **See also:** [ln](OperatorsIM#ln), 
-    	
-----
-
-
-
-
-
-### `extract_nodes`
-
-#### Possible uses: 
-  * `container` **`extract_nodes`** `species` --->  `list`
-  * **`extract_nodes`** (`container` , `species`) --->  `list` 
-
-#### Result: 
-A list of nodes that correspond to the given edges  
-
-#### Comment: 
-The first operand is a list of edges, and the second one is the species representing graph nodes
-
-#### Examples: 
-``` 
-list<node> nodes <- extract_nodes(road, node); // `road` and `node` are species defined by the user
-```
-  
     	
 ----
 
@@ -1448,6 +1430,22 @@ geometry var0 <- [ag1, ag2, ag3] closest_to(self); // var0 equals return the far
 
 
 
+### `field`
+
+#### Possible uses: 
+  * `int` **`field`** `int` --->  `msi.gama.util.matrix.IField`
+  * **`field`** (`int` , `int`) --->  `msi.gama.util.matrix.IField`
+  * `unknown` **`field`** `float` --->  `msi.gama.util.matrix.IField`
+  * **`field`** (`unknown` , `float`) --->  `msi.gama.util.matrix.IField`
+  * **`field`** (`int`, `int`, `float`) --->  `msi.gama.util.matrix.IField`
+  * **`field`** (`int`, `int`, `float`, `float`) --->  `msi.gama.util.matrix.IField`
+    	
+----
+
+
+
+
+
 ### `file`
 
 #### Possible uses: 
@@ -1488,8 +1486,8 @@ string file_name <-"../includes/buildings.shp";
 ### `first`
 
 #### Possible uses: 
-  * **`first`** (`string`) --->  `string`
   * **`first`** (`container<KeyType,ValueType>`) --->  `ValueType`
+  * **`first`** (`string`) --->  `string`
   * `int` **`first`** `container` --->  `list`
   * **`first`** (`int` , `container`) --->  `list` 
 
@@ -1507,17 +1505,17 @@ the first operator behavior depends on the nature of the operand
   * if it is a matrix, first returns the element at {0,0} in the matrix    
   * for a matrix of int or float, it will return 0 if the matrix is empty    
   * for a matrix of object or geometry, it will return nil if the matrix is empty    
-  * if it is a string, first returns a string composed of its first character 
-  
-``` 
-string var0 <- first ('abce'); // var0 equals 'a'
-``` 
-
-    
   * if it is a list, first returns the first element of the list, or nil if the list is empty 
   
 ``` 
-int var1 <- first ([1, 2, 3]); // var1 equals 1
+int var0 <- first ([1, 2, 3]); // var0 equals 1
+``` 
+
+    
+  * if it is a string, first returns a string composed of its first character 
+  
+``` 
+string var1 <- first ('abce'); // var1 equals 'a'
 ``` 
 
     
@@ -1676,13 +1674,20 @@ file dirT <- folder("../includes/");
 ### `folder_exists`
 
 #### Possible uses: 
-  * **`folder_exists`** (`string`) --->  `bool` 
+  * **`folder_exists`** (`string`) --->  `bool`
+  * `string` **`folder_exists`** `list<string>` --->  `bool`
+  * **`folder_exists`** (`string` , `list<string>`) --->  `bool` 
 
 #### Result: 
+Test whether the parameter is the path to an existing folder. False if it doesnt exist or if it is a file
 Test whether the parameter is the path to an existing folder. False if it doesnt exist or if it is a file
 
 #### Examples: 
 ``` 
+string file_name <-"../includes/"; 
+		if folder_exists(file_name){ 
+			write "Folder exists in the computer"; 
+	} 
 string file_name <-"../includes/"; 
 		if folder_exists(file_name){ 
 			write "Folder exists in the computer"; 
@@ -1781,13 +1786,13 @@ int var0 <- fuzzy_choquet_DM([[1.0, 7.0],[4.0,2.0],[3.0, 3.0]], ["utility", "pri
   * **`fuzzy_kappa`** (`list<agent>`, `list<unknown>`, `list<unknown>`, `list<float>`, `list<unknown>`, `matrix<float>`, `float`, `list<unknown>`) --->  `float` 
 
 #### Result: 
-fuzzy kappa indicator for 2 map comparisons: fuzzy_kappa(agents_list,list_vals1,list_vals2, output_similarity_per_agents,categories,fuzzy_categories_matrix, fuzzy_distance, weights). Reference: Visser, H., and T. de Nijs, 2006. The map comparison kit, Environmental Modelling & Software, 21
 fuzzy kappa indicator for 2 map comparisons: fuzzy_kappa(agents_list,list_vals1,list_vals2, output_similarity_per_agents,categories,fuzzy_categories_matrix, fuzzy_distance). Reference: Visser, H., and T. de Nijs, 2006. The map comparison kit, Environmental Modelling & Software, 21
+fuzzy kappa indicator for 2 map comparisons: fuzzy_kappa(agents_list,list_vals1,list_vals2, output_similarity_per_agents,categories,fuzzy_categories_matrix, fuzzy_distance, weights). Reference: Visser, H., and T. de Nijs, 2006. The map comparison kit, Environmental Modelling & Software, 21
 
 #### Examples: 
 ``` 
-fuzzy_kappa([ag1, ag2, ag3, ag4, ag5],[cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2,cat1,cat2], similarity_per_agents,[cat1,cat2,cat3],[[1,0,0],[0,1,0],[0,0,1]], 2, [1.0,3.0,2.0,2.0,4.0]) 
-fuzzy_kappa([ag1, ag2, ag3, ag4, ag5],[cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2,cat1,cat2], similarity_per_agents,[cat1,cat2,cat3],[[1,0,0],[0,1,0],[0,0,1]], 2)
+fuzzy_kappa([ag1, ag2, ag3, ag4, ag5],[cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2,cat1,cat2], similarity_per_agents,[cat1,cat2,cat3],[[1,0,0],[0,1,0],[0,0,1]], 2) 
+fuzzy_kappa([ag1, ag2, ag3, ag4, ag5],[cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2,cat1,cat2], similarity_per_agents,[cat1,cat2,cat3],[[1,0,0],[0,1,0],[0,0,1]], 2, [1.0,3.0,2.0,2.0,4.0])
 ```
   
     	
@@ -2076,40 +2081,83 @@ float var1 <- gauss(0,0.3); // var1 equals 0.22354
 
 
 
+### `gen_population_generator`
+
+#### Possible uses: 
+  * **`gen_population_generator`** (`any`) --->  `gen_population_generator` 
+
+#### Result: 
+casts the operand in a gen_population_generator object.
+    	
+----
+
+
+
+
+
+### `gen_range`
+
+#### Possible uses: 
+  * **`gen_range`** (`any`) --->  `gen_range` 
+
+#### Result: 
+casts the operand in a gen_range object.
+    	
+----
+
+
+
+
+
 ### `generate_barabasi_albert`
 
 #### Possible uses: 
-  * **`generate_barabasi_albert`** (`container<unknown,agent>`, `species`, `int`, `bool`) --->  `graph`
-  * **`generate_barabasi_albert`** (`species`, `species`, `int`, `int`, `bool`) --->  `graph` 
+  * **`generate_barabasi_albert`** (`int`, `int`, `int`, `bool`) --->  `graph`
+  * **`generate_barabasi_albert`** (`int`, `int`, `int`, `bool`, `species`) --->  `graph`
+  * **`generate_barabasi_albert`** (`int`, `int`, `int`, `bool`, `species`, `species`) --->  `graph` 
 
 #### Result: 
+returns a random scale-free network (following Barabasi-Albert (BA) model).
+returns a random scale-free network (following Barabasi-Albert (BA) model).
 returns a random scale-free network (following Barabasi-Albert (BA) model).  
 
 #### Comment: 
-The Barabasi-Albert (BA) model is an algorithm for generating random scale-free networks using a preferential attachment mechanism. A scale-free network is a network whose degree distribution follows a power law, at least asymptotically.Such networks are widely observed in natural and human-made systems, including the Internet, the world wide web, citation networks, and some social networks. [From Wikipedia article]The map operand should includes following elements:
+The Barabasi-Albert (BA) model is an algorithm for generating random scale-free networks using a preferential attachment mechanism. A scale-free network is a network whose degree distribution follows a power law, at least asymptotically.Such networks are widely observed in natural and human-made systems, including the Internet, the world wide web, citation networks, and some social networks. [From Wikipedia article]The map operand should includes following elements:The Barabasi-Albert (BA) model is an algorithm for generating random scale-free networks using a preferential attachment mechanism. A scale-free network is a network whose degree distribution follows a power law, at least asymptotically.Such networks are widely observed in natural and human-made systems, including the Internet, the world wide web, citation networks, and some social networks. [From Wikipedia article]The map operand should includes following elements:The Barabasi-Albert (BA) model is an algorithm for generating random scale-free networks using a preferential attachment mechanism. A scale-free network is a network whose degree distribution follows a power law, at least asymptotically.Such networks are widely observed in natural and human-made systems, including the Internet, the world wide web, citation networks, and some social networks. [From Wikipedia article]The map operand should includes following elements:
 
 #### Special cases:     
-  * "vertices_specy": the species of vertices; "edges_species": the species of edges ; "size": the graph will contain (size + 1) nodes; "m": the number of edges added per novel node; "synchronized": is the graph and the species of vertices and edges synchronized? 
+  * "nbInitNodes": number of initial nodes; "nbEdgesAdded": number of edges of each new node added during the network growth; "nbNodes": final number of nodes; "directed": is the graph directed or not;  
   
 ``` 
-graph<yourNodeSpecy,yourEdgeSpecy> graphEpidemio <- generate_barabasi_albert( 
-		yourNodeSpecy, 
-		yourEdgeSpecy, 
-		3, 
-		5, 
+graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz( 
+			60, 
+			1, 
+			100, 
 		true);
 ``` 
 
     
-  * "agents": list of existing node agents; "edges_species": the species of edges; "size": the graph will contain (size + 1) nodes; "m": the number of edges added per novel node. 
+  * "nbInitNodes": number of initial nodes; "nbEdgesAdded": number of edges of each new node added during the network growth; "nbNodes": final number of nodes; "directed": is the graph directed or not; "node_species": the species of vertices; "edges_species": the species of edges 
   
 ``` 
-graph<yourNodeSpecy,yourEdgeSpecy> graphEpidemio <- generate_barabasi_albert( 
-		yourListOfNodes, 
-		yourEdgeSpecy, 
-		3, 
-		5, 
-		true);
+graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz( 
+			60, 
+			1, 
+			100, 
+		true, 
+			myVertexSpecies, 
+			myEdgeSpecies);
+``` 
+
+    
+  * "nbInitNodes": number of initial nodes; "nbEdgesAdded": number of edges of each new node added during the network growth; "nbNodes": final number of nodes; "directed": is the graph directed or not; "node_species": the species of vertices; "edges_species": the species of edges 
+  
+``` 
+graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz( 
+			60, 
+			1, 
+			100, 
+		true, 
+			myVertexSpecies);
 ``` 
 
     
@@ -2126,58 +2174,68 @@ graph<yourNodeSpecy,yourEdgeSpecy> graphEpidemio <- generate_barabasi_albert(
 ### `generate_complete_graph`
 
 #### Possible uses: 
-  * **`generate_complete_graph`** (`container<unknown,agent>`, `species`, `bool`) --->  `graph`
-  * **`generate_complete_graph`** (`container<unknown,agent>`, `species`, `float`, `bool`) --->  `graph`
-  * **`generate_complete_graph`** (`species`, `species`, `int`, `bool`) --->  `graph`
-  * **`generate_complete_graph`** (`species`, `species`, `int`, `float`, `bool`) --->  `graph` 
+  * `int` **`generate_complete_graph`** `bool` --->  `graph`
+  * **`generate_complete_graph`** (`int` , `bool`) --->  `graph`
+  * `bool` **`generate_complete_graph`** `list` --->  `graph`
+  * **`generate_complete_graph`** (`bool` , `list`) --->  `graph`
+  * **`generate_complete_graph`** (`bool`, `list`, `species`) --->  `graph`
+  * **`generate_complete_graph`** (`int`, `bool`, `species`) --->  `graph`
+  * **`generate_complete_graph`** (`int`, `bool`, `species`, `species`) --->  `graph` 
 
 #### Result: 
-returns a fully connected graph with a given number of nodes.  
-
-#### Comment: 
-Arguments should include following elements:
+returns a fully connected graph.
+returns a fully connected graph.
+returns a fully connected graph.
+returns a fully connected graph.
+returns a fully connected graph.
 
 #### Special cases:     
-  * "vertices_specy": the species of vertices; "edges_species": the species of edges; "size": the graph will contain size nodes; "layoutRadius": nodes of the graph will be located on a circle with radius layoutRadius and centered in the environment;"synchronized": is the graph and the species of vertices and edges synchronized? 
+  * "nbNodes": number of nodes to created;"directed": is the graph has to be directed or not 
   
 ``` 
-graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph( 
-			myVertexSpecy, 
-			myEdgeSpecy, 
-			10, 25, 
-		true);
+graph myGraph <- generate_complete_graph( 
+			100, 
+			true);
 ``` 
 
     
-  * "agents": list of existing node agents; "edges_species": the species of edges; "synchronized": is the graph and the species of vertices and edges synchronized? 
+  * "directed": is the graph has to be directed or not;"nodes": the list of existing nodes; "edges_species": the species of edges  
   
 ``` 
 graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph( 
-			myListOfNodes, 
-			myEdgeSpecy, 
-		true);
+			true, 
+			nodes, 
+		edge_species);
 ``` 
 
     
-  * "agents": list of existing node agents; "edges_species": the species of edges; "layoutRadius": nodes of the graph will be located on a circle with radius layoutRadius and centered in the environment; "synchronized": is the graph and the species of vertices and edges synchronized? 
+  * "nbNodes": number of nodes to created;"directed": is the graph has to be directed or not;"node_species": the species of nodes 
   
 ``` 
-graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph( 
-			myListOfNodes, 
-			myEdgeSpecy, 
-			25, 
-		true);
+graph myGraph <- generate_complete_graph( 
+			100, 
+			true, 
+			node_species);
 ``` 
 
     
-  * "vertices_specy": the species of vertices; "edges_species": the species of edges; "size": the graph will contain size nodes; "synchronized": is the graph and the species of vertices and edges synchronized? 
+  * "directed": is the graph has to be directed or not;"nodes": the list of existing nodes 
   
 ``` 
 graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph( 
-			myVertexSpecy, 
-			myEdgeSpecy, 
-			10, 
-		true);
+			true, 
+			nodes);
+``` 
+
+    
+  * "nbNodes": number of nodes to created;"directed": is the graph has to be directed or not;"node_species": the species of nodes; "edges_species": the species of edges  
+  
+``` 
+graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph( 
+			100, 
+			true, 
+			node_species, 
+		edge_species);
 ``` 
 
     
@@ -2191,40 +2249,124 @@ graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph(
 
 
 
-### `generate_watts_strogatz`
+### `generate_random_graph`
 
 #### Possible uses: 
-  * **`generate_watts_strogatz`** (`container<unknown,agent>`, `species`, `float`, `int`, `bool`) --->  `graph`
-  * **`generate_watts_strogatz`** (`species`, `species`, `int`, `float`, `int`, `bool`) --->  `graph` 
+  * **`generate_random_graph`** (`int`, `int`, `bool`) --->  `graph`
+  * **`generate_random_graph`** (`int`, `int`, `bool`, `species`) --->  `graph`
+  * **`generate_random_graph`** (`int`, `int`, `bool`, `species`, `species`) --->  `graph` 
 
 #### Result: 
-returns a random small-world network (following Watts-Strogatz model).  
-
-#### Comment: 
-The Watts-Strogatz model is a random graph generation model that produces graphs with small-world properties, including short average path lengths and high clustering.A small-world network is a type of graph in which most nodes are not neighbors of one another, but most nodes can be reached from every other by a small number of hops or steps. [From Wikipedia article]The map operand should includes following elements:
+returns a random graph.
+returns a random graph.
+returns a random graph.
 
 #### Special cases:     
-  * "agents": list of existing node agents; "edges_species": the species of edges; "p": probability to "rewire" an edge  (so it must be between 0 and 1, the parameter is often called beta in the literature);"k": the base degree of each node (k must be greater than 2 and even); "synchronized": is the graph and the species of vertices and edges synchronized. 
+  * "nbNodes": number of nodes to created;"nbEdges": number of edges to created;"directed": is the graph has to be directed or not;"node_species": the species of nodes 
   
 ``` 
-graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz( 
-			myListOfNodes, 
-			myEdgeSpecy, 
-			0.3, 
-			2, 
-		true);
+graph myGraph <- generate_random_graph( 
+			50, 
+			100, 
+			true, 
+			node_species);
 ``` 
 
     
-  * "vertices_specy": the species of vertices; "edges_species": the species of edges; "size": the graph will contain (size + 1) nodes (size must be greater than k); "p": probability to "rewire" an edge (so it must be between 0 and 1, the parameter is often called beta in the literature); "k": the base degree of each node (k must be greater than 2 and even); "synchronized": is the graph and the species of vertices and edges synchronized. 
+  * "nbNodes": number of nodes to created;"nbEdges": number of edges to created;"directed": is the graph has to be directed or not 
+  
+``` 
+graph myGraph <- generate_random_graph( 
+			50, 
+			100, 
+			true);
+``` 
+
+    
+  * "nbNodes": number of nodes to created;"nbEdges": number of edges to created;"directed": is the graph has to be directed or not;"node_species": the species of nodes; "edges_species": the species of edges  
+  
+``` 
+graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_random_graph( 
+			50, 
+			100, 
+			true, 
+			node_species, 
+		edge_species);
+``` 
+
+    
+
+
+**See also:** [generate_barabasi_albert](OperatorsDH#generate_barabasi_albert), [generate_watts_strogatz](OperatorsDH#generate_watts_strogatz), 
+    	
+----
+
+
+
+
+
+### `generate_terrain`
+
+#### Possible uses: 
+  * **`generate_terrain`** (`int`, `int`, `int`, `float`, `float`, `float`) --->  `msi.gama.util.matrix.IField` 
+
+#### Result: 
+This operator allows to generate a pseudo-terrain using a simplex noise generator. Its usage is kept simple: it takes first a seed (random or not), then the dimensions (width and height) of the field to generate, then a level (between 0 and 1) of details (which actually determines the number of passes to make), then the value (between 0 and 1) of smoothess, with 0 being completely rought and 1 super smooth, and finally the value (between 0 and 1) of scattering, with 0 building maps in 'one piece' and 1 completely scattered ones.
+    	
+----
+
+
+
+
+
+### `generate_watts_strogatz`
+
+#### Possible uses: 
+  * **`generate_watts_strogatz`** (`int`, `float`, `int`, `bool`) --->  `graph`
+  * **`generate_watts_strogatz`** (`int`, `float`, `int`, `bool`, `species`) --->  `graph`
+  * **`generate_watts_strogatz`** (`int`, `float`, `int`, `bool`, `species`, `species`) --->  `graph` 
+
+#### Result: 
+returns a random small-world network (following Watts-Strogatz model).
+returns a random small-world network (following Watts-Strogatz model).
+returns a random small-world network (following Watts-Strogatz model).  
+
+#### Comment: 
+The Watts-Strogatz model is a random graph generation model that produces graphs with small-world properties, including short average path lengths and high clustering.A small-world network is a type of graph in which most nodes are not neighbors of one another, but most nodes can be reached from every other by a small number of hops or steps. [From Wikipedia article]The map operand should includes following elements:The Watts-Strogatz model is a random graph generation model that produces graphs with small-world properties, including short average path lengths and high clustering.A small-world network is a type of graph in which most nodes are not neighbors of one another, but most nodes can be reached from every other by a small number of hops or steps. [From Wikipedia article]The map operand should includes following elements:The Watts-Strogatz model is a random graph generation model that produces graphs with small-world properties, including short average path lengths and high clustering.A small-world network is a type of graph in which most nodes are not neighbors of one another, but most nodes can be reached from every other by a small number of hops or steps. [From Wikipedia article]The map operand should includes following elements:
+
+#### Special cases:     
+  * "nbNodes": the graph will contain (size + 1) nodes (size must be greater than k); "p": probability to "rewire" an edge (so it must be between 0 and 1, the parameter is often called beta in the literature); "k": the base degree of each node (k must be greater than 2 and even); "directed": is the graph directed or not; "node_species": the species of vertices 
   
 ``` 
 graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz( 
-			myVertexSpecy, 
-			myEdgeSpecy, 
-			2, 
+			100, 
 			0.3, 
-			2, 
+			5, 
+		true, 
+			myVertexSpecies);
+``` 
+
+    
+  * "nbNodes": the graph will contain (size + 1) nodes (size must be greater than k); "p": probability to "rewire" an edge (so it must be between 0 and 1, the parameter is often called beta in the literature); "k": the base degree of each node (k must be greater than 2 and even); "directed": is the graph directed or not; "node_species": the species of vertices; "edges_species": the species of edges 
+  
+``` 
+graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz( 
+			100, 
+			0.3, 
+			5, 
+		true, 
+			myVertexSpecies, 
+			myEdgeSpecies);
+``` 
+
+    
+  * "nbNodes": the graph will contain (size + 1) nodes (size must be greater than k); "p": probability to "rewire" an edge (so it must be between 0 and 1, the parameter is often called beta in the literature); "k": the base degree of each node (k must be greater than 2 and even); "directed": is the graph directed or not 
+  
+``` 
+graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz( 
+			100, 
+			0.3, 
+			5, 
 		true);
 ``` 
 
@@ -2376,28 +2518,29 @@ geometry var0 <- geometry_collection([{0,0}, {0,10}, {10,10}, {10,0}]); // var0 
 
 
 ### `get`
+   Same signification as [read](OperatorsNR#read)
 
 #### Possible uses: 
-  * `geometry` **`get`** `string` --->  `unknown`
-  * **`get`** (`geometry` , `string`) --->  `unknown`
   * `agent` **`get`** `string` --->  `unknown`
-  * **`get`** (`agent` , `string`) --->  `unknown` 
+  * **`get`** (`agent` , `string`) --->  `unknown`
+  * `geometry` **`get`** `string` --->  `unknown`
+  * **`get`** (`geometry` , `string`) --->  `unknown` 
 
 #### Result: 
 Reads an attribute of the specified agent (or geometry) (left operand). The attribute name is specified by the right operand.
 
 #### Special cases:     
-  * Reading the attribute of a geometry 
-  
-``` 
-string geom_area <- a_geometry get('area');     // reads then 'area' attribute of 'a_geometry' variable then assigns the returned value to the geom_area variable
-``` 
-
-    
   * Reading the attribute of another agent 
   
 ``` 
 string agent_name <- an_agent get('name');     // reads then 'name' attribute of an_agent then assigns the returned value to the agent_name variable
+``` 
+
+    
+  * Reading the attribute of a geometry 
+  
+``` 
+string geom_area <- a_geometry get('area');     // reads then 'area' attribute of 'a_geometry' variable then assigns the returned value to the geom_area variable
 ``` 
 
 
@@ -2451,17 +2594,17 @@ get_agent(social_link1)
 ### `get_agent_cause`
 
 #### Possible uses: 
-  * **`get_agent_cause`** (`predicate`) --->  `agent`
-  * **`get_agent_cause`** (`emotion`) --->  `agent` 
+  * **`get_agent_cause`** (`emotion`) --->  `agent`
+  * **`get_agent_cause`** (`predicate`) --->  `agent` 
 
 #### Result: 
-evaluate the agent_cause value of a predicate
 get the agent cause value of the given emotion
+evaluate the agent_cause value of a predicate
 
 #### Examples: 
 ``` 
-get_agent_cause(pred1) 
-get_agent_cause(emotion)
+get_agent_cause(emotion) 
+get_agent_cause(pred1)
 ```
   
     	
@@ -3350,6 +3493,21 @@ float var0 <- gini([1.0, 0.5, 2.0]); // var0 equals the gini index computed i.e.
 
 
 
+### `girvan_newman_clustering`
+
+#### Possible uses: 
+  * `graph` **`girvan_newman_clustering`** `int` --->  `list`
+  * **`girvan_newman_clustering`** (`graph` , `int`) --->  `list` 
+
+#### Result: 
+The Girvan�Newman algorithm is a hierarchical method used to detect communities. It detects communities by progressively removing edges from the original network.It returns a list of list of vertices and takes as operand the graph and the number of clusters
+    	
+----
+
+
+
+
+
 ### `gml_file`
 
 #### Possible uses: 
@@ -3419,6 +3577,27 @@ file f <- gml_file("file.gml", "EPSG:32648",true);
 
 
 
+### `gradient`
+
+#### Possible uses: 
+  * **`gradient`** (`map<rgb,java.lang.Number>`) --->  `msi.gaml.operators.Colors.GamaGradient`
+  * **`gradient`** (`list<rgb>`) --->  `msi.gaml.operators.Colors.GamaGradient`
+  * `rgb` **`gradient`** `rgb` --->  `msi.gaml.operators.Colors.GamaGradient`
+  * **`gradient`** (`rgb` , `rgb`) --->  `msi.gaml.operators.Colors.GamaGradient`
+  * **`gradient`** (`rgb`, `rgb`, `float`) --->  `msi.gaml.operators.Colors.GamaGradient` 
+
+#### Result: 
+returns the definition of a linear gradient between two colors, represented internally as a color map [start::0.0,stop::1.0]
+returns the definition of a linear gradient between n colors provided with their positions on a scale between 0 and 1. A similar color map is returned, in the same color order, with all the positions normalized (so that they are shifted and scaled to fit between 0 and 1). Throws an error if the number of colors is less than 2 or if the positions are not strictly ordered
+returns the definition of a linear gradient between two colors, with a ratio (between 0 and 1, otherwise clamped) represented internally as a color map [start::0.0,(start*r+stop*(1-r))::r, stop::1.0]
+returns the definition of a linear gradient between n colors, represented internally as a color map [c1::1/n,c2::1/n, ... cn::1/n]
+    	
+----
+
+
+
+
+
 ### `graph`
 
 #### Possible uses: 
@@ -3426,6 +3605,286 @@ file f <- gml_file("file.gml", "EPSG:32648",true);
 
 #### Result: 
 casts the operand in a graph object.
+    	
+----
+
+
+
+
+
+### `graph6_file`
+
+#### Possible uses: 
+  * **`graph6_file`** (`string`) --->  `file`
+  * `string` **`graph6_file`** `species` --->  `file`
+  * **`graph6_file`** (`string` , `species`) --->  `file`
+  * **`graph6_file`** (`string`, `species`, `species`) --->  `file` 
+
+#### Result: 
+Constructs a file of type graph6. Allowed extensions are limited to graph6
+
+#### Special cases:     
+  * graph6_file(string): References a graph6 file by its filename 
+  
+```
+``` 
+
+    
+  * graph6_file(string,species): References a graph6 file by its filename and the species to use to instantiate the nodes 
+  
+```
+``` 
+
+    
+  * graph6_file(string,species,species): References a graph6 file by its filename and the species to use to instantiate the nodes and the edges 
+  
+```
+``` 
+
+    
+
+
+**See also:** [is_graph6](OperatorsIM#is_graph6), 
+    	
+----
+
+
+
+
+
+### `graphdimacs_file`
+
+#### Possible uses: 
+  * **`graphdimacs_file`** (`string`) --->  `file`
+  * `string` **`graphdimacs_file`** `species` --->  `file`
+  * **`graphdimacs_file`** (`string` , `species`) --->  `file`
+  * **`graphdimacs_file`** (`string`, `species`, `species`) --->  `file` 
+
+#### Result: 
+Constructs a file of type graphdimacs. Allowed extensions are limited to dimacs
+
+#### Special cases:     
+  * graphdimacs_file(string): References a dimacs file by its filename 
+  
+```
+``` 
+
+    
+  * graphdimacs_file(string,species): References a dimacs file by its filename and the species to use to instantiate the nodes 
+  
+```
+``` 
+
+    
+  * graphdimacs_file(string,species,species): References a dimacs file by its filename and the species to use to instantiate the nodes and the edges 
+  
+```
+``` 
+
+    
+
+
+**See also:** [is_graphdimacs](OperatorsIM#is_graphdimacs), 
+    	
+----
+
+
+
+
+
+### `graphdot_file`
+
+#### Possible uses: 
+  * **`graphdot_file`** (`string`) --->  `file`
+  * `string` **`graphdot_file`** `species` --->  `file`
+  * **`graphdot_file`** (`string` , `species`) --->  `file`
+  * **`graphdot_file`** (`string`, `species`, `species`) --->  `file` 
+
+#### Result: 
+Constructs a file of type graphdot. Allowed extensions are limited to dot
+
+#### Special cases:     
+  * graphdot_file(string): References a dot graph file by its filename 
+  
+```
+``` 
+
+    
+  * graphdot_file(string,species): References a dot graph file by its filename and the species to use to instantiate the nodes 
+  
+```
+``` 
+
+    
+  * graphdot_file(string,species,species): References a dot graph file by its filename and the 2 species to use to instantiate the nodes and the edges 
+  
+```
+``` 
+
+    
+
+
+**See also:** [is_graphdot](OperatorsIM#is_graphdot), 
+    	
+----
+
+
+
+
+
+### `graphgexf_file`
+
+#### Possible uses: 
+  * **`graphgexf_file`** (`string`) --->  `file`
+  * `string` **`graphgexf_file`** `species` --->  `file`
+  * **`graphgexf_file`** (`string` , `species`) --->  `file`
+  * **`graphgexf_file`** (`string`, `species`, `species`) --->  `file` 
+
+#### Result: 
+Constructs a file of type graphgexf. Allowed extensions are limited to gexf
+
+#### Special cases:     
+  * graphgexf_file(string): References a gexf graph file by its filename 
+  
+```
+``` 
+
+    
+  * graphgexf_file(string,species): References a gexf graph file by its filename and the species to use to instantiate the nodes 
+  
+```
+``` 
+
+    
+  * graphgexf_file(string,species,species): References a gexf graph file by its filename and the 2 species to use to instantiate the nodes and the edges 
+  
+```
+``` 
+
+    
+
+
+**See also:** [is_graphgexf](OperatorsIM#is_graphgexf), 
+    	
+----
+
+
+
+
+
+### `graphgml_file`
+
+#### Possible uses: 
+  * **`graphgml_file`** (`string`) --->  `file`
+  * `string` **`graphgml_file`** `species` --->  `file`
+  * **`graphgml_file`** (`string` , `species`) --->  `file`
+  * **`graphgml_file`** (`string`, `species`, `species`) --->  `file` 
+
+#### Result: 
+Constructs a file of type graphgml. Allowed extensions are limited to gml
+
+#### Special cases:     
+  * graphgml_file(string): References a gml graph file by its filename 
+  
+```
+``` 
+
+    
+  * graphgml_file(string,species): References a gml graph file by its filename and the species to use to instantiate the nodes 
+  
+```
+``` 
+
+    
+  * graphgml_file(string,species,species): References a gml graph file by its filename and the 2 species to use to instantiate the nodes and the edges 
+  
+```
+``` 
+
+    
+
+
+**See also:** [is_graphgml](OperatorsIM#is_graphgml), 
+    	
+----
+
+
+
+
+
+### `graphml_file`
+
+#### Possible uses: 
+  * **`graphml_file`** (`string`) --->  `file`
+  * `string` **`graphml_file`** `species` --->  `file`
+  * **`graphml_file`** (`string` , `species`) --->  `file`
+  * **`graphml_file`** (`string`, `species`, `species`) --->  `file` 
+
+#### Result: 
+Constructs a file of type graphml. Allowed extensions are limited to graphml
+
+#### Special cases:     
+  * graphml_file(string): References a graphml graph file by its filename 
+  
+```
+``` 
+
+    
+  * graphml_file(string,species): References a graphml graph file by its filename and the species to use to instantiate the nodes 
+  
+```
+``` 
+
+    
+  * graphml_file(string,species,species): References a graphml graph file by its filename and the 2 species to use to instantiate the nodes and the edges 
+  
+```
+``` 
+
+    
+
+
+**See also:** [is_graphml](OperatorsIM#is_graphml), 
+    	
+----
+
+
+
+
+
+### `graphtsplib_file`
+
+#### Possible uses: 
+  * **`graphtsplib_file`** (`string`) --->  `file`
+  * `string` **`graphtsplib_file`** `species` --->  `file`
+  * **`graphtsplib_file`** (`string` , `species`) --->  `file`
+  * **`graphtsplib_file`** (`string`, `species`, `species`) --->  `file` 
+
+#### Result: 
+Constructs a file of type graphtsplib. Allowed extensions are limited to tsplib
+
+#### Special cases:     
+  * graphtsplib_file(string): References a tsplib graph file by its filename 
+  
+```
+``` 
+
+    
+  * graphtsplib_file(string,species): References a tsplib graph file by its filename and the species to use to instantiate the nodes 
+  
+```
+``` 
+
+    
+  * graphtsplib_file(string,species,species): References a tsplib graph file by its filename and the 2 species to use to instantiate the nodes and the edges 
+  
+```
+``` 
+
+    
+
+
+**See also:** [is_graphtsplib](OperatorsIM#is_graphtsplib), 
     	
 ----
 
@@ -3515,10 +3974,14 @@ my_cell_graph<-grid_cells_to_graph(cells_list)
 
 #### Possible uses: 
   * **`grid_file`** (`string`) --->  `file`
+  * `string` **`grid_file`** `bool` --->  `file`
+  * **`grid_file`** (`string` , `bool`) --->  `file`
   * `string` **`grid_file`** `int` --->  `file`
   * **`grid_file`** (`string` , `int`) --->  `file`
   * `string` **`grid_file`** `string` --->  `file`
-  * **`grid_file`** (`string` , `string`) --->  `file` 
+  * **`grid_file`** (`string` , `string`) --->  `file`
+  * `string` **`grid_file`** `msi.gama.util.matrix.GamaField` --->  `file`
+  * **`grid_file`** (`string` , `msi.gama.util.matrix.GamaField`) --->  `file` 
 
 #### Result: 
 Constructs a file of type grid. Allowed extensions are limited to asc, tif
@@ -3528,6 +3991,13 @@ Constructs a file of type grid. Allowed extensions are limited to asc, tif
   
 ``` 
 file f <- grid_file("file.asc");
+``` 
+
+    
+  * grid_file(string,bool): This file constructor allows to read a asc file or a tif (geotif) file, but without converting it into shapes. Only a matrix of float values is created 
+  
+``` 
+file f <- grid_file("file.asc", false);
 ``` 
 
     
@@ -3542,6 +4012,13 @@ file f <- grid_file("file.asc", 32648);
   
 ``` 
 file f <- grid_file("file.asc","EPSG:32648");
+``` 
+
+    
+  * grid_file(string,msi.gama.util.matrix.GamaField): This allows to build a writable grid file from the values of a field 
+  
+``` 
+file f <- grid_file("file.tif",my_field); save f;
 ``` 
 
     
@@ -3869,8 +4346,8 @@ bool var0 <- has_uncertainty_with_name_op(self,"has_water"); // var0 equals fals
 ### `hexagon`
 
 #### Possible uses: 
-  * **`hexagon`** (`float`) --->  `geometry`
   * **`hexagon`** (`point`) --->  `geometry`
+  * **`hexagon`** (`float`) --->  `geometry`
   * `float` **`hexagon`** `float` --->  `geometry`
   * **`hexagon`** (`float` , `float`) --->  `geometry` 
 
@@ -3885,9 +4362,9 @@ the center of the hexagon is by default the location of the current agent in whi
 
 #### Examples: 
 ``` 
-geometry var0 <- hexagon(10); // var0 equals a geometry as a hexagon of width of 10 and height of 10. 
+geometry var0 <- hexagon({10,5}); // var0 equals a geometry as a hexagon of width of 10 and height of 5. 
 geometry var1 <- hexagon(10,5); // var1 equals a geometry as a hexagon of width of 10 and height of 5. 
-geometry var2 <- hexagon({10,5}); // var2 equals a geometry as a hexagon of width of 10 and height of 5.
+geometry var2 <- hexagon(10); // var2 equals a geometry as a hexagon of width of 10 and height of 10.
 ```
       
 
@@ -3945,8 +4422,8 @@ Creates a horizontal layout node (a sash). Sashes can contain any number (> 1) o
 
 #### Possible uses: 
   * **`hsb`** (`float`, `float`, `float`) --->  `rgb`
-  * **`hsb`** (`float`, `float`, `float`, `int`) --->  `rgb`
-  * **`hsb`** (`float`, `float`, `float`, `float`) --->  `rgb` 
+  * **`hsb`** (`float`, `float`, `float`, `float`) --->  `rgb`
+  * **`hsb`** (`float`, `float`, `float`, `int`) --->  `rgb` 
 
 #### Result: 
 Converts hsb (h=hue, s=saturation, b=brightness) value to Gama color  

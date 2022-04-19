@@ -25,8 +25,8 @@
 ### Variables
 
 	   
-* **`state`** (string): Returns the current state in which the agent is   
-* **`states`** (list): Returns the list of all possible states the agents can be in 
+* **`state`** (string): Returns the name of the current state of the agent   
+* **`states`** (list): Returns the list of all the states defined in the species 
  	
 ### Actions 
 	

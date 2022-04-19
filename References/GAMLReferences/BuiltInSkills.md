@@ -51,7 +51,7 @@ if speed = 5 {
 
 ## Table of Contents
 
-[advanced_driving](#advanced_driving), [driving](#driving), [fipa](#fipa), [MDXSKILL](#mdxskill), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [physics](#physics), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), 
+[advanced_driving](#advanced_driving), [driving](#driving), [dynamic_body](#dynamic_body), [fipa](#fipa), [MDXSKILL](#mdxskill), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [public_transport](#public_transport), [public_transport_scheduler](#public_transport_scheduler), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), [static_body](#static_body), 
     	
 ----
 
@@ -65,33 +65,58 @@ if speed = 5 {
 ### Variables
 
 	   
-* **`current_index`** (`int`): the current index of the agent target (according to the targets list)   
+* **`acc_bias`** (`float`): the bias term used for asymmetric lane changing, parameter 'a_bias' in MOBIL   
+* **`acc_gain_threshold`** (`float`): the minimum acceleration gain for the vehicle to switch to another lane, introduced to prevent frantic lane changing. Known as the parameter 'a_th' in the MOBIL lane changing model   
+* **`acceleration`** (`float`): the current acceleration of the vehicle (in m/s^2)   
+* **`allowed_lanes`** (`list`): a list containing possible lane index values for the attribute lowest_lane   
+* **`current_index`** (`int`): the index of the current edge (road) in the path   
 * **`current_lane`** (`int`): the current lane on which the agent is   
-* **`current_path`** (`path`): the current path that tha agent follow   
-* **`current_road`** (`agent`): current road on which the agent is   
-* **`current_target`** (`point`): the current target of the agent   
-* **`distance_to_goal`** (`float`): euclidean distance to the next point of the current segment   
-* **`final_target`** (`point`): the final target of the agent   
-* **`max_acceleration`** (`float`): maximum acceleration of the car for a cycle   
-* **`max_speed`** (`float`): maximal speed of the vehicle   
-* **`min_safety_distance`** (`float`): the minimal distance to another driver   
-* **`min_security_distance`** (`float`): the minimal distance to another driver   
+* **`current_path`** (`path`): the path which the agent is currently following   
+* **`current_road`** (`agent`): the road which the vehicle is currently on   
+* **`current_target`** (`agent`): the current target of the agent   
+* **`delta_idm`** (`float`): the exponent used in the computation of free-road acceleration in the Intelligent Driver Model   
+* **`distance_to_current_target`** (`float`): euclidean distance to the current target node   
+* **`distance_to_goal`** (`float`): euclidean distance to the endpoint of the current segment   
+* **`final_target`** (`agent`): the final target of the agent   
+* **`follower`** (`agent`): the vehicle following this vehicle   
+* **`ignore_oneway`** (`boolean`): if set to `true`, the vehicle will be able to violate one-way traffic rule   
+* **`lane_change_cooldown`** (`float`): the duration that a vehicle must wait before changing lanes again   
+* **`lane_change_limit`** (`int`): the maximum number of lanes that the vehicle can change during a simulation step   
+* **`leading_distance`** (`float`): the distance to the leading vehicle   
+* **`leading_speed`** (`float`): the speed of the leading vehicle   
+* **`leading_vehicle`** (`agent`): the vehicle which is right ahead of the current vehicle.
+If this is set to nil, the leading vehicle does not exist or might be very far away.   
+* **`linked_lane_limit`** (`int`): the maximum number of linked lanes that the vehicle can use; the default value is -1, i.e. the vehicle can use all available linked lanes   
+* **`lowest_lane`** (`int`): the lane with the smallest index that the vehicle is in   
+* **`max_acceleration`** (`float`): the maximum acceleration of the vehicle. Known as the parameter 'a' in the Intelligent Driver Model   
+* **`max_deceleration`** (`float`): the maximum deceleration of the vehicle. Known as the parameter 'b' in the Intelligent Driver Model   
+* **`max_safe_deceleration`** (`float`): the maximum deceleration that the vehicle is willing to induce on its back vehicle when changing lanes. Known as the parameter 'b_save' in the MOBIL lane changing model   
+* **`max_speed`** (`float`): the maximum speed that the vehicle can achieve. Known as the parameter 'v0' in the Intelligent Driver Model   
+* **`min_safety_distance`** (`float`): the minimum distance of the vehicle's front bumper to the leading vehicle's rear bumper, known as the parameter s0 in the Intelligent Driver Model   
+* **`min_security_distance`** (`float`): the minimal distance to another vehicle   
+* **`next_road`** (`agent`): the road which the vehicle will enter next   
+* **`num_lanes_occupied`** (`int`): the number of lanes that the vehicle occupies   
 * **`on_linked_road`** (`boolean`): is the agent on the linked road?   
-* **`proba_block_node`** (`float`): probability to block a node (do not let other driver cross the crossroad)   
-* **`proba_lane_change_down`** (`float`): probability to change lane to a lower lane (right lane if right side driving) if necessary   
-* **`proba_lane_change_up`** (`float`): probability to change lane to a upper lane (left lane if right side driving) if necessary   
-* **`proba_respect_priorities`** (`float`): probability to respect priority (right or left) laws   
-* **`proba_respect_stops`** (`list`): probability to respect stop laws - one value for each type of stop   
-* **`proba_use_linked_road`** (`float`): probability to change lane to a linked road lane if necessary   
+* **`politeness_factor`** (`float`): determines the politeness level of the vehicle when changing lanes. Known as the parameter 'p' in the MOBIL lane changing model   
+* **`proba_block_node`** (`float`): probability to block a node (do not let other vehicle cross the crossroad), within one second   
+* **`proba_lane_change_down`** (`float`): probability to change to a lower lane (right lane if right side driving) to gain acceleration, within one second   
+* **`proba_lane_change_up`** (`float`): probability to change to a upper lane (left lane if right side driving) to gain acceleration, within one second   
+* **`proba_respect_priorities`** (`float`): probability to respect priority (right or left) laws, within one second   
+* **`proba_respect_stops`** (`list`): probability to respect stop laws - one value for each type of stop, within one second   
+* **`proba_use_linked_road`** (`float`): probability to change to a linked lane to gain acceleration, within one second   
 * **`real_speed`** (`float`): the actual speed of the agent (in meter/second)   
-* **`right_side_driving`** (`boolean`): are drivers driving on the right size of the road?   
-* **`safety_distance_coeff`** (`float`): the coefficient for the computation of the the min distance between two drivers (according to the vehicle speed - security_distance =max(min_security_distance, security_distance_coeff `*` min(self.real_speed, other.real_speed) )   
-* **`security_distance_coeff`** (`float`): the coefficient for the computation of the the min distance between two drivers (according to the vehicle speed - safety_distance =max(min_safety_distance, safety_distance_coeff `*` min(self.real_speed, other.real_speed) )   
+* **`right_side_driving`** (`boolean`): are vehicles driving on the right size of the road?   
+* **`safety_distance_coeff`** (`float`): the coefficient for the computation of the the min distance between two vehicles (according to the vehicle speed - security_distance =max(min_security_distance, security_distance_coeff `*` min(self.real_speed, other.real_speed) )   
+* **`security_distance_coeff`** (`float`): the coefficient for the computation of the the min distance between two vehicles (according to the vehicle speed - safety_distance =max(min_safety_distance, safety_distance_coeff `*` min(self.real_speed, other.real_speed) )   
 * **`segment_index_on_road`** (`int`): current segment index of the agent on the current road   
 * **`speed`** (`float`): the speed of the agent (in meter/second)   
-* **`speed_coeff`** (`float`): speed coefficient for the speed that the driver want to reach (according to the max speed of the road)   
+* **`speed_coeff`** (`float`): speed coefficient for the speed that the vehicle want to reach (according to the max speed of the road)   
 * **`targets`** (`list`): the current list of points that the agent has to reach (path)   
-* **`vehicle_length`** (`float`): the length of the vehicle (in meters) 
+* **`time_headway`** (`float`): the time gap that to the leading vehicle that the driver must maintain. Known as the parameter 'T' in the Intelligent Driver Model   
+* **`time_since_lane_change`** (`float`): the elapsed time since the last lane change   
+* **`using_linked_road`** (`boolean`): indicates if the vehicle is occupying at least one lane on the linked road   
+* **`vehicle_length`** (`float`): the length of the vehicle (in meters)   
+* **`violating_oneway`** (`boolean`): indicates if the vehicle is moving in the wrong direction on an one-way (unlinked) road 
  	
 ### Actions
 	  
@@ -106,33 +131,35 @@ if speed = 5 {
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`time`** (float): time to travel  
 	 
+#### **`choose_lane`**
+	Override this if you want to manually choose a lane when entering new road. By default, the vehicle tries to stay in the current lane. If the new road has fewer lanes than the current one and the current lane index is too big, it tries to enter the most uppermost lane.
+	
+	
+* returns: int 			
+* **`new_road`** (agent): the new road that's the vehicle is going to enter  
+	 
 #### **`compute_path`**
-	action to compute a path to a target location according to a given graph
+	Action to compute the shortest path to the target node, or shortest path based on the provided list of nodes
 	
 	
 * returns: path 			
-* **`graph`** (graph): the graph on wich compute the path 			
+* **`graph`** (graph): the graph representing the road network 			
 * **`target`** (agent): the target node to reach 			
 * **`source`** (agent): the source node (optional, if not defined, closest node to the agent location) 			
-* **`on_road`** (agent): the road on which the agent is located (optional)  
-	 
-#### **`die`**
-	remove the driving agent from its current road and make it die
-	
-	
-* returns: void  
+* **`nodes`** (list): the nodes forming the resulting path  
 	 
 #### **`drive`**
-	action to drive toward the final target
+	action to drive toward the target
 	
 	
-* returns: void  
+* returns: bool  
 	 
 #### **`drive_random`**
 	action to drive by chosen randomly the next road
 	
 	
-* returns: void 			
+* returns: bool 			
+* **`graph`** (graph): a graph representing the road network 			
 * **`proba_roads`** (map): a map containing for each road (key), the probability to be selected as next road (value)  
 	 
 #### **`external_factor_impact`**
@@ -140,16 +167,17 @@ if speed = 5 {
 	
 	
 * returns: float 			
-* **`new_road`** (agent): the road on which to the driver wants to go 			
+* **`new_road`** (agent): the road on which to the vehicle wants to go 			
 * **`remaining_time`** (float): the remaining time  
 	 
-#### **`is_ready_next_road`**
-	action to test if the driver can take the given road at the given lane
+#### **`force_move`**
+	action to drive by chosen randomly the next road
 	
 	
-* returns: bool 			
-* **`new_road`** (agent): the road to test 			
-* **`lane`** (int): the lane to test  
+* returns: float 			
+* **`lane`** (int): the lane on which to make the agent move 			
+* **`acceleration`** (float): acceleration of the vehicle 			
+* **`time`** (float): time of move  
 	 
 #### **`lane_choice`**
 	action to choose a lane
@@ -158,13 +186,27 @@ if speed = 5 {
 * returns: int 			
 * **`new_road`** (agent): the road on which to choose the lane  
 	 
+#### **`on_entering_new_road`**
+	override this if you want to do something when the vehicle enters a new road (e.g. adjust parameters)
+	
+	
+* returns: void  
+	 
 #### **`path_from_nodes`**
 	action to compute a path from a list of nodes according to a given graph
 	
 	
 * returns: path 			
-* **`graph`** (graph): the graph on wich compute the path 			
+* **`graph`** (graph): the graph representing the road network 			
 * **`nodes`** (list): the list of nodes composing the path  
+	 
+#### **`ready_to_cross`**
+	action to test if the vehicle cross a road node to move to a new road
+	
+	
+* returns: bool 			
+* **`node`** (agent): the road node to test 			
+* **`new_road`** (agent): the road to test  
 	 
 #### **`speed_choice`**
 	action to choose a speed
@@ -174,11 +216,17 @@ if speed = 5 {
 * **`new_road`** (agent): the road on which to choose the speed  
 	 
 #### **`test_next_road`**
-	action to test if the driver can take the given road
+	action to test if the vehicle can take the given road
 	
 	
 * returns: bool 			
-* **`new_road`** (agent): the road to test
+* **`new_road`** (agent): the road to test  
+	 
+#### **`unregister`**
+	remove the vehicle from its current roads
+	
+	
+* returns: bool
     	
 ----
 
@@ -227,6 +275,37 @@ if speed = 5 {
 * **`living_space`** (float): min distance between the agent and an obstacle (replaces the current value of living_space) 			
 * **`tolerance`** (float): tolerance distance used for the computation (replaces the current value of tolerance) 			
 * **`lanes_attribute`** (string): the name of the attribut of the road agent that determine the number of road lanes (replaces the current value of lanes_attribute)
+    	
+----
+
+
+
+
+## `dynamic_body`
+
+ 
+
+### Variables
+
+	   
+* **`angular_damping`** (`float`): Between 0 and 1. an angular decelaration coefficient that occurs even without contact   
+* **`angular_velocity`** (`point`): The angular velocity of the agent in the three directions, expressed as a point.   
+* **`contact_damping`** (`float`): Between 0 and 1. a decelaration coefficient that occurs in case of contact. Only available in the native Bullet library (no effect on the Java implementation)   
+* **`damping`** (`float`): Between 0 and 1. a linear decelaration coefficient that occurs even without contact   
+* **`velocity`** (`point`): The linear velocity of the agent in the three directions, expressed as a point. 
+ 	
+### Actions
+	  
+	 
+#### **`apply`**
+	An action that allows to apply different effects to the object, like forces, impulses, etc.
+	
+	
+* returns: unknown 			
+* **`clearance`** (boolean): If true clears all forces applied to the agent and clears its veolicity as well 			
+* **`impulse`** (point): An idealised change of momentum. Adds to the velocity of the object. This is the kind of push that you would use on a pool billiard ball. 			
+* **`force`** (point): Move (push) the object once with a certain moment, expressed as a point (vector). Adds to the existing forces. 			
+* **`torque`** (point): Rotate (twist) the object once around its axes, expressed as a point (vector)
     	
 ----
 
@@ -291,7 +370,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`end_conversation`**
-	Reply a message with an 'end_conversation' peprformative message. This message marks the end of a conversation. In a 'no-protocol' conversation, it is the responsible of the modeler to explicitly send this message to mark the end of a conversation/interaction protocol.
+	Reply a message with an 'end_conversation' peprformative message. This message marks the end of a conversation. In a 'no-protocol' conversation, it is the responsible of the modeler to explicitly send this message to mark the end of a conversation/interaction protocol. Please note that if the contents of the messages of the conversation are not read, then this command has no effect (i.e. it  must be read by at least one of the agents in the conversation)
 	
 	
 * returns: unknown 			
@@ -515,7 +594,7 @@ The moving skill is intended to define the minimal set of behaviours required fo
 	Moves the agent towards a random location at the maximum distance (with respect to its speed). The heading of the agent is chosen randomly if no amplitude is specified. This action changes the value of heading.
 	
 	
-* returns: void 			
+* returns: bool 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`amplitude`** (float): a restriction placed on the random heading choice. The new heading is chosen in the range (heading - amplitude/2, heading+amplitude/2) 			
 * **`bounds`** (geometry): the geometry (the localized entity geometry) that restrains this move (the agent moves inside this geometry) 			
@@ -551,7 +630,7 @@ The moving skill 3D is intended to define the minimal set of behaviours required
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`heading`** (int): int, optional, the direction to take for this move (replaces the current value of heading) 			
 * **`pitch`** (int): int, optional, the direction to take for this move (replaces the current value of pitch) 			
-* **`heading`** (int): int, optional, the direction to take for this move (replaces the current value of roll) 			
+* **`roll`** (int): int, optional, the direction to take for this move (replaces the current value of roll) 			
 * **`bounds`** (geometry): the geometry (the localized entity geometry) that restrains this move (the agent moves inside this geometry
     	
 ----
@@ -577,15 +656,16 @@ The network skill provides new features to let agents exchange message through n
 	Action used by a networking agent to connect to a server or as a server.
 	
 	
-* returns: void 			
+* returns: bool 			
 * **`protocol`** (string): protocol type (MQTT (by default), TCP, UDP): the possible value ares 'udp_server', 'udp_emitter', 'tcp_server', 'tcp_client', otherwise the MQTT protocol is used. 			
 * **`port`** (int): Port number 			
+* **`raw`** (boolean): message type raw or rich 			
 * **`with_name`** (string): ID of the agent (its name) for the simulation 			
 * **`login`** (string): login for the connection to the server 			
 * **`password`** (string): password associated to the login 			
 * **`force_network_use`** (boolean): force the use of the network even interaction between local agents 			
 * **`to`** (string): server URL (localhost or a server URL) 			
-* **`size_packet`** (int): For UDP connection, it sets the maximum size of received packets (deafault = 1024bits).  
+* **`size_packet`** (int): For UDP connection, it sets the maximum size of received packets (default = 1024bits).  
 	 
 #### **`execute`**
 	
@@ -610,44 +690,122 @@ The network skill provides new features to let agents exchange message through n
 	allow an agent to join a group of agents in order to broadcast messages to other membersor to receive messages sent by other members. Note that all members of the group called : "ALL".
 	
 	
-* returns: void 			
+* returns: bool 			
 * **`with_name`** (string): name of the group  
 	 
 #### **`leave_group`**
 	leave a group of agents. The leaving agent will not receive any message from the group. Overwhise, it can send messages to the left group
 	
 	
-* returns: void 			
+* returns: bool 			
 * **`with_name`** (string): name of the group the agent wants to leave  
 	 
 #### **`simulate_step`**
 	Simulate a step to test the skill. It must be used for Gama-platform test only
 	
 	
-* returns: void
+* returns: bool
     	
 ----
 
 
 
 
-## `physics`
+## `public_transport`
 
  
 
 ### Variables
 
 	   
-* **`ang_damping`** (`float`): angular dampling   
-* **`collisionBound`** (`map`): map describing the shape of the agent. format for sphere: ['shape'::'sphere', 'radius'::10.0]; for floor: ['shape'::'floor', 'x'::100.0, 'y'::100.0, 'z'::2.0]; if not defined, the shape attribute of the agent is used.   
-* **`friction`** (`float`): coefficient of friction of the agent   
-* **`lin_damping`** (`float`): linear dampling   
-* **`mass`** (`float`): mass of the agent   
-* **`restitution`** (`float`): coefficient of restitution force of the agent   
-* **`velocity`** (`list`): velocity of the agent 
+* **`is_stopped`** (`boolean`): Is the transport waiting for passengers   
+* **`next_stop`** (`agent`): the next stop for the transport   
+* **`stops`** (`list`): The list of stops the bus have and will going through   
+* **`transport_line`** (`string`): The name of the bus line   
+* **`transport_state`** (`string`): ? 
  	
 ### Actions
+	  
+	 
+#### **`define_next_target`**
+	set up next target
 	
+	
+* returns: bool  
+	 
+#### **`define_noria`**
+	action to define a bus noria
+	
+	
+* returns: bool 			
+* **`pickup_point`** (agent): The pickup point where passengers are taken 			
+* **`evacuation_point`** (agent): The evacuation exit 			
+* **`return_point`** (agent): The bus re-entry on the graph 			
+* **`waiting_time`** (int): waiting time at pickup point in second (can be ignored if transport is full) 			
+* **`return_time`** (int): time before the re-entry on the graph in second  
+	 
+#### **`define_route`**
+	action to define the route of a bus
+	
+	
+* returns: bool 			
+* **`stops`** (list): The stops' list to go by 			
+* **`schedule`** (list): The times' list for each stop  
+	 
+#### **`init_departure`**
+	initialise the vehicle
+	
+	
+* returns: bool  
+	 
+#### **`is_time_to_go`**
+	test the departure time
+	
+	
+* returns: bool
+    	
+----
+
+
+
+
+## `public_transport_scheduler`
+
+ 
+
+### Variables
+
+	   
+* **`next_departure`** (`int`): ?   
+* **`next_departure_cycle`** (`int`): ?   
+* **`schedule`** (`matrix`): ?   
+* **`start_time_hour`** (`int`): The name of the bus line   
+* **`start_time_minute`** (`int`): The name of the bus line   
+* **`start_time_second`** (`int`): The name of the bus line   
+* **`stops`** (`list`): ?   
+* **`transport_line`** (`string`): The name of the bus line 
+ 	
+### Actions
+	  
+	 
+#### **`check_departure`**
+	action to check if a transport must depart
+	
+	
+* returns: list<int>  
+	 
+#### **`check_next_departure`**
+	action to check next departure time
+	
+	
+* returns: bool  
+	 
+#### **`define_schedule`**
+	action to define the schedule of a bus_line
+	
+	
+* returns: bool 			
+* **`schedule`** (matrix): The stop(x)/time(y) matrix[x,y]
     	
 ----
 
@@ -663,11 +821,14 @@ The network skill provides new features to let agents exchange message through n
 	   
 * **`agents_on`** (`list`): for each lane of the road, the list of agents for each segment   
 * **`all_agents`** (`list`): the list of agents on the road   
-* **`lanes`** (`int`): the number of lanes   
 * **`linked_road`** (`-199`): the linked road: the lanes of this linked road will be usable by drivers on the road   
 * **`maxspeed`** (`float`): the maximal speed on the road   
+* **`num_lanes`** (`int`): the number of lanes   
+* **`num_segments`** (`int`): the number of road segments   
+* **`segment_lengths`** (`list`): stores the length of each road segment. The index of each element corresponds to the segment index.   
 * **`source_node`** (`agent`): the source node of the road   
-* **`target_node`** (`agent`): the target node of the road 
+* **`target_node`** (`agent`): the target node of the road   
+* **`vehicle_ordering`** (`list`): provides information about the ordering of vehicle on any given lane 
  	
 ### Actions
 	  
@@ -676,7 +837,7 @@ The network skill provides new features to let agents exchange message through n
 	register the agent on the road at the given lane
 	
 	
-* returns: void 			
+* returns: bool 			
 * **`agent`** (agent): the agent to register on the road. 			
 * **`lane`** (int): the lane index on which to register; if lane index >= number of lanes, then register on the linked road  
 	 
@@ -684,15 +845,8 @@ The network skill provides new features to let agents exchange message through n
 	unregister the agent on the road
 	
 	
-* returns: void 			
-* **`agent`** (agent): the agent to unregister on the road.  
-	 
-#### **`update_lanes`**
-	change the number of lanes of the road
-	
-	
-* returns: void 			
-* **`lanes`** (int): the new number of lanes.
+* returns: bool 			
+* **`agent`** (agent): the agent to unregister on the road.
     	
 ----
 
@@ -796,4 +950,45 @@ This skill allows agents to be provided with actions and attributes in order to 
 	
 	
 * returns: float
+    	
+----
+
+
+
+
+## `static_body`
+
+ 
+
+### Variables
+
+	   
+* **`aabb`** (`geometry`): The axis-aligned bounding box. A box used to evaluate the probability of contacts between objects. Can be displayed as any other GAMA shapes/geometries in order to verify that the physical representation of the agent corresponds to its geometry in the model   
+* **`friction`** (`float`): Between 0 and 1. The coefficient of friction of the agent (how much it decelerates the agents in contact with him). Default is 0.5   
+* **`mass`** (`float`): The mass of the agent. Should be equal to 0.0 for static, motionless agents   
+* **`restitution`** (`float`): Between 0 and 1. The coefficient of restitution of the agent (defines the 'bounciness' of the agent). Default is 0   
+* **`rotation`** (`pair`): The rotation of the physical body, expressed as a pair which key is the angle in degrees and value the axis around which it is measured 
+ 	
+### Actions
+	  
+	 
+#### **`contact_added_with`**
+	This action can be redefined in order for the agent to implement a specific behavior when it comes into contact (collision) with another agent. It is automatically called by the physics simulation engine on both colliding agents. The default built-in behavior does nothing.
+	
+	
+* returns: unknown 			
+* **`other`** (agent): represents the other agent with which a collision has been detected  
+	 
+#### **`contact_removed_with`**
+	This action can be redefined in order for the agent to implement a specific behavior when a previous contact with another agent is removed. It is automatically called by the physics simulation engine on both colliding agents. The default built-in behavior does nothing.
+	
+	
+* returns: unknown 			
+* **`other`** (agent): represents the other agent with which a collision has been detected  
+	 
+#### **`update_body`**
+	This action must be called when the geometry of the agent changes in the simulation world and this change must be propagated to the physical world. The change of location (in either worlds) or the rotation due to physical forces do not count as changes, as they are already taken into account. However, a rotation in the simulation world need to be handled by calling this action. As it involves long operations (removing the agent from the physical world, then reinserting it with its new shape), this action should not be called too often.
+	
+	
+* returns: unknown
 	

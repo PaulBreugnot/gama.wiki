@@ -57,7 +57,7 @@ Allows to pause the sound output
 #### Embedments
 
 * The `pause_sound` statement is of type: **Sequence of statements or action**
-* The `pause_sound` statement can be embedded into: Behavior, Sequence of statements or action, 
+* The `pause_sound` statement can be embedded into: Behavior, Sequence of statements or action, Layer, Output, 
 * The `pause_sound` statement embeds statements: 
 
 ----
@@ -79,7 +79,7 @@ Allows to resume the sound output
 #### Embedments
 
 * The `resume_sound` statement is of type: **Sequence of statements or action**
-* The `resume_sound` statement can be embedded into: Behavior, Sequence of statements or action, 
+* The `resume_sound` statement can be embedded into: Behavior, Sequence of statements or action, Layer, Output, 
 * The `resume_sound` statement embeds statements: 
 
 ----
@@ -104,7 +104,7 @@ Allows to start the sound output
 #### Embedments
 
 * The `start_sound` statement is of type: **Sequence of statements or action**
-* The `start_sound` statement can be embedded into: Behavior, Sequence of statements or action, 
+* The `start_sound` statement can be embedded into: Behavior, Sequence of statements or action, Layer, Output, 
 * The `start_sound` statement embeds statements: 
 
 ----
@@ -126,7 +126,7 @@ Allows to stop the sound output
 #### Embedments
 
 * The `stop_sound` statement is of type: **Sequence of statements or action**
-* The `stop_sound` statement can be embedded into: Behavior, Sequence of statements or action, 
+* The `stop_sound` statement can be embedded into: Behavior, Sequence of statements or action, Layer, Output, 
 * The `stop_sound` statement embeds statements: 	
 	
 ----

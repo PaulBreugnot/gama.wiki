@@ -47,14 +47,39 @@ float one_cubic_inch <- 1 °sqin * 1 °inch;
 		
 ----
 
+## 3D
+* **`#ambient`**, value= Ambient light, Comment: Represent the 'ambient' type of light
+* **`#direction`**, value= Directional light, Comment: Represent the 'direction' type of light
+* **`#from_above`**, value= From above, Comment: Represent the position of the camera, above the scene
+* **`#from_front`**, value= From front, Comment: Represent the position of the camera, in front of the scene
+* **`#from_left`**, value= From left, Comment: Represent the position of the camera, on the left of the scene
+* **`#from_right`**, value= From right, Comment: Represent the position of the camera, on the right of the scene
+* **`#from_up_front`**, value= From up front, Comment: Represent the position of the camera, in front and slightly above the scene
+* **`#from_up_left`**, value= From up left, Comment: Represent the position of the camera, on the left, slightly above the scene
+* **`#from_up_right`**, value= From up right, Comment: Represent the position of the camera on the right, slightly above the scene
+* **`#isometric`**, value= Isometric, Comment: Represent the position of the camera, on the left of the scene
+* **`#point`**, value= Point light, Comment: Represent the 'point' type of light
+* **`#spot`**, value= Spot light, Comment: Represent the 'spot' type of light
+		
+----
+
 ## Constants
 * **`#AdamsBashforth`**, value= AdamsBashforth, Comment: AdamsBashforth solver
 * **`#AdamsMoulton`**, value= AdamsMoulton, Comment: AdamsMoulton solver
+* **`#AStar`**, value= AStar, Comment: AStar shortest path computation algorithm
+* **`#BellmannFord`**, value= BellmannFord, Comment: BellmannFord shortest path computation algorithm
+* **`#Bhandari`**, value= Bhandari, Comment: Bhandari K shortest paths computation algorithm
+* **`#BidirectionalDijkstra`**, value= BidirectionalDijkstra, Comment: BidirectionalDijkstra shortest path computation algorithm
+* **`#CHBidirectionalDijkstra`**, value= CHBidirectionalDijkstra, Comment: CHBidirectionalDijkstra shortest path computation algorithm
 * **`#current_error`**, value= , Comment: The text of the last error thrown during the current execution
+* **`#DeltaStepping`**, value= DeltaStepping, Comment: DeltaStepping shortest path computation algorithm
+* **`#Dijkstra`**, value= Dijkstra, Comment: Dijkstra shortest path computation algorithm
 * **`#DormandPrince54`**, value= DormandPrince54, Comment: DormandPrince54 solver
 * **`#dp853`**, value= dp853, Comment: dp853 solver
 * **`#e`**, value= 2.718281828459045, Comment: The e constant
+* **`#Eppstein`**, value= Eppstein, Comment: Eppstein K shortest paths computation algorithm
 * **`#Euler`**, value= Euler, Comment: Euler solver
+* **`#FloydWarshall`**, value= FloydWarshall, Comment: FloydWarshall shortest path computation algorithm
 * **`#Gill`**, value= Gill, Comment: Gill solver
 * **`#GraggBulirschStoer`**, value= GraggBulirschStoer, Comment: GraggBulirschStoer solver
 * **`#HighamHall54`**, value= HighamHall54, Comment: HighamHall54 solver
@@ -66,11 +91,16 @@ float one_cubic_inch <- 1 °sqin * 1 °inch;
 * **`#min_float`**, value= 4.9E-324, Comment: A constant holding the smallest positive nonzero value of type float (Java Double.MIN_VALUE)
 * **`#min_int`**, value= -2147483648, Comment: A constant holding the minimum value an int can have (Java Integer.MIN_VALUE)
 * **`#nan`**, value= NaN, Comment: A constant holding a Not-a-Number (NaN) value of type float (Java Double.POSITIVE_INFINITY)
+* **`#NBAStar`**, value= NBAStar, Comment: NBAStar shortest path computation algorithm
+* **`#NBAStarApprox`**, value= NBAStarApprox, Comment: NBAStarApprox shortest path computation algorithm
 * **`#pi`**, value= 3.141592653589793, Comment: The PI constant
 * **`#rk4`**, value= rk4, Comment: rk4 solver
+* **`#Suurballe`**, value= Suurballe, Comment: Suurballe K shortest paths computation algorithm
 * **`#ThreeEighthes`**, value= ThreeEighthes, Comment: ThreeEighthes solver
 * **`#to_deg`**, value= 57.29577951308232, Comment: A constant holding the value to convert radians into degrees
 * **`#to_rad`**, value= 0.017453292519943295, Comment: A constant holding the value to convert degrees into radians
+* **`#TransitNodeRouting`**, value= TransitNodeRouting, Comment: TransitNodeRouting shortest path computation algorithm
+* **`#Yen`**, value= Yen, Comment: Yen K shortest paths computation algorithm
 		
 ----
 
