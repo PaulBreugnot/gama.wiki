@@ -18,8 +18,8 @@ You saw an error on the website and you want to correct it. The first thing is t
 Let's start by taking a look at the URL. For example :
 
 ```
-https://gama-platform.github.io/wiki/Home
-                                ^^^^
+https://gama-platform.org/wiki/Home
+                          ^^^^
 ```
 
 If in the URL you have the keyword `wiki`, you should modify the _GAMA wiki_ and the correction will appear in the website after the next build done by Travis CI.
@@ -27,8 +27,8 @@ If in the URL you have the keyword `wiki`, you should modify the _GAMA wiki_ and
 To keep the same example, the file to edit will be here :
 
 ```
-https://gama-platform.github.io/wiki/Home
-                                ^^^^ ^^^^
+https://gama-platform.org/wiki/Home
+                          ^^^^ ^^^^
 =FILE-TO-EDIT=> https://github.com/gama-platform/gama/wiki/Home
                                                       ^^^^ ^^^^
 ```
