@@ -1565,15 +1565,15 @@ the kml export manager with new 3D model: specify the 3D model (collada) to add 
 
 #### Result: 
 add an attribute defined by its name (string), its datatype (type), its list of values (list) to a population_generator
-add an attribute defined by its name (string), its datatype (type), its list of values (list) and attributeType name (type of the attribute among "range" and "unique") to a population_generator
 add an attribute defined by its name (string), its datatype (type), its list of values (list) to a population_generator
+add an attribute defined by its name (string), its datatype (type), its list of values (list) and attributeType name (type of the attribute among "range" and "unique") to a population_generator
 add an attribute defined by its name (string), its datatype (type), its list of values (list) and record name (name of the attribute to record) to a population_generator
 
 #### Examples: 
 ``` 
 add_attribute(pop_gen, "Sex", string,["Man", "Woman"]) 
-add_attribute(pop_gen, "iris", string, liste_iris, "unique") 
 add_attribute(pop_gen, "Sex", string,["Man", "Woman"]) 
+add_attribute(pop_gen, "iris", string, liste_iris, "unique") 
 add_attribute(pop_gen, "iris", string,liste_iris, "unique", "P13_POP")
 ```
   
@@ -5468,13 +5468,13 @@ int var3 <- 40 div 4.1; // var3 equals 9
   * **`dtw`** (`list`, `list`, `int`) --->  `float` 
 
 #### Result: 
-returns the dynamic time warping between the two series of values (step pattern used: symetric1)
 returns the dynamic time warping between the two series of values (step pattern used: symetric1) with Sakoe-Chiba band (radius: the window width of Sakoe-Chiba band)
+returns the dynamic time warping between the two series of values (step pattern used: symetric1)
 
 #### Examples: 
 ``` 
-float var0 <- dtw([32.0,5.0,1.0,3.0],[1.0,10.0,5.0,1.0]); // var0 equals 38.0 
-float var1 <- dtw([10.0,5.0,1.0, 3.0],[1.0,10.0,5.0,1.0], 2); // var1 equals 11.0
+float var0 <- dtw([10.0,5.0,1.0, 3.0],[1.0,10.0,5.0,1.0], 2); // var0 equals 11.0 
+float var1 <- dtw([32.0,5.0,1.0,3.0],[1.0,10.0,5.0,1.0]); // var1 equals 38.0
 ```
   
     	
@@ -11068,24 +11068,24 @@ float var0 <- lognormal_rnd(2,3) ; // var0 equals 0.731
 ### `lognormal_trunc_rnd`
 
 #### Possible uses: 
-  * **`lognormal_trunc_rnd`** (`float`, `float`, `float`, `bool`) --->  `float`
-  * **`lognormal_trunc_rnd`** (`float`, `float`, `float`, `float`) --->  `float` 
+  * **`lognormal_trunc_rnd`** (`float`, `float`, `float`, `float`) --->  `float`
+  * **`lognormal_trunc_rnd`** (`float`, `float`, `float`, `bool`) --->  `float` 
 
 #### Result: 
 returns a random value from a truncated Log-Normal distribution (in a range or given only one boundary) with specified values of the shape (alpha) and scale (beta) parameters. See https://en.wikipedia.org/wiki/Log-normal_distribution for more details.
 
 #### Special cases:     
-  * when 1 float and a boolean (isMax) operands are specified, the float value represents the single boundary (max if the boolean is true, min otherwise), 
-  
-``` 
-lognormal_trunc_rnd(2,3,5,true)
-``` 
-
-    
   * when 2 float operands are specified, they are taken as mininimum and maximum values for the result 
   
 ``` 
 lognormal_trunc_rnd(2,3,0,5)
+``` 
+
+    
+  * when 1 float and a boolean (isMax) operands are specified, the float value represents the single boundary (max if the boolean is true, min otherwise), 
+  
+``` 
+lognormal_trunc_rnd(2,3,5,true)
 ``` 
 
     
@@ -11982,43 +11982,29 @@ list var3 <- topology(self) neighbors_of self; // var3 equals returns all the ag
   * **`new_emotion`** (`string`) --->  `emotion`
   * `string` **`new_emotion`** `float` --->  `emotion`
   * **`new_emotion`** (`string` , `float`) --->  `emotion`
-  * `string` **`new_emotion`** `agent` --->  `emotion`
-  * **`new_emotion`** (`string` , `agent`) --->  `emotion`
   * `string` **`new_emotion`** `predicate` --->  `emotion`
   * **`new_emotion`** (`string` , `predicate`) --->  `emotion`
-  * **`new_emotion`** (`string`, `float`, `agent`) --->  `emotion`
-  * **`new_emotion`** (`string`, `float`, `predicate`) --->  `emotion`
+  * `string` **`new_emotion`** `agent` --->  `emotion`
+  * **`new_emotion`** (`string` , `agent`) --->  `emotion`
   * **`new_emotion`** (`string`, `predicate`, `agent`) --->  `emotion`
+  * **`new_emotion`** (`string`, `float`, `predicate`) --->  `emotion`
   * **`new_emotion`** (`string`, `float`, `float`) --->  `emotion`
-  * **`new_emotion`** (`string`, `float`, `predicate`, `agent`) --->  `emotion`
+  * **`new_emotion`** (`string`, `float`, `agent`) --->  `emotion`
   * **`new_emotion`** (`string`, `float`, `predicate`, `float`) --->  `emotion`
   * **`new_emotion`** (`string`, `float`, `float`, `agent`) --->  `emotion`
+  * **`new_emotion`** (`string`, `float`, `predicate`, `agent`) --->  `emotion`
   * **`new_emotion`** (`string`, `float`, `predicate`, `float`, `agent`) --->  `emotion` 
 
 #### Result: 
 a new emotion with the given properties (at least its name, and eventually intensity, parameters...)
 
 #### Special cases:     
-  * a new emotion with a name and an initial intensity:  
-  
-``` 
-new_emotion("joy",12.3)
-``` 
-
-    
   * Various combinations are possible to create the emotion: (name,intensity,about), (name,about,cause), (name,intensity,cause)...  
   
 ``` 
 new_emotion("joy",12.3,eatFood) 
 new_emotion("joy",eatFood,agent1) 
 new_emotion("joy",12.3,agent1)
-``` 
-
-    
-  * a new emotion with a given name and the agent which has caused this emotion  
-  
-``` 
-new_emotion("joy",agent1)
 ``` 
 
     
@@ -12029,10 +12015,24 @@ new_emotion("joy",12.3,4.0)
 ``` 
 
     
+  * a new emotion with a name and an initial intensity:  
+  
+``` 
+new_emotion("joy",12.3)
+``` 
+
+    
   * a new emotion with a given name and the predicate it is about  
   
 ``` 
 new_emotion("joy",estFood) 
+new_emotion("joy",agent1)
+``` 
+
+    
+  * a new emotion with a given name and the agent which has caused this emotion  
+  
+``` 
 new_emotion("joy",agent1)
 ``` 
 
@@ -12041,9 +12041,9 @@ new_emotion("joy",agent1)
 #### Examples: 
 ``` 
 new_emotion("joy") 
-new_emotion("joy",12.3,eatFood,agent1) 
 new_emotion("joy",12.3,eatFood,4.0) 
 emotion("joy", 12.3, 4, agent1) 
+new_emotion("joy",12.3,eatFood,agent1) 
 emotion("joy",12.3,eatFood,4,agent1)
 ```
   
@@ -12086,64 +12086,64 @@ file dirNewT <- new_folder("incl/");   	// dirNewT represents the repository "..
 
 #### Possible uses: 
   * **`new_mental_state`** (`string`) --->  `mental_state`
-  * `string` **`new_mental_state`** `mental_state` --->  `mental_state`
-  * **`new_mental_state`** (`string` , `mental_state`) --->  `mental_state`
   * `string` **`new_mental_state`** `predicate` --->  `mental_state`
   * **`new_mental_state`** (`string` , `predicate`) --->  `mental_state`
+  * `string` **`new_mental_state`** `mental_state` --->  `mental_state`
+  * **`new_mental_state`** (`string` , `mental_state`) --->  `mental_state`
   * `string` **`new_mental_state`** `emotion` --->  `mental_state`
   * **`new_mental_state`** (`string` , `emotion`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `emotion`, `float`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `emotion`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `mental_state`, `int`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `mental_state`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `predicate`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `emotion`, `int`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `predicate`, `int`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `mental_state`, `float`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `mental_state`, `agent`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `predicate`, `int`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `mental_state`, `int`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `predicate`, `float`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `emotion`, `int`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `predicate`, `int`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `emotion`, `float`, `int`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `mental_state`, `float`, `int`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `mental_state`, `int`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `mental_state`, `float`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `predicate`, `float`, `int`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `emotion`, `int`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `emotion`, `float`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `predicate`, `agent`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `emotion`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `predicate`, `float`, `agent`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `mental_state`, `float`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `emotion`, `float`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `emotion`, `float`, `int`, `agent`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `emotion`, `int`, `agent`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `emotion`, `float`, `int`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `predicate`, `float`, `int`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `predicate`, `int`, `agent`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `mental_state`, `int`, `agent`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `mental_state`, `float`, `int`) --->  `mental_state`
+  * **`new_mental_state`** (`string`, `mental_state`, `float`, `int`, `agent`) --->  `mental_state`
   * **`new_mental_state`** (`string`, `predicate`, `float`, `int`, `agent`) --->  `mental_state`
-  * **`new_mental_state`** (`string`, `mental_state`, `float`, `int`, `agent`) --->  `mental_state` 
+  * **`new_mental_state`** (`string`, `emotion`, `float`, `int`, `agent`) --->  `mental_state` 
 
 #### Result: 
 creates a new mental state with a given modality (e.g. belief or desire) and various properties (a predicate it is about, a strength, a lifetime, an ower agent  and an emotion it is about
 
 #### Examples: 
 ``` 
-new_mental_state("belief", my_joy, 10, agent1) 
-new_mental_state("belief", my_joy, 12.3) 
-new_mental_state("belief", my_joy, agent1) 
-new_mental_state("belief", mental_state1, 10) 
-new_mental_state("belief", raining, 10, agent1) 
+new_mental_state("belief", mental_state1, 12.3) 
 new_mental_state("belief", mental_state1, agent1) 
-new_mental_state("belief", my_joy, 12.3, 10) 
-new_mental_state("belief", mental_state1) 
-new_mental_state("belief", mental_state1, 12.3, 10) 
-new_mental_state("belief", raining, agent1) 
-new_mental_state("belief") 
-new_mental_state("belief", my_joy, 12.3, 10, agent1) 
-new_mental_state("belief",raining, 12.3, 10, agent1) 
-new_mental_state("belief", mental_state1, 10, agent1) 
+new_mental_state("belief", raining, 12.3, agent1) 
+new_mental_state("belief", mental_state1, 12.2, agent1) 
+new_mental_state("belief", my_joy, 12.3, agent1) 
+new_mental_state("belief", raining, 10) 
+new_mental_state("belief", mental_state1, 10) 
+new_mental_state("belief", raining, 0.5) 
+new_mental_state("belief", raining) 
 new_mental_state("belief", mental_state1, 12.3, 10, agent1) 
 new_mental_state("belief",  my_joy, 10) 
-new_mental_state("belief", mental_state1, 12.2, agent1) 
-new_mental_state("belief", raining) 
-new_mental_state("belief", raining, 12.4, 10) 
-new_mental_state("belief", raining, 10) 
-new_mental_state("belief", raining, 12.3, agent1) 
-new_mental_state("belief", mental_state1, 12.3) 
-new_mental_state("belief", my_joy, 12.3, agent1) 
+new_mental_state("belief", my_joy, 12.3) 
+new_mental_state("belief", my_joy, 10, agent1) 
+new_mental_state("belief",raining, 12.3, 10, agent1) 
+new_mental_state("belief", mental_state1) 
+new_mental_state("belief", raining, agent1) 
 new_mental_state("belief", my_joy) 
-new_mental_state("belief", raining, 0.5)
+new_mental_state("belief", my_joy, 12.3, 10, agent1) 
+new_mental_state("belief") 
+new_mental_state("belief", my_joy, 12.3, 10) 
+new_mental_state("belief", raining, 12.4, 10) 
+new_mental_state("belief", raining, 10, agent1) 
+new_mental_state("belief", mental_state1, 10, agent1) 
+new_mental_state("belief", mental_state1, 12.3, 10) 
+new_mental_state("belief", my_joy, agent1)
 ```
   
     	
@@ -12157,12 +12157,12 @@ new_mental_state("belief", raining, 0.5)
 
 #### Possible uses: 
   * **`new_predicate`** (`string`) --->  `predicate`
-  * `string` **`new_predicate`** `bool` --->  `predicate`
-  * **`new_predicate`** (`string` , `bool`) --->  `predicate`
   * `string` **`new_predicate`** `map` --->  `predicate`
   * **`new_predicate`** (`string` , `map`) --->  `predicate`
   * `string` **`new_predicate`** `agent` --->  `predicate`
   * **`new_predicate`** (`string` , `agent`) --->  `predicate`
+  * `string` **`new_predicate`** `bool` --->  `predicate`
+  * **`new_predicate`** (`string` , `bool`) --->  `predicate`
   * **`new_predicate`** (`string`, `map`, `agent`) --->  `predicate`
   * **`new_predicate`** (`string`, `map`, `bool`) --->  `predicate`
   * **`new_predicate`** (`string`, `map`, `bool`, `agent`) --->  `predicate` 
@@ -12173,12 +12173,12 @@ creates a new predicate with a given name and adidtional properties (values, age
 #### Examples: 
 ``` 
 new_predicate("people to meet", ["time"::10], agentA) 
-new_predicate("hasWater", true) 
-new_predicate("people to meet", map(["val1"::23]) ) 
 new_predicate("people to meet") 
-new_predicate("people to meet", ["time"::10], true, agentA) 
+new_predicate("people to meet", map(["val1"::23]) ) 
+new_predicate("people to meet", ["time"::10], true) 
 new_predicate("people to meet", agent1) 
-new_predicate("people to meet", ["time"::10], true)
+new_predicate("people to meet", ["time"::10], true, agentA) 
+new_predicate("hasWater", true)
 ```
   
     	
@@ -12199,8 +12199,8 @@ creates a new social link with another agent (eventually given additional parame
 
 #### Examples: 
 ``` 
-new_social_link(agentA) 
-new_social_link(agentA,0.0,-0.1,0.2,0.1)
+new_social_link(agentA,0.0,-0.1,0.2,0.1) 
+new_social_link(agentA)
 ```
   
     	
@@ -14778,19 +14778,19 @@ social_link set_agent agentA
 ### `set_agent_cause`
 
 #### Possible uses: 
-  * `emotion` **`set_agent_cause`** `agent` --->  `emotion`
-  * **`set_agent_cause`** (`emotion` , `agent`) --->  `emotion`
   * `predicate` **`set_agent_cause`** `agent` --->  `predicate`
-  * **`set_agent_cause`** (`predicate` , `agent`) --->  `predicate` 
+  * **`set_agent_cause`** (`predicate` , `agent`) --->  `predicate`
+  * `emotion` **`set_agent_cause`** `agent` --->  `emotion`
+  * **`set_agent_cause`** (`emotion` , `agent`) --->  `emotion` 
 
 #### Result: 
-change the agentCause value of the given emotion
 change the agentCause value of the given predicate
+change the agentCause value of the given emotion
 
 #### Examples: 
 ``` 
-new_emotion set_agent_cause agentA 
-predicate set_agent_cause agentA
+predicate set_agent_cause agentA 
+new_emotion set_agent_cause agentA
 ```
   
     	
@@ -17396,24 +17396,24 @@ float var0 <- weibull_rnd(2,3) ; // var0 equals 0.731
 ### `weibull_trunc_rnd`
 
 #### Possible uses: 
-  * **`weibull_trunc_rnd`** (`float`, `float`, `float`, `float`) --->  `float`
-  * **`weibull_trunc_rnd`** (`float`, `float`, `float`, `bool`) --->  `float` 
+  * **`weibull_trunc_rnd`** (`float`, `float`, `float`, `bool`) --->  `float`
+  * **`weibull_trunc_rnd`** (`float`, `float`, `float`, `float`) --->  `float` 
 
 #### Result: 
 returns a random value from a truncated Weibull distribution (in a range or given only one boundary) with specified values of the shape (alpha) and scale (beta) parameters. See https://mathworld.wolfram.com/WeibullDistribution.html for more details (equations 1 and 2).
 
 #### Special cases:     
-  * when 2 float operands are specified, they are taken as mininimum and maximum values for the result 
-  
-``` 
-weibull_trunc_rnd(2,3,0.0,5.0)
-``` 
-
-    
   * when 1 float and a boolean (isMax) operands are specified, the float value represents the single boundary (max if the boolean is true, min otherwise), 
   
 ``` 
 weibull_trunc_rnd(2,3,5,true)
+``` 
+
+    
+  * when 2 float operands are specified, they are taken as mininimum and maximum values for the result 
+  
+``` 
+weibull_trunc_rnd(2,3,0.0,5.0)
 ``` 
 
     
