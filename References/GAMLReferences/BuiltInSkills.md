@@ -129,13 +129,7 @@ If this is set to nil, the leading vehicle does not exist or might be very far a
 * **`path`** (path): a path to be followed. 			
 * **`target`** (point): the target to reach 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
-* **`time`** (float): time to travel
-
-##### Examples: 
-``` 
-do osm_follow path: the_path on: road_network;
-```
-    
+* **`time`** (float): time to travel  
 	 
 #### **`choose_lane`**
 	Override this if you want to manually choose a lane when entering new road. By default, the vehicle tries to stay in the current lane. If the new road has fewer lanes than the current one and the current lane index is too big, it tries to enter the most uppermost lane.
@@ -152,26 +146,13 @@ do osm_follow path: the_path on: road_network;
 * **`graph`** (graph): the graph representing the road network 			
 * **`target`** (agent): the target node to reach 			
 * **`source`** (agent): the source node (optional, if not defined, closest node to the agent location) 			
-* **`nodes`** (list): the nodes forming the resulting path
-
-##### Examples: 
-``` 
-do compute_path graph: road_network target: target_node; 
-do compute_path graph: road_network nodes: [node1, node5, node10];
-```
-    
+* **`nodes`** (list): the nodes forming the resulting path  
 	 
 #### **`drive`**
 	action to drive toward the target
 	
 	
-* returns: bool
-
-##### Examples: 
-``` 
-do drive;
-```
-    
+* returns: bool  
 	 
 #### **`drive_random`**
 	action to drive by chosen randomly the next road
@@ -179,13 +160,7 @@ do drive;
 	
 * returns: bool 			
 * **`graph`** (graph): a graph representing the road network 			
-* **`proba_roads`** (map): a map containing for each road (key), the probability to be selected as next road (value)
-
-##### Examples: 
-``` 
-do drive_random init_node: some_node;
-```
-    
+* **`proba_roads`** (map): a map containing for each road (key), the probability to be selected as next road (value)  
 	 
 #### **`external_factor_impact`**
 	action that allows to define how the remaining time is impacted by external factor
@@ -193,13 +168,7 @@ do drive_random init_node: some_node;
 	
 * returns: float 			
 * **`new_road`** (agent): the road on which to the vehicle wants to go 			
-* **`remaining_time`** (float): the remaining time
-
-##### Examples: 
-``` 
-do external_factor_impact new_road: a_road remaining_time: 0.5;
-```
-    
+* **`remaining_time`** (float): the remaining time  
 	 
 #### **`force_move`**
 	action to drive by chosen randomly the next road
@@ -208,26 +177,14 @@ do external_factor_impact new_road: a_road remaining_time: 0.5;
 * returns: float 			
 * **`lane`** (int): the lane on which to make the agent move 			
 * **`acceleration`** (float): acceleration of the vehicle 			
-* **`time`** (float): time of move
-
-##### Examples: 
-``` 
-do drive_random init_node: some_node;
-```
-    
+* **`time`** (float): time of move  
 	 
 #### **`lane_choice`**
 	action to choose a lane
 	
 	
 * returns: int 			
-* **`new_road`** (agent): the road on which to choose the lane
-
-##### Examples: 
-``` 
-do lane_choice new_road: a_road;
-```
-    
+* **`new_road`** (agent): the road on which to choose the lane  
 	 
 #### **`on_entering_new_road`**
 	override this if you want to do something when the vehicle enters a new road (e.g. adjust parameters)
@@ -241,13 +198,7 @@ do lane_choice new_road: a_road;
 	
 * returns: path 			
 * **`graph`** (graph): the graph representing the road network 			
-* **`nodes`** (list): the list of nodes composing the path
-
-##### Examples: 
-``` 
-do compute_path_from_nodes graph: road_network nodes: [node1, node5, node10];
-```
-    
+* **`nodes`** (list): the list of nodes composing the path  
 	 
 #### **`ready_to_cross`**
 	action to test if the vehicle cross a road node to move to a new road
@@ -255,51 +206,27 @@ do compute_path_from_nodes graph: road_network nodes: [node1, node5, node10];
 	
 * returns: bool 			
 * **`node`** (agent): the road node to test 			
-* **`new_road`** (agent): the road to test
-
-##### Examples: 
-``` 
-do is_ready_next_road new_road: a_road lane: 0;
-```
-    
+* **`new_road`** (agent): the road to test  
 	 
 #### **`speed_choice`**
 	action to choose a speed
 	
 	
 * returns: float 			
-* **`new_road`** (agent): the road on which to choose the speed
-
-##### Examples: 
-``` 
-do speed_choice new_road: the_road;
-```
-    
+* **`new_road`** (agent): the road on which to choose the speed  
 	 
 #### **`test_next_road`**
 	action to test if the vehicle can take the given road
 	
 	
 * returns: bool 			
-* **`new_road`** (agent): the road to test
-
-##### Examples: 
-``` 
-do test_next_road new_road: a_road;
-```
-    
+* **`new_road`** (agent): the road to test  
 	 
 #### **`unregister`**
 	remove the vehicle from its current roads
 	
 	
 * returns: bool
-
-##### Examples: 
-``` 
-do unregister
-```
-  
     	
 ----
 
@@ -333,13 +260,7 @@ do unregister
 * **`move_weights`** (map): Weigths used for the moving. 			
 * **`living_space`** (float): min distance between the agent and an obstacle (replaces the current value of living_space) 			
 * **`tolerance`** (float): tolerance distance used for the computation (replaces the current value of tolerance) 			
-* **`lanes_attribute`** (string): the name of the attribut of the road agent that determine the number of road lanes (replaces the current value of lanes_attribute)
-
-##### Examples: 
-``` 
-do follow speed: speed * 2 path: road_path;
-```
-    
+* **`lanes_attribute`** (string): the name of the attribut of the road agent that determine the number of road lanes (replaces the current value of lanes_attribute)  
 	 
 #### **`goto_driving`**
 	moves the agent towards the target passed in the arguments while considering the other agents in the network (only for graph topology)
@@ -354,12 +275,6 @@ do follow speed: speed * 2 path: road_path;
 * **`living_space`** (float): min distance between the agent and an obstacle (replaces the current value of living_space) 			
 * **`tolerance`** (float): tolerance distance used for the computation (replaces the current value of tolerance) 			
 * **`lanes_attribute`** (string): the name of the attribut of the road agent that determine the number of road lanes (replaces the current value of lanes_attribute)
-
-##### Examples: 
-``` 
-do gotoTraffic target: one_of (list (species (self))) speed: speed * 2 on: road_network living_space: 2.0;
-```
-  
     	
 ----
 
@@ -652,13 +567,7 @@ The moving skill is intended to define the minimal set of behaviours required fo
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`path`** (path): a path to be followed. 			
 * **`move_weights`** (map): Weights used for the moving. 			
-* **`return_path`** (boolean): if true, return the path followed (by default: false)
-
-##### Examples: 
-``` 
-do follow speed: speed * 2 path: road_path;
-```
-    
+* **`return_path`** (boolean): if true, return the path followed (by default: false)  
 	 
 #### **`goto`**
 	moves the agent towards the target passed in the arguments.
@@ -670,13 +579,7 @@ do follow speed: speed * 2 path: road_path;
 * **`on`** (any type): graph, topology, list of geometries or map of geometries that restrain this move 			
 * **`recompute_path`** (boolean): if false, the path is not recompute even if the graph is modified (by default: true) 			
 * **`return_path`** (boolean): if true, return the path followed (by default: false) 			
-* **`move_weights`** (map): Weights used for the moving.
-
-##### Examples: 
-``` 
-do goto target: (one_of road).location speed: speed * 2 on: road_network;
-```
-    
+* **`move_weights`** (map): Weights used for the moving.  
 	 
 #### **`move`**
 	moves the agent forward, the distance being computed with respect to its speed and heading. The value of the corresponding variables are used unless arguments are passed.
@@ -685,13 +588,7 @@ do goto target: (one_of road).location speed: speed * 2 on: road_network;
 * returns: path 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`heading`** (float): the angle (in degree) of the target direction. 			
-* **`bounds`** (geometry): the geometry (the localized entity geometry) that restrains this move (the agent moves inside this geometry
-
-##### Examples: 
-``` 
-do move speed: speed - 10 heading: heading + rnd (30) bounds: agentA;
-```
-    
+* **`bounds`** (geometry): the geometry (the localized entity geometry) that restrains this move (the agent moves inside this geometry  
 	 
 #### **`wander`**
 	Moves the agent towards a random location at the maximum distance (with respect to its speed). The heading of the agent is chosen randomly if no amplitude is specified. This action changes the value of heading.
@@ -703,12 +600,6 @@ do move speed: speed - 10 heading: heading + rnd (30) bounds: agentA;
 * **`bounds`** (geometry): the geometry (the localized entity geometry) that restrains this move (the agent moves inside this geometry) 			
 * **`on`** (graph): the graph that restrains this move (the agent moves on the graph 			
 * **`proba_edges`** (map): When the agent moves on a graph, the probability to choose another edge. If not defined, each edge has the same probability to be chosen
-
-##### Examples: 
-``` 
-do wander speed: speed - 10 amplitude: 120 bounds: agentA;
-```
-  
     	
 ----
 
@@ -741,12 +632,6 @@ The moving skill 3D is intended to define the minimal set of behaviours required
 * **`pitch`** (int): int, optional, the direction to take for this move (replaces the current value of pitch) 			
 * **`roll`** (int): int, optional, the direction to take for this move (replaces the current value of roll) 			
 * **`bounds`** (geometry): the geometry (the localized entity geometry) that restrains this move (the agent moves inside this geometry
-
-##### Examples: 
-``` 
-do move speed: speed - 10 heading: heading + rnd (30) bounds: agentA;
-```
-  
     	
 ----
 
@@ -780,31 +665,14 @@ The network skill provides new features to let agents exchange message through n
 * **`password`** (string): password associated to the login 			
 * **`force_network_use`** (boolean): force the use of the network even interaction between local agents 			
 * **`to`** (string): server URL (localhost or a server URL) 			
-* **`size_packet`** (int): For UDP connection, it sets the maximum size of received packets (default = 1024bits).
-
-##### Examples: 
-``` 
- do connect  with_name:"any_name"; 
- do connect to:\"localhost\" port:9876 with_name:"any_name"; 
- do connect to:\"localhost\" protocol:\"MQTT\" port:9876 with_name:"any_name"; 
- do connect to:"localhost" protocol:"udp_server" port:9876 with_name:"Server";  
- do connect to:"localhost" protocol:"udp_client" port:9876 with_name:"Client"; 
-	do connect to:"localhost" protocol:"udp_server" port:9877 size_packet: 4096;
-```
-    
+* **`size_packet`** (int): For UDP connection, it sets the maximum size of received packets (default = 1024bits).  
 	 
 #### **`execute`**
 	
 	
 	
 * returns: string 			
-* **`command`** (string): command to execute
-
-##### Examples: 
-``` 
-
-```
-    
+* **`command`** (string): command to execute  
 	 
 #### **`fetch_message`**
 	
@@ -823,41 +691,20 @@ The network skill provides new features to let agents exchange message through n
 	
 	
 * returns: bool 			
-* **`with_name`** (string): name of the group
-
-##### Examples: 
-``` 
-do join_group with_name:"group name"; 
-do join_group with_name:"group name";do send to:"group name" contents:"I am new in this group";
-```
-    
+* **`with_name`** (string): name of the group  
 	 
 #### **`leave_group`**
 	leave a group of agents. The leaving agent will not receive any message from the group. Overwhise, it can send messages to the left group
 	
 	
 * returns: bool 			
-* **`with_name`** (string): name of the group the agent wants to leave
-
-##### Examples: 
-``` 
- do leave_group with_name:"my_group";
-
-```
-    
+* **`with_name`** (string): name of the group the agent wants to leave  
 	 
 #### **`simulate_step`**
 	Simulate a step to test the skill. It must be used for Gama-platform test only
 	
 	
 * returns: bool
-
-##### Examples: 
-``` 
-do simulate_step;
-
-```
-  
     	
 ----
 
@@ -884,13 +731,7 @@ do simulate_step;
 	set up next target
 	
 	
-* returns: bool
-
-##### Examples: 
-``` 
-do define_next_target;
-```
-    
+* returns: bool  
 	 
 #### **`define_noria`**
 	action to define a bus noria
@@ -901,13 +742,7 @@ do define_next_target;
 * **`evacuation_point`** (agent): The evacuation exit 			
 * **`return_point`** (agent): The bus re-entry on the graph 			
 * **`waiting_time`** (int): waiting time at pickup point in second (can be ignored if transport is full) 			
-* **`return_time`** (int): time before the re-entry on the graph in second
-
-##### Examples: 
-``` 
-do define_noria pickup_point: bus_pickup evacuation_point: exit_point return_point: exit_point waiting_time: 300 return_time: 600;
-```
-    
+* **`return_time`** (int): time before the re-entry on the graph in second  
 	 
 #### **`define_route`**
 	action to define the route of a bus
@@ -915,37 +750,19 @@ do define_noria pickup_point: bus_pickup evacuation_point: exit_point return_poi
 	
 * returns: bool 			
 * **`stops`** (list): The stops' list to go by 			
-* **`schedule`** (list): The times' list for each stop
-
-##### Examples: 
-``` 
-do define_route stops: bus_stops schedule: bus_schedule;
-```
-    
+* **`schedule`** (list): The times' list for each stop  
 	 
 #### **`init_departure`**
 	initialise the vehicle
 	
 	
-* returns: bool
-
-##### Examples: 
-``` 
-do init_departure;
-```
-    
+* returns: bool  
 	 
 #### **`is_time_to_go`**
 	test the departure time
 	
 	
 * returns: bool
-
-##### Examples: 
-``` 
-if(is_time_to_go())...
-```
-  
     	
 ----
 
@@ -975,25 +792,13 @@ if(is_time_to_go())...
 	action to check if a transport must depart
 	
 	
-* returns: list<int>
-
-##### Examples: 
-``` 
-do check_departure;
-```
-    
+* returns: list<int>  
 	 
 #### **`check_next_departure`**
 	action to check next departure time
 	
 	
-* returns: bool
-
-##### Examples: 
-``` 
-do check_next_departure;
-```
-    
+* returns: bool  
 	 
 #### **`define_schedule`**
 	action to define the schedule of a bus_line
@@ -1001,12 +806,6 @@ do check_next_departure;
 	
 * returns: bool 			
 * **`schedule`** (matrix): The stop(x)/time(y) matrix[x,y]
-
-##### Examples: 
-``` 
-do define_schedule schedule: busline_schedule;
-```
-  
     	
 ----
 
@@ -1040,13 +839,7 @@ do define_schedule schedule: busline_schedule;
 	
 * returns: bool 			
 * **`agent`** (agent): the agent to register on the road. 			
-* **`lane`** (int): the lane index on which to register; if lane index >= number of lanes, then register on the linked road
-
-##### Examples: 
-``` 
-do register agent: the_driver lane: 0
-```
-    
+* **`lane`** (int): the lane index on which to register; if lane index >= number of lanes, then register on the linked road  
 	 
 #### **`unregister`**
 	unregister the agent on the road
@@ -1054,12 +847,6 @@ do register agent: the_driver lane: 0
 	
 * returns: bool 			
 * **`agent`** (agent): the agent to unregister on the road.
-
-##### Examples: 
-``` 
-do unregister agent: the_driver
-```
-  
     	
 ----
 
