@@ -9,11 +9,11 @@ GAMA is a modeling and simulation development environment for building spatially
 * [**GIS and Data-Driven models:**](#gis-and-data-driven-models) Instantiate agents from any dataset, including GIS data, and execute large-scale simulations (up to millions of agents).
 * [**Declarative user interface:**](#declarative-user-interface) Declare interfaces supporting deep inspections on agents, user-controlled action panels, multi-layer 2D/3D displays & agent aspects.
 
-Its latest version, **1.8.1**, can be freely [downloaded](https://gama-platform.github.io/download) or [built from source](https://github.com/gama-platform/gama/), and comes pre-loaded with several models, [tutorials](Tutorials) and a complete [on-line documentation](Overview).
+Its latest version, **1.8.2**, can be freely [downloaded](https://gama-platform.github.io/download) or [built from source](https://github.com/gama-platform/gama/), and comes pre-loaded with several models, [tutorials](Tutorials) and a complete [on-line documentation](Overview).
 
 ## Multiple application domains
 
-GAMA has been developed with a very general approach and can be used for many application domains. Some <!-- TODO URL --> additional plugins had been developed to fit with particular needs.
+GAMA has been developed with a very general approach and can be used for many application domains. Some [additional plugins](https://github.com/gama-platform/gama.experimental) had been developed to fit with particular needs.
 
 Example of application domains where GAMA is mostly present:
 
