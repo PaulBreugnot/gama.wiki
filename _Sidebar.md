@@ -138,8 +138,7 @@
 ## [Projects using GAMA](Projects)
 1. [Scientific References](References)
 2. [Training Session](TrainingSession)
-3. [Reorganization](Event__CC15_Reorganization)
-4. [Events](Events)
+3. [Events](Events)
 
 ## [Historical versions](OlderVersions)
 1. [Documentation versions](http://gama-platform.org/versions)
