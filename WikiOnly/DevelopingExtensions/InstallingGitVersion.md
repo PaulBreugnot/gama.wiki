@@ -1,7 +1,7 @@
 # Installing the GIT version
 
 **Important note:** the current Git version contains 2 main branches:
-  * `master`: contains the source code of the 1.8.1 release version (it works with **JDK 1.8** and **Eclipse 2019-03**)
+  * `GAMA_1.8.1`: contains the source code of the 1.8.1 release version (it works with **JDK 1.8** and **Eclipse 2019-03**) (⚠️**now deprecated**⚠️)
   * `GAMA_1.8.2`: that contains the code of the future GAMA release (GAMA 1.8.2) (it works with **JDK 17 LTS** and **Eclipse 2022-03**).
 
 *The branch that is currently developed is the `GAMA_1.8.2` branch.* 
