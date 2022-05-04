@@ -81,8 +81,7 @@
 15. [Using Graphical Editor](G__GraphicalEditor)
 16. [Using Git from GAMA](Using_Git)
 17. [Writing Unit Tests](Writing_Tests)
-18. [FAQ](FAQ)
-19. [Known Issues](KnownIssues)
+18. [Known Issues](KnownIssues)
 
 ## [GAML References](GamlReference)
 1. [Built-in Species](BuiltInSpecies)
