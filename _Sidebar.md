@@ -107,6 +107,7 @@
 8. [Index](Index)
 
 ## [Tutorials](Tutorials)
+  1.[Pedagogical materials](Pedagogical-Materials)
 1. [Predator Prey](PredatorPrey)
 3. [Road Traffic](RoadTrafficModel)
 4. [3D Tutorial](ThreeD)
@@ -114,7 +115,6 @@
 6. [Luneray's flu](LuneraysFlu)
 8. [BDI Agents](BDIAgents)
 
-## [Pedagogical materials](Pedagogical-Materials)
 
 ## [Extensions](Extensions)
 1. [Developing Extensions](DevelopingExtensions)
