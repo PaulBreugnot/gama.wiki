@@ -155,7 +155,7 @@ The pdf generator uses the table of content (toc) file located in the `files/inp
 
 ## How to document
 
-The documentation is generate from the Java code thanks to the Java additional processor, using mainly information from Java classes or methods and from the Java annotations. (see [the list of all annotations](DevelopingIndexAnnotations) for more details about annotations).
+The documentation is generated from the Java code thanks to the Java additional processor, using mainly information from Java classes or methods and from the Java annotations. (see [the list of all annotations](DevelopingIndexAnnotations) for more details about annotations).
 
 ### The `@doc` annotation
 
@@ -252,16 +252,23 @@ The documentation generator will use information from:
 * `@vars` annotation (each var can contain a documentation in a `@doc` annotation),
 * `@doc` annotation
 
+
 ## How to change the processor
 
 If you make some modifications in the plugin processor, you have to rebuild the .jar file associated to the processor to take into account the changes.
 Here are the several steps you have to do:
 
-* In the "processor" plugin, open the _plugin.xml_.
-* In exporting (from the _Overview_ tab), click on _Export Wizard_.
-* In the tab "Destination", choose processor/plugins for the directory. In the tab "Options", delete the field _Qualifier replacement_. Click "finish".
-* Right click on the folder "processor" to refresh.
---> It's ok !
+* In the `msi.gama.processor` plugin, click on `Generate Processor.jardesc` (in `processor`)
+* Click on Finish (you can check that `msi.gama.processor` and `ummisco.gama.annotations` are checked).
+Accept the warning popup.
+* It should have changed the `processor / plugins / msi.gama.processor_1.4.0.jar` file.
+* Right-click on the folder `processor` to refresh.
+
+In case some projects have errors after the update of the processor:
+* Clean and build the projects
+* Close Eclipse and reopen it and clean and build the projects
+* Check that Eclipse has been launched with the same JVM as GAMA. To this purpose, have a look at `Eclipse  / About Eclipse`, `Installation details` and check the java version (i.e. after the -vm option). If it does not fit with the one used for eclipse  plugin, change it (in  the `eclipse.ini` file.
+
 
 # General workflow of file generation
 
