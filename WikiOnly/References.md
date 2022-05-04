@@ -1,4 +1,4 @@
-# References
+# Scientific References
 
 This page contains a subset of the scientific papers that have been written either about GAMA or using the platform as an experimental/modeling support.
 
