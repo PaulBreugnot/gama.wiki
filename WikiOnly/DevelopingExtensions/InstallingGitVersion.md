@@ -12,7 +12,7 @@ The following tutorial describes the installation for this version.
 
 Download the ["Installer of 2022-03"](https://www.eclipse.org/downloads/packages/release/2022-03/r) and choose to install the **Eclipse IDE for Java and DSL Developers** version. This is the latest version under which GAMA is certified to work. 
 
-Regarding Java, we embed the Adoptium (ex _Adopt-OpenJDK_) 17 LTS (HotSpot) [which can be downloaded here](https://adoptium.net/releases.html?variant=openjdk17&jvmVariant=hotspot). 
+Regarding Java, Eclipse embed the Adoptium (ex _Adopt-OpenJDK_) 17 LTS (HotSpot) [which can be downloaded here](https://adoptium.net/releases.html?variant=openjdk17&jvmVariant=hotspot). 
 
 
 ## Install GAMA source code
