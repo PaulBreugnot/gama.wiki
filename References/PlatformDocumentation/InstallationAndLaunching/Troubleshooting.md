@@ -5,9 +5,17 @@ This page exposes some of the most common problems a user may encounter when run
 ## Table of contents 
 
 * [Troubleshooting](#troubleshooting)
-	* [Table of contents](#table-of-contents)
-	* [Memory problems](#memory-problems)
-	* [Submitting an Issue](#submitting-an-issue)
+    * [Table of contents](#table-of-contents)
+    * [On Ubuntu (& Linux Systems)](#on-ubuntu--linux-systems)
+        * [Workaround if GAMA crashes when displaying web contents](#workaround-if-opengl-display-crash-gama)
+    * [Memory problems](#memory-problems)
+    * [Submitting an Issue](#submitting-an-issue)
+
+
+## On Ubuntu (& Linux Systems)
+
+### Workaround if OpenGL display crash GAMA
+In case GAMA crashes whenever trying to display an OpenGL display or a Java2D, and you are running Ubuntu 21.10 (or earlier), it probably means that you're using **Wayland** as Display backend. You can fix it by running in a terminal `export GDK_BACKEND=x11` and launch GAMA from this same terminal. This workaround is described here: https://bugs.eclipse.org/bugs/show_bug.cgi?id=577515 and in [Issue 3373](https://github.com/gama-platform/gama/issues/3373).
 
 
 ## Memory problems
