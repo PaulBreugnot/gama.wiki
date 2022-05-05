@@ -83,7 +83,7 @@ _**Note:** contrarily to previous Eclipse versions, import project from the Git 
 If errors continue to show on in the different projects, be sure to correctly set the JDK used in the Eclipse preferences. GAMA (version 1.8.2) is targeting JDK 17, and Eclipse could produce errors if it did not find in your environment. So, either you set the compatibility to 17 by default (in Preferences > Java > Compiler > Compiler Compliance Level) or you change the error produced by Eclipse to a warning only (in Preferences > Java > Compiler > Building > "No strictly compatible JRE for execution environment available).
 
 ### Run GAMA
-0. Be sure to be the Java Perspective (top right button)
+0. Be sure to be in the Java Perspective (top right button)
 1. In the `ummisco.gama.product` plugin, open the `gama.runtime.product` file (`gama.product` is used to produce the release).
 3. Go to "Overview" tab and click on Synchronize
 4. Click on Launch an Eclipse Application
