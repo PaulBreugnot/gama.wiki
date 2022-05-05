@@ -7,6 +7,14 @@ To add these capabilities to the chosen species, the modeler needs to attach the
 The exhaustive list of available Communication Acts and Interaction Protocols is available from the technical description of the [`fipa` skill page](BuiltInSkills#fipa).
 Examples can be found in the model library bundled with GAMA (`Plugin models / FIPA Skill`).
 
+## Table of Contents
+* [Main steps to create a conversation using FIPA Communication Acts and Interaction Protocols](UsingFIPAACL#main-steps-to-create-a-conversation-using-fipa-communication-acts-and-interaction-protocols)
+* [Attach the `fipa` skill to a species](UsingFIPAACL#initiate-a-conversation)
+* [Initiate a conversation](UsingFIPAACL#initiate-a-conversation)
+* [Receive messages](UsingFIPAACL#receive-messages)
+* [Reply to a received message](UsingFIPAACL#reply-to-a-received-message)
+* [The `message` type](UsingFIPAACL#the-message-type)
+
 ## Main steps to create a conversation using FIPA Communication Acts and Interaction Protocols
 
 1. Attach the skill `fipa` to the agents' species that need to use Communication Acts 
@@ -27,8 +35,8 @@ Agents of any species can communicate in the same conversation. The only constra
 
 Species can have several attached skills: a single species can be provided with both the `moving` and `fipa` skills (and any other ones).
 
-This skill adds to every agents of  the species:
-* some additional attributes (e.g. `conversations` is the list of the agent's current conversations, `messages` is the list of messages of all types of performatives, and `requests`, `informs`, `proposes`... are  respectively the list of the 'request', 'inform', 'propose' performative messages).
+This skill adds to every agent of the species:
+* some additional attributes (e.g. `conversations` is the list of the agent's current conversations, `messages` is the list of messages of all types of performatives, and `requests`, `informs`, `proposes`... are respectively the list of the 'request', 'inform', 'propose' performative messages).
 * some additional actions, such as:
   * `inform`, `accept_proposal`... that replies a message with an 'inform' (respectively 'accept_proposal' performative message).
   * `start_conversation` that starts a conversation with a chosen interaction protocol.
@@ -53,7 +61,7 @@ species Initiator skills: [fipa] {
 
 Each agent (with the `fipa` skill) is provided with several "mailbox" attributes filtering the various received messages by communication act: e.g. `proposes` contains the list of the received messages with the "Propose" communication act. 
 
-Receiving a message consists thus in looking at each message from the mailbox, and acting in accordance to its contents, participants...
+Receiving a message consists thus in looking at each message from the mailbox, and acting in accordance with its contents, participants...
 
 ```
 species Initiator skills: [fipa] {	
@@ -83,7 +91,7 @@ Remark:
 Given the message it has received, an agent can reply using the appropriate Communication Act (using the appropriate action).
 It simply has to specify the message to which it replies and the content of the reply.
 
-Note that it does not need to specify the receiver as it is contained in the messsage.
+Note that it does not need to specify the receiver as it is contained in the message.
 
 ```
 species Participant skills: [fipa] {
@@ -97,7 +105,7 @@ species Participant skills: [fipa] {
 
 ## The `message` type
 
-The agents' mailbox is defined as a list of messages. Each message is a GAML object of type `message`. An exhaustive description of this type is provided in the dedicated [GAML Types page](DataTypes#message).
+The agents' mailbox is defined as a list of messages. Each message is a GAML object of type `message`. An exhaustive description of this type is provided in the dedicated [GAML Data Types page](DataTypes#message).
 
 A `message` object is defined by a set of several fields, such as:
 * `contents` (type `unknown`): the content of the message
