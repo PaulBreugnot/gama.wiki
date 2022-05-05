@@ -13,7 +13,8 @@ Examples can be found in the model library bundled with GAMA (`Plugin models / F
   * [Initiate a conversation](UsingFIPAACL#initiate-a-conversation)
   * [Receive messages](UsingFIPAACL#receive-messages)
   * [Reply to a received message](UsingFIPAACL#reply-to-a-received-message)
-  * [The `message` type](UsingFIPAACL#the-message-type)
+  * [The `message` data type](UsingFIPAACL#the-message-data-type)
+  * [The `conversation` data type](UsingFIPAACL#the-conversation-data-type)
 
 
 ## Main steps to create a conversation using FIPA Communication Acts and Interaction Protocols
@@ -118,4 +119,14 @@ A `message` object is defined by a set of several fields, such as:
 * `emission_timestamp` (type `int`)
 * `recention_timestamp` (type `int`)
 
- 
+
+## The `conversation` data type
+
+The agents' `conversations` contain the list of the conversations in which the agent takes part.  Each conversationo is a GAML object of type `conversation` that contains the list of messages exchanged, the protocol, initiator... An exhaustive description of this type is provided in the dedicated [GAML Data Types page](DataTypes#conversation).
+
+A `conversation` object is defined by a set of several fields, such as:
+* `messages` (type = list of messages): the list of messages that compose this conversation
+* `protocol` (type = string): the name of the protocol followed by the conversation
+* `initiator` (type = agent): the agent that has initiated this conversation
+* `participants` (type = list of agents): the list of agents that participate to this conversation
+* `ended` (type = bool): whether this conversation has ended or not 
