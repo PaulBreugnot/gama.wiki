@@ -68,7 +68,7 @@ Each agent (with the `fipa` skill) is provided with several "mailbox" attributes
 
 Receiving a message consists thus in looking at each message from the mailbox, and acting in accordance with its contents, participants...
 
-Important remark: once the message has been read and replied, it is removed from all the lists it appears in.
+Important remark: once the `contents` field of a received message has been read, it is removed from all the lists it appears in.
 
 
 ```
