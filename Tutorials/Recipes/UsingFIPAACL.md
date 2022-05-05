@@ -68,6 +68,9 @@ Each agent (with the `fipa` skill) is provided with several "mailbox" attributes
 
 Receiving a message consists thus in looking at each message from the mailbox, and acting in accordance with its contents, participants...
 
+Important remark: once the message has been read and replied, it is removed from all the lists it appears in.
+
+
 ```
 species Initiator skills: [fipa] {	
 	reflex read_accept_proposals when: !(empty(accept_proposals)) {
@@ -108,6 +111,15 @@ species Participant skills: [fipa] {
 }
 ```
 
+## End a conversation
+
+When a conversation is made in the scope of an Interaction Protocol, it is ended automatically when the last Communicative Act has been sent.
+
+In the case of a 'no-protocol conversation', it is the responsibility of the modeler to explicitly send the `end_conversation` message to mark the end of a conversation/interaction protocol.
+
+When a conversation ends, it is automatically removed from the list `conversations`.   
+
+
 ## The `message` type
 
 The agents' mailbox is defined as a list of messages. Each message is a GAML object of type `message`. An exhaustive description of this type is provided in the dedicated [GAML Data Types page](DataTypes#message).
@@ -122,11 +134,11 @@ A `message` object is defined by a set of several fields, such as:
 
 ## The `conversation` data type
 
-The agents' `conversations` contain the list of the conversations in which the agent takes part.  Each conversationo is a GAML object of type `conversation` that contains the list of messages exchanged, the protocol, initiator... An exhaustive description of this type is provided in the dedicated [GAML Data Types page](DataTypes#conversation).
+The agents' `conversations` contain the list of the conversations in which the agent takes part.  Each conversation is a GAML object of type `conversation` that contains the list of messages exchanged, the protocol, initiator... An exhaustive description of this type is provided in the dedicated [GAML Data Types page](DataTypes#conversation).
 
 A `conversation` object is defined by a set of several fields, such as:
 * `messages` (type = list of messages): the list of messages that compose this conversation
 * `protocol` (type = string): the name of the protocol followed by the conversation
 * `initiator` (type = agent): the agent that has initiated this conversation
-* `participants` (type = list of agents): the list of agents that participate to this conversation
+* `participants` (type = list of agents): the list of agents that participate in this conversation
 * `ended` (type = bool): whether this conversation has ended or not 
