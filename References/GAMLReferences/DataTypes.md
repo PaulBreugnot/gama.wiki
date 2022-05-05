@@ -31,6 +31,7 @@ The hierarchy of types in GAML (only primitive and complex types are displayed h
 		* [list](#list)
 		* [map](#map)
 		* [matrix](#matrix)
+        
 		* [pair](#pair)
 		* [path](#path)
 		* [point](#point)
@@ -55,7 +56,7 @@ bool (0) -> false
 ```
 [Top of the page](#table-of-contents)
 
-[//]: # (keyword|type_float)
+
 ### float
 * **Definition:** primitive datatype holding floating point values, its absolute value is comprised between 4.9E-324 and 1.8E308.
 * **Comments:** this datatype is internally backed up by the Java double datatype.
@@ -67,7 +68,7 @@ float (12) -> 12.0
 ```
 [Top of the page](#table-of-contents)
 
-[//]: # (keyword|type_int)
+
 ### int
 * **Definition:** primitive datatype holding integer values comprised between -2147483648 and 2147483647 (i.e. between `-2^31` and `2^31 - 1`.
 * **Comments:** this datatype is internally backed up by the Java int datatype.
@@ -79,7 +80,7 @@ int (234.5) -> 234.
 ```
 [Top of the page](#table-of-contents)
 
-[//]: # (keyword|type_string)
+
 ### string
 * **Definition:** a datatype holding a sequence of characters.
 * **Comments:** this datatype is internally backed up by the Java String class. However, contrary to Java, strings are considered as a primitive type, which means they do not contain character objects. This can be seen when casting a string to a list using the list operator: the result is a list of one-character strings, not a list of characters.
@@ -106,7 +107,6 @@ file fileText <- file("../data/cell.Data");
 bool fileTextReadable <- fileText.readable;
 ```
 
-[//]: # (keyword|type_agent)
 ### agent
 * **Definition:** a generic datatype that represents an agent whatever its actual species.
 * **Comments:** This datatype is barely used, since species can be directly used as datatypes themselves.
@@ -115,7 +115,6 @@ bool fileTextReadable <- fileText.readable;
 [Top of the page](#table-of-contents)
 
 
-[//]: # (keyword|type_container)
 ### container
 * **Definition:** a generic datatype that represents a collection of data.
 * **Comments:**  a container variable can be a list, a matrix, a map... Conversely, each list, matrix, and map is a kind of container. In consequence, every container can be used in container-related operators.
@@ -131,7 +130,6 @@ container c  <- list species1;
 
 [Top of the page](#table-of-contents)
 
-[//]: # (keyword|type_file)
 ### file
 * **Definition:** a datatype that represents a file.
 * **Built-in attributes:**
@@ -167,7 +165,6 @@ write(properties(a_string)) // returns a property file which is available for wr
 [Top of the page](#table-of-contents)
 
 
-[//]: # (keyword|type_geometry)
 ### geometry
 * **Definition:** a datatype that represents a vector geometry, i.e. a list of georeferenced points.
 * **Built-in attributes:**
@@ -195,7 +192,6 @@ geometry polygonGeom <- polygon([{3,5}, {5,6},{1,4}]);
 [Top of the page](#table-of-contents)
 
 
-[//]: # (keyword|type_graph)
 ### graph
 * **Definition:** a datatype that represents a graph composed of vertices linked by edges.
 * **Built-in attributes:**
@@ -225,7 +221,6 @@ graph(node1)    --: null
 [Top of the page](#table-of-contents)
 
 
-[//]: # (keyword|type_list)
 ### list
 * **Definition:** a composite datatype holding an ordered collection of values.
 * **Comments:** lists are more or less equivalent to instances of ArrayList in Java (although they are backed up by a specific class). They grow and shrink as needed, can be accessed via an index (see @ or index\_of), support set operations (like union and difference), and provide the modeller with a number of utilities that make it easy to deal with collections of agents (see, for instance, shuffle, reverse,where,sort\_by,...).
@@ -243,7 +238,6 @@ myList[2] => 3
 [Top of the page](#table-of-contents)
 
 
-[//]: # (keyword|type_map)
 ### map
 * **Definition:** a composite datatype holding an ordered collection of pairs (a key, and its associated value).
 * **Built-in attributes:**
@@ -263,7 +257,6 @@ map ({1,5}) -> [x::1, y::5]
 [Top of the page](#table-of-contents)
 
 
-[//]: # (keyword|type_matrix)
 ### matrix
 * **Definition:** a composite datatype that represents either a two-dimension array (matrix) or a one-dimension array (vector), holding any type of data (including other matrices).
 * **Comments:** Matrices are fixed-size structures that can be accessed by index (point for two-dimensions matrices, integer for vectors).
@@ -283,7 +276,16 @@ matrix mat3 <- matrix([["c11","c12","c13"],["c21","c22","c23"]]);
 [Top of the page](#table-of-contents)
 
 
-[//]: # (keyword|type_pair)
+### message
+* **Definition:** a datatype containing a message (sent during a communication, such as the one sent/received in a FIPA interaction).
+* **Built-in attributes:**
+  * contents (type = unknown): the contents of this message, as a list of arbitrary objects
+  * sender (type = unknown): the sender that has sent this message
+  * unread (type = bool): whether this message is unread or not
+  * emission_timestamp (type = int): the emission time stamp of this message (I.e. at what cycle it has been emitted)
+  * recention_timestamp (type = int): the reception time stamp of this message (I.e. at what cycle it has been received)
+
+
 ### pair
 * **Definition:** a datatype holding a key and its associated value.
 * **Built-in attributes:**
