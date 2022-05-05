@@ -124,16 +124,36 @@ Here is an example of our GAML scene using the default light:
 
 ## Custom lights
 
-In your OpenGL display, you can create up to 8 lights, giving them the properties you want.
+In your OpenGL display, you can create several lights, giving them the properties you want.
+
+[//]: # (keyword|statement_light)
+In order to add lights, or modifying the existing lights, you have to use the statement `light` inside your `display` scope:
+
+```
+experiment my_experiment type:gui {
+    output {
+	display "my_display" type:opengl {
+	    light "my_light";
+	}
+    }
+}
+```
+
+A name has to be declared for the light. Through this facet, you can specify which light you want. 
+Once you are manipulating a light through the `light` statement, the light is turned on. To switch off the light, you have to add the facet `active`, and turn it to `false`.
+The light you are declaring through the `light` statement is, in fact, a "diffuse" light. You can specify the color of the diffuse light through the facet `intensity` (by default, the color will be turned to white).
+Another very important facet is the `type` facet. This facet accepts a value among `#direction`, `#point` and `#spot`.
+
 
 ### Ambient light
 
-In order to keep it simple, the ambient light can be set directly when you are declaring your display, through the facet `ambient_light`. You will have one only ambient light.
+The ambient light can be set when declaring a light, using the #ambient constant, through the facet `intensity`:
 
 ```
 experiment my_experiment type: gui {
     output {
-	display "my_display" type: opengl ambient_light:100 {
+	display "my_display" type: opengl  {
+	    light #ambient intensity: 100;
 	}
     }
 }
@@ -141,25 +161,6 @@ experiment my_experiment type: gui {
 
 _Note for developers_: Note that this ambient light is set to the GL_LIGHT0. This GL_LIGHT0 only contains an ambient light, and no either diffuse nor specular light.
 
-### Diffuse light
-
-[//]: # (keyword|statement_light)
-In order to add lights, or modifying the existing lights, you can use the statement `light`, inside your `display` scope : 
-
-```
-experiment my_experiment type:gui {
-    output {
-	display "my_display" type:opengl {
-	    light id:0;
-	}
-    }
-}
-```
-
-This statement has just one non-optional facet: the facet "id". Through this facet, you can specify which light you want. You can control 7 lights, through an integer value between 1 and 7.
-Once you are manipulating a light through the `light` statement, the light is turned on. To switch off the light, you have to add the facet `active`, and turn it to `false`.
-The light you are declaring through the `light` statement is, in fact, a "diffuse" light. You can specify the color of the diffuse light through the facet `color` (by default, the color will be turned to white).
-Another very important facet is the `type` facet. This facet accepts a value among `direction`, `point` and `spot`.
 
 #### Declaring direction light
 
@@ -168,7 +169,7 @@ A direction light, as explained in the first part, is a light without any positi
 Example of implementation: 
 
 ```
-light id: 1 type: direction direction: {1,1,1} color: rgb(255,0,0);
+light "my_direction_light" type: #direction direction: {1,1,1} intensity: #red;
 ```
 
 #### Declaring point light
@@ -178,7 +179,7 @@ A point light will need a facet `position`, in order to give the position of the
 Example of implementation of a basic point light: 
 
 ```
-light id: 1 type: point position: {10,20,10} color: rgb(255,0,0);
+light "my_point_light" type: #point location: {10,20,10} intensity: #red;
 ```
 
 You can add, if you want, a custom attenuation of the light, through the facets `linear_attenuation` or `quadratic_attenuation`.
@@ -186,7 +187,7 @@ You can add, if you want, a custom attenuation of the light, through the facets 
 Example of implementation of a point light with attenuation : 
 
 ```
-light id:1 type: point position: {10,20,10} color: rgb(255,0,0) linear_attenuation: 0.1;
+light "my_point_light"  type: #point location: {10,20,10} intensity: #red linear_attenuation: 0.1;
 ```
 
 #### Declaring spot light
@@ -196,7 +197,7 @@ A spot light will need the facet `position` (a spot light is a positional light)
 Example of implementation of a basic spot light: 
 
 ```
-light id: 1 type: spot position: {0,0,10} direction: {1,1,1} color: rgb(255,0,0) spot_angle: 20;
+light "my_spot_light" type: #spot location: {0,0,100}direction:{0.5,0.5,-1} intensity: #red angle: 20;
 ```
 
 Same as for point light, you can specify an attenuation for a spot light.
@@ -204,10 +205,10 @@ Same as for point light, you can specify an attenuation for a spot light.
 Example of implementation of a spot light with attenuation: 
 
 ```
-light id:1 type:spot position:{0,0,10} direction:{1,1,1} color:rgb(255,0,0) spot_angle:20;
+light "my_spot_light" type:#spot location:{0,0,100} direction:{0.5,0.5,-1} intensity:#red angle:30 linear_attenuation: 0.1;
 ```
 
-Note that when you are working with lights, you can display your lights through the facet `draw_light` (of `display`) to help you to implement your model. The three types of lights are displayed differently:
+Note that when you are working with lights, you can display your lights through the facet `show` (of `light`) to help you to implement your model. The three types of lights are displayed differently:
 
 * The **point** light is represented by a sphere with the color of the diffuse light you specified, in the position of your light source.
 * The **spot** light is represented by a cone with the color of the diffuse light you specified, in the position of your light source, the orientation of your light source. The size of the base of the cone will depend on the angle you specified.
