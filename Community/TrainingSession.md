@@ -1,6 +1,6 @@
 # Training Session
 
-## Modeling for supporting decision in urban management issues
+## Modeling for supporting decisions in urban management issues
 
 **_7-11 December 2015 - Siem Reap (Cambodia)_**
 
@@ -53,3 +53,23 @@ The JTD ([Journées de Tam Dao](http://www.tamdaoconf.com/)) is an annual gather
 Trainers : Alexis Drogoul, Benoit Gaudou, Arnaud Grignard, Patrick Taillandier, Vo Duc An
 
 Here is the link to download the pdf report of the JTD 2012: https://docs.google.com/file/d/0B2Go6pohIhQcUWRKU2hPelNqQmc/view.
+
+## Introduction of GAMA 1.4
+
+**_5 December 2011 - Bondy, France_**
+
+## Formation à IRD 
+
+**_Octorber 2010 - Bondy (France)_**
+
+This training session was held at IRD Bondy. The topic was about the future of GAMA and the agent-based applications were built based on the GAMA platform.
+ 
+Trainers: Alexis Drogould, Patrick Taillandier, Edouard Amouroux, 
+
+## Introduction to the GAMA and PAMS platforms (IFI 2009)
+
+**_26-28 October 2009 - Hanoi (Vietnam)_**
+
+This training session was held at IFI Hanoi. The topic was about the introduction of GAMA and PAMS platforms, and how to use tools such as GAMA to build models with an agent-based approach.
+
+Trainers: Alexis Drogoul, Vo Duc An, Patrick Taillandier, Benoit Gaudou, Chu Thanh Quang, Jean-Daniel Zucker, François Sempé, Guillaume Chérel, Nicolas Marilleau, 
