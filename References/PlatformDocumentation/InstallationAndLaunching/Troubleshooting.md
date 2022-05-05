@@ -7,7 +7,7 @@ This page exposes some of the most common problems a user may encounter when run
 * [Troubleshooting](#troubleshooting)
     * [Table of contents](#table-of-contents)
     * [On Ubuntu (& Linux Systems)](#on-ubuntu--linux-systems)
-        * [Workaround if GAMA crashes when displaying web contents](#workaround-if-opengl-display-crash-gama)
+        * [Workaround if OpenGL display crash GAMA](#workaround-if-opengl-display-crash-gama)
     * [Memory problems](#memory-problems)
     * [Submitting an Issue](#submitting-an-issue)
 
