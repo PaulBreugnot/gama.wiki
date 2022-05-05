@@ -43,7 +43,7 @@ After downloading the chosen GAMA version from the [Downloads page](https://gama
 ### Step-by-step macOS
 
 1. [Download](https://gama-platform.org/download) the installer `.dmg` for macOS
-  * There is a built specific for [M1]() (also called *with Apple silicon*). If you're not sure and your Macintosh is from 2021 (or earlier) you probably need this specific version
+    * There is a built specific for [M1]() (also called *with Apple silicon*). If you're not sure and your Macintosh is from 2021 (or earlier) you probably need this specific version
 1. Double-click on the downloaded `.dmg` file
 1. Accept everything
 1. Drag'n'drop GAMA icon to your Applications folder
@@ -54,7 +54,9 @@ After downloading the chosen GAMA version from the [Downloads page](https://gama
 1. [Download](https://gama-platform.org/download) the installer `.deb` for Ubuntu (and any Debian-based systems)
 1. Double-click on the downloaded `.deb` file
 1. Click on `install`
+
 ![image](https://user-images.githubusercontent.com/6374469/166877913-f610601e-d79a-445c-abef-14538ae6953b.png)
+
 1. You could be asked for the password
 1. Done, you can start GAMA from your computer now 
 
