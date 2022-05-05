@@ -35,7 +35,9 @@ After downloading the chosen GAMA version from the [Downloads page](https://gama
 1. [Download](https://gama-platform.org/download) the installer `.exe` for Windows
 1. Double-click on the downloaded `.exe` file
 1. Accept to run the app
+
 ![Pass Microsoft Defender SmartScreen](resources/images/Installation/gamaInstall-windows1.png)
+
 1. Follow the installer few steps
 1. Done, you can start GAMA from your computer now.
 
