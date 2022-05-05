@@ -37,7 +37,10 @@ Agents of any species can communicate in the same conversation. The only constra
 Species can have several attached skills: a single species can be provided with both the `moving` and `fipa` skills (and any other ones).
 
 This skill adds to every agent of the species:
-* some additional attributes (e.g. `conversations` is the list of the agent's current conversations, `messages` is the list of messages of all types of performatives, and `requests`, `informs`, `proposes`... are respectively the list of the 'request', 'inform', 'propose' performative messages).
+* some additional attributes:
+  * `conversations` is the list of the agent's current conversations, 
+  * `mailbox` is the list of messages of all types of performatives, 
+  * `requests`, `informs`, `proposes`... are respectively the list of the 'request', 'inform', 'propose' performative messages.
 * some additional actions, such as:
   * `inform`, `accept_proposal`... that replies a message with an 'inform' (respectively 'accept_proposal' performative message).
   * `start_conversation` that starts a conversation with a chosen interaction protocol.
