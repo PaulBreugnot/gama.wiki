@@ -1,6 +1,26 @@
 # Training Session
 
+## SEARCA Phillippines 2021 (Online)
 
+## AWP 2021(Online)
+
+## USTH Training session 2020
+
+**_May 2020 - Hanoi, Vietnam_**
+
+Trainers: Benoit Gaudou
+
+## SMAC Toulouse 2020
+
+**_April 2020 - Toulouse, France_**
+
+Trainers: Benoit Gaudou, Arthur Brugiere, Damien, Nicolas Verestaevel
+
+## Application to disaster management and evacuation
+
+**_17-21 February - Cebu, Phillippines_**
+
+Trainers: Alexis Drogoul, Benoit Gaudou, Arthur Brugiere
 
 ## Training session TLU 2019
 
@@ -12,11 +32,13 @@ Trainers: Benoit Gaudou, Nguyen Ngoc Doanh, Arthur Brugiere, Doryan Kaced
 
 **_8-12 July, Phnom Penh, Cambodia_**
 
-This is a training session that focus on water urban risks: designing evacuation strategies in case of flooding with Agent-Based Modeling and GAMA
+This is a training session that focuses on water urban risks: designing evacuation strategies in case of flooding with Agent-Based Modeling and GAMA
 
 ## Formation Toulouse 2019
 
 **_May 2019 - Toulouse, France_**
+
+Trainers: Patrick Taillandier, Doryan Kaced, Renauld Misslin, Frèdéric Amblard, Benoit Gaudou
 
 ## Training session Brasilia 2019
 
