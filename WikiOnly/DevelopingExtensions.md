@@ -10,13 +10,12 @@ The extension mechanism relies on two complementary techniques:
 
 The following sections describe this extension process.
 
-  * 1. [Installing the GIT version](InstallingGitVersion)
-  * 2. [Architecture of GAMA](GamaArchitecture)
-  * 3. [Developing a Plugin](DevelopingPlugins)
-  * 4. [Developing a Skill](DevelopingSkills)
-  * 5. [Developing a Statement](DevelopingStatements)
-  * 6. [Developing an Operator](DevelopingOperators)
-  * 7. [Developing a Type](DevelopingTypes)
-  * 8. [Developing a Species](DevelopingSpecies)
-  * 9. [Developing a Control Architecture](DevelopingControlArchitectures)
-  * 10. [Index of annotations](DevelopingIndexAnnotations)
+*  1. [Developing Plugins](DevelopingPlugins)
+*  2. [Developing Skills](DevelopingSkills)
+*  3. [Developing Statements](DevelopingStatements)
+*  4. [Developing Operators](DevelopingOperators)
+*  5. [Developing Types](DevelopingTypes)
+*  6. [Developing Species](DevelopingSpecies)
+*  7. [Developing Control Architectures](DevelopingControlArchitectures)
+*  8. [IScope](DevelopingIScope)
+*  9. [Index of annotations](DevelopingIndexAnnotations)
