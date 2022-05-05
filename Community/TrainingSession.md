@@ -1,8 +1,26 @@
 # Training Session
 
+## GAMA 1.7RC1 training session - Pays-Bas
+
+**_December 2017_**
+
+## Analysis of land use dynamics (JTD 2017)
+
+**_9-14 July 2017_**
+
+The JTD ([Journées de Tam Dao](http://www.tamdaoconf.com/)) is an annual gathering of french-talkers researchers during the summer for one week, dealing with a specific subject related to sustainable development. For this 11th JTD, the topic was about the contributions of modeling for the analysis of land use dynamics. Case study: Thanh Phu district, Ben Tre province (Mekong delta) 2000-2010.
+
+Trainers: 
+
+## Master TRIAD 2017
+
+**_Jan 2017_**
+
 ## EDSS USTH Master 2016
 
 **_November 2016 - Hanoi, Vietnam_**
+
+Trainers: Patrick Taillandier, Nicolas Marilleau, Benoit Gaudou
 
 ## Design urban energy transition policies (JTD 2016)
 
@@ -10,7 +28,7 @@
 
 The JTD ([Journées de Tam Dao](http://www.tamdaoconf.com/)) is an annual gathering of french-talkers researchers during the summer for one week, dealing with a specific subject related to sustainable development. For this 10th JTD, the topic was about the use of computer models to help design urban energy transition policies.
 
-Trainer: Javier Gil-Quijano, Alexis Drogoul, Benoît Gaudou, Patrick Taillandier, Julien Mazars, Hypatia Nassopoulos, Damien Philippon
+Trainers: Javier Gil-Quijano, Alexis Drogoul, Benoît Gaudou, Patrick Taillandier, Julien Mazars, Hypatia Nassopoulos, Damien Philippon
 
 ## Modeling for supporting decisions in urban management issues
 
