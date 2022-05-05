@@ -8,12 +8,13 @@ The exhaustive list of available Communication Acts and Interaction Protocols is
 Examples can be found in the model library bundled with GAMA (`Plugin models / FIPA Skill`).
 
 ## Table of Contents
-* [Main steps to create a conversation using FIPA Communication Acts and Interaction Protocols](UsingFIPAACL#main-steps-to-create-a-conversation-using-fipa-communication-acts-and-interaction-protocols)
-* [Attach the `fipa` skill to a species](UsingFIPAACL#initiate-a-conversation)
-* [Initiate a conversation](UsingFIPAACL#initiate-a-conversation)
-* [Receive messages](UsingFIPAACL#receive-messages)
-* [Reply to a received message](UsingFIPAACL#reply-to-a-received-message)
-* [The `message` type](UsingFIPAACL#the-message-type)
+  * [Main steps to create a conversation using FIPA Communication Acts and Interaction Protocols](UsingFIPAACL#main-steps-to-create-a-conversation-using-fipa-communication-acts-and-interaction-protocols)
+  * [Attach the fipa skill to a species](UsingFIPAACL#initiate-a-conversation)
+  * [Initiate a conversation](UsingFIPAACL#initiate-a-conversation)
+  * [Receive messages](UsingFIPAACL#receive-messages)
+  * [Reply to a received message](UsingFIPAACL#reply-to-a-received-message)
+  * [The `message` type](UsingFIPAACL#the-message-type)
+
 
 ## Main steps to create a conversation using FIPA Communication Acts and Interaction Protocols
 
