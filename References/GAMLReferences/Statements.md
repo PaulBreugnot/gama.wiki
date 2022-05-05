@@ -764,7 +764,9 @@ This statement cannot be used alone
 * `background` (rgb): the background color
 * `color` (rgb): Text color
 * `gap` (float): minimum gap between bars (in proportion)
+* `label_background_color` (rgb): Color of the label background (for Pie chart)
 * `label_font` (any type in [string, font]): Label font face. Either the name of a font face or a font
+* `label_text_color` (rgb): Color of the label text (for Pie chart)
 * `legend_font` (any type in [string, font]): Legend font face. Either the name of a font face or a font
 * `memorize` (boolean): Whether or not to keep the values in memory (in order to produce a csv file, for instance). The default value, true, can also be changed in the preferences
 * `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer.
