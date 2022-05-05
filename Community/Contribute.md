@@ -4,6 +4,7 @@ GAMA is a free opensource software and we take pride in sharing the source code 
 ## Table of contents
 
 * [Developer documentation](#developer-documentation)
+* [Sharing models](#sharing-models)
 * [Source code](#source-code)
 * [GAMA Developer mailing list](#gama-dev-mailing-list)
 * [Developers](#developers)
@@ -32,6 +33,14 @@ https://gama-platform.org/wiki/Home
 =FILE-TO-EDIT=> https://github.com/gama-platform/gama/wiki/Home
                                                       ^^^^ ^^^^
 ```
+
+## Sharing models
+
+You can find models shared by the community in the [experimental repository](https://github.com/gama-platform/gama.models.experimental). From there you can just download the zip file of the repository, decompress it and import the models you want to try.
+
+If you want to share your model to the community you can simply click on the `add file` button on the main page and upload the directory containing your gama project.
+![image](https://user-images.githubusercontent.com/6374469/166864887-499169d8-d3be-466e-a07a-03dce5c65385.png)
+
 
 ## Source Code
 
