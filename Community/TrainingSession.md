@@ -64,7 +64,7 @@ Here is the link to download the pdf report of the JTD 2012: https://docs.google
 
 This training session was held at IRD Bondy. The topic was about the future of GAMA and the agent-based applications were built based on the GAMA platform.
  
-Trainers: Alexis Drogould, Patrick Taillandier, Edouard Amouroux, 
+Trainers: Alexis Drogould, Patrick Taillandier, Edouard Amouroux 
 
 ## Introduction to the GAMA and PAMS platforms (IFI 2009)
 
@@ -72,4 +72,4 @@ Trainers: Alexis Drogould, Patrick Taillandier, Edouard Amouroux,
 
 This training session was held at IFI Hanoi. The topic was about the introduction of GAMA and PAMS platforms, and how to use tools such as GAMA to build models with an agent-based approach.
 
-Trainers: Alexis Drogoul, Vo Duc An, Patrick Taillandier, Benoit Gaudou, Chu Thanh Quang, Jean-Daniel Zucker, François Sempé, Guillaume Chérel, Nicolas Marilleau, 
+Trainers: Alexis Drogoul, Vo Duc An, Patrick Taillandier, Benoit Gaudou, Chu Thanh Quang, Jean-Daniel Zucker, François Sempé, Guillaume Chérel, Nicolas Marilleau
