@@ -1,6 +1,6 @@
 # Training Session
 
-## EDSS Master 2016
+## EDSS USTH Master 2016
 
 **_November 2016 - Hanoi, Vietnam_**
 
