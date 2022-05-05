@@ -9,7 +9,7 @@ Examples can be found in the model library bundled with GAMA (`Plugin models / F
 
 ## Main steps to create a conversation using FIPA Communication Acts and Interaction Protocols
 
-1. Attach to the agents' species that need to use Communication Acts the skill `fipa`
+1. Attach the skill `fipa` to the agents' species that need to use Communication Acts 
 2. An initiator agent starts a conversation with some agents: it chooses the Interaction Protocol and starts it by sending the first Communication Acts of the protocol
 3. Each agent involved in the conversation needs to check its received messages and respond to them by choosing the appropriate Communication Act.
 
@@ -40,7 +40,7 @@ This skill adds to every agents of  the species:
 
 An interaction using an Interaction Protocol starts with the creation of a conversation by an agent, using the `start_conversation` action.
 
-The modeler specifies the chosen **protocol** (facet `protocol`), list of participants (facet `to`), communication act (facet `performative`) and the message (facet `contents`).
+The modeler specifies the chosen **protocol** (facet `protocol`), **list of participants** (facet `to`), **communication act** (facet `performative`) and **message** (facet `contents`).
 
 ```
 species Initiator skills: [fipa] {
@@ -50,7 +50,60 @@ species Initiator skills: [fipa] {
 ```
 
 ## Receive messages
-//  TODO
 
-## COmmnuicate
-// TODO
+Each agent (with the `fipa` skill) is provided with several "mailbox" attributes filtering the various received messages by communication act: e.g. `proposes` contains the list of the received messages with the "Propose" communication act. 
+
+Receiving a message consists thus in looking at each message from the mailbox, and acting in accordance to its contents, participants...
+
+```
+species Initiator skills: [fipa] {	
+	reflex read_accept_proposals when: !(empty(accept_proposals)) {
+		write name + ' receives accept_proposal messages';
+		loop i over: accept_proposals {
+			write 'accept_proposal message with content: ' + string(i.contents);
+		}
+	}
+}
+
+species Participant skills: [fipa] {
+	reflex accept_proposal when: !(empty(proposes)) {
+		message proposalFromInitiator <- proposes at 0;
+		
+		do accept_proposal message: proposalFromInitiator contents: ['OK! It \'s hot today!'] ;
+	}
+}
+```
+
+Remark: 
+* To test that the agent has received a new message is simply done by testing whether the dedicated mailing box contains messages.
+* To get a message, the modeler can either loop over the message list to get all the messages or get a message by its index in the message box.
+
+## Reply to a received message
+
+Given the message it has received, an agent can reply using the appropriate Communication Act (using the appropriate action).
+It simply has to specify the message to which it replies and the content of the reply.
+
+Note that it does not need to specify the receiver as it is contained in the messsage.
+
+```
+species Participant skills: [fipa] {
+	reflex accept_proposal when: !(empty(proposes)) {
+		message proposalFromInitiator <- proposes at 0;
+		
+		do accept_proposal message: proposalFromInitiator contents: ['OK! It \'s hot today!'] ;
+	}
+}
+```
+
+## The `message` type
+
+The agents' mailbox is defined as a list of messages. Each message is a GAML object of type `message`. An exhaustive description of this type is provided in the dedicated [GAML Types page](DataTypes#message).
+
+A `message` object is defined by a set of several fields, such as:
+* `contents` (type `unknown`): the content of the message
+* `sender`  (type `unknown`): the sender of the message. In the case where the sender is an agent, it is possible to get the corresponding agent with `agent(m.sender)` (where `m` is the considered message).
+* `unread` (type `bool`): specify whether the message has been read.
+* `emission_timestamp` (type `int`)
+* `recention_timestamp` (type `int`)
+
+ 
