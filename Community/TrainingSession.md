@@ -1,5 +1,17 @@
 # Training Session
 
+## EDSS Master 2016
+
+**_November 2016 - Hanoi, Vietnam_**
+
+## Design urban energy transition policies (JTD 2016)
+
+**_10-15 July 2016_**
+
+The JTD ([Journées de Tam Dao](http://www.tamdaoconf.com/)) is an annual gathering of french-talkers researchers during the summer for one week, dealing with a specific subject related to sustainable development. For this 10th JTD, the topic was about the use of computer models to help design urban energy transition policies.
+
+Trainer: Javier Gil-Quijano, Alexis Drogoul, Benoît Gaudou, Patrick Taillandier, Julien Mazars, Hypatia Nassopoulos, Damien Philippon
+
 ## Modeling for supporting decisions in urban management issues
 
 **_7-11 December 2015 - Siem Reap (Cambodia)_**
@@ -23,6 +35,36 @@ The training session was divided into 2 parts:
 |---|---|
 
 Trainers: Drogoul Alexis, Gaudou Benoit, Trung Quang, Philippon Damien, Mazars Julien.
+
+
+
+## Epidemiological risks and the integration of regional health policies (JTD 2015)
+
+**_19-24 July 2015_**
+
+The JTD ([Journées de Tam Dao](http://www.tamdaoconf.com/)) is an annual gathering of french-talkers researchers during the summer for one week, dealing with a specific subject related to sustainable development. For this 9th JTD, the topic was about epidemiological risks and the integration of regional health policies with the application of modeling by GAMA platform to decision support.
+
+Trainer: Alexis Drogoul, Vo Duc An, Benoit Gaudou, Damien Philippon, Chi-Quang Truong
+
+## MAPS 8 2015
+
+**_8-25 June 2015_**
+
+## Nex Days 2015 (GAMA 1.6.1)
+
+**_May 2015_**
+
+## MISS ABMS 2014
+
+**_September 2014_**
+
+## MAPS epidemic city tutorial 2014
+
+**_July 2014_**
+
+## GAMA training session Phillippines
+
+**_12-16 Jan 2015 - Quezon, Phillippines_**
 
 ## A Glance at Sustainable Urban Development (JTD)
 
