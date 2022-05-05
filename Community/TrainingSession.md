@@ -34,6 +34,14 @@ Trainers: Drogoul Alexis, Banos Arnaud, Huynh Quang Nghi, Truong Chi Quang, Vo D
 
 Here is the link to download the pdf report of the JTD 2014: https://drive.google.com/file/d/0B2Go6pohIhQcbERhczZRd253UUU/view.
 
+## AUF 2013
+
+**_November 2013_**
+
+## MISS ABM 2013
+
+**_October 2013_**
+
 ## The perception and Management of Risk (JTD)
 
 **_July 2013 - Da lat (Vietnam)_**
@@ -43,6 +51,12 @@ The JTD ([Journées de Tam Dao](http://www.tamdaoconf.com/)) is an annual gather
 Trainers: Alexis Drogoul, Benoit Gaudou, Nasser Gasmi, Arnaud Grignard, Patrick Taillandier, Olivier Tessier, Vo Duc An
 
 Here is the link to download the pdf report of the JTD 2013: https://drive.google.com/file/d/0B2Go6pohIhQcNXFwVllHd2pFdlk/view.
+
+## Can Tho training session 2012
+
+**_November 2012 - Can Tho, Vietnam_**
+
+## ESSA Tutorial 2012
 
 ## Water and its many Issues (JTD)
 
@@ -58,11 +72,24 @@ Here is the link to download the pdf report of the JTD 2012: https://docs.google
 
 **_5 December 2011 - Bondy, France_**
 
-## Formation à IRD 
+This training session was held at PDI Doctoral School, Bondy. The main topic of this session is the introduction of GAMA 1.4 with its advances:
+
+  * Deep refactoring work of the source code
+  * New programming language GAML (not based on XML)
+  * Integration of a true IDE based on Eclipse
+  * Deep refactoring of the meta-model
+  * Better integration of multi-levels
+  * New important notion: topology
+  * New variable types: geometry, graph, path, topology
+  * Many more novelties/improvements/enrichments...
+
+Trainers: Alexis Drogoul, Patrick Taillandier, Benoit Gaudou, Vo Duc An, Jean-Daniel Zucker, Edouard Amouroux
+
+## Formation à IRD Bondy
 
 **_Octorber 2010 - Bondy (France)_**
 
-This training session was held at IRD Bondy. The topic was about the future of GAMA and the agent-based applications were built based on the GAMA platform.
+This training session was held at IRD Bondy. The topic of this session was about the future of GAMA and a glance at agent-based models were built based on the GAMA platform.
  
 Trainers: Alexis Drogould, Patrick Taillandier, Edouard Amouroux 
 
@@ -70,6 +97,6 @@ Trainers: Alexis Drogould, Patrick Taillandier, Edouard Amouroux
 
 **_26-28 October 2009 - Hanoi (Vietnam)_**
 
-This training session was held at IFI Hanoi. The topic was about the introduction of GAMA and PAMS platforms, and how to use tools such as GAMA to build models with an agent-based approach.
+This training session was held at IFI Hanoi. The topic of this session was about the introduction of GAMA and PAMS platforms, and how to use tools such as GAMA to build models with an agent-based approach.
 
 Trainers: Alexis Drogoul, Vo Duc An, Patrick Taillandier, Benoit Gaudou, Chu Thanh Quang, Jean-Daniel Zucker, François Sempé, Guillaume Chérel, Nicolas Marilleau
