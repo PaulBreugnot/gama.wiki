@@ -49,16 +49,20 @@ create cluster_builder returns: clusterer;
 	  
 	 
 #### **`_init_`**
-	
-	
-	
-* returns: unknown  
+
+****
+
+
+**Returned type:** `unknown`
+  
 	 
 #### **`_step_`**
-	
-	
-	
-* returns: unknown
+
+****
+
+
+**Returned type:** `unknown`
+
     	
 ----
 
@@ -80,75 +84,107 @@ AgentDB is an abstract species that can be extended to provide agents with capab
 	  
 	 
 #### **`close`**
-	Close the established database connection.
-	
-	
-* returns: unknown  
+
+**Close the established database connection.**
+
+
+**Returned type:** `unknown`  : Returns null if the connection was successfully closed, otherwise, it returns an error.
+  
 	 
 #### **`connect`**
-	Establish a database connection.
-	
-	
-* returns: unknown 			
+
+**Establish a database connection.**
+
+
+**Returned type:** `unknown`  : Returns null if connection to the server was successfully established, otherwise, it returns an error.
+
+##### Additional facets: 
+  	 			
 * **`params`** (map): Connection parameters  
 	 
 #### **`executeUpdate`**
-	- Make a connection to DBMS - Executes the SQL statement in this PreparedStatement object, which must be an SQL
-	 INSERT, UPDATE or DELETE statement; or an SQL statement that returns nothing, such as a DDL statement.
-	
-	
-* returns: int 			
+
+**- Make a connection to DBMS - Executes the SQL statement in this PreparedStatement object, which must be an SQL
+	 INSERT, UPDATE or DELETE statement; or an SQL statement that returns nothing, such as a DDL statement.**
+
+
+**Returned type:** `int`  : Returns the number of updated rows.
+
+##### Additional facets: 
+  	 			
 * **`updateComm`** (string): SQL commands such as Create, Update, Delete, Drop with question mark 			
 * **`values`** (list): List of values that are used to replace question mark  
 	 
 #### **`getParameter`**
-	Returns the list used parameters to make a connection to DBMS (dbtype, url, port, database, user and passwd).
-	
-	
-* returns: unknown  
+
+**Returns the list used parameters to make a connection to DBMS (dbtype, url, port, database, user and passwd).**
+
+
+**Returned type:** `unknown`  : Returns the list of used parameters to make a connection to DBMS.
+  
 	 
 #### **`insert`**
-	- Make a connection to DBMS - Executes the insert statement.
-	
-	
-* returns: int 			
+
+**- Make a connection to DBMS - Executes the insert statement.**
+
+
+**Returned type:** `int`  : Returns the number of updated rows.
+
+##### Additional facets: 
+  	 			
 * **`into`** (string): Table name 			
 * **`columns`** (list): List of column name of table 			
 * **`values`** (list): List of values that are used to insert into table. Columns and values must have same size  
 	 
 #### **`isConnected`**
-	To check if connection to the server was successfully established or not.
-	
-	
-* returns: bool  
+
+**To check if connection to the server was successfully established or not.**
+
+
+**Returned type:** `bool`  : Returns true if connection to the server was successfully established, otherwise, it returns false.
+  
 	 
 #### **`select`**
-	Make a connection to DBMS and execute the select statement.
-	
-	
-* returns: list 			
+
+**Make a connection to DBMS and execute the select statement.**
+
+
+**Returned type:** `list`  : Returns the obtained result from executing the select statement.
+
+##### Additional facets: 
+  	 			
 * **`select`** (string): select string 			
 * **`values`** (list): List of values that are used to replace question marks  
 	 
 #### **`setParameter`**
-	Sets the parameters to use in order to make a connection to the DBMS (dbtype, url, port, database, user and passwd).
-	
-	
-* returns: unknown 			
+
+**Sets the parameters to use in order to make a connection to the DBMS (dbtype, url, port, database, user and passwd).**
+
+
+**Returned type:** `unknown`  : null.
+
+##### Additional facets: 
+  	 			
 * **`params`** (map): Connection parameters  
 	 
 #### **`testConnection`**
-	To test a database connection .
-	
-	
-* returns: bool 			
+
+**To test a database connection .**
+
+
+**Returned type:** `bool`  : Returns true if connection to the server was successfully established, otherwise, it returns false.
+
+##### Additional facets: 
+  	 			
 * **`params`** (map): Connection parameters  
 	 
 #### **`timeStamp`**
-	Get the current time of the system.
-	
-	
-* returns: float
+
+**Get the current time of the system.**
+
+
+**Returned type:** `float`  : Current time of the system in millisecondes
+
     	
 ----
 
@@ -198,16 +234,22 @@ An experiment is a declaration of the way to conduct simulations on a model. Any
 	  
 	 
 #### **`compact_memory`**
-	Forces a 'garbage collect' of the unused objects in GAMA
-	
-	
-* returns: unknown  
+
+**Forces a 'garbage collect' of the unused objects in GAMA**
+
+
+**Returned type:** `unknown`
+  
 	 
 #### **`update_outputs`**
-	Forces all outputs to refresh, optionally recomputing their values
-	
-	
-* returns: unknown 			
+
+**Forces all outputs to refresh, optionally recomputing their values**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`recompute`** (boolean): Whether or not to force the outputs to make a computation step
     	
 ----
@@ -248,10 +290,14 @@ A base species to use as a parent for species representing agents that are nodes
 	  
 	 
 #### **`related_to`**
-	This operator should never be called
-	
-	
-* returns: bool 			
+
+**This operator should never be called**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
 * **`other`** (agent): The other agent
     	
 ----
@@ -279,8 +325,12 @@ The base species for models that act as a 3D physical world. Can register and ma
 	  
 	 
 #### **`register`**
-	An action that allows to register agents in this physical world. Unregistered agents will not be governed by the physical laws of this world. If the world is to play a role in the physical world,then it needs to register itself (i.e. do register([self]);
-	
-	
-* returns: unknown 			
+
+**An action that allows to register agents in this physical world. Unregistered agents will not be governed by the physical laws of this world. If the world is to play a role in the physical world,then it needs to register itself (i.e. do register([self]);**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`bodies`** (container): the list or container of agents to register in this physical world

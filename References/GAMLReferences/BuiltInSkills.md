@@ -122,111 +122,234 @@ If this is set to nil, the leading vehicle does not exist or might be very far a
 	  
 	 
 #### **`advanced_follow_driving`**
-	moves the agent towards along the path passed in the arguments while considering the other agents in the network (only for graph topology)
-	
-	
-* returns: float 			
+
+**moves the agent towards along the path passed in the arguments while considering the other agents in the network (only for graph topology)**
+
+
+**Returned type:** `float`  : the remaining time
+
+##### Additional facets: 
+  	 			
 * **`path`** (path): a path to be followed. 			
 * **`target`** (point): the target to reach 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
-* **`time`** (float): time to travel  
+* **`time`** (float): time to travel
+
+##### Examples: 
+``` 
+do osm_follow path: the_path on: road_network;
+```
+  
 	 
 #### **`choose_lane`**
-	Override this if you want to manually choose a lane when entering new road. By default, the vehicle tries to stay in the current lane. If the new road has fewer lanes than the current one and the current lane index is too big, it tries to enter the most uppermost lane.
-	
-	
-* returns: int 			
+
+**Override this if you want to manually choose a lane when entering new road. By default, the vehicle tries to stay in the current lane. If the new road has fewer lanes than the current one and the current lane index is too big, it tries to enter the most uppermost lane.**
+
+
+**Returned type:** `int`  : an integer representing the lane index
+
+##### Additional facets: 
+  	 			
 * **`new_road`** (agent): the new road that's the vehicle is going to enter  
 	 
 #### **`compute_path`**
-	Action to compute the shortest path to the target node, or shortest path based on the provided list of nodes
-	
-	
-* returns: path 			
+
+**Action to compute the shortest path to the target node, or shortest path based on the provided list of nodes**
+
+
+**Returned type:** `path`  : the computed path, or nil if no valid path is found
+
+##### Additional facets: 
+  	 			
 * **`graph`** (graph): the graph representing the road network 			
 * **`target`** (agent): the target node to reach 			
 * **`source`** (agent): the source node (optional, if not defined, closest node to the agent location) 			
-* **`nodes`** (list): the nodes forming the resulting path  
+* **`nodes`** (list): the nodes forming the resulting path
+
+##### Examples: 
+``` 
+do compute_path graph: road_network target: target_node; 
+do compute_path graph: road_network nodes: [node1, node5, node10];
+```
+  
 	 
 #### **`drive`**
-	action to drive toward the target
-	
-	
-* returns: bool  
+
+**action to drive toward the target**
+
+
+**Returned type:** `bool`
+
+
+##### Examples: 
+``` 
+do drive;
+```
+  
 	 
 #### **`drive_random`**
-	action to drive by chosen randomly the next road
-	
-	
-* returns: bool 			
+
+**action to drive by chosen randomly the next road**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
 * **`graph`** (graph): a graph representing the road network 			
-* **`proba_roads`** (map): a map containing for each road (key), the probability to be selected as next road (value)  
+* **`proba_roads`** (map): a map containing for each road (key), the probability to be selected as next road (value)
+
+##### Examples: 
+``` 
+do drive_random init_node: some_node;
+```
+  
 	 
 #### **`external_factor_impact`**
-	action that allows to define how the remaining time is impacted by external factor
-	
-	
-* returns: float 			
+
+**action that allows to define how the remaining time is impacted by external factor**
+
+
+**Returned type:** `float`  : the remaining time
+
+##### Additional facets: 
+  	 			
 * **`new_road`** (agent): the road on which to the vehicle wants to go 			
-* **`remaining_time`** (float): the remaining time  
+* **`remaining_time`** (float): the remaining time
+
+##### Examples: 
+``` 
+do external_factor_impact new_road: a_road remaining_time: 0.5;
+```
+  
 	 
 #### **`force_move`**
-	action to drive by chosen randomly the next road
-	
-	
-* returns: float 			
+
+**action to drive by chosen randomly the next road**
+
+
+**Returned type:** `float`
+
+##### Additional facets: 
+  	 			
 * **`lane`** (int): the lane on which to make the agent move 			
 * **`acceleration`** (float): acceleration of the vehicle 			
-* **`time`** (float): time of move  
+* **`time`** (float): time of move
+
+##### Examples: 
+``` 
+do drive_random init_node: some_node;
+```
+  
 	 
 #### **`lane_choice`**
-	action to choose a lane
-	
-	
-* returns: int 			
-* **`new_road`** (agent): the road on which to choose the lane  
+
+**action to choose a lane**
+
+
+**Returned type:** `int`  : the chosen lane, return -1 if no lane can be taken
+
+##### Additional facets: 
+  	 			
+* **`new_road`** (agent): the road on which to choose the lane
+
+##### Examples: 
+``` 
+do lane_choice new_road: a_road;
+```
+  
 	 
 #### **`on_entering_new_road`**
-	override this if you want to do something when the vehicle enters a new road (e.g. adjust parameters)
-	
-	
-* returns: void  
+
+**override this if you want to do something when the vehicle enters a new road (e.g. adjust parameters)**
+
+
+**Returned type:** `void`
+  
 	 
 #### **`path_from_nodes`**
-	action to compute a path from a list of nodes according to a given graph
-	
-	
-* returns: path 			
+
+**action to compute a path from a list of nodes according to a given graph**
+
+
+**Returned type:** `path`  : the computed path, return nil if no path can be taken
+
+##### Additional facets: 
+  	 			
 * **`graph`** (graph): the graph representing the road network 			
-* **`nodes`** (list): the list of nodes composing the path  
+* **`nodes`** (list): the list of nodes composing the path
+
+##### Examples: 
+``` 
+do compute_path_from_nodes graph: road_network nodes: [node1, node5, node10];
+```
+  
 	 
 #### **`ready_to_cross`**
-	action to test if the vehicle cross a road node to move to a new road
-	
-	
-* returns: bool 			
+
+**action to test if the vehicle cross a road node to move to a new road**
+
+
+**Returned type:** `bool`  : true if the vehicle can cross the road node, false otherwise
+
+##### Additional facets: 
+  	 			
 * **`node`** (agent): the road node to test 			
-* **`new_road`** (agent): the road to test  
+* **`new_road`** (agent): the road to test
+
+##### Examples: 
+``` 
+do is_ready_next_road new_road: a_road lane: 0;
+```
+  
 	 
 #### **`speed_choice`**
-	action to choose a speed
-	
-	
-* returns: float 			
-* **`new_road`** (agent): the road on which to choose the speed  
+
+**action to choose a speed**
+
+
+**Returned type:** `float`  : the chosen speed
+
+##### Additional facets: 
+  	 			
+* **`new_road`** (agent): the road on which to choose the speed
+
+##### Examples: 
+``` 
+do speed_choice new_road: the_road;
+```
+  
 	 
 #### **`test_next_road`**
-	action to test if the vehicle can take the given road
-	
-	
-* returns: bool 			
-* **`new_road`** (agent): the road to test  
+
+**action to test if the vehicle can take the given road**
+
+
+**Returned type:** `bool`  : true (the vehicle can take the road) or false (the vehicle cannot take the road)
+
+##### Additional facets: 
+  	 			
+* **`new_road`** (agent): the road to test
+
+##### Examples: 
+``` 
+do test_next_road new_road: a_road;
+```
+  
 	 
 #### **`unregister`**
-	remove the vehicle from its current roads
-	
-	
-* returns: bool
+
+**remove the vehicle from its current roads**
+
+
+**Returned type:** `bool`
+
+
+##### Examples: 
+``` 
+do unregister
+```
+
     	
 ----
 
@@ -250,23 +373,37 @@ If this is set to nil, the leading vehicle does not exist or might be very far a
 	  
 	 
 #### **`follow_driving`**
-	moves the agent along a given path passed in the arguments while considering the other agents in the network.
-	
-	
-* returns: path 			
+
+**moves the agent along a given path passed in the arguments while considering the other agents in the network.**
+
+
+**Returned type:** `path`  : optional: the path followed by the agent.
+
+##### Additional facets: 
+  	 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`path`** (path): a path to be followed. 			
 * **`return_path`** (boolean): if true, return the path followed (by default: false) 			
 * **`move_weights`** (map): Weigths used for the moving. 			
 * **`living_space`** (float): min distance between the agent and an obstacle (replaces the current value of living_space) 			
 * **`tolerance`** (float): tolerance distance used for the computation (replaces the current value of tolerance) 			
-* **`lanes_attribute`** (string): the name of the attribut of the road agent that determine the number of road lanes (replaces the current value of lanes_attribute)  
+* **`lanes_attribute`** (string): the name of the attribut of the road agent that determine the number of road lanes (replaces the current value of lanes_attribute)
+
+##### Examples: 
+``` 
+do follow speed: speed * 2 path: road_path;
+```
+  
 	 
 #### **`goto_driving`**
-	moves the agent towards the target passed in the arguments while considering the other agents in the network (only for graph topology)
-	
-	
-* returns: path 			
+
+**moves the agent towards the target passed in the arguments while considering the other agents in the network (only for graph topology)**
+
+
+**Returned type:** `path`  : optional: the path followed by the agent.
+
+##### Additional facets: 
+  	 			
 * **`target`** (geometry): the location or entity towards which to move. 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`on`** (any type): list, agent, graph, geometry that restrains this move (the agent moves inside this geometry) 			
@@ -275,6 +412,12 @@ If this is set to nil, the leading vehicle does not exist or might be very far a
 * **`living_space`** (float): min distance between the agent and an obstacle (replaces the current value of living_space) 			
 * **`tolerance`** (float): tolerance distance used for the computation (replaces the current value of tolerance) 			
 * **`lanes_attribute`** (string): the name of the attribut of the road agent that determine the number of road lanes (replaces the current value of lanes_attribute)
+
+##### Examples: 
+``` 
+do gotoTraffic target: one_of (list (species (self))) speed: speed * 2 on: road_network living_space: 2.0;
+```
+
     	
 ----
 
@@ -298,10 +441,14 @@ If this is set to nil, the leading vehicle does not exist or might be very far a
 	  
 	 
 #### **`apply`**
-	An action that allows to apply different effects to the object, like forces, impulses, etc.
-	
-	
-* returns: unknown 			
+
+**An action that allows to apply different effects to the object, like forces, impulses, etc.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`clearance`** (boolean): If true clears all forces applied to the agent and clears its veolicity as well 			
 * **`impulse`** (point): An idealised change of momentum. Adds to the velocity of the object. This is the kind of push that you would use on a pool billiard ball. 			
 * **`force`** (point): Move (push) the object once with a certain moment, expressed as a point (vector). Adds to the existing forces. 			
@@ -338,135 +485,199 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 	  
 	 
 #### **`accept_proposal`**
-	Replies a message with an 'accept_proposal' performative message.
-	
-	
-* returns: unknown 			
+
+**Replies a message with an 'accept_proposal' performative message.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`agree`**
-	Replies a message with an 'agree' performative message.
-	
-	
-* returns: unknown 			
+
+**Replies a message with an 'agree' performative message.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`cancel`**
-	Replies a message with a 'cancel' peformative message.
-	
-	
-* returns: unknown 			
+
+**Replies a message with a 'cancel' peformative message.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`cfp`**
-	Replies a message with a 'cfp' performative message.
-	
-	
-* returns: unknown 			
+
+**Replies a message with a 'cfp' performative message.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`end_conversation`**
-	Reply a message with an 'end_conversation' peprformative message. This message marks the end of a conversation. In a 'no-protocol' conversation, it is the responsible of the modeler to explicitly send this message to mark the end of a conversation/interaction protocol. Please note that if the contents of the messages of the conversation are not read, then this command has no effect (i.e. it  must be read by at least one of the agents in the conversation)
-	
-	
-* returns: unknown 			
+
+**Reply a message with an 'end_conversation' peprformative message. This message marks the end of a conversation. In a 'no-protocol' conversation, it is the responsible of the modeler to explicitly send this message to mark the end of a conversation/interaction protocol. Please note that if the contents of the messages of the conversation are not read, then this command has no effect (i.e. it  must be read by at least one of the agents in the conversation)**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`failure`**
-	Replies a message with a 'failure' performative message.
-	
-	
-* returns: unknown 			
+
+**Replies a message with a 'failure' performative message.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`inform`**
-	Replies a message with an 'inform' performative message.
-	
-	
-* returns: unknown 			
+
+**Replies a message with an 'inform' performative message.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`propose`**
-	Replies a message with a 'propose' performative message.
-	
-	
-* returns: unknown 			
+
+**Replies a message with a 'propose' performative message.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`query`**
-	Replies a message with a 'query' performative message.
-	
-	
-* returns: unknown 			
+
+**Replies a message with a 'query' performative message.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`refuse`**
-	Replies a message with a 'refuse' performative message.
-	
-	
-* returns: unknown 			
+
+**Replies a message with a 'refuse' performative message.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The contents of the replying message  
 	 
 #### **`reject_proposal`**
-	Replies a message with a 'reject_proposal' performative message.
-	
-	
-* returns: unknown 			
+
+**Replies a message with a 'reject_proposal' performative message.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`reply`**
-	Replies a message. This action should be only used to reply a message in a 'no-protocol' conversation and with a 'user defined performative'. For performatives supported by GAMA (i.e., standard FIPA performatives), please use the 'action' with the same name of 'performative'. For example, to reply a message with a 'request' performative message, the modeller should use the 'request' action.
-	
-	
-* returns: unknown 			
+
+**Replies a message. This action should be only used to reply a message in a 'no-protocol' conversation and with a 'user defined performative'. For performatives supported by GAMA (i.e., standard FIPA performatives), please use the 'action' with the same name of 'performative'. For example, to reply a message with a 'request' performative message, the modeller should use the 'request' action.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`message`** (24): The message to be replied 			
 * **`performative`** (string): The performative of the replying message 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`request`**
-	Replies a message with a 'request' performative message.
-	
-	
-* returns: unknown 			
+
+**Replies a message with a 'request' performative message.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`send`**
-	Starts a conversation/interaction protocol.
-	
-	
-* returns: msi.gaml.extensions.fipa.FIPAMessage 			
+
+**Starts a conversation/interaction protocol.**
+
+
+**Returned type:** `msi.gaml.extensions.fipa.FIPAMessage`
+
+##### Additional facets: 
+  	 			
 * **`to`** (list): A list of receiver agents 			
 * **`contents`** (list): The content of the message. A list of any GAML type 			
 * **`performative`** (string): A string, representing the message performative 			
 * **`protocol`** (string): A string representing the name of interaction protocol  
 	 
 #### **`start_conversation`**
-	Starts a conversation/interaction protocol.
-	
-	
-* returns: msi.gaml.extensions.fipa.FIPAMessage 			
+
+**Starts a conversation/interaction protocol.**
+
+
+**Returned type:** `msi.gaml.extensions.fipa.FIPAMessage`
+
+##### Additional facets: 
+  	 			
 * **`to`** (list): A list of receiver agents 			
 * **`contents`** (list): The content of the message. A list of any GAML type 			
 * **`performative`** (string): A string, representing the message performative 			
 * **`protocol`** (string): A string representing the name of interaction protocol  
 	 
 #### **`subscribe`**
-	Replies a message with a 'subscribe' performative message.
-	
-	
-* returns: unknown 			
+
+**Replies a message with a 'subscribe' performative message.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message
     	
@@ -487,10 +698,14 @@ This skill allows agents to be provided with actions and attributes in order to 
 	  
 	 
 #### **`select`**
-	
-	
-	
-* returns: list<unknown> 			
+
+****
+
+
+**Returned type:** `list<unknown>`
+
+##### Additional facets: 
+  	 			
 * **`params`** (map): Connection parameters 			
 * **`onColumns`** (string): select string with question marks 			
 * **`onRows`** (list): List of values that are used to replace question marks 			
@@ -499,17 +714,23 @@ This skill allows agents to be provided with actions and attributes in order to 
 * **`values`** (list): List of values that are used to replace question marks  
 	 
 #### **`testConnection`**
-	
-	
-	
-* returns: bool 			
+
+****
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
 * **`params`** (map): Connection parameters  
 	 
 #### **`timeStamp`**
-	
-	
-	
-* returns: float
+
+****
+
+
+**Returned type:** `float`
+
     	
 ----
 
@@ -529,10 +750,14 @@ A simple skill that provides agents with a mailbox than can be filled with messa
 	  
 	 
 #### **`send`**
-	
-	
-	
-* returns: message 			
+
+****
+
+
+**Returned type:** `message`
+
+##### Additional facets: 
+  	 			
 * **`to`** (any type): The agent, or server, to which this message will be sent to 			
 * **`contents`** (any type): The contents of the message, an arbitrary object
     	
@@ -560,46 +785,86 @@ The moving skill is intended to define the minimal set of behaviours required fo
 	  
 	 
 #### **`follow`**
-	moves the agent along a given path passed in the arguments.
-	
-	
-* returns: path 			
+
+**moves the agent along a given path passed in the arguments.**
+
+
+**Returned type:** `path`  : optional: the path followed by the agent.
+
+##### Additional facets: 
+  	 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`path`** (path): a path to be followed. 			
 * **`move_weights`** (map): Weights used for the moving. 			
-* **`return_path`** (boolean): if true, return the path followed (by default: false)  
+* **`return_path`** (boolean): if true, return the path followed (by default: false)
+
+##### Examples: 
+``` 
+do follow speed: speed * 2 path: road_path;
+```
+  
 	 
 #### **`goto`**
-	moves the agent towards the target passed in the arguments.
-	
-	
-* returns: path 			
+
+**moves the agent towards the target passed in the arguments.**
+
+
+**Returned type:** `path`  : optional: the path followed by the agent.
+
+##### Additional facets: 
+  	 			
 * **`target`** (geometry): the location or entity towards which to move. 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`on`** (any type): graph, topology, list of geometries or map of geometries that restrain this move 			
 * **`recompute_path`** (boolean): if false, the path is not recompute even if the graph is modified (by default: true) 			
 * **`return_path`** (boolean): if true, return the path followed (by default: false) 			
-* **`move_weights`** (map): Weights used for the moving.  
+* **`move_weights`** (map): Weights used for the moving.
+
+##### Examples: 
+``` 
+do goto target: (one_of road).location speed: speed * 2 on: road_network;
+```
+  
 	 
 #### **`move`**
-	moves the agent forward, the distance being computed with respect to its speed and heading. The value of the corresponding variables are used unless arguments are passed.
-	
-	
-* returns: path 			
+
+**moves the agent forward, the distance being computed with respect to its speed and heading. The value of the corresponding variables are used unless arguments are passed.**
+
+
+**Returned type:** `path`
+
+##### Additional facets: 
+  	 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`heading`** (float): the angle (in degree) of the target direction. 			
-* **`bounds`** (geometry): the geometry (the localized entity geometry) that restrains this move (the agent moves inside this geometry  
+* **`bounds`** (geometry): the geometry (the localized entity geometry) that restrains this move (the agent moves inside this geometry
+
+##### Examples: 
+``` 
+do move speed: speed - 10 heading: heading + rnd (30) bounds: agentA;
+```
+  
 	 
 #### **`wander`**
-	Moves the agent towards a random location at the maximum distance (with respect to its speed). The heading of the agent is chosen randomly if no amplitude is specified. This action changes the value of heading.
-	
-	
-* returns: bool 			
+
+**Moves the agent towards a random location at the maximum distance (with respect to its speed). The heading of the agent is chosen randomly if no amplitude is specified. This action changes the value of heading.**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`amplitude`** (float): a restriction placed on the random heading choice. The new heading is chosen in the range (heading - amplitude/2, heading+amplitude/2) 			
 * **`bounds`** (geometry): the geometry (the localized entity geometry) that restrains this move (the agent moves inside this geometry) 			
 * **`on`** (graph): the graph that restrains this move (the agent moves on the graph 			
 * **`proba_edges`** (map): When the agent moves on a graph, the probability to choose another edge. If not defined, each edge has the same probability to be chosen
+
+##### Examples: 
+``` 
+do wander speed: speed - 10 amplitude: 120 bounds: agentA;
+```
+
     	
 ----
 
@@ -623,15 +888,25 @@ The moving skill 3D is intended to define the minimal set of behaviours required
 	  
 	 
 #### **`move`**
-	moves the agent forward, the distance being computed with respect to its speed and heading. The value of the corresponding variables are used unless arguments are passed.
-	
-	
-* returns: path 			
+
+**moves the agent forward, the distance being computed with respect to its speed and heading. The value of the corresponding variables are used unless arguments are passed.**
+
+
+**Returned type:** `path`
+
+##### Additional facets: 
+  	 			
 * **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
 * **`heading`** (int): int, optional, the direction to take for this move (replaces the current value of heading) 			
 * **`pitch`** (int): int, optional, the direction to take for this move (replaces the current value of pitch) 			
 * **`roll`** (int): int, optional, the direction to take for this move (replaces the current value of roll) 			
 * **`bounds`** (geometry): the geometry (the localized entity geometry) that restrains this move (the agent moves inside this geometry
+
+##### Examples: 
+``` 
+do move speed: speed - 10 heading: heading + rnd (30) bounds: agentA;
+```
+
     	
 ----
 
@@ -653,10 +928,14 @@ The network skill provides new features to let agents exchange message through n
 	  
 	 
 #### **`connect`**
-	Action used by a networking agent to connect to a server or as a server.
-	
-	
-* returns: bool 			
+
+**Action used by a networking agent to connect to a server or as a server.**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
 * **`protocol`** (string): protocol type (MQTT (by default), TCP, UDP): the possible value ares 'udp_server', 'udp_emitter', 'tcp_server', 'tcp_client', otherwise the MQTT protocol is used. 			
 * **`port`** (int): Port number 			
 * **`raw`** (boolean): message type raw or rich 			
@@ -665,46 +944,102 @@ The network skill provides new features to let agents exchange message through n
 * **`password`** (string): password associated to the login 			
 * **`force_network_use`** (boolean): force the use of the network even interaction between local agents 			
 * **`to`** (string): server URL (localhost or a server URL) 			
-* **`size_packet`** (int): For UDP connection, it sets the maximum size of received packets (default = 1024bits).  
+* **`size_packet`** (int): For UDP connection, it sets the maximum size of received packets (default = 1024bits).
+
+##### Examples: 
+``` 
+ do connect  with_name:"any_name"; 
+ do connect to:\"localhost\" port:9876 with_name:"any_name"; 
+ do connect to:\"localhost\" protocol:\"MQTT\" port:9876 with_name:"any_name"; 
+ do connect to:"localhost" protocol:"udp_server" port:9876 with_name:"Server";  
+ do connect to:"localhost" protocol:"udp_client" port:9876 with_name:"Client"; 
+	do connect to:"localhost" protocol:"udp_server" port:9877 size_packet: 4096;
+```
+  
 	 
 #### **`execute`**
-	
-	
-	
-* returns: string 			
-* **`command`** (string): command to execute  
+
+****
+
+
+**Returned type:** `string`
+
+##### Additional facets: 
+  	 			
+* **`command`** (string): command to execute
+
+##### Examples: 
+``` 
+
+```
+  
 	 
 #### **`fetch_message`**
-	
-	
-	
-* returns: message  
+
+****
+
+
+**Returned type:** `message`
+  
 	 
 #### **`has_more_message`**
-	
-	
-	
-* returns: bool  
+
+****
+
+
+**Returned type:** `bool`
+  
 	 
 #### **`join_group`**
-	allow an agent to join a group of agents in order to broadcast messages to other membersor to receive messages sent by other members. Note that all members of the group called : "ALL".
-	
-	
-* returns: bool 			
-* **`with_name`** (string): name of the group  
+
+**allow an agent to join a group of agents in order to broadcast messages to other membersor to receive messages sent by other members. Note that all members of the group called : "ALL".**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
+* **`with_name`** (string): name of the group
+
+##### Examples: 
+``` 
+do join_group with_name:"group name"; 
+do join_group with_name:"group name";do send to:"group name" contents:"I am new in this group";
+```
+  
 	 
 #### **`leave_group`**
-	leave a group of agents. The leaving agent will not receive any message from the group. Overwhise, it can send messages to the left group
-	
-	
-* returns: bool 			
-* **`with_name`** (string): name of the group the agent wants to leave  
+
+**leave a group of agents. The leaving agent will not receive any message from the group. Overwhise, it can send messages to the left group**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
+* **`with_name`** (string): name of the group the agent wants to leave
+
+##### Examples: 
+``` 
+ do leave_group with_name:"my_group";
+
+```
+  
 	 
 #### **`simulate_step`**
-	Simulate a step to test the skill. It must be used for Gama-platform test only
-	
-	
-* returns: bool
+
+**Simulate a step to test the skill. It must be used for Gama-platform test only**
+
+
+**Returned type:** `bool`  : nothing
+
+
+##### Examples: 
+``` 
+do simulate_step;
+
+```
+
     	
 ----
 
@@ -728,41 +1063,85 @@ The network skill provides new features to let agents exchange message through n
 	  
 	 
 #### **`define_next_target`**
-	set up next target
-	
-	
-* returns: bool  
+
+**set up next target**
+
+
+**Returned type:** `bool`
+
+
+##### Examples: 
+``` 
+do define_next_target;
+```
+  
 	 
 #### **`define_noria`**
-	action to define a bus noria
-	
-	
-* returns: bool 			
+
+**action to define a bus noria**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
 * **`pickup_point`** (agent): The pickup point where passengers are taken 			
 * **`evacuation_point`** (agent): The evacuation exit 			
 * **`return_point`** (agent): The bus re-entry on the graph 			
 * **`waiting_time`** (int): waiting time at pickup point in second (can be ignored if transport is full) 			
-* **`return_time`** (int): time before the re-entry on the graph in second  
+* **`return_time`** (int): time before the re-entry on the graph in second
+
+##### Examples: 
+``` 
+do define_noria pickup_point: bus_pickup evacuation_point: exit_point return_point: exit_point waiting_time: 300 return_time: 600;
+```
+  
 	 
 #### **`define_route`**
-	action to define the route of a bus
-	
-	
-* returns: bool 			
+
+**action to define the route of a bus**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
 * **`stops`** (list): The stops' list to go by 			
-* **`schedule`** (list): The times' list for each stop  
+* **`schedule`** (list): The times' list for each stop
+
+##### Examples: 
+``` 
+do define_route stops: bus_stops schedule: bus_schedule;
+```
+  
 	 
 #### **`init_departure`**
-	initialise the vehicle
-	
-	
-* returns: bool  
+
+**initialise the vehicle**
+
+
+**Returned type:** `bool`
+
+
+##### Examples: 
+``` 
+do init_departure;
+```
+  
 	 
 #### **`is_time_to_go`**
-	test the departure time
-	
-	
-* returns: bool
+
+**test the departure time**
+
+
+**Returned type:** `bool`  : returns true if it's time to go, false otherwise
+
+
+##### Examples: 
+``` 
+if(is_time_to_go())...
+```
+
     	
 ----
 
@@ -789,23 +1168,49 @@ The network skill provides new features to let agents exchange message through n
 	  
 	 
 #### **`check_departure`**
-	action to check if a transport must depart
-	
-	
-* returns: list<int>  
+
+**action to check if a transport must depart**
+
+
+**Returned type:** `list<int>`
+
+
+##### Examples: 
+``` 
+do check_departure;
+```
+  
 	 
 #### **`check_next_departure`**
-	action to check next departure time
-	
-	
-* returns: bool  
+
+**action to check next departure time**
+
+
+**Returned type:** `bool`
+
+
+##### Examples: 
+``` 
+do check_next_departure;
+```
+  
 	 
 #### **`define_schedule`**
-	action to define the schedule of a bus_line
-	
-	
-* returns: bool 			
+
+**action to define the schedule of a bus_line**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
 * **`schedule`** (matrix): The stop(x)/time(y) matrix[x,y]
+
+##### Examples: 
+``` 
+do define_schedule schedule: busline_schedule;
+```
+
     	
 ----
 
@@ -834,19 +1239,39 @@ The network skill provides new features to let agents exchange message through n
 	  
 	 
 #### **`register`**
-	register the agent on the road at the given lane
-	
-	
-* returns: bool 			
+
+**register the agent on the road at the given lane**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
 * **`agent`** (agent): the agent to register on the road. 			
-* **`lane`** (int): the lane index on which to register; if lane index >= number of lanes, then register on the linked road  
+* **`lane`** (int): the lane index on which to register; if lane index >= number of lanes, then register on the linked road
+
+##### Examples: 
+``` 
+do register agent: the_driver lane: 0
+```
+  
 	 
 #### **`unregister`**
-	unregister the agent on the road
-	
-	
-* returns: bool 			
+
+**unregister the agent on the road**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
 * **`agent`** (agent): the agent to unregister on the road.
+
+##### Examples: 
+``` 
+do unregister agent: the_driver
+```
+
     	
 ----
 
@@ -886,70 +1311,100 @@ This skill allows agents to be provided with actions and attributes in order to 
 	  
 	 
 #### **`executeUpdate`**
-	
-	
-	
-* returns: int 			
+
+****
+
+
+**Returned type:** `int`
+
+##### Additional facets: 
+  	 			
 * **`params`** (map): Connection parameters 			
 * **`updateComm`** (string): SQL commands such as Create, Update, Delete, Drop with question mark 			
 * **`values`** (list): List of values that are used to replace question mark  
 	 
 #### **`getCurrentDateTime`**
-	
-	
-	
-* returns: string 			
+
+****
+
+
+**Returned type:** `string`
+
+##### Additional facets: 
+  	 			
 * **`dateFormat`** (string): date format examples: 'yyyy-MM-dd' , 'yyyy-MM-dd HH:mm:ss'  
 	 
 #### **`getDateOffset`**
-	
-	
-	
-* returns: string 			
+
+****
+
+
+**Returned type:** `string`
+
+##### Additional facets: 
+  	 			
 * **`dateFormat`** (string): date format examples: 'yyyy-MM-dd' , 'yyyy-MM-dd HH:mm:ss' 			
 * **`dateStr`** (string): Start date 			
 * **`offset`** (string): number on day to increase or decrease  
 	 
 #### **`insert`**
-	
-	
-	
-* returns: int 			
+
+****
+
+
+**Returned type:** `int`
+
+##### Additional facets: 
+  	 			
 * **`params`** (map): Connection parameters 			
 * **`into`** (string): Table name 			
 * **`columns`** (list): List of column name of table 			
 * **`values`** (list): List of values that are used to insert into table. Columns and values must have same size  
 	 
 #### **`list2Matrix`**
-	
-	
-	
-* returns: matrix 			
+
+****
+
+
+**Returned type:** `matrix`
+
+##### Additional facets: 
+  	 			
 * **`param`** (list): Param: a list of records and metadata 			
 * **`getName`** (boolean): getType: a boolean value, optional parameter 			
 * **`getType`** (boolean): getType: a boolean value, optional parameter  
 	 
 #### **`select`**
-	
-	
-	
-* returns: list 			
+
+****
+
+
+**Returned type:** `list`
+
+##### Additional facets: 
+  	 			
 * **`params`** (map): Connection parameters 			
 * **`select`** (string): select string with question marks 			
 * **`values`** (list): List of values that are used to replace question marks  
 	 
 #### **`testConnection`**
-	
-	
-	
-* returns: bool 			
+
+****
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
 * **`params`** (map): Connection parameters  
 	 
 #### **`timeStamp`**
-	
-	
-	
-* returns: float
+
+****
+
+
+**Returned type:** `float`
+
     	
 ----
 
@@ -973,22 +1428,32 @@ This skill allows agents to be provided with actions and attributes in order to 
 	  
 	 
 #### **`contact_added_with`**
-	This action can be redefined in order for the agent to implement a specific behavior when it comes into contact (collision) with another agent. It is automatically called by the physics simulation engine on both colliding agents. The default built-in behavior does nothing.
-	
-	
-* returns: unknown 			
+
+**This action can be redefined in order for the agent to implement a specific behavior when it comes into contact (collision) with another agent. It is automatically called by the physics simulation engine on both colliding agents. The default built-in behavior does nothing.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`other`** (agent): represents the other agent with which a collision has been detected  
 	 
 #### **`contact_removed_with`**
-	This action can be redefined in order for the agent to implement a specific behavior when a previous contact with another agent is removed. It is automatically called by the physics simulation engine on both colliding agents. The default built-in behavior does nothing.
-	
-	
-* returns: unknown 			
+
+**This action can be redefined in order for the agent to implement a specific behavior when a previous contact with another agent is removed. It is automatically called by the physics simulation engine on both colliding agents. The default built-in behavior does nothing.**
+
+
+**Returned type:** `unknown`
+
+##### Additional facets: 
+  	 			
 * **`other`** (agent): represents the other agent with which a collision has been detected  
 	 
 #### **`update_body`**
-	This action must be called when the geometry of the agent changes in the simulation world and this change must be propagated to the physical world. The change of location (in either worlds) or the rotation due to physical forces do not count as changes, as they are already taken into account. However, a rotation in the simulation world need to be handled by calling this action. As it involves long operations (removing the agent from the physical world, then reinserting it with its new shape), this action should not be called too often.
-	
-	
-* returns: unknown
+
+**This action must be called when the geometry of the agent changes in the simulation world and this change must be propagated to the physical world. The change of location (in either worlds) or the rotation due to physical forces do not count as changes, as they are already taken into account. However, a rotation in the simulation world need to be handled by calling this action. As it involves long operations (removing the agent from the physical world, then reinserting it with its new shape), this action should not be called too often.**
+
+
+**Returned type:** `unknown`
+
 	
