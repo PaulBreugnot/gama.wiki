@@ -8,6 +8,9 @@ We made efforts to make the last release of GAMA (1.8.2) as easy as possible to 
 * [Installation](#installation)
   * [Download GAMA](#download-gama)
   * [Install procedure](#install-procedure)
+    * [Step-by-step Windows](#step-by-step-windows)
+    * [Step-by-step macOS](#step-by-step-macos)
+    * [Step-by-step Ubuntu](#step-by-step-ubuntu)
   * [System Requirements](#system-requirements)
 
 
@@ -25,8 +28,30 @@ GAMA 1.8.2 (the last release) comes in a version for each 3 environments Windows
 
 ## Install procedure
 
-After having downloaded the chosen GAMA version from the [Downloads page](https://gama-platform.org/download) for your computer, you only have to double-click on the installer, follow steps, and [launch GAMA](Launching).
+After downloading the chosen GAMA version from the [Downloads page](https://gama-platform.org/download) for your computer, you only have run the installer, follow steps, and [launch GAMA](Launching).
 
+### Step-by-step Windows
+
+1. [Download](https://gama-platform.org/download) the installer `.exe` for Windows
+1. Double-click on the downloaded `.exe` file
+1. Accept everything
+1. Done, you can start GAMA from your computer now 
+
+### Step-by-step macOS
+
+1. [Download](https://gama-platform.org/download) the installer `.dmg` for macOS
+  * There is a built specific for [M1]() (also called *with Apple silicon*). If you're not sure and your Macintosh is from 2021 (or earlier) you probably need this specific version
+1. Double-click on the downloaded `.dmg` file
+1. Accept everything
+1. Drag'n'drop GAMA icon to your Applications folder
+1. Done, you can start GAMA from your computer now 
+
+### Step-by-step Ubuntu
+
+1. [Download](https://gama-platform.org/download) the installer `.deb` for Ubuntu (and any Debian-based systems)
+1. Double-click on the downloaded `.deb` file
+1. Accept everything
+1. Done, you can start GAMA from your computer now 
 
 ## System Requirements
 
