@@ -47,7 +47,7 @@ After downloading the chosen GAMA version from the [Downloads page](https://gama
 1. [Download](https://gama-platform.org/download) the installer `.dmg` for macOS
     * There is a built specific for Macintosh M1 (also called *with Apple silicon*). If you're not sure and your Macintosh is from 2021 (or earlier) you probably need this specific version
 1. Double-click on the downloaded `.dmg` file
-1. Drag'n'drop GAMA icon to your Applications folder
+1. Drag'n'drop GAMA icon to your computer (Applications folder or Desktop for instance)
 
 ![drag-n-drop](resources/images/Installation/macOS-dragndrop.jpg)
 
