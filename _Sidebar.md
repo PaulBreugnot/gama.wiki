@@ -115,25 +115,12 @@
 5. [Luneray's flu](LuneraysFlu)
 6. [BDI Agents](BDIAgents)
 
-
-## [Extensions](Extensions)
-1. [Developing Extensions](DevelopingExtensions)
-  1. [Installing the GIT version](InstallingGitVersion)
-  2. [Architecture of GAMA](GamaArchitecture)
-2. [Developing Plugins](DevelopingPlugins)
-3. [Developing Skills](DevelopingSkills)
-4. [Developing Statements](DevelopingStatements)
-5. [Developing Operators](DevelopingOperators)
-6. [Developing Types](DevelopingTypes)
-7. [Developing Species](DevelopingSpecies)
-8. [Developing Control Architectures](DevelopingControlArchitectures)
-9. [Index of annotations](DevelopingIndexAnnotations)
-
 ## [Developing GAMA](developingGAMA)
 1. [Introduction to GAMA Java API](Introduction-To-Gama-Java-API)
 2. [IScope](DevelopingIScope)
 3. [Creating a release of GAMA](CreatingAReleaseOfGama)
 4. [Documentation generation](Documentation)
+
 
 ## [Projects using GAMA](Projects)
 1. [Scientific References](References)
