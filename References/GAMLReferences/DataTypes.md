@@ -130,6 +130,20 @@ container c  <- list species1;
 
 [Top of the page](#table-of-contents)
 
+### conversation
+
+## The `conversation` data type
+* **Definition:** a datatype that represents a conversation between agents in a  FIPA-ACL interaction. It contains in particular all the exchanged messages.
+* **Built-in attributes:**
+  * `messages` (type = list of messages): the list of messages that compose this conversation
+  * `protocol` (type = string): the name of the protocol followed by the conversation
+  * `initiator` (type = agent): the agent that has initiated this conversation
+  * `participants` (type = list of agents): the list of agents that participate to this conversation
+  * `ended` (type = bool): whether this conversation has ended or not 
+
+[Top of the page](#table-of-contents)
+
+
 ### file
 * **Definition:** a datatype that represents a file.
 * **Built-in attributes:**
