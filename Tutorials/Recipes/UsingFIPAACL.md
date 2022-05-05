@@ -1,144 +1,56 @@
-[//]: # (keyword|concept_fipa)
-[//]: # (startConcept|fipa_acl)
 # Using FIPA ACL
 
+GAMA allows modelers to provide agents the capability to communicate with other agents using [FIPA](http://www.fipa.org/) Communication Acts (such as inform, request, call for proposal...) and [Interaction Protocols](http://www.fipa.org/repository/ips.php3) (such [Contract Net Interaction Protocol](http://www.fipa.org/specs/fipa00029/index.html), [Request Interaction Protocol](http://www.fipa.org/specs/fipa00026/index.html)).
 
-The communicating skill offers some actions and built-in variables which enable agents to communicate with each other using the FIPA interaction protocol. This document describes the built-in variables and actions of this skill. Examples are found in the models library bundled with GAMA.
+To add these capabilities to the chosen species, the modeler needs to attach the `fipa` [skill](AttachingSkills): it adds to agents of the species some additional attributes (e.g. the list of messages received) and available actions (e.g. the possibility to send messages given the chosen Communication Act). 
 
-## Variables
+The exhaustive list of available Communication Acts and Interaction Protocols is available from the technical description of the [`fipa` skill page](BuiltInSkills#fipa).
+Examples can be found in the model library bundled with GAMA (`Plugin models / FIPA Skill`).
 
-* **accept_proposals (list)**: A list of 'accept_proposal' performative messages of the agent's mailbox having .
-* **agrees (list)**: A list of 'accept_proposal' performative messages.
-* **cancels (list)**: A list of 'cancel' performative messages.
-* **cfps (list)**: A list of 'cfp' (call for proposal) performative messages.
-* **conversations (list)**: A list containing the current conversations of agent. Ended conversations are automatically removed from this list.
-* **failures (list)**: A list of 'failure' performative messages.
-* **informs (list)**: A list of 'inform' performative messages.
-* **messages (list)**: The mailbox of the agent, a list of messages of all types of performatives.
-* **proposes (list)**: A list of 'propose' performative messages .
-* **queries (list)**: A list of 'query' performative messages.
-* **refuses (list)**: A list of 'propose' performative messages.
-* **reject_proposals (list)**: A list of 'reject_proposals' performative messages.
-* **requests (list)**: A list of 'request' performative messages.
-* **requestWhens (list)**: A list of 'request-when' performative messages.
-* **subscribes (list)**: A list of 'subscribe' performative messages.
+## Main steps to create a conversation using FIPA Communication Acts and Interaction Protocols
 
-### Actions
-#### accept_proposal
-Replies a message with an 'accept_proposal' performative message
+1. Attach to the agents' species that need to use Communication Acts the skill `fipa`
+2. An initiator agent starts a conversation with some agents: it chooses the Interaction Protocol and starts it by sending the first Communication Acts of the protocol
+3. Each agent involved in the conversation needs to check its received messages and respond to them by choosing the appropriate Communication Act.
 
-* returns: unknown
-* message (message): The message to be replied
-* content (list): The content of the replying message
+## Attach the `fipa` skill to a species
 
-#### agree
-Replies a message with an 'agree' performative message.
+To attach the `fipa` skill to a species, the modeler has to add it in the `skills` facet of  the `species` statement ([in a way similar to any other skill](AttachingSkills)).
 
-* returns: unknown
-* message (message): The message to be replied
-* content (list): The content of the replying message
+```
+species any_species skills: [fipa] {
+   ...
+}
+```
 
-#### cancel
-Replies a message with a 'cancel' peformative message.
+Agents of any species can communicate in the same conversation. The only constraint is that they need to have the capabilities to receive and send messages, i.e. to have the skill `fipa`.
 
-* returns: unknown
-* message (message): The message to be replied
-* content (list): The content of the replying message
+Species can have several attached skills: a single species can be provided with both the `moving` and `fipa` skills (and any other ones).
 
-#### cfp
-Replies a message with a 'cfp' performative message.
+This skill adds to every agents of  the species:
+* some additional attributes (e.g. `conversations` is the list of the agent's current conversations, `messages` is the list of messages of all types of performatives, and `requests`, `informs`, `proposes`... are  respectively the list of the 'request', 'inform', 'propose' performative messages).
+* some additional actions, such as:
+  * `inform`, `accept_proposal`... that replies a message with an 'inform' (respectively 'accept_proposal' performative message).
+  * `start_conversation` that starts a conversation with a chosen interaction protocol.
+  * `end_conversation` that replies a message with an 'end_conversation' performative message. This message marks the end of a conversation. In a 'no-protocol' conversation, it is the responsibility of the modeler to explicitly send this message to mark the end of a conversation/interaction protocol.
+  * `reply` that replies a message. This action should be only used to reply a message in a 'no-protocol' conversation and with a 'user-defined performative'. For performatives supported by GAMA, please use the 'action' with the same name as the 'performative'. For example, to reply a message with a 'request' performative message, the modeler should use the 'request' action.
 
-* returns: unknown
-* message (message): The message to be replied
-* content (list): The content of the replying message
 
-#### end_conversation
-Replies a message with an 'end_conversation' peprformative message. This message marks the end of a conversation. In a 'no-protocol' conversation, it is the responsible of the modeler to explicitly send this message to mark the end of a conversation/interaction protocol.
+## Initiate a conversation
 
-* returns: unknown
-* message (message): The message to be replied
-* content (list): The content of the replying message
+An interaction using an Interaction Protocol starts with the creation of a conversation by an agent, using the `start_conversation` action.
 
-#### failure
-Replies a message with a 'failure' performative message.
+The modeler specifies the chosen **protocol** (facet `protocol`), list of participants (facet `to`), communication act (facet `performative`) and the message (facet `contents`).
 
-* returns: unknown
-* message (message): The message to be replied
-* content (list): The content of the replying message
+```
+species Initiator skills: [fipa] {
+	reflex send_propose_message when: (time = 1) {
+		do start_conversation to: [p] protocol: 'fipa-propose' performative: 'propose' contents: ['Go swimming?'] ;
+	}
+```
 
-#### inform
-Replies a message with an 'inform' performative message.
+## Receive messages
+//  TODO
 
-* returns: unknown
-* message (message): The message to be replied
-* content (list): The content of the replying message
-
-#### propose
-Replies a message with a 'propose' performative message.
-
-* returns: unknown
-* message (message): The message to be replied
-* content (list): The content of the replying message
-
-#### query
-Replies a message with a 'query' performative message.
-
-* returns: unknown
-* message (message): The message to be replied
-* content (list): The content of the replying message
-
-#### refuse
-Replies a message with a 'refuse' performative message.
-
-* returns: unknown
-* message (message): The message to be replied
-* content (list): The content of the replying message
-
-#### reject_proposal
-Replies a message with a 'reject_proposal' performative message.
-
-* returns: unknown
-* message (message): The message to be replied
-* content (list): The content of the replying message
-
-#### reply
-Replies a message. This action should be only used to reply a message in a 'no-protocol' conversation and with a 'user defined performative'. For performatives supported by GAMA (i.e., standard FIPA performatives), please use the 'action' with the same name of 'performative'. For example, to reply a message with a 'request' performative message, the modeller should use the 'request' action.
-
-* returns: unknown
-* message (message): The message to be replied
-* performative (string): The performative of the replying message
-* content (list): The content of the replying message
-
-#### request
-Replies a message with a 'request' performative message.
-
-* returns: unknown
-* message (message): The message to be replied
-* content (list): The content of the replying message
-
-#### send
-Starts a conversation/interaction protocol.
-
-* returns: msi.gaml.extensions.fipa.Message
-* receivers (list): A list of receiver agents
-* content (list): The content of the message. A list of any GAML type
-* performative (string): A string, representing the message performative
-* protocol (string): A string representing the name of interaction protocol
-
-#### start_conversation
-Starts a conversation/interaction protocol.
-
-* returns: msi.gaml.extensions.fipa.Message
-* receivers (list): A list of receiver agents
-* content (list): The content of the message. A list of any GAML type
-* performative (string): A string, representing the message performative
-* protocol (string): A string representing the name of interaction protocol
-
-#### subscribe
-Replies a message with a 'subscribe' performative message.
-
-* returns: unknown
-* message (message): The message to be replied
-* content (list): The content of the replying message
-
-[//]: # (endConcept|fipa_acl)
+## COmmnuicate
+// TODO
