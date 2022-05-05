@@ -1,3 +1,5 @@
+# Generation of the documentation
+
 ## Table of contents 
 
 * [Requirements](#requirements)
