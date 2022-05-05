@@ -31,7 +31,7 @@ The hierarchy of types in GAML (only primitive and complex types are displayed h
 		* [list](#list)
 		* [map](#map)
 		* [matrix](#matrix)
-        
+		* [message](#message)        
 		* [pair](#pair)
 		* [path](#path)
 		* [point](#point)
