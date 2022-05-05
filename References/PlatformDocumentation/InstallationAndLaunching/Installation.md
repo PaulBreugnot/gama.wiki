@@ -38,8 +38,8 @@ After downloading the chosen GAMA version from the [Downloads page](https://gama
 
 ![Pass Microsoft Defender SmartScreen](resources/images/Installation/gamaInstall-windows1.png)
 
-1. Follow the installer few steps
-1. Done, you can start GAMA from your computer now.
+4. Follow the installer few steps
+5. Done, you can start GAMA from your computer now.
 
 
 ### Step-by-step macOS
