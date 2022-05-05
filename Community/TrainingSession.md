@@ -1,5 +1,51 @@
 # Training Session
 
+
+
+## Training session TLU 2019
+
+**_October 2019 - Hanoi, Vietnam_**
+
+Trainers: Benoit Gaudou, Nguyen Ngoc Doanh, Arthur Brugiere, Doryan Kaced
+
+## AWP Phnom Penh 2019
+
+**_8-12 July, Phnom Penh, Cambodia_**
+
+This is a training session that focus on water urban risks: designing evacuation strategies in case of flooding with Agent-Based Modeling and GAMA
+
+## Formation Toulouse 2019
+
+**_May 2019 - Toulouse, France_**
+
+## Training session Brasilia 2019
+
+**_Feb 201 - Brasilia, Brazil_**
+
+Trainers: Benoit Gaudou, Ch. Le Page
+
+## Application to disaster management and evacuation
+
+**_28 Jan - 1 Feb, Phillippines_**
+
+Trainers: Alexis Drogoul, Benoit Gaudou, Kevin Chapuis
+
+## AWP Can Tho 2018
+
+**_July - Can Tho, Vietnam_**
+
+Trainers: Alexis Drogoul, Patrick Taillandier, Benoit Gaudou, Truong Chi Quang, Damien Philippon, Kevin Chapuis, Huynh Quang Nghi
+
+## SCEMSITE 2018
+
+**_May 2018_**
+
+Trainers: Patrick Taillandier, Oliver Therond
+
+## Formation Toulouse 2018
+
+Trainers: Patrick Taillandier, Benoit Gaudou
+
 ## GAMA 1.7RC1 training session - Pays-Bas
 
 **_December 2017_**
@@ -10,7 +56,7 @@
 
 The JTD ([Journées de Tam Dao](http://www.tamdaoconf.com/)) is an annual gathering of french-talkers researchers during the summer for one week, dealing with a specific subject related to sustainable development. For this 11th JTD, the topic was about the contributions of modeling for the analysis of land use dynamics. Case study: Thanh Phu district, Ben Tre province (Mekong delta) 2000-2010.
 
-Trainers: 
+Trainers: Alexis Drogoul, Patrick Taillandier, Quang Nghi Huynh, Quang Chi Truong, Damien Philippon
 
 ## Master TRIAD 2017
 
@@ -62,7 +108,7 @@ Trainers: Drogoul Alexis, Gaudou Benoit, Trung Quang, Philippon Damien, Mazars J
 
 The JTD ([Journées de Tam Dao](http://www.tamdaoconf.com/)) is an annual gathering of french-talkers researchers during the summer for one week, dealing with a specific subject related to sustainable development. For this 9th JTD, the topic was about epidemiological risks and the integration of regional health policies with the application of modeling by GAMA platform to decision support.
 
-Trainer: Alexis Drogoul, Vo Duc An, Benoit Gaudou, Damien Philippon, Chi-Quang Truong
+Trainers: Alexis Drogoul, Vo Duc An, Benoit Gaudou, Damien Philippon, Chi-Quang Truong
 
 ## MAPS 8 2015
 
