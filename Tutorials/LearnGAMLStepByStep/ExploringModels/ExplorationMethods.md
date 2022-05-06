@@ -14,6 +14,7 @@ Several exploration methods are currently available in GAMA and described below.
 * [Tabu Search: `tabu`](#tabu-search-tabu)
 * [Reactive Tabu Search: `reactive_tabu`](#reactive-tabu-search-reactive-tabu)
 * [Genetic Algorithm: `genetic`](#genetic-algorithm-genetic)
+* [Particle Swarm Optimization:  `pso`](#particle-swarm-optimization-pso)
 
 [//]: # (keyword|concept_algorithm)
 ## The `method` statement
