@@ -55,6 +55,7 @@ After downloading the chosen GAMA version from the [Downloads page](https://gama
 
 ![Open GAMA](resources/images/Installation/macOS-confirmOpen.png)
 
+Note that the first launch of GAMA should be made in GUI mode (clicking on the icon) and not in headless mode.
 
 ### Step-by-step Ubuntu
 
