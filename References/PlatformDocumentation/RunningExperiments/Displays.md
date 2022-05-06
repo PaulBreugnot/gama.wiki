@@ -66,9 +66,7 @@ The OpenGL displays displaying any kind of content can be manipulated via the mo
   * same behaviors with left-click, right-click and wheel than in the Java2D displays.
   * `command` pressed (on Mac OS) or `Ctrl` (on Windows and Linux) + `Left-Click` pressed + mouse move: it controls the camera and modify its location/target/orientation.  
 
-
-![The sidebar of OpenGL displays provides additional options and controls.](resources/images/runningExperiments/displays_opengl_sidebar.png)
-<img src="resources/images/runningExperiments/displays_opengl_sidebar.png" alt="Girl in a jacket" width="500" height="600">
+<img src="resources/images/runningExperiments/displays_opengl_sidebar.png" alt="The sidebar of OpenGL displays provides additional options and controls." width="500">
 
 Any OpenGL display has the same menu and buttons as the classical Java2D displays. Nevertheless, the sidebar provides more options to manage camera, keystones and other options related to OpenGL displays management:
 
