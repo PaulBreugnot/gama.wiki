@@ -15,6 +15,7 @@ Several exploration methods are currently available in GAMA and described below.
 * [Reactive Tabu Search: `reactive_tabu`](#reactive-tabu-search-reactive-tabu)
 * [Genetic Algorithm: `genetic`](#genetic-algorithm-genetic)
 * [Particle Swarm Optimization: `pso`](#particle-swarm-optimization-pso)
+* [Sobol Exploration: `sobol`](#sobol-exploration-sobol)
 
 [//]: # (keyword|concept_algorithm)
 ## The `method` statement
@@ -274,6 +275,7 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
         nb_prelim_gen: 1 max_gen: 20; 
 }
 ```
+
 ## Particle Swarm Optimization: `pso`
 
 This is an implementation of the Partical Swarm Optimization algorithme (PSO). [See the Wikipedia article](https://en.wikipedia.org/wiki/Particle_swarm_optimization) for more details. It solves a problem by having a population of candidate solutions, here dubbed particles, and moving these particles around in the search-space according to simple mathematical formula over the particle's position and velocity. Each particle's movement is influenced by its local best known position, but is also guided toward the best known positions in the search-space, which are updated as better positions are found by other particles. This is expected to move the swarm toward the best solutions. 
@@ -281,11 +283,11 @@ This is an implementation of the Partical Swarm Optimization algorithme (PSO). [
 
 ### Method facets (i.e. parameters):
 
-* `iter_max`, expects int - number of iterations
-* `num_particles`, expects int - number of particles
-* `weight_cognitive`, expects float - weight for the cognitive component
-* `weight_inertia`, expects float - weight for the inertia component
-* `weight_social`, expects float - weight for the social component
+* `iter_max`, number of iterations.
+* `num_particles`, number of particles.
+* `weight_cognitive`, weight for the cognitive component.
+* `weight_inertia`, weight for the inertia component.
+* `weight_social`, weight for the social component.
 
 ### Example:
 
@@ -296,5 +298,31 @@ experiment PSO type: batch keep_seed: true repeat: 3 until: ( time > 5000 ) {
 	method pso num_particles: 3 weight_inertia:0.7 weight_cognitive: 1.5 weight_social: 1.5  iter_max: 5  minimize: num_dead  ; 
 }
 ```
+
+
+## Sobol Exploration: `sobol`
+
+This is an implementation of the Partical Swarm Optimization algorithme (PSO). [See the Wikipedia article](https://en.wikipedia.org/wiki/Particle_swarm_optimization) for more details. It solves a problem by having a population of candidate solutions, here dubbed particles, and moving these particles around in the search-space according to simple mathematical formula over the particle's position and velocity. Each particle's movement is influenced by its local best known position, but is also guided toward the best known positions in the search-space, which are updated as better positions are found by other particles. This is expected to move the swarm toward the best solutions. 
+
+
+### Method facets (i.e. parameters):
+
+* `outputs`, the list of output variables to analyse through sobol indexes.
+* `report`, the path to the file where the Sobol report will be written.
+* `results`, the path to the file where the automatic batch report will be written.
+* `sample`, the size of the sample for the sobol sequence.
+
+
+### Example:
+
+```
+experiment PSO type: batch keep_seed: true repeat: 3 until: ( time > 5000 ) {
+	parameter 'Infection rate' var: infection_rate min: 0.1 max:0.5 step:0.01;
+	parameter 'Probability of dying:' var: dying_proba min: 0.01 max: 0.2 step:0.01;
+	method pso num_particles: 3 weight_inertia:0.7 weight_cognitive: 1.5 weight_social: 1.5  iter_max: 5  minimize: num_dead  ; 
+}
+```
+
+
 
 [//]: # (endConcept|exploration_methods)
