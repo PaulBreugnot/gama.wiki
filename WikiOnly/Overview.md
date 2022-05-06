@@ -28,7 +28,7 @@ A standalone version of the documentation, in PDF format, can be directly downlo
 
 
 ## Source Code
-GAMA can be [downloaded](Download) as a regular application or [built from source](https://github.com/gama-platform/gama), which is necessary if you want to contribute to the platform.
+GAMA can be [downloaded](https://gama-platform.org/download) as a regular application or [built from source](https://github.com/gama-platform/gama), which is necessary if you want to contribute to the platform.
 The source code is available from this GITHub repository:
 
 ```
