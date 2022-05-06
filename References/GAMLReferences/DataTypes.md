@@ -25,6 +25,7 @@ The hierarchy of types in GAML (only primitive and complex types are displayed h
 	* [Complex built-in types](#complex-built-in-types)
 		* [agent](#agent)
 		* [container](#container)
+		* [conversation](#conversation)
 		* [file](#file)
 		* [geometry](#geometry)
 		* [graph](#graph)
@@ -109,8 +110,14 @@ bool fileTextReadable <- fileText.readable;
 
 ### agent
 * **Definition:** a generic datatype that represents an agent whatever its actual species.
-* **Comments:** This datatype is barely used, since species can be directly used as datatypes themselves.
-* **Declaration:** the agent casting operator can be applied to an int (to get the agent with this unique index), a string (to get the agent with this name).
+* **Built-in attributes:** these attributes are common to any agent of the simulation
+  * location (type = point): the location of the agent
+  * shape (type = geometry): the shape of the agent
+  * name (type = string): name of the agent (not necessarily unique in its population)
+  * peers (type = list of agents of the same species): the population of agents of the same species, in the same host, minus the receiver agent
+  * host (type = agent): the agent that hosts the population of the agent
+* **Comments:** This datatype is barely used since species can be directly used as datatypes themselves.
+* **Declaration:** the agent casting operator can be applied to any unknown object to cast it as an agent.
 
 [Top of the page](#table-of-contents)
 
@@ -131,8 +138,6 @@ container c  <- list species1;
 [Top of the page](#table-of-contents)
 
 ### conversation
-
-## The `conversation` data type
 * **Definition:** a datatype that represents a conversation between agents in a  FIPA-ACL interaction. It contains in particular all the exchanged messages.
 * **Built-in attributes:**
   * `messages` (type = list of messages): the list of messages that compose this conversation
