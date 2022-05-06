@@ -1,5 +1,6 @@
 ## [Home](Home)
-## [Introduction](Overview)
+1. [Introduction](Overview)
+
 ## [Platform](PlatformDocumentation)
 1. [Installation and Launching](InstallationAndLaunching)
     1. [Installation](Installation)
