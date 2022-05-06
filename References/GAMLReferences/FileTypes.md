@@ -176,7 +176,7 @@ Here the list of possible extensions for csv file:
     * "tsv"
 
 ### Content
-The content of a csv file is a matrix of string: each row of the matrix is a line of the file; each column of the matrix is value delimited by the separator (by default ",").
+The content of a csv file is a matrix of objects: each row of the matrix is a line of the file; each column of the matrix is values delimited by the separator. By default, the delimiter is the "," and the datatype depends on the dataset.
 For example:
 ```
 global {
@@ -210,15 +210,27 @@ Iris-setosa
 ```
 
 ### Operators
-List of operators related to csv files:
+There are many operators available to load a csv_file.
 
-  * **csv\_file(string path)**: load a file (with an authorized extension) as a csv file with default separator (",").
-  * **csv\_file(string path, string separator)**: load a file (with an authorized extension) as a csv file with the given separator.
+  * **csv\_file(string path)**: load a file (with an authorized extension) as a csv file with default separator (","), and no assumption on the type of data.
+  * **csv_file(string path,bool header)"**: load a file as a CSV file with the default separator (coma), with specifying if the model has a header or not (boolean), and no assumption on the type of data.
+  * **csv\_file(string path, string separator)**: load a file (with an authorized extension) as a csv file with the given separator, without making any assumption on the type of data. Headers should be detected automatically if they exist.
 ```
 file my_file <- csv_file("../includes/data.csv", ";");
 ```
-  * **csv\_file(string path, matrix content)**: load a file (with an authorized extension) as a csv file and fill it with the given content.
-  * **is\_csv(op)**: tests whether the operand is a csv file
+  * **csv\_file(string path, string separator, bool header)**: load a file (with an authorized extension) as a csv file, specifying (1) the separator used; (2) if the model has a header or not, without making any assumption on the type of data. 
+  * **csv\_file(string path, string separator, string text_qualifier, bool header)**: load a file as a csv file	specifying (1) the separator used; (2) the text qualifier used; (3) if the model has a header or not, without making any assumption on the type of data",
+  * **csv\_file(string path, string separator, type datatype)**: load a file as a csv file specifying a given separator, no header, and the type of data. No text qualifier will be used.
+```
+file my_file <- csv_file("../includes/data.csv", ";", int);
+```
+  * **csv\_file(string path, string separator, string text_qualifier, type datatype)**: load a file as a csv file specifying the separator, text qualifier to use, and the type of data to read.  Headers should be detected automatically if they exist.
+  * **csv\_file(string path, string separator, type datatype, bool header)**: load a file as a csv file specifying the given separator, the type of data, with specifying if the model has a header or not (boolean). No text qualifier will be used".
+  * **csv\_file(string path, string separator, type datatype, bool header, point dimensions)**: load a file as a csv file specifying a given separator, the type of data, with specifying the number of cols and rows taken into account. No text qualifier will be used.
+  * **csv\_file(string path, matrix content)**: This file constructor allows to store a matrix in a CSV file (it does not save it - just store it in memory)
+
+Finally, it is possible to check whether a file is a csv file:
+* **is\_csv(op)**: tests whether the operand is a csv file
 
 
 
