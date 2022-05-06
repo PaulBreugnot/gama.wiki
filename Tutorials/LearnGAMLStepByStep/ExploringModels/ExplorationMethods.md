@@ -77,7 +77,7 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
 
 ## Hill Climbing: `hill_climbing`
 
-This algorithm is an implementation of the Hill Climbing algorithm. [See the Wikipedia article for a more detailed explanation](https://en.wikipedia.org/wiki/Hill_climbing). This a local search method that tried at each step, given a solution `s`, to find a solution `s'` in the neighborhood of `s` and that increases (or decreases depending on the aim of the exploration) the fitness. This method is more efficient than the global exploration to find an optimum, but with the risk of finding a local optimum, whereas a global optimum could exist. 
+This algorithm is an implementation of the Hill Climbing algorithm. [See the Wikipedia article for a more detailed explanation](https://en.wikipedia.org/wiki/Hill_climbing). This is a local search method that tries at each step, given a solution `s`, to find a solution `s'` in the neighborhood of `s` that increases (or decreases depending on the aim of the exploration) the fitness. This method is more efficient than the global exploration to find an optimum, but with the risk of finding a local optimum, whereas a global optimum could exist. 
 
 ### Algorithm:
 
