@@ -13,7 +13,7 @@ Its latest version, **1.8.2**, can be freely [downloaded](https://gama-platform.
 
 ## Multiple application domains
 
-GAMA has been developed with a very general approach and can be used for many application domains. Some [additional plugins](https://github.com/gama-platform/gama.experimental) had been developed to fit with particular needs.
+GAMA has been developed with a very general approach and can be used for many application domains. Some [additional plugins](InstallingPlugins#selected-plugins-provided-by-the-gama-community) had been developed to fit particular needs. The source code is available from the dedicated [Github repository](https://github.com/gama-platform/gama.experimental).
 
 Example of application domains where GAMA is mostly present:
 
