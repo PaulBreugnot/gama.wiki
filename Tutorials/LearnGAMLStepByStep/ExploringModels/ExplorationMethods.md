@@ -19,11 +19,11 @@ Several exploration methods are currently available in GAMA and described below.
 ## The `method` statement
 The optional `method` statement controls the algorithm which drives the batch.
 
-If this element is omitted, the batch will run using the `exhaustive` method, changing one parameter value at each step until all the possible combinations of parameter values have been covered. See the [Exhaustive](#exhaustive-exploration-of-the-parameter-space-exhaustive) exploration of the parameter space for more details.
+If this element is omitted, the batch will run using the `exhaustive` method, changing one parameter value at each step until all the possible combinations of parameter values have been covered. See the [Exhaustive exploration of the parameter space](#exhaustive-exploration-of-the-parameter-space-exhaustive) for more details.
 
-When used, this element must contain at least a name attribute to specify the algorithm to use. It has theses facets:
+When used, this element must contain at least a name attribute to specify the algorithm to use. It has the following facets:
 
-* `minimize` or `maximize` (mandatory for optimization methods): an facet defining the expression to be optimized.
+* `minimize` or `maximize` (mandatory for optimization methods): a facet defining the expression to be optimized.
 * `aggregation` (optional): the possible values are `min` or `max`. Each combination of parameter values is tested `repeat` times. The aggregated fitness of one combination is by default the average of fitness values obtained with those repetitions. This facet can be used to tune this aggregation function and to choose to compute the aggregated fitness value as the minimum or the maximum of the obtained fitness values.
 * other parameters linked to the exploration method (optional): see below for a description of these factes.
 
