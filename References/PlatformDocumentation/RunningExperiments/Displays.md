@@ -83,6 +83,7 @@ Any OpenGL display has the same menu and buttons as the classical Java2D display
   * A **Copy as facet** button can also be clicked to save the values of the camera configuration in the clipboard encoded in **a GAML facet**. This can then be [pasted in the `display` of your model](Defining3DDisplays) to reuse this camera configuration at the next experiment run.
 
 ![Main characteristics of the OpenGL camera in GAMA.](resources/images/runningExperiments/displays_opengl_camera.png)
+<img src="resources/images/runningExperiments/displays_opengl_camera.png" alt="Main characteristics of the OpenGL camera in GAMA" width="500">
 
 * **OpenGL**: this pane provides several options in terms of visualization that are allowed by the OpenGL technology (image below illustrates the following two options).
   * **View as wireframe**: display all the agents with only the wireframe of their aspect.
