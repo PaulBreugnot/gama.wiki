@@ -41,9 +41,9 @@ experiment my_batch_experiment type: batch repeat: 5 keep_seed: true until: (cyc
 
 As for any species, `experiment` can define as many `reflex` as needed. In a `batch` experiment, they will be executed at the end of each bunch of simulations (set of replications) for a given parameters configuration. Note that at the experiment level, you have access to all the species and all the global variables and to all the simulations (variable `simulations`).
 
-To be complete, in fact, each experiment (as any agent) will call at each step (i.e. the end of the replications set) the `_step_` action: this action is in charge of executing the behavior of the experiment agent, that is by default the execution of each of its `reflex`. So it is also possible to redefine the action `_step_`, but it will inhibit the reflexes.
+To be complete, each experiment (as any agent) will call at each step (i.e. the end of the replications set) the `_step_` action: this action is in charge of executing the behavior of the experiment agent, that is by default the execution of each of its `reflex`. It is possible to redefine the action `_step_`, but this should be used with care since this inhibits the reflexes.
 
-For instance, the following experiment runs the simulation 5 times, and, at the end of the 5 simulations, saves the people agents in a shapefile.
+For instance, the following experiment runs the simulation 5 times, and saves the people agents in a shapefile at the end of the 5 simulations.
 ```
 experiment 'Run 5 simulations' type: batch repeat: 5 keep_seed: true until: ( time > 1000 ) {
     int cpt <- 0;
@@ -57,9 +57,7 @@ experiment 'Run 5 simulations' type: batch repeat: 5 keep_seed: true until: ( ti
 
 The same can be done using the `action _step_ {` instead of `reflex save_people {`.
 
-But if now we want to save information from the 5 simulations as save 1 shapefile per replication or save aggregated values over the five simulations, we need to use the built-in attribute `simulations`.
-
-To save 1 shapefile per simulation run, we thus need to write:
+But if now we want to save information from the 5 simulations and save 1 shapefile per replication, we need to use the built-in attribute `simulations`. To save 1 shapefile per simulation run, we thus need to write:
 ```
 experiment 'Run 5 simulations' type: batch repeat: 5 keep_seed: true until: ( time > 1000 ) {
     reflex end_of_runs {
@@ -72,7 +70,7 @@ experiment 'Run 5 simulations' type: batch repeat: 5 keep_seed: true until: ( ti
 }
 ```
 
-If now we want to save in a file the average number of infected people over the five simulations.
+If now we want to save in a file aggregated values over the five simulations, such as the average number of infected people over the five simulations, we need to write:
 ```
 experiment 'Run 5 simulations' type: batch repeat: 5 keep_seed: true until: ( cycle > 1000 ) {
     reflex t {
