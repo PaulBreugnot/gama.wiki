@@ -140,4 +140,3 @@
 3. [Events](Events)
 
 ## [Historical versions](OlderVersions)
-1. [Documentation versions](http://gama-platform.org/versions)
