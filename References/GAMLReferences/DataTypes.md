@@ -116,7 +116,7 @@ bool fileTextReadable <- fileText.readable;
   * name (type = string): name of the agent (not necessarily unique in its population)
   * peers (type = list of agents of the same species): the population of agents of the same species, in the same host, minus the receiver agent
   * host (type = agent): the agent that hosts the population of the agent
-* **Comments:** This datatype is barely used since species can be directly used as datatypes themselves.
+* **Comments:** This datatype is barely used since species name can be directly used as datatypes themselves.
 * **Declaration:** the agent casting operator can be applied to any unknown object to cast it as an agent.
 
 [Top of the page](#table-of-contents)
@@ -148,6 +148,49 @@ container c  <- list species1;
 
 [Top of the page](#table-of-contents)
 
+
+###  field
+* **Definition:** Fields are two-dimensional matrices holding float values. They can be easily created from arbitrary sources (grid, raster or DEM files, matrices grids) and of course by hand. The values they hold are accessible by agents like grids are, using their current location. They can be the target of the 'diffuse' statement and can be displayed using the 'mesh' layer definition. As such, they represent a lightweight alternative to grids, as they hold spatialized discrete values without having to build agents, which can be particularly interesting for models with large raster data. Several fields can of course be defined, and it makes sense to define them in the global section as, for the moment, they cover by default the whole environment, exactly like grids, and are created alongside them.
+* **Built-in attributes:** a field is a kind of matrix, it thus inherits from the matrix's attributes.
+  * dimension (type = point): the dimension (columns x rows) of the receiver matrix
+  * columns (type = int): the number of columns of the receiver matrix
+  * rows (type = int): the number of rows of the receiver matrix
+  * cell_size (type = point): the dimension of an individual cell as a point (width, height). Setting it will only change the interpretation made by the field of the values it contains, but not the values themselves.
+  * bands (type = list of field): The list of bands that are optionally present in the field. The first band is the primary field itself, and each of these bands is a field w/o bands
+  * no_data (type = float): the value that indicates the absence of data. Setting it will only change the interpretation made by the field of the values it contains, but not the values themselves.
+* **See also:** [Field operators](OperatorsAA#grid-related-operators)
+* **Declaration:** a field can be created from a raster datafile (such as .asc of .tif files), a matrix or be specifying its dimensions.
+  * a field can be created from a raster datafile
+```
+// Initialize a field from a asc simple raster file
+field field_from_asc <- field(grid_file("includes/grid.asc"));
+
+// initialize using a tiff raster file
+field field_from_tiff  <-  field(grid_file("includes/Lesponne.tif"));
+```
+  * a field can be created manually:
+```	
+// Init from a user defined matrix
+field field_from_matrix  <- field(matrix([[1,2,3],[4,5,6],[7,8,9]]));
+
+//  init an empty field of a given size
+field empty_field_from_size <- field(10,10);
+
+// init a field for of a given value
+field full_field_from_size<- field(10,10,1.0);  
+
+// init a field of given size, with a given value and no data
+field full_field_from_size_with_nodata <- field (1,1,1.0,0.0);
+```
+  * a field can be created from a grid of cells, the value stored will be the grid's grid_value attribute
+```
+global {
+	field field_from_grid <- field(matrix(cell));
+}
+grid cell width: 100 height: 100 {
+	float grid_value <- rnd(1.0,self distance_to world.location);
+}
+```
 
 ### file
 * **Definition:** a datatype that represents a file.
@@ -278,8 +321,12 @@ map ({1,5}) -> [x::1, y::5]
 
 ### matrix
 * **Definition:** a composite datatype that represents either a two-dimension array (matrix) or a one-dimension array (vector), holding any type of data (including other matrices).
+* **Built-in attributes:**
+  * dimension (type = point): the dimension (columns x rows) of the receiver matrix
+  * columns (type = int): the number of columns of the receiver matrix
+  * rows (type = int): the number of rows of the receiver matrix
 * **Comments:** Matrices are fixed-size structures that can be accessed by index (point for two-dimensions matrices, integer for vectors).
-* **Litteral declaration:** Matrices cannot be defined literally. One-dimensions matrices can be built by using the matrix casting operator applied on a list. Two-dimensions matrices need to to be declared as variables first, before being filled.
+* **Litteral declaration:** Matrices cannot be defined literally. One-dimensions matrices can be built by using the matrix casting operator applied on a list. Two-dimensions matrices need to be declared as variables first, before being filled.
 
 ```
 //builds a one-dimension matrix, of size 5
