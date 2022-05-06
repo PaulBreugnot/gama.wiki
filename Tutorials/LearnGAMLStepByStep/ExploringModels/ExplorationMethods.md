@@ -19,7 +19,7 @@ Several exploration methods are currently available in GAMA and described below.
 ## The `method` statement
 The optional `method` statement controls the algorithm which drives the batch.
 
-If this element is omitted, the batch will run using the `exhaustive` method, changing one parameter value at each step until all the possible combinations of parameter values have been covered. See the Exhaustive exploration of the parameter space for more details.
+If this element is omitted, the batch will run using the `exhaustive` method, changing one parameter value at each step until all the possible combinations of parameter values have been covered. See the [Exhaustive](#exhaustive-exploration-of-the-parameter-space-exhaustive) exploration of the parameter space for more details.
 
 When used, this element must contain at least a name attribute to specify the algorithm to use. It has theses facets:
 
