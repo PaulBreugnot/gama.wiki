@@ -543,41 +543,6 @@ species miner control: simple_bdi skills: [moving]{
 
 ### Defining norms
 
-A normative engine may be used within the cognitive engine, as it has been explained above. This normative engine means choosing an obligation as the current in
-    ...
-species miner control: simple_bdi {
-    plan evacuationFast intention: in_shelter emotion: fearConfirmed priority:2 {
-	color <- #yellow;
-	speed <- 60 #km/#h;
-	if (target = nil or noTarget) {
-	    target <- (shelter with_min_of (each.location distance_to location)).location;
-	    noTarget <- false;
-	} else  {
-	    do goto target: target on: road_network move_weights: current_weights recompute_path: false;
-	    if (target = location)  {
-		do die;
-	    }		
-	}
-    }	
-	
-    plan evacuation intention: in_shelter finished_when: has_emotion(fearConfirmed){
-	color <-#darkred;
-	if (target = nil or noTarget) {
-	    target <- (shelter with_min_of (each.location distance_to location)).location;
-	    noTarget <- false;
-	} else  {
-	    do goto target: target on: road_network move_weights: current_weights recompute_path: false;
-	    if (target = location)  {
-		do die;
-	    }		
-	}
-    }
-    ...
-}
-```
-
-### Defining norms
-
 A normative engine may be used within the cognitive engine, as it has been explained above. This normative engine means choosing an obligation as the current intention and selecting a set of actions to answer this intention. Also, the concept of social norms is modeled as a set of action answering an intention, which an agent could disobey.
 tention and selecting a set of actions to answer this intention. Also, the concept of social norms is modeled as a set of action answering an intention, which an agent could disobey.
 
