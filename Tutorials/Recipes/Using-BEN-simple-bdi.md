@@ -162,8 +162,8 @@ With BEN, the agent has variables related to some of the social features. The id
 
 With the cognition, the agent has two parameters representing the probability to randomly remove the current plan or the current intention in order to check whether there could be a better plan or a better intention in the current context. These two values are connected to the consciousness components of the OCEAN model as it describes the tendency of the agent to prepare its actions (with a high value) or act impulsively (with a low value).
 
-* Probability Keeping Plans = C<sup>1/2<sup>
-* Probability Keeping Intentions = C<sup>1/2<sup>
+* Probability Keeping Plans = C<sup>1/2</sup>
+* Probability Keeping Intentions = C<sup>1/2</sup>
 
 For the emotional contagion, the process (presented later) requires charisma (Ch) and emotional receptivity (R) to be defined for each agent. In BEN, charisma is related to the capacity of expression, which is related to the extroversion of the OCEAN model, while the emotional receptivity is related to the capacity to control the emotions, which is expressed with the neurotism value of OCEAN.
 
