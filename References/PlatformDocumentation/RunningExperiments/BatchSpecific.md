@@ -13,7 +13,7 @@ When an [experiment of type Batch](BatchExperiments) is run, a dedicated UI is d
 
 In batch mode, the top information bar displays 3 distinct information (instead of only the cycle number in the GUI experiment):
 
-* The **run** number: One run corresponds to N executions of simulation with one given parameters values (N is an integer given by the facet `repeat` in the definition of a [batch `experiment`](BatchExperiments). The number of runs is chosend by the [exploration method](ExplorationMethods)).
+* The **run** number: One run corresponds to N executions of simulation with one given parameters values (N is an integer given by the facet `repeat` in the definition of a [batch `experiment`](BatchExperiments). The number of runs is chosen by the [exploration method](ExplorationMethods)).
 * The **simulation** number: the number of replications done (and the number of replications specified with the `repeat` facet);
 * The number of **thread**: the number of threads used for the simulation.
 
