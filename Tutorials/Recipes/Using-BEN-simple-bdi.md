@@ -89,13 +89,13 @@ An emotion with any intensity and any decay is represented by **Em<sub>i</sub>(P
 
 In GAML, emotions are manipulated thanks to **`add_emotion`**, **`remove_emotion`** and **`get_emotion`** actions and attributes of an emotion are manipulated with set and get operators (**`set_intensity`**, **`set_about`**, **`set_decay`**, **`set_agent_cause`**, **`get_intensity`**, **`get_about`**, **`get_decay`**, **`get_agent_cause`**).
 
-Below is an exemple of code in GAML concerning cognitive mental states: 
+Below is an exemple of code in GAML concerning emotions: 
 
 ```
 reflex testEmotion{
     predicate a <- new_predicate("test");
-    do add_emotion("hope",a);
-    do add_emotion("joy",a,intesity1,decay1);
+    do add_emotion(new_emotion("hope",a));
+    do add_emotion(new_emotion("joy",intesity1,a, decay1));
     float c <- get_intensity(get_emotion(new_emotion("joy",a)));
 }
 ```
@@ -119,14 +119,14 @@ Below is an exemple of code to manipulates social relations in GAML:
 
 ```
 reflex testSocialRelations{
-    do add_social_relation(new_social_relation(agentAlice));
-    do add_social_relation(new_social_relation(agentBob,0.5,-0.3,0.2,0.1,0.8));
-    float a <- get_liking(get_social_relation(new_social_relation(agentBob)));
-    set_dominance(get_social_relation(new_social_relation(agentBob)),0.3);
+   do add_social_link(new_social_link(agentAlice));
+   do add_social_link(new_social_link(agentBob,0.5,-0.3,0.2,0.1));
+   float val <- get_liking(get_social_link(new_social_link(agentBob)));
+   social_link sl <- set_dominance(get_social_link(new_social_link(agentBob)),0.3);
 }
 ```
 
-### Personality and additionnal variables
+### Personality and additional variables
 
 In order to define personality traits, BEN relies on the OCEAN model (McCrae, 1992), also known as the big five factors model.
 In the BEN architecture, this model is represented through a vector of five values between 0 and 1, with 0.5 as the neutral value. The five personality traits are:
@@ -186,7 +186,7 @@ species miner control: simple_bdi {
     float plan_persistence <- 0.3;
     float intention_persistence <- 0.4;
     float obedience <- 0.2;
-    float charisma <- 0.3
+    float charisma <- 0.3;
     float receptivity <- 0.6;
     ...
 }
@@ -506,10 +506,10 @@ The modeler needs to define action plans which are used by the cognitive engine,
 
 The context of a plan is a particular state of the world in which this plan should be considered by the agent making a decision. This feature enables to define multiple plans answering the same intention but activated in various contexts.
 
-Below is an example for the definition of two plans answering the same intention in different contexts in GAML: 
+Below is an example for the definition of two plans answering the same intention in different contexts in GAML:
 
 ```
-species miner control: simple_bdi {
+species miner control: simple_bdi skills: [moving]{
     ...
     plan evacuationFast intention: in_shelter emotion: fearConfirmed priority:2 {
 	color <- #yellow;
@@ -543,7 +543,43 @@ species miner control: simple_bdi {
 
 ### Defining norms
 
+A normative engine may be used within the cognitive engine, as it has been explained above. This normative engine means choosing an obligation as the current in
+    ...
+species miner control: simple_bdi {
+    plan evacuationFast intention: in_shelter emotion: fearConfirmed priority:2 {
+	color <- #yellow;
+	speed <- 60 #km/#h;
+	if (target = nil or noTarget) {
+	    target <- (shelter with_min_of (each.location distance_to location)).location;
+	    noTarget <- false;
+	} else  {
+	    do goto target: target on: road_network move_weights: current_weights recompute_path: false;
+	    if (target = location)  {
+		do die;
+	    }		
+	}
+    }	
+	
+    plan evacuation intention: in_shelter finished_when: has_emotion(fearConfirmed){
+	color <-#darkred;
+	if (target = nil or noTarget) {
+	    target <- (shelter with_min_of (each.location distance_to location)).location;
+	    noTarget <- false;
+	} else  {
+	    do goto target: target on: road_network move_weights: current_weights recompute_path: false;
+	    if (target = location)  {
+		do die;
+	    }		
+	}
+    }
+    ...
+}
+```
+
+### Defining norms
+
 A normative engine may be used within the cognitive engine, as it has been explained above. This normative engine means choosing an obligation as the current intention and selecting a set of actions to answer this intention. Also, the concept of social norms is modeled as a set of action answering an intention, which an agent could disobey.
+tention and selecting a set of actions to answer this intention. Also, the concept of social norms is modeled as a set of action answering an intention, which an agent could disobey.
 
 In BEN, this concept of behavior which may be disobeyed is formally represented by a norm possessed by agent _i_  **No<sub>i</sub>(Int,Cont,Ob,Pr,B,Vi)** with:
 
