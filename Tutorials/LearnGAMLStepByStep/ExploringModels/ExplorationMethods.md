@@ -163,7 +163,7 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
 
 ## Tabu Search: `tabu`
 
-This algorithm is an implementation of the Tabu Search algorithm. [See the Wikipedia article](https://en.wikipedia.org/wiki/Tabu_search) for more details. This is a local search method. To avoid the issue of local optimum, two additional principals are added: (i) _worsening_, i.e. the algorithm can sometimes choose a worse solution, (ii) _prohitions_, i.e. solutions that have already been explored will become **tabu** in order to avoid that the algorithm considers them repeatedly.
+This algorithm is an implementation of the Tabu Search algorithm. [See the Wikipedia article](https://en.wikipedia.org/wiki/Tabu_search) for more details. This is a local search method. To avoid the issue of local optimum, two additional principals are added: (i) _worsening_, i.e. the algorithm can sometimes choose a worse solution, (ii) _prohibitions_, i.e. solutions that have already been explored will become **tabu** in order to avoid that the algorithm considers them repeatedly.
 
 ### Algorithm:
 
