@@ -475,7 +475,7 @@ The decision-making process can be divided into seven steps:
 
 * **Step 1**: the engine checks the current intention. If it is still valid, the intention is kept so the agent may continue to carry out its current plan.
 * **Step 2**: the engine checks if the current plan/norm is still usable or not, depending on its context.
-* **Step 3**: the engine checks if the agent obeys an obligation taken from the obligations corresponding to a norm with a valid context in the current situation and with a threshold level lower than the agent’s obedience value as computed in Section 4.1.
+* **Step 3**: the engine checks if the agent obeys an obligation taken from the obligations corresponding to a norm with a valid context in the current situation and with a threshold level lower than the agent's obedience value as computed in Section 4.1.
 * **Step 4**: the obligation with the highest priority is taken as the current intention.
 * **Step 5**: the desire with the highest priority is taken as the current intention.
 * **Step 6**: the plan or norm with the highest priority is selected as the current plan/norm, among the plans or norms corresponding to the current intention with a valid context.
