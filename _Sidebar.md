@@ -1,5 +1,6 @@
 ## [Home](Home)
-## [Introduction](Overview)
+1. [Introduction](Overview)
+
 ## [Platform](PlatformDocumentation)
 1. [Installation and Launching](InstallationAndLaunching)
     1. [Installation](Installation)
@@ -7,7 +8,6 @@
     3. [Headless Mode](Headless)
     4. [Updating GAMA](Updating)
     5. [Installing Plugins](InstallingPlugins)
-    6. [Troubleshooting](Troubleshooting)
 2. [Workspace, Projects and Models](WorkspaceProjectsAndModels)
     1. [Navigating in the Workspace](NavigatingWorkspace)
     2. [Changing Workspace](ChangingWorkspace)
@@ -26,6 +26,7 @@
     7. [Batch Specific UI](BatchSpecific)
     8. [Errors View](ErrorsView)
 5. [Preferences](Preferences)
+6. [Troubleshooting](Troubleshooting)
 
 ## [Learn GAML step by step](LearnGAMLStepByStep)
 1. [Introduction](Introduction)
