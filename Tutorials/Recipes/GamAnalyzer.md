@@ -1,4 +1,3 @@
-[//]: # (startConcept|run_several_models_using_gamanalyzer)
 # Using GAMAnalyzer
 
 ## Install
@@ -102,5 +101,3 @@ aspect clusterSimGlobal {
   } 
 }
 ```
-
-[//]: # (endConcept|run_several_models_using_gamanalyzer)

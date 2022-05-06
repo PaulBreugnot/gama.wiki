@@ -1,6 +1,3 @@
-[//]: # (startConcept|use_saveSimulation)
-[//]: # (keyword|concept_save)
-[//]: # (keyword|concept_simulation)
 # Save and Restore simulations
 
 Last version of GAMA has introduced new features to save the state of a simulation at a given simulation cycle. This has two main applications:

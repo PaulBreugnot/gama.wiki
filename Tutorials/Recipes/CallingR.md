@@ -1,5 +1,3 @@
-[//]: # (startConcept|call_r)
-[//]: # (keyword|concept_r)
 # Calling R
 
 

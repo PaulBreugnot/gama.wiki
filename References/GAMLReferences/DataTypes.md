@@ -374,7 +374,6 @@ pair testPairMap <- [2::6,5::8,12::45];  // [12,5,2]::[45,8,6]
 [Top of the page](#table-of-contents)
 
 
-[//]: # (keyword|type_path)
 ### path
 * **Definition:** a datatype representing a path linking two agents or geometries in a graph.
 * **Built-in attributes:**
@@ -410,7 +409,6 @@ path_between (a_graph, a_source, a_target) // idem with a the given graph as top
 [Top of the page](#table-of-contents)
 
 
-[//]: # (keyword|type_point)
 ### point
 * **Definition:** a datatype normally holding two positive float values. Represents the absolute coordinates of agents in the model.
 * **Built-in attributes:**
@@ -427,7 +425,7 @@ point (2) -> {2.0, 2.0}
 ```
 [Top of the page](#table-of-contents)
 
-[//]: # (keyword|type_rgb)
+
 ### rgb
 * **Definition:** a datatype that represents a color in the RGB space.
 * **Built-in attributes:**
@@ -455,7 +453,6 @@ rgb tete <- rgb(["r"::34, "g"::56, "b"::345]); // rgb [34,56,255]
 [Top of the page](#table-of-contents)
 
 
-[//]: # (keyword|type_species)
 ### species
 * Definition: a generic datatype that represents a species
 * **Built-in attributes:**
@@ -496,7 +493,6 @@ entities {
 [Top of the page](#table-of-contents)
 
 
-[//]: # (keyword|type_topology)
 ### topology
 
 * **Definition:** a topology is basically on neighborhoods, distance,... structures in which agents evolves. It is the environment or the context in which all these values are computed. It also provides the access to the spatial index shared by all the agents. And it maintains a (eventually dynamic) link with the 'environment' which is a geometrical border.

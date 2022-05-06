@@ -1,6 +1,3 @@
-[//]: # (keyword|concept_network)
-[//]: # (startConcept|network)
-
 # Using network
 
 ## Introduction

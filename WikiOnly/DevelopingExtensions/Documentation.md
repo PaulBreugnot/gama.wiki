@@ -67,7 +67,7 @@ In addition, the folder containing the wiki files is required. In the GitHub arc
     * "Import existing projects" should be checked
     * "Working Directory" should be selected
   * In **Import Projects** window:
-    * **Uncheck « Search for nested project »**
+    * **Uncheck "Search for nested project" **
     * Check the project `gama.wiki`
     * Finish
 2. Go back to the Java perspective: a `gama.wiki` plugin should have been added.
