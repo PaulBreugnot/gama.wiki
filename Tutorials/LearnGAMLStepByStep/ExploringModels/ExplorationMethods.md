@@ -24,8 +24,8 @@ If this element is omitted, the batch will run using the `exhaustive` method, ch
 When used, this element must contain at least a name attribute to specify the algorithm to use. It has the following facets:
 
 * `minimize` or `maximize` (mandatory for optimization methods): a facet defining the expression to be optimized.
-* `aggregation` (optional): the possible values are `min` or `max`. Each combination of parameter values is tested `repeat` times. The aggregated fitness of one combination is by default the average of fitness values obtained with those repetitions. This facet can be used to tune this aggregation function and to choose to compute the aggregated fitness value as the minimum or the maximum of the obtained fitness values.
-* other parameters linked to the exploration method (optional): see below for a description of these factes.
+* `aggregation` (optional): the possible values are `min` or `max` (string). Each combination of parameter values is tested `repeat` times. The aggregated fitness of one combination is by default the average of fitness values obtained with those repetitions. This aggregated fitness can be turned to the minimum or the maximum of the obtained fitness values using this facet.
+* other parameters that are specific to the exploration method (optional): see below for a description of these facets.
 
 Examples of the use of the `method` statement:
 ```
