@@ -44,7 +44,7 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
 
 The interface summarises all model parameters and the parameters given to the exploration method:
 
-* **Environment and Population**: displays all the model parameters that should not be explored. This parameters are initialized with a fixed value when they are defined in the `experiment`.
+* **Environment and Population**: displays all the model parameters that should not be explored. Those parameters must be initialized with a fixed value when they are defined in the `experiment`.
 * **Parameters to explore**: the parameters to explore are the parameters defined in the experiment with a range of values (with `among` facet or `min`, `max` and `step` facets);
 * **Exploration method**: it summarises the Exploration method and the stop condition. For the exhaustive method, it also computes the parameter space. For other methods, it also displays the method parameters (e.g. mutation or crossover probability...). Finally, the best and the last fitnesses found are displayed (with the associated parameter set).
 
