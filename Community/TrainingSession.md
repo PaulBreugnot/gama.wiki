@@ -2,7 +2,16 @@
 
 ## SEARCA Phillippines 2021 (Online)
 
+**_22-26 March, 2021_**
+
+Trainers: Alexis Drogoul, Arthur Brugière, Patrick Taillandier, Nguyen Ngoc Doanh
+
+
 ## AWP 2021(Online)
+
+**_1-5 March, 2021_**
+
+Trainers: Arthur Brugière, Alexis Drogoul, Huynh Quang Nghi, Nguyen Ngoc Doanh, Patrick Taillandier, Truong Chi Quang
 
 ## USTH Training session 2020
 
