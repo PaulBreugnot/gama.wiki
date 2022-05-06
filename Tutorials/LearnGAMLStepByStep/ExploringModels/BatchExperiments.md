@@ -43,7 +43,7 @@ As for any species, `experiment` can define as many `reflex` as needed. In a `ba
 
 To be complete, each experiment (as any agent) will call at each step (i.e. the end of the replications set) the `_step_` action: this action is in charge of executing the behavior of the experiment agent, that is by default the execution of each of its `reflex`. It is possible to redefine the action `_step_`, but this should be used with care since this inhibits the reflexes.
 
-For instance, the following experiment runs the simulation 5 times, and saves the people agents in a shapefile at the end of the 5 simulations.
+For instance, the following experiment runs the simulation 5 times, and saves the people agents in a single shapefile at the end of the 5 simulations.
 ```
 experiment 'Run 5 simulations' type: batch repeat: 5 keep_seed: true until: ( time > 1000 ) {
     int cpt <- 0;
