@@ -33,10 +33,10 @@ Below is an example of how to define predicates in GAML:
 
 ```
 predicate a <- new_predicate("test");
-predicate a <- new_predicate("test",["value1"::10]);
-predicate b <- new_predicate("test",agentBob);
-predicate c <- new_predicate("test",false);
-predicate d <- new_predicate("test",agenBob,false);
+predicate b <- new_predicate("test",["value1"::10]);
+predicate c <- new_predicate("test",agentBob);
+predicate d <- new_predicate("test",false);
+predicate e <- new_predicate("test",agenBob,false);
 ```
 
 ### Cognitive mental states
