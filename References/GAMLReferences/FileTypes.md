@@ -209,6 +209,9 @@ Iris-setosa
 ...
 ```
 
+To manipulate easily the data, we can consider the `contents` of the data file, that is a matrix.
+As  an example, we can access the number of lines and columns of a data file named `my_file` with `my_file.contents.dimension`.
+
 ### Operators
 There are many operators available to load a csv_file.
 
