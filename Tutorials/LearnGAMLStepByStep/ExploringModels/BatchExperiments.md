@@ -80,7 +80,7 @@ experiment 'Run 5 simulations' type: batch repeat: 5 keep_seed: true until: ( cy
 ```
 
 ## Permanent
-The `permanent` statement allows the modeler to define an output block that will not be re-initialized at the beginning of each simulation but will be filled at the end of each simulation.
+The `permanent` statement allows the modeler to define an output block that will not be re-initialized at the beginning of each simulation but will be filled instead at the end of each simulation.
 For instance, this `permanent` section will plot for each simulation the end value of the `food_gathered` variable (defined as a global variable in the model).
 
 ```
