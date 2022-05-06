@@ -9,4 +9,3 @@ This part is dedicated to explain how to [install GAMA](Installation), [launchin
 * [Headless Mode](Headless)
 * [Updating GAMA](Updating)
 * [Installing Plugins](InstallingPlugins)
-* [Troubleshooting](Troubleshooting)
