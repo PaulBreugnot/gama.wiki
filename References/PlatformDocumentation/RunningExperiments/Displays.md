@@ -68,7 +68,7 @@ The OpenGL displays displaying any kind of content can be manipulated via the mo
 
 
 ![The sidebar of OpenGL displays provides additional options and controls.](resources/images/runningExperiments/displays_opengl_sidebar.png)
-
+<img src="resources/images/runningExperiments/displays_opengl_sidebar.png" alt="Girl in a jacket" width="500" height="600">
 
 Any OpenGL display has the same menu and buttons as the classical Java2D displays. Nevertheless, the sidebar provides more options to manage camera, keystones and other options related to OpenGL displays management:
 
