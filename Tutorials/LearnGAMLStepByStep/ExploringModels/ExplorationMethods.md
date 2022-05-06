@@ -14,7 +14,7 @@ Several exploration methods are currently available in GAMA and described below.
 * [Tabu Search: `tabu`](#tabu-search-tabu)
 * [Reactive Tabu Search: `reactive_tabu`](#reactive-tabu-search-reactive-tabu)
 * [Genetic Algorithm: `genetic`](#genetic-algorithm-genetic)
-* [Particle Swarm Optimization:  `pso`](#particle-swarm-optimization-pso)
+* [Particle Swarm Optimization: `pso`](#particle-swarm-optimization-pso)
 
 [//]: # (keyword|concept_algorithm)
 ## The `method` statement
@@ -274,7 +274,7 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
         nb_prelim_gen: 1 max_gen: 20; 
 }
 ```
-## Particle Swarm Optimization Algorithm: `pso`
+## Particle Swarm Optimization: `pso`
 
 This is an implementation of the Partical Swarm Optimization algorithme (PSO). [See the Wikipedia article](https://en.wikipedia.org/wiki/Particle_swarm_optimization) for more details. It solves a problem by having a population of candidate solutions, here dubbed particles, and moving these particles around in the search-space according to simple mathematical formula over the particle's position and velocity. Each particle's movement is influenced by its local best known position, but is also guided toward the best known positions in the search-space, which are updated as better positions are found by other particles. This is expected to move the swarm toward the best solutions. 
 
