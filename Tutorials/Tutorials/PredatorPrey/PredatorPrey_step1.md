@@ -194,3 +194,5 @@ experiment prey_predator type: gui {
     }
 }
 ```
+
+<script src="https://emgithub.com/embed.js?target=https%3A%2F%2Fgithub.com%2Fgama-platform%2Fgama%2Fblob%2FGAMA_1.8.2%2Fmsi.gama.models%2Fmodels%2FTutorials%2FPredator%2520Prey%2Fmodels%2FModel%252001.gaml&style=github&showBorder=on&showLineNumbers=on&showFileMeta=on&showCopy=on"></script>
