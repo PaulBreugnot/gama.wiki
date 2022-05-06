@@ -30,8 +30,8 @@ The source is to be downloaded from GitHub in two steps: by creating a local clo
     * check the `GAMA_1.8.2` branch
     * Next
 
-![Git branch selection](resources/images/developpingExtension/GIT_branch_selection.png)
-  * In **Local Destination** windows,
+![gama_import](https://user-images.githubusercontent.com/55246822/167071984-130df447-fa3b-490e-acdb-32831cf1f970.PNG)  
+* In **Local Destination** windows,
     * Choose a Directory (where the source files will be downloaded).
     * Everything else should be unchecked 
     * Finish
