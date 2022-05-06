@@ -1,12 +1,9 @@
 # Installing the GIT version
 
-**Important note:** the current Git version contains 2 main branches:
-  * `GAMA_1.8.1`: contains the source code of the 1.8.1 release version (it works with **JDK 1.8** and **Eclipse 2019-03**) (⚠️**now deprecated**⚠️)
-  * `GAMA_1.8.2`: that contains the code of the future GAMA release (GAMA 1.8.2) (it works with **JDK 17 LTS** and **Eclipse 2022-03**).
+**Important note:** the current Git version contains 1 main branche:
+  * `GAMA_1.8.2`: that contains the code of the GAMA release (GAMA 1.8.2) (it works with **JDK 17 LTS** and **Eclipse 2022-03**).
 
-*The branch that is currently developed is the `GAMA_1.8.2` branch.* 
 The following tutorial describes the installation for this version.
-
 
 ## Install Eclipse **2022-03**
 
