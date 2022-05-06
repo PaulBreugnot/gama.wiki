@@ -64,7 +64,7 @@ When the View is displayed in **fullscreen mode**, the toolbar is now located in
 
 The OpenGL displays displaying any kind of content can be manipulated via the mouse (if no mouse event has been defined):
   * same behaviors with left-click, right-click and wheel than in the Java2D displays.
-  * `command` pressed (on Mac OS) or `Ctrl` (on Windows and Linux) + `Left-Click` pressed + mouse move: it controls the camera and modify its location/target/orientation in a way that depends on the camera type (ArcBall or FreeFly).  
+  * `command` pressed (on Mac OS) or `Ctrl` (on Windows and Linux) + `Left-Click` pressed + mouse move: it controls the camera and modify its location/target/orientation.  
 
 
 ![The sidebar of OpenGL displays provides additional options and controls.](resources/images/runningExperiments/displays_opengl_sidebar.png)
@@ -117,20 +117,3 @@ Any OpenGL display has the same menu and buttons as the classical Java2D display
 | **SCROLL**| Zoom-in/out to the current target (center of the sphere)|
 | **WHEEL CLICK** | Reset the pivot to the center of the envelope |
 
-### FreeFly camera commands
-
-| **Key** | **Function** |
-|:--------------------------|:-----------------------------------------------------------|
-| **Double Click** | Zoom Fit     |
-| **+**   | Zoom In      |
-| **-**   | Zoom Out     |
-| **Up**  | Move forward |
-| **Down**| Move backward|
-| **Left**| Strafe left  |
-| **Right**| Strafe right |
-| **SHIFT+Up**| Look up      |
-| **SHIFT+Down**| Look down    |
-| **SHIFT+Left**| Look left    |
-| **SHIFT+Right**| Look right   |
-| **MOUSE**| Makes the camera look up, down, left and right |
-| **MouseWheel**| Zoom-in/out to the current target (center of the screen)|
