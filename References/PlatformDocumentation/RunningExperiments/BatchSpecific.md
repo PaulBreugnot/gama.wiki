@@ -27,7 +27,7 @@ The parameters view is also a bit different in the case of a Batch UI:
 * it shows both the parameters of the experiment, with a distinction between the ones that will be explored and the ones that will not.
 * it also shows the state of the exploration. The provided information will depend on [the exploration method](ExplorationMethods#exhaustive-exploration-of-the-parameter-space).
 
-The following interface is generated given the following `experiment` (the exploration method is here the `exhaustive one`:
+The following interface is generated given the following `experiment` (the exploration method is here the `exhaustive one`):
 ```
 experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = food_placed) or (time > 400) {
    parameter 'Size of the grid:' var: gridsize init: 75 unit: 'width and height';
