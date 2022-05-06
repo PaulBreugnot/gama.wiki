@@ -36,7 +36,7 @@ Now your local repository is created, you can add models and files into your GAM
 
 ![Changed icons](resources/images/recipes/gitWithGama/ChangedIcons.png)
 
-Before you can commit the files to your repository, you need to add them. Simply right click the shared project’s node and navigate to Team -> Add to Index. 
+Before you can commit the files to your repository, you need to add them. Simply right click the shared project's node and navigate to Team -> Add to Index. 
 
 ![Add Ignore Commit from Menu](resources/images/recipes/gitWithGama/AddIgnoreCommit.png)
 
@@ -49,7 +49,7 @@ To set certain folders or files to be ignored by Git, right click them and selec
 
 ## Commit
 
-Now you can modify files in your project, save changes made in your workspace to your repository and commit them. You can do commit the project by right clicking the project node and selecting Team -> Commit… from the context menu. In the Commit wizard, all files should be selected automatically. Enter a commit message and hit the Commit button. 
+Now you can modify files in your project, save changes made in your workspace to your repository and commit them. You can do commit the project by right clicking the project node and selecting Team -> Commit... from the context menu. In the Commit wizard, all files should be selected automatically. Enter a commit message and hit the Commit button. 
 
 ![Icons Changed after add](resources/images/recipes/gitWithGama/FirstCommitLocalRepo.png)
 
@@ -57,11 +57,11 @@ If the commit was successful, the plus symbols will have turned into repository 
 
 ![Icons Changed after commit](resources/images/recipes/gitWithGama/ChangedIconsAfterCommit.png)
 
-After changing files in your project, a “>” sign will appear right after the icon, telling you the status of these files is dirty. Any parent folder of this file will be marked as dirty as well.
+After changing files in your project, a ">" sign will appear right after the icon, telling you the status of these files is dirty. Any parent folder of this file will be marked as dirty as well.
 
 ![Changes to commit](resources/images/recipes/gitWithGama/gitChangesToCommit.png)
 
-If you want to commit the changes to your repository, right click the project (or the files you want to commit) and select Team -> Commit… . Enter a commit message and click Commit to commit the selected files to your repository. 
+If you want to commit the changes to your repository, right click the project (or the files you want to commit) and select Team -> Commit... . Enter a commit message and click Commit to commit the selected files to your repository. 
 
 ## Add Files
 
@@ -85,7 +85,7 @@ Right click the file you want to revert and select Compare With -> HEAD Revision
 
 ### Revert via Reset
 
-To reset all changes made to your project, right click the project node and navigate to Team -> Reset… . Select the branch you want to reset to (if you haven’t created any other branches, there will be just one). Click the reset button. All changes will be reset to this branch’s last commit. Be careful with this option as all last changes in your Gama Project will be lost.
+To reset all changes made to your project, right click the project node and navigate to Team -> Reset... . Select the branch you want to reset to (if you haven't created any other branches, there will be just one). Click the reset button. All changes will be reset to this branch's last commit. Be careful with this option as all last changes in your Gama Project will be lost.
 
 ![Revert by Reset](resources/images/recipes/gitWithGama/ResetGit.png)
 
@@ -99,11 +99,11 @@ Select Git -> Projects from Git and click Next.
 
 ![Import git project - Next](resources/images/recipes/gitWithGama/nextImportGitProject.png)
 
-Select “Clone URI” and click Next. 
+Select "Clone URI" and click Next. 
 
 ![Repository URI](resources/images/recipes/gitWithGama/cloneURIGitProject.png)
 
-Now you will have to enter the repository’s location. Entering the URI will automatically fill some fields. Complete any other required fields and hit Next (e.g, Authentification fields). If you use GitHub, you can copy the URI from the web page.
+Now you will have to enter the repository's location. Entering the URI will automatically fill some fields. Complete any other required fields and hit Next (e.g, Authentification fields). If you use GitHub, you can copy the URI from the web page.
 
 ![Repository location](resources/images/recipes/gitWithGama/SourceGitRepositoryImport.png)
 
@@ -132,7 +132,7 @@ The projects should now appear in the Models Explorer. (Note the repository symb
 
 ## Create Branches
 
-To create a new branch in your repository, right click your project and navigate to Team -> Switch to -> New Branch… from the context menu. Select the branch you want to create a new branch from, hit New branch and enter a name for the new branch.
+To create a new branch in your repository, right click your project and navigate to Team -> Switch to -> New Branch... from the context menu. Select the branch you want to create a new branch from, hit New branch and enter a name for the new branch.
 
 ![Create new branch](resources/images/recipes/gitWithGama/CreateNewBranch.png)
 
@@ -151,7 +151,7 @@ You can see all the branches in the Git Repositories view.
 
 ## Merge
 
-To merge one branch into another, right click the project node and navigate to Team -> Merge… 
+To merge one branch into another, right click the project node and navigate to Team -> Merge... 
 
 ![Merge a branch](resources/images/recipes/gitWithGama/GitMerge.png)
 
@@ -164,7 +164,7 @@ Note that a conflicting result will leave the merge process incomplete. You will
 
 ## Fetch and Pull 
 
-To update the remote branches when cloning remote repositories (Git creates copies of the branches as local branches and as remote branches) you will have to use Fetch. To perform a Fetch, select Team -> Fetch From… from the project’s context menu. 
+To update the remote branches when cloning remote repositories (Git creates copies of the branches as local branches and as remote branches) you will have to use Fetch. To perform a Fetch, select Team -> Fetch From... from the project's context menu. 
 
 To update your local branches, you will have to perform a Merge operation after fetching.
 
@@ -180,6 +180,6 @@ Local changes made to your local branches can be pushed to remote repositories c
 
 ## History View
 
-To show the repository history, right click it and select Team -> Show in History. This will open the History View, giving an overview of the commits and allowing you to perform several actions (creating branches/tags, revert, reset…). 
+To show the repository history, right click it and select Team -> Show in History. This will open the History View, giving an overview of the commits and allowing you to perform several actions (creating branches/tags, revert, reset...). 
 
 ![Git Push](resources/images/recipes/gitWithGama/HisrtoryView.png)

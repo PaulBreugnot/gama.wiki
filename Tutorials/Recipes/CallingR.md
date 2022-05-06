@@ -82,8 +82,8 @@ global {
 
 ### Calling R codes from a text file (**.R,**.txt) WITHOUT the parameters
 
-Using **R\_compute(String RFile)** operator. This operator DOESN’T ALLOW to add any parameters form the GAML code. All inputs is directly added into the R codes.
-**Remarks**: Don’t let any white lines at the end of R codes. **R\_compute** will return the last variable of R file, this parameter can be a basic type or a list.  Please ensure that the called packages must be installed before using.
+Using **R\_compute(String RFile)** operator. This operator DOESN'T ALLOW to add any parameters form the GAML code. All inputs is directly added into the R codes.
+**Remarks**: Don't let any white lines at the end of R codes. **R\_compute** will return the last variable of R file, this parameter can be a basic type or a list.  Please ensure that the called packages must be installed before using.
 
 #### Example 2 
 ```
@@ -192,7 +192,7 @@ acc<-sum(pred==testset[, ncol])/(nrow-trainrow)
 
 Using **R\_compute\_param(String RFile, List vectorParam)** operator. This operator ALLOWS to add the parameters from the GAML code.
 
-**Remarks**: Don’t let any white lines at the end of R codes. **R\_compute\_param** will return the last variable of R file, this parameter can be a basic type or a list. Please ensure that the called packages must be installed before using.
+**Remarks**: Don't let any white lines at the end of R codes. **R\_compute\_param** will return the last variable of R file, this parameter can be a basic type or a list. Please ensure that the called packages must be installed before using.
 
 #### Example 4
 

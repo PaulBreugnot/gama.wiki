@@ -226,12 +226,12 @@ The Plan feature allows the modeler to define a plan for a BDI species, i.e. a s
 
   * **source**:  a species with a BDI architecture
   * **target**: -
-
+s
 #### Rule
 
 ![images/graphical_editor/rule.png](resources/images/graphicalEditor/rule.png)
 
-The Rule feature allows the modeler to define a rule for a BDI species, i.e. a function executed at each iteration to infer new desires or beliefs from the agent’s current beliefs and desires.
+The Rule feature allows the modeler to define a rule for a BDI species, i.e. a function executed at each iteration to infer new desires or beliefs from the agent's current beliefs and desires.
 
   * **source**:  a species with a BDI architecture
   * **target**: -
@@ -240,7 +240,7 @@ The Rule feature allows the modeler to define a rule for a BDI species, i.e. a f
 
 ![images/graphical_editor/perception.png](resources/images/graphicalEditor/perception.png)
 
-The Perception feature allows the modeler to define a perception for a BDI species, i.e. a function executed at each iteration that updates the agent’s Belief base according to the agent perception.
+The Perception feature allows the modeler to define a perception for a BDI species, i.e. a function executed at each iteration that updates the agent's Belief base according to the agent perception.
 
   * **source**:  a species with a BDI architecture
   * **target**: -
