@@ -46,7 +46,7 @@ The interface summarises all model parameters and the parameters given to the ex
 
 * **Environment and Population**: displays all the model parameters that should not be explored. Those parameters must be initialized with a fixed value when they are defined in the `experiment`.
 * **Parameters to explore**: the parameters to explore are the parameters defined in the experiment with a range of values (with `among` facet or `min`, `max` and `step` facets);
-* **Exploration method**: it summarises the Exploration method and the stop condition. For the exhaustive method, it also computes the parameter space. For other methods, it also displays the method parameters (e.g. mutation or crossover probability...). Finally, the best and the last fitnesses found are displayed (with the associated parameter set).
+* **Exploration method**: it displays information about the exploration method and the stop condition. It displays the size of the parameter space in the case of the exhaustive method, and different parameters (e.g. mutation or crossover probability...) for other methods. Finally, the best and the last fitnesses found are shown, along with the associated parameter set.
 
 The following interface with the same experiment as previously, with only one difference: the exploration method is [the `genetic` method](ExplorationMethods#genetic-algorithm).
 
