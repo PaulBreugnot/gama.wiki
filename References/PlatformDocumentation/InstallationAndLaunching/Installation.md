@@ -65,8 +65,8 @@ Note that the first launch of GAMA should be made in GUI mode (clicking on the i
 
 ![install in app store](resources/images/Installation/ubuntuinstall.png)
 
-1. You could be asked for the password
-1. Done, you can start GAMA from your computer now 
+4. You could be asked for the password
+4. Done, you can start GAMA from your computer now 
 
 ## System Requirements
 
