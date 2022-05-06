@@ -2021,7 +2021,7 @@ focus_on my_species(0);
 * **`from`** (any type): To specify the input data used to inform the generation process. Various data input can be used: 
 <ul>  <li>list of csv_file: can be aggregated or micro data</li>
   <li>matrix: describe the joint distribution of two attributes</li>
-  <li>genstar generator: a dedicated gaml type to enclose various genstar options all in one</li></ul>
+  <li>genstar generator: a dedicated gaml type to enclose various genstar options all in one</ul>
 * `species` (any type in [species, agent]), (omissible) : The species of the agents to be created.
 * `generator` (string): To specify the type of generator you want to use: as of now there is only DS (or DirectSampling) available
 * `number` (int): To specify the number of created agents interpreted as an int value. If facet is ommited or value is 0 or less, generator will treat data used in the 'from' facet as contingencies (i.e. a count of entities) and infer a number to generate (if distribution is used, then only one entity will be created 
