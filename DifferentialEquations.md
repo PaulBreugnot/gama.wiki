@@ -306,7 +306,9 @@ The following picture illustrates the result: the top subfigure shows the dynami
 
 ### Example of the influence of the integration step
 
-The `step` (of the `global`) and `step_size (of `solve) facets may have a huge influence on the results. `step_size` has an impact on the result accuracy. In addition, as mentioned previously, simulation and integration steps are synchronized: altering the `step` value, impact the integration.
+The `step` (of the `global`) and `step_size (of `solve) facets may have a huge influence on the results. `step_size` only has an impact on the result accuracy. The `step` facet changes the cycle duration and so the time scale and results in curves being horizontally scales.
+ In the following image, 
+ In addition, as mentioned previously, simulation and integration steps are synchronized: altering the `step` value, impact the integration.
 
 The following image illustrates this impact, by calling (with 3 different values of `step)`:
 ```
