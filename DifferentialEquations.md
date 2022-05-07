@@ -83,7 +83,7 @@ species userSI {
 
 This equation has to be defined in a species with `t`, `S` and `I` attributes. `beta` (and other similar parameters) can be defined either in the specific species (if it is specific to each agent) or in the `global` if it is a constant.
 
-Note: it is mandatory to declare the `t` attribute in the species. It is automatically updated using the `solve` statement and contains the time elapsed in the equation integration.
+Note: it is mandatory to declare a differenciation variable (here `t`) as an attribute in the species. It is automatically updated using the `solve` statement and contains the time elapsed in the equation integration.
 
 
 ## `solve` an ODE system
