@@ -4,13 +4,11 @@
 
 ODEs (Ordinary Differential Equations) models are often used in physics, chemistry, biology, ecology and epidemiology. They allow tracking continuous changes of a system, and offer the possibility of a mathematical analysis. The possibility to find a numerical solution (for a given Cauchy problem) of first order differential equations has been implemented in Gama.
 
-In population dynamics, systems of ODEs are used to describe the macroscopic evolution over time of a population, which is usually split into several compartments. The state of the population is described by the number of individuals in each compartment. Each equation of the ODE system describes the evolution of the number of individuals in a compartment. In such an approach individuals are not taken into account individually, with own features and behaviors. On the contrary, they are aggregated in a compartment and only the population density is considered.
+In population dynamics, systems of ODEs are used to describe the macroscopic evolution over time of a population, which is usually split into several compartments. The state of the population is described by the number of individuals in each compartment. Each equation of the ODE system describes the evolution of the number of individuals in a compartment. In such an approach, individuals are not taken into account individually, with own features and behaviors. On the contrary, they are aggregated and only the population density is considered.
 
-Compartmental models are widely use to represent the spread of a disease in a population, with a large variety of models derived from the classical Kermack-McKendrick model, often refered as the SIR model. More information about compartmental models in epidemiology can be found [here](https://en.wikipedia.org/wiki/Compartmental_models_in_epidemiology).
+Compartmental models are widely used to represent the spread of a disease in a population, with a large variety of models derived from the classical Kermack-McKendrick model, often referred to as the SIR model. More information about compartmental models in epidemiology can be found [here](https://en.wikipedia.org/wiki/Compartmental_models_in_epidemiology).
 
-In SIR class models, the population is split into 3 compartments or more: S (Susceptible), I (Infected), R (Recovered). In general, the ODE system cannot be analytically solved, i.e. it is not possible to find the equation describing the evolution of the number of S, I or R. But these systems can be numerically integrated to get the evolution. A numerical integration computes step after step the value of S, I and R. Several integration methods exist (e.g. Euler, Runge-Kutta...), each of them being a compromise between accuracy and computation time. The length of the integration step has also a huge impact on precision. These models are deterministic.
-
-This approach makes a lot of strong hypotheses. The model does not take into account space. The population is considered as infinite and homogeneously mixed so that any agent can interact with any other one.
+In SIR class models, the population is split into 3 (or more) compartments: S (Susceptible), I (Infected), R (Recovered). It is not usually possible to find an analytical solution of the ODE system, and an approximate solution has to be found, using various numerical schemes (such as Euler, Runge-Kutta, Dormand-Prince...)
 
 ## Example of a SIR model 
 
@@ -179,6 +177,9 @@ solve eqSI ;
 ```
 
 #### Integration method with the `method` facet
+
+each of them being a compromise between accuracy and computation time. The length of the integration step has also a huge impact on precision.
+
 
 Several integration methods can be used in the `method` facet. Here are the 3 most common ones:
 
