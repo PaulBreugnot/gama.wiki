@@ -36,6 +36,9 @@ one can obtain the evolution of the evolution of S, I and R over time, by integr
 
 ## Why and when can we use ODE in agent-based models?
 
+ODE models are often used when a system can be considered at a macro (population) level, i.e when the individual variability as little influence on dynamics at the aggregated level.
+
+
 These hypotheses are very strong and cannot be fulfilled in agent-based models. 
 
 But in some multi-scale models, some entities can be close. For example, if we want to implement a model describing the worldwide epidemic spread and the impact of air traffic on it, we cannot simulate the 7 billion people. But we can represent only cities with airports and airplanes as agents. In this case, cities are entities with a population of millions of inhabitants, that will not be spatially located. As we are only interested in the disease spread, we are only interested in the number of infected people in the cities (and susceptibles and recovered too). As a consequence, it appears particularly relevant to describe the evolution of the disease in the city using an ODE system.
