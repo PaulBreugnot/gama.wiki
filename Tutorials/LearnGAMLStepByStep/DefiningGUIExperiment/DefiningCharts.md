@@ -54,7 +54,8 @@ global {
 }
 
 experiment my_experiment type: gui {
-    output {
+   float minimum_cycle_duration <- 0.1;
+   output {
 	display "my_display" {
 	    chart "my_chart" type: pie {
 		data "numberA" value: numberA color: #red;
@@ -88,7 +89,7 @@ global {
 	create people number:15;    	
     }
     
-    reflex population_growth {
+    reflex population_growth when: length(people) < 50 {
     	create people number:1;
     }
 
@@ -105,13 +106,13 @@ species people {
 }
 
 experiment my_experiment type: gui {
+    float minimum_cycle_duration <- 0.1;
     output {
-		
-	display "my_display" {
-	    chart "my_chart" type: series {
-		datalist people collect (each.name) value:  people collect (each.energy) color: people collect (each.color) ;
-	    }
-	}
+    	display "my_display" {
+	   		chart "my_chart" type: series {
+				datalist people collect (each.name) value:  people collect (each.energy) color: people collect (each.color) ;
+		    }
+		}
     }
 }
 
@@ -142,12 +143,13 @@ global {
 }
 
 experiment my_experiment type: gui {
-    output {
+     float minimum_cycle_duration <- 0.1;
+     output {
 	display "my_display" {
-	    chart "my_chart" type: series {
-		data "numberA" value: numberA color: #red;
-		data "numberB" value: numberB color: #blue;
-	    }
+		chart "my_chart" type: series {
+			data "numberA" value: numberA color: #red;
+			data "numberB" value: numberB color: #blue;
+		}
 	}
     }
 }
@@ -178,6 +180,7 @@ species people {
 }
 
 experiment my_experiment type: gui {
+    float minimum_cycle_duration <- 0.1;
     output {
         display "my_display" {
 	    chart "my_chart" type: histogram {
@@ -219,6 +222,7 @@ global {
 }
 
 experiment my_experiment type: gui {
+    float minimum_cycle_duration <- 0.1;
     output {
 	display "my_display" {
 	    chart "my_chart" type: radar background: #white axes:#black {
@@ -339,6 +343,7 @@ species people {
 }
 
 experiment my_experiment type: gui {
+    float minimum_cycle_duration <- 0.1;
     output {
 	display "chart age" {
 	    chart "age" type: box_whisker 
@@ -372,6 +377,7 @@ Just as a box plot, drawing error values around a value, allows the user to visu
 In this example, we plot the average age of agents in the population, with the minimum and maximum value. Here is only the experiment code related to the model shown in [the previous parts](#heatmap).
 ```
 experiment my_experiment type: gui {
+    float minimum_cycle_duration <- 0.1;
     output {
 	display "my_display" {
 	    chart "my_chart" type: series {
