@@ -43,9 +43,10 @@ Each display provides several buttons to manipulate the display (from left to ri
 
 In addition to these commands, the contextual menu on the display provides three more commands (in "Presentation"):
 
-* **Toggle side controls**, display/hide a left-side control pane.
+
 * **Toggle overlay**: display/hide a semi-transparent toolbar on the bottom of the display, showing the coordinates of the mouse, the zoom, the number of fps (frame per second) of the simulation, and a scale (taking into account the zoom level).
 * **Toggle toolbar**: display/hide the toolbar on the top of the display.
+* **Background**: Change the background color.
 
 
 The _Toggle side controls_ button opens a side panel in the display allowing the modeler to configure:
