@@ -1,13 +1,8 @@
-# Calling R
-
+# Calling R from GAMA models
 
 ## Introduction
 
-
-
 R language is one of powerful data mining tools, and its community is very large in the world (See the website: http://www.r-project.org/). Adding the R language into GAMA is our strong endeavors to accelerate many statistical, data mining tools into GAMA.
-
-RCaller 2.0 package (Website: http://code.google.com/p/rcaller/) is used for GAMA 1.6.1.
 
 
 ## Table of contents 
@@ -23,33 +18,80 @@ RCaller 2.0 package (Website: http://code.google.com/p/rcaller/) is used for GAM
 		* [Output](#output)
 			* [Example 3](#example-3)
 			* [RandomForest.R file](#randomforestr-file)
-* [Load the package:](#load-the-package)
-* [Read data from iris:](#read-data-from-iris)
-* [Build the decision tree:](#build-the-decision-tree)
-* [Build the random forest of 50 decision trees:](#build-the-random-forest-of-50-decision-trees)
-* [Predict the acceptance of test set:](#predict-the-acceptance-of-test-set)
-* [Calculate the accuracy:](#calculate-the-accuracy)
-	* [Output](#output)
-	* [Calling R codes from a text file (.R, .txt) WITH the parameters](#calling-r-codes-from-a-text-file-r-txt-with-the-parameters)
-		* [Example 4](#example-4)
-		* [Mean.R file](#meanr-file)
-	* [Output](#output)
-		* [Example 5](#example-5)
-		* [AddParam.R file](#addparamr-file)
-		* [Output](#output)
-
 
 
 
 ## Configuration in GAMA
 
-1) Install R language into your computer.
+1. Install R on your computer: please refer to the R official website (https://www.r-project.org/)[https://www.r-project.org/], or to RStudio if you want in addition a nice IDE (https://www.rstudio.com/)[ttps://www.rstudio.com/].
 
-2) In GAMA, select menu option: **Edit/Preferences**.
+2. Before running this model, you should install the rJava library in R. In the R (RStudio) console, write:
+`install.packages("rJava")` to install the library. To check that the install is correct, you load the library using `library(rJava)` (in the R console). If no error message appears, it means the installation is correct.
 
-3) In "**Config RScript's path**", browse to your "**Rscript**" file (R language installed in your system).
+3. Note on **MacOSX**, in case of troubles in recent versions of MacOXS, you should first write in a terminal:
+```
+R CMD javareconf
+sudo ln -f -s $(/usr/libexec/java_home)/jre/lib/server/libjvm.dylib /usr/local/lib
+```
 
-**Notes**: Ensure that install.packages("Runiversal") is already applied in R environment.
+4. You need to Configure the Environment Variable `R_HOME` (the procedure depends on your OS).
+    * **On Windows**,
+    * **On Linux**,    
+    * **On macOS**, you need to create (or update) the file `environment.plist` in the folder: `~/Library/LaunchAgents/` (for the current user, note that this folder is a hidden folder) or in `/Library/LaunchAgents/` (for all users)
+It should look like:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>Label</key>
+    <string>my.startup</string>
+    <key>ProgramArguments</key>
+    <array>
+      <string>sh</string>
+      <string>-c</string>
+      <string> launchctl setenv R_HOME /Library/Frameworks/R.framework/Resources/ </string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+  </dict>
+</plist>
+```
+
+
+5. From GAMA 1.8.2, you need to specify the path to the R connector library in the GAMA launching arguments.
+To this purpose, you need to add to either (1) the `GAMA.ini` file if you use the release version of GAMA, or (2) the launching configuration (if you use the source code version) the following line: (replace `PATH_TO_R` by the path to R, i.e. the value in `$R_HOME`):
+    * **on macOS**:      -Djava.library.path=PATH_TO_R/library/rJava/jri/rlibjri.jnilib
+    * **on Windows**:  -Djava.library.path=PATH_TO_R/library/rJava/jri/jri.dll
+    * **on Linux**:   -Djava.library.path=PATH_TO_R/library/rJava/jri/libjri.so
+
+As an example, under macOS, you need to add:
+```
+-Djava.library.path=/Library/Frameworks/R.framework/Resources/library/rJava/jri/
+```
+
+## Calling R from GAML
+
+### Before computation
+
+Any agent aiming at using R to some computation needs to by provided with the `RSkill`.
+
+Before calling any computation, this agent needs to start a connection with the R software.
+
+As an example, if we want  that the `global` agent can use R, we need to have the following minimal model:
+
+```
+global skills: [RSkill] {
+   init {
+      do startR;
+   }
+}
+```
+
+### Compute
+
+
+
 
 
 
