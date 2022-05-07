@@ -2,23 +2,20 @@
 
 ## Introduction
 
-R language is one of powerful data mining tools, and its community is very large in the world (See the website: http://www.r-project.org/). Adding the R language into GAMA is our strong endeavors to accelerate many statistical, data mining tools into GAMA.
+R language is one of powerful data mining tools, and its community is very large in the world (See the website: http://www.r-project.org/). Adding the R language into GAMA is our strong endeavor to accelerate many statistical, data mining tools into GAMA.
 
 
 ## Table of contents 
 
 * [Introduction](#introduction)
-	* [Configuration in GAMA](#configuration-in-gama)
-	* [Calling R from GAML](#calling-r-from-gaml)
-		* [Calling the built-in operators](#calling-the-built-in-operators)
-			* [Example 1](#example-1)
-		* [Calling R codes from a text file (.txt) WITHOUT the parameters](#calling-r-codes-from-a-text-file-txt-without-the-parameters)
-			* [Example 2](#example-2)
-			* [Correlation.R file](#correlationr-file)
-		* [Output](#output)
-			* [Example 3](#example-3)
-			* [RandomForest.R file](#randomforestr-file)
-
+* [Configuration in GAMA](#configuration-in-gama)
+* [Calling R from GAML](#calling-r-from-gaml)
+    * [Before computation](#before-computation)
+    * [Computation](#computation)
+        * [Evaluate an R expression](#evaluate-an-r-expression)
+        * [Evaluate an R script](#evaluate-an-r-script)
+        * [Convert GAMA object to R object](#convert-gama-object-to-r-object)
+        * [Convert a species to a dataframe](#convert-a-species-to-a-dataframe)
 
 
 ## Configuration in GAMA
@@ -74,7 +71,7 @@ As an example, under macOS, you need to add:
 
 ### Before computation
 
-Any agent aiming at using R to some computation needs to by provided with the `RSkill`.
+Any agent aiming at using R for some computation needs to be provided with the `RSkill`.
 
 Before calling any computation, this agent needs to start a connection with the R software.
 
@@ -88,205 +85,87 @@ global skills: [RSkill] {
 }
 ```
 
-### Compute
+### Computation
 
+#### Evaluate an R expression
 
+The `R_eval` operator can be used to evaluate any R expression. It can  also be used to initialize a variable or call any function. It can return any data type  (depending on the R output).
+As in an R session, the various evaluations are dependent on the previous ones.
 
-
-
-
-
-
-## Calling R from GAML
-
-### Calling the built-in operators
-
-#### Example 1
+Example:
 
 ```
-model CallingR
-
-global {
-	list X <- [2, 3, 1];
-	list Y <- [2, 12, 4]; 
-
-	list result;
+global skills: [RSkill] {
 	
 	init{
-		write corR(X, Y); // -> 0.755928946018454
-		write meanR(X); // -> 2.0
+		do startR;
+		
+		write R_eval("x<-1");
+		write R_eval("rnorm(50,0,5)");
 	}
-}
-```
-
-
-### Calling R codes from a text file (**.R,**.txt) WITHOUT the parameters
-
-Using **R\_compute(String RFile)** operator. This operator DOESN'T ALLOW to add any parameters form the GAML code. All inputs is directly added into the R codes.
-**Remarks**: Don't let any white lines at the end of R codes. **R\_compute** will return the last variable of R file, this parameter can be a basic type or a list.  Please ensure that the called packages must be installed before using.
-
-#### Example 2 
-```
-model CallingR
-
-global
-{
-	list result;
-
-	init{
-		result <- R_compute("C:/YourPath/Correlation.R");
-		write result at 0;
-	}
-}
-```
-Above syntax is deprecated, use following syntax with R_file instead of R_compute:
-
-```
-model CallingR
-
-global
-{
-	file result;
-
-	init{
-		result <- R_file("C:/YourPath/Correlation.R");
-		write result.contents;
-	}
-}
-```
-#### Correlation.R file
-```
-x <- c(1, 2, 3)
-
-y <- c(1, 2, 4)
-
-result <- cor(x, y, method = "pearson")
-```
-
-### Output
-
-`result::[0.981980506061966]`
-
-
-#### Example 3
-```
-model CallingR
-
-global
-{
-	list result;
-
-	init{
-		result <- R_compute("C:/YourPath/RandomForest.R");
-
-		write result at 0;
-	}
-}
-```
-
-#### RandomForest.R file
-
-```
-# Load the package:
-
-library(randomForest)
-
-# Read data from iris:
-
-data(iris)
-
-nrow<-length(iris[,1])
-
-ncol<-length(iris[1,])
-
-idx<-sample(nrow,replace=FALSE)
-
-trainrow<-round(2*nrow/3)
-
-trainset<-iris[idx[1:trainrow],]
-
-# Build the decision tree:
-
-trainset<-iris[idx[1:trainrow],]
-
-testset<-iris[idx[(trainrow+1):nrow],]
-
-# Build the random forest of 50 decision trees:
-
-model<-randomForest(x= trainset[,-ncol], y= trainset[,ncol], mtry=3, ntree=50)
-
-# Predict the acceptance of test set: 
-
-pred<-predict(model, testset[,-ncol], type="class")
-
-# Calculate the accuracy:
-
-acc<-sum(pred==testset[, ncol])/(nrow-trainrow)
-```
-
-#### Output
-
-`acc::[0.98]`
-
-### Calling R codes from a text file (.R, .txt) WITH the parameters
-
-Using **R\_compute\_param(String RFile, List vectorParam)** operator. This operator ALLOWS to add the parameters from the GAML code.
-
-**Remarks**: Don't let any white lines at the end of R codes. **R\_compute\_param** will return the last variable of R file, this parameter can be a basic type or a list. Please ensure that the called packages must be installed before using.
-
-#### Example 4
-
-```
-model CallingR
-
-global
-{
-	list X <- [2, 3, 1];
-	list result;
-
-	init{
-		result <- R_compute_param("C:/YourPath/Mean.R", X);
-		write result at 0;
-	}
-}
-```
-
-#### Mean.R file
-
-`result <- mean(vectorParam)`
-
-### Output
-
-`result::[3.33333333333333]`
-
-#### Example 5
-
-```
-model CallingR
-
-global {
-	list X <- [2, 3, 1];
-	list result;
 	
-        init{
-		result <- R_compute_param("C:/YourPath/AddParam.R", X);
-		write result at 0;
+}
+```
+
+#### Evaluate an R script
+
+To evaluate an R script, stored in a (text) file, open the file and execute each of its lines.
+```
+global skills:[RSkill]{
+	file Rcode <- text_file("../includes/rScript.txt");
+	
+	init{
+		do startR;
+
+		// Loop that takes each line of the R script and execute it.
+	 	loop s over: Rcode.contents{
+			unknown a <- R_eval(s);
+			write "R>"+s;
+			write a;
+		}
+	}	
+}
+```
+
+#### Convert GAMA object to R object
+
+To use GAMA complex objects into R functions, we need to transform them using the `to_R_data` operator: it transforms any GAMA object into a R object.
+
+```
+global skills:[RSkill] {
+	init {
+		do startR();
+		
+		string s2 <- "s2";
+		list<int> numlist <- [1,2,3,4]; 
+
+  		write R_eval("numlist = " + to_R_data(numlist));
 	}
 }
 ```
 
-#### AddParam.R file
 
-`v1 <- vectorParam[1]`
+#### Convert a species to a dataframe
 
-`v2<-vectorParam[2]`
+Dataframe is a powerful R data type allowing to ease data manipulation...
+Dataframe wan of course be defined at hand using R commands. But GAML provides the `to_R_dataframe` operator to directly transform a species of agents into a dataframe for future analysis.
 
-`v3<-vectorParam[3]`
+```
+global skills: [RSkill] {
+	
+	init{
+		do startR();
+		
+		create people number: 10;
+		
+		do R_eval("df<-" + to_R_dataframe(people));
+		write R_eval("df");
+		write R_eval("df$flipCoin");	
+	}
+}
 
-`result<-v1+v2+v3`
+species people {
+	bool flipCoin <- flip(0.5);
+}
+``` 
 
-#### Output
-
-`result::[10]`
-
-[//]: # (endConcept|call_r)
