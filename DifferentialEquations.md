@@ -83,7 +83,7 @@ species userSI {
 
 This equation has to be defined in a species with `t`, `S` and `I` attributes. `beta` (and other similar parameters) can be defined either in the specific species (if it is specific to each agent) or in the `global` if it is a constant.
 
-Once the equation or system of equations has been defined, it is necessary to call a `solve` statement to solve it and get a numerical solution ([see below](## `solve` an equation)). After the call to `solve`, the value of the attributes used in the equations (`S` and `I`) with the value obtained from the equations at the time of the cycle.
+Once the equation or system of equations has been defined, it is necessary to call a `solve` statement to solve it and get a numerical solution ([see below](#solve-an-equation)). After the call to `solve`, the value of the attributes used in the equations (`S` and `I`) is updated with the value obtained by integrating the system between the start time end and end time of the cycle.
 
 Note: it is mandatory to declare the `t` attribute. It is automatically updated using the `solve` statement and contains the time elapsed in the equation integration.
 
