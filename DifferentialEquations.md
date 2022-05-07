@@ -283,6 +283,27 @@ We can use `S[]`, `I[]`, `R[]` and `t[]` to access the list of intermediate vari
 
 Note that the current value of a variable, i.e. `S`, equals to the last value of the list `S[]`: `S` = `last(S[])`.
 
+Accessing the intermediate values can be useful to provide smooth continuous charts. A way to do so is to provide the display with the full list of integration times and values, such as:
+
+```
+experiment continuous_display type: gui {
+	output {	
+		display display_charts axes: false{
+			chart 'SIR' type: series x_serie: first(agent_with_SIR_dynamic).t[] y_range: {0,1000} background: #white {
+				data "S" value: first(agent_with_SIR_dynamic).S[] color: #green marker: false;
+				data "I" value: first(agent_with_SIR_dynamic).I[] color: #red marker: false;
+				data "R" value: first(agent_with_SIR_dynamic).R[] color: #blue marker: false;
+			}
+		}
+	}
+}
+```
+The following picture illustrates the result: the top subfigure shows the dynamics with discrete visualization and the bottom one the continuous curves.
+
+![image](https://user-images.githubusercontent.com/18676913/167254903-a4f439f2-7474-4759-84f6-40381e900ccb.png)
+
+
+
 ### Example of the influence of the integration step
 
 The `step` (of the `global`) and `step_size (of `solve) facets may have a huge influence on the results. `step_size` has an impact on the result accuracy. In addition, as mentioned previously, simulation and integration steps are synchronized: altering the `step` value, impact the integration.
