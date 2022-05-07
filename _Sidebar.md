@@ -78,9 +78,10 @@
 11. [Using network](UsingNetwork)
 12. [Headless mode](Headless-mode-for-dummies)
 13. [Writing Unit Tests](Writing_Tests)
-  1. [Calling R](CallingR)
-  2. [Using Graphical Editor](G__GraphicalEditor)
-  3. [Using Git from GAMA](Using_Git)
+14. [Going further with extensions](using-extensions)
+    1. [Calling R](CallingR)
+    2. [Using Graphical Editor](G__GraphicalEditor)
+    3. [Using Git from GAMA](Using_Git)
 14. [Known Issues](KnownIssues)
 
 ## [GAML References](GamlReference)
