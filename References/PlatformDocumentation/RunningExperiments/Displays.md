@@ -49,14 +49,6 @@ In addition to these commands, the contextual menu on the display provides three
 * **Background**: Change the background color.
 
 
-The _Toggle side controls_ button opens a side panel in the display allowing the modeler to configure:
-
-* **General** properties of the display: background and highlight colors, a button to activate/deactivate the antialiasing option and the Zoom rate.
-* For each **layer** of the display, we can configure its visibility, transparency, position, and size of the layer. For grid layers, we can also show/hide grids. For species layers, we can also configure the displayed aspect. For text layers, we can choose the expression displayed with the color and the font. For the grid layers, we can choose to show or not the grid lines.
-
-![Sidebar and overlay bottom bar available in any display.](resources/images/runningExperiments/displays_sidebar-overlay.png)
-
-
 When the View is displayed in **fullscreen mode**, the toolbar is now located in the bottom of the View and contain in addition to the previously detailed toolbar, the toggle side-control, and overlay controls and [controls of the experiment (run, pause, step...)](MenusAndCommands).
 
 ![Toolbar in a fullscreen mode display.](resources/images/runningExperiments/displays_fullscreen_toolbar.png)
