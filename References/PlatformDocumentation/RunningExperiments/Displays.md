@@ -60,16 +60,10 @@ The OpenGL displays displaying any kind of content can be manipulated via the mo
   * same behaviors with left-click, right-click and wheel than in the Java2D displays.
   * `command` pressed (on Mac OS) or `Ctrl` (on Windows and Linux) + `Left-Click` pressed + mouse move: it controls the camera and modify its location/target/orientation.  
 
-<img src="resources/images/runningExperiments/displays_opengl_sidebar.png" alt="The sidebar of OpenGL displays provides additional options and controls." width="500">
+Any OpenGL display has the same menu and buttons as the classical Java2D displays. Nevertheless, the sidebar provides more options to manage camera and other options related to OpenGL displays management.
 
-Any OpenGL display has the same menu and buttons as the classical Java2D displays. Nevertheless, the sidebar provides more options to manage camera, keystones and other options related to OpenGL displays management:
+![Opengl display.](resources/images/runningExperiments/displays_opengl.png)
 
-
-
-![Main characteristics of the OpenGL camera in GAMA.](resources/images/runningExperiments/displays_opengl_camera.png)
-<img src="resources/images/runningExperiments/displays_opengl_camera.png" alt="Main characteristics of the OpenGL camera in GAMA" width="500">
-
-![Main characteristics of the OpenGL camera in GAMA.](resources/images/runningExperiments/displays_opengl_options.png)
 
 * **Keystone**: the keystone allows to modify the location of the 4 corner points of the environment bounding box. This is really important when the simulation is projected on a screen or a 3D map as the projector can introduce some image distortions.
   * A **Copy as facet** button can also be clicked to save the values of the keystone configuration in the clipboard encoded in **a GAML facet**. This can then be [pasted in the `display` of your model](Defining3DDisplays) to reuse this configuration at the next experiment run.
