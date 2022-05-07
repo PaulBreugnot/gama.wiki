@@ -1655,15 +1655,15 @@ In an FSM architecture, `enter` introduces a sequence of statements to execute u
 ### equation 
 #### Facets 
   
-* **`name`** (an identifier), (omissible) : the equation identifier
-* `params` (list): the list of parameters used in predefined equation systems
-* `simultaneously` (list): a list of species containing a system of equations (all systems will be solved simultaneously)
+* **`name`** (an identifier), (omissible) : the Ordinary Differential Equations (ODE) system identifier
+* `params` (list): the list of parameters used in predefined equations systems
+* `simultaneously` (list): a list of species containing a part of the differential equations system (all equations of a same system will be solved simultaneously)
 * `type` (an identifier), takes values in: {SI, SIS, SIR, SIRS, SEIR, LV}: the choice of one among classical models (SI, SIS, SIR, SIRS, SEIR, LV)
 * `vars` (list): the list of variables used in predefined equation systems 
  	
 #### Definition
 
-The equation statement is used to create an equation system from several single equations.
+The equation statement is used to create an Ordinary Differential Equations (ODE) system from several single equations.
 
 #### Usages
 
