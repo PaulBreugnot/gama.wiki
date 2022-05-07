@@ -64,23 +64,10 @@ The OpenGL displays displaying any kind of content can be manipulated via the mo
 
 Any OpenGL display has the same menu and buttons as the classical Java2D displays. Nevertheless, the sidebar provides more options to manage camera, keystones and other options related to OpenGL displays management:
 
-* **General**: the General panes contains some common controls with the java2D displays (antialiasing, background and highlight color, and the zoom rate). But it adds the 2 following options:
-  * **Z-axis rotation**: it sets a rotation angle around the Z-axis of all the agents displayed. 
-  * **Continuous rotation**: (false by default), when it is set to true, all the agents of the current display will rotate continuously and automatically around the Z-axis. The value in the **Z-axis rotation** field will be used as the rotation speed around the axis.
-* **Camera**:
-  * **FreeFly Camera**: switch between cameras, the default camera is the **Arcball** one.
-  * **Lock Camera**: when set to true, it prevents the user from altering the camera position, target or orientation.
-  * **Preset Camera**: this option allows the user to select a given camera configuration among a set of built-in ones. As an example, the **From top** preset will set the camera above the simulation environment and set its orientation to its center.
-  * **Position**, **Target** and **Orientation** will set very precisely the camera configuration: _Position_ is the location coordinates of the camera, _Target_ is the point the camera is looking at and _Orientation_ is a rotation vector around the X-axis of the camera (see image below inspired by the [OpenGL tutorial](https://learnopengl.com/Getting-started/Camera).
-  * A **Copy as facet** button can also be clicked to save the values of the camera configuration in the clipboard encoded in **a GAML facet**. This can then be [pasted in the `display` of your model](Defining3DDisplays) to reuse this camera configuration at the next experiment run.
+
 
 ![Main characteristics of the OpenGL camera in GAMA.](resources/images/runningExperiments/displays_opengl_camera.png)
 <img src="resources/images/runningExperiments/displays_opengl_camera.png" alt="Main characteristics of the OpenGL camera in GAMA" width="500">
-
-* **OpenGL**: this pane provides several options in terms of visualization that are allowed by the OpenGL technology (image below illustrates the following two options).
-  * **View as wireframe**: display all the agents with only the wireframe of their aspect.
-  * **Split layers**: each layer of the current display will be displayed at a different elevation.
-  * **Split distance**: set the distance between 2 layers when they are split.
 
 ![Main characteristics of the OpenGL camera in GAMA.](resources/images/runningExperiments/displays_opengl_options.png)
 
