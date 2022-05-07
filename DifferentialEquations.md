@@ -44,7 +44,9 @@ It is relevant to use ODE in agent-based models in several cases:
 
 * Some processes may be easier to manipulate at the aggregated level, for several reasons: 1) a global description of a system may turn sometimes more informative than a detailed one, 2) a detailed description may require to fit too many parameters for which there is no sufficient data, in that case it is easier to fit a global model with less parameters, and 3) when one wants to keep a low number of parameters, in order to avoid overfitting or to optimize [Akaike Information Criterion](https://en.wikipedia.org/wiki/Akaike_information_criterion).
 
-* Some systems are better described with a continuous dynamics than with a discrete one. This is the case for many physical or biological systems (physics laws, biological processes such as respiration or cell growth). Coupling ABM and ODE model allow considering individual/discrete processes along with continuous processes.
+* Some systems are better described with a continuous dynamics than with a discrete one. This is the case for many physical or biological systems (physics laws such as gravity or water dynamics, biological processes such as respiration or cell growth). Coupling ABM and ODE model allow considering individual/discrete processes along with continuous processes.
+
+* Some models already exist in an ODE version, and could be coupled to another model in Gama without having to rewrite an Agent-Based version of the model.
 
 ## Use of ODE in a GAML model
 
@@ -54,6 +56,8 @@ As a consequence, the GAML language has been increased by two main concepts (as 
 
 * equations can be written with the `equation` statement. An `equation` block is composed of a set of `diff` statement describing the evolution of species attributes.
 * an equation can be numerically integrated using the `solve` statement
+
+Additionnally, Gama provides an intuitive and natural framework to build ODE models, since an ODE system may be split among several entities. For example, if there are three species (resp. agent) involved in a common dynamics, it is possible to declare each equation inside the corresponding species (resp. agent) definition. Some examples are shown below.
 
 ## `equation`
 
