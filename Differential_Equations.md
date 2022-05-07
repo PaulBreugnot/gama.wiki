@@ -1,8 +1,4 @@
-[//]: # (startConcept|equation)
-[//]: # (keyword|concept_equation)
 # Using Differential Equations
-
-[//]: # (endConcept|concept_math)
 
 ## Introduction
 
