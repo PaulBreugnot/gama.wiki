@@ -1,6 +1,6 @@
 [//]: # (startConcept|equation)
 [//]: # (keyword|concept_equation)
-# Using Equations
+# Using Differential Equations
 
 [//]: # (endConcept|concept_math)
 
