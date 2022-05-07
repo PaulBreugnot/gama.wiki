@@ -1,4 +1,4 @@
-# Editing Headless mode for dummies
+# Headless mode
 
 
 ## Overview
@@ -116,9 +116,9 @@ Simulation `id` is a string. Don't introduce weird symbols into it.
 
 `sourcePath` is the relative (or absolute) path to the model file you want to execute headlessly.
 
-Here we want to execute the [fourth model of the Predator Prey tutorial suite](PredatorPrey_step4), located in `~/GAMA/plugins/msi.gama.models_1.7.0.XXXXXXXXXXXX/models/Tutorials/Predator Prey/models` (with XXXXXXXXXXXX replaced by the number of the release you downloaded)
-  
-So we set sourcePath="../plugins/msi.gama.models_1.7.0.201702260518/models/Tutorials/Predator Prey/models/Model 07.gaml"  (Remember that the headless script is located in `~/GAMA/headless/`)
+Here we want to execute the [third model of the Predator Prey tutorial suite](https://github.com/gama-platform/gama/wiki/PredatorPrey_step3), located in `~/GAMA/plugins/msi.gama.models_1.8.2/models/Tutorials/Predator Prey/models`
+
+So we set sourcePath="../plugins/msi.gama.models_1.8.2/models/Tutorials/Predator Prey/models/Model 03.gaml"  (Remember that the headless script is located in `~/GAMA/headless/`)
  
 Depending on the directory you want to run the `gama-headless.sh` script, sourcePath must me modified accordingly.
 Another workaround for shell more advanced users is to define a  `$GAMA_PATH`, `$MODEL_PATH` and `$OUPUT_PATH` in `gama-headless.sh` script.
@@ -152,7 +152,7 @@ In our case there is only one, called `prey_predator` and  it looks like this :
 
 So we are now able to constitute the entire Simulation tag: 
 
-`<Simulation id="2" sourcePath="~/GAMA/plugins/msi.gama.models_1.7.0.201702260518/models/Tutorials/Predator Prey/models/Model 01.gaml" finalStep="1000" experiment="prey_predator">`
+`<Simulation id="2" sourcePath="~/GAMA/plugins/msi.gama.models_1.8.2/models/Tutorials/Predator Prey/models/Model 03.gaml" finalStep="1000" experiment="prey_predator">`
 	
 
 N.B. the numbers after `msi.gama.models` (the number of your GAMA release actually) have to be adapted to your own release of GAMA number.
@@ -212,7 +212,7 @@ Our new version of the experiment file is ready :
 
 <?xml version="1.0" encoding="UTF-8"?>
 <Experiment_plan>
-	<Simulation id="2" sourcePath="/absolute/path/to/your/model/file/Model 04.gaml" finalStep="1000" experiment="prey_predator">
+	<Simulation id="2" sourcePath="/absolute/path/to/your/model/file/Model 03.gaml" finalStep="1000" experiment="prey_predator">
 		<Parameters>
 			<Parameter name="Initial number of preys: " type="INT" value="621" />
 			<Parameter name="Prey max energy: " type="FLOAT" value="1.0" />
@@ -246,33 +246,35 @@ And replace paths by the location of your ExperimentFile and output directory
 
 You should obtain the following output in the terminal : 
 
-
-	******************************************************************
-	* GAMA version 1.7.0 V7                                          *
-	* http://gama-platform.org                                       *
-	* (c) 2007-2016 UMI 209 UMMISCO IRD/UPMC & Partners              *
-	******************************************************************
-	>GAMA plugin loaded in 2927 ms: 	msi.gama.core
-	>GAMA plugin loaded in 67 ms: 	ummisco.gama.network
-	>GAMA plugin loaded in 56 ms: 	simtools.gaml.extensions.traffic
-	>GAMA plugin loaded in 75 ms: 	simtools.gaml.extensions.physics
-	>GAMA plugin loaded in 1 ms: 	irit.gaml.extensions.test
-	>GAMA plugin loaded in 75 ms: 	ummisco.gaml.extensions.maths
-	>GAMA plugin loaded in 47 ms: 	msi.gaml.extensions.fipa
-	>GAMA plugin loaded in 92 ms: 	ummisco.gama.serialize
-	>GAMA plugin loaded in 49 ms: 	irit.gaml.extensions.database
-	>GAMA plugin loaded in 2 ms: 	msi.gama.lang.gaml
-	>GAMA plugin loaded in 1 ms: 	msi.gama.headless
-	>GAMA plugin loaded in 103 ms: 	ummisco.gama.java2d
-	>GAMA plugin loaded in 189 ms: 	msi.gaml.architecture.simplebdi
-	>GAMA plugin loaded in 129 ms: 	ummisco.gama.opengl
-	>GAMA building GAML artefacts>GAMA total load time 4502 ms.
-	 in 714 ms
-	cpus :8
-	Simulation is running...
-	....................................................................................................
-	Simulation duration: 7089ms
-
+```
+******************************************************************
+* GAMA version 1.8.2                                             *
+* http://gama-platform.org                                       *
+* (c) 2007-2021 UMI 209 UMMISCO IRD/SU & Partners                *
+******************************************************************
+> GAMA: version 1.8.2                         loading on____ linux 4.4.0-19041-Microsoft, x86_64, JDK 17.0.1
+> JAI : ImageIO extensions                    loaded for____ |jpg|tiff|bmp|gif|arx|tf8|TF8|png|ppm|jp2|asc|tif|TIF|TIFF|btf|BTF|pgm|jpeg|wbmp|pbm
+> GAMA: msi.gama.core                         loaded in_____ 5231ms
+> GAMA: ummisco.gama.java2d                   loaded in_____ 2ms
+> GAMA: simtools.gaml.extensions.physics      loaded in_____ 43ms
+> GAMA: ummisco.gama.network                  loaded in_____ 8ms
+> GAMA: simtools.gaml.extensions.traffic      loaded in_____ 61ms
+> GAMA: msi.gama.headless                     loaded in_____ 4ms
+> GAMA: ummisco.gama.serialize                loaded in_____ 4ms
+> GAMA: espacedev.gaml.extensions.genstar     loaded in_____ 7ms
+> GAMA: msi.gaml.architecture.simplebdi       loaded in_____ 62ms
+> GAMA: ummisco.gama.opengl                   loaded in_____ 9ms
+> GAMA: femto_st.gama.mpi                     loaded in_____ 14ms
+> GAMA: irit.gaml.extensions.database         loaded in_____ 94ms
+> GAMA: msi.gaml.extensions.fipa              loaded in_____ 11ms
+> GAMA: miat.gaml.extension.pedestrian        loaded in_____ 16ms
+> GAMA: ummisco.gaml.extensions.maths         loaded in_____ 472ms
+> GAMA: msi.gama.lang.gaml                    loaded in_____ 3ms
+> GAMA: ummisco.gaml.extensions.stats         loaded in_____ 71ms
+> GAMA: all plugins                           loaded in_____ 6312ms
+GAMA configuring and loading...
+> GAMA: GAML artefacts                        built in______ 46ms
+```
 
 	
 
