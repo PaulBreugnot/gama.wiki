@@ -37,7 +37,7 @@
 
 
 ## parallel_bdi
-compute the bdi architecture in parallel 
+compute the bdi architecture in parallel. This skill inherit all actions and variables from SimpleBdiArchitecture 
 
 ### Variables
 
@@ -52,7 +52,7 @@ compute the bdi architecture in parallel
 
 
 ## probabilistic_tasks
- 
+A control architecture, based on the concept of tasks, which are executed with a probability depending on their weight. This skill extends WeightedTasksArchitecture skills and have all his actions and variables 
 
 ### Variables
 
@@ -67,7 +67,7 @@ compute the bdi architecture in parallel
 
 
 ## reflex
- 
+Represents the default behavioral architecture attached to species of agents if none is specified. This skills extends AbstractArchitecture and have all his actions and variables 
 
 ### Variables
 
@@ -912,7 +912,7 @@ replace the old predicate by the new one.
 
 
 ## sorted_tasks
- 
+A control architecture, based on the concept of tasks, which are executed in an order defined by their weight. This skill extends the WeightedTasksArchitecture skill and take all his actions and variables 
 
 ### Variables
 
@@ -927,7 +927,7 @@ replace the old predicate by the new one.
 
 
 ## user_first
- 
+A control architecture, based on FSM, where the user is being given control before states / reflexes of the agent are executed. This skill extends the UserControlArchitecture skill and take all his actions and variables 
 
 ### Variables
 
@@ -942,7 +942,7 @@ replace the old predicate by the new one.
 
 
 ## user_last
- 
+A control architecture, based on FSM, where the user is being given control after states / reflexes of the agent are executed. This skill extends the UserControlArchitecture skill and take all his actions and variables 
 
 ### Variables
 
@@ -957,7 +957,7 @@ replace the old predicate by the new one.
 
 
 ## user_only
- 
+A control architecture, based on FSM, where the user is being given complete control of the agents. This skill extends the UserControlArchitecture skill and take all his actions and variables 
 
 ### Variables
 
@@ -972,7 +972,7 @@ replace the old predicate by the new one.
 
 
 ## weighted_tasks
- 
+The class WeightedTasksArchitecture. A simple architecture of competing tasks, where one can be active at a time. Weights of the tasks are computed every step and the chosen task is simply the one with the maximal weight 
 
 ### Variables
 
