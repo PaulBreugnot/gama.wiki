@@ -2,7 +2,7 @@
 
 
 
-Additional [built-in species](BuiltInSpecies) can be defined in Java in order to be used in GAML models. Additional attributes and actions can be defined. It could be very useful in order to define its behavior thanks to external libraries (e.g. [multi-criteria decision-making](OtherBuiltInSpecies), [database connection](https://github.com/gama-platform/gama/wiki/UsingDatabase)...).
+Additional [built-in species](BuiltInSpecies) can be defined in Java in order to be used in GAML models. Additional attributes and actions can be defined. It could be very useful in order to define its behavior thanks to external libraries (e.g. [database connection](https://github.com/gama-platform/gama/wiki/UsingDatabase)...).
 
 A new built-in species extends the `GamlAgent` class, which defines the basic GAML agents. As a consequence, new built-in species have all the attributes (`name`, `shape`, ...) and actions (`die`...) of [regular species](https://github.com/gama-platform/gama/wiki/RegularSpecies).
 
