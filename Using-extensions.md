@@ -9,11 +9,14 @@ For instructions to install these additional plugins, interested readers can ref
 The update site located at the address `http://updates.gama-platform.org/experimental` contains new plugins for GAMA mainly developed by the GAMA community ([its Github repository is available here](https://github.com/gama-platform/gama.experimental)). **As the name of the repository highlights it, these plugins are most of them still in development, before integration in the kernel of GAMA.**
 
 The following plugins have been tested and  are still supported:
-    * **RJava**: to connect GAMA en R
-    * **Argumentation feature**: to allow agents to reason on an argument system
-    * **Bayesian Network feature**: to use Bayesian Network to make decision
-    * **Fuzzy logic**: to use fuzzy logic model to make decision
-    * ****: 
+* **RJava**: to connect GAMA en R
+* **Weka**: to connect GAMA en Weka
+* **Matlab**: to connect GAMA en Matlab
+* **Argumentation feature**: to allow agents to reason on an argument system
+* **Bayesian Network feature**: to use Bayesian Network to make decision
+* **Fuzzy logic**: to use fuzzy logic model to make decision
+* **Launchpad**: 
+* ****: 
 
 ### `RJava` plugin
 
