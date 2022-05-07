@@ -2,8 +2,8 @@
 
 Last version of GAMA has introduced new features to save the state of a simulation at a given simulation cycle. This has two main applications:
 
-* The possibility to step forward and backward in a simulation,
-* The possibility to save the state of a simulation in a file and to restore a simulation from this file.
+* The possibility to save the state of a simulation
+* The possibility to restore a simulation from this file.
 * The possibility to go backward to an older state of a simulation.
 
 
