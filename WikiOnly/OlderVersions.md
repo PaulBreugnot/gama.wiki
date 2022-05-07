@@ -170,7 +170,7 @@ Key points:
 Documentation:
 
 * [Guidebook of GAMA 1.1](https://github.com/gama-platform/gama/wiki/resources/pdf/GAMAv11.pdf)
-* [Training session on GAMA 1.1 (Hanoi)](TrainingSessionHanoi2009)
+* [Training session on GAMA 1.1 (Hanoi)](https://github.com/gama-platform/gama/wiki/TrainingSession#introduction-to-the-gama-and-pams-platforms-ifi-2009)
 
 
 ![images/splash_1_1.png](resources/images/splashscreens/splash_1_1.png)
