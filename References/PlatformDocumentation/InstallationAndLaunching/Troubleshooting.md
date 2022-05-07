@@ -12,10 +12,6 @@ This page exposes some of the most common problems a user may encounter when run
         * [First launch of GAMA should be in GUI mode](#first-launch-of-gama-should-be-in-gui-mode)
     * [Memory problems](#memory-problems)
     * [Submitting an Issue](#submitting-an-issue)
-    * [Known issues](#known-issues)
-        * [Crash when using opengl on windows](#crash-when-using-opengl-on-windows)
-        * [Grid not displayed right using opengl](#grid-not-displayed-right-using-opengl)
-
 
 ## On Ubuntu (& Linux Systems)
 
@@ -83,16 +79,3 @@ To provide complete information about the status of your system at the time of t
 
 
 ![images/log_file.png](resources/images/installationAndLaunching/trouble_log_file.png)
-
-
-
-
-## Known issues
-
-### Crash when using openGL on Windows
-
-If you are using GAMA with Windows, and your video card is a Radeon AMD, then GAMA can crash while running a simulation using OpenGL. To avoid this issue, you have to disable your video card. This will slow down a bit the performances, but at least you will be able to run GAMA without those annoying crashes.
-
-To disable your video card, open the control panel, click on Hardware and Sound / Devices and Printers / Device manager, and then right click on your video card (as shown in the following image)
-
-![resources/images/recipes/disable_amd_radeon.png](resources/images/recipes/disable_amd_radeon.png)
