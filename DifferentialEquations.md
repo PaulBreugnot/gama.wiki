@@ -57,11 +57,11 @@ As a consequence, the GAML language has been increased by two main concepts (as 
 * equations can be written with the `equation` statement. An `equation` block is composed of a set of `diff` statement describing the evolution of species attributes.
 * an equation can be numerically integrated using the `solve` statement
 
-Additionnally, Gama provides an intuitive and natural framework to build ODE models, since an ODE system may be split among several entities. For example, if there are three species (resp. agent) involved in a common dynamics, it is possible to declare each equation inside the corresponding species (resp. agent) definition. an example is shown [below](### Split a system into several agents).
+Additionnally, Gama provides an intuitive, flexible and natural framework to build ODE models, since an ODE system may be split among several entities. For example, if there are three species (resp. agent) involved in a common dynamics, it is possible to declare each equation inside the corresponding species (resp. agent) definition. An example is shown [below](#Split-a-system-into-several-agents).
 
-## `equation`
+## Defining and solving an ODE system 
 
-### Defining an ODE system
+### Defining an ODE system with `equation`
 
 Defining a new ODE system needs to define a new `equation` block in a species. As an example, the following `eqSI` system describes the evolution of a population with 2 compartments (S and I) and the flow from S to I compartments: 
 
@@ -83,9 +83,21 @@ species userSI {
 
 This equation has to be defined in a species with `t`, `S` and `I` attributes. `beta` (and other similar parameters) can be defined either in the specific species (if it is specific to each agent) or in the `global` if it is a constant.
 
-Once the equation or system of equations has been defined, it is necessary to call a `solve` statement to solve it and get a numerical solution ([see below](#solve-an-equation)). After the call to `solve`, the value of the attributes used in the equations (`S` and `I`) is updated with the value obtained by integrating the system between the start time end and end time of the cycle.
-
 Note: it is mandatory to declare the `t` attribute. It is automatically updated using the `solve` statement and contains the time elapsed in the equation integration.
+
+
+## `solve` an ODE system
+
+Once the equation or system of equations has been defined, it is necessary to execute a `solve` statement inside a reflex in order to numerically integrate the ODE system. The reflex is executed at each cycle, and the values of the attributes used in the equations (`S` and `I` in the previous example) are updated with the values obtained by integrating the system between the start time end and end time of the current cycle.
+
+```
+reflex solving {
+    solve eqSI method: #rk4 step_size: h;
+}
+```
+Several numerical schemes are available to solve the ODE system.
+
+## Alternative ways to define an ODE system
 
 ### Using a built-in ODE system
 In order to ease the use of very classical ODE system, some built-in systems have been implemented in GAMA. For example, the previous SI system can be written as follows. Three additional facets are used to define the system:
@@ -97,6 +109,8 @@ In order to ease the use of very classical ODE system, some built-in systems hav
 ```
 equation eqBuiltInSI type: SI vars: [S,I,t] params: [N,beta] ;
 ```
+
+Again, it is necessary to call a `solve` statement to solve the ODE system and get a numerical solution ([see below](#solve-an-equation)).
 
 ### Split a system into several agents
 
@@ -166,23 +180,16 @@ The results are computed using the RK4 (Runge-Kutta 4) method with:
 ![SI-split-results.png](resources/images/multiParadigmModeling/SI-split-results.png)
 
 
-## `solve` an equation
-
-The `solve` statement has been added in order to integrate numerically the equation system. It should be executed into a `reflex`. At each simulation step, a step of the integration is executed, the length of the integration step is defined in the `step_size` facet. The `solve` statement will update the variables used in the equation system. The integration method (defined in `method`) can be chosen among the ones provided, e.g. Runge-Kutta 4 (which is very often a good choice of integration method in terms of accuracy).
-
-```
-reflex solving {
-    solve eqSI method: #rk4 step_size: h;
-}
-```
-With a bigger integration step, the integration will be faster but less accurate.
-
 
 ## More details
 
 ### Details about the `solve` statement
 
 The `solve` statement can have a huge set of facets (see (this page)[Statements#solve] for more details). The basic use of the `solve` statement requires only the equation identifier. By default, the integration method is Runge-Kutta 4 with an integration step of `1`, which means that at each simulation step the equation integration is made over 1 unit of time (which is implicitly defined by the system parameter value).
+
+At each simulation step, a step of the integration is executed, the length of the integration step is defined in the `step_size` facet. The `solve` statement will update the variables used in the equation system. The integration method (defined in `method`) can be chosen among the ones provided, e.g. Runge-Kutta 4 (which is very often a good choice of integration method in terms of accuracy).
+
+With a bigger integration step, the integration will be faster but less accurate.
 
 ``` 
 solve eqSI ;

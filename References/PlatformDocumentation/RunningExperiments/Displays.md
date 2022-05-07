@@ -34,6 +34,7 @@ Each display provides several buttons to manipulate the display (from left to ri
 * **Zoom to fit view**,
 * **Zoom out**,
 * **Take a snapshot**: take a snapshot saved as a png image in the `snapshots` folder of the model folder.
+* **Toggle antialias**: Antialising produces smoother outputs, but comes with a cost in terms of speed and memory used.
 * **Toggle fullscreen ESC**: when pressed, the current view will be displayed in fullscreen. To exit this mode, press `ESC` key.
 * **Browse through all displayed agents**: when pressed [a browse view will be open](InspectorsAndMonitors#agent-browser). Only the species displayed can be browsed.
 
