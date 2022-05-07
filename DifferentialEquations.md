@@ -12,15 +12,15 @@ In SIR class models, the population is split into 3 (or more) compartments: S (S
 
 ## Example of a SIR model 
 
-In the SIR model, the population is split into 3 compartments: S (Susceptible), I (Infected), R (Recovered). Susceptible individuals become infected (move from compartment S to I) at a rate proportional to the size of both S and I populations. People recover (are removed from compartment I) at a constant rate. This can be represented by the following Forrester diagram: boxes represent stocks (i.e. compartments) and arrows are flows. Arrows hold the rate of a compartment population flowing to another compartment.
+In the SIR model, the population is split into 3 compartments: S (Susceptible), I (Infected), R (Recovered). Susceptible individuals become infected (move from compartment S to I) at a rate proportional to the size of both S and I populations. People recover (are removed from compartment I) at a constant rate. This can be represented by the following Forrester diagram: boxes represent compartments and arrows are flows. Arrows hold the rate of a compartment population flowing to another compartment.
 
 ![SIR compartment representation.](resources/images/multiParadigmModeling/SIR-compartment.png)
 
-The corresponding ODE system contains one equation per stock. For example, the I compartment evolution is influenced by an inner (so positive) flow from the S compartment and an outer (so negative) flow to the R compartment.
+The corresponding ODE system contains one equation per compartment. For example, the I compartment evolution is influenced by an inner (so positive) flow from the S compartment and an outer (so negative) flow to the R compartment.
 
 ![SIR equation system.](resources/images/multiParadigmModeling/SIR-equations.png)
 
-Integrating this system using the Runge-Kutta 4 method provides the evolution of S, I and R over time. The initial values are:
+Integrating this system using a numerical scheme provides the evolution of S, I and R over time. The initial values are:
 
 * S = 499
 * I = 1
