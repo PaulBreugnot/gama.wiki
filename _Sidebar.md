@@ -62,7 +62,7 @@
     2. [Optimizing Models](OptimizingModels)
 9. [Multi-Paradigm Modeling](MultiParadigmModeling)
     1. [Control Architecture](ControlArchitecture)
-    2. [Defining Equations](Equations)
+    2. [Defining Differential Equations](Differential_Equations)
 
 ## [Recipes](Recipes)
 1. [Manipulate OSM Data](ManipulateOSMDatas)
