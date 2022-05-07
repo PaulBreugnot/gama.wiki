@@ -5,12 +5,13 @@ When you execute your simulation, you will often need to display some informatio
 
 * The inputs will be composed of parameters manipulated by the user for each simulation.
 * The behaviors will be used to define behavior executed at each step of the **experiment**.
-* The outputs will be composed of displays, monitors. They will be defined inside the scope `output`. The definition of their layout can also be set with the `layout` statement.
+* The outputs will be composed of displays, monitors and inspectors. They will be defined inside the scope `output`. The definition of their layout can also be set with the `layout` statement.
 
+A typical GUI experiment code follows this pattern:
 ```
 experiment exp_name type: gui {
     [input]
-    [beahaviors]
+    [behaviors]
     output {
         layout [layout_option]
         [display statements]
@@ -23,7 +24,7 @@ experiment exp_name type: gui {
 
 You can define fours types of experiments (through the facet `type`):
 
-* **`gui`** experiments (the default type) are used to play an experiment and displays its outputs. It is also used when the user wants to interact with the simulations.
+* **`gui`** experiments (the default type) are used to play an experiment and displays its outputs. It is also used when the user wants to interact with the simulation.
 * **`batch`** experiments are used to play an experiment several times (usually with other input values), used for model exploration. We will [come back to this notion a bit further in the tutorial](BatchExperiments).
 * **`test`** experiments are used to [write unit tests](Writing_Tests) on a model (used to ensure its quality).
 * **`memorize`** experiments are GUI experiments in which [the simulation state is kept in memory and the user can backtrack to any previous step](Save-and-restore-simulations).
@@ -39,12 +40,12 @@ experiment my_experiment type: gui {
 }
 ```
 
-In addition, the attributes `simulations` (resp. `simulation) contain the list of all the simulation agents that are running in the current experiment (resp. a single simulation, the last element of the simulation list).
+In addition, the attribute `simulations` contain the list of all the simulation agents that are running in the current experiment. Whereas the attribute `simulation` represents a single simulation, the last element of the simulation list.
 
 
 ## Experiment facets
 
-Finally, in the case of a GUI experiment, the facet `autorun` and `benchmark` can be used such as:
+Finally, in the case of a GUI experiment, the facets `autorun` and `benchmark` can be used as follows:
 ```
 experiment name type: gui autorun: true benchmark: true { }
 ```
@@ -55,8 +56,7 @@ Other built-ins are available, to learn more about, go to the page **[experiment
 
 ## Defining displays layout
 
-The `layout` can be added to `output` to specify the layout of the various displays defined below (e.g. `#nonce`, `#split`, `#stack`, `#vertical` or `#horizontal`). It will also define which elements of the interface are displayed: `parameters`, `navigator`, `editors`, `consoles`, `toolbars`, `tray`, or `tabs` facets (expecting a boolean value).
-
+A `layout` can be added to `output` to specify the layout of the various displays defined below (e.g. `#none`, `#split`, `#stack`, `#vertical` or `#horizontal`). It will also define which elements of the interface are displayed: `parameters`, `navigator`, `editors`, `consoles`, `toolbars`, `tray`, or `tabs` facets (expecting a boolean value). You will find more detailed information in the [statement's documentation](Statements#layout)
 
 ## Defining elements of the GUI experiment
 
