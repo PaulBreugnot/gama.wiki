@@ -65,10 +65,9 @@ Any OpenGL display has the same menu and buttons as the classical Java2D display
 ![Opengl display.](resources/images/runningExperiments/displays_opengl.png)
 
 
-* **Keystone**: the keystone allows to modify the location of the 4 corner points of the environment bounding box. This is really important when the simulation is projected on a screen or a 3D map as the projector can introduce some image distortions.
-  * A **Copy as facet** button can also be clicked to save the values of the keystone configuration in the clipboard encoded in **a GAML facet**. This can then be [pasted in the `display` of your model](Defining3DDisplays) to reuse this configuration at the next experiment run.
+* **Keystone**: the keystone allows to modify the location of the 4 corner points of the environment bounding box. It can be use to project a simulation on a physical model as the projector can introduce some image distortions. Press '''k''' to enter in keystone mode, ones the keystone is done repress ```k```to copy the facet in the clipboard. You can now paste your keystone value as a facet in the display.
 
-### ArcBall camera commands
+### Camera commands
 
 | **Key** | **Function** |
 |:--------------------------|:-----------------------------------------------------------|
