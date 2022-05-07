@@ -96,6 +96,8 @@ output {
 The GIT version of the model can be found here [Model 02.gaml](https://github.com/gama-platform/gama/blob/master/msi.gama.models/models/Tutorials/3D/models/Model%2002.gaml)
 
 ```
+model Tuto3D
+
 global {
     int nb_cells <- 100;
     int environment_size <- 100;
