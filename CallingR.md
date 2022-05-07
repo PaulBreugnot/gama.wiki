@@ -2,7 +2,7 @@
 
 ## Introduction
 
-R language is one of powerful data mining tools, and its community is very large in the world (See the website: http://www.r-project.org/). Adding the R language into GAMA is our strong endeavor to accelerate many statistical, data mining tools into GAMA.
+The R language is a powerful tool for statistical computing and graphics, and its community is very large in the world (See the [website](http://www.r-project.org/)). Adding a support for the R language is one of our strong endeavors to accelerate many statistical and data mining tools integration into the GAMA platform.
 
 
 ## Table of contents 
@@ -18,22 +18,26 @@ R language is one of powerful data mining tools, and its community is very large
         * [Convert a species to a dataframe](#convert-a-species-to-a-dataframe)
 
 
+
 ## Configuration in GAMA
 
-1. Install R on your computer: please refer to the R official website (https://www.r-project.org/)[https://www.r-project.org/], or to RStudio if you want in addition a nice IDE (https://www.rstudio.com/)[ttps://www.rstudio.com/].
+1. Install R on your computer: please refer to the R [official website](https://www.r-project.org/), or to [RStudio](https://www.rstudio.com/) if you want in addition a nice IDE.
 
 2. Before running this model, you should install the rJava library in R. In the R (RStudio) console, write:
 `install.packages("rJava")` to install the library. To check that the install is correct, you load the library using `library(rJava)` (in the R console). If no error message appears, it means the installation is correct.
 
-3. Note on **MacOSX**, in case of troubles in recent versions of MacOXS, you should first write in a terminal:
-```
-R CMD javareconf
-sudo ln -f -s $(/usr/libexec/java_home)/jre/lib/server/libjvm.dylib /usr/local/lib
-```
+3. In case of trouble:
+    * On **MacOSX**, in recent versions you should first write in a terminal:
+    ```
+    R CMD javareconf
+    sudo ln -f -s $(/usr/libexec/java_home)/jre/lib/server/libjvm.dylib /usr/local/lib
+    ```
+
+    * For linux, make sure you have the `default-jdk` and `default-jre` packages installed and then execute the command `sudo R CMD javareconf`
 
 4. You need to Configure the Environment Variable `R_HOME` (the procedure depends on your OS).
     * **On Windows**,
-    * **On Linux**,    
+    * **On Linux**, by default it should be `~/R/`, you can thus just run the command `export R_HOME=~/R`    
     * **On macOS**, you need to create (or update) the file `environment.plist` in the folder: `~/Library/LaunchAgents/` (for the current user, note that this folder is a hidden folder) or in `/Library/LaunchAgents/` (for all users)
 It should look like:
 ```
@@ -92,7 +96,12 @@ global skills: [RSkill] {
 The `R_eval` operator can be used to evaluate any R expression. It can  also be used to initialize a variable or call any function. It can return any data type  (depending on the R output).
 As in an R session, the various evaluations are dependent on the previous ones.
 
+
 Example:
+
+
+
+
 
 ```
 global skills: [RSkill] {
@@ -103,29 +112,29 @@ global skills: [RSkill] {
 		write R_eval("x<-1");
 		write R_eval("rnorm(50,0,5)");
 	}
-	
+
 }
 ```
 
 #### Evaluate an R script
 
 To evaluate an R script, stored in a (text) file, open the file and execute each of its lines.
+
 ```
 global skills:[RSkill]{
 	file Rcode <- text_file("../includes/rScript.txt");
-	
-	init{
+		init{
 		do startR;
-
 		// Loop that takes each line of the R script and execute it.
 	 	loop s over: Rcode.contents{
 			unknown a <- R_eval(s);
 			write "R>"+s;
 			write a;
 		}
-	}	
+	}
 }
 ```
+
 
 #### Convert GAMA object to R object
 
@@ -138,7 +147,6 @@ global skills:[RSkill] {
 		
 		string s2 <- "s2";
 		list<int> numlist <- [1,2,3,4]; 
-
   		write R_eval("numlist = " + to_R_data(numlist));
 	}
 }
@@ -163,9 +171,7 @@ global skills: [RSkill] {
 		write R_eval("df$flipCoin");	
 	}
 }
-
 species people {
 	bool flipCoin <- flip(0.5);
 }
 ``` 
-
