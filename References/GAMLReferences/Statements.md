@@ -3594,12 +3594,6 @@ enables to add a desire or a belief or to remove a belief, a desire or an intent
 
 #### Usages
 
-* Other examples of use: 
-```
- 
-rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("test")
-``` 
-  
 
 #### Embedments
 
