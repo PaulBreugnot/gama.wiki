@@ -307,17 +307,14 @@ The following picture illustrates the result: the top subfigure shows the dynami
 ### Example of the influence of the integration step
 
 The `step` (of the `global`) and `step_size (of `solve) facets may have a huge influence on the results. `step_size` only has an impact on the result accuracy. The `step` facet changes the cycle duration and so the time scale and results in curves being horizontally scales.
- In the following image, 
- In addition, as mentioned previously, simulation and integration steps are synchronized: altering the `step` value, impact the integration.
+
+In the following image, the `step`facet has been change from 1.0 (first simulation) to 2.0 (second simulation). The dynamics are exactly the same, but they are viewed at different time scales.
 
 The following image illustrates this impact, by calling (with 3 different values of `step)`:
-```
-reflex solving {		
-    solve eqSIR method: #rk4 step_size: 0.01 ;
-}
-```
+
 ![Impact of the `step` of the simulation on an ODE integration.](resources/images/multiParadigmModeling/SIR-results-step-influence.png)
 
+When changing this facet, be sure that the time scale of the ODE system remains consistent with the one of the other agents.
 
 ### List of built-in ODE systems
 Several built-in equations have been defined.
