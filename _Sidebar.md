@@ -82,7 +82,6 @@
     1. [Calling R](CallingR)
     2. [Using Graphical Editor](G__GraphicalEditor)
     3. [Using Git from GAMA](Using_Git)
-14. [Known Issues](KnownIssues)
 
 ## [GAML References](GamlReference)
 1. [Built-in Species](BuiltInSpecies)
