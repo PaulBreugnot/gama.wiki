@@ -57,7 +57,7 @@ As a consequence, the GAML language has been increased by two main concepts (as 
 * equations can be written with the `equation` statement. An `equation` block is composed of a set of `diff` statement describing the evolution of species attributes.
 * an equation can be numerically integrated using the `solve` statement
 
-Additionnally, Gama provides an intuitive and natural framework to build ODE models, since an ODE system may be split among several entities. For example, if there are three species (resp. agent) involved in a common dynamics, it is possible to declare each equation inside the corresponding species (resp. agent) definition. Some examples are shown below.
+Additionnally, Gama provides an intuitive and natural framework to build ODE models, since an ODE system may be split among several entities. For example, if there are three species (resp. agent) involved in a common dynamics, it is possible to declare each equation inside the corresponding species (resp. agent) definition. an example is shown [below](### Split a system into several agents).
 
 ## `equation`
 
@@ -82,6 +82,8 @@ species userSI {
 ```
 
 This equation has to be defined in a species with `t`, `S` and `I` attributes. `beta` (and other similar parameters) can be defined either in the specific species (if it is specific to each agent) or in the `global` if it is a constant.
+
+Once the equation or system of equations has been defined, it is necessary to call a `solve` statement to solve it and get a numerical solution ([see below](## `solve` an equation)). After the call to `solve`, the value of the attributes used in the equations (`S` and `I`) with the value obtained from the equations at the time of the cycle.
 
 Note: it is mandatory to declare the `t` attribute. It is automatically updated using the `solve` statement and contains the time elapsed in the equation integration.
 
