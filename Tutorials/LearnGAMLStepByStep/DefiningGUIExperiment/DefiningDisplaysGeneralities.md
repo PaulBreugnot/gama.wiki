@@ -33,7 +33,7 @@ experiment my_experiment type: gui {
 ```
 
 [//]: # (keyword|concept_background)
-[Other facets are available when defining your display](Statements#display):
+Other facets are available when defining your display:
 
 * Use `background` to define a color for your background:
 ```
@@ -46,25 +46,21 @@ display "my_display" background: #red
 display "my_display" refresh:every(10)
 ```
 
-You can choose between two types of displays, by using the facet `type`:
+* You can choose between two types of displays, by using the facet `type`:
 
-* `java2D` displays will be used when you want to have 2D visualization. It is used for example when you manipulate charts. This is the default value for the facet type. 
-* `opengl` displays allows you to have 3D visualization.
+   * `java2D` displays will be used when you want to have 2D visualization. It is used for example when you manipulate charts. This is the default value for the facet type. 
+   * `opengl` displays allows you to have 3D visualization.
 
 [//]: # (keyword|concept_autosave)
 [//]: # (keyword|concept_graphic)
 [//]: # (keyword|concept_graphic_unit)
-You can save the display on the disk, as a png file, in the folder name_of_model/models/snapshots, by using the facet `autosave`. This facet takes one a boolean as argument (to allow or not to save each frame) or a point (to define the size of your image). By default, the resolution of the output image is 500x500px (note that when no unit is provided, the unit is `#px` (pixel) ).
+You can save the display on the disk, as a png file, in the folder name_of_model/models/snapshots, by using the facet `autosave`. This facet takes a boolean as argument (to allow or not to save each frame) or a point to define the size of your image (note that when no unit is provided, the unit is `#px` (pixel) ).
 
 ```
 display my_display autosave: true type: java2D {}
 ```
 
-is equivalent to :
-
-``` 
-display my_display autosave: {500,500} type: java2D {}
-```
+The complete list of the display's facets are [available in the documentation](Statements#display)
 
 Each display can be decomposed in one or several layers. Most of the time, all the layers are superimposed and cover all the environment space. In a 3D (OpenGL) display the layers can be split in order to be visualized separately (cf [the page about displays](Displays)).
 
@@ -99,7 +95,7 @@ Will have this output:
 
 ![Example of 3 layers in a display showing that the last one can hide the lower ones.](resources/images/definingGUIExperiment/layers_order.png)
 
-Most of the layers have the `transparency` facet in order to see the layers which are under.
+Most of the layers have a `transparency` facet that you can use in order to see the layers which are under.
 
 ```
 experiment expe type:gui {
@@ -119,8 +115,10 @@ experiment expe type:gui {
 ![Example of use of the transparency in a layer.](resources/images/definingGUIExperiment/layers_transparency.png)
 
 To specify a position and a size for your layer, you can use the `position` and the `size` facets.
-The `position` facet is used with a point type, between `{0,0}` and `{1,1}`, which corresponds to the position of the upper left corner of your layer in percentage. Then, if you choose the point `{0.5,0.5}`, the upper left corner of your layer will be in the center of your display. By default, this value is `{0,0}`.
-The `size` facet is used with a point type, between `{0,0}` and `{1,1}` also. It corresponds to the size occupied by the layer in percentage. By default, this value is `{1,1}`.
+
+The `position` facet is used with a point type, between `{0,0}` and `{1,1}`, which corresponds to the position of the upper left corner of your layer in percentage of the display's dimensions. Thus, if you choose the point `{0.5,0.5}`, the upper left corner of your layer will be in the center of your display. By default, this value is `{0,0}` which corresponds to the top-left corner.
+
+The `size` facet is used with a point type, between `{0,0}` and `{1,1}` also. It corresponds to the size occupied by the layer in percentage of the display's dimensions. By default, this value is `{1,1}` which represents 100% of the width and height available.
 
 ```
 experiment expe type:gui {
@@ -154,7 +152,7 @@ A lot of other facets are available for the various layers. Please read the docu
 Please read the documentation about [`species` statement](Statements#species) if you are interested.
 
 ### grid layer
-Similarly to `species`, `grid` allows the modeler to display all the agents of a given species in the current display, but only in the case, the species is a grid. The `lines` color can be specified. The inner color of the cells is determined by the `color` built-in attribute of grid agents. This is an optimized way of displaying the grid agents (compared to the species layers).
+Similarly to `species`, `grid` allows the modeler to display all the agents of a given species in the current display, but only in the case where the species is a grid. The `lines` color can be specified. The inner color of the cells is determined by the `color` built-in attribute of grid agents. This is an optimized way of displaying the grid agents (compared to the species layers).
 
 Please read the documentation about [`grid` agents](GridSpecies) if you are interested.
 
