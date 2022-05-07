@@ -4,6 +4,7 @@ Last version of GAMA has introduced new features to save the state of a simulati
 
 * The possibility to step forward and backward in a simulation,
 * The possibility to save the state of a simulation in a file and to restore a simulation from this file.
+* The possibility to go backward to an older state of a simulation.
 
 
 ## Save a simulation
@@ -45,6 +46,38 @@ experiment reloadSavedSimuOnly type: gui {
 }
 ```
 
-## Saved simulation file type: gsim
+## Memorize simulation 
 
-## Other serialization operators
+```
+model memorize
+
+global {
+	init{
+		create people number:1;	
+	}
+}
+	
+species people skills: [moving] {
+		
+	init{
+		location <- {50, 50};		
+	}
+	reflex movement {
+		location <- {location.x + 1,location.y};
+	}
+		
+	aspect base {
+		draw circle(5) color: color;
+		draw ""+cycle;
+	}
+}
+
+experiment memorizeExp type: memorize {
+
+	output {
+		display map {
+			species people aspect: base;
+		}
+	}
+}
+```
