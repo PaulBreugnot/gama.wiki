@@ -73,7 +73,7 @@ The **advanced driving skill** (`advanced_driving `) provides the driver agents 
 * **`max_acceleration`**: float; maximal acceleration of the vehicle.
 * **`max_speed`**: float; maximal speed of the vehicle.
 * **`right_side_driving`**: boolean; do drivers drive on the right side of the road?
-* **`speed_coef`**: float; coefficient that defines if the driver will try to drive above or below the speed limits.
+* **`speed_coeff`**: float; coefficient that defines if the driver will try to drive above or below the speed limits.
 * **`safety_distance_coeff`**: float; coefficient for the security distance. The security distance will depend on the driver speed and on this coefficient.
 * **`proba_lane_change_up`**: float; probability to change lane to an upper lane if necessary (and if possible).
 * **`proba_lane_change_down`**: float; probability to change lane to a lower lane if necessary (and if possible).
@@ -81,8 +81,21 @@ The **advanced driving skill** (`advanced_driving `) provides the driver agents 
 * **`proba_respect_priorities`**: float; probability to respect left/right (according to the driving side) priority at intersections.
 * **`proba_respect_stops`**: list of float; probabilities to respect each type of stop signals (traffic light, stop sign...).
 * **`proba_block_node`**: float; probability to accept to block the intersecting roads to enter a new road.
-
-
+* **`lane_change_cooldown`**: float;  the duration that a vehicle must wait before changing lanes again
+* **`max_safe_deceleration`**: float;  the maximum deceleration that the vehicle is willing to induce on its back vehicle when changing lanes. Known as the parameter 'b_save' in the MOBIL lane changing model
+* **`min_safety_distance`**: float; the minimum distance of the vehicle's front bumper to the leading vehicle's rear bumper, known as the parameter 
+s0 in the Intelligent Driver Model
+* **`lane_change_limit`**: int; the maximum number of lanes that the vehicle can change during a simulation step
+* **`acc_gain_threshold`**: float; the minimum acceleration gain for the vehicle to switch to another lane, introduced to prevent frantic lane changing. Known as the parameter 'a_th' in the MOBIL lane changing model
+* **`linked_lane_limit`**: int; the maximum number of linked lanes that the vehicle can use; the default value is -1, i.e. the vehicle can use all available linked lanes
+* **`ignore_oneway`**: bool; if set to `true`, the vehicle will be able to violate one-way traffic rule
+* **`lowest_lane`**: int; the lane with the smallest index that the vehicle is in
+* **`acc_bias`**: float; the bias term used for asymmetric lane changing, parameter 'a_bias' in MOBIL
+* **`allowed_lanes`**: list of int; a list containing possible lane index values for the attribute lowest_lane
+* **`time_headway`**: float; the time gap that to the leading vehicle that the driver must maintain. Known as the parameter 'T' in the Intelligent Driver Model
+* **`delta_idm`**: float; the exponent used in the computation of free-road acceleration in the Intelligent Driver Model
+* **`max_deceleration`**: float; the maximum deceleration of the vehicle. Known as the parameter 'b' in the Intelligent Driver Model
+* **`politeness_factor`**: float; determines the politeness level of the vehicle when changing lanes. Known as the parameter 'p' in the MOBIL lane changing model
 
 
 It provides as well the driver agents with several read-only variables:
@@ -96,7 +109,6 @@ It provides as well the driver agents with several read-only variables:
 * **`targets`**: list of points; list of locations (sub-goals) to reach the final target.
 * **`current_index`**: integer; the index of the current goal the agent has to reach.
 * **`using_linked_road`**: boolean; is the agent on the linked road?
-
 
 Of course, the values of these variables can be modified at any time during the simulation. For example, the probability to take a reverse road (**proba\_use\_linked\_road**) can be increased if the driver is stuck for several minutes behind a slow vehicle.
 
