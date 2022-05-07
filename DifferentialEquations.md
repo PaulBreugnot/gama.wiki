@@ -20,7 +20,7 @@ The corresponding ODE system contains one equation per compartment. For example,
 
 ![SIR equation system.](resources/images/multiParadigmModeling/SIR-equations.png)
 
-Integrating this system using a numerical scheme provides the evolution of S, I and R over time. The initial values are:
+Given an initial condition (initial values) at time t=0, such as
 
 * S = 499
 * I = 1
@@ -28,6 +28,8 @@ Integrating this system using a numerical scheme provides the evolution of S, I 
 * beta = 0.4
 * gamma = 0.1 
 * h = 0.1
+
+one can obtain the evolution of the evolution of S, I and R over time, by integrating the ODE system using a numerical scheme.
 
 ![Plot of SIR system integration.](resources/images/multiParadigmModeling/SIR-result.png)
 
