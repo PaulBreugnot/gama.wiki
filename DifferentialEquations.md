@@ -179,10 +179,10 @@ The results are computed using the RK4 (Runge-Kutta 4) method with:
 
 ![SI-split-results.png](resources/images/multiParadigmModeling/SI-split-results.png)
 
-Important: note that the `solve` statement must be called once and only once per cycle. In this example, is it executed in the 'solving' reflex of the only `S_agt` agent. There is no 'solving' reflex in the `I_agt` agents: since the equations definitions blocks are connected through the `simultaneously` facet, there equation blocks will be integrated by the `S_agt` agent. Note also that if they were several `S_agt` agents, with the same definition of the 'solving' reflex, the `solve` statement would be executed several times, which could result in wrong results. To ensure that it is called only once, the 'solving' reflex should be rewritten. For example, it is possible to write this:
+Important note: the `solve` statement must be called once and only once per cycle. In this example, is it executed in the 'solving' reflex of the only `S_agt` agent. There is no 'solving' reflex in the `I_agt` agents: since the equations definitions blocks are connected through the `simultaneously` facet, there equation blocks will be integrated by the `S_agt` agent. Note also that if they were several `S_agt` agents, with the same definition of the 'solving' reflex, the `solve` statement would be executed several times, which could result in wrong results. To ensure that it is called only once, the 'solving' reflex should be rewritten. For example, it is possible to write this:
 
 ```
-    reflex solving when: int(self)=0 {solve evol method: #rk4 step_size: hRK4 ;}	
+    reflex solving when: (int(self)=0) {solve evol method: #rk4 step_size: hRK4 ;}	
 ```
 
 ## More details
