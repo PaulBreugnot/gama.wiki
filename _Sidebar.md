@@ -70,7 +70,6 @@
 3. [Using Database](UsingDatabase)
 4. [Calling R](CallingR)
 5. [Using FIPA ACL](UsingFIPAACL)
-6. [Using GamAnalyzer](GamAnalyzer)
 7. [Using BDI with BEN](Using-BEN-simple-bdi)
 8. [Using Driving Skill](UsingDrivingSkill)
 9. [Manipulate dates](ManipulateDates)
