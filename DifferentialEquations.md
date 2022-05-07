@@ -83,7 +83,7 @@ species userSI {
 
 This equation has to be defined in a species with `t`, `S` and `I` attributes. `beta` (and other similar parameters) can be defined either in the specific species (if it is specific to each agent) or in the `global` if it is a constant.
 
-Note: the `t` attribute will be automatically updated using the `solve` statement; it contains the time elapsed in the equation integration.
+Note: it is mandatory to declare the `t` attribute. It is automatically updated using the `solve` statement and contains the time elapsed in the equation integration.
 
 ### Using a built-in ODE system
 In order to ease the use of very classical ODE system, some built-in systems have been implemented in GAMA. For example, the previous SI system can be written as follows. Three additional facets are used to define the system:
