@@ -243,10 +243,11 @@ Here are additional facets that be added to the `solve` statement:
 * `t0` (float): the first bound of the integration interval (default value: cycle*step, the time at the beginning of the current cycle.)
 * `tf` (float): the second bound of the integration interval. Can be smaller than t0 for a backward integration (default value: cycle*step, the time at the beginning of the current cycle.)
 
+This might be useful more model coupling, when the sytem to integrate is not linked to the time evolution of the main simulation.
 
 #### Intermediate results
 
-In one simulation step, if the statement `resolve` is called one time, several integration steps will be done internally. If we want to get the intermediate computation results, we can use the notation: `var[]` that returns the list of intermediate values of the variable `var` involved in an equation. As an example, with a SIR equation:
+In one simulation step, if the statement `solve` is called one time, several integration steps will be done internally. Intermediate computation results can be accessed using the notation: `var[]` that returns the list of intermediate values of the variable `var` involved in a differential equation. As an example, with a SIR equation:
 
 ```
 species agent_with_SIR_dynamic {
@@ -278,8 +279,9 @@ species agent_with_SIR_dynamic {
 }
 ``` 
 
-We can use `S[]`, `I[]`, `R[]` and `t[]` to access the list of intermediate variables of these 4 variables. As `S[]` is a list, if we want to access the first element, we need to write `S[][0]`.
-We can also note that the current value of a variable, i.e. `S`, equals to the last value of the list `S[]`: `S` = `last(S[])`.
+We can use `S[]`, `I[]`, `R[]` and `t[]` to access the list of intermediate variables of these 4 variables. Since`S[]` is a list the first element can be accessed with `S[][0]`. 
+
+Note that the current value of a variable, i.e. `S`, equals to the last value of the list `S[]`: `S` = `last(S[])`.
 
 ### Example of the influence of the integration step
 
