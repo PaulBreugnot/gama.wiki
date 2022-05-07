@@ -189,40 +189,26 @@ Important note: the `solve` statement must be called once and only once per cycl
 
 ### Details about the `solve` statement
 
-The `solve` statement can have a huge set of facets (see (this page)[Statements#solve] for more details). The basic use of the `solve` statement requires only the equation identifier. By default, the integration method is Runge-Kutta 4 with an integration step of `1`, which means that at each simulation step the equation integration is made over 1 unit of time (which is implicitly defined by the system parameter value).
+The `solve` statement can have a huge set of facets (see [this page](Statements#solve) for more details). The basic use of the `solve` statement requires only the equation identifier. By default, the integration method is Runge-Kutta 4 with a fixed integration step of `0.005*step`, which means that each simulation step (cycle) is divided into 200 smaller integration steps that are used to simulate a continuous evolution of the system.
 
-At each simulation step, a step of the integration is executed, the length of the integration step is defined in the `step_size` facet. The `solve` statement will update the variables used in the equation system. The integration method (defined in `method`) can be chosen among the ones provided, e.g. Runge-Kutta 4 (which is very often a good choice of integration method in terms of accuracy).
-
-With a bigger integration step, the integration will be faster but less accurate.
-
-``` 
-solve eqSI ;
-```
+For fixed integration step numerical schemes such as Runge-Kutta 4, the length of the integration step is defined in the `step_size` facet. Increasing the integration step results in faster computation at the cost of accuracy.
 
 #### Integration method with the `method` facet
 
-each of them being a compromise between accuracy and computation time. The length of the integration step has also a huge impact on precision.
-
-
-Several integration methods can be used in the `method` facet. Here are the 3 most common ones:
-
-* `method: #rk4` will use [the Runge-Kutta 4 integration method](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods)
-* `method: #dp853` will use [the Dorman-Prince 8(5,3) integration method](https://en.wikipedia.org/wiki/Dormand%E2%80%93Prince_method). The advantage of this method compared to Runge-Kutta is that it has an evaluation of the error and can use it to adapt the integration step size.
-* `method: #Euler` will use [the Euler integration methode](https://en.wikipedia.org/wiki/Euler_method). This method is perhaps the simplest one but suffers from precision issues.
-
-GAMA relies on the [Apache Commons Math library](http://commons.apache.org/math/) to solve the equations; it thus provides access to the various solvers integrated into the library. The list of all the solver is detailed [in this page, section 15.4 Available integrators](http://commons.apache.org/proper/commons-math/userguide/ode.html). The GAML constants associated with each of them (to use in the `method` statement) are:
+Several integration methods can be used in the `method` facet. GAMA relies on the [Apache Commons Math library](http://commons.apache.org/math/) to provide numerical schemes; it thus provides access to the various solvers integrated into the library. The list of all the solver is detailed [in this page, section 15.4 Available integrators](http://commons.apache.org/proper/commons-math/userguide/ode.html). The GAML constants associated with each of them (to use in the `method` statement) are:
+)
 
 * Fixed Step Integrators
-  * `#Euler` for [Euler](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/EulerIntegrator.html)
+  * `#Euler` for [Euler](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/EulerIntegrator.html). It implements [the Euler integration method](https://en.wikipedia.org/wiki/Euler_method), which is mainly used for academic illustration of numerical schemes. It should not be used outside of this purpose due to its lack of precision (a very small integration step is required for an acceptable precision).
   * `#Midpoint` for [Midpoint](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/MidpointIntegrator.html)
-  * `#rk4` for [Runge-Kutta 4](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/ClassicalRungeKuttaIntegrator.html)
+  * `#rk4` for [Runge-Kutta 4](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/ClassicalRungeKuttaIntegrator.html). It implements [the Runge-Kutta 4 integration method](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods). It provides a faster convergence than the Euler method, and thus does not require very small integration steps. However the user has to determine manually the ideal integration step. For that reason, it is recommended to try first an adaptative stepsize integrator such as the Dorman-Prince 5(4) integration method.
   * `#Gill` for [Gill](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/GillIntegrator.html)
   * `#ThreeEighthes` for [3/8](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/ThreeEighthesIntegrator.html)
   * `#Luther` for [Luther](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/LutherIntegrator.html)
 * Adaptive Stepsize Integrators
   * `#HighamHall54` for [Higham and Hall](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/HighamHall54Integrator.html)
-  * `#DormandPrince54` for [Dormand-Prince 5(4)](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/DormandPrince54Integrator.html)
-  * `#dp853` for [Dormand-Prince 8(5,3)](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/DormandPrince853Integrator.html)
+  * `#DormandPrince54` for [Dormand-Prince 5(4)](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/DormandPrince54Integrator.html) It implements [the Dorman-Prince 5(4) integration method](https://en.wikipedia.org/wiki/Dormand%E2%80%93Prince_method). It is similar to the `ode45`in Matlab. This method is based on the Runge-Kutta solvers family. It evaluates the error between the numerical solution and the analytic solution, and adapt the integration step in order to minimize it. It is recommended to try this method first, even it may not the best one in case of [stiff problems](https://en.wikipedia.org/wiki/Stiff_equation).
+  * `#dp853` for [Dormand-Prince 8(5,3)](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/DormandPrince853Integrator.html). 
   * `#GraggBulirschStoer` for [Gragg-Bulirsch-Stoer](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/GraggBulirschStoerIntegrator.html)
   * `#AdamsBashforth` for [Adams-Bashforth](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/AdamsBashforthIntegrator.html)
   * `#AdamsMoulton` for [Adams-Moulton](http://commons.apache.org/proper/commons-math/apidocs/org/apache/commons/math4/ode/nonstiff/AdamsMoultonIntegrator.html)
@@ -230,11 +216,12 @@ GAMA relies on the [Apache Commons Math library](http://commons.apache.org/math/
 
 #### Integration steps
 
-In order to improve the precision of the integration or its speed, the integration step can be set using the `step_size` facet. Its default value is `1`, but classical use is to set it to `0.01`.
+The length of the integration step has a huge impact on precision: a smaller integration step means more evaluation points, which results in a better precision but a longer computation time. In order to improve the precision of the integration or its speed, the integration step can be set using the `step_size` facet for fixed steps methods.
 
-* `step_size` (float): integration step, use with most integrator methods (default value: 1)
+* `step_size` (float): integration step, use with most fixed steps integrator methods (default value: `0.005*step`)
 
-This value is very important in some solvers, the Fixed Step Integrators, that keep the same integration step value all over the integration. One drawback is that the integration does not require the same precision all over its computation: a high precision is needed in part with a lot of variations, whereas in a quite stable part a low precision could be enough. The interest of the Adaptive Stepsize Integrators (e.g. `#dp853`) is that their integration step is not constant. Such integrators require thus more information, through the following mandatory facets:
+Adaptative stepsize integrators (e.g. `#DormandPrince54`) automatically determine and set the integration step according to a given error tolerance.
+Some of them also use different integration steps all over the computation, since parts of the solution that are stable enough do not require a very small integration step, while parts with high variations need more precision. Such integrators require thus more information, through the following mandatory facets:
 
 * `min_step`, `max_step` (float): these 2 values define the range of variation for the integration step. As an example, we can use: `min_step:0.01 max_step:0.1`.
 * `scalAbsoluteTolerance` and `scalRelativeTolerance` (float): they defined the allowed absolute (resp. relative) error. As an example, we can use: `scalAbsoluteTolerance:0.0001 scalRelativeTolerance:0.0001`.
