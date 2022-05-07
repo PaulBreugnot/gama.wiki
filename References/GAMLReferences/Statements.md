@@ -1658,7 +1658,6 @@ In an FSM architecture, `enter` introduces a sequence of statements to execute u
 * **`name`** (an identifier), (omissible) : the equation identifier
 * `params` (list): the list of parameters used in predefined equation systems
 * `simultaneously` (list): a list of species containing a system of equations (all systems will be solved simultaneously)
-* `type` (an identifier), takes values in: {SI, SIS, SIR, SIRS, SEIR, LV}: the choice of one among classical models (SI, SIS, SIR, SIRS, SEIR, LV)
 * `vars` (list): the list of variables used in predefined equation systems 
  	
 #### Definition
