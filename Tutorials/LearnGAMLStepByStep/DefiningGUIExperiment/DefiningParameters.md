@@ -3,7 +3,7 @@
 # Defining Parameters
 [//]: # (keyword|concept_gui)
 
-When playing simulation, you have the possibility to define input parameters, in order to change them and replay the simulation. Defining parameters allows to make the value of a global variable definable by the user through the user graphic interface.
+When playing a simulation, you have the possibility to define input parameters, in order to change them and replay the simulation. Defining parameters allows to make the value of a global variable definable by the user through the user graphic interface.
 
 ## Index
 
@@ -36,7 +36,7 @@ experiment MyExperiment type: gui {
 }
 ```
 
-NB: This variable has to be initialized with a value. If you do not want to initialize your value in the `global` block, you can initialise the value directly in the `parameter` statement, using the facet `init` or `<-`.
+NB: This variable has to be initialized with a value. If you do not want to initialize your value in the `global` block, you can initialize the value directly in the `parameter` statement, using the facet `init` or `<-`.
 
 ```
 global {
@@ -80,7 +80,7 @@ global {
 experiment MyExperiment type: gui {
     parameter "fruit" category:"food" var: fruit <- "none" among:["none","apple","banana"] ;
     parameter "vegetable" category:"food" var: vegetable <- "none" among:["none","cabbage","carrot"];
-    parameter "integer variable" category:"other"var: integer_variable <- 5 min:0 max:100  ;
+    parameter "integer variable" category:"other"var: integer_variable <- 5 min:0 max:100 step:5;
 }
 
 ```
