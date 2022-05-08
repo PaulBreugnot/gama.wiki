@@ -33,10 +33,22 @@ The R language is a powerful tool for statistical computing and graphics, and it
     sudo ln -f -s $(/usr/libexec/java_home)/jre/lib/server/libjvm.dylib /usr/local/lib
     ```
 
-    * For linux, make sure you have the `default-jdk` and `default-jre` packages installed and then execute the command `sudo R CMD javareconf`
+    * For **Linux**, make sure you have the `default-jdk` and `default-jre` packages installed and then execute the command `sudo R CMD javareconf`
+
+    * For **Windows**, make sure you have java environment variable setup
+
+     ```
+          JAVA_HOME = C:\Program Files\Java\OpenJDK17U-jdk_x64_windows_hotspot_17.0.2_8\jdk-17.0.2+8\bin\
+          CLASSPATH = C:\Program Files\Java\OpenJDK17\bin\
+      ```
 
 4. You need to Configure the Environment Variable `R_HOME` (the procedure depends on your OS).
     * **On Windows**,
+    ```
+          R_HOME = C:\Program Files\R\R-4.2.0\ 
+          R_PATH = C:\Program Files\R\R-4.2.0\bin\x64 
+      ```
+
     * **On Linux**, by default it should be `/usr/lib/R`, you can thus just append the line `R_HOME=/usr/lib/R` to your `/etc/environment` file and reboot your computer    
     * **On macOS**, you need to create (or update) the file `environment.plist` in the folder: `~/Library/LaunchAgents/` (for the current user, note that this folder is a hidden folder) or in `/Library/LaunchAgents/` (for all users)
 It should look like:
