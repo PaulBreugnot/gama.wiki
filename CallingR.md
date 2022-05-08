@@ -37,7 +37,7 @@ The R language is a powerful tool for statistical computing and graphics, and it
 
 4. You need to Configure the Environment Variable `R_HOME` (the procedure depends on your OS).
     * **On Windows**,
-    * **On Linux**, by default it should be `~/R/`, you can thus just run the command `export R_HOME=~/R`    
+    * **On Linux**, by default it should be `/usr/lib/R`, you can thus just append the line `R_HOME=/usr/lib/R` to your `/etc/environment` file and reboot your computer    
     * **On macOS**, you need to create (or update) the file `environment.plist` in the folder: `~/Library/LaunchAgents/` (for the current user, note that this folder is a hidden folder) or in `/Library/LaunchAgents/` (for all users)
 It should look like:
 ```
@@ -64,7 +64,7 @@ It should look like:
 To this purpose, you need to add to either (1) the `GAMA.ini` file if you use the release version of GAMA, or (2) the launching configuration (if you use the source code version) the following line: (replace `PATH_TO_R` by the path to R, i.e. the value in `$R_HOME`):
     * **on macOS**:      -Djava.library.path=PATH_TO_R/library/rJava/jri/rlibjri.jnilib
     * **on Windows**:  -Djava.library.path=PATH_TO_R/library/rJava/jri/jri.dll
-    * **on Linux**:   -Djava.library.path=PATH_TO_R/library/rJava/jri/libjri.so
+    * **on Linux**:   -Djava.library.path=PATH_TO_R/library/rJava/jri/
 
 As an example, under macOS, you need to add:
 ```
