@@ -294,7 +294,7 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### System
-[.](OperatorsAA#.), [choose](OperatorsBC#choose), [command](OperatorsBC#command), [copy](OperatorsBC#copy), [copy_to_clipboard](OperatorsBC#copy_to_clipboard), [dead](OperatorsDH#dead), [enter](OperatorsDH#enter), [eval_gaml](OperatorsDH#eval_gaml), [every](OperatorsDH#every), [is_error](OperatorsIM#is_error), [is_warning](OperatorsIM#is_warning), [user_confirm](OperatorsSZ#user_confirm), [user_input_dialog](OperatorsSZ#user_input_dialog), [wizard](OperatorsSZ#wizard), [wizard_page](OperatorsSZ#wizard_page), 
+[.](OperatorsAA#.), [choose](OperatorsBC#choose), [command](OperatorsBC#command), [copy](OperatorsBC#copy), [copy_to_clipboard](OperatorsBC#copy_to_clipboard), [dead](OperatorsDH#dead), [enter](OperatorsDH#enter), [eval_gaml](OperatorsDH#eval_gaml), [every](OperatorsDH#every), [is_error](OperatorsIM#is_error), [is_reachable](OperatorsIM#is_reachable), [is_warning](OperatorsIM#is_warning), [user_confirm](OperatorsSZ#user_confirm), [user_input_dialog](OperatorsSZ#user_input_dialog), [wizard](OperatorsSZ#wizard), [wizard_page](OperatorsSZ#wizard_page), 
 
 ----
 
@@ -328,66 +328,66 @@ Note that due to the fact that actions are written by modelers, the general func
   * **`-`** (`float`) --->  `float`
   * **`-`** (`int`) --->  `int`
   * **`-`** (`point`) --->  `point`
-  * `map` **`-`** `map` --->  `map`
-  * **`-`** (`map` , `map`) --->  `map`
-  * `int` **`-`** `matrix` --->  `matrix`
-  * **`-`** (`int` , `matrix`) --->  `matrix`
-  * `field` **`-`** `matrix` --->  `field`
-  * **`-`** (`field` , `matrix`) --->  `field`
-  * `rgb` **`-`** `int` --->  `rgb`
-  * **`-`** (`rgb` , `int`) --->  `rgb`
-  * `field` **`-`** `int` --->  `field`
-  * **`-`** (`field` , `int`) --->  `field`
-  * `list` **`-`** `unknown` --->  `list`
-  * **`-`** (`list` , `unknown`) --->  `list`
-  * `int` **`-`** `float` --->  `float`
-  * **`-`** (`int` , `float`) --->  `float`
-  * `matrix<unknown>` **`-`** `float` --->  `matrix`
-  * **`-`** (`matrix<unknown>` , `float`) --->  `matrix`
   * `matrix<unknown>` **`-`** `int` --->  `matrix`
   * **`-`** (`matrix<unknown>` , `int`) --->  `matrix`
-  * `matrix<unknown>` **`-`** `matrix` --->  `matrix`
-  * **`-`** (`matrix<unknown>` , `matrix`) --->  `matrix`
-  * `date` **`-`** `date` --->  `float`
-  * **`-`** (`date` , `date`) --->  `float`
-  * `date` **`-`** `int` --->  `date`
-  * **`-`** (`date` , `int`) --->  `date`
-  * `point` **`-`** `int` --->  `point`
-  * **`-`** (`point` , `int`) --->  `point`
-  * `float` **`-`** `int` --->  `float`
-  * **`-`** (`float` , `int`) --->  `float`
-  * `map` **`-`** `pair` --->  `map`
-  * **`-`** (`map` , `pair`) --->  `map`
-  * `point` **`-`** `point` --->  `point`
-  * **`-`** (`point` , `point`) --->  `point`
-  * `container` **`-`** `container` --->  `list`
-  * **`-`** (`container` , `container`) --->  `list`
-  * `field` **`-`** `float` --->  `field`
-  * **`-`** (`field` , `float`) --->  `field`
-  * `date` **`-`** `float` --->  `date`
-  * **`-`** (`date` , `float`) --->  `date`
-  * `point` **`-`** `float` --->  `point`
-  * **`-`** (`point` , `float`) --->  `point`
-  * `rgb` **`-`** `rgb` --->  `rgb`
-  * **`-`** (`rgb` , `rgb`) --->  `rgb`
-  * `geometry` **`-`** `geometry` --->  `geometry`
-  * **`-`** (`geometry` , `geometry`) --->  `geometry`
+  * `field` **`-`** `matrix` --->  `field`
+  * **`-`** (`field` , `matrix`) --->  `field`
   * `int` **`-`** `int` --->  `int`
   * **`-`** (`int` , `int`) --->  `int`
-  * `geometry` **`-`** `float` --->  `geometry`
-  * **`-`** (`geometry` , `float`) --->  `geometry`
+  * `geometry` **`-`** `container<unknown,geometry>` --->  `geometry`
+  * **`-`** (`geometry` , `container<unknown,geometry>`) --->  `geometry`
+  * `matrix<unknown>` **`-`** `float` --->  `matrix`
+  * **`-`** (`matrix<unknown>` , `float`) --->  `matrix`
+  * `container` **`-`** `container` --->  `list`
+  * **`-`** (`container` , `container`) --->  `list`
+  * `int` **`-`** `float` --->  `float`
+  * **`-`** (`int` , `float`) --->  `float`
+  * `date` **`-`** `float` --->  `date`
+  * **`-`** (`date` , `float`) --->  `date`
+  * `field` **`-`** `float` --->  `field`
+  * **`-`** (`field` , `float`) --->  `field`
+  * `map` **`-`** `pair` --->  `map`
+  * **`-`** (`map` , `pair`) --->  `map`
+  * `rgb` **`-`** `int` --->  `rgb`
+  * **`-`** (`rgb` , `int`) --->  `rgb`
   * `species` **`-`** `agent` --->  `list`
   * **`-`** (`species` , `agent`) --->  `list`
+  * `map` **`-`** `map` --->  `map`
+  * **`-`** (`map` , `map`) --->  `map`
+  * `geometry` **`-`** `geometry` --->  `geometry`
+  * **`-`** (`geometry` , `geometry`) --->  `geometry`
+  * `list` **`-`** `unknown` --->  `list`
+  * **`-`** (`list` , `unknown`) --->  `list`
+  * `int` **`-`** `matrix` --->  `matrix`
+  * **`-`** (`int` , `matrix`) --->  `matrix`
+  * `field` **`-`** `int` --->  `field`
+  * **`-`** (`field` , `int`) --->  `field`
+  * `geometry` **`-`** `float` --->  `geometry`
+  * **`-`** (`geometry` , `float`) --->  `geometry`
+  * `matrix<unknown>` **`-`** `matrix` --->  `matrix`
+  * **`-`** (`matrix<unknown>` , `matrix`) --->  `matrix`
+  * `rgb` **`-`** `rgb` --->  `rgb`
+  * **`-`** (`rgb` , `rgb`) --->  `rgb`
+  * `float` **`-`** `int` --->  `float`
+  * **`-`** (`float` , `int`) --->  `float`
+  * `point` **`-`** `float` --->  `point`
+  * **`-`** (`point` , `float`) --->  `point`
+  * `point` **`-`** `point` --->  `point`
+  * **`-`** (`point` , `point`) --->  `point`
   * `float` **`-`** `float` --->  `float`
   * **`-`** (`float` , `float`) --->  `float`
   * `float` **`-`** `matrix` --->  `matrix`
   * **`-`** (`float` , `matrix`) --->  `matrix`
-  * `geometry` **`-`** `container<unknown,geometry>` --->  `geometry`
-  * **`-`** (`geometry` , `container<unknown,geometry>`) --->  `geometry` 
+  * `date` **`-`** `int` --->  `date`
+  * **`-`** (`date` , `int`) --->  `date`
+  * `date` **`-`** `date` --->  `float`
+  * **`-`** (`date` , `date`) --->  `float`
+  * `point` **`-`** `int` --->  `point`
+  * **`-`** (`point` , `int`) --->  `point` 
 
 #### Result: 
-If it is used as an unary operator, it returns the opposite of the operand.
-Returns the difference of the two operands.  
+Returns the difference of the two operands.
+If it is used as an unary operator, it returns the opposite of the operand.  
 
 #### Comment: 
 The behavior of the operator depends on the type of the operands.
@@ -395,126 +395,126 @@ The behavior of the operator depends on the type of the operands.
 #### Special cases:     
   * if both operands are containers and the right operand is empty, - returns the left operand    
   * if the left operand is a species and the right operand is an agent of the species, - returns a list containing all the agents of the species minus this agent    
-  * if one operand is a matrix and the other a number (float or int), performs a normal arithmetic difference of the number with each element of the matrix (results are float if the number is a float. 
-  
-``` 
-matrix var18 <- 3.5 - matrix([[2,5],[3,4]]); // var18 equals matrix([[1.5,-1.5],[0.5,-0.5]])
-``` 
-
-    
-  * if one operand is a color and the other an integer, returns a new color resulting from the subtraction of each component of the color with the right operand 
-  
-``` 
-rgb var19 <- rgb([255, 128, 32]) - 3; // var19 equals rgb([252,125,29])
-``` 
-
-    
-  * if the left operand is a list and the right operand is an object of any type (except list), - returns a list containing the elements of the left operand minus the first occurence of this object 
-  
-``` 
-list<int> var20 <- [1,2,3,4,5,6,2] - 2; // var20 equals [1,3,4,5,6,2] 
-list<int> var21 <- [1,2,3,4,5,6] - 0; // var21 equals [1,2,3,4,5,6]
-``` 
-
-    
-  * if both operands are dates, returns the duration in seconds between date2 and date1. To obtain a more precise duration, in milliseconds, use milliseconds_between(date1, date2) 
-  
-``` 
-float var22 <- date('2000-01-02') - date('2000-01-01'); // var22 equals 86400
-``` 
-
-    
-  * if one of the operands is a date and the other a number, returns a date corresponding to the date minus the given number as duration (in seconds) 
-  
-``` 
-date var23 <- date('2000-01-01') - 86400; // var23 equals date('1999-12-31')
-``` 
-
-    
-  * if both operands are points, returns their difference (coordinates per coordinates). 
-  
-``` 
-point var24 <- {1, 2} - {4, 5}; // var24 equals {-3.0, -3.0}
-``` 
-
-    
-  * if both operands are containers, returns a new list in which all the elements of the right operand have been removed from the left one 
-  
-``` 
-list<int> var25 <- [1,2,3,4,5,6] - [2,4,9]; // var25 equals [1,3,5,6] 
-list<int> var26 <- [1,2,3,4,5,6] - [0,8]; // var26 equals [1,2,3,4,5,6]
-``` 
-
-    
-  * if left-hand operand is a point and the right-hand a number, returns a new point with each coordinate as the difference of the operand coordinate with this number. 
-  
-``` 
-point var27 <- {1, 2} - 4.5; // var27 equals {-3.5, -2.5, -4.5} 
-point var28 <- {1, 2} - 4; // var28 equals {-3.0,-2.0,-4.0}
-``` 
-
-    
-  * if both operands are colors, returns a new color resulting from the subtraction of the two operands, component by component 
-  
-``` 
-rgb var29 <- rgb([255, 128, 32]) - rgb('red'); // var29 equals rgb([0,128,32])
-``` 
-
-    
-  * if both operands are a point, a geometry or an agent, returns the geometry resulting from the difference between both geometries 
-  
-``` 
-geometry var30 <- geom1 - geom2; // var30 equals a geometry corresponding to difference between geom1 and geom2
-``` 
-
-    
   * if both operands are numbers, performs a normal arithmetic difference and returns a float if one of them is a float. 
   
 ``` 
-int var31 <- 1 - 1; // var31 equals 0
-``` 
-
-    
-  * if the left-hand operand is a geometry and the right-hand operand a float, returns a geometry corresponding to the left-hand operand (geometry, agent, point) reduced by the right-hand operand distance 
-  
-``` 
-geometry var32 <- shape - 5; // var32 equals a geometry corresponding to the geometry of the agent applying the operator reduced by a distance of 5
+int var0 <- 1 - 1; // var0 equals 0
 ``` 
 
     
   * if the right-operand is a list of points, geometries or agents, returns the geometry resulting from the difference between the left-geometry and all of the right-geometries 
   
 ``` 
-geometry var33 <- rectangle(10,10) - [circle(2), square(2)]; // var33 equals rectangle(10,10) - (circle(2) + square(2))
+geometry var1 <- rectangle(10,10) - [circle(2), square(2)]; // var1 equals rectangle(10,10) - (circle(2) + square(2))
+``` 
+
+    
+  * if both operands are containers, returns a new list in which all the elements of the right operand have been removed from the left one 
+  
+``` 
+list<int> var2 <- [1,2,3,4,5,6] - [2,4,9]; // var2 equals [1,3,5,6] 
+list<int> var3 <- [1,2,3,4,5,6] - [0,8]; // var3 equals [1,2,3,4,5,6]
+``` 
+
+    
+  * if one operand is a color and the other an integer, returns a new color resulting from the subtraction of each component of the color with the right operand 
+  
+``` 
+rgb var4 <- rgb([255, 128, 32]) - 3; // var4 equals rgb([252,125,29])
+``` 
+
+    
+  * if both operands are a point, a geometry or an agent, returns the geometry resulting from the difference between both geometries 
+  
+``` 
+geometry var5 <- geom1 - geom2; // var5 equals a geometry corresponding to difference between geom1 and geom2
+``` 
+
+    
+  * if the left operand is a list and the right operand is an object of any type (except list), - returns a list containing the elements of the left operand minus the first occurence of this object 
+  
+``` 
+list<int> var6 <- [1,2,3,4,5,6,2] - 2; // var6 equals [1,3,4,5,6,2] 
+list<int> var7 <- [1,2,3,4,5,6] - 0; // var7 equals [1,2,3,4,5,6]
+``` 
+
+    
+  * if one operand is a matrix and the other a number (float or int), performs a normal arithmetic difference of the number with each element of the matrix (results are float if the number is a float. 
+  
+``` 
+matrix var8 <- 3.5 - matrix([[2,5],[3,4]]); // var8 equals matrix([[1.5,-1.5],[0.5,-0.5]])
+``` 
+
+    
+  * if the left-hand operand is a geometry and the right-hand operand a float, returns a geometry corresponding to the left-hand operand (geometry, agent, point) reduced by the right-hand operand distance 
+  
+``` 
+geometry var9 <- shape - 5; // var9 equals a geometry corresponding to the geometry of the agent applying the operator reduced by a distance of 5
+``` 
+
+    
+  * if both operands are colors, returns a new color resulting from the subtraction of the two operands, component by component 
+  
+``` 
+rgb var10 <- rgb([255, 128, 32]) - rgb('red'); // var10 equals rgb([0,128,32])
+``` 
+
+    
+  * if left-hand operand is a point and the right-hand a number, returns a new point with each coordinate as the difference of the operand coordinate with this number. 
+  
+``` 
+point var11 <- {1, 2} - 4.5; // var11 equals {-3.5, -2.5, -4.5} 
+point var12 <- {1, 2} - 4; // var12 equals {-3.0,-2.0,-4.0}
+``` 
+
+    
+  * if both operands are points, returns their difference (coordinates per coordinates). 
+  
+``` 
+point var13 <- {1, 2} - {4, 5}; // var13 equals {-3.0, -3.0}
+``` 
+
+    
+  * if one of the operands is a date and the other a number, returns a date corresponding to the date minus the given number as duration (in seconds) 
+  
+``` 
+date var14 <- date('2000-01-01') - 86400; // var14 equals date('1999-12-31')
+``` 
+
+    
+  * if both operands are dates, returns the duration in seconds between date2 and date1. To obtain a more precise duration, in milliseconds, use milliseconds_between(date1, date2) 
+  
+``` 
+float var15 <- date('2000-01-02') - date('2000-01-01'); // var15 equals 86400
 ``` 
 
 
 
 #### Examples: 
 ``` 
-map var0 <- ['a'::1,'b'::2] - ['b'::2]; // var0 equals ['a'::1] 
-map var1 <- ['a'::1,'b'::2] - ['b'::2,'c'::3]; // var1 equals ['a'::1] 
-float var2 <- 1 - 1.0; // var2 equals 0.0 
-float var3 <- 3 - 1.2; // var3 equals 1.8 
-point var4 <- {2.0,3.0,4.0} - 1; // var4 equals {1.0,2.0,3.0} 
-float var5 <- 1.0 - 1; // var5 equals 0.0 
-float var6 <- 3.7 - 1; // var6 equals 2.7 
-float var7 <- 3.0 - 1; // var7 equals 2.0 
-map var8 <- ['a'::1,'b'::2] - ('b'::2); // var8 equals ['a'::1] 
-map var9 <- ['a'::1,'b'::2] - ('c'::3); // var9 equals ['a'::1,'b'::2] 
-int var10 <- - (-56); // var10 equals 56 
-date var11 <- date('2000-01-01') - 86400; // var11 equals date('1999-12-31') 
-point var12 <- -{3.0,5.0}; // var12 equals {-3.0,-5.0} 
-point var13 <- -{1.0,6.0,7.0}; // var13 equals {-1.0,-6.0,-7.0} 
-float var14 <- 1.0 - 1.0; // var14 equals 0.0 
-float var15 <- 3.7 - 1.2; // var15 equals 2.5 
-float var16 <- 3.0 - 1.2; // var16 equals 1.8 
-matrix var17 <- (10.0 - (3.0 as_matrix({2,3}))); // var17 equals matrix([[7.0,7.0,7.0],[7.0,7.0,7.0]])
+int var16 <- - (-56); // var16 equals 56 
+point var17 <- -{3.0,5.0}; // var17 equals {-3.0,-5.0} 
+point var18 <- -{1.0,6.0,7.0}; // var18 equals {-1.0,-6.0,-7.0} 
+float var19 <- 1 - 1.0; // var19 equals 0.0 
+float var20 <- 3 - 1.2; // var20 equals 1.8 
+date var21 <- date('2000-01-01') - 86400; // var21 equals date('1999-12-31') 
+map var22 <- ['a'::1,'b'::2] - ('b'::2); // var22 equals ['a'::1] 
+map var23 <- ['a'::1,'b'::2] - ('c'::3); // var23 equals ['a'::1,'b'::2] 
+map var24 <- ['a'::1,'b'::2] - ['b'::2]; // var24 equals ['a'::1] 
+map var25 <- ['a'::1,'b'::2] - ['b'::2,'c'::3]; // var25 equals ['a'::1] 
+float var26 <- 1.0 - 1; // var26 equals 0.0 
+float var27 <- 3.7 - 1; // var27 equals 2.7 
+float var28 <- 3.0 - 1; // var28 equals 2.0 
+float var29 <- 1.0 - 1.0; // var29 equals 0.0 
+float var30 <- 3.7 - 1.2; // var30 equals 2.5 
+float var31 <- 3.0 - 1.2; // var31 equals 1.8 
+matrix var32 <- (10.0 - (3.0 as_matrix({2,3}))); // var32 equals matrix([[7.0,7.0,7.0],[7.0,7.0,7.0]]) 
+point var33 <- {2.0,3.0,4.0} - 1; // var33 equals {1.0,2.0,3.0}
 ```
       
 
 
-**See also:** [-](OperatorsAA#-), [milliseconds_between](OperatorsIM#milliseconds_between), [+](OperatorsAA#+), [*](OperatorsAA#*), [/](OperatorsAA#/), 
+**See also:** [+](OperatorsAA#+), [*](OperatorsAA#*), [/](OperatorsAA#/), [-](OperatorsAA#-), [milliseconds_between](OperatorsIM#milliseconds_between), 
     	
 ----
 
@@ -593,31 +593,31 @@ bool var0 <- ! (true); // var0 equals false
 ### `!=`
 
 #### Possible uses: 
-  * `unknown` **`!=`** `unknown` --->  `bool`
-  * **`!=`** (`unknown` , `unknown`) --->  `bool`
   * `float` **`!=`** `int` --->  `bool`
   * **`!=`** (`float` , `int`) --->  `bool`
+  * `unknown` **`!=`** `unknown` --->  `bool`
+  * **`!=`** (`unknown` , `unknown`) --->  `bool`
   * `int` **`!=`** `float` --->  `bool`
   * **`!=`** (`int` , `float`) --->  `bool`
-  * `float` **`!=`** `float` --->  `bool`
-  * **`!=`** (`float` , `float`) --->  `bool`
   * `date` **`!=`** `date` --->  `bool`
-  * **`!=`** (`date` , `date`) --->  `bool` 
+  * **`!=`** (`date` , `date`) --->  `bool`
+  * `float` **`!=`** `float` --->  `bool`
+  * **`!=`** (`float` , `float`) --->  `bool` 
 
 #### Result: 
 true if both operands are different, false otherwise
 
 #### Examples: 
 ``` 
-bool var0 <- [2,3] != [2,3]; // var0 equals false 
-bool var1 <- [2,4] != [2,3]; // var1 equals true 
-bool var2 <- 3.0 != 3; // var2 equals false 
-bool var3 <- 4.7 != 4; // var3 equals true 
+bool var0 <- 3.0 != 3; // var0 equals false 
+bool var1 <- 4.7 != 4; // var1 equals true 
+bool var2 <- [2,3] != [2,3]; // var2 equals false 
+bool var3 <- [2,4] != [2,3]; // var3 equals true 
 bool var4 <- 3 != 3.0; // var4 equals false 
 bool var5 <- 4 != 4.7; // var5 equals true 
-bool var6 <- 3.0 != 3.0; // var6 equals false 
-bool var7 <- 4.0 != 4.7; // var7 equals true 
-bool var8 <- #now != #now minus_hours 1; // var8 equals true
+bool var6 <- #now != #now minus_hours 1; // var6 equals true 
+bool var7 <- 3.0 != 3.0; // var7 equals false 
+bool var8 <- 4.0 != 4.7; // var8 equals true
 ```
       
 
@@ -661,64 +661,64 @@ rgb col <- (flip(0.3) ? #red : (flip(0.9) ? #blue : #green));
 ### `/`
 
 #### Possible uses: 
-  * `matrix<unknown>` **`/`** `float` --->  `matrix`
-  * **`/`** (`matrix<unknown>` , `float`) --->  `matrix`
-  * `point` **`/`** `int` --->  `point`
-  * **`/`** (`point` , `int`) --->  `point`
-  * `rgb` **`/`** `float` --->  `rgb`
-  * **`/`** (`rgb` , `float`) --->  `rgb`
-  * `point` **`/`** `float` --->  `point`
-  * **`/`** (`point` , `float`) --->  `point`
-  * `int` **`/`** `int` --->  `float`
-  * **`/`** (`int` , `int`) --->  `float`
-  * `matrix<unknown>` **`/`** `matrix` --->  `matrix`
-  * **`/`** (`matrix<unknown>` , `matrix`) --->  `matrix`
-  * `field` **`/`** `int` --->  `field`
-  * **`/`** (`field` , `int`) --->  `field`
-  * `rgb` **`/`** `int` --->  `rgb`
-  * **`/`** (`rgb` , `int`) --->  `rgb`
   * `field` **`/`** `float` --->  `field`
   * **`/`** (`field` , `float`) --->  `field`
-  * `float` **`/`** `int` --->  `float`
-  * **`/`** (`float` , `int`) --->  `float`
-  * `int` **`/`** `float` --->  `float`
-  * **`/`** (`int` , `float`) --->  `float`
+  * `rgb` **`/`** `int` --->  `rgb`
+  * **`/`** (`rgb` , `int`) --->  `rgb`
+  * `int` **`/`** `int` --->  `float`
+  * **`/`** (`int` , `int`) --->  `float`
   * `matrix<unknown>` **`/`** `int` --->  `matrix`
   * **`/`** (`matrix<unknown>` , `int`) --->  `matrix`
+  * `field` **`/`** `int` --->  `field`
+  * **`/`** (`field` , `int`) --->  `field`
+  * `point` **`/`** `int` --->  `point`
+  * **`/`** (`point` , `int`) --->  `point`
+  * `int` **`/`** `float` --->  `float`
+  * **`/`** (`int` , `float`) --->  `float`
+  * `rgb` **`/`** `float` --->  `rgb`
+  * **`/`** (`rgb` , `float`) --->  `rgb`
+  * `matrix<unknown>` **`/`** `matrix` --->  `matrix`
+  * **`/`** (`matrix<unknown>` , `matrix`) --->  `matrix`
+  * `float` **`/`** `int` --->  `float`
+  * **`/`** (`float` , `int`) --->  `float`
   * `float` **`/`** `float` --->  `float`
-  * **`/`** (`float` , `float`) --->  `float` 
+  * **`/`** (`float` , `float`) --->  `float`
+  * `point` **`/`** `float` --->  `point`
+  * **`/`** (`point` , `float`) --->  `point`
+  * `matrix<unknown>` **`/`** `float` --->  `matrix`
+  * **`/`** (`matrix<unknown>` , `float`) --->  `matrix` 
 
 #### Result: 
 Returns the division of the two operands.
 
 #### Special cases:     
   * if the right-hand operand is equal to zero, raises a "Division by zero" exception    
-  * if one operand is a color and the other a double, returns a new color resulting from the division of each component of the color by the right operand. The result on each component is then truncated. 
+  * if one operand is a color and the other an integer, returns a new color resulting from the division of each component of the color by the right operand 
   
 ``` 
-rgb var0 <- rgb([255, 128, 32]) / 2.5; // var0 equals rgb([102,51,13])
-``` 
-
-    
-  * if the left operand is a point, returns a new point with coordinates divided by the right operand 
-  
-``` 
-point var1 <- {5, 7.5} / 2.5; // var1 equals {2, 3} 
-point var2 <- {2,5} / 4; // var2 equals {0.5,1.25}
+rgb var0 <- rgb([255, 128, 32]) / 2; // var0 equals rgb([127,64,16])
 ``` 
 
     
   * if both operands are numbers (float or int), performs a normal arithmetic division and returns a float. 
   
 ``` 
-float var3 <- 3 / 5.0; // var3 equals 0.6
+float var1 <- 3 / 5.0; // var1 equals 0.6
 ``` 
 
     
-  * if one operand is a color and the other an integer, returns a new color resulting from the division of each component of the color by the right operand 
+  * if one operand is a color and the other a double, returns a new color resulting from the division of each component of the color by the right operand. The result on each component is then truncated. 
   
 ``` 
-rgb var4 <- rgb([255, 128, 32]) / 2; // var4 equals rgb([127,64,16])
+rgb var2 <- rgb([255, 128, 32]) / 2.5; // var2 equals rgb([102,51,13])
+``` 
+
+    
+  * if the left operand is a point, returns a new point with coordinates divided by the right operand 
+  
+``` 
+point var3 <- {5, 7.5} / 2.5; // var3 equals {2, 3} 
+point var4 <- {2,5} / 4; // var4 equals {0.5,1.25}
 ``` 
 
     
@@ -785,10 +785,10 @@ matrix var0 <- matrix([[1,1],[1,2]]) . matrix([[1,1],[1,2]]); // var0 equals mat
   * **`^`** (`float` , `int`) --->  `float`
   * `int` **`^`** `float` --->  `float`
   * **`^`** (`int` , `float`) --->  `float`
-  * `int` **`^`** `int` --->  `float`
-  * **`^`** (`int` , `int`) --->  `float`
   * `float` **`^`** `float` --->  `float`
-  * **`^`** (`float` , `float`) --->  `float` 
+  * **`^`** (`float` , `float`) --->  `float`
+  * `int` **`^`** `int` --->  `float`
+  * **`^`** (`int` , `int`) --->  `float` 
 
 #### Result: 
 Returns the value (always a float) of the left operand raised to the power of the right operand.
@@ -799,14 +799,14 @@ Returns the value (always a float) of the left operand raised to the power of th
   * Various examples of power 
   
 ``` 
-float var0 <- 2 ^ 3; // var0 equals 8.0
+float var1 <- 2 ^ 3; // var1 equals 8.0
 ``` 
 
 
 
 #### Examples: 
 ``` 
-float var1 <- 4.84 ^ 0.5; // var1 equals 2.2
+float var0 <- 4.84 ^ 0.5; // var0 equals 2.2
 ```
       
 
@@ -833,101 +833,101 @@ float var1 <- 4.84 ^ 0.5; // var1 equals 2.2
 #### Possible uses: 
   * `float` **`*`** `matrix` --->  `matrix`
   * **`*`** (`float` , `matrix`) --->  `matrix`
-  * `matrix<unknown>` **`*`** `matrix` --->  `matrix`
-  * **`*`** (`matrix<unknown>` , `matrix`) --->  `matrix`
-  * `int` **`*`** `int` --->  `int`
-  * **`*`** (`int` , `int`) --->  `int`
-  * `point` **`*`** `int` --->  `point`
-  * **`*`** (`point` , `int`) --->  `point`
-  * `field` **`*`** `int` --->  `field`
-  * **`*`** (`field` , `int`) --->  `field`
   * `rgb` **`*`** `float` --->  `rgb`
   * **`*`** (`rgb` , `float`) --->  `rgb`
-  * `matrix<unknown>` **`*`** `float` --->  `matrix`
-  * **`*`** (`matrix<unknown>` , `float`) --->  `matrix`
-  * `float` **`*`** `int` --->  `float`
-  * **`*`** (`float` , `int`) --->  `float`
-  * `int` **`*`** `float` --->  `float`
-  * **`*`** (`int` , `float`) --->  `float`
-  * `point` **`*`** `point` --->  `float`
-  * **`*`** (`point` , `point`) --->  `float`
-  * `geometry` **`*`** `point` --->  `geometry`
-  * **`*`** (`geometry` , `point`) --->  `geometry`
   * `geometry` **`*`** `float` --->  `geometry`
   * **`*`** (`geometry` , `float`) --->  `geometry`
-  * `matrix<unknown>` **`*`** `int` --->  `matrix`
-  * **`*`** (`matrix<unknown>` , `int`) --->  `matrix`
+  * `rgb` **`*`** `int` --->  `rgb`
+  * **`*`** (`rgb` , `int`) --->  `rgb`
   * `float` **`*`** `float` --->  `float`
   * **`*`** (`float` , `float`) --->  `float`
-  * `int` **`*`** `matrix` --->  `matrix`
-  * **`*`** (`int` , `matrix`) --->  `matrix`
+  * `point` **`*`** `point` --->  `float`
+  * **`*`** (`point` , `point`) --->  `float`
+  * `field` **`*`** `int` --->  `field`
+  * **`*`** (`field` , `int`) --->  `field`
+  * `int` **`*`** `float` --->  `float`
+  * **`*`** (`int` , `float`) --->  `float`
   * `field` **`*`** `float` --->  `field`
   * **`*`** (`field` , `float`) --->  `field`
   * `point` **`*`** `float` --->  `point`
   * **`*`** (`point` , `float`) --->  `point`
-  * `rgb` **`*`** `int` --->  `rgb`
-  * **`*`** (`rgb` , `int`) --->  `rgb` 
+  * `matrix<unknown>` **`*`** `matrix` --->  `matrix`
+  * **`*`** (`matrix<unknown>` , `matrix`) --->  `matrix`
+  * `matrix<unknown>` **`*`** `float` --->  `matrix`
+  * **`*`** (`matrix<unknown>` , `float`) --->  `matrix`
+  * `matrix<unknown>` **`*`** `int` --->  `matrix`
+  * **`*`** (`matrix<unknown>` , `int`) --->  `matrix`
+  * `int` **`*`** `matrix` --->  `matrix`
+  * **`*`** (`int` , `matrix`) --->  `matrix`
+  * `geometry` **`*`** `point` --->  `geometry`
+  * **`*`** (`geometry` , `point`) --->  `geometry`
+  * `point` **`*`** `int` --->  `point`
+  * **`*`** (`point` , `int`) --->  `point`
+  * `float` **`*`** `int` --->  `float`
+  * **`*`** (`float` , `int`) --->  `float`
+  * `int` **`*`** `int` --->  `int`
+  * **`*`** (`int` , `int`) --->  `int` 
 
 #### Result: 
 Returns the product of the two operands.
 
 #### Special cases:     
-  * if both operands are numbers (float or int), performs a normal arithmetic product and returns a float if one of them is a float. 
-  
-``` 
-int var1 <- 1 * 1; // var1 equals 1
-``` 
-
-    
-  * if the left-hand operator is a point and the right-hand a number, returns a point with coordinates multiplied by the number 
-  
-``` 
-point var2 <- {2,5} * 4; // var2 equals {8.0, 20.0} 
-point var3 <- {2, 4} * 2.5; // var3 equals {5.0, 10.0}
-``` 
-
-    
   * if one operand is a color and the other a float, returns a new color resulting from the product of each component of the color with the right operand (with a maximum value at 255) 
   
 ``` 
-rgb var4 <- rgb([255, 128, 32]) * 2.0; // var4 equals rgb([255,255,64])
-``` 
-
-    
-  * if both operands are points, returns their scalar product 
-  
-``` 
-float var5 <- {2,5} * {4.5, 5}; // var5 equals 34.0
-``` 
-
-    
-  * if the left-hand operand is a geometry and the right-hand operand a point, returns a geometry corresponding to the left-hand operand (geometry, agent, point) scaled by the right-hand operand coefficients in the 3 dimensions 
-  
-``` 
-geometry var6 <- shape * {0.5,0.5,2}; // var6 equals a geometry corresponding to the geometry of the agent applying the operator scaled by a coefficient of 0.5 in x, 0.5 in y and 2 in z
+rgb var1 <- rgb([255, 128, 32]) * 2.0; // var1 equals rgb([255,255,64])
 ``` 
 
     
   * if the left-hand operand is a geometry and the right-hand operand a float, returns a geometry corresponding to the left-hand operand (geometry, agent, point) scaled by the right-hand operand coefficient 
   
 ``` 
-geometry var7 <- circle(10) * 2; // var7 equals circle(20) 
-geometry var8 <- (circle(10) * 2).location with_precision 9; // var8 equals (circle(20)).location with_precision 9 
-float var9 <- (circle(10) * 2).height with_precision 9; // var9 equals (circle(20)).height with_precision 9
-``` 
-
-    
-  * if one operand is a matrix and the other a number (float or int), performs a normal arithmetic product of the number with each element of the matrix (results are float if the number is a float. 
-  
-``` 
-matrix var10 <- 2 * matrix([[2,5],[3,4]]); // var10 equals matrix([[4,10],[6,8]])
+geometry var2 <- circle(10) * 2; // var2 equals circle(20) 
+geometry var3 <- (circle(10) * 2).location with_precision 9; // var3 equals (circle(20)).location with_precision 9 
+float var4 <- (circle(10) * 2).height with_precision 9; // var4 equals (circle(20)).height with_precision 9
 ``` 
 
     
   * if one operand is a color and the other an integer, returns a new color resulting from the product of each component of the color with the right operand (with a maximum value at 255) 
   
 ``` 
-rgb var11 <- rgb([255, 128, 32]) * 2; // var11 equals rgb([255,255,64])
+rgb var5 <- rgb([255, 128, 32]) * 2; // var5 equals rgb([255,255,64])
+``` 
+
+    
+  * if both operands are points, returns their scalar product 
+  
+``` 
+float var6 <- {2,5} * {4.5, 5}; // var6 equals 34.0
+``` 
+
+    
+  * if one operand is a matrix and the other a number (float or int), performs a normal arithmetic product of the number with each element of the matrix (results are float if the number is a float. 
+  
+``` 
+matrix var7 <- 2 * matrix([[2,5],[3,4]]); // var7 equals matrix([[4,10],[6,8]])
+``` 
+
+    
+  * if the left-hand operand is a geometry and the right-hand operand a point, returns a geometry corresponding to the left-hand operand (geometry, agent, point) scaled by the right-hand operand coefficients in the 3 dimensions 
+  
+``` 
+geometry var8 <- shape * {0.5,0.5,2}; // var8 equals a geometry corresponding to the geometry of the agent applying the operator scaled by a coefficient of 0.5 in x, 0.5 in y and 2 in z
+``` 
+
+    
+  * if the left-hand operator is a point and the right-hand a number, returns a point with coordinates multiplied by the number 
+  
+``` 
+point var9 <- {2,5} * 4; // var9 equals {8.0, 20.0} 
+point var10 <- {2, 4} * 2.5; // var10 equals {5.0, 10.0}
+``` 
+
+    
+  * if both operands are numbers (float or int), performs a normal arithmetic product and returns a float if one of them is a float. 
+  
+``` 
+int var11 <- 1 * 1; // var11 equals 1
 ``` 
 
 
@@ -939,7 +939,7 @@ float var0 <- 2.5 * 2; // var0 equals 5.0
       
 
 
-**See also:** [+](OperatorsAA#+), [-](OperatorsAA#-), [/](OperatorsAA#/), 
+**See also:** [/](OperatorsAA#/), [+](OperatorsAA#+), [-](OperatorsAA#-), 
     	
 ----
 
@@ -950,62 +950,62 @@ float var0 <- 2.5 * 2; // var0 equals 5.0
 ### `+`
 
 #### Possible uses: 
-  * `field` **`+`** `float` --->  `field`
-  * **`+`** (`field` , `float`) --->  `field`
-  * `rgb` **`+`** `int` --->  `rgb`
-  * **`+`** (`rgb` , `int`) --->  `rgb`
-  * `int` **`+`** `matrix` --->  `matrix`
-  * **`+`** (`int` , `matrix`) --->  `matrix`
   * `date` **`+`** `string` --->  `string`
   * **`+`** (`date` , `string`) --->  `string`
-  * `int` **`+`** `float` --->  `float`
-  * **`+`** (`int` , `float`) --->  `float`
-  * `string` **`+`** `string` --->  `string`
-  * **`+`** (`string` , `string`) --->  `string`
-  * `geometry` **`+`** `geometry` --->  `geometry`
-  * **`+`** (`geometry` , `geometry`) --->  `geometry`
-  * `point` **`+`** `float` --->  `point`
-  * **`+`** (`point` , `float`) --->  `point`
-  * `container` **`+`** `unknown` --->  `list`
-  * **`+`** (`container` , `unknown`) --->  `list`
-  * `point` **`+`** `int` --->  `point`
-  * **`+`** (`point` , `int`) --->  `point`
-  * `float` **`+`** `int` --->  `float`
-  * **`+`** (`float` , `int`) --->  `float`
-  * `float` **`+`** `float` --->  `float`
-  * **`+`** (`float` , `float`) --->  `float`
-  * `date` **`+`** `float` --->  `date`
-  * **`+`** (`date` , `float`) --->  `date`
-  * `field` **`+`** `int` --->  `field`
-  * **`+`** (`field` , `int`) --->  `field`
-  * `date` **`+`** `int` --->  `date`
-  * **`+`** (`date` , `int`) --->  `date`
-  * `geometry` **`+`** `float` --->  `geometry`
-  * **`+`** (`geometry` , `float`) --->  `geometry`
+  * `field` **`+`** `float` --->  `field`
+  * **`+`** (`field` , `float`) --->  `field`
   * `matrix<unknown>` **`+`** `float` --->  `matrix`
   * **`+`** (`matrix<unknown>` , `float`) --->  `matrix`
   * `string` **`+`** `unknown` --->  `string`
   * **`+`** (`string` , `unknown`) --->  `string`
-  * `map` **`+`** `pair` --->  `map`
-  * **`+`** (`map` , `pair`) --->  `map`
-  * `matrix<unknown>` **`+`** `matrix` --->  `matrix`
-  * **`+`** (`matrix<unknown>` , `matrix`) --->  `matrix`
-  * `point` **`+`** `point` --->  `point`
-  * **`+`** (`point` , `point`) --->  `point`
-  * `int` **`+`** `int` --->  `int`
-  * **`+`** (`int` , `int`) --->  `int`
-  * `map` **`+`** `map` --->  `map`
-  * **`+`** (`map` , `map`) --->  `map`
+  * `float` **`+`** `int` --->  `float`
+  * **`+`** (`float` , `int`) --->  `float`
   * `float` **`+`** `matrix` --->  `matrix`
   * **`+`** (`float` , `matrix`) --->  `matrix`
-  * `container` **`+`** `container` --->  `container`
-  * **`+`** (`container` , `container`) --->  `container`
+  * `map` **`+`** `map` --->  `map`
+  * **`+`** (`map` , `map`) --->  `map`
+  * `geometry` **`+`** `float` --->  `geometry`
+  * **`+`** (`geometry` , `float`) --->  `geometry`
+  * `date` **`+`** `float` --->  `date`
+  * **`+`** (`date` , `float`) --->  `date`
+  * `matrix<unknown>` **`+`** `matrix` --->  `matrix`
+  * **`+`** (`matrix<unknown>` , `matrix`) --->  `matrix`
+  * `rgb` **`+`** `int` --->  `rgb`
+  * **`+`** (`rgb` , `int`) --->  `rgb`
   * `field` **`+`** `matrix` --->  `field`
   * **`+`** (`field` , `matrix`) --->  `field`
-  * `matrix<unknown>` **`+`** `int` --->  `matrix`
-  * **`+`** (`matrix<unknown>` , `int`) --->  `matrix`
+  * `point` **`+`** `point` --->  `point`
+  * **`+`** (`point` , `point`) --->  `point`
+  * `container` **`+`** `unknown` --->  `list`
+  * **`+`** (`container` , `unknown`) --->  `list`
   * `rgb` **`+`** `rgb` --->  `rgb`
   * **`+`** (`rgb` , `rgb`) --->  `rgb`
+  * `point` **`+`** `float` --->  `point`
+  * **`+`** (`point` , `float`) --->  `point`
+  * `int` **`+`** `matrix` --->  `matrix`
+  * **`+`** (`int` , `matrix`) --->  `matrix`
+  * `float` **`+`** `float` --->  `float`
+  * **`+`** (`float` , `float`) --->  `float`
+  * `map` **`+`** `pair` --->  `map`
+  * **`+`** (`map` , `pair`) --->  `map`
+  * `int` **`+`** `int` --->  `int`
+  * **`+`** (`int` , `int`) --->  `int`
+  * `geometry` **`+`** `geometry` --->  `geometry`
+  * **`+`** (`geometry` , `geometry`) --->  `geometry`
+  * `container` **`+`** `container` --->  `container`
+  * **`+`** (`container` , `container`) --->  `container`
+  * `string` **`+`** `string` --->  `string`
+  * **`+`** (`string` , `string`) --->  `string`
+  * `point` **`+`** `int` --->  `point`
+  * **`+`** (`point` , `int`) --->  `point`
+  * `int` **`+`** `float` --->  `float`
+  * **`+`** (`int` , `float`) --->  `float`
+  * `field` **`+`** `int` --->  `field`
+  * **`+`** (`field` , `int`) --->  `field`
+  * `date` **`+`** `int` --->  `date`
+  * **`+`** (`date` , `int`) --->  `date`
+  * `matrix<unknown>` **`+`** `int` --->  `matrix`
+  * **`+`** (`matrix<unknown>` , `int`) --->  `matrix`
   * **`+`** (`geometry`, `float`, `bool`) --->  `geometry`
   * **`+`** (`geometry`, `float`, `int`) --->  `geometry`
   * **`+`** (`geometry`, `float`, `int`, `int`) --->  `geometry`
@@ -1017,52 +1017,52 @@ Returns the sum, union or concatenation of the two operands.
 #### Special cases:     
   * if one of the operands is nil, + throws an error    
   * if both operands are species, returns a special type of list called meta-population    
-  * if the left-hand operand is a geometry and the right-hand operands a float and a boolean, returns a geometry corresponding to the left-hand operand (geometry, agent, point) enlarged by the first right-hand operand (distance), single sided is the boolean is true 
+  * if the left-hand operand is a string, returns the concatenation of the two operands (the left-hand one beind casted into a string) 
   
 ``` 
-geometry var9 <- line([{10,10}, {50,50}]) + (5, true); // var9 equals A ploygon corresponding to the buffer generated
+string var9 <- "hello " + 12; // var9 equals "hello 12"
 ``` 
 
     
-  * if one operand is a color and the other an integer, returns a new color resulting from the sum of each component of the color with the right operand 
+  * if the left-hand operand is a geometry and the right-hand operands a float, an integer and one of #round, #square or #flat, returns a geometry corresponding to the left-hand operand (geometry, agent, point) enlarged by the first right-hand operand (distance), using a number of segments equal to the second right-hand operand and a flat, square or round end cap style 
   
 ``` 
-rgb var10 <- rgb([255, 128, 32]) + 3; // var10 equals rgb([255,131,35])
-``` 
-
-    
-  * if one operand is a matrix and the other a number (float or int), performs a normal arithmetic sum of the number with each element of the matrix (results are float if the number is a float. 
-  
-``` 
-matrix var11 <- 3.5 + matrix([[2,5],[3,4]]); // var11 equals matrix([[5.5,8.5],[6.5,7.5]])
+geometry var10 <- circle(5) + (5,32,#round); // var10 equals circle(10)
 ``` 
 
     
   * if the left-hand operand is a geometry and the right-hand operands a float, an integer, one of #round, #square or #flat and a boolean, returns a geometry corresponding to the left-hand operand (geometry, agent, point) enlarged by the first right-hand operand (distance), using a number of segments equal to the second right-hand operand and a flat, square or round end cap style and single sided is the boolean is true 
   
 ``` 
-geometry var12 <- line([{10,10}, {50,50}]) + (5,32,#round, true); // var12 equals A ploygon corresponding to the buffer generated
+geometry var11 <- line([{10,10}, {50,50}]) + (5,32,#round, true); // var11 equals A ploygon corresponding to the buffer generated
 ``` 
 
     
-  * if the left-hand and right-hand operand are a string, returns the concatenation of the two operands 
+  * if the left-hand operand is a geometry and the right-hand operand a float, returns a geometry corresponding to the left-hand operand (geometry, agent, point) enlarged by the right-hand operand distance. The number of segments used by default is 8 and the end cap style is #round 
   
 ``` 
-string var13 <- "hello " + "World"; // var13 equals "hello World"
+geometry var12 <- circle(5) + 5; // var12 equals circle(10)
 ``` 
 
     
-  * if the right-operand is a point, a geometry or an agent, returns the geometry resulting from the union between both geometries 
+  * if the left-hand operand is a geometry and the right-hand operands a float and a boolean, returns a geometry corresponding to the left-hand operand (geometry, agent, point) enlarged by the first right-hand operand (distance), single sided is the boolean is true 
   
 ``` 
-geometry var14 <- geom1 + geom2; // var14 equals a geometry corresponding to union between geom1 and geom2
+geometry var13 <- line([{10,10}, {50,50}]) + (5, true); // var13 equals A ploygon corresponding to the buffer generated
 ``` 
 
     
-  * if the left-hand operand is a point and the right-hand a number, returns a new point with each coordinate as the sum of the operand coordinate with this number. 
+  * if one operand is a color and the other an integer, returns a new color resulting from the sum of each component of the color with the right operand 
   
 ``` 
-point var15 <- {1, 2} + 4.5; // var15 equals {5.5, 6.5,4.5}
+rgb var14 <- rgb([255, 128, 32]) + 3; // var14 equals rgb([255,131,35])
+``` 
+
+    
+  * if both operands are points, returns their sum. 
+  
+``` 
+point var15 <- {1, 2} + {4, 5}; // var15 equals {5.0, 7.0}
 ``` 
 
     
@@ -1074,67 +1074,67 @@ list<int> var17 <- [1,2,3,4,5,6] + 0; // var17 equals [1,2,3,4,5,6,0]
 ``` 
 
     
-  * if one of the operands is a date and the other a number, returns a date corresponding to the date plus the given number as duration (in seconds) 
+  * if both operands are colors, returns a new color resulting from the sum of the two operands, component by component 
   
 ``` 
-date var18 <- date('2000-01-01') + 86400; // var18 equals date('2000-01-02')
+rgb var18 <- rgb([255, 128, 32]) + rgb('red'); // var18 equals rgb([255,128,32])
 ``` 
 
     
-  * if the left-hand operand is a geometry and the right-hand operand a float, returns a geometry corresponding to the left-hand operand (geometry, agent, point) enlarged by the right-hand operand distance. The number of segments used by default is 8 and the end cap style is #round 
+  * if the left-hand operand is a point and the right-hand a number, returns a new point with each coordinate as the sum of the operand coordinate with this number. 
   
 ``` 
-geometry var19 <- circle(5) + 5; // var19 equals circle(10)
+point var19 <- {1, 2} + 4.5; // var19 equals {5.5, 6.5,4.5}
 ``` 
 
     
-  * if the left-hand operand is a string, returns the concatenation of the two operands (the left-hand one beind casted into a string) 
+  * if one operand is a matrix and the other a number (float or int), performs a normal arithmetic sum of the number with each element of the matrix (results are float if the number is a float. 
   
 ``` 
-string var20 <- "hello " + 12; // var20 equals "hello 12"
-``` 
-
-    
-  * if the left-hand operand is a geometry and the right-hand operands a float and an integer, returns a geometry corresponding to the left-hand operand (geometry, agent, point) enlarged by the first right-hand operand (distance), using a number of segments equal to the second right-hand operand 
-  
-``` 
-geometry var21 <- circle(5) + (5,32); // var21 equals circle(10)
-``` 
-
-    
-  * if the left-hand operand is a geometry and the right-hand operands a float, an integer and one of #round, #square or #flat, returns a geometry corresponding to the left-hand operand (geometry, agent, point) enlarged by the first right-hand operand (distance), using a number of segments equal to the second right-hand operand and a flat, square or round end cap style 
-  
-``` 
-geometry var22 <- circle(5) + (5,32,#round); // var22 equals circle(10)
-``` 
-
-    
-  * if both operands are points, returns their sum. 
-  
-``` 
-point var23 <- {1, 2} + {4, 5}; // var23 equals {5.0, 7.0}
+matrix var20 <- 3.5 + matrix([[2,5],[3,4]]); // var20 equals matrix([[5.5,8.5],[6.5,7.5]])
 ``` 
 
     
   * if both operands are numbers (float or int), performs a normal arithmetic sum and returns a float if one of them is a float. 
   
 ``` 
-int var24 <- 1 + 1; // var24 equals 2
+int var21 <- 1 + 1; // var21 equals 2
+``` 
+
+    
+  * if the right-operand is a point, a geometry or an agent, returns the geometry resulting from the union between both geometries 
+  
+``` 
+geometry var22 <- geom1 + geom2; // var22 equals a geometry corresponding to union between geom1 and geom2
 ``` 
 
     
   * if both operands are list, +returns the concatenation of both lists. 
   
 ``` 
-list<int> var25 <- [1,2,3,4,5,6] + [2,4,9]; // var25 equals [1,2,3,4,5,6,2,4,9] 
-list<int> var26 <- [1,2,3,4,5,6] + [0,8]; // var26 equals [1,2,3,4,5,6,0,8]
+list<int> var23 <- [1,2,3,4,5,6] + [2,4,9]; // var23 equals [1,2,3,4,5,6,2,4,9] 
+list<int> var24 <- [1,2,3,4,5,6] + [0,8]; // var24 equals [1,2,3,4,5,6,0,8]
 ``` 
 
     
-  * if both operands are colors, returns a new color resulting from the sum of the two operands, component by component 
+  * if the left-hand and right-hand operand are a string, returns the concatenation of the two operands 
   
 ``` 
-rgb var27 <- rgb([255, 128, 32]) + rgb('red'); // var27 equals rgb([255,128,32])
+string var25 <- "hello " + "World"; // var25 equals "hello World"
+``` 
+
+    
+  * if the left-hand operand is a geometry and the right-hand operands a float and an integer, returns a geometry corresponding to the left-hand operand (geometry, agent, point) enlarged by the first right-hand operand (distance), using a number of segments equal to the second right-hand operand 
+  
+``` 
+geometry var26 <- circle(5) + (5,32); // var26 equals circle(10)
+``` 
+
+    
+  * if one of the operands is a date and the other a number, returns a date corresponding to the date plus the given number as duration (in seconds) 
+  
+``` 
+date var27 <- date('2000-01-01') + 86400; // var27 equals date('2000-01-02')
 ``` 
 
 
@@ -1142,19 +1142,19 @@ rgb var27 <- rgb([255, 128, 32]) + rgb('red'); // var27 equals rgb([255,128,32])
 #### Examples: 
 ``` 
 string var0 <- date('2000-01-01 00:00:00') + '_Test'; // var0 equals '2000-01-01 00:00:00_Test' 
-point var1 <- {1, 2} + 4; // var1 equals {5.0, 6.0,4.0} 
-float var2 <- 1.0 + 1; // var2 equals 2.0 
-float var3 <- 1.0 + 2.5; // var3 equals 3.5 
-date var4 <- date('2016-01-01 00:00:01') + 86400; // var4 equals date('2016-01-02 00:00:01') 
-map var5 <- ['a'::1,'b'::2] + ('c'::3); // var5 equals ['a'::1,'b'::2,'c'::3] 
+float var1 <- 1.0 + 1; // var1 equals 2.0 
+float var2 <- 1.0 + 2.5; // var2 equals 3.5 
+map var3 <- ['a'::1,'b'::2] + ['c'::3]; // var3 equals ['a'::1,'b'::2,'c'::3] 
+map var4 <- ['a'::1,'b'::2] + [5::3.0]; // var4 equals ['a'::1,'b'::2,5::3.0] 
+date var5 <- date('2016-01-01 00:00:01') + 86400; // var5 equals date('2016-01-02 00:00:01') 
 map var6 <- ['a'::1,'b'::2] + ('c'::3); // var6 equals ['a'::1,'b'::2,'c'::3] 
-map var7 <- ['a'::1,'b'::2] + ['c'::3]; // var7 equals ['a'::1,'b'::2,'c'::3] 
-map var8 <- ['a'::1,'b'::2] + [5::3.0]; // var8 equals ['a'::1,'b'::2,5::3.0]
+map var7 <- ['a'::1,'b'::2] + ('c'::3); // var7 equals ['a'::1,'b'::2,'c'::3] 
+point var8 <- {1, 2} + 4; // var8 equals {5.0, 6.0,4.0}
 ```
       
 
 
-**See also:** [-](OperatorsAA#-), [*](OperatorsAA#*), [/](OperatorsAA#/), 
+**See also:** [/](OperatorsAA#/), [-](OperatorsAA#-), [*](OperatorsAA#*), 
     	
 ----
 
@@ -1165,49 +1165,49 @@ map var8 <- ['a'::1,'b'::2] + [5::3.0]; // var8 equals ['a'::1,'b'::2,5::3.0]
 ### `<`
 
 #### Possible uses: 
-  * `date` **`<`** `date` --->  `bool`
-  * **`<`** (`date` , `date`) --->  `bool`
-  * `float` **`<`** `int` --->  `bool`
-  * **`<`** (`float` , `int`) --->  `bool`
-  * `float` **`<`** `float` --->  `bool`
-  * **`<`** (`float` , `float`) --->  `bool`
-  * `int` **`<`** `int` --->  `bool`
-  * **`<`** (`int` , `int`) --->  `bool`
+  * `string` **`<`** `string` --->  `bool`
+  * **`<`** (`string` , `string`) --->  `bool`
   * `point` **`<`** `point` --->  `bool`
   * **`<`** (`point` , `point`) --->  `bool`
   * `int` **`<`** `float` --->  `bool`
   * **`<`** (`int` , `float`) --->  `bool`
-  * `string` **`<`** `string` --->  `bool`
-  * **`<`** (`string` , `string`) --->  `bool` 
+  * `float` **`<`** `float` --->  `bool`
+  * **`<`** (`float` , `float`) --->  `bool`
+  * `float` **`<`** `int` --->  `bool`
+  * **`<`** (`float` , `int`) --->  `bool`
+  * `date` **`<`** `date` --->  `bool`
+  * **`<`** (`date` , `date`) --->  `bool`
+  * `int` **`<`** `int` --->  `bool`
+  * **`<`** (`int` , `int`) --->  `bool` 
 
 #### Result: 
 true if the left-hand operand is less than the right-hand operand, false otherwise.
 
 #### Special cases:     
   * if one of the operands is nil, returns false    
-  * if both operands are points, returns true if and only if the left component (x) of the left operand if less than or equal to x of the right one and if the right component (y) of the left operand is greater than or equal to y of the right one. 
-  
-``` 
-bool var5 <- {5,7} < {4,6}; // var5 equals false 
-bool var6 <- {5,7} < {4,8}; // var6 equals false
-``` 
-
-    
   * if both operands are String, uses a lexicographic comparison of two strings 
   
 ``` 
-bool var7 <- 'abc' < 'aeb'; // var7 equals true
+bool var0 <- 'abc' < 'aeb'; // var0 equals true
+``` 
+
+    
+  * if both operands are points, returns true if and only if the left component (x) of the left operand if less than or equal to x of the right one and if the right component (y) of the left operand is greater than or equal to y of the right one. 
+  
+``` 
+bool var1 <- {5,7} < {4,6}; // var1 equals false 
+bool var2 <- {5,7} < {4,8}; // var2 equals false
 ``` 
 
 
 
 #### Examples: 
 ``` 
-bool var0 <- #now < #now minus_hours 1; // var0 equals false 
-bool var1 <- 3.5 < 7; // var1 equals true 
-bool var2 <- 3.5 < 7.6; // var2 equals true 
-bool var3 <- 3 < 7; // var3 equals true 
-bool var4 <- 3 < 2.5; // var4 equals false
+bool var3 <- 3 < 2.5; // var3 equals false 
+bool var4 <- 3.5 < 7.6; // var4 equals true 
+bool var5 <- 3.5 < 7; // var5 equals true 
+bool var6 <- #now < #now minus_hours 1; // var6 equals false 
+bool var7 <- 3 < 7; // var7 equals true
 ```
       
 
@@ -1223,49 +1223,49 @@ bool var4 <- 3 < 2.5; // var4 equals false
 ### `<=`
 
 #### Possible uses: 
-  * `point` **`<=`** `point` --->  `bool`
-  * **`<=`** (`point` , `point`) --->  `bool`
-  * `int` **`<=`** `int` --->  `bool`
-  * **`<=`** (`int` , `int`) --->  `bool`
-  * `int` **`<=`** `float` --->  `bool`
-  * **`<=`** (`int` , `float`) --->  `bool`
-  * `float` **`<=`** `float` --->  `bool`
-  * **`<=`** (`float` , `float`) --->  `bool`
   * `string` **`<=`** `string` --->  `bool`
   * **`<=`** (`string` , `string`) --->  `bool`
   * `float` **`<=`** `int` --->  `bool`
   * **`<=`** (`float` , `int`) --->  `bool`
+  * `float` **`<=`** `float` --->  `bool`
+  * **`<=`** (`float` , `float`) --->  `bool`
+  * `point` **`<=`** `point` --->  `bool`
+  * **`<=`** (`point` , `point`) --->  `bool`
+  * `int` **`<=`** `int` --->  `bool`
+  * **`<=`** (`int` , `int`) --->  `bool`
   * `date` **`<=`** `date` --->  `bool`
-  * **`<=`** (`date` , `date`) --->  `bool` 
+  * **`<=`** (`date` , `date`) --->  `bool`
+  * `int` **`<=`** `float` --->  `bool`
+  * **`<=`** (`int` , `float`) --->  `bool` 
 
 #### Result: 
 true if the left-hand operand is less or equal than the right-hand operand, false otherwise.
 
 #### Special cases:     
   * if one of the operands is nil, returns false    
-  * if both operands are points, returns true if and only if the left component (x) of the left operand if less than or equal to x of the right one and if the right component (y) of the left operand is greater than or equal to y of the right one. 
-  
-``` 
-bool var0 <- {5,7} <= {4,6}; // var0 equals false 
-bool var1 <- {5,7} <= {4,8}; // var1 equals false
-``` 
-
-    
   * if both operands are String, uses a lexicographic comparison of two strings 
   
 ``` 
-bool var2 <- 'abc' <= 'aeb'; // var2 equals true
+bool var0 <- 'abc' <= 'aeb'; // var0 equals true
+``` 
+
+    
+  * if both operands are points, returns true if and only if the left component (x) of the left operand if less than or equal to x of the right one and if the right component (y) of the left operand is greater than or equal to y of the right one. 
+  
+``` 
+bool var1 <- {5,7} <= {4,6}; // var1 equals false 
+bool var2 <- {5,7} <= {4,8}; // var2 equals false
 ``` 
 
 
 
 #### Examples: 
 ``` 
-bool var3 <- 3 <= 7; // var3 equals true 
-bool var4 <- 3 <= 2.5; // var4 equals false 
-bool var5 <- 3.5 <= 3.5; // var5 equals true 
-bool var6 <- 7.0 <= 7; // var6 equals true 
-bool var7 <- (#now <= (#now minus_hours 1)); // var7 equals false
+bool var3 <- 7.0 <= 7; // var3 equals true 
+bool var4 <- 3.5 <= 3.5; // var4 equals true 
+bool var5 <- 3 <= 7; // var5 equals true 
+bool var6 <- (#now <= (#now minus_hours 1)); // var6 equals false 
+bool var7 <- 3 <= 2.5; // var7 equals false
 ```
       
 
@@ -1281,18 +1281,18 @@ bool var7 <- (#now <= (#now minus_hours 1)); // var7 equals false
 ### `=`
 
 #### Possible uses: 
-  * `int` **`=`** `int` --->  `bool`
-  * **`=`** (`int` , `int`) --->  `bool`
-  * `unknown` **`=`** `unknown` --->  `bool`
-  * **`=`** (`unknown` , `unknown`) --->  `bool`
   * `date` **`=`** `date` --->  `bool`
   * **`=`** (`date` , `date`) --->  `bool`
   * `float` **`=`** `float` --->  `bool`
   * **`=`** (`float` , `float`) --->  `bool`
+  * `float` **`=`** `int` --->  `bool`
+  * **`=`** (`float` , `int`) --->  `bool`
   * `int` **`=`** `float` --->  `bool`
   * **`=`** (`int` , `float`) --->  `bool`
-  * `float` **`=`** `int` --->  `bool`
-  * **`=`** (`float` , `int`) --->  `bool` 
+  * `int` **`=`** `int` --->  `bool`
+  * **`=`** (`int` , `int`) --->  `bool`
+  * `unknown` **`=`** `unknown` --->  `bool`
+  * **`=`** (`unknown` , `unknown`) --->  `bool` 
 
 #### Result: 
 returns true if both operands are equal, false otherwise
@@ -1302,24 +1302,24 @@ returns true if both operands are equal, false otherwise
   * if both operands are any kind of objects, returns true if they are identical (i.e., the same object) or equal (comparisons between nil values are permitted) 
   
 ``` 
-bool var0 <- [2,3] = [2,3]; // var0 equals true
+bool var6 <- [2,3] = [2,3]; // var6 equals true
 ``` 
 
 
 
 #### Examples: 
 ``` 
-bool var1 <- 4 = 5; // var1 equals false 
-bool var2 <- #now = #now minus_hours 1; // var2 equals false 
-bool var3 <- 4.5 = 4.7; // var3 equals false 
-bool var4 <- 3 = 3.0; // var4 equals true 
-bool var5 <- 4 = 4.7; // var5 equals false 
-bool var6 <- 4.7 = 4; // var6 equals false
+bool var0 <- #now = #now minus_hours 1; // var0 equals false 
+bool var1 <- 4.5 = 4.7; // var1 equals false 
+bool var2 <- 4.7 = 4; // var2 equals false 
+bool var3 <- 3 = 3.0; // var3 equals true 
+bool var4 <- 4 = 4.7; // var4 equals false 
+bool var5 <- 4 = 5; // var5 equals false
 ```
       
 
 
-**See also:** [!=](OperatorsAA#!=), [>](OperatorsAA#>), [<](OperatorsAA#<), [>=](OperatorsAA#>=), [<=](OperatorsAA#<=), 
+**See also:** [>](OperatorsAA#>), [<](OperatorsAA#<), [>=](OperatorsAA#>=), [<=](OperatorsAA#<=), [!=](OperatorsAA#!=), 
     	
 ----
 
@@ -1330,20 +1330,20 @@ bool var6 <- 4.7 = 4; // var6 equals false
 ### `>`
 
 #### Possible uses: 
-  * `float` **`>`** `int` --->  `bool`
-  * **`>`** (`float` , `int`) --->  `bool`
-  * `int` **`>`** `float` --->  `bool`
-  * **`>`** (`int` , `float`) --->  `bool`
   * `point` **`>`** `point` --->  `bool`
   * **`>`** (`point` , `point`) --->  `bool`
-  * `string` **`>`** `string` --->  `bool`
-  * **`>`** (`string` , `string`) --->  `bool`
+  * `int` **`>`** `float` --->  `bool`
+  * **`>`** (`int` , `float`) --->  `bool`
   * `float` **`>`** `float` --->  `bool`
   * **`>`** (`float` , `float`) --->  `bool`
-  * `int` **`>`** `int` --->  `bool`
-  * **`>`** (`int` , `int`) --->  `bool`
+  * `string` **`>`** `string` --->  `bool`
+  * **`>`** (`string` , `string`) --->  `bool`
+  * `float` **`>`** `int` --->  `bool`
+  * **`>`** (`float` , `int`) --->  `bool`
   * `date` **`>`** `date` --->  `bool`
-  * **`>`** (`date` , `date`) --->  `bool` 
+  * **`>`** (`date` , `date`) --->  `bool`
+  * `int` **`>`** `int` --->  `bool`
+  * **`>`** (`int` , `int`) --->  `bool` 
 
 #### Result: 
 true if the left-hand operand is greater than the right-hand operand, false otherwise.
@@ -1368,11 +1368,11 @@ bool var2 <- 'abc' > 'aeb'; // var2 equals false
 
 #### Examples: 
 ``` 
-bool var3 <- 3.5 > 7; // var3 equals false 
-bool var4 <- 3 > 2.5; // var4 equals true 
-bool var5 <- 3.5 > 7.6; // var5 equals false 
-bool var6 <- 13.0 > 7.0; // var6 equals true 
-bool var7 <- (#now > (#now minus_hours 1)); // var7 equals true
+bool var3 <- 3 > 2.5; // var3 equals true 
+bool var4 <- 3.5 > 7.6; // var4 equals false 
+bool var5 <- 3.5 > 7; // var5 equals false 
+bool var6 <- (#now > (#now minus_hours 1)); // var6 equals true 
+bool var7 <- 13.0 > 7.0; // var7 equals true
 ```
       
 
@@ -1388,50 +1388,50 @@ bool var7 <- (#now > (#now minus_hours 1)); // var7 equals true
 ### `>=`
 
 #### Possible uses: 
-  * `point` **`>=`** `point` --->  `bool`
-  * **`>=`** (`point` , `point`) --->  `bool`
-  * `int` **`>=`** `int` --->  `bool`
-  * **`>=`** (`int` , `int`) --->  `bool`
+  * `int` **`>=`** `float` --->  `bool`
+  * **`>=`** (`int` , `float`) --->  `bool`
+  * `float` **`>=`** `float` --->  `bool`
+  * **`>=`** (`float` , `float`) --->  `bool`
   * `float` **`>=`** `int` --->  `bool`
   * **`>=`** (`float` , `int`) --->  `bool`
   * `string` **`>=`** `string` --->  `bool`
   * **`>=`** (`string` , `string`) --->  `bool`
+  * `int` **`>=`** `int` --->  `bool`
+  * **`>=`** (`int` , `int`) --->  `bool`
+  * `point` **`>=`** `point` --->  `bool`
+  * **`>=`** (`point` , `point`) --->  `bool`
   * `date` **`>=`** `date` --->  `bool`
-  * **`>=`** (`date` , `date`) --->  `bool`
-  * `float` **`>=`** `float` --->  `bool`
-  * **`>=`** (`float` , `float`) --->  `bool`
-  * `int` **`>=`** `float` --->  `bool`
-  * **`>=`** (`int` , `float`) --->  `bool` 
+  * **`>=`** (`date` , `date`) --->  `bool` 
 
 #### Result: 
 true if the left-hand operand is greater or equal than the right-hand operand, false otherwise.
 
 #### Special cases:     
   * if one of the operands is nil, returns false    
-  * if both operands are points, returns true if and only if the left component (x) of the left operand if greater or equal than x of the right one and if the right component (y) of the left operand is greater than or equal to y of the right one. 
-  
-``` 
-bool var0 <- {5,7} >= {4,6}; // var0 equals true 
-bool var1 <- {5,7} >= {4,8}; // var1 equals false
-``` 
-
-    
   * if both operands are string, uses a lexicographic comparison of the two strings 
   
 ``` 
-bool var2 <- 'abc' >= 'aeb'; // var2 equals false 
-bool var3 <- 'abc' >= 'abc'; // var3 equals true
+bool var0 <- 'abc' >= 'aeb'; // var0 equals false 
+bool var1 <- 'abc' >= 'abc'; // var1 equals true
+``` 
+
+    
+  * if both operands are points, returns true if and only if the left component (x) of the left operand if greater or equal than x of the right one and if the right component (y) of the left operand is greater than or equal to y of the right one. 
+  
+``` 
+bool var2 <- {5,7} >= {4,6}; // var2 equals true 
+bool var3 <- {5,7} >= {4,8}; // var3 equals false
 ``` 
 
 
 
 #### Examples: 
 ``` 
-bool var4 <- 3 >= 7; // var4 equals false 
-bool var5 <- 3.5 >= 7; // var5 equals false 
-bool var6 <- #now >= #now minus_hours 1; // var6 equals true 
-bool var7 <- 3.5 >= 3.5; // var7 equals true 
-bool var8 <- 3 >= 2.5; // var8 equals true
+bool var4 <- 3 >= 2.5; // var4 equals true 
+bool var5 <- 3.5 >= 3.5; // var5 equals true 
+bool var6 <- 3.5 >= 7; // var6 equals false 
+bool var7 <- 3 >= 7; // var7 equals false 
+bool var8 <- #now >= #now minus_hours 1; // var8 equals true
 ```
       
 
@@ -1564,17 +1564,17 @@ the kml export manager with new 3D model: specify the 3D model (collada) to add 
   * **`add_attribute`** (`gen_population_generator`, `string`, `any GAML type`, `list`, `bool`, `string`, `any GAML type`) --->  `gen_population_generator` 
 
 #### Result: 
+add an attribute defined by its name (string), its datatype (type), its list of values (list) and record name (name of the attribute to record) to a population_generator
+add an attribute defined by its name (string), its datatype (type), its list of values (list) to a population_generator
 add an attribute defined by its name (string), its datatype (type), its list of values (list) to a population_generator
 add an attribute defined by its name (string), its datatype (type), its list of values (list) and attributeType name (type of the attribute among "range" and "unique") to a population_generator
-add an attribute defined by its name (string), its datatype (type), its list of values (list) to a population_generator
-add an attribute defined by its name (string), its datatype (type), its list of values (list) and record name (name of the attribute to record) to a population_generator
 
 #### Examples: 
 ``` 
+add_attribute(pop_gen, "iris", string,liste_iris, "unique", "P13_POP") 
 add_attribute(pop_gen, "Sex", string,["Man", "Woman"]) 
-add_attribute(pop_gen, "iris", string, liste_iris, "unique") 
 add_attribute(pop_gen, "Sex", string,["Man", "Woman"]) 
-add_attribute(pop_gen, "iris", string,liste_iris, "unique", "P13_POP")
+add_attribute(pop_gen, "iris", string, liste_iris, "unique")
 ```
   
     	
@@ -1643,8 +1643,8 @@ graph <- graph add_edge (source::target);
 ### `add_geometry`
 
 #### Possible uses: 
-  * **`add_geometry`** (`kml`, `geometry`, `float`, `rgb`) --->  `kml`
   * **`add_geometry`** (`kml`, `geometry`, `rgb`, `rgb`) --->  `kml`
+  * **`add_geometry`** (`kml`, `geometry`, `float`, `rgb`) --->  `kml`
   * **`add_geometry`** (`kml`, `geometry`, `float`, `rgb`, `rgb`) --->  `kml`
   * **`add_geometry`** (`kml`, `geometry`, `float`, `rgb`, `rgb`, `date`) --->  `kml`
   * **`add_geometry`** (`kml`, `geometry`, `float`, `rgb`, `rgb`, `date`, `date`) --->  `kml` 
@@ -2479,7 +2479,7 @@ matrix var0 <- matrix([[1,2],[3,4]]) append_vertically matrix([[1,2],[3,4]]); //
 An arc, which radius is equal to the first operand, heading to the second, amplitude to the third and a boolean indicating whether to return a linestring or a polygon to the fourth  
 
 #### Comment: 
-the center of the arc is by default the location of the current agent in which has been called this operator. This operator returns a polygon by default.the center of the arc is by default the location of the current agent in which has been called this operator.
+the center of the arc is by default the location of the current agent in which has been called this operator.the center of the arc is by default the location of the current agent in which has been called this operator. This operator returns a polygon by default.
 
 #### Special cases:     
   * returns a point if the radius operand is lower or equal to 0.    
@@ -2487,8 +2487,8 @@ the center of the arc is by default the location of the current agent in which h
 
 #### Examples: 
 ``` 
-geometry var0 <- arc(4,45,90); // var0 equals a geometry as an arc of radius 4, in a direction of 45° and an amplitude of 90° 
-geometry var1 <- arc(4,45,90, false); // var1 equals a geometry as an arc of radius 4, in a direction of 45° and an amplitude of 90°, which only contains the points on the arc
+geometry var0 <- arc(4,45,90, false); // var0 equals a geometry as an arc of radius 4, in a direction of 45° and an amplitude of 90°, which only contains the points on the arc 
+geometry var1 <- arc(4,45,90); // var1 equals a geometry as an arc of radius 4, in a direction of 45° and an amplitude of 90°
 ```
       
 
@@ -2900,10 +2900,10 @@ float var1 <- asin (0); // var1 equals 0.0
 ### `at`
 
 #### Possible uses: 
-  * `list` **`at`** `int` --->  `unknown`
-  * **`at`** (`list` , `int`) --->  `unknown`
   * `string` **`at`** `int` --->  `string`
   * **`at`** (`string` , `int`) --->  `string`
+  * `list` **`at`** `int` --->  `unknown`
+  * **`at`** (`list` , `int`) --->  `unknown`
   * `container` **`at`** `unknown` --->  `unknown`
   * **`at`** (`container` , `unknown`) --->  `unknown`
   * `species` **`at`** `int` --->  `agent`
@@ -2996,8 +2996,8 @@ float var1 <-  (box({10, 10 , 5}) at_location point(50,50,0)).location.x; // var
 ### `atan`
 
 #### Possible uses: 
-  * **`atan`** (`float`) --->  `float`
-  * **`atan`** (`int`) --->  `float` 
+  * **`atan`** (`int`) --->  `float`
+  * **`atan`** (`float`) --->  `float` 
 
 #### Result: 
 Returns the value (in the interval [-90,90], in decimal degrees) of the arctan of the operand (which can be any real number).
