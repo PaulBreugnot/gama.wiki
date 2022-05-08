@@ -5,8 +5,7 @@ GAMA allows modelers to [define two kinds of displays](DefiningDisplaysGeneralit
 * java 2D displays
 * OpenGL displays
 
-These 2 kinds of display allow the modeler to display the same objects (agents, charts, texts ...). The OpenGL display offers extended features in particular in terms of 3D visualization.
-The OpenGL display offers also better performance when zooming in and out.
+These 2 display allow modeler to display the same objects (agents, charts, texts ...). However, the OpenGL display offers extended features in particular in terms of 3D visualization and provdies better performance for large scale simulation.
 
 ## Classical displays (java2D)
 
