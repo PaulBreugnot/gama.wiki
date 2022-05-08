@@ -29,12 +29,11 @@ When GAMA has just been downloaded and installed, it needs to be first launched 
 If it is first launched in the headless mode, GAMA will be damaged and the installed version needs to be removed and re-installed.
 
 
-
 ## On Windows
-Some Radeon graphics cards may cause GAMA to crash when using Opengl displays. The best solutions in this case are either to switch to java2D display or, if the computer is equipped with two graphics cards, to specify to specify that the other graphics card should be used for GAMA (see [here](https://pureinfotech.com/set-gpu-app-windows-10/)).
 
 ### Problem with some Radeon graphics cards and Opengl display
-Opengl display may have problems with some graphics cards, especially Radeon. The best solution in this case is either to switch to java2D display or, if the computer is equipped with two graphics cards, to specify that you want to use the other graphics card for GAMA.
+
+Some Radeon graphics cards may cause GAMA to crash when using Opengl displays. The best solutions in this case are either to switch to java2D display or, if the computer is equipped with two graphics cards, to specify to specify that the other graphics card should be used for GAMA (see [here](https://pureinfotech.com/set-gpu-app-windows-10/)).
 
 
 ## Memory problems
