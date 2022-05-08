@@ -11,7 +11,7 @@ This page exposes some of the most common problems a user may encounter when run
     * [On macOS](#on-macos)
         * [First launch of GAMA should be in GUI mode](#first-launch-of-gama-should-be-in-gui-mode)
     * [On Windows](#on-windows)
-        * [Problem with some Radeon graphics cards and Opengl display](#radeon-opengl)
+        * [Problem with some Radeon graphics cards and Opengl display](#problem-with-some-radeon-graphics-cards-and-opengl-display)
     * [Memory problems](#memory-problems)
     * [Submitting an Issue](#submitting-an-issue)
 
