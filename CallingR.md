@@ -107,6 +107,7 @@ After this, you could be asked to "trust" the plugin, simply select the first li
 
 Finally, you will be asked to restart Gama, click on `Restart now`.
 
+For more details, readers can refer to [the page dedicated to the installation of additional plugins](InstallingPlugins).
 
 
 ## Calling R from GAML
