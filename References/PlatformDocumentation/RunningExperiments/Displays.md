@@ -47,9 +47,11 @@ When the View is displayed in **fullscreen mode**, the toolbar is now located in
 
 ## OpenGL displays
 
-The OpenGL displays displaying any kind of content can be manipulated via the mouse (if no mouse event has been defined):
+The OpenGL displays displaying offers all the feature provided by java2D but a 3D environnement:
   * same behaviors with left-click, right-click and wheel than in the Java2D displays.
   * `command` pressed (on Mac OS) or `Ctrl` (on Windows and Linux) + `Left-Click` pressed + mouse move: it controls the camera and modify its location/target/orientation.  
+
+It opens many ways to visualize and understand your simulation(s) with most of the classical features provided by a 3D environment. More details and illustrations of those features can be found [here](Defining3DDisplays)
 
 Any OpenGL display has the same menu and buttons as the classical Java2D displays. Nevertheless, the sidebar provides more options to manage camera and other options related to OpenGL displays management.
 
