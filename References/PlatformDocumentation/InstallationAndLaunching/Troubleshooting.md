@@ -12,7 +12,7 @@ This page exposes some of the most common problems a user may encounter when run
         * [First launch of GAMA should be in GUI mode](#first-launch-of-gama-should-be-in-gui-mode)
     * [On Windows](#on-windows)
         * [Problem with some Radeon graphics cards and Opengl display](#problem-with-some-radeon-graphics-cards-and-opengl-display)
-        * [Problem with High-DPI devices and Java2D display](##problem-with-high-dpi-devices-and-java2d-display)
+        * [Problem with High-DPI devices and Java2D display](#problem-with-high-dpi-devices-and-java2d-display)
     * [Memory problems](#memory-problems)
     * [Submitting an Issue](#submitting-an-issue)
 
