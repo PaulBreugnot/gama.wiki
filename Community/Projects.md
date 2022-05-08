@@ -46,6 +46,8 @@ COMOKIT aims at supporting deciders in answering the most pressing of these ques
 
 In this context GAMA has been used in different applications and projects since 2016, as one of the main agent-based simulation platform for research project aiming at understanding behavioural patterns towards housing and mobility mode in urban policy design. 
 
+![Cityscope](resources/images/project/cityscope.png) 
+
 **Website:** [https://www.media.mit.edu/projects/cityscope/overview/](https://www.media.mit.edu/projects/cityscope/overview/)
 
 **Contact:** Arnaud Grignard
