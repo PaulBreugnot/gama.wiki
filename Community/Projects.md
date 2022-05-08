@@ -44,7 +44,7 @@ COMOKIT aims at supporting deciders in answering the most pressing of these ques
 
 [City Science](https://www.media.mit.edu/groups/city-science/overview/) researchers at the [MIT Media Lab]( https://www.media.mit.edu/) are developing [CityScope](https://www.media.mit.edu/projects/cityscope/overview/), a tangible and digital platform dedicated to solving spatial design and urban planning challenges. The tools developed range from simulations that quantify the impact of disruptive interventions in cities to communicable collaboration applications. The [team](https://www.media.mit.edu/projects/cityscope/people/) develop and deploy these tools around the world in a so-called [CityScience Network](https://www.media.mit.edu/projects/city-science-network/overview/) and maintain open source repositories for the majority of deployments. "CityScope" is a concept for shared, interactive computation for urban planning.
 
-In this context GAMA has been used in different applications and projects since 2016, as one of the main agent-based simulation platform for research project aiming at understanding behavioural patterns towards housing and mobility mode in urban policy design.
+In this context GAMA has been used in different applications and projects since 2016, as one of the main agent-based simulation platform for research project aiming at understanding behavioural patterns towards housing and mobility mode in urban policy design. Since 2021, this project is being co-developed between France, Vietnam and USA as part of the EU-funded Marie Curie FellowShip Project, [ReAgent](https://cordis.europa.eu/project/id/101028036)
 
 ![Cityscope](resources/images/project/cityscope.png) 
 
@@ -70,7 +70,7 @@ The project aims to assist in:
 **Contact:** Liu Yang (Research Fellow in the School of Architecture, Southeast University (Nanjing, China))
 
 
-### LittoSIM / LittoGEN / LittoKong
+### LittoSIM / LittoGEN / LittoKong (2015-)
 
 **Description:**
 
