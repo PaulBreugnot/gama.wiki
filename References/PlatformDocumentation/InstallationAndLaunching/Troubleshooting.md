@@ -12,6 +12,7 @@ This page exposes some of the most common problems a user may encounter when run
         * [First launch of GAMA should be in GUI mode](#first-launch-of-gama-should-be-in-gui-mode)
     * [On Windows](#on-windows)
         * [Problem with some Radeon graphics cards and Opengl display](#problem-with-some-radeon-graphics-cards-and-opengl-display)
+        * [Problem with High-DPI devices and Java2D display](##problem-with-high-dpi-devices-and-java2d-display)
     * [Memory problems](#memory-problems)
     * [Submitting an Issue](#submitting-an-issue)
 
@@ -38,7 +39,7 @@ Some Radeon graphics cards may cause GAMA to crash when using Opengl displays. T
 
 ### Problem with high-DPI devices and java2D display
 
-For high-DPI screens, it is possible to observe an offset in java2D displays (not centered, not taking the whole panel, with an erroneous mouse location) when a scaling value is not a value divisible by 100, for example a scaling of 250%. Using a value divisible by 100 (200%, 300%) solves the problem.
+For high-DPI screens, it is possible to observe an offset in java2D displays (not centered, not taking the whole panel, with an erroneous mouse location) when a scaling value is not a value divisible by 100, for example a scaling of 250%. [Changing the scaling factor](https://support.microsoft.com/en-us/windows/view-display-settings-in-windows-37f0e05e-98a9-474c-317a-e85422daa8bb#WindowsVersion=Windows_10) for a value divisible by 100 (200%, 300%) solves the problem.
 
 
 ## Memory problems
