@@ -41,6 +41,7 @@ The R language is a powerful tool for statistical computing and graphics, and it
           JAVA_HOME = C:\Program Files\Java\OpenJDK17U-jdk_x64_windows_hotspot_17.0.2_8\jdk-17.0.2+8\bin\
           CLASSPATH = C:\Program Files\Java\OpenJDK17\bin\
       ```
+      If the rJava library doesnt appear in the R library directory, copy the installed rJava library from where he was installed by `install.packages("rJava")` to R\R-4.2.0\library
 
 4. You need to Configure the Environment Variable `R_HOME` (the procedure depends on your OS).
     * **On Windows**,
