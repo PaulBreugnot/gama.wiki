@@ -38,7 +38,18 @@ COMOKIT aims at supporting deciders in answering the most pressing of these ques
 
 ![COMOKIT visualisation](resources/images/project/COMOKIT.jpg)  
 
+### CITYCOPE (2016- )
 
+**Description:**
+
+[City Science](https://www.media.mit.edu/groups/city-science/overview/) researchers at the [MIT Media Lab]( https://www.media.mit.edu/) are developing [CityScope](https://www.media.mit.edu/projects/cityscope/overview/), a tangible and digital platform dedicated to solving spatial design and urban planning challenges. The tools developed range from simulations that quantify the impact of disruptive interventions in cities to communicable collaboration applications. The [team](https://www.media.mit.edu/projects/cityscope/people/) develop and deploy these tools around the world in a so-called [CityScience Network](https://www.media.mit.edu/projects/city-science-network/overview/) and maintain open source repositories for the majority of deployments. "CityScope" is a concept for shared, interactive computation for urban planning.
+
+In this context GAMA has been used in different applications and projects since 2016, as one of the main agent-based simulation platform for research project aiming at understanding behavioural patterns towards housing and mobility mode in urban policy design. 
+
+**Website:** [https://www.media.mit.edu/projects/cityscope/overview/](https://www.media.mit.edu/projects/cityscope/overview/)
+
+**Contact:** Arnaud Grignard
+ 
 ### TSH-system project (2021-)
 
 **Description:**
