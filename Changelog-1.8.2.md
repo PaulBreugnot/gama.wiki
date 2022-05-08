@@ -1,3 +1,4 @@
+# Changelog 1.8.2
 
 e342f0344 - Addresses #2997. Please test.
 
