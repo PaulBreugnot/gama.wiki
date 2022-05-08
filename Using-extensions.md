@@ -1,3 +1,5 @@
+# Using extensions
+
 The core GAMA software can be extended with some additional plugins, allowing the model to give more capabilities to agents (negotiation, using fuzzy logic, or Bayesian network) or providing connections to external softwares (such as R or Matlab).
 
 For instructions to install these additional plugins, interested readers can refer to the [dedicated page](InstallingPlugins#rjava-plugin).
