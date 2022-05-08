@@ -15,7 +15,7 @@ The classical displays displaying any kind of content can be manipulated via the
 * the **mouse right** click opens a context menu allowing the modeler to inspect displayed agents,
 * the **wheel** allows the modeler to zoom in or out.
 
-![Java2D display.](resources/images/runningExperiments/displays_java2D_more_commands.png)
+![Java2D display.](resources/images/runningExperiments/display_java2D.png)
 
 Each display provides several buttons to manipulate the display (from left to right):
 
@@ -30,7 +30,7 @@ Each display provides several buttons to manipulate the display (from left to ri
 * **Browse through all displayed agents**: when pressed [a browse view will be open](InspectorsAndMonitors#agent-browser). Only the species displayed can be browsed.
 
 
-
+![Java2D display.](resources/images/runningExperiments/displays_java2D_more_commands.png)
 
 In addition to these commands, the contextual menu on the display provides three more commands (in "Presentation"):
 
