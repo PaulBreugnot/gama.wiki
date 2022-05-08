@@ -10,6 +10,8 @@ This page exposes some of the most common problems a user may encounter when run
         * [Workaround if OpenGL display crash GAMA](#workaround-if-opengl-display-crash-gama)
     * [On macOS](#on-macos)
         * [First launch of GAMA should be in GUI mode](#first-launch-of-gama-should-be-in-gui-mode)
+    * [On Windows](#on-windows)
+        * [Problem with some Radeon graphics cards and Opengl display](#radeon-opengl)
     * [Memory problems](#memory-problems)
     * [Submitting an Issue](#submitting-an-issue)
 
@@ -25,6 +27,14 @@ In case GAMA crashes whenever trying to display an OpenGL display or a Java2D, a
 
 When GAMA has just been downloaded and installed, it needs to be first launched in its GUI version before using it in the headless mode.
 If it is first launched in the headless mode, GAMA will be damaged and the installed version needs to be removed and re-installed.
+
+
+
+## On Windows
+Some Radeon graphics cards may cause GAMA to crash when using Opengl displays. The best solutions in this case are either to switch to java2D display or, if the computer is equipped with two graphics cards, to specify to specify that the other graphics card should be used for GAMA (see [here](https://pureinfotech.com/set-gpu-app-windows-10/)).
+
+### Problem with some Radeon graphics cards and Opengl display
+Opengl display may have problems with some graphics cards, especially Radeon. The best solution in this case is either to switch to java2D display or, if the computer is equipped with two graphics cards, to specify that you want to use the other graphics card for GAMA.
 
 
 ## Memory problems
