@@ -85,9 +85,7 @@
 
 ## [GAML References](GamlReference)
 1. [Built-in Species](BuiltInSpecies)
-    1. [Agent Built-in](AgentBuiltIn)
-    2. [Model Built-in](ModelBuiltIn)
-    3. [Experiment Built-in](ExperimentBuiltIn)
+    1. [Experiment Built-in](ExperimentBuiltIn)
 2. [Built-in Skills](BuiltInSkills)
 3. [Built-in Architecture](BuiltInArchitectures)
 4. [Statements](Statements)
