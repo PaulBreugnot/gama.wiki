@@ -8,7 +8,10 @@ The R language is a powerful tool for statistical computing and graphics, and it
 ## Table of contents 
 
 * [Introduction](#introduction)
+* [Installing R and rJava](#installing-r-and-rjava)
 * [Configuration in GAMA](#configuration-in-gama)
+    * [Linking the R connector](linking-the-r-connector)
+    * [Installing the R plugin](installing-the-r-plugin)
 * [Calling R from GAML](#calling-r-from-gaml)
     * [Before computation](#before-computation)
     * [Computation](#computation)
@@ -17,9 +20,7 @@ The R language is a powerful tool for statistical computing and graphics, and it
         * [Convert GAMA object to R object](#convert-gama-object-to-r-object)
         * [Convert a species to a dataframe](#convert-a-species-to-a-dataframe)
 
-
-
-## Configuration in GAMA
+## Installing R and rJava
 
 1. Install R on your computer: please refer to the R [official website](https://www.r-project.org/), or to [RStudio](https://www.rstudio.com/) if you want in addition a nice IDE.
 
@@ -73,16 +74,40 @@ It should look like:
 ```
 
 
-5. From GAMA 1.8.2, you need to specify the path to the R connector library in the GAMA launching arguments.
-To this purpose, you need to add to either (1) the `GAMA.ini` file if you use the release version of GAMA, or (2) the launching configuration (if you use the source code version) the following line: (replace `PATH_TO_R` by the path to R, i.e. the value in `$R_HOME`):
-    * **on macOS**:      -Djava.library.path=PATH_TO_R/library/rJava/jri/rlibjri.jnilib
-    * **on Windows**:  -Djava.library.path=PATH_TO_R/library/rJava/jri/jri.dll
-    * **on Linux**:   -Djava.library.path=PATH_TO_R/library/rJava/jri/
+## Configuration in GAMA
+
+### Linking the R connector 
+From GAMA 1.8.2, you need to specify the path to the R connector library in the GAMA launching arguments.
+To this purpose, you need to add to either:
+1. the `GAMA.ini` file if you use the release version of GAMA 
+2. **or** the launching configuration (if you use the source code version) the following line: (replace `PATH_TO_R` by the path to R, i.e. the value in `$R_HOME`):
+    
+    * **on macOS**:    `-Djava.library.path=PATH_TO_R/library/rJava/jri/rlibjri.jnilib`
+    * **on Windows**:  `-Djava.library.path=PATH_TO_R/library/rJava/jri/`
+    * **on Linux**:    `-Djava.library.path=PATH/TO/JRI`
 
 As an example, under macOS, you need to add:
 ```
 -Djava.library.path=/Library/Frameworks/R.framework/Resources/library/rJava/jri/
 ```
+On Windows and Linux, the jri library could be in a different location than the `R_HOME`, for example on Linux by default it would be in:
+```
+-Djava.library.path=/home/user_name/R/x86_64-pc-linux-gnu-library/3.6/rJava/jri/
+```
+
+### Installing the R plugin
+
+Next you need to install the R plugin from Gama. To do it, select "Install new plugins..." in the "Help" menu of Gama.
+In the `Work with` drop down select the repository ending with "experimental/" followed by your Gama version.
+Once done, you need to select the plugin `rJava`, click on `next` and then `finish`.
+![image](https://user-images.githubusercontent.com/6374469/167291685-9e350a5c-9de6-443f-842d-276deb3a785e.png)
+
+After this, you could be asked to "trust" the plugin, simply select the first line and click on `Trust selected`
+![image](https://user-images.githubusercontent.com/6374469/167291718-5c4083c6-cade-45cc-b6a6-d0524504e042.png)
+
+Finally, you will be asked to restart Gama, click on `Restart now`.
+
+
 
 ## Calling R from GAML
 
