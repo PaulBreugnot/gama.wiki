@@ -4273,9 +4273,10 @@ species Tester {
 #### Facets 
   
 * **`message`** (any type), (omissible) : the text to display.
+* `background` (rgb): The color of the background of the text
 * `category` (a label): a category label, used to group parameters in the interface
 * `color` (rgb): The color with wich the text will be displayed
-* `font` (any type in [font, string]): the font used to draw the text, if any. Applying this facet to geometries or images has no effect. You can construct here your font with the operator "font". ex : font:font("Helvetica", 20 , #plain) 
+* `font` (any type in [font, string]): the font used to draw the text, which can be built with the operator "font". ex : font:font("Helvetica", 20 , #bold) 
  	
 #### Definition
 
