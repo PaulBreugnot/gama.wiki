@@ -83,33 +83,6 @@ output {
 
 ## Complete Model
 
-This model is available in the model library (under Tutorials > 3D) and the GIT version of the model can be found here [Model 01.gaml](https://github.com/gama-platform/gama/blob/master/msi.gama.models/models/Tutorials/3D/models/Model%2001.gaml)
-
-```
-model Tuto3D
-
-global {
-    int nb_cells <- 100;
-	
-    init { 
-        create cell number: nb_cells { 
-            location <- {rnd(100), rnd(100), rnd(100)};       
-        } 
-    }  
-} 
-  
-species cell {                      
-    aspect default {
-        draw sphere(1) color: #blue;   
-    }
-}
-
-experiment Tuto3D  type: gui {
-    parameter "Initial number of cells: " var: nb_cells min: 1 max: 1000 category: "Cells" ;	
-    output {
-        display View1 type: opengl {
-            species cell;
-        }
-    }
-}
+```gaml reference
+https://github.com/gama-platform/gama/blob/master/msi.gama.models/models/Tutorials/3D/models/Model%2001.gaml
 ```
