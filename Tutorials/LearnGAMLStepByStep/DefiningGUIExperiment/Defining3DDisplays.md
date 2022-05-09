@@ -35,6 +35,8 @@ Such as:
 
 - Any GIS file can be visualized in 3D and a texture can be applied to the 3D shape in [GIS Visualization.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.8.2/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/GIS%20Visualization.gaml)
 
+![gis_vizu](resources/images/runningExperiments/gis_vizu.png)
+
 - GAMA is handling different kind of lighting such as spot lights and point lights as illustrated in [Lighting.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.8.1/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/Lighting.gaml)
 
 - [Moving 3D object.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.8.1/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/Moving%203D%20object.gaml) which shows how to draw a moving objet as a OBJ File and how to apply a 3D rotation on it 
