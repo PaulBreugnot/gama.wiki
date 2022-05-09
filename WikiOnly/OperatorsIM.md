@@ -380,10 +380,10 @@ file f <-image_file("file.png");
 ### `in`
 
 #### Possible uses: 
-  * `string` **`in`** `string` --->  `bool`
-  * **`in`** (`string` , `string`) --->  `bool`
   * `unknown` **`in`** `container` --->  `bool`
-  * **`in`** (`unknown` , `container`) --->  `bool` 
+  * **`in`** (`unknown` , `container`) --->  `bool`
+  * `string` **`in`** `string` --->  `bool`
+  * **`in`** (`string` , `string`) --->  `bool` 
 
 #### Result: 
 true if the right operand contains the left operand, false otherwise  
@@ -392,16 +392,16 @@ true if the right operand contains the left operand, false otherwise
 the definition of in depends on the container
 
 #### Special cases:     
-  * if both operands are strings, returns true if the left-hand operand patterns is included in to the right-hand string;    
-  * if the right operand is nil or empty, in returns false
+  * if the right operand is nil or empty, in returns false    
+  * if both operands are strings, returns true if the left-hand operand patterns is included in to the right-hand string;
 
 #### Examples: 
 ``` 
-bool var0 <-  'bc' in 'abcded'; // var0 equals true 
-bool var1 <- 2 in [1,2,3,4,5,6]; // var1 equals true 
-bool var2 <- 7 in [1,2,3,4,5,6]; // var2 equals false 
-bool var3 <- 3 in [1::2, 3::4, 5::6]; // var3 equals false 
-bool var4 <- 6 in [1::2, 3::4, 5::6]; // var4 equals true
+bool var0 <- 2 in [1,2,3,4,5,6]; // var0 equals true 
+bool var1 <- 7 in [1,2,3,4,5,6]; // var1 equals false 
+bool var2 <- 3 in [1::2, 3::4, 5::6]; // var2 equals false 
+bool var3 <- 6 in [1::2, 3::4, 5::6]; // var3 equals true 
+bool var4 <-  'bc' in 'abcded'; // var4 equals true
 ```
       
 
@@ -575,14 +575,14 @@ map var0 <- [1,2,3,4,5,6,7,8] index_by (each - 1); // var0 equals [0::1, 1::2, 2
 ### `index_of`
 
 #### Possible uses: 
+  * `list` **`index_of`** `unknown` --->  `int`
+  * **`index_of`** (`list` , `unknown`) --->  `int`
   * `species` **`index_of`** `unknown` --->  `int`
   * **`index_of`** (`species` , `unknown`) --->  `int`
   * `string` **`index_of`** `string` --->  `int`
   * **`index_of`** (`string` , `string`) --->  `int`
   * `matrix` **`index_of`** `unknown` --->  `point`
   * **`index_of`** (`matrix` , `unknown`) --->  `point`
-  * `list` **`index_of`** `unknown` --->  `int`
-  * **`index_of`** (`list` , `unknown`) --->  `int`
   * `map<unknown,unknown>` **`index_of`** `unknown` --->  `unknown`
   * **`index_of`** (`map<unknown,unknown>` , `unknown`) --->  `unknown` 
 
@@ -595,25 +595,25 @@ The definition of index_of and the type of the index depend on the container
 #### Special cases:     
   * if the left operator is a species, returns the index of an agent in a species. If the argument is not an agent of this species, returns -1. Use int(agent) instead    
   * if the left operand is a map, index_of returns the index of a value or nil if the value is not mapped    
+  * if the left operand is a list, index_of returns the index as an integer 
+  
+``` 
+int var0 <- [1,2,3,4,5,6] index_of 4; // var0 equals 3 
+int var1 <- [4,2,3,4,5,4] index_of 4; // var1 equals 0
+``` 
+
+    
   * if both operands are strings, returns the index within the left-hand string of the first occurrence of the given right-hand string 
   
 ``` 
-int var0 <-  "abcabcabc" index_of "ca"; // var0 equals 2
+int var2 <-  "abcabcabc" index_of "ca"; // var2 equals 2
 ``` 
 
     
   * if the left operand is a matrix, index_of returns the index as a point 
   
 ``` 
-point var1 <- matrix([[1,2,3],[4,5,6]]) index_of 4; // var1 equals {1.0,0.0}
-``` 
-
-    
-  * if the left operand is a list, index_of returns the index as an integer 
-  
-``` 
-int var2 <- [1,2,3,4,5,6] index_of 4; // var2 equals 3 
-int var3 <- [4,2,3,4,5,4] index_of 4; // var3 equals 0
+point var3 <- matrix([[1,2,3],[4,5,6]]) index_of 4; // var3 equals {1.0,0.0}
 ``` 
 
 
@@ -675,47 +675,47 @@ casts the operand in a int object.
 ### `inter`
 
 #### Possible uses: 
-  * `container` **`inter`** `container` --->  `list`
-  * **`inter`** (`container` , `container`) --->  `list`
   * `geometry` **`inter`** `geometry` --->  `geometry`
-  * **`inter`** (`geometry` , `geometry`) --->  `geometry` 
+  * **`inter`** (`geometry` , `geometry`) --->  `geometry`
+  * `container` **`inter`** `container` --->  `list`
+  * **`inter`** (`container` , `container`) --->  `list` 
 
 #### Result: 
-the intersection of the two operands
-A geometry resulting from the intersection between the two geometries  
+A geometry resulting from the intersection between the two geometries
+the intersection of the two operands  
 
 #### Comment: 
 both containers are transformed into sets (so without duplicated element, cf. remove_deplicates operator) before the set intersection is computed.
 
 #### Special cases:     
-  * if an operand is a graph, it will be transformed into the set of its nodes    
   * returns nil if one of the operands is nil    
+  * if an operand is a graph, it will be transformed into the set of its nodes    
   * if an operand is a map, it will be transformed into the set of its values 
   
 ``` 
-list var0 <- [1::2, 3::4, 5::6] inter [2,4]; // var0 equals [2,4] 
-list var1 <- [1::2, 3::4, 5::6] inter [1,3]; // var1 equals []
+list var3 <- [1::2, 3::4, 5::6] inter [2,4]; // var3 equals [2,4] 
+list var4 <- [1::2, 3::4, 5::6] inter [1,3]; // var4 equals []
 ``` 
 
     
   * if an operand is a matrix, it will be transformed into the set of the lines 
   
 ``` 
-list var2 <- matrix([[3,2,1],[4,5,4]]) inter [3,4]; // var2 equals [3,4]
+list var5 <- matrix([[3,2,1],[4,5,4]]) inter [3,4]; // var5 equals [3,4]
 ``` 
 
 
 
 #### Examples: 
 ``` 
-list var3 <- [1,2,3,4,5,6] inter [2,4]; // var3 equals [2,4] 
-list var4 <- [1,2,3,4,5,6] inter [0,8]; // var4 equals [] 
-geometry var5 <- square(10) inter circle(5); // var5 equals circle(5)
+geometry var0 <- square(10) inter circle(5); // var0 equals circle(5) 
+list var1 <- [1,2,3,4,5,6] inter [2,4]; // var1 equals [2,4] 
+list var2 <- [1,2,3,4,5,6] inter [0,8]; // var2 equals []
 ```
       
 
 
-**See also:** [remove_duplicates](OperatorsNR#remove_duplicates), [union](OperatorsSZ#union), [+](OperatorsAA#+), [-](OperatorsAA#-), 
+**See also:** [union](OperatorsSZ#union), [+](OperatorsAA#+), [-](OperatorsAA#-), [remove_duplicates](OperatorsNR#remove_duplicates), 
     	
 ----
 
@@ -1505,15 +1505,15 @@ The algorithm finds a minimum spanning tree T using Prim's algorithm, then execu
   * **`kappa`** (`list<unknown>`, `list<unknown>`, `list<unknown>`, `list<unknown>`) --->  `float` 
 
 #### Result: 
+kappa indicator for 2 map comparisons: kappa(list_vals1,list_vals2,categories, weights). Reference: Cohen, J. A coefficient of agreement for nominal scales. Educ. Psychol. Meas. 1960, 20. 
 kappa indicator for 2 map comparisons: kappa(list_vals1,list_vals2,categories). Reference: Cohen, J. A coefficient of agreement for nominal scales. Educ. Psychol. Meas. 1960, 20.
-kappa indicator for 2 map comparisons: kappa(list_vals1,list_vals2,categories, weights). Reference: Cohen, J. A coefficient of agreement for nominal scales. Educ. Psychol. Meas. 1960, 20.
 
 #### Examples: 
 ``` 
+float var0 <- kappa(["cat1","cat3","cat2","cat1","cat3"],["cat1","cat3","cat2","cat3","cat1"],["cat1","cat2","cat3"], [1.0, 2.0, 3.0, 1.0, 5.0]); // var0 equals 0.29411764705882354 
 kappa([cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2,cat1,cat2],[cat1,cat2,cat3]) 
-float var1 <- kappa([1,3,5,1,5],[1,1,1,1,5],[1,3,5]); // var1 equals 0.3333333333333334 
-float var2 <- kappa([1,1,1,1,5],[1,1,1,1,5],[1,3,5]); // var2 equals 1.0 
-float var3 <- kappa(["cat1","cat3","cat2","cat1","cat3"],["cat1","cat3","cat2","cat3","cat1"],["cat1","cat2","cat3"], [1.0, 2.0, 3.0, 1.0, 5.0]); // var3 equals 0.29411764705882354
+float var2 <- kappa([1,3,5,1,5],[1,1,1,1,5],[1,3,5]); // var2 equals 0.3333333333333334 
+float var3 <- kappa([1,1,1,1,5],[1,1,1,1,5],[1,3,5]); // var3 equals 1.0
 ```
   
     	
@@ -1567,14 +1567,14 @@ returns the list of clusters (list of instance indices) computed with the kmeans
   * The maximum number of (third operand) can be omitted. 
   
 ``` 
-list<list> var0 <- kmeans ([[2,4,5], [3,8,2], [1,1,3], [4,3,4]],2); // var0 equals [[0,2,3],[1]]
+list<list> var1 <- kmeans ([[2,4,5], [3,8,2], [1,1,3], [4,3,4]],2); // var1 equals [[0,2,3],[1]]
 ``` 
 
 
 
 #### Examples: 
 ``` 
-list<list> var1 <- kmeans ([[2,4,5], [3,8,2], [1,1,3], [4,3,4]],2,10); // var1 equals [[0,2,3],[1]]
+list<list> var0 <- kmeans ([[2,4,5], [3,8,2], [1,1,3], [4,3,4]],2,10); // var0 equals [[0,2,3],[1]]
 ```
   
     	
@@ -1645,8 +1645,8 @@ The algorithm is a near linear time algorithm capable of discovering communities
 ### `last`
 
 #### Possible uses: 
-  * **`last`** (`container<KeyType,ValueType>`) --->  `ValueType`
   * **`last`** (`string`) --->  `string`
+  * **`last`** (`container<KeyType,ValueType>`) --->  `ValueType`
   * `int` **`last`** `container` --->  `list`
   * **`last`** (`int` , `container`) --->  `list` 
 
@@ -1664,17 +1664,17 @@ the last operator behavior depends on the nature of the operand
   * if it is a matrix, last returns the element at {length-1,length-1} in the matrix    
   * for a matrix of int or float, it will return 0 if the matrix is empty    
   * for a matrix of object or geometry, it will return nil if the matrix is empty    
-  * if it is a list, last returns the last element of the list, or nil if the list is empty 
-  
-``` 
-int var0 <- last ([1, 2, 3]); // var0 equals 3
-``` 
-
-    
   * if it is a string, last returns a string composed of its last character, or an empty string if the operand is empty 
   
 ``` 
-string var1 <- last ('abce'); // var1 equals 'e'
+string var0 <- last ('abce'); // var0 equals 'e'
+``` 
+
+    
+  * if it is a list, last returns the last element of the list, or nil if the list is empty 
+  
+``` 
+int var1 <- last ([1, 2, 3]); // var1 equals 3
 ``` 
 
     
@@ -1693,14 +1693,14 @@ string var1 <- last ('abce'); // var1 equals 'e'
 #### Possible uses: 
   * `string` **`last_index_of`** `string` --->  `int`
   * **`last_index_of`** (`string` , `string`) --->  `int`
-  * `matrix` **`last_index_of`** `unknown` --->  `point`
-  * **`last_index_of`** (`matrix` , `unknown`) --->  `point`
+  * `list` **`last_index_of`** `unknown` --->  `int`
+  * **`last_index_of`** (`list` , `unknown`) --->  `int`
   * `species` **`last_index_of`** `unknown` --->  `int`
   * **`last_index_of`** (`species` , `unknown`) --->  `int`
   * `map<unknown,unknown>` **`last_index_of`** `unknown` --->  `unknown`
   * **`last_index_of`** (`map<unknown,unknown>` , `unknown`) --->  `unknown`
-  * `list` **`last_index_of`** `unknown` --->  `int`
-  * **`last_index_of`** (`list` , `unknown`) --->  `int` 
+  * `matrix` **`last_index_of`** `unknown` --->  `point`
+  * **`last_index_of`** (`matrix` , `unknown`) --->  `point` 
 
 #### Result: 
 the index of the last occurence of the right operand in the left operand container  
@@ -1717,31 +1717,31 @@ int var0 <- "abcabcabc" last_index_of "ca"; // var0 equals 5
 ``` 
 
     
-  * if the left operand is a matrix, last_index_of returns the index as a point 
+  * if the left operand is a list, last_index_of returns the index as an integer 
   
 ``` 
-point var1 <- matrix([[1,2,3],[4,5,4]]) last_index_of 4; // var1 equals {1.0,2.0}
+int var1 <- [1,2,3,4,5,6] last_index_of 4; // var1 equals 3 
+int var2 <- [4,2,3,4,5,4] last_index_of 4; // var2 equals 5
 ``` 
 
     
   * if the left operand is a map, last_index_of returns the index as an int (the key of the pair) 
   
 ``` 
-unknown var2 <- [1::2, 3::4, 5::4] last_index_of 4; // var2 equals 5
+unknown var3 <- [1::2, 3::4, 5::4] last_index_of 4; // var3 equals 5
 ``` 
 
     
-  * if the left operand is a list, last_index_of returns the index as an integer 
+  * if the left operand is a matrix, last_index_of returns the index as a point 
   
 ``` 
-int var3 <- [1,2,3,4,5,6] last_index_of 4; // var3 equals 3 
-int var4 <- [4,2,3,4,5,4] last_index_of 4; // var4 equals 5
+point var4 <- matrix([[1,2,3],[4,5,4]]) last_index_of 4; // var4 equals {1.0,2.0}
 ``` 
 
     
 
 
-**See also:** [at](OperatorsAA#at), [index_of](OperatorsIM#index_of), [last_index_of](OperatorsIM#last_index_of), 
+**See also:** [at](OperatorsAA#at), [last_index_of](OperatorsIM#last_index_of), [index_of](OperatorsIM#index_of), 
     	
 ----
 
@@ -2128,8 +2128,8 @@ loaded submodel
 ### `log`
 
 #### Possible uses: 
-  * **`log`** (`int`) --->  `float`
-  * **`log`** (`float`) --->  `float` 
+  * **`log`** (`float`) --->  `float`
+  * **`log`** (`int`) --->  `float` 
 
 #### Result: 
 Returns the logarithm (base 10) of the operand.
@@ -2139,8 +2139,8 @@ Returns the logarithm (base 10) of the operand.
 
 #### Examples: 
 ``` 
-float var0 <- log(1); // var0 equals 0.0 
-float var1 <- log(10); // var1 equals 1.0
+float var0 <- log(10); // var0 equals 1.0 
+float var1 <- log(1); // var1 equals 0.0
 ```
       
 
@@ -2223,24 +2223,24 @@ float var0 <- lognormal_rnd(2,3) ; // var0 equals 0.731
 ### `lognormal_trunc_rnd`
 
 #### Possible uses: 
-  * **`lognormal_trunc_rnd`** (`float`, `float`, `float`, `bool`) --->  `float`
-  * **`lognormal_trunc_rnd`** (`float`, `float`, `float`, `float`) --->  `float` 
+  * **`lognormal_trunc_rnd`** (`float`, `float`, `float`, `float`) --->  `float`
+  * **`lognormal_trunc_rnd`** (`float`, `float`, `float`, `bool`) --->  `float` 
 
 #### Result: 
 returns a random value from a truncated Log-Normal distribution (in a range or given only one boundary) with specified values of the shape (alpha) and scale (beta) parameters. See https://en.wikipedia.org/wiki/Log-normal_distribution for more details.
 
 #### Special cases:     
-  * when 1 float and a boolean (isMax) operands are specified, the float value represents the single boundary (max if the boolean is true, min otherwise), 
-  
-``` 
-lognormal_trunc_rnd(2,3,5,true)
-``` 
-
-    
   * when 2 float operands are specified, they are taken as mininimum and maximum values for the result 
   
 ``` 
 lognormal_trunc_rnd(2,3,0,5)
+``` 
+
+    
+  * when 1 float and a boolean (isMax) operands are specified, the float value represents the single boundary (max if the boolean is true, min otherwise), 
+  
+``` 
+lognormal_trunc_rnd(2,3,5,true)
 ``` 
 
     
