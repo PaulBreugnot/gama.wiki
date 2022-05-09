@@ -1,6 +1,4 @@
-# GAMA
-
-<p><img src="https://gama-platform.github.io/resources/images/general/GamaPlatform.png" width="100px" alt="GAMA logo" /></p>
+# GAMA Platform
 
 GAMA is a modeling and simulation development environment for building spatially explicit agent-based simulations. 
 
@@ -34,7 +32,7 @@ Thanks to its high-level and intuitive language, GAMA has been developed to be u
 
 GAML is the language used in GAMA, coded in Java. It is an agent-based language, that provides you the possibility to build your model with [several paradigms of modeling](MultiParadigmModeling). Once your model is ready, certain features allow you to [explore and calibrate it](ExploringModels), using the input parameters you defined  your simulation.
 
-We provide continous support through the [active mailing list](https://groups.google.com/forum/#!forum/gama-platform) where our team and other users will answer your questions. Besides, you can learn GAML on your own, following the [step by step tutorial](LearnGAMLStepByStep), or [personal learning path](Tutorials) in order reach the point you are interested in.
+We provide continous support through the [active mailing list](https://groups.google.com/forum/#!forum/gama-platform) where our team and other users will answer your questions. Besides, you can learn GAML on your own, following the [step by step tutorial](LearnGAMLStepByStep), and the other [tutorials](Tutorials) available.
 
 ![High level language](resources/images/general/high_level_language.png)  
 
