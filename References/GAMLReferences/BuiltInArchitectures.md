@@ -82,7 +82,7 @@ Represents the default behavioral architecture attached to species of agents if 
 
 
 ## rules
- 
+A control architecture based on the concept of rules 
 
 ### Variables
 

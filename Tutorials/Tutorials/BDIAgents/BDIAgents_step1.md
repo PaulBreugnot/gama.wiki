@@ -76,49 +76,7 @@ output {
 
 ## Complete Model
 
+
+```gaml reference
+https://github.com/gama-platform/gama/blob/GAMA_1.8.2/msi.gaml.architecture.simplebdi/models/BDI%20Architecture/models/Tutorial/BDI%20tutorial%201.gaml
 ```
-model BDItutorial1
-
-global {
-    int nb_mines <- 10; 
-    market the_market;
-    float step <- 10#mn;	
-    geometry shape <- square(20 #km);
-	
-    init {
-	create market {
-	    the_market <- self;
-	}
-	create gold_mine number: nb_mines;
-    }
-}
-
-species gold_mine {
-    int quantity <- rnd(1,20);
-    aspect default {
-	draw triangle(200 + quantity * 50) color: (quantity > 0) ? #yellow : #gray border: #black;	
-    }
-}
-
-species market {
-    int golds;
-    aspect default {
-        draw square(1000) color: #black ;
-    }
-}
-
-experiment GoldBdi type: gui {
-    output {
-        display map type: opengl {
-	    species market ;
-	    species gold_mine ;
-	}
-    }
-}
-```
-
-[Back to the start of the tutorial](BDIAgents)
-1. [Definition of the BDI miners](BDIAgents_step2)
-1. [Definition of social relations between miners](BDIAgents_step3)
-1. [Use of emotions and personality for the miners](BDIAgents_step4)
-1. [Adding norms, obligations and enforcement](BDIAgents_step5)

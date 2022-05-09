@@ -101,7 +101,7 @@
     8. [Operators [I-M]](OperatorsIM)
     9. [Operators [N-R]](OperatorsNR)
     10. [Operators [S-Z]](OperatorsSZ)
-8. [Index](Index)
+8. [Exhaustive list of GAMA Keywords](Exhaustive-list-of-GAMA-Keywords)
 
 ## [Tutorials](Tutorials)
   1.[Pedagogical materials](Pedagogical-Materials)
