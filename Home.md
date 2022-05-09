@@ -1,15 +1,9 @@
 # GAMA Platform
 
-GAMA is a modeling and simulation development environment for building spatially explicit agent-based simulations. 
-
-* [**Multiple application domains:**](#multiple-application-domains) Use GAMA for whatever application domain you want. 
-* [**High-level and Intuitive Agent-based language:**](#high-level-and-intuitive-agent-based-language) Write your models easily using GAML, a high-level and intuitive agent-based language.
-* [**GIS and Data-Driven models:**](#gis-and-data-driven-models) Instantiate agents from any dataset, including GIS data, and execute large-scale simulations (up to millions of agents).
-* [**Declarative user interface:**](#declarative-user-interface) Declare interfaces supporting deep inspections on agents, user-controlled action panels, multi-layer 2D/3D displays & agent aspects.
+GAMA is an open-source modeling and simulation development environment for building spatially explicit agent-based simulations. 
+It has been developed with a very general approach and can be used in any application domain. Some [additional plugins](InstallingPlugins#selected-plugins-provided-by-the-gama-community) have been developed to fit particular needs. The source code is available from the dedicated [Github repository](https://github.com/gama-platform/gama.experimental).
 
 Its latest version, **1.8.2**, can be freely [downloaded](https://gama-platform.github.io/download) or built from [source](https://github.com/gama-platform/gama/), and comes pre-loaded with several models, [tutorials](Tutorials) and a complete [on-line documentation](Overview).
-
-GAMA has been developed with a very general approach and can be used for many application domains. Some [additional plugins](InstallingPlugins#selected-plugins-provided-by-the-gama-community) have been developed to fit particular needs. The source code is available from our dedicated [Github repository](https://github.com/gama-platform/gama.experimental).
 
 ## GIS and Data-Driven models
 
