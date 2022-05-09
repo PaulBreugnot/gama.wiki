@@ -20,20 +20,6 @@ Examples of application domains where GAMA is mostly present:
 * Epidemiology
 * Environment
 
-## Training sessions
-Regular [training sessions](TrainingSession) about topics such as "urban management", "epidemiology", "risk management" are also provided by the team.
-Since GAMA is an open-source software that continues to grow, if you have any particular needs for improvement, feel free to [share it to its active community](https://groups.google.com/forum/#!forum/gama-platform)!
-
-![Multiple application domains](resources/images/general/multiple_application_domains.png)  
-
-## High-level and intuitive agent-based language
-
-Thanks to its high-level and intuitive language, GAMA has been developed to be used by non-computer scientists. You can create your world, declare your species, give them some special behaviors, and display them and their interactions in [less than 10 minutes](https://www.youtube.com/watch?v=YGHw1LSzd-E).
-
-GAML is the language used in GAMA, coded in Java. It is an agent-based language, that provides you the possibility to build your model with [several paradigms of modeling](MultiParadigmModeling). Once your model is ready, certain features allow you to [explore and calibrate it](ExploringModels), using the input parameters you defined  your simulation.
-
-We provide continous support through the [active mailing list](https://groups.google.com/forum/#!forum/gama-platform) where our team and other users will answer your questions. Besides, you can learn GAML on your own, following the [step by step tutorial](LearnGAMLStepByStep), and the other [tutorials](Tutorials) available.
-
 ## GIS and Data-Driven models
 
 GAMA (GIS Agent-based Modeling Architecture) provides you, since its creation, the possibility to load easily GIS (Geographic Information System).
@@ -46,6 +32,13 @@ GAMA has been used in [large-scale projects](Projects), using a great number of 
 
 ![Data-driven models](resources/images/general/data_driven_models.png)  
 
+## High-level and intuitive agent-based language
+
+Thanks to its high-level and intuitive language, GAMA has been developed to be used by non-computer scientists. You can create your world, declare your species, give them some special behaviors, and display them and their interactions in [less than 10 minutes](https://www.youtube.com/watch?v=YGHw1LSzd-E).
+
+GAML is the language used in GAMA, coded in Java. It is an agent-based language, that provides you the possibility to build your model with [several paradigms of modeling](MultiParadigmModeling). Once your model is ready, certain features allow you to [explore and calibrate it](ExploringModels), using the input parameters you defined  your simulation.
+
+We provide continous support through the [active mailing list](https://groups.google.com/forum/#!forum/gama-platform) where our team and other users will answer your questions. Besides, you can learn GAML on your own, following the [step by step tutorial](LearnGAMLStepByStep), and the other [tutorials](Tutorials) available.
 
 ## Declarative user interface
 
@@ -56,6 +49,12 @@ Advanced [3D displays](Defining3DDisplays) are provided: you can control lights,
 During the simulations, some advanced features are available to [inspect the population of your agents](InspectorsAndMonitors). To make your model more interactive, you can add easily some [user-controlled action panels, or mouse events](DefiningUserInteraction).
 
 ![Declarative User Interface](resources/images/general/declarative_UI.png)  
+
+## Training sessions
+Regular [training sessions](TrainingSession) about topics such as "urban management", "epidemiology", "risk management" are also provided by the team.
+Since GAMA is an open-source software that continues to grow, if you have any particular needs for improvement, feel free to [share it to its active community](https://groups.google.com/forum/#!forum/gama-platform)!
+
+![Multiple application domains](resources/images/general/multiple_application_domains.png)  
 
 ______________________________________
 ## Development Team
