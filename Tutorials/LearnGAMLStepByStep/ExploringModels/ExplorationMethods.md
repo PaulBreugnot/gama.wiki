@@ -302,7 +302,9 @@ experiment PSO type: batch keep_seed: true repeat: 3 until: ( time > 5000 ) {
 
 ## Sobol Exploration: `sobol`
 
-This is an implementation of the Sobol exploration. See with Kevin Chapuis for more informations.
+This is an implementation of the Sobol sensitivity analysis exploration. It is based on the implementation of the algorithm provided by http://moeaframework.org under the GPL GNU licence.
+
+Rational behind the Sobol sensitivity analysis can be found in Saltelli article (https://doi.org/10.1016/S0010-4655(02)00280-1). To put it simple, the procedure randomly drawn N x P points in the parameter space (with N defined by the `sample` parameter and P the number of parameters to explore), execute the set of associated simulation and compute first, second and total ordered sensitivity indexes. Intuitively, those values give an estimated contribution of the parameters to the variability of one or several outputs (the `outputs` list in parameter of the method). 
 
 ### Method facets (i.e. parameters):
 
