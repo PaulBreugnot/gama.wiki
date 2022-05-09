@@ -6,7 +6,7 @@ GAMA exists since 2007 and has undergone a number of changes since its first rel
 
 ## GAMA 1.8.2 (May 2022)
 
-Version 1.8.2 is the current version of GAMA, built originally to bring the compatibility with Windows 11, masOS Monterey, Apple Silicon processors, and JDK 17 (the latest long-term support version of Java). It also provides several new features, bug fixes and enhancements of existing features, which are listed on the [release description]. 
+Version 1.8.2 is the current version of GAMA, built originally to bring the compatibility with Windows 11, masOS Monterey, Apple Silicon processors, and JDK 17 (the latest long-term support version of Java). It also provides several new features, bug fixes and enhancements of existing features, which are listed on the [release description](https://github.com/gama-platform/gama/releases/tag/1.8.2). 
 
 ![images/splash_1_8_2.png](resources/images/splashscreens/splash_1_8_2.png)
 
