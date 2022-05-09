@@ -39,8 +39,10 @@ Such as:
 
 - GAMA is handling different kind of lighting such as spot lights and point lights as illustrated in [Lighting.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.8.1/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/Lighting.gaml)
 
-![gis_vizu](resources/images/runningExperiments/gis_vizu.png)
+![light_vizu](resources/images/runningExperiments/light_vizu.png)
 
 - [Moving 3D object.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.8.1/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/Moving%203D%20object.gaml) which shows how to draw a moving objet as a OBJ File and how to apply a 3D rotation on it 
+
+![moving_object_vizu](resources/images/runningExperiments/moving_object_vizu.png)
 
 - Specular light can also be defined as illustrated in [Specular effects.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.8.1/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/Specular%20effects.gaml)
