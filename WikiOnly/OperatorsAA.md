@@ -1564,15 +1564,15 @@ the kml export manager with new 3D model: specify the 3D model (collada) to add 
   * **`add_attribute`** (`gen_population_generator`, `string`, `any GAML type`, `list`, `bool`, `string`, `any GAML type`) --->  `gen_population_generator` 
 
 #### Result: 
-add an attribute defined by its name (string), its datatype (type), its list of values (list) and record name (name of the attribute to record) to a population_generator
 add an attribute defined by its name (string), its datatype (type), its list of values (list) to a population_generator
+add an attribute defined by its name (string), its datatype (type), its list of values (list) and record name (name of the attribute to record) to a population_generator
 add an attribute defined by its name (string), its datatype (type), its list of values (list) to a population_generator
 add an attribute defined by its name (string), its datatype (type), its list of values (list) and attributeType name (type of the attribute among "range" and "unique") to a population_generator
 
 #### Examples: 
 ``` 
-add_attribute(pop_gen, "iris", string,liste_iris, "unique", "P13_POP") 
 add_attribute(pop_gen, "Sex", string,["Man", "Woman"]) 
+add_attribute(pop_gen, "iris", string,liste_iris, "unique", "P13_POP") 
 add_attribute(pop_gen, "Sex", string,["Man", "Woman"]) 
 add_attribute(pop_gen, "iris", string, liste_iris, "unique")
 ```
