@@ -25,7 +25,7 @@ Advanced [3D displays](Defining3DDisplays) are provided with all the support req
 
 During simulations, interactive features can be made available to [inspect the population of agents](InspectorsAndMonitors), define [user-controlled action panels, or interactions with the displays](DefiningUserInteraction) and external devices. 
 
-![Declarative User Interface](resources/images/general/declarative_UI.png)  
+![Declarative User Interface](resources/images/general/welcome_page_modeling_simulation_perspective.png)  
 
 ______________________________________
 ## Development Team
