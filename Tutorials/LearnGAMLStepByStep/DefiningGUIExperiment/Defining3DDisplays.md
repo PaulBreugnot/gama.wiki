@@ -46,3 +46,5 @@ Such as:
 ![moving_object_vizu](resources/images/runningExperiments/moving_object_vizu.png)
 
 - Specular light can also be defined as illustrated in [Specular effects.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.8.1/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/Specular%20effects.gaml)
+
+![lighting_vizu_2](resources/images/runningExperiments/lighting_vizu_2.png)
