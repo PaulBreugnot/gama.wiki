@@ -33,7 +33,7 @@ Advanced [3D displays](Defining3DDisplays) are provided: you can control lights,
 
 During the simulations, some advanced features are available to [inspect the population of your agents](InspectorsAndMonitors). To make your model more interactive, you can add easily some [user-controlled action panels, or mouse events](DefiningUserInteraction).
 
-![Declarative User Interface](resources/images/general/declarative_UI.png)  
+![Declarative User Interface](resources/images/general/welcome_page_modeling_simulation_perspective.png)  
 
 ## Training sessions
 Regular [training sessions](TrainingSession) about topics such as "urban management", "epidemiology", "risk management" are also provided by the team.
