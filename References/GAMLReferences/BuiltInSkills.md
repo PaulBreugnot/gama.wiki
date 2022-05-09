@@ -51,7 +51,7 @@ if speed = 5 {
 
 ## Table of Contents
 
-[advanced_driving](#advanced_driving), [driving](#driving), [dynamic_body](#dynamic_body), [fipa](#fipa), [MDXSKILL](#mdxskill), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [public_transport](#public_transport), [public_transport_scheduler](#public_transport_scheduler), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), [static_body](#static_body), 
+[advanced_driving](#advanced_driving), [driving](#driving), [dynamic_body](#dynamic_body), [fipa](#fipa), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [public_transport](#public_transport), [public_transport_scheduler](#public_transport_scheduler), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), [static_body](#static_body), 
     	
 ----
 
@@ -680,57 +680,6 @@ The fipa skill offers some primitives and built-in variables which enable agent 
   	 			
 * **`message`** (24): The message to be replied 			
 * **`contents`** (list): The content of the replying message
-    	
-----
-
-
-
-
-## `MDXSKILL`
-This skill allows agents to be provided with actions and attributes in order to connect to MDX databases
- 
-
-### Variables
-
-	 
- 	
-### Actions
-	  
-	 
-#### **`select`**
-
-****
-
-
-**Returned type:** `list<unknown>`
-
-##### Additional facets: 
-  	 			
-* **`params`** (map): Connection parameters 			
-* **`onColumns`** (string): select string with question marks 			
-* **`onRows`** (list): List of values that are used to replace question marks 			
-* **`from`** (list): List of values that are used to replace question marks 			
-* **`where`** (list): List of values that are used to replace question marks 			
-* **`values`** (list): List of values that are used to replace question marks  
-	 
-#### **`testConnection`**
-
-****
-
-
-**Returned type:** `bool`
-
-##### Additional facets: 
-  	 			
-* **`params`** (map): Connection parameters  
-	 
-#### **`timeStamp`**
-
-****
-
-
-**Returned type:** `float`
-
     	
 ----
 
