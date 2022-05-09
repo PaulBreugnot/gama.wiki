@@ -19,6 +19,8 @@ Such as:
 
 - 3D Model: Creating a simple model with building in 3D from a GIS file extruded in [Building Elevation.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.8.2/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/Building%20Elevation.gaml) 
 
+![Building_Elevation.](resources/images/runningExperiments/building_elevation.png)
+
 - Built-in 3D shapes supported by GAMA are described in [Built-In Shapes.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.8.2/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/Built-In%20Shapes.gaml)
 
 - Features related to camera and the way to manipulate it are found in [Camera Definitions.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.8.2/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/Camera%20Definitions.gaml)
