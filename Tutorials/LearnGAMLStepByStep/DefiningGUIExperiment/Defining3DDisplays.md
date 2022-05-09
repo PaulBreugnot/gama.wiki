@@ -31,6 +31,8 @@ Such as:
 
 - Different point of view can be described on the same simulation and shared by different displays in [Camera Shared Zoom.experiment](https://github.com/gama-platform/gama/blob/GAMA_1.8.2/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/Camera%20Shared%20Zoom.experiment) 
 
+![shared_zoom](resources/images/runningExperiments/shared_zoom.png)
+
 - Any GIS file can be visualized in 3D and a texture can be applied to the 3D shape in [GIS Visualization.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.8.2/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/GIS%20Visualization.gaml)
 
 - GAMA is handling different kind of lighting such as spot lights and point lights as illustrated in [Lighting.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.8.1/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/Lighting.gaml)
