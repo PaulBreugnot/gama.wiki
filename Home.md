@@ -34,9 +34,6 @@ GAML is the language used in GAMA, coded in Java. It is an agent-based language,
 
 We provide continous support through the [active mailing list](https://groups.google.com/forum/#!forum/gama-platform) where our team and other users will answer your questions. Besides, you can learn GAML on your own, following the [step by step tutorial](LearnGAMLStepByStep), and the other [tutorials](Tutorials) available.
 
-![High level language](resources/images/general/high_level_language.png)  
-
-
 ## GIS and Data-Driven models
 
 GAMA (GIS Agent-based Modeling Architecture) provides you, since its creation, the possibility to load easily GIS (Geographic Information System).
