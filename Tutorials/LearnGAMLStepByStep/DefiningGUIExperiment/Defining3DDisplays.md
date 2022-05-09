@@ -23,6 +23,8 @@ Such as:
 
 - Built-in 3D shapes supported by GAMA are described in [Built-In Shapes.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.8.2/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/Built-In%20Shapes.gaml)
 
+![built-in_shape](resources/images/runningExperiments/built-in_shape.png)
+
 - Features related to camera and the way to manipulate it are found in [Camera Definitions.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.8.2/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/Camera%20Definitions.gaml)
 
 - Different point of view can be described on the same simulation and shared by different displays in [Camera Shared Zoom.experiment](https://github.com/gama-platform/gama/blob/GAMA_1.8.2/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/3D%20Visualization/models/Camera%20Shared%20Zoom.experiment) 
