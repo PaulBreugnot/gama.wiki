@@ -376,10 +376,10 @@ list var0 <- (self neighbors_at (10)); // var0 equals all the agents located at 
 ### `neighbors_of`
 
 #### Possible uses: 
-  * `topology` **`neighbors_of`** `agent` --->  `list`
-  * **`neighbors_of`** (`topology` , `agent`) --->  `list`
   * `graph` **`neighbors_of`** `unknown` --->  `list`
   * **`neighbors_of`** (`graph` , `unknown`) --->  `list`
+  * `topology` **`neighbors_of`** `agent` --->  `list`
+  * **`neighbors_of`** (`topology` , `agent`) --->  `list`
   * `field` **`neighbors_of`** `point` --->  `list<point>`
   * **`neighbors_of`** (`field` , `point`) --->  `list<point>`
   * **`neighbors_of`** (`topology`, `geometry`, `float`) --->  `list` 
@@ -391,21 +391,21 @@ a list, containing all the agents of the same species than the argument (if it i
   * a list, containing all the agents of the same species than the left argument (if it is an agent) located at a distance inferior or equal to the third argument to the second argument (agent, geometry or point) considering the first operand topology. 
   
 ``` 
-list var3 <- neighbors_of (topology(self), self,10); // var3 equals all the agents located at a distance lower or equal to 10 to the agent applying the operator considering its topology.
+list var0 <- neighbors_of (topology(self), self,10); // var0 equals all the agents located at a distance lower or equal to 10 to the agent applying the operator considering its topology.
 ``` 
 
 
 
 #### Examples: 
 ``` 
-list var0 <- topology(self) neighbors_of self; // var0 equals returns all the agents located at a distance lower or equal to 1 to the agent applying the operator considering its topology. 
 list var1 <- graphEpidemio neighbors_of (node(3)); // var1 equals [node0,node2] 
-list var2 <- graphFromMap neighbors_of node({12,45}); // var2 equals [{1.0,5.0},{34.0,56.0}]
+list var2 <- graphFromMap neighbors_of node({12,45}); // var2 equals [{1.0,5.0},{34.0,56.0}] 
+list var3 <- topology(self) neighbors_of self; // var3 equals returns all the agents located at a distance lower or equal to 1 to the agent applying the operator considering its topology.
 ```
       
 
 
-**See also:** [neighbors_at](OperatorsNR#neighbors_at), [closest_to](OperatorsBC#closest_to), [overlapping](OperatorsNR#overlapping), [agents_overlapping](OperatorsAA#agents_overlapping), [agents_inside](OperatorsAA#agents_inside), [agent_closest_to](OperatorsAA#agent_closest_to), [predecessors_of](OperatorsNR#predecessors_of), [successors_of](OperatorsSZ#successors_of), 
+**See also:** [predecessors_of](OperatorsNR#predecessors_of), [successors_of](OperatorsSZ#successors_of), [neighbors_at](OperatorsNR#neighbors_at), [closest_to](OperatorsBC#closest_to), [overlapping](OperatorsNR#overlapping), [agents_overlapping](OperatorsAA#agents_overlapping), [agents_inside](OperatorsAA#agents_inside), [agent_closest_to](OperatorsAA#agent_closest_to), 
     	
 ----
 
@@ -1284,8 +1284,8 @@ casts the operand in a pair object.
   * **`palette`** (`map<rgb,float>` , `int`) --->  `list<rgb>` 
 
 #### Result: 
-transforms a list of n colors into a palette (necessary for some layers)
 returns a list of n colors chosen in the gradient provided. Colors are chosen by interpolating the stops of the gradient (the colors) using their weight, in the order described in the gradient. In case the map<rgb, float> passed in argument is not a gradient but a scale, the colors will be chosen in the set of colors and might appear duplicated in the palette
+transforms a list of n colors into a palette (necessary for some layers)
     	
 ----
 
@@ -1381,31 +1381,31 @@ path p <- path([{12,12},{30,30},{50,50}]);
 #### Possible uses: 
   * `map<agent,unknown>` **`path_between`** `container<unknown,geometry>` --->  `path`
   * **`path_between`** (`map<agent,unknown>` , `container<unknown,geometry>`) --->  `path`
-  * `topology` **`path_between`** `container<unknown,geometry>` --->  `path`
-  * **`path_between`** (`topology` , `container<unknown,geometry>`) --->  `path`
   * `list<agent>` **`path_between`** `container<unknown,geometry>` --->  `path`
   * **`path_between`** (`list<agent>` , `container<unknown,geometry>`) --->  `path`
-  * **`path_between`** (`topology`, `geometry`, `geometry`) --->  `path`
+  * `topology` **`path_between`** `container<unknown,geometry>` --->  `path`
+  * **`path_between`** (`topology` , `container<unknown,geometry>`) --->  `path`
   * **`path_between`** (`map<agent,unknown>`, `geometry`, `geometry`) --->  `path`
+  * **`path_between`** (`topology`, `geometry`, `geometry`) --->  `path`
   * **`path_between`** (`graph`, `geometry`, `geometry`) --->  `path`
   * **`path_between`** (`list<agent>`, `geometry`, `geometry`) --->  `path` 
 
 #### Result: 
 The shortest path between several objects according to set of cells with corresponding weights
-The shortest path between several objects according to set of cells
 The shortest path between two objects according to set of cells with corresponding weights
+The shortest path between several objects according to set of cells
 The shortest path between a list of two objects in a graph
 The shortest path between two objects according to set of cells
 
 #### Examples: 
 ``` 
 path var0 <- path_between (cell_grid as_map (each::each.is_obstacle ? 9999.0 : 1.0), [ag1, ag2, ag3]); // var0 equals A path between ag1 and ag2 and ag3 passing through the given cell_grid agents with minimal cost 
-path var1 <- my_topology path_between [ag1, ag2]; // var1 equals A path between ag1 and ag2 
-path var2 <- path_between (cell_grid where each.is_free, [ag1, ag2, ag3]); // var2 equals A path between ag1 and ag2 and ag3 passing through the given cell_grid agents 
-path var3 <- my_topology path_between (ag1, ag2); // var3 equals A path between ag1 and ag2 
-path var4 <- path_between (cell_grid as_map (each::each.is_obstacle ? 9999.0 : 1.0), ag1, ag2); // var4 equals A path between ag1 and ag2 passing through the given cell_grid agents with a minimal cost 
-path var5 <- path_between (my_graph, ag1, ag2); // var5 equals A path between ag1 and ag2 
-path var6 <- path_between (cell_grid where each.is_free, ag1, ag2); // var6 equals A path between ag1 and ag2 passing through the given cell_grid agents
+path var1 <- path_between (cell_grid as_map (each::each.is_obstacle ? 9999.0 : 1.0), ag1, ag2); // var1 equals A path between ag1 and ag2 passing through the given cell_grid agents with a minimal cost 
+path var2 <- my_topology path_between (ag1, ag2); // var2 equals A path between ag1 and ag2 
+path var3 <- path_between (cell_grid where each.is_free, [ag1, ag2, ag3]); // var3 equals A path between ag1 and ag2 and ag3 passing through the given cell_grid agents 
+path var4 <- path_between (my_graph, ag1, ag2); // var4 equals A path between ag1 and ag2 
+path var5 <- path_between (cell_grid where each.is_free, ag1, ag2); // var5 equals A path between ag1 and ag2 passing through the given cell_grid agents 
+path var6 <- my_topology path_between [ag1, ag2]; // var6 equals A path between ag1 and ag2
 ```
       
 
@@ -1421,10 +1421,10 @@ path var6 <- path_between (cell_grid where each.is_free, ag1, ag2); // var6 equa
 ### `path_to`
 
 #### Possible uses: 
-  * `point` **`path_to`** `point` --->  `path`
-  * **`path_to`** (`point` , `point`) --->  `path`
   * `geometry` **`path_to`** `geometry` --->  `path`
-  * **`path_to`** (`geometry` , `geometry`) --->  `path` 
+  * **`path_to`** (`geometry` , `geometry`) --->  `path`
+  * `point` **`path_to`** `point` --->  `path`
+  * **`path_to`** (`point` , `point`) --->  `path` 
 
 #### Result: 
 A path between two geometries (geometries, agents or points) considering the topology of the agent applying the operator.
@@ -2236,17 +2236,17 @@ builds a list of int representing all contiguous values from zero to the argumen
 
 #### Special cases:     
   * Passing 0 will return a singleton list with 0.    
-  * When used with 2 operands, it returns the list of int representing all contiguous values from the first to the second argument. Passing the same value for both will return a singleton list with this value 
-  
-``` 
-list var0 <- range(0,2); // var0 equals [0,1,2]
-``` 
-
-    
   * When used with 3 operands, it returns a list of int representing all contiguous values from the first to the second argument, using the step represented by the third argument. The range can be increasing or decreasing. Passing the same value for both will return a singleton list with this value. Passing a step of 0 will result in an exception. Attempting to build infinite ranges (e.g. end > start with a negative step) will similarly not be accepted and yield an exception 
   
 ``` 
-list var1 <- range(0,6,2); // var1 equals [0,2,4,6]
+list var0 <- range(0,6,2); // var0 equals [0,2,4,6]
+``` 
+
+    
+  * When used with 2 operands, it returns the list of int representing all contiguous values from the first to the second argument. Passing the same value for both will return a singleton list with this value 
+  
+``` 
+list var1 <- range(0,2); // var1 equals [0,1,2]
 ``` 
 
 
@@ -2319,8 +2319,8 @@ the center of the rectangle is by default the location of the current agent in w
 #### Examples: 
 ``` 
 geometry var0 <- rectangle(10, 5); // var0 equals a geometry as a rectangle with width = 10 and height = 5. 
-geometry var1 <- rectangle({0.0,0.0}, {10.0,10.0}); // var1 equals a geometry as a rectangle with {1.0,1.0} as the upper-left corner, {10.0,10.0} as the lower-right corner. 
-geometry var2 <- rectangle({10, 5}); // var2 equals a geometry as a rectangle with width = 10 and height = 5.
+geometry var1 <- rectangle({10, 5}); // var1 equals a geometry as a rectangle with width = 10 and height = 5. 
+geometry var2 <- rectangle({0.0,0.0}, {10.0,10.0}); // var2 equals a geometry as a rectangle with {1.0,1.0} as the upper-left corner, {10.0,10.0} as the lower-right corner.
 ```
       
 
@@ -2558,8 +2558,8 @@ This operator should be used in a reflex of an experiment and it will remove the
 ### `reverse`
 
 #### Possible uses: 
-  * **`reverse`** (`string`) --->  `string`
   * **`reverse`** (`map<K,V>`) --->  `map`
+  * **`reverse`** (`string`) --->  `string`
   * **`reverse`** (`container<KeyType,ValueType>`) --->  `container<unknown,unknown>` 
 
 #### Result: 
@@ -2643,10 +2643,10 @@ graph var1 <- graphEpidemio rewire_n 10; // var1 equals the graph with 3 edges r
 #### Possible uses: 
   * `rgb` **`rgb`** `float` --->  `rgb`
   * **`rgb`** (`rgb` , `float`) --->  `rgb`
-  * `string` **`rgb`** `int` --->  `rgb`
-  * **`rgb`** (`string` , `int`) --->  `rgb`
   * `rgb` **`rgb`** `int` --->  `rgb`
   * **`rgb`** (`rgb` , `int`) --->  `rgb`
+  * `string` **`rgb`** `int` --->  `rgb`
+  * **`rgb`** (`string` , `int`) --->  `rgb`
   * **`rgb`** (`int`, `int`, `int`) --->  `rgb`
   * **`rgb`** (`int`, `int`, `int`, `int`) --->  `rgb`
   * **`rgb`** (`int`, `int`, `int`, `float`) --->  `rgb` 
@@ -2655,21 +2655,21 @@ graph var1 <- graphEpidemio rewire_n 10; // var1 equals the graph with 3 edges r
 Returns a color defined by red, green, blue components and an alpha blending value.
 
 #### Special cases:     
-  * It can be used with r=red, g=green, b=blue (each between 0 and 255), a=alpha (between 0 and 255)    
   * It can be used with r=red, g=green, b=blue, each between 0 and 255    
-  * It can be used with r=red, g=green, b=blue (each between 0 and 255), a=alpha (between 0.0 and 1.0)    
   * It can be used with a color and an alpha between 0 and 1    
+  * It can be used with a color and an alpha between 0 and 255    
+  * It can be used with r=red, g=green, b=blue (each between 0 and 255), a=alpha (between 0 and 255)    
   * It can be used with a name of color and alpha (between 0 and 255)    
-  * It can be used with a color and an alpha between 0 and 255
+  * It can be used with r=red, g=green, b=blue (each between 0 and 255), a=alpha (between 0.0 and 1.0)
 
 #### Examples: 
 ``` 
-rgb var0 <- rgb (255,0,0,125); // var0 equals a light red color 
-rgb var1 <- rgb (255,0,0); // var1 equals #red 
-rgb var2 <- rgb (255,0,0,0.5); // var2 equals a light red color 
-rgb var3 <- rgb(rgb(255,0,0),0.5); // var3 equals a light red color 
+rgb var0 <- rgb (255,0,0); // var0 equals #red 
+rgb var1 <- rgb(rgb(255,0,0),0.5); // var1 equals a light red color 
+rgb var2 <- rgb(rgb(255,0,0),125); // var2 equals a light red color 
+rgb var3 <- rgb (255,0,0,125); // var3 equals a light red color 
 rgb var4 <- rgb ("red"); // var4 equals rgb(255,0,0) 
-rgb var5 <- rgb(rgb(255,0,0),125); // var5 equals a light red color
+rgb var5 <- rgb (255,0,0,0.5); // var5 equals a light red color
 ```
       
 
@@ -2722,17 +2722,17 @@ float var2 <-  rms(length(data_sequence),sum(squares)) with_precision(4) ; // va
 ### `rnd`
 
 #### Possible uses: 
-  * **`rnd`** (`point`) --->  `point`
   * **`rnd`** (`float`) --->  `float`
+  * **`rnd`** (`point`) --->  `point`
   * **`rnd`** (`int`) --->  `int`
-  * `int` **`rnd`** `int` --->  `int`
-  * **`rnd`** (`int` , `int`) --->  `int`
   * `point` **`rnd`** `point` --->  `point`
   * **`rnd`** (`point` , `point`) --->  `point`
+  * `int` **`rnd`** `int` --->  `int`
+  * **`rnd`** (`int` , `int`) --->  `int`
   * `float` **`rnd`** `float` --->  `float`
   * **`rnd`** (`float` , `float`) --->  `float`
-  * **`rnd`** (`point`, `point`, `float`) --->  `point`
   * **`rnd`** (`int`, `int`, `int`) --->  `int`
+  * **`rnd`** (`point`, `point`, `float`) --->  `point`
   * **`rnd`** (`float`, `float`, `float`) --->  `float` 
 
 #### Result: 
@@ -2742,19 +2742,19 @@ returns a random value in a range (the type value depends on the operand type): 
 to obtain a probability between 0 and 1, use the expression (rnd n) / n, where n is used to indicate the precision
 
 #### Special cases:     
-  * if the operand is a point, returns a point with three random float ordinates, each in the interval [0, ordinate of argument]    
-  * if the operand is a float, returns an uniformly distributed float random number in [0.0, to]
+  * if the operand is a float, returns an uniformly distributed float random number in [0.0, to]    
+  * if the operand is a point, returns a point with three random float ordinates, each in the interval [0, ordinate of argument]
 
 #### Examples: 
 ``` 
-point var0 <- rnd ({2.0, 4.0}, {2.0, 5.0, 10.0}, 1); // var0 equals a point with x = 2.0, y equal to 2.0, 3.0 or 4.0 and z between 0.0 and 10.0 every 1.0 
+float var0 <- rnd(3.4); // var0 equals a random float between 0.0 and 3.4 
 int var1 <- rnd (2, 12, 4); // var1 equals 2, 6 or 10 
-point var2 <- rnd ({2.5,3, 0.0}); // var2 equals {x,y} with x in [0.0,2.0], y in [0.0,3.0], z = 0.0 
-float var3 <- rnd (2.0, 4.0, 0.5); // var3 equals a float number between 2.0 and 4.0 every 0.5 
-float var4 <- rnd(3.4); // var4 equals a random float between 0.0 and 3.4 
-int var5 <- rnd (2, 4); // var5 equals 2, 3 or 4 
-point var6 <- rnd ({2.0, 4.0}, {2.0, 5.0, 10.0}); // var6 equals a point with x = 2.0, y between 2.0 and 4.0 and z between 0.0 and 10.0 
-float var7 <- rnd (2.0, 4.0); // var7 equals a float number between 2.0 and 4.0 
+point var2 <- rnd ({2.0, 4.0}, {2.0, 5.0, 10.0}); // var2 equals a point with x = 2.0, y between 2.0 and 4.0 and z between 0.0 and 10.0 
+point var3 <- rnd ({2.0, 4.0}, {2.0, 5.0, 10.0}, 1); // var3 equals a point with x = 2.0, y equal to 2.0, 3.0 or 4.0 and z between 0.0 and 10.0 every 1.0 
+int var4 <- rnd (2, 4); // var4 equals 2, 3 or 4 
+float var5 <- rnd (2.0, 4.0); // var5 equals a float number between 2.0 and 4.0 
+point var6 <- rnd ({2.5,3, 0.0}); // var6 equals {x,y} with x in [0.0,2.0], y in [0.0,3.0], z = 0.0 
+float var7 <- rnd (2.0, 4.0, 0.5); // var7 equals a float number between 2.0 and 4.0 every 0.5 
 int var8 <- rnd (2); // var8 equals 0, 1 or 2
 ```
       
@@ -2771,17 +2771,17 @@ int var8 <- rnd (2); // var8 equals 0, 1 or 2
 ### `rnd_choice`
 
 #### Possible uses: 
-  * **`rnd_choice`** (`map<unknown,unknown>`) --->  `unknown`
-  * **`rnd_choice`** (`list`) --->  `int` 
+  * **`rnd_choice`** (`list`) --->  `int`
+  * **`rnd_choice`** (`map<unknown,unknown>`) --->  `unknown` 
 
 #### Result: 
-returns a key from the map with a probability following the (normalized) distribution described in map values (a form of lottery)
 returns an index of the given list with a probability following the (normalized) distribution described in the list (a form of lottery)
+returns a key from the map with a probability following the (normalized) distribution described in map values (a form of lottery)
 
 #### Examples: 
 ``` 
-unknown var0 <- rnd_choice(["toto"::0.2,\"tata\"::0.5,\"tonton\"::0.3]); // var0 equals 2/10 chances to return "toto", 5/10 chances to return "tata", 3/10 chances to return "tonton" 
-int var1 <- rnd_choice([0.2,0.5,0.3]); // var1 equals 2/10 chances to return 0, 5/10 chances to return 1, 3/10 chances to return 2
+int var0 <- rnd_choice([0.2,0.5,0.3]); // var0 equals 2/10 chances to return 0, 5/10 chances to return 1, 3/10 chances to return 2 
+unknown var1 <- rnd_choice(["toto"::0.2,\"tata\"::0.5,\"tonton\"::0.3]); // var1 equals 2/10 chances to return "toto", 5/10 chances to return "tata", 3/10 chances to return "tonton"
 ```
       
 
@@ -2829,17 +2829,17 @@ rgb var1 <- rnd_color(100, 200); // var1 equals a random color, equivalent to rg
 #### Possible uses: 
   * `geometry` **`rotated_by`** `int` --->  `geometry`
   * **`rotated_by`** (`geometry` , `int`) --->  `geometry`
-  * `geometry` **`rotated_by`** `float` --->  `geometry`
-  * **`rotated_by`** (`geometry` , `float`) --->  `geometry`
-  * `point` **`rotated_by`** `pair` --->  `point`
-  * **`rotated_by`** (`point` , `pair`) --->  `point`
   * `geometry` **`rotated_by`** `pair` --->  `geometry`
   * **`rotated_by`** (`geometry` , `pair`) --->  `geometry`
+  * `point` **`rotated_by`** `pair` --->  `point`
+  * **`rotated_by`** (`point` , `pair`) --->  `point`
+  * `geometry` **`rotated_by`** `float` --->  `geometry`
+  * **`rotated_by`** (`geometry` , `float`) --->  `geometry`
   * **`rotated_by`** (`geometry`, `float`, `point`) --->  `geometry` 
 
 #### Result: 
-A geometry resulting from the application of a rotation by the right-hand operand angle (degree) to the left-hand operand (geometry, agent, point)
 A geometry resulting from the application of a rotation by the operand angles (degree) along the operand axis (last operand) to the left-hand operand (geometry, agent, point)
+A geometry resulting from the application of a rotation by the right-hand operand angle (degree) to the left-hand operand (geometry, agent, point)
 
 #### Special cases:     
   * the right-hand operand representing  the angle can be a float or an integer    
@@ -2847,9 +2847,9 @@ A geometry resulting from the application of a rotation by the operand angles (d
 
 #### Examples: 
 ``` 
-geometry var0 <- self rotated_by 45; // var0 equals the geometry resulting from a 45 degrees rotation to the geometry of the agent applying the operator. 
+geometry var0 <- rotated_by(pyramid(10),45.0::{1,0,0}); // var0 equals the geometry resulting from a 45 degrees rotation along the {1,0,0} vector to the geometry of the agent applying the operator. 
 geometry var1 <- rotated_by(pyramid(10),45.0, {1,0,0}); // var1 equals the geometry resulting from a 45 degrees rotation along the {1,0,0} vector to the geometry of the agent applying the operator. 
-geometry var2 <- rotated_by(pyramid(10),45.0::{1,0,0}); // var2 equals the geometry resulting from a 45 degrees rotation along the {1,0,0} vector to the geometry of the agent applying the operator.
+geometry var2 <- self rotated_by 45; // var2 equals the geometry resulting from a 45 degrees rotation to the geometry of the agent applying the operator.
 ```
       
 
@@ -2888,9 +2888,9 @@ pair<float,point> var0 <- rotation_composition([38.0::{1,1,1},90.0::{1,0,0}]); /
 ### `round`
 
 #### Possible uses: 
-  * **`round`** (`int`) --->  `int`
+  * **`round`** (`float`) --->  `int`
   * **`round`** (`point`) --->  `point`
-  * **`round`** (`float`) --->  `int` 
+  * **`round`** (`int`) --->  `int` 
 
 #### Result: 
 Returns the rounded value of the operand.
@@ -2900,15 +2900,15 @@ Returns the rounded value of the operand.
 
 #### Examples: 
 ``` 
-point var0 <- {12345.78943,  12345.78943, 12345.78943} with_precision 2; // var0 equals {12345.79,12345.79,12345.79} 
-int var1 <- round (0.51); // var1 equals 1 
-int var2 <- round (100.2); // var2 equals 100 
-int var3 <- round(-0.51); // var3 equals -1
+int var0 <- round (0.51); // var0 equals 1 
+int var1 <- round (100.2); // var1 equals 100 
+int var2 <- round(-0.51); // var2 equals -1 
+point var3 <- {12345.78943,  12345.78943, 12345.78943} with_precision 2; // var3 equals {12345.79,12345.79,12345.79}
 ```
       
 
 
-**See also:** [round](OperatorsNR#round), [int](OperatorsIM#int), [with_precision](OperatorsSZ#with_precision), 
+**See also:** [int](OperatorsIM#int), [with_precision](OperatorsSZ#with_precision), [round](OperatorsNR#round), 
     	
 ----
 
