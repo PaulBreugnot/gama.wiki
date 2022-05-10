@@ -48,7 +48,7 @@ The following DBMS are currently supported:
 * Mondrian OLAP Server
 * SQL Server Analysis Services
 
-Note that, other DBMSs require a dedicated server to work while SQLite on only needs a file to be accessed.
+Note that, other DBMSs require a dedicated server to work while SQLite only needs a file to be accessed.
 All the actions can be used independently from the chosen DBMS. Only the connection parameters are DBMS-dependent.
 
 
@@ -80,7 +80,9 @@ In the actions defined in the SQLSkill, a parameter containing the connection pa
 | _user_  | Yes | Username. It is not required when we work with SQLite. |
 | _passwd_ | Yes | Password. It is not required when we work with SQLite. |
 | srid    | Yes | srid (Spatial Reference Identifier)  corresponds to a spatial reference system. This value is specified when GAMA connects to spatial database. If it is absent then GAMA uses spatial reference system defined in _Preferences->External_ configuration. |
+
 **Table 1**: Connection parameter description
+
 
 
 **Example**: Definitions of connection parameter
@@ -546,7 +548,7 @@ ask agentDB {
 ```
 
 ### Retrieve data from database by using AgentDB
-Because of the connection to database of AgentDB is kept alive then AgentDB can execute several SQL queries with only one connection. Hence AgentDB can do actions such as **select**, **insert**, **executeUpdate** with the same parameters of those actions of SQLSKILL _except **params** parameter is always absent_.
+Because AgentDB's connection to database is kept alive, it can execute several SQL queries using only the `connect` action once. Hence AgentDB can do actions such as **select**, **insert**, **executeUpdate** with the same parameters as those of SQLSKILL _except for the **params** parameter which is always absent_.
 
 **Examples**:
 
@@ -652,8 +654,8 @@ global {
 init {
    create toto { 
 	  create locations from: list(self select (params: PARAMS, 
-		                                                   select: LOCATIONS)) 
-                                   with:[ id:: "id_4", custom_name:: "name_4", shape::"geom"];
+		                                   select: LOCATIONS)) 
+                                                   with:[ id:: "id_4", custom_name:: "name_4", shape::"geom"];
 	}
    ...
 }
@@ -708,9 +710,9 @@ global {
 ask building {
    ask DB_Accessor {
 	do insert(params: PARAMS, 
-                        into: "buildings",
-			columns: ["name", "type","geom"],
-			values: [myself.name,myself.type,myself.shape];
+                  into: "buildings",
+		  columns: ["name", "type","geom"],
+		  values: [myself.name,myself.type,myself.shape];
    }
 }
 ```
