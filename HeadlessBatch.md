@@ -14,3 +14,7 @@ bash ./gama-headless.sh [option] -batch experimentName /path/to/file.gaml
   * `-batch`: the runner flag to launch a batch exploration
   * `experimentName`: the name of your batch experiment in the following file
   * `/path/to/file.gaml`: the path (relative or absolute) containing the batch experiment
+
+## Simulation Output
+
+Unfortunatly, this mode can't save output data automatically, the actual way to do is saving wanted data inside CSV files from your model.
