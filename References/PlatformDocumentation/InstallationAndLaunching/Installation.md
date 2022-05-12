@@ -41,7 +41,7 @@ After downloading the chosen GAMA version from the [Downloads page](https://gama
 4. Follow the installer few steps
 5. Done, you can start GAMA from your computer now.
 
-> NB: If you need to launch [GAMA Headless](RunningHeadless), GAMA is installed under C:\Program Files(x86)\GAMA Platform
+> NB: If you need to launch [GAMA Headless](RunningHeadless), GAMA is installed under `C:\Program Files(x86)\GAMA Platform`
 
 ### Step-by-step macOS
 
@@ -70,7 +70,7 @@ After downloading the chosen GAMA version from the [Downloads page](https://gama
 4. You could be asked for the password
 4. Done, you can start GAMA from your computer now 
 
-> NB: If you need to launch [GAMA Headless](RunningHeadless), GAMA is installed under /opt/gama-platform
+> NB: If you need to launch [GAMA Headless](RunningHeadless), GAMA is installed under `/opt/gama-platform`
 
 ## System Requirements
 
