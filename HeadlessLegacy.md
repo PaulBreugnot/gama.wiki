@@ -16,7 +16,8 @@
 
 This headless mode is the _Legacy_ one. So, if you are already familiar with headless from version 1.8.1 or older, nothing changed.
 
-This mode relies on writing an explicit simulation plan in XML file. Those simulations, mostly for legacy reason, have to be of _type_ `gui` (which is pretty counterintuitive, but this type let you set the parameter value to each simulation independently).
+This mode relies on writing an explicit simulation plan in XML file. Those simulations, mostly for legacy reason, have to be of _type_ `gui` (which is pretty counterintuitive, but this type let you set the parameter value to each simulation independently), but you don't have to write it explicitly as it's the default type for an experiment.
+
 
 You can generate a first XML file corresponding to an existing experiment with the following command: 
 
