@@ -14,9 +14,13 @@ Instantiate a headless server by running ```msi.gama.headless.id4_full``` with t
 # Javascript Client
 The current javascript client version is being developed in this repository [gama.client](https://github.com/gama-platform/gama.client)
 
-## Hello World 
+## Hello World Visualization in MapBox
 - Clone the repository
 - In ``` gama_client.js``` edit the following variable ```ABSOLUTE_PATH_TO_GAMA``` to your local path (e.g ```var ABSOLUTE_PATH_TO_GAMA = '/Users/arno/';``` 
 - open ```Javascript/index.html```in a browser
+
+## Hello World Message example 
+- In ``` chain_messages.js``` edit the following variable ```ABSOLUTE_PATH_TO_GAMA``` to your local path (e.g ```var ABSOLUTE_PATH_TO_GAMA = '/Users/arno/';``` 
+- open ```Javascript/message_example```in a browser
 
  
