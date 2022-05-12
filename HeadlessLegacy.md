@@ -97,18 +97,20 @@ One line per output value you want to retrieve. Outputs can be names of monitors
 
 ```
     ... with the name of a monitor defined in the 'output' section of the experiment...
-    <Output id="2" name="number_of_preys" framerate="1" />
+    <Output framerate="1" id="1" name="Number of predators"/>
     ... with the name of a (built-in) variable defined in the experiment itself...
-    <Output id="4" name="duration" framerate="1" />
+    <Output framerate="1" id="2" name="main_display"/>
 ```
 
 * with:
-  * `name`: name of the output in the 'output'/'permanent' section in the experiment or name of the experiment/model attribute to retrieve
-  * `framerate`: the frequency of the monitoring (each step, every 2 steps, every 100 steps...).
+  * `framerate` (**required**): the frequency of the monitoring (each step, every 2 steps, every 100 steps...).
+  * `id` (optional): permits to prefix output files for simulation with huge outputs
+  * `name` (**required**): name of the output in the 'output'/'permanent' section in the experiment or name of the experiment/model attribute to retrieve
+  * `output_path` (optional): change the output directory where snapshot images are saved (for display output only!)
 
-* Note that:
-  * the lower the framerate value the longer the experiment.
-  * if the chosen output is a display, an image is produced and the output file contains the path to access this image
+> NB: the lower the framerate value is, the longer the experiment.
+>
+> NB2: if the chosen output is a display, an image is produced and the output file contains the path to access this image
 
 
 
@@ -117,28 +119,29 @@ During headless experiments, a directory is created with the following structure
 
 ```
 Outputed-directory-path/
-    |-simulation-output.xml
-    |- snapshot
-          |- main_display2-0.png
-          |- main_display2-10.png
-          |- ...
-
+out
+├── console-outputs-0.txt
+├── simulation-outputs0.xml
+└── snapshot
+    ├── main_display0-0.png
+    ├── main_display0-1.png
+    ├── main_display0-2.png
+    ├── main_display0-3.png
+    ├── main_display0-4.png
+    └── ...
 ```
 
 * with:
-  * `simulation-output.xml`: containing the results
+  * `console-outputs-<simulationId>.xml`: containing every message writen in GAMA's console
+  * `simulation-outputs<simulationId>.xml`: containing variables' results in a XML format
   * `snapshot`: containing the snapshots produced during the simulation
-
-Is it possible to change the output directory for the images by adding the attribute "output_path" in the xml : 
-
-If we write `<Output id="1" name="my_display" file:"/F:/path/imageName" framerate="10" />`, then the display "my_display" will have the name "imageName-stepNb.png" and will be written in the folder "/F:/path/"
 
 ## Simulation Output
 A file named `simulation-output.xml` is created with the following contents when the experiment runs.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
-<Simulation id="2" >
+<Simulation id="0" >
 	<Step id='0' >
 		<Variable name='main_display' value='main_display2-0.png'/>
 		<Variable name='number_of_preys' value='613'/>
@@ -157,42 +160,12 @@ A file named `simulation-output.xml` is created with the following contents when
 ```
 
 * With:
-  * `<Simulation id="2" >`: block containing results of the simulation 2 (this Id is identified in the Input Experiment File)
-  * `<Step id='1' > ... </Step>`: one block per step done. The id corresponds to the step number
+  * `<Simulation id="0" >`: tag containing results of the simulation. The `id` is set one set in the input file, in the [heading part](#heading)
+  * `<Step id='0' >`: one block per step done containing the value of outputs variables. The `id` corresponds to the step number
+    * `<Variable />` with:
+      * `name`: name of the output
+      * `value`: the current value of the model variable at the given step.
 
-### Step
-```
-	<Step id='1' >
-		<Variable name='main_display' value='main_display2-0.png'/>
-		<Variable name='number_of_preys' value='624'/>
-		<Variable name='number_of_predators' value='51'/>
-                <Variable name='duration' value='6' />
-	</Step>
-
-```
-
-There is one Variable block per Output identified in the output experiment file.
-
-### Variable
-
-```
- <Variable name='main_display' value='main_display2-0.png'/>
-```
-
-* with:
-  * `name`: name of the output, the model variable
-  * `value`: the current value of the model variable.
-
-Note that the value of an output is repeated according to the framerate defined in the input experiment file.
-
-
-
-
-## Snapshot files
-This directory contains images generated during the experiment. There is one image per displayed output per step (according to the framerate). File names follow a naming convention, e.g:
-
-```
-   [outputName][SimulationID]_[stepID].png -> main_display2-20.png
-```
-
-Note that images are saved in '.png' format.
+> NB: The value of an output is repeated according to the framerate defined in the input experiment file.
+>
+> NB2: The `value` of an output display gives the relative path to the generated image saved in '.png' format.
