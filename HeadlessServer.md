@@ -16,7 +16,7 @@ The current javascript client version is being developed in this repository [gam
 
 ## Hello World Visualization in MapBox
 - Clone the repository [gama.client](https://github.com/gama-platform/gama.client)
-- In ``` gama_client.js``` edit the following variable ```ABSOLUTE_PATH_TO_GAMA``` to your local path (e.g ```var ABSOLUTE_PATH_TO_GAMA = '/Users/arno/';``` 
+- In ```Javascript/gama_client.js``` edit the following variable ```ABSOLUTE_PATH_TO_GAMA``` to your local path (e.g ```var ABSOLUTE_PATH_TO_GAMA = '/Users/arno/';``` 
 - open ```Javascript/index.html```in a browser
 
 ## Hello World Message example 
