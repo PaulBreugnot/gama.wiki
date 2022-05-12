@@ -4,7 +4,7 @@
 
 * [Headless Mode](#headless-mode)
 	* [Getting started](#getting-started)
-        * [Experiment Input File](#experiment-input-file)
+	* [Experiment Input File](#experiment-input-file)
 		* [Heading](#heading)
 		* [Parameters](#parameters)
 		* [Outputs](#outputs)
