@@ -27,6 +27,7 @@
 5. [Running Headless](RunningHeadless)
     1. [Headless Legacy](Headless)
     2. [Headless Batch](HeadlessBatch)
+    3. [Headless Server](HeadlessServer)
 6. [Preferences](Preferences)
 7. [Troubleshooting](Troubleshooting)
 
