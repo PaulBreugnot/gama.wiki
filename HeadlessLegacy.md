@@ -3,9 +3,6 @@
 ## Table of contents 
 
 * [Headless Mode](#headless-mode)
-	* [Command](#command)
-		* [Bash Script](#bash-script)
-		* [Java Command](#java-command)
 	* [Experiment Input File](#experiment-input-file)
 		* [Heading](#heading)
 		* [Parameters](#parameters)
@@ -15,54 +12,6 @@
 		* [Step](#step)
 		* [Variable](#variable)
 	* [Snapshot files](#snapshot-files)
-
-
-## Command
-
-There are two ways to run a GAMA experiment in headless mode: using a dedicated shell script (recommended) or directly from the command line. These commands take 2 arguments: a file describing the experiment plan to run and an output directory.
-
-### Bash Script
-It can be found in the `headless` directory located inside `Gama`. Its name is `gama-headless.sh` on MacOSX and Linux, and `gama-headless.bat` on Windows.
-
-```
- bash gama-headless.sh [m/c/t/hpc/v] $1 $2
-```
-
-* with:
-	* $1 input parameter file : an xml file determining experiment parameters and attended outputs
-	* $2 output directory path : a directory which contains simulation results (numerical data and simulation snapshot)
-	* options [-m/c/t/hpc/v]
-		* -m memory : memory allocated to gama
-		* -c : console mode, the simulation description could be written with the stdin
-		* -t : tunneling mode, simulation description are read from the stdin, simulation results are printed out in stdout
-		* -hpc nb_of_cores : allocate a specific number of cores for the experiment plan
-		* -v : verbose mode. trace are displayed in the console 
-
-
-* For example (using the provided sample), navigate in your terminal to the `headless` folder inside your GAMA root folder and type:
-
-```
-bash gama-headless.sh samples/predatorPrey.xml outputHeadLess
-```
-
-As specified in **predatorPrey.xml**, this command runs the prey - predator model for 1000 steps and record a screenshot of the main display every 5 steps. The screenshots are recorded in the directory `outputHeadLess` (under the GAMA root folder).
-
-
-Note that the current directory to run gama-headless command must be $GAMA\_PATH/headless
-
-### Java Command
-
-```
-java -cp $GAMA_CLASSPATH -Xms512m -Xmx2048m -Djava.awt.headless=true org.eclipse.core.launcher.Main -application msi.gama.headless.id4 $1 $2
-```
-
-* with:
-  * $GAMA\_CLASSPATH GAMA classpath: contains the relative or absolute path of jars inside the GAMA plugin directory and jars created by users
-  * $1 input parameter file: an XML file determining experiment parameters and attended outputs
-  * $2 output directory path: a directory which contains simulation results (numerical data and simulation snapshot)
-
-Note that the output directory is created during the experiment and should not exist before.
-
 
 
 
