@@ -1,4 +1,4 @@
-#  Editing Headless mode for dummies
+#  Headless mode for dummies
 
 ## Overview
 
