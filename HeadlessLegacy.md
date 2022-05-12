@@ -81,13 +81,16 @@ Note that several simulations could be determined in one experiment plan. These 
 One line per parameter you want to specify a value to:
 
 ```
-<Parameter name="nb_predator_init" type="INT" value="53" />
+<Parameter name="Nb Preys: " type="INT" value="200" var="nb_preys_init"/>
 ```
 
 * with:
   * `name`:  name of the parameter in the gaml model
-  * `type`:  type of the parameter (INT, FLOAT, BOOLEAN, STRING)
-  * `value`: the chosen value
+  * `type` (**required**):  type of the parameter (INT, FLOAT, BOOLEAN, STRING)
+  * `value` (**required**): the chosen value
+  * `var`:  name of parameter variable in the gaml model
+
+> NB: You need to set at least one the attribute `name` or `var` in your `Parameter` tag)
 
 ### Outputs
 One line per output value you want to retrieve. Outputs can be names of monitors or displays defined in the 'output' section of experiments, or the names of attributes defined in the experiment or the model itself (in the 'global' section).
