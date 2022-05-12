@@ -25,7 +25,7 @@
     7. [Batch Specific UI](BatchSpecific)
     8. [Errors View](ErrorsView)
 5. [Running Headless](RunningHeadless)
-    1. [Headless Legacy](Headless)
+    1. [Headless Legacy](HeadlessLegacy)
     2. [Headless Batch](HeadlessBatch)
     3. [Headless Server](HeadlessServer)
 6. [Preferences](Preferences)
