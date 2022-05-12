@@ -22,16 +22,15 @@ The wrapper file can be found in the `headless` directory located inside [Gama's
 You can start using it like so :
 
 ```
- bash ./gama-headless.sh [m/c/t/hpc/v] [launchingMode]
+ bash ./gama-headless.sh [m/c/hpc/v] [launchingMode]
 ```
 
 * with:
 	* general headless options [-m/c/t/hpc/v]
-		* -m memory : memory allocated to gama
-		* -c : console mode, the simulation description could be written with the stdin
-		* -t : tunneling mode, simulation description are read from the stdin, simulation results are printed out in stdout
-		* -hpc nb_of_cores : allocate a specific number of cores for the experiment plan
-		* -v : verbose mode. trace are displayed in the console 
+		* `-m memory` : memory allocated to gama (e.g. `-m 8g` to set it at 8GiB)
+		* `-c` : console mode, the simulation description could be written with the stdin
+		* `-hpc nb_of_cores` : limit to a specific number of cores the number of simulation running in parallel (eg. `-hpc 3` to limit GAMA at using 3 cores/running 3 simulation at a time=
+		* `-v` : verbose mode. trace are displayed in the console 
 	* _launchingMode_ will depend on which headless mode you'll use and explained in following pages
 
 
@@ -72,7 +71,6 @@ List of available options:
 		                             -- build an xml parameter file from a model
 		[xmlHeadlessFile.xml] [outputDirectory]
 		                             -- default usage of GAMA headless
-		-write-xmi -- write scope provider resource files to disk
 ```
 
 ### Java Command (hard)
