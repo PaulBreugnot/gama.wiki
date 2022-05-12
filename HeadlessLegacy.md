@@ -16,12 +16,12 @@
 
 This headless mode is the _Legacy_ one. So, if you are already familiar with headless from version 1.8.1 or older, nothing changed.
 
-This mode rely on writing explicit simulation plan in XML file. Those simulations, mostly for legacy reason, have to be of _type_ `gui` (which is pretty counterintuitive, but this type let you set parameter value to each simulation independently).
+This mode relies on writing an explicit simulation plan in XML file. Those simulations, mostly for legacy reason, have to be of _type_ `gui` (which is pretty counterintuitive, but this type let you set parameter value to each simulation independently).
 
-You can generate a first XML file with the following command : 
+You can generate a first XML file with the following command: 
 
 ```
-bash ./gama-headless.sh -xml  /path/to/inputFile.gaml /path/to/outputFile.xml
+bash ./gama-headless.sh -xml experimentName /path/to/inputFile.gaml /path/to/outputFile.xml
 ```
 * with:
   * `-xml`: the flag asking the headless to generate us a XML file well formatted for our experiment
