@@ -16,22 +16,22 @@
 
 This headless mode is the _Legacy_ one. So, if you are already familiar with headless from version 1.8.1 or older, nothing changed.
 
-This mode relies on writing an explicit simulation plan in XML file. Those simulations, mostly for legacy reason, have to be of _type_ `gui` (which is pretty counterintuitive, but this type let you set parameter value to each simulation independently).
+This mode relies on writing an explicit simulation plan in XML file. Those simulations, mostly for legacy reason, have to be of _type_ `gui` (which is pretty counterintuitive, but this type let you set the parameter value to each simulation independently).
 
-You can generate a first XML file with the following command: 
+You can generate a first XML file corresponding to an existing experiment with the following command: 
 
 ```
 bash ./gama-headless.sh -xml experimentName /path/to/inputFile.gaml /path/to/outputFile.xml
 ```
 * with:
-  * `-xml`: the flag asking the headless to generate us a XML file well formatted for our experiment
+  * `-xml`: the flag asking the headless to generate a XML file well-formatted for our experiment
   * `experimentName`: the name of the `experiment` you want to run in headless
   * `/path/to/inputFile.gaml`: the path (relative or absolute) to your GAML file containing the experiment you want to run
   * `/path/to/outputFile.xml`: the path (relative or absolute) to the generated XML file
 
-You can see more in detailed the content of the generated XML file (applied on the model _Predator Prey_) in [the Experiment Input File part](#experiment-input-file)
+You can see more in details the content of the generated XML file (applied on the model _Predator Prey_) in [the Experiment Input File part](#experiment-input-file).
 
-Once you finished preparing your XML file, you can run it with a command similar to this out:
+Once you finished preparing your XML file, you can run it with a command similar to the following one:
 ```
 bash ./gama-headless.sh /path/to/file.xml /path/to/generated/outputFolder
 ```
@@ -78,8 +78,8 @@ The XML input file contains for example (you can find it next to the file `gama-
 
 * with:
   * `experiment` (**required**): determines which experiment should be run on the model. This experiment should exist, otherwise, the headless mode will exit.
-  * `finalStep` (**required**): determines the number of simulation step you want to run.
-  * `id` (**required**): permits to prefix output files for experiment plan with huge simulations.
+  * `finalStep` (**required**): determines the number of simulation steps you want to run.
+  * `id` (**required**): permits to prefix output files for experiment plans with huge simulations.
   * `seed` (optional): permits to set the [seed](GlobalSpecies#seed) value of the simulation.
   * `sourcePath` (**required**): contains the relative or absolute path to read the gaml model.
   * `until` (optional): defines a stop condition in GAML. It can be combined with the `finalStep` facet (in this case a simulation will finish when the stop condition is fulfilled or when the final step is reached). 
@@ -96,12 +96,12 @@ One line per parameter you want to specify a value to:
   * `name`:  name of the parameter in the gaml model
   * `type` (**required**):  type of the parameter (INT, FLOAT, BOOLEAN, STRING)
   * `value` (**required**): the chosen value
-  * `var`:  name of parameter variable in the gaml model
+  * `var`:  name of the parameter variable in the gaml model
 
-> NB: You need to set at least one the attribute `name` or `var` in your `Parameter` tag)
+> NB: You need to set at least one of the attributes `name` or `var` in your `Parameter` tag)
 
 ### Outputs
-One line per output value you want to retrieve. Outputs can be names of monitors or displays defined in the 'output' section of experiments, or the names of attributes defined in the experiment or the model itself (in the 'global' section).
+One line per output value you want to retrieve. Outputs can be the name of monitors or displays defined in the 'output' section of experiments, or the names of attributes defined in the experiment or the model itself (in the 'global' section).
 
 ```
     ... with the name of a monitor defined in the 'output' section of the experiment...
@@ -140,7 +140,7 @@ out
 ```
 
 * with:
-  * `console-outputs-<simulationId>.xml`: containing every message writen in GAMA's console
+  * `console-outputs-<simulationId>.xml`: containing every message written in GAMA's console
   * `simulation-outputs<simulationId>.xml`: containing variables' results in a XML format
   * `snapshot`: containing the snapshots (i.e. screenshots of gui displays) produced during the simulation
 
