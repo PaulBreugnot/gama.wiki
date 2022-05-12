@@ -16,7 +16,7 @@ In this mode, GAMA can only be used to run experiments. Editing or managing mode
 
 There are two ways to run a GAMA experiment in headless mode: using a dedicated bash wrapper (recommended) or directly from the command line. 
 
-### Bash Wrapper
+### Bash Wrapper (recommended)
 The wrapper file can be found in the `headless` directory located inside [Gama's installed folder](Installation). It is named `gama-headless.sh` on macOS and Linux, or `gama-headless.bat` on Windows.
 
 You can start using it like so :
@@ -75,7 +75,7 @@ List of available options:
 		-write-xmi -- write scope provider resource files to disk
 ```
 
-### Java Command
+### Java Command (hard)
 
 As GAMA is developed in Java, you can start the Headless mode by load appropriate bundle and starting it like this:
 
@@ -84,7 +84,7 @@ java -cp $GAMA_CLASSPATH -Xms512m -Xmx2048m -Djava.awt.headless=true org.eclipse
 ```
 
 * with:
-  * $GAMA\_CLASSPATH GAMA classpath: contains the relative or absolute path of jars inside the GAMA plugin directory and jars created by users
+  * `$GAMA_CLASSPATH`: contains the relative or absolute path of jars inside the GAMA plugin directory and jars created by users
   * _options_ as explained above and in following pages
 
 Note that we recommend you to open bash wrapper to have more detailed about how we imagine starting GAMA in headless mode.
