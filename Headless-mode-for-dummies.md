@@ -3,7 +3,7 @@
 ## Overview
 
 This tutorial presents the headless mode usage of GAMA. We will execute the Predator-Prey model, already presented in [this tutorial](PredatorPrey_step1).
-Headless mode is documented [here](Headless), with the same model as an example. Here, we focus on the definition of an experiment plan, where the model is run several times. We only consider the shell script execution, not the java command execution.
+Headless mode is documented [in its dedicated part](RunningHeadless), here, we focus on the definition of an experiment plan, where the model is run several times. We only consider the shell script execution, not the java command execution.
 
 In headless-mode, GAMA can be seen as any shell command, whose behavior is controlled by passing arguments to it.
 You must provide 2 arguments : 
@@ -11,8 +11,7 @@ You must provide 2 arguments :
 * an **input experiment file **, used to describe the execution plan of your model, its inputs and the expected outputs.
 * an ** output directory **, where the results of the execution are stored
  
-Headless-mode is a little bit more technical to handle than the general GAMA use-case, and the following commands and code have been solely tested on a Linux Ubuntu 15.04 machine, x86_64 architecture, with kernel 3.19.0-82-generic.
-Java version is 1.8.0_121 (java version "1.8.0_121")
+Headless-mode is a little more technical to handle than the general GAMA use-case, and the following commands and code have been solely tested on a Linux Ubuntu 22.04 machine with the default GAMA 1.8.2 (installer version, with embedded JDK).
 
 You may have to perform some adjustments (such as paths definition) according to your machine, OS, java and GAMA versions and so on.
 
