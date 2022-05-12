@@ -3,7 +3,8 @@
 ## Table of contents 
 
 * [Headless Mode](#headless-mode)
-	* [Experiment Input File](#experiment-input-file)
+	* [Getting started](#getting-started)
+        * [Experiment Input File](#experiment-input-file)
 		* [Heading](#heading)
 		* [Parameters](#parameters)
 		* [Outputs](#outputs)
@@ -14,27 +15,49 @@
 	* [Snapshot files](#snapshot-files)
 
 
+## Getting started
+
+This headless mode is the _Legacy_ one. So, if you are already familiar with headless from version 1.8.1 or older, nothing changed.
+
+This mode rely on writing explicit simulation plan in XML file. Those simulations, mostly for legacy reason, have to be of _type_ `gui` (which is pretty counterintuitive, but this type let you set parameter value to each simulation independently).
+
+You can generate a first XML file with the following command : 
+
+```
+bash ./gama-headless.sh -xml  /path/to/inputFile.gaml /path/to/outputFile.xml
+```
+* with:
+  * `-xml`: the flag asking the headless to generate us a XML file well formatted for our experiment
+  * `experimentName`: the name of the `experiment` you want to run in headless
+  * `/path/to/inputFile.gaml`: the path (relative or absolute) to your GAML file containing the experiment you want to run
+  * `/path/to/inputFile.gaml`: the path (relative or absolute) to the generated XML file
+
+Let's see more in detailed one of the samples already included in GAMA and generated to run the model _Predator Prey_ : 
 
 ## Experiment Input File
 
-The XML input file contains for example:
+The XML input file contains for example (you can find it next to the file `gama-headless.sh` at the path `samples/predatorPrey.xml`:
 
 ```
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <Experiment_plan>
- <Simulation id="2" sourcePath="./predatorPrey/predatorPrey.gaml" finalStep="1000" until="length(predator) = 1"  
- experiment="predPrey">
-  <Parameters>
-    <Parameter name="nb_predator_init" type="INT" value="53" />
-    <Parameter name="nb_preys_init" type="INT" value="621" />
-  </Parameters>
-  <Outputs>
-    <Output id="1" name="main_display" framerate="10" />
-    <Output id="2" name="number_of_preys" framerate="1" />
-    <Output id="3" name="number_of_predators" framerate="1" />
-    <Output id="4" name="duration" framerate="1" />
-  </Outputs>
- </Simulation>
+	<Simulation experiment="prey_predatorExp" finalStep="1000" id="0" seed="1.0" sourcePath="./samples/predatorPrey/predatorPrey.gaml">
+		<Parameters>
+			<Parameter name="Nb Preys: " type="INT" value="200" var="nb_preys_init"/>
+			<Parameter name="Prey max energy: " type="FLOAT" value="1.0" var="prey_max_energy"/>
+			<Parameter name="Prey max transfert: " type="FLOAT" value="0.1" var="prey_max_transfert"/>
+			<Parameter name="Prey energy consumption: " type="FLOAT" value="0.05" var="prey_energy_consum"/>
+			<Parameter name="Nb predators: " type="INT" value="20" var="nb_predators_init"/>
+			<Parameter name="Predator max energy: " type="FLOAT" value="1.0" var="predator_max_energy"/>
+			<Parameter name="Predator energy transfert: " type="FLOAT" value="0.5" var="predator_energy_transfert"/>
+			<Parameter name="Predator energy consumption: " type="FLOAT" value="0.02" var="predator_energy_consum"/>
+		</Parameters>
+		<Outputs>
+			<Output framerate="1" id="0" name="Number of preys"/>
+			<Output framerate="1" id="1" name="Number of predators"/>
+			<Output framerate="1" id="2" name="main_display"/>
+		</Outputs>
+	</Simulation>
 </Experiment_plan>
 ```
 Note that several simulations could be determined in one experiment plan. These simulations are run in parallel according to the number of allocated cores.
@@ -42,16 +65,17 @@ Note that several simulations could be determined in one experiment plan. These 
 ### Heading
 
 ```
-<Simulation id="2" sourcePath="./predatorPrey/predatorPrey.gaml" finalStep="1000" until="length(predator) = 1"  
- experiment="predPrey">
+<Simulation experiment="prey_predatorExp" finalStep="1000" id="0" seed="1.0" sourcePath="./samples/predatorPrey/predatorPrey.gaml">
 ```
 
 * with:
-  * `id`: permits to prefix output files for experiment plan with huge simulations.
-  * `sourcePath`: contains the relative or absolute path to read the gaml model.
-  * `finalStep`: determines the number of simulation step you want to run.
-  * `until`: defines a stop condition. It can be combined with the `finalStep` facet (in this case a simulation when the stop condition is fulfilled or when the final step is reached. 
-  * `experiment`: determines which experiment should be run on the model. This experiment should exist, otherwise, the headless mode will exit.
+  * `experiment` (**required**): determines which experiment should be run on the model. This experiment should exist, otherwise, the headless mode will exit.
+  * `finalStep` (**required**): determines the number of simulation step you want to run.
+  * `id` (**required**): permits to prefix output files for experiment plan with huge simulations.
+  * `seed` (optional): permits to set the [seed](GlobalSpecies#seed) value of the simulation.
+  * `sourcePath` (**required**): contains the relative or absolute path to read the gaml model.
+  * `until` (optional): defines a stop condition in GAML. It can be combined with the `finalStep` facet (in this case a simulation will finish when the stop condition is fulfilled or when the final step is reached). 
+
 
 ### Parameters
 One line per parameter you want to specify a value to:
