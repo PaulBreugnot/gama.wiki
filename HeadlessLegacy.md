@@ -11,7 +11,6 @@
 	* [Output Directory](#output-directory)
 	* [Simulation Output](#simulation-output)
 		* [Step](#step)
-	* [Snapshot files](#snapshot-files)
 
 
 ## Getting started
@@ -140,7 +139,7 @@ out
 * with:
   * `console-outputs-<simulationId>.xml`: containing every message writen in GAMA's console
   * `simulation-outputs<simulationId>.xml`: containing variables' results in a XML format
-  * `snapshot`: containing the snapshots produced during the simulation
+  * `snapshot`: containing the snapshots (i.e. screenshots of gui displays) produced during the simulation
 
 ## Simulation Output
 A file named `simulation-output.xml` is created with the following contents when the experiment runs.
