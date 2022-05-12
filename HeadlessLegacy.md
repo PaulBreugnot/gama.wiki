@@ -1,3 +1,5 @@
+# Headless Legacy
+
 ## Table of contents 
 
 * [Headless Mode](#headless-mode)
