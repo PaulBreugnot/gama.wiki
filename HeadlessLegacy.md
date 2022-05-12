@@ -10,7 +10,6 @@
 		* [Outputs](#outputs)
 	* [Output Directory](#output-directory)
 	* [Simulation Output](#simulation-output)
-		* [Step](#step)
 
 
 ## Getting started
