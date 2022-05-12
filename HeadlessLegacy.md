@@ -11,7 +11,6 @@
 	* [Output Directory](#output-directory)
 	* [Simulation Output](#simulation-output)
 		* [Step](#step)
-		* [Variable](#variable)
 	* [Snapshot files](#snapshot-files)
 
 
@@ -32,7 +31,13 @@ bash ./gama-headless.sh -xml  /path/to/inputFile.gaml /path/to/outputFile.xml
   * `/path/to/inputFile.gaml`: the path (relative or absolute) to your GAML file containing the experiment you want to run
   * `/path/to/inputFile.gaml`: the path (relative or absolute) to the generated XML file
 
-Let's see more in detailed one of the samples already included in GAMA and generated to run the model _Predator Prey_ : 
+You can see more in detailed the content of the generated XML file (applied on the model _Predator Prey_) in [the Experiment Input File part](#experiment-input-file)
+
+Once you finished preparing your XML file, you can run it with a command similar to this out:
+```
+bash ./gama-headless.sh /path/to/file.xml /path/to/generated/outputFolder
+```
+You can see result output folder in [the Simulation Output part](#simulation-output)
 
 ## Experiment Input File
 
@@ -60,7 +65,8 @@ The XML input file contains for example (you can find it next to the file `gama-
 	</Simulation>
 </Experiment_plan>
 ```
-Note that several simulations could be determined in one experiment plan. These simulations are run in parallel according to the number of allocated cores.
+
+> NB: Several simulations can be determined in one experiment plan. These simulations are run in parallel according to the number of allocated cores.
 
 ### Heading
 
