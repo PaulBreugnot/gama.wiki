@@ -1263,3 +1263,1193 @@
 [a67b137d6](https://github.com/gama-platform/gama/commit/a67b137d6) - Update ImageUtils.java
 
 [670addd83](https://github.com/gama-platform/gama/commit/670addd83) - allows to load color from OSM data
+
+cb23c9213 - Update GIS Data with .prj file
+
+a2114b807 - raw message for tcp server
+
+bbd38c85b - [Headless Batch] Doesn't encode URI - Related #3417
+
+7f5f1a5a8 - fixes #3419
+
+a505ed678 - gamalistener add param when reload, add crs in output
+
+017238a1e - add a test in the driving skill to avoid an error
+
+3d39a5390 - Fix bat headless script #3393
+
+0d5cae104 - [HEADLESS] Remove '-write-xmi' from help message Don't know how to use it, what it is for, nor anything
+
+006d070d8 - Merge branch 'GAMA_1.8.2' of github.com:gama-platform/gama into GAMA_1.8.2
+
+a40087a78 - [REALEASE] Update predatorPrey xml sample More coherent with new documentation
+
+f6b69c27f - ci release
+
+4b5a826e9 - [HEADLESS] Make wrapper executable file Remove the need to launch it with 'bash ./gama-headless.sh'
+
+4b98046fd - Remove preferences about spacialite in the preferences model
+
+ff3b41127 - Clean database code
+
+44accb3e6 - remove MySQL connector lib from  build.properties  as it  is not used anymore
+
+0ecdf213e - Remove the "support" of spatialite... sqlite is kept,  but  not its spatial component
+
+26fc422c2 - Refactor of  the databases : rely on Geotools for MySQL and POSTGRES/POSTGIS connection - remove the external library for mysql
+
+16152ad7d - Merge branch 'GAMA_1.8.2' of github.com:gama-platform/gama into GAMA_1.8.2
+
+4a0bd1ce9 - [JDK] Move release M1 on new JDK 17.0.3-7 LTS Same as every other release
+
+c76d955db - gamalistener some minorr cleanup
+
+0fea79018 - Fixes a type problem on `all_indexes_of`
+
+4d3af63e2 - [DOC] Rename exhaustive index md filename ci docs
+
+3c1af2dc9 - gamalistener: add params when launch, interactive mode
+
+5ad72a9e6 - Simple changes for debugging and improving toolbar behavior
+
+365cc80ab - [DOC] Generate doc every Saturday midnight
+
+3422b50da - gamalistener: add reload, paramset
+
+c15417eee - update databasr project
+
+2c8ec9cb0 - Update Databases : remove Oracle  and SQL Server support from GAMA core The support has been moved in a dedicated experimental plugin
+
+8deafeed9 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+c6d8366b1 - update tree and season toy model
+
+ad7ff429d - real fix for #3407 and some other toy comodel which has myself computation issue in creation of micro experiment
+
+a6dba9fc3 - Fixes an incorrect snapshot operation in opengl
+
+f6aae1234 - fix #3413
+
+a602503c2 - Removes some useless preferences + improves slider presentation
+
+7cfc8a08e - Fixes #3411.
+
+26fb04804 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+db74a08ba - update database model for Postresql/postgis
+
+7fcbb1562 - [HEADLESS] Fix batch simulations not starting Link to 1eeb4495690e10eb57b07643fb1fa601eae870df - HeadlessExperimentController.java
+
+0a7366954 - [HEADLESS] Finish fix #3376 Link to 0b00905a9317ac03f68a1839e04762d3a9138f54
+
+1eeb44956 - Prevents problems in non-NEWT Windows
+
+46c311354 - Repair the  connection with MYSQL
+
+9adbe935a - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+f61b9c37f - Follow up on #3376
+
+d8ec84435 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+577dfb5c0 - Added example for Stochastic Differential Equations
+
+0b00905a9 - Addresses #3376. Please test !
+
+15960462d - Add dynamic: true to camera in order that it can be moved from  process
+
+bcffa2910 - Update Comodel Example (Populations Mutated).gaml
+
+b3d7d12cb - Update TestWebAddress.gaml
+
+77a02b7ff - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+1aac29cf4 - fixing broken is_reachable + model
+
+d6d8646c8 - Fixes #3392 by adding a small delay to static layers
+
+c7ccd18c4 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+4291b6b52 - Update  doc of the  Rules architecture
+
+998fa876c - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+0a9c772f6 - updated ODE library models
+
+1c8d6d008 - Improves the TextDisplayer for parameters. Adds a new splash screen.
+
+02602bd36 - fixing #3379
+
+9e26bf594 - ci deploy
+
+295481811 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+dac13ed7e - Fix #3410
+
+43c47995e - [FIX] Remove need of removed HTML page for Headless
+
+aabf346c7 - for #3410
+
+478c5fe97 - Update  doc and  processor to display some missing statements: address issue  #92 of the website
+
+e02fb9a7c - Fixes #3400 by introducing the new 'text' statement in parameters
+
+34ec62fc6 - for #3410
+
+306251231 - Remove client server code from GAMA source (now in
+
+b9f590c02 - clean data of Buildings of Montpellier
+
+00cf71f23 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+df186ccc7 - typos in library models
+
+8b0489e05 - enables to define the maximal y value for radar chart (chart.... y_range: 100) - related to: #3408
+
+927cacde1 - fix #3407 , change error meesage of unavailable display type to warning
+
+57788d716 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama.git into GAMA_1.8.2
+
+9b7d99b0f - Fix #3403 by initializing the torus in the Field DiffusionContext
+
+657b9648d - Follow up to the last commit
+
+b92aef002 - Moves GamaObjFile to core (from opengl)
+
+0b5fcf8cc - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+3023f3eb9 - Fixed headless wrapper again
+
+e8132d269 - Add a new operator (and model) to test the reachability of a web address
+
+071a2fd0e - Fixing headless wrapper for windows without JDK
+
+583877ca5 - improve the visual aspect of model Ant foraging in charts
+
+9183c434c - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+a5409dda7 - Minor visual change and setting of camera for Toy Model library
+
+c120ae797 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama.git into GAMA_1.8.2
+
+f8a3dce85 - Updater Jsoner for colors
+
+8c3623108 - Fixes #3404 by using 'invokeLater' rather than 'invokeAndWait' in AWT
+
+c234f795a - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama.git into GAMA_1.8.2
+
+7a70ab9fa - Add a link between core and serialize to use xstream to Jsonify some objects
+
+96d937f1c - MInor visuale change
+
+6bc13edcd - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama.git into GAMA_1.8.2
+
+c570b227d - fix #3402
+
+a374890ca - [DOC] Fix html tag for documentation ci docs
+
+960332aa5 - update mapquest appkey
+
+b001f9174 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+16b998ef6 - Update l-tri light
+
+04c966784 - fixes the path to the file used for the download data model
+
+f9d8fdaf1 - improve the visual aspect of OBj file loading model (size of the world)
+
+da7efad7f - Follow-up previous commit
+
+c2cd82f6d - Fixes #3399.
+
+197b961ef - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama.git into GAMA_1.8.2
+
+1a1440f40 - Fixes #3397. Fixes #3391.
+
+dcc3bf6af - [MAC SIGN] Clear *.tmp jar files - Fix #3377 v2 ci release
+
+293274af7 - Merge branch 'GAMA_1.8.2' of github.com:gama-platform/gama into GAMA_1.8.2 ci release
+
+c8fac62a0 - [MAC SIGN] Clear *.tmp jar files - Fix #3377 ci release
+
+0a140cdf1 - updated ODE test models
+
+c73edd053 - Add lib in the META-INF for JSON export
+
+f01736a5c - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama.git into GAMA_1.8.2
+
+b0470d18a - Update Serializer to add the possibility to export into JSON
+
+221dd3a3d - [GEN*] Clean javadoc Change from bad HTML to full MarkDown
+
+3797afd1c - Fix Incremental Model lightning
+
+42da666f8 - Prevents native physics models to hang on quitting on macOS and Linux
+
+4a43bc61d - Remove one of the Websocket used to get the simulation output
+
+e99eb13e2 - Fixes #3389.
+
+44f2476c3 - Fixes #3388
+
+aaf3b746a - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+dd2504b18 - Modified ODE models
+
+ab92bc74f - remove the parallel computation in the hydrological model (issue #3380)
+
+0cafd2c08 - Fixes #3346 -- but not the "frontmost display" part.
+
+37fe21e21 - Fixes #3386 by removing the "classical" built-in equations
+
+f243a1092 - fix #3387
+
+715569f7a - Fixes #3385 (keeping a cache of the built-in doc)
+
+c7047abef - Documentation fixing #3002
+
+ed97d19a3 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+9d5b9aee6 - Fixing Table Of Content  (https://github.com/gama-platform/gama/wiki/BuiltInArchitectures)
+
+66a873c77 - ci release ci deploy
+
+dd0d054b1 - #3384 missing file, sorry benoit
+
+af94d59e2 - #3384 please test
+
+834b9c5d5 - Documentation fixing #3002
+
+4a40330a6 - ci deploy
+
+4e3fc1d98 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+d797f598d - ci deploy
+
+bbba98d88 - [CLEAN] Remove unsused package
+
+6c365bf68 - Improve the visual aspect of pedestrian models
+
+ed7f8fdea - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+77cc9e6ef - improve visual aspect of genstar example model
+
+e24264186 - Suppresses some harmless warnings.
+
+27d562bed - Add a simple example of usage of the driving skill
+
+8c0ba94ad - Hides some very little used preferences from the prefs view
+
+8680a1822 - Fixes #3383
+
+2eff8d5b3 - Remove rotation in ants
+
+74d1aaf04 - Fixes #3365.
+
+11b2a5f3d - MapBox v1.0 Proof of concept
+
+89a1811b9 - Remove RFile and the RCaller lib from GAMA The access to R is delegated to the external plugin (cF. experimental)
+
+cdb2394eb - Reorganizes the display views:
+
+8d5a571dc - Update doc / processor to generate pdf
+
+c34e95e64 - MapBox Client WIP (Code cleaning)
+
+3f4aa1e10 - gama listener launch experiment without parameter input from xml of headless
+
+a15a507ad - Improves the handling of NEWT Windows when going fullscreen
+
+e2585a287 - New feature : capability  to send HTTP request (e.g. to  Web service)
+
+14dee4ea6 - Addresses the continuation of #3337
+
+ac91e928a - fixes data for traffic tutorial
+
+2b46fa03e - update of the processor to manage  better some exotic data type returned by  operators
+
+f2a9baf4c - clean gis data of road traffic tuto
+
+30f266ef1 - Working on GAMAWeb Client (WIP)
+
+4ddf06ceb - Documenting #3342
+
+3279e738c - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+7d50289d7 - fixes a problem with pie chart and background color
+
+3621175a2 - complement for #2984
+
+9fd1124ca - Fixes #2984.
+
+cbe2ec283 - Fixes #3338. Better display of editor buttons on Windows
+
+93ccdf7b6 - Adds native Apple Silicon launcher
+
+22c941cbb - Adresses #3337, #3353, #3358. Please test and close issues if ok
+
+6f6d34dd1 - Merge branch 'GAMA_1.8.2' of github.com:gama-platform/gama into GAMA_1.8.2 ci release
+
+dad367de1 - [HEADLESS] More permissive JDK check Was very strict on the name format, but it can create some issues like for AlpineLinux which is used as based for GAMA Dockers ci release
+
+7a3eee23a - add more possibilities (and examples) for pie charts (related to issue #3343)
+
+4fca19a3f - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+ecb0b0c98 - address #3372
+
+059fddae3 - [LIN] Apply workaround and fix #3373
+
+e0447c5b9 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+d581b4e9c - Fixed headless wrapper for windows #3367
+
+f178a60b2 - Merge branch 'GAMA_1.8.2' of github.com:gama-platform/gama into GAMA_1.8.2
+
+9cf7ecac4 - [GHA JDK] Remove jdk check on gama-headless.sh w/ JDK build
+
+2f23142be - Fix for #3371
+
+bd8dc664f - fixes #3342 for opengl
+
+0af9ed4c3 - Fixes #3370 by setting a default workspace name
+
+cb38badf5 - Working on GamaWeb HelloWorld
+
+c86d2a6e1 - Update Copyright year in Info.plist
+
+f49e3680e - More trials to make GLCanvas and NEWTCanvas coexist...
+
+62bf3f6eb - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+baabbd002 - updated file operators and examples
+
+d74ebf7ec - [GHA DOC] Change cron speed for CC purpose - ci docs
+
+ea0a74745 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+ee2732065 - fixes #3355: keep the order of the experiments in a file
+
+c3a8f544c - should fix issue #102 (of the documentation) : improve the paring of files constructors to avoid displaying empty example block
+
+29219efd1 - updated documentation for copy/rename
+
+eeb3d7f9f - Reinstiates the -Duse_native_opengl_window flag (false by default)
+
+acda6dbe1 - complement for #3366
+
+dd33b001e - Fix the restoration of simulations from files
+
+6e78ecd57 - Address  issue  #90 of the GAMA  website: generation of the documentation of skills' actions
+
+456b96840 - add a warning for the projection of grids (related to issue #3345)
+
+313ae572b - Fixes #3366 by providing a correct copy of function calls
+
+0b3ab4333 - [HEAD] Port ummisco.gama.product wrapper to w/jdk version + Check JDK version + catch -write-xmi option + Update copyright year everywhere
+
+5b4ec0d93 - Merge branch 'GAMA_1.8.2' of github.com:gama-platform/gama into GAMA_1.8.2 ci release
+
+4996d15f2 - [GHA] Finish removing ArchLinux packages ci release
+
+0f456db01 - fixes #3357 - propose a rename_file and a copy_file operators
+
+56fc5c3ea - Fix previous revert
+
+a2d8751e8 - Merge branch 'GAMA_1.8.2' of github.com:gama-platform/gama into GAMA_1.8.2
+
+9df63faaf - Revert d4750ea51
+
+2aa74390e - Fixing issue #3288
+
+594da79e2 - [GHA] Parallize better linux jobs No need to wait for debian installer test to start packaging for ArchLinux
+
+d4750ea51 - [GHA RELEASE] Add format for ArchLinux based ci release
+
+67dd3df30 - [1.8.1] Cherrypick new ISSUE_TEMPLATE files
+
+b47e22bd9 - gamalistener, try with json format standardized
+
+05324c17c - [GHA DEB] Fix switching java version Do for Debian installer test job ci release
+
+98eaa00be - [GHA DEB TEST] Update Java Env before running test ci release
+
+d3da9813f - [HEADLESS] Add catch if not running JDK 17
+
+77638d097 - [GHA DEB] Fix fix path in headless helper for jdk build v2 Forgot to remove previous command which was to fix... 🙈 ci release
+
+40099a5f8 - Update TcpSkill.java
+
+ed975e4e4 - [GHA DEB] Fix fix path in headless helper for jdk build Set full path for the JDK embedded binary ci release
+
+61254bdbd - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+990650117 - fixing typos and error messages in tcp skill
+
+4fcef7daa - [GHA DEB] Fix path relative path in headless helper We know where GAMA is install, so we can hard-code it and limit future problem ci release
+
+923f51b9e - [GHA DEB] Explicit update apt database Prevent current error downloading inexisting package ci release
+
+fd1ea5832 - [GHA DEB] Apply previous commit for w/ JDK on the fly ci release
+
+fe6782a2d - [DEB] Add Dependency and conflicts Will install JDK 17 automatically for light version and replace version w/ JDK if already present
+
+4c374cab3 - address #3360
+
+ccc131834 - [GHA DEB] Install local deb can't be chained in command ci release
+
+4f8f307c4 - [DEB] Add GPL3 copyright in release ci release
+
+53ac2dae5 - [GHA DEB] Fix test installer job
+
+71b32ae57 - [DEB] Copy icon in product Fix missing icon in drawer and task bar
+
+dc7c65c22 - [PUB] Fix macOS loop Empty cells in array are skipped in bash, which was missing some of our builds ci release
+
+f2844873d - [GHA] Add auto-test deb install/remove package ci release
+
+b33f47921 - [GHA DEB] Fix post remove script Fix deadlock script from bad copy-paste
+
+ff9fb14fe - [GHA REL] Auto-scale archive upload loop ci release
+
+6779c531c - [GHA] Fix publish string var usage ci release
+
+1b9794ff5 - [GHA REL] Add linux zip in gama-zip-builds artifact Last thing missing for publish script ci release
+
+585f5ed38 - [GHA REL] Fix echo var instead of command ci release
+
+ccad589fa - [GHA] Fix publish string var usage ci release
+
+57835d20a - Fix some issues on unuserialize
+
+350ed40fc - [GHA] Fix publish string var usage ci release
+
+5812716cb - Revert "[MAC SIGN] Use absolute path for source txt file"
+
+167513de8 - [GHA REL] Pass Github's var to bash env one ci release
+
+0d9973e80 - [MAC SIGN] Use absolute path for source txt file
+
+8611c6be7 - [GHA DEB] Change postrm file permission ci release
+
+880522a9f - [GHA MAC] Process only files flagged in pre-sign job ci release
+
+4f8d38f74 - Merge branch 'GAMA_1.8.2' of github.com:gama-platform/gama into GAMA_1.8.2
+
+b64b960ac - Fix color printing
+
+9509a07ee - [DEB] Better clean-up after install Also, add 'gama-headless' in system PATH
+
+c75bd5473 - [GHA] ci release
+
+22ba009bb - Revert "[JAR] Remove useless lib from jSerialComm"
+
+36f0a1477 - Revert "[GEOTOOLS] Clean jar file"
+
+62403e287 - [MAC PRE-SIGN] Prettier logs
+
+a42507214 - [MAC SIGN] Not deleting source file anymore ci release
+
+aa5109984 - [GHA] Remove composite workflow for MacOS sign ci release
+
+b0f2d7d8d - [GHA MAC] Use result file from pre-sign job ci release
+
+7734ed68f - [GHA MAC] Add pre-signing CI step Use Linux VM to fetch list of jar to open and sign -> Done to prevent silent hanging of heavy MacOS' Github runner
+
+956907d8f - Merge branch 'GAMA_1.8.2' of github.com:gama-platform/gama into GAMA_1.8.2
+
+d0d5fa9a4 - [GHA MAC] Remove IS_WITH_JDK reverse var
+
+70a6f1df9 - restructure websocket, move to network plugin (to be a protocol beside tcp, udp) and to be able to use tcp, udp in headless listener
+
+1a0a314aa - [RELEASE] Add exe installer
+
+97d23da34 - [JDK] Start revert 993db9eb52 Still missing aarch64 build
+
+14897659c - [GHA DEB] Change permission for postinst script was bad permissions 644 (must be >=0555 and <=0775) -> Is now 0775 ci release
+
+8deb4c4b6 - [GHA DEB] Fix unzip path ci release
+
+b0ecbf16c - [GHA] Fix recursive parameter
+
+45c0b9cb5 - [GHA DEB] Add postinst file Set permissions for freshly installed gama application ci release
+
+aa9b3cff8 - [GHA MAC] Un-parallelize signatures ci release
+
+4e03770a9 - [GHA MAC] Parallelize per archi Only run 2 VM at a time, 4 seems too big :( ci release
+
+c0ef62ebf - [MAC SIGN] Clear some debug log
+
+17b62c460 - [GHA MAC] Re-parallelize 4 signing processes Error seems to come from old Xcode application usage ci release
+
+4f70217ea - [GHA WIN] Write sed modification in file Command was applied only in log display text, not an infile modification
+
+9e5f0334f - [GHA MAC] Bump runner to JDK 17 LTS
+
+17729e0cc - [GHA MAC] Use default Xcode version Was hardcoded on 13.0 from before it turns default one ci release
+
+e12e3da31 - [GHA MAC] Signing one build at a time ci release
+
+e7054f7bd - [GHA WIN] Fix msi needs + Add mendatory LICENSE file + Unzip ressources + Fix input directory ci release
+
+c83950704 - [GHA] Init windows.msi built ci release
+
+022fdc1c9 - [GHA MAC] Explicit shell for composite Github Action ain't smart enough to know which runner to run bash commands, so it needs to be explicited for each job step ci release
+
+9bbc6662c - [GHA MAC] Full checkout Less clean, but should work well ci release
+
+f9a7452f5 - [GHA MAC] Checkout composite action first + soft parts comments ci release
+
+46f4d4b48 - [GHA MAC] Move from matrix to composite action Will allow to more easily/prettily separate signature for 4 macOS built ci release
+
+fcab28e66 - [GHA MAC] Try to reverse list on JDK ci release
+
+993db9eb5 - [JDK] Temporary link hard-coded Temurin is releasing a new stable version, so hard code link to have script still running ci release
+
+b07b88bd9 - [GHA] Fix script
+
+ff131d259 - [GHA MAC] Sub-parallelize mac builds Only 2 VM at the time, should prevent signature timeout ci release
+
+6e88c1eab - [GHA MAC] Try to reverse list only for JDK ones ci release
+
+27653ff50 - [GHA MAC] Print processed file only if opened ci release
+
+b499af34f - [GHA MAC] Add delay between each mac VM + keep reverse list only for JDK ones   -> Try to reduce submission concurrency ci release
+
+ed64a99ba - [JAR] Remove useless lib from jSerialComm ci release
+
+3bfbb74b9 - [GHA MAC] Apply job delay for JDK signing ci release
+
+d4b24ae33 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+1dbe17012 - Adding windows inno-setup script + icon
+
+f7abf5568 - [GHA MAC] Replace missing tac command ci release
+
+6005289b1 - [GHA] Better clean-up ci release
+
+e50e817eb - [GHA] Clean debug macos + Re-parallel + Reverse jar list order ci release
+
+bcf391e06 - [GEOTOOLS] Clean jar file Remove useless native lib like for DragonBSD May help fix signature script for MacOS
+
+64f67d8cd - [GHA MAC] Try to de-parallelize macos jobs ci release
+
+06707de9d - [GHA MAC] Add debug information while signing ci release
+
+f6aaae916 - [GHA DEB] Fix debian package preparation Forgot to change zip file name to process
+
+43232545a - [GHA MAC] Try to fix macOS hanging Send text console message every 25 seconds to not have job timeouted ci release
+
+b123b2b45 - Revert 3ebee6152 - Can't use self hosted MacOS runner
+
+3ebee6152 - [GHA] Use self-hosted MacOS Shared GH's macOS runners always loose in timeout... ci release
+
+4580e65a2 - [PUBLISH] Refactor renaming loop ci release
+
+f0dded012 - [GHA] Apply matrix refactor on Debian packaging
+
+a459a65a2 - [GHA] Fix matrix cleanup Did remove Signing script ci release
+
+3c1d3f587 - [GHA] Refactor using Matrix
+
+783111a78 - [GHA DOC] Disable latest commit message trigger Use only workflow ones to trigger doc generation Prevent re-trigger release or else
+
+2e117b691 - [GHA DEB] Fix filename for post-package build check ci release
+
+8b8e56260 - [DEB] Fix wrong copy-paste ci release
+
+91462c461 - [DEB] Add EOL mark
+
+d4120979b - [GHA DEB] Fix wrong command ci release Promise, it's the last one...
+
+367d6e9c1 - [GHA DEB] Fix missing folder ci release
+
+344933caa - [DEB] Generate 2 release for GAMA w/ and w/o JDK
+
+bf39a8d71 - [DEB] Get extra ressources from current branch
+
+5640d5f92 - ci release new deb archive
+
+ebe09227c - [DEB] Change default icon for linux Moving to icns like MacOS Will bring easier icon evolution (only one file) and xpm ain't much supported by linux
+
+c0ec45085 - [GHA] Add release in .deb archive This will allow smooth installation for every Debian based linux distribution And is a first step for the issue #3350
+
+a351c05a7 - [DOC] Trigger website rebuild with POST request instead of empty commit
+
+4724b0646 - [GHA DOC] Fix publish git commands v2
+
+57fa1a295 - [GHA DOC] Mini optimisation Doesn't generate product, not needed for documentation workflow 🧐
+
+f19fc1e14 - [DOC] Remove WebsiteGeneration.md generation File removed since gama-platform/gama-platform.github.io#86 Remove one error line while generating documentation
+
+0e81712d2 - [GHA DOC] Fix wiki update git commands
+
+716f1240d - ci docs
+
+71a182fb3 - ci docs
+
+bf0c078d6 - [GHA DOC] Fix paths broken since moved from Travis to Github Actions
+
+4d001b66f - [GHA DOC] Remove push trigger Needed to enable workflow present only on non-default branch
+
+551c26732 - [GHA DOC] Enable workflow
+
+99d1ebac8 - [GHA DOC] Regen doc on GAMA_1.8.2 branch
+
+20aecfa70 - [TRAVIS] Init refresh doc GHA
+
+faa146194 - fixes #3347
+
+aa55119ef - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+75aa3047a - Base for a workaround for #2828
+
+028025d2a - BoxAndWhisker charts first version
+
+4243f84e8 - BDI tutorial
+
+18da57fb2 - Update BDI tutorial 3.gaml
+
+a3ec486eb - Fixing typos in prey-predator tutorial
+
+20ca04aea - fixes #3340
+
+c4964aec8 - update of scheduler models to schedule the manager
+
+2bb1367b5 - fixes 3339
+
+1676e41ce - gamalistener try with styling in webgis
+
+5463c6770 - workaround for #3334
+
+bd4f9aaff - fix wrong declaration of startup model preference, mentioned in #3332
+
+4b2d5af0f - sorry, remove wrong file
+
+cfeef0ffc - HeadlessListener add expression evaluate
+
+191e29aab - Fixes #3336 by correctly handling double values in temporal expressions
+
+e41f33f0b - update parameter initialization
+
+c893f9716 - fix advanced social force model
+
+cbc1239bc - HeadlessListener try to use processQueue
+
+8d19a47c4 - HeadlessListener mimic processCommand of experimentController
+
+d590dc77f - Simplifies some OpenGL geometrical operations
+
+cffcbb21d - Avoids a casting problem when passing only points
+
+d38b6eb9e - See #2761. Prevents overlays to rotate when the display rotates
+
+32a4f40d5 - Darkns the red color in the navigator
+
+a88e7ca21 - Possible fix for #3335.
+
+5503a9ea6 - Update MessageFactory.java
+
+f6f53dc2f - fix wrong declaration of default model preference, mentioned in #3332
+
+cb9312a60 - Fixes #3332 - a NPE due to a bad initialization of preferences
+
+1322364f5 - Fixes #3305 by coloring built-in attributes in shapefiles in red
+
+00531c7ff - re-add old genstar operatirs
+
+a33244b09 - headless listener, some manangement of stocking experiments
+
+61195d1b1 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama.git into GAMA_1.8.2
+
+dca10a2a9 - Attempts to improve the appearance of GAMA on M1 macOS (see #3324)
+
+93dbbfc62 - add raw facet to connect statement, turn the message of only TCP to raw format, no compositeMessage
+
+b6da01339 - [GHA] Remove MacOS ZIP format release Only .dmg will be release now
+
+2e22a931a - [GHA] Add M1 build in publish script ci release
+
+61eb8a02c - Revert "Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2"
+
+18408f3a0 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+4db2bbd3a - Update TcpSkill.java
+
+3a640525f - adding basic documentation to tcp skill
+
+c9a3629eb - Adding raw tcp skill to the network plugin
+
+6f9b62687 - typo in Moving 3D Object.gaml
+
+774ade107 - [GHA] Use self-hosted MacOS runners ci release
+
+b19e388f3 - [GHA] Re apply b90d5d46b
+
+53e71b35c - [GHA] Optimize artefact move between jobs + re-add maven cache
+
+b90d5d46b - [GHA] Remove maven cache Conflicts because previous run used Tycho 3.0.0-SNAPSHOT ci release
+
+31fe58244 - [GHA] Publish job waits M1 build signing jobs
+
+e22591225 - [GHA] Add M1 build and signing
+
+3730e24b9 - [TRAVIS] Add M1 build in zip w/ jdk script
+
+638af7860 - [TRAVIS] Clean zipping script Remove dead code, still need to optimize copy-pasted parts
+
+032202cfb - [BUILD] Add extraresource on M1 build
+
+af2b66aa3 - [MAVEN] Move back Tycho on stable 2.6.0
+
+fdf60f9da - [MAVEN] Clean build target Sorry, but noone is using Linux ppc64le anymore...
+
+4822a6220 - [MAVEN] Fix commit d367474fbdc8b10d255a52420783b1b16704360e Properly link SWT M1 fragment for Maven compilation
+
+5faade08d - add environment aarch64 forr  #3331
+
+0a73a1b3f - Tries to circumvent the bug in SWT regarding HiDPI handling...
+
+aa94633a5 - Removes autoscaleup in Java2D Displays
+
+1929e680d - Generalizes the "bringToTop(...)" call in the activation of displays
+
+0c4f0659d - Forces the activation of views on macOS.
+
+cb6fe2777 - Adds option (-Dsun.java2d.uiScale.enabled=false)for fractional scales
+
+94d0cdeb8 - Avoids a stall when having a fullscreen display on macOS
+
+d367474fb - Adds missing SW component (#3324)
+
+5f0e824a3 - Fixes #3325. Requires further testing on fast PCs / macOS / Linux
+
+ecd888e23 - Fixes #3313 and #3239. Needs to be tested carefully on fast PCs
+
+f9f75d7cd - upload zip and compile from the temp unzip onserver
+
+b1ff8a156 - headless listener, commit output endpoint to get geojson of species
+
+0948990aa - headless listener, commit the example of geojson serializing
+
+03f4a0355 - Fixes #3324 by providing native M1 libraries to JOGL and JBullet
+
+2bcdbce1e - WebUI, stepping, closing experiment
+
+cce01b70b - better JS display management
+
+939456cce - gama lisening mode, add exit command
+
+bc6b72842 - Bump SWT version from 2021-12 to 2022-03 ci release
+
+a10547458 - Adds a plugin required by Guava on Eclipse 2022-03
+
+f3792e89f - Adds a different animator depending on the architecture and os
+
+4571e7b1f - Fixes #3307. Adds a timer and distinguishes between heap/non-heap memory
+
+b89eacabd - gama listening mode, basically usable, need review to reorganise classes and more features
+
+f4c21f291 - Adds a simplified GLAnimator to better address #3324.
+
+a188a2525 - Sort of "fixes" #3323 by declaring ranges of names in menus
+
+2df6e07a9 - Minor additions and changes in some Library models
+
+a2bb31564 - Adds a preference for setting the default intensity of lights in OpenGL
+
+d1efcb416 - Fixes #3326 & warnings for camera, light and rotation in Java2D display
+
+a4124f0e1 - Fixes #3328. Big with smooth: true and refresh: false in mesh layers.
+
+750b85c86 - Use of black magic to fix #3267 (genstar)
+
+6e3e9b798 - First step to fix Genstar errors (#3267)
+
+b0ddba32c - Fixes #3327 by drawing visual affordances on foldable sections
+
+80fd6050b - Add 'cells_overlapping' to provide better results than the cells_in when geometry are polylines.
+
+892a4c47d - Genstar: replace genstar jar files by the code of Genstar
+
+5dcc57596 - Update ProjectSetForGama.psf
+
+d16d81026 - Improves (by a factor of 10x !) the "smoothing" of mesh displays
+
+58135680c - Put smaller and better structured sources for JOGL
+
+075c830c3 - Modification of some default values for attributes in these models
+
+ba8fe52a8 - Fixes #3271 by documenting the necessity to read 'end_conversation'
+
+4ba7ca393 - Merge branch 'GAMA_1.8.2' of github.com:gama-platform/gama into GAMA_1.8.2
+
+94c2d2f14 - [SLATE] Disable bot
+
+ebac92d32 - change the name of a model (download spatial data)
+
+b33340288 - add a warning for Gamagrid file in case of problem with the CRS (#3304)
+
+2db246108 - [SLATE] Fix Dry-run option Wrong copy-paste
+
+23b52b349 - [SLATE] Extreme dry-run before real bot launch
+
+d807958e4 - [BOT] Init Slate bot Automatically close stale Issues and Pull Requests that tend to accumulate during a project. - https://github.com/marketplace/stale
+
+a44fa3df3 - Merge branch 'GAMA_1.8.2' of github.com:gama-platform/gama into GAMA_1.8.2
+
+3bf0bb666 - [PRODUCT] Fix new guard options Related to conversation on commit 492cf3b3d33bb0e398c75e1dfce2d4d5a6000e65
+
+906890ffd - Removes the fonts still residing in the opengl plugin (not used anymore)
+
+f00d44695 - Fixes #3321 and reduces the pressure on memory when building textures
+
+edd183eb3 - Fix a Windows bug (incorrect "hidden" event sent to displays w/o tabs)
+
+e9e8ca0c8 - Tests solution to #3318 on Linux and fixes one specific issue
+
+0f781fbc6 - GAMA listener, try to add dynamic output
+
+2dd2405bb - js dynamic add widget of output
+
+c267590d6 - Fixes #3318. Needs to be tested more seriously on Linux and Windows
+
+bb20f7580 - Removes two arguments ("use_old_sync_strategy" and "use_old_animator")
+
+4b08a62c8 - Adds JOGL sources
+
+c16f29d10 - Adds the option to print the stack trace of the current Thread
+
+fa7f3dc2d - Update README.md
+
+2f46735d1 - Update README.md
+
+b760e0a4a - Eliminates a useless condition (taken in charge already)
+
+974822ce8 - Eliminates an error introduced in the previous commit
+
+8d8ab30fb - A fix to the previous workaround to enable JOGL to run on Ubuntu #3199
+
+733101632 - A tentative fix for #3199. Needs to be verified and heavily tested !
+
+e3ab832bd - Adds an "Attributes" category to shapefiles in the navigator (see #3305)
+
+9a7c8ea73 - #3312 test inf
+
+492cf3b3d - Adding more options to guard against JVM crazyness :)
+
+897cdefa3 - Improves the formatting of the source files
+
+a6c30971e - Adds the arguments of GAMA in the product with their default value
+
+a667e6042 - #2984 Avoids recreating executors in case of a "listening server" mode
+
+06441d5e5 - Addresses (and fixes) #2984 by providing an executor based runtime
+
+a979ab3d7 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+f27edf781 - new js ui
+
+6c4667801 - change  the classpath, so that headless uses the default Java version of the workspace
+
+e15a6489a - change classpath of the headless to fix compilation  error  introdducedd by  Websocket
+
+71896e22b - Fixes #2176 by adding a 'rotate:' facet to layers
+
+d600af94a - simple web gui to communicate with gama headless daemon
+
+82f67f8d7 - headless run as daemon, communicate through websocket
+
+b3d199c25 - Corrects a bug where casting a field to a matrix would return the field
+
+b9f113740 - Fixes a bug where inspecting in OpenGL would lead to an NPE
+
+9510a1c89 - Fixes a bug where the deprecation of a facet could lead to a NPE
+
+ba5159ab7 - Make deprecated 'ambient_light' facet work again in the new light system
+
+7a093a406 - Fixes #3306.
+
+d661da131 - A bit of cleansing of constants and keywords
+
+e665ff7b5 - Refactors 'light' in 'display' to be on par with 'camera' and 'rotation'
+
+a6d88bdfe - Fixes #2761. Addition of the `rotation` statement.
+
+374578a79 - Reenables rotation of displays (for #2761). Simplifies cameras
+
+6949c48f9 - Enforcing the "positive y" policy regarding cameras in GAML/GAMA (#2694)
+
+07abedd23 - Reduces the number of resources used to draw arrows
+
+c023c8c57 - Fix for #995. Addition of the #isometric camera
+
+46500e8ae - Implements an explicit release of buffers in dispose() (see #3307)
+
+b08cc3e46 - Fixes a problem of camera settings in Grid DEM.gaml model
+
+ac8cc8039 - Adapts library models to the new camera declaration syntax
+
+4d8eac87c - Fixes for #2757, #2742, #1159, #579, #2746 and #2640
+
+f5b9e4277 - Adds a default getMaxDimension() method to IShape
+
+9335339b2 - Adds 'rounded' method
+
+6134efc98 - Handles 'autorun' so that experiments run once the displays are ready
+
+29fd57e4b - Allows to create a separator without a "width"
+
+dfbb06b3d - Makes sure the search for display views happens in the right thread
+
+bfab2b59f - Adds the reference to the new icon ('display.camera2')
+
+5ec9cec47 - Accepts arbitrary collections for the "among" facet in "parameter"
+
+69263d2ef - Allows to specify a horizontal offset for pop-up menus
+
+1ea39d14a - Adds a new icon for the camera controls
+
+ba2d13743 - Minor change to grammar to accomodate for the use of camera in display
+
+d8f307286 - move PlayMusicSkill from network to gaml.extensions.sound
+
+4475a0d9c - make network export org.eclipse.paho.client.mqttv3-1.0.2-3.jar
+
+dedbc28ed - Update gama.product
+
+aaae3e669 - uupdate  of  the product to deal with some specific tiff files.
+
+77ed1993c - Fixes #3303 -- empty strings were not considered in a rare case
+
+8147c34fb - Fixes #2279 by attaching size/position to the trace elements.
+
+9f59fce33 - Substantial change to deal with #2744, #3279, #3221
+
+f13000309 - Improves the documentation and robustness of autosave in display/output
+
+5b2e4e6cd - Fixes #3121 by adding an autosave: facet for the output section
+
+4c489c558 - Fixes #3302 by adding information to multiple imports
+
+50d968d2f - Avoids a NPE when consulting the documentation of global attributes
+
+e688d85fb - Avoids a NPE when consulting the documentation of actions / primitives
+
+40010c8d6 - Moves a global list from GamlSyntacticConverter to ISymbolKind
+
+847443e99 - Computes for once the documentation of primitives and their args
+
+3c16740ba - Avoids creating useless StringBuilder for actions with no args
+
+d3f14efaf - Fixes #3285 by ensuring rotateModel() is called inside the drawing loop
+
+d661d6990 - Fixes #3279 Issue when upVector was aligned with the lookAt vector
+
+0e57d04c3 - Adds a more meaningful documentation to 'seed' (cf. #3300)
+
+d23ad76c9 - Fixes a problem where built-in variables were not correctly documented
+
+66d774d65 - [BATCH] rebuild Saatteli sampling correctly and add proper path for automatic output batch file
+
+898ae1f7f - adding support for GamaColor serialization (see #3288 )
+
+4862e1bee - ci deploy
+
+62832d348 - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+fe7d91523 - [BATCH] add raw result outputs for Sobol, need to extend to all batch, plus remove Set from exploration algo
+
+61e89ee82 - [HEADLESS] Error on batch XML GAMA will display an error message when generating an XML for a batch experiment and inform about the '-batch' flag for this purpose Fix #2972
+
+8550de9ca - [COMPILE] Finish bump GAMA version Forgot some extra pom.xml
+
+b523b9a09 - [COMPILE] Finish bump versions Comments / GAMA version / default project JDK
+
+7eeaa85ae - fix warnings in library models
+
+c0f101653 - Cherrypick 673a0deab1b798e881edb5e0b0853f9d880fa665 ' fix for #3230 ' Picked to resolve breaking auto-merging following commit
+
+6d3331b42 - complement for item of #2955
+
+0c6c8a190 - add menu item for #2955
+
+648b3fb04 - Fixes #3299
+
+0f1f8b8f1 - A solution to #2955. Plus some additions to parameters:
+
+f7c6f1e33 - Simplification of the scheduler/controller operations for experiments
+
+7d8d2116b - Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2
+
+ae4b88343 - [Batch] remove keep simulation from Sobol, first step to deal with #3263
+
+2c141f869 - fixes some issues with batch exploration (avoid repetition of tested solutions)
+
+b2c58a381 - change rnd_choice to make it work like in GAMA 1.8.1
+
+7e83ce28c - A refactoring of ExperimentScheduler with the following features:
+
+a09e6c1a4 - Adding headers and auto-javadoc to msi.gama.annotations
+
+653e8971b - Adding headers and auto-javadoc to msi.gama.processor
+
+dd7f6f6f6 - Adding headers and auto-javadoc to core extensions
+
+ef5662621 - Adding headers and auto-javadoc to all GAMA UI plugins
+
+f655e2b85 - Adding headers and auto-javadoc to msi.gama.lang.gaml and headless
+
+aa944e592 - Adding headers and auto-javadoc to msi.gama.core
+
+2df167baf - Adding headers and auto-javadoc to msi.gama.documentation
+
+f4eece21d - Cleansing commit
+
+d36560e4e - Fixes #3294 and provides new preferences regarding the save actions
+
+31ddfab89 - replace Hashset by LinkedHashSet
+
+47cf56e96 - Fixes #3266, with a few API changes (see below):
+
+081b16055 - [ZIP] Update jdk link regex Only for MacOS and Windows
+
+b55cb47f4 - [GHA] Update to JDK 17
+
+dc39b47ed - Merge pull request #3283 from gama-platform/GAMA_1.8.2_jdk17
+
+03b6c46b8 - [ZIP] Regex latest JDK 17
+
+55737e89d - Fixes issues #3284 by correctly tracking column numbers in csv files
+
+e30c0ff79 - Addresses Issue #3288 by providing :
+
+d3f3b5b46 - Fixes a bug introduced in the latest commit.
+
+a962a942b - Commit dedicated to accelerate the startup sequence of GAMA (by ~2x)
+
+c9262c160 - [TYCHO] Move to official release
+
+377fb00eb - Fixes #3280
+
+a74426df4 - add new file operators (zip/unzip/delete)
+
+b6b0df7a8 - [JOGL] Add jzy3d maven repository
+
+faa736dae - [ZIP] Re-add sudo in JDK zipping script
+
+8c6006bba - [JDK17] Set Tycho to properly use JDK 17
+
+71363c6c7 - [ENHANCEMENT] Bump msi.gama.processor version Bump from 1.4.0 to 1.8.2 for more homogeneous project
+
+bb7de69df - [JOGL] Update local jar with jzy3d/jogl-maven-deployer 2.4 RC 4
+
+8c584b44f - [JDK17] Change embedded version Downgrade to LTS version (17.0.1+12)
+
+2bb9b4431 - [JDK17] Init commit to new building architecture Bump from Tycho 2.4.0 to 2.6.0-SNAPSHOT (waiting for official release) Bump SWT to 2021-03 to 2021-12 Bump JDK from 15 to 17
+
+8057cbd2c - Merge branch 'GAMA_1.8.2_batch' of https://github.com/gama-platform/gama into GAMA_1.8.2_batch
+
+fef1536a1 - [merge] merge with conflicting commit ce409d7b
+
+605551cad - fixes #2945
+
+15839b2df - fixes #3273
+
+22dbbd4aa - fixes #3272 - copy of graph now copy also the weights
+
+6848b16a8 - Possible fix for #3268.
+
+dd9e55426 - Handles incompatibility between actions in imported models
+
+af3a50791 - Reverts eb11efda852d2621377590f72bad16878ee6c19c / #2945
+
+903656a3b - A follow-up to ce409d7bee43c3dc04c9051b61caaf36cce0dec0
+
+eb11efda8 - Fixes #2945. Graphs created from nodes do not duplicate edges anymore
+
+4f5bd45c6 - Removal of 'as_distance_graph(container, map)'
+
+ce409d7be - Possible fix for #3263. Please test !
+
+5b221236a - Fixes #3262.
+
+f3e3566fb - Fixes #3265.
+
+eac5eb404 - Fixes #3221.
+
+b15828886 - Fixes a problem of thread race in macOS
+
+d19141870 - Avoids NPE in two OpenGL components
+
+ddd2907e8 - Fixes #3261.
+
+22d0d8827 - Corrects a model with the new name for tTest: t_test
+
+b70a74842 - For #3260 and #3265. Gathers and reorders all statistical operators.
+
+cffbdaf94 - Fixes #3260 by getting rid of the 2 stat operators calling RCaller
+
+485f0260d - Fixes Issue #3264.
+
+d515ee511 - Should fix #3258 by forcing the navigator to refresh its contents.
+
+b1b66f30d - Fixes Issue #3254 by looking at subspecies members when a list whose contents type is a species is passed as a filter.
+
+1bef2f76f - Fixes Issue #3250 by adding a GraphicsScope
+
+be37bac1a - [Batch] clean up doc of Sobol batch method
+
+76886804d - Merge remote-tracking branch 'origin/GAMA_1.8.2' into GAMA_1.8.2_batch
+
+56b84be1f - Add tTest to regression model
+
+efa94f149 - [GAML Syntax] add random network and found a bug with graph generator
+
+47b437f68 - [Stats] add tTest statistics to have p-value from 2 vectors
+
+6e484fd08 - [Stats] add RSquare statistics and residuals attribute to GamaRegression type
+
+9b4f2d01d - Attempt to fix issue #3111  by  introducing a new Converter for BDIPlan
+
+945ea5155 - [R] commit Results folder
+
+6d60da691 - [traffic] Avoid duplicating info in road nodes
+
+94c015934 - Fixes the save of the result in SoBol
+
+c5adef1c5 - [Fix] strange case of empty outputs
+
+d3e486e05 - [REPORT] add a report for Sobol First and Total indices, but bugged
+
+479b66880 - [traffic] Fix incorrect return value for `as_driving_graph`
+
+bed5a0e61 - [FIX] fix repeat effect in Saltelli sampling to fit MoaeFramework expected output table
+
+13e414d0d - Merge remote-tracking branch 'origin/GAMA_1.8.2' into GAMA_1.8.2_batch
+
+4a45a26a7 - [BATCH] separate exploration and calibration in batch experiment
+
+4ddc5b1ca - Slightly adjust a warning message
+
+645eef432 - ci release
+
+475d5e6d5 - [traffic] Improve an error msg
+
+6936f735c - [Sobol] Try to output a report
+
+bf3533f43 - [Merge] pull back changes from main 1.8.2 branch
+
+cc8a3eb3f - Merge branch 'GAMA_1.8.2_batch' of https://github.com/gama-platform/gama into GAMA_1.8.2_batch
+
+f5c8a5b23 - [GitFix] roll back to a non pushed commit
+
+9f819c291 - workaroung
+
+c7fa7521a - [Refactor] refactor packages of kernel batch feature
+
+6493b143d - [batch] toward a clean batch branch
+
+640de1b83 - [batch] fighting with git to have a proper batch branch
+
+dca6ee79d - [batch] refactor a little bit the batch experiment package, begin to add exploration methods
