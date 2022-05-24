@@ -87,7 +87,7 @@ species people skills:[moving]{
 
 ## Complete Model
 
-```
+```gaml reference
 
 https://github.com/gama-platform/gama/blob/GAMA_1.8.2/msi.gama.models/models/Tutorials/Incremental%20Model/models/Incremental%20Model%204.gaml
 ```
