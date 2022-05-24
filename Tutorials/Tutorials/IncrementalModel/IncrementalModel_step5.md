@@ -95,7 +95,6 @@ experiment main_experiment type:gui{
 
 ## Complete Model
 
-```
-
+```gaml reference
 https://github.com/gama-platform/gama/blob/GAMA_1.8.2/msi.gama.models/models/Tutorials/Incremental%20Model/models/Incremental%20Model%205.gaml
 ```
