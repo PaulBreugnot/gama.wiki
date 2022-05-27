@@ -57,7 +57,7 @@ The default perspective in which GAMA opens is _Modeling_. It is composed of a c
 
 ![GAMA after the first launch.](resources/images/installationAndLaunching/3.workbench_window.png)
 
-In the absence of previously open models, GAMA will display a _Welcome page_ (actually a web page), from which you can find links to the website, current documentation, tutorials, etc. This page can be kept open (for instance if you want to display the documentation when editing models) but it can also be safely closed (and reopened later from the "Views" menu).
+In the absence of previously open models, GAMA will display a _Welcome page_ (actually a web page), from which you can find links to the website, current documentation, tutorials, etc. This page can be kept open (for instance if you want to display the documentation when editing models) but it can also be safely closed (and reopened later from the "Help" menu).
 
 ![Menu to open new views.](resources/images/installationAndLaunching/5.welcome_page.png)
 
