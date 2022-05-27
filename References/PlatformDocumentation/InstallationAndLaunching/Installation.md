@@ -16,12 +16,12 @@ We made efforts to make the last release of GAMA (1.8.2) as easy as possible to 
 
 ## Download GAMA
 
-GAMA 1.8.2 (the last release) comes in a version for each 3 environments Windows, macOS and Linux packaged in easy to use installers. You simply have to go on the [downloads page](https://gama-platform.org/download) and pick the one for your system.
+GAMA 1.8.2 (the lastest release) comes in a version for each 3 environments Windows, macOS and Linux packaged in easy to use installers. You simply have to go on the [downloads page](https://gama-platform.org/download) and pick the one for your system.
 
 > For advanced users : 
 > * GAMA provide also some versions without embedeed JDK allowing you to download a lighter archive
 >   * This version requires **Java 17 JDK** to be installed on your computer (at least 17.0.3+7)
-> * It's also possible to download those 2 kinds of release in simple zip archive (i.e. without installers)
+> * It's also possible to download these 2 kinds of releases in simple zip archive (i.e. without installers)
 > 
 > You'll find them on the [Github Release page](https://github.com/gama-platform/gama/releases/latest)
 
@@ -38,7 +38,7 @@ After downloading the chosen GAMA version from the [Downloads page](https://gama
 
 ![Pass Microsoft Defender SmartScreen](resources/images/Installation/gamaInstall-windows1.png)
 
-4. Follow the installer few steps
+4. Follow the installer with the onscreen steps
 5. Done, you can start GAMA from your computer now.
 
 > NB: If you need to launch [GAMA Headless](RunningHeadless), GAMA is installed under `C:\Program Files(x86)\GAMA Platform`
@@ -67,7 +67,7 @@ After downloading the chosen GAMA version from the [Downloads page](https://gama
 
 ![install in app store](resources/images/Installation/ubuntuinstall.png)
 
-4. You could be asked for the password
+4. You could be asked for your password
 4. Done, you can start GAMA from your computer now 
 
 > NB: If you need to launch [GAMA Headless](RunningHeadless), GAMA is installed under `/opt/gama-platform`
