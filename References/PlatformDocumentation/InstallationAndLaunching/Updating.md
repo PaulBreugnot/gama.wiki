@@ -3,7 +3,7 @@
 
 Unless you are using the version of GAMA built from the sources available in the GIT repository of the project (see [here](InstallingGitVersion)), you are normally running a specific **release** of GAMA that sports a given **version number** (e.g. GAMA 1.8.1, GAMA 1.7, GAMA 1.6.1, etc.). When new features were developed, or when serious issues were fixed, the release you had on your disk, prior to GAMA 1.6.1, could not benefit from them. Since the version 1.6.1, however, GAMA has been enhanced to support a _self\_update_ mechanism, which allows you to import from the GAMA update site additional plugins (offering new features) or updated versions of the plugins that constitute the core of GAMA. 
 
-The update of GAMA will be detailed on this page; to install new additional plugins (from the GAMA community or third-part developers) see the page dedicated to [the installation of new plugins](InstallingPlugins).
+The update of GAMA will be detailed on this page; to install new additional plugins (from the GAMA community or third-party developers) see the page dedicated to [the installation of new plugins](InstallingPlugins).
 
 ## Table of contents 
 
@@ -20,7 +20,7 @@ The first one will only check if the existing plugins have any updates available
 
 ![Menu to install new extensions to GAMA.](resources/images/installationAndLaunching/up1.menu_install.png)
 
-In general, it is preferable to use the second command, as more options (including that of _desinstalling_ some plugins) are provided. Once invoked, it makes the following dialog appear:
+In general, it is preferable to use the second command, as more options (including that of _uninstalling_ some plugins) are provided. Once invoked, it makes the following dialog appear:
 
 ![Window where the user enters the address of an update site and can choose plugins to install.](resources/images/installationAndLaunching/up2.dialog_install.png)
 
