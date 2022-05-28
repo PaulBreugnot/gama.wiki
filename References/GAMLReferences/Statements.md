@@ -1189,7 +1189,6 @@ diffuse var: phero on: cells proportion: 1/9 radius: 1;
 * `parent` (an identifier): Declares that this display inherits its layers and attributes from the parent display named as the argument. Expects the identifier of the parent display or a string if the name of the parent contains spaces
 * `refresh` (boolean): Indicates the condition under which this output should be refreshed (default is true)
 * `show_fps` (boolean): Allows to enable/disable the drawing of the number of frames per second
-* `synchronized` (boolean): Indicates whether the display should be directly synchronized with the simulation
 * `toolbar` (any type in [boolean, rgb]): Indicates whether the top toolbar of the display view should be initially visible or not. If a color is passed, then the background of the toolbar takes this color
 * `type` (a label): Allows to use either Java2D (for planar models) or OpenGL (for 3D models) as the rendering subsystem
 * `virtual` (boolean): Declaring a display as virtual makes it invisible on screen, and only usable for display inheritance
@@ -2823,7 +2822,8 @@ a norm indicates what action the agent has to do in a certain context and with a
 ### output 
 #### Facets 
 
-* `autosave` (any type in [boolean, string]): Allows to save the whole screen on disk. A value of true/false will save it with the resolution of the physical screen. Passing it a string allows to define the filename Note that setting autosave to true (or to any other value than false) in a display will synchronize all the displays defined in the experiment 
+* `autosave` (any type in [boolean, string]): Allows to save the whole screen on disk. A value of true/false will save it with the resolution of the physical screen. Passing it a string allows to define the filename Note that setting autosave to true (or to any other value than false) in a display will synchronize all the displays defined in the experiment
+* `synchronized` (boolean): Indicates whether the displays that compose this output should be synchronized with the simulation cycles 
  	
 #### Definition
 
@@ -2939,9 +2939,11 @@ overlay "Cycle: " + (cycle) center: "Duration: " + total_duration + "ms" right: 
 * `extensions` (list): Makes only sense for file parameters. A list of file extensions (like 'gaml', 'shp', etc.) that restricts the choice offered to the users to certain file types (folders not concerned). Default is empty, effectively accepting all files
 * `in_workspace` (boolean): Makes only sense for file parameters. Whether the file selector will be restricted to the workspace or not
 * `init` (any type): the init value
+* `labels` (list): The labels that will be displayed for switches (instead of True/False)
 * `max` (any type): the maximum value
 * `min` (any type): the minimum value
 * `on_change` (any type): Provides a block of statements that will be executed whenever the value of the parameter changes
+* `read_only` (boolean): Whether this parameter is read-only or editable
 * `slider` (boolean): Whether or not to display a slider for entering an int or float value. Default is true when max and min values are defined, false otherwise. If no max or min value is defined, setting this facet to true will have no effect
 * `step` (float): the increment step (mainly used in batch mode to express the variation step between simulation)
 * `type` (a datatype identifier): the variable type
@@ -3024,8 +3026,7 @@ If you want to make an action (such as adding a belief for example), use ask mys
 ### permanent 
 #### Facets 
 
-* `tabs` (boolean): Whether the displays should show their tab or not
-* `toolbars` (boolean): Whether the displays should show their toolbar or not 
+* `synchronized` (boolean): Indicates whether the displays that compose this output should be synchronized with the simulation cycles 
  	
 #### Definition
 

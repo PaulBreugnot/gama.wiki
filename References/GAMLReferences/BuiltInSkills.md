@@ -51,7 +51,7 @@ if speed = 5 {
 
 ## Table of Contents
 
-[advanced_driving](#advanced_driving), [driving](#driving), [dynamic_body](#dynamic_body), [fipa](#fipa), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [public_transport](#public_transport), [public_transport_scheduler](#public_transport_scheduler), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), [static_body](#static_body), 
+[advanced_driving](#advanced_driving), [driving](#driving), [dynamic_body](#dynamic_body), [fipa](#fipa), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), [static_body](#static_body), 
     	
 ----
 
@@ -239,6 +239,28 @@ do external_factor_impact new_road: a_road remaining_time: 0.5;
 ##### Examples: 
 ``` 
 do drive_random init_node: some_node;
+```
+  
+	 
+#### **`goto_drive`**
+
+**moves the agent towards the target passed in the arguments.**
+
+
+**Returned type:** `path`  : optional: the path followed by the agent.
+
+##### Additional facets: 
+  	 			
+* **`target`** (geometry): the entity towards which to move. 			
+* **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
+* **`on`** (any type): graph, topology, list of geometries or map of geometries that restrain this move 			
+* **`recompute_path`** (boolean): if false, the path is not recompute even if the graph is modified (by default: true) 			
+* **`return_path`** (boolean): if true, return the path followed (by default: false) 			
+* **`following`** (path): Path to follow.
+
+##### Examples: 
+``` 
+do goto_drive target: one_of road on: road_network;
 ```
   
 	 
@@ -987,177 +1009,6 @@ do join_group with_name:"group name";do send to:"group name" contents:"I am new 
 ``` 
 do simulate_step;
 
-```
-
-    	
-----
-
-
-
-
-## `public_transport`
-
- 
-
-### Variables
-
-	   
-* **`is_stopped`** (`boolean`): Is the transport waiting for passengers   
-* **`next_stop`** (`agent`): the next stop for the transport   
-* **`stops`** (`list`): The list of stops the bus have and will going through   
-* **`transport_line`** (`string`): The name of the bus line   
-* **`transport_state`** (`string`): ? 
- 	
-### Actions
-	  
-	 
-#### **`define_next_target`**
-
-**set up next target**
-
-
-**Returned type:** `bool`
-
-
-##### Examples: 
-``` 
-do define_next_target;
-```
-  
-	 
-#### **`define_noria`**
-
-**action to define a bus noria**
-
-
-**Returned type:** `bool`
-
-##### Additional facets: 
-  	 			
-* **`pickup_point`** (agent): The pickup point where passengers are taken 			
-* **`evacuation_point`** (agent): The evacuation exit 			
-* **`return_point`** (agent): The bus re-entry on the graph 			
-* **`waiting_time`** (int): waiting time at pickup point in second (can be ignored if transport is full) 			
-* **`return_time`** (int): time before the re-entry on the graph in second
-
-##### Examples: 
-``` 
-do define_noria pickup_point: bus_pickup evacuation_point: exit_point return_point: exit_point waiting_time: 300 return_time: 600;
-```
-  
-	 
-#### **`define_route`**
-
-**action to define the route of a bus**
-
-
-**Returned type:** `bool`
-
-##### Additional facets: 
-  	 			
-* **`stops`** (list): The stops' list to go by 			
-* **`schedule`** (list): The times' list for each stop
-
-##### Examples: 
-``` 
-do define_route stops: bus_stops schedule: bus_schedule;
-```
-  
-	 
-#### **`init_departure`**
-
-**initialise the vehicle**
-
-
-**Returned type:** `bool`
-
-
-##### Examples: 
-``` 
-do init_departure;
-```
-  
-	 
-#### **`is_time_to_go`**
-
-**test the departure time**
-
-
-**Returned type:** `bool`  : returns true if it's time to go, false otherwise
-
-
-##### Examples: 
-``` 
-if(is_time_to_go())...
-```
-
-    	
-----
-
-
-
-
-## `public_transport_scheduler`
-
- 
-
-### Variables
-
-	   
-* **`next_departure`** (`int`): ?   
-* **`next_departure_cycle`** (`int`): ?   
-* **`schedule`** (`matrix`): ?   
-* **`start_time_hour`** (`int`): The name of the bus line   
-* **`start_time_minute`** (`int`): The name of the bus line   
-* **`start_time_second`** (`int`): The name of the bus line   
-* **`stops`** (`list`): ?   
-* **`transport_line`** (`string`): The name of the bus line 
- 	
-### Actions
-	  
-	 
-#### **`check_departure`**
-
-**action to check if a transport must depart**
-
-
-**Returned type:** `list<int>`
-
-
-##### Examples: 
-``` 
-do check_departure;
-```
-  
-	 
-#### **`check_next_departure`**
-
-**action to check next departure time**
-
-
-**Returned type:** `bool`
-
-
-##### Examples: 
-``` 
-do check_next_departure;
-```
-  
-	 
-#### **`define_schedule`**
-
-**action to define the schedule of a bus_line**
-
-
-**Returned type:** `bool`
-
-##### Additional facets: 
-  	 			
-* **`schedule`** (matrix): The stop(x)/time(y) matrix[x,y]
-
-##### Examples: 
-``` 
-do define_schedule schedule: busline_schedule;
 ```
 
     	
