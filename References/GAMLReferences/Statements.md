@@ -2419,6 +2419,7 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
 #### Facets 
 
 * `value` (any type), (omissible) : Either #none, to indicate that no layout will be imposed, or one of the four possible predefined layouts: #stack, #split, #horizontal or #vertical. This layout will be applied to both experiment and simulation display views. In addition, it is possible to define a custom layout using the horizontal() and vertical() operators
+* `background` (rgb): Whether the whole interface of GAMA should be colored or not (nil by default)
 * `consoles` (boolean): Whether the consoles are visible or not (true by default)
 * `controls` (boolean): Whether the experiment should show its control toolbar on top or not
 * `editors` (boolean): Whether the editors should initially be visible or not

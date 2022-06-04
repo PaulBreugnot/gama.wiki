@@ -179,6 +179,8 @@ float one_cubic_inch <- 1 °sqin * 1 °inch;
 
 * **`\#flat`**, value= 2, Comment: This constant represents a flat line buffer end cap style
 
+* **`\#fullscreen`**, value= false, Comment: This unit, only available when running aspects or declaring displays, returns whether the display is currently fullscreen or not
+
 * **`\#horizontal`**, value= 3, Comment: This constant represents a layout where all display views are aligned horizontally
 
 * **`\#italic`**, value= 2, Comment: This constant allows to build a font with an italic face. Can be combined with #bold

@@ -116,6 +116,7 @@ float one_cubic_inch <- 1 °sqin * 1 °inch;
 * **`#display_height`**, value= 1.0, Comment: This constant is only accessible in a graphical context: display, graphics...
 * **`#display_width`**, value= 1.0, Comment: This constant is only accessible in a graphical context: display, graphics...
 * **`#flat`**, value= 2, Comment: This constant represents a flat line buffer end cap style
+* **`#fullscreen`**, value= false, Comment: This unit, only available when running aspects or declaring displays, returns whether the display is currently fullscreen or not
 * **`#horizontal`**, value= 3, Comment: This constant represents a layout where all display views are aligned horizontally
 * **`#italic`**, value= 2, Comment: This constant allows to build a font with an italic face. Can be combined with #bold
 * **`#left_center`**, value= No Default Value, Comment: Represents an anchor situated at the center of the left side of the text to draw
