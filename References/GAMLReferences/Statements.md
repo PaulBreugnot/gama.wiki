@@ -762,7 +762,9 @@ This statement cannot be used alone
 * `tick_line_color` (rgb): the tick lines color
 * `title_font` (any type in [string, font]): Title font face. Either the name of a font face or a font
 * `title_visible` (boolean): chart title visible
+* `transparency` (float): the transparency level of the layer (between 0 -- opaque -- and 1 -- fully transparent)
 * `type` (an identifier), takes values in: {xy, scatter, histogram, series, pie, radar, heatmap, box_whisker}: the type of chart. It could be histogram, series, xy, pie, radar, heatmap or box whisker. The difference between series and xy is that the former adds an implicit x-axis that refers to the numbers of cycles, while the latter considers the first declaration of data to be its x-axis.
+* `visible` (boolean): Defines whether this layer is visible or not
 * `x_label` (string): the title for the X axis
 * `x_log_scale` (boolean): use Log Scale for X axis
 * `x_range` (any type in [float, int, point, list]): range of the x-axis. Can be a number (which will set the axis total range) or a point (which will set the min and max of the axis).
