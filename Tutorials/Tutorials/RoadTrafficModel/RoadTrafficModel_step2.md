@@ -15,6 +15,6 @@ This second step illustrates how to obtain a random point inside a geometry. We 
 
 We define a new species of agents: the **people** agents. In this model, these agents will not have a specific behavior yet. They will be just displayed. Thus, we just have to define an aspect for the agents. We want to represent the `people` agents by a yellow circle of radius 10m. We then use the **`circle`** operator to define the shape to draw in the **`draw`** command, with the expected inner color (facet **`color`**) and border color (facet **`border`**).
 
-```
+```gaml reference
 https://github.com/gama-platform/gama/blob/GAMA_1.8.2/msi.gama.models/models/Tutorials/Road%20Traffic/models/Model%2002.gaml
 ```
