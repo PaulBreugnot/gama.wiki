@@ -953,6 +953,21 @@ The network skill provides new features to let agents exchange message through n
 **Returned type:** `message`
   
 	 
+#### **`fetch_message_from_network`**
+
+**Fetch all messages from network to mailbox. Use this in specific case only, this action is done at the end of each step.**
+
+
+**Returned type:** `bool`  : nothing
+
+
+##### Examples: 
+``` 
+do simulate_step;
+
+```
+  
+	 
 #### **`has_more_message`**
 
 ****
@@ -993,21 +1008,6 @@ do join_group with_name:"group name";do send to:"group name" contents:"I am new 
 ##### Examples: 
 ``` 
  do leave_group with_name:"my_group";
-
-```
-  
-	 
-#### **`simulate_step`**
-
-**Simulate a step to test the skill. It must be used for Gama-platform test only**
-
-
-**Returned type:** `bool`  : nothing
-
-
-##### Examples: 
-``` 
-do simulate_step;
 
 ```
 
