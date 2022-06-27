@@ -14,6 +14,7 @@ This page exposes some of the most common problems a user may encounter when run
         * [Problem with some Radeon graphics cards and Opengl display](#problem-with-some-radeon-graphics-cards-and-opengl-display)
         * [Problem with High-DPI devices and Java2D display](#problem-with-high-dpi-devices-and-java2d-display)
     * [Memory problems](#memory-problems)
+    * [Charting problems](#charting-problems)
     * [Submitting an Issue](#submitting-an-issue)
 
 ## On Ubuntu (& Linux Systems)
@@ -59,7 +60,9 @@ This file typically looks like the following (some options/keywords may vary dep
 `-Xms` supplies the minimal amount of memory the JVM should allocate to GAMA, `-Xmx` the maximal amount. By changing these values (esp. the second one, of course, for example to 4096M, or 4g, or more!), saving the file and relaunching GAMA, you can probably solve your problem. Note that 32 bits versions of GAMA will not accept to run with a value of `-Xmx` greater than 1500M. See [here](http://stackoverflow.com/questions/14763079/what-are-the-xms-and-xmx-parameters-when-starting-jvms) for additional information on these two options.
 
 
-
+## Charting problems
+By default the charts of a running experiment are only updated when you are in the experiment view. Therefore if you want to be able to run an experiment and plot its results while still working on the code of a model, you should make sure that the option `Continue to draw displays when in Modeling perspective` is set to true in the `Presentation and Behavior of Graphical Display Views` section of the `Display` tab in the settings.
+[images/display_when_modeling.png](resources/images/charts/display_when_modeling.png)
 
 ## Submitting an Issue
 If you think you have found a new bug/issue in GAMA, it is time to create an issue report [here](https://github.com/gama-platform/gama/issues/new)! Alternatively, you can click the [Issues](https://github.com/gama-platform/gama/issues) tab on the project site, search if a similar problem has already been reported (and, maybe, solved) and, if not, enter a new issue with as much information as possible:
