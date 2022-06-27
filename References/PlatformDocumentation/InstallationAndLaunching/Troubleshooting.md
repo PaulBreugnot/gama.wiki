@@ -62,7 +62,7 @@ This file typically looks like the following (some options/keywords may vary dep
 
 ## Charting problems
 By default the charts of a running experiment are only updated when you are in the experiment view. Therefore if you want to be able to run an experiment and plot its results while still working on the code of a model, you should make sure that the option `Continue to draw displays when in Modeling perspective` is set to true in the `Presentation and Behavior of Graphical Display Views` section of the `Display` tab in the settings.
-![images/display_when_modeling.png](resources/images/charts/display_when_modeling.png)
+![settings](https://github.com/gama-platform/gama-platform.github.io/blob/master/resources/images/charts/display_when_modeling.png?raw=true)
 
 ## Submitting an Issue
 If you think you have found a new bug/issue in GAMA, it is time to create an issue report [here](https://github.com/gama-platform/gama/issues/new)! Alternatively, you can click the [Issues](https://github.com/gama-platform/gama/issues) tab on the project site, search if a similar problem has already been reported (and, maybe, solved) and, if not, enter a new issue with as much information as possible:
