@@ -2040,7 +2040,7 @@ synthesis my_species from: my_matrix number: 5 returns: list5Agents;
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of this method. For internal use only
-* `aggregation` (a label), takes values in: {min, max}: the agregation method
+* `aggregation` (a label), takes values in: {min, max, avr}: the agregation method
 * `crossover_prob` (float): crossover probability between two individual solutions
 * `improve_sol` (boolean): if true, use a hill climbing algorithm to improve the solutions at each generation
 * `max_gen` (int): number of generations
@@ -2087,6 +2087,8 @@ method genetic maximize: food_gathered pop_dim: 5 crossover_prob: 0.7 mutation_p
 #### Facets 
 
 * `name` (a label), (omissible) : the human readable title of the graphics
+* `background` (rgb): the background color of the layer. Default is none
+* `border` (rgb): Color to apply to the border of the rectangular shape of the layer. Default is none
 * `fading` (boolean): Used in conjunction with 'trace:', allows to apply a fading effect to the previous traces. Default is false
 * `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer. In case of negative value OpenGl will position the layer out of the environment.
 * `refresh` (boolean): (openGL only) specify whether the display of the species is refreshed. (true by default, usefull in case of agents that do not move)
@@ -2162,7 +2164,7 @@ highlight my_species(0) color: #blue;
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only
-* `aggregation` (a label), takes values in: {min, max}: the agregation method
+* `aggregation` (a label), takes values in: {min, max, avr}: the agregation method
 * `init_solution` (map): init solution: key: name of the variable, value: value of the variable
 * `iter_max` (int): number of iterations
 * `maximize` (float): the value the algorithm tries to maximize
@@ -3097,7 +3099,7 @@ define an action plan performed by an agent using the BDI engine
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only  
 * **`iter_max`** (int): number of iterations
-* `aggregation` (a label), takes values in: {min, max}: the agregation method
+* `aggregation` (a label), takes values in: {min, max, avr}: the agregation method
 * `maximize` (float): the value the algorithm tries to maximize
 * `minimize` (float): the value the algorithm tries to minimize
 * `num_particles` (int): number of particles
@@ -3197,7 +3199,7 @@ putMap <- ["x"::4,"y"::7]; //putMap equals ["x"::4,"y"::7]put -10 key: "y" in: p
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : 
-* `aggregation` (a label), takes values in: {min, max}: the agregation method
+* `aggregation` (a label), takes values in: {min, max, avr}: the agregation method
 * `cycle_size_max` (int): minimal size of the considered cycles
 * `cycle_size_min` (int): maximal size of the considered cycles
 * `init_solution` (map): init solution: key: name of the variable, value: value of the variable
@@ -4169,7 +4171,7 @@ switch 3 {
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only
-* `aggregation` (a label), takes values in: {min, max}: the agregation method
+* `aggregation` (a label), takes values in: {min, max, avr}: the agregation method
 * `init_solution` (map): init solution: key: name of the variable, value: value of the variable
 * `iter_max` (int): number of iterations
 * `maximize` (float): the value the algorithm tries to maximize

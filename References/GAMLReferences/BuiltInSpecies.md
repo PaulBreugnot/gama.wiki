@@ -221,6 +221,7 @@ An experiment is a declaration of the way to conduct simulations on a model. Any
 	   
 * **`minimum_cycle_duration`** (`float`): The minimum duration (in seconds) a simulation cycle should last. Default is 0. Units can be used to pass values smaller than a second (for instance '10 °msec')   
 * **`model_path`** (`string`): Contains the absolute path to the folder in which the current model is located   
+* **`parameters`** (`map`): A parameters set of this experiment agent   
 * **`project_path`** (`string`): Contains the absolute path to the project in which the current model is located   
 * **`rng`** (`string`): The random number generator to use for this simulation. Three different ones are at the disposal of the modeler: mersenne represents the default generator, based on the Mersenne-Twister algorithm. Very reliable; cellular is a cellular automaton based generator that should be a bit faster, but less reliable; and java invokes the standard Java generator   
 * **`rng_usage`** (`int`): Returns the number of times the random number generator of the experiment has been drawn   
