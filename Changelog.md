@@ -33,7 +33,7 @@ To increase the integration between Gama and other applications we improved a lo
 SOBOL, PSO, Custom
 
 ## Speed improvement
-best use of threads
+better use of threads
 
 ## Graphes
 
@@ -65,7 +65,7 @@ A huge work has been done to make this version more stable and bug free
 
 ## Experiment Reproducibility
 
-## Best IDE
+## Better IDE
 
 ## GAML
 
