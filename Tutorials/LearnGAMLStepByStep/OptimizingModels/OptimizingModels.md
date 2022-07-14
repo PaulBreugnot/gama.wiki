@@ -97,13 +97,13 @@ species my_species frequency: 0 {
 ### Optimization Facets
 In this section, we present some facets that allow to optimize the use of grid (in particular in terms of memories). Note that all these facet can be combined (see the Life model from the Models library).
 
-#### use\_regular\_agents
+#### use_regular_agents
 If false, then a special class of agents is used. This special class of agents used less memories but has some limitation: the agents cannot inherit from a "normal" species, they cannot have sub-populations, their name cannot be modified, etc.
 ```
 grid cell width: 50 height: 50 use_regular_agents: false ;
 ```
 
-#### use\_individual\_shapes
+#### use_individual_shapes
 If false, then only one geometry is used for all agents. This facet allows to gain a lot of memory, but should not be used if the geometries of the agents are often activated (for instance, by an aspect).
 
 ```
@@ -120,14 +120,14 @@ The `grid` statement can also specify whether the agents of the grid are compute
 [//]: # (keyword|operator_first_with)
 [//]: # (keyword|operator_shuffle)
 [//]: # (keyword|one_of)
-#### first\_with
+#### first_with
 It is sometimes necessary to randomly select an element of a list that verifies a given condition.
-Many modelers use the **`one\_of`** and the **`where`** operators to do this:
+Many modelers use the **`one_of`** and the **`where`** operators to do this:
 ```
 bug one_big_bug <- one_of (bug where (each.size > 10));
 ```
 
-Whereas it is often more optimized to use the **`shuffle`** operator to shuffle the list, then the **`first\_with`** operator to select the first element that verifies the condition:
+Whereas it is often more optimized to use the **`shuffle`** operator to shuffle the list, then the **`first_with`** operator to select the first element that verifies the condition:
 ```
 bug one_big_bug <- shuffle(bug) first_with (each.size > 10);
 ```
@@ -149,7 +149,7 @@ int n <- my_container count (each.size > 10);
 [//]: # (keyword|operator_at_distance)
 [//]: # (keyword|operator_overlapping)
 [//]: # (keyword|operator_inside)
-#### container of agents in `closest\_to`, `at\_distance`, `overlapping`, `inside`
+#### container of agents in `closest_to`, `at_distance`, `overlapping`, `inside`
 
 Several spatial query operators (such as **`closest_to`**, **`at_distance`**, **`overlapping`** or **`inside`**) allow to restrict the agents being queried to a container of agents. For instance, one can write:
 ```
