@@ -11,7 +11,7 @@ We made efforts to make the last release of GAMA (1.8.2) as easy as possible to 
     * [Step-by-step Windows](#step-by-step-windows)
     * [Step-by-step macOS](#step-by-step-macos)
       * [DMG version](#DMG-version)
-      * [brew version](#brew-version)
+      * [`brew` version](#brew-version)
     * [Step-by-step Ubuntu](#step-by-step-ubuntu)
   * [System Requirements](#system-requirements)
 
@@ -65,11 +65,11 @@ In macOS we have two ways of installing gama: either the regular and user friend
 > NB: Note that the first launch of GAMA should be made in GUI mode (clicking on the icon) and not in headless mode.
 > NB2: If you need to launch [GAMA Headless](RunningHeadless) after, GAMA is installed where you _dragged and dropped_ the Gama.app
 
-#### brew version
+#### `brew` version
 
 1. Install brew on your computer: just follow the instruction from the [website](https://brew.sh/).
-2. open a terminal
-3. run the command `brew install gama-platform`
+2. Open a terminal
+3. Run the command `brew install gama` or `brew install gama-jdk` for the JDK version
 
 
 ### Step-by-step Ubuntu
