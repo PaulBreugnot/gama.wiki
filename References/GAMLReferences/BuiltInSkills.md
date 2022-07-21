@@ -885,7 +885,7 @@ do move speed: speed - 10 heading: heading + rnd (30) bounds: agentA;
 
 
 ## `network`
-The network skill provides new features to let agents exchange message through network.
+The network skill provides new features to let agents exchange message through network. Sending and receiving data is done with the messaging skill's actions.
  
 
 ### Variables
@@ -900,14 +900,14 @@ The network skill provides new features to let agents exchange message through n
 	 
 #### **`connect`**
 
-**Action used by a networking agent to connect to a server or as a server.**
+**Action used by a networking agent to connect to a server or to create a server.**
 
 
 **Returned type:** `bool`
 
 ##### Additional facets: 
   	 			
-* **`protocol`** (string): protocol type (MQTT (by default), TCP, UDP): the possible value ares 'udp_server', 'udp_emitter', 'tcp_server', 'tcp_client', otherwise the MQTT protocol is used. 			
+* **`protocol`** (string): protocol type (MQTT (by default), TCP, UDP, websocket, arduino): the possible value ares 'udp_server', 'udp_emitter', 'tcp_server', 'tcp_client', 'websocket_server', 'websocket_client', 'arduino', otherwise the MQTT protocol is used. 			
 * **`port`** (int): Port number 			
 * **`raw`** (boolean): message type raw or rich 			
 * **`with_name`** (string): ID of the agent (its name) for the simulation 			
@@ -924,7 +924,9 @@ The network skill provides new features to let agents exchange message through n
  do connect to:\"localhost\" protocol:\"MQTT\" port:9876 with_name:"any_name"; 
  do connect to:"localhost" protocol:"udp_server" port:9876 with_name:"Server";  
  do connect to:"localhost" protocol:"udp_client" port:9876 with_name:"Client"; 
-	do connect to:"localhost" protocol:"udp_server" port:9877 size_packet: 4096;
+	do connect to:"localhost" protocol:"udp_server" port:9877 size_packet: 4096; 
+ do connect to:"localhost" protocol:"tcp_client" port:9876; 
+ do connect to:"localhost" protocol:"tcp_server" port:9876 raw:true;
 ```
   
 	 
@@ -933,17 +935,11 @@ The network skill provides new features to let agents exchange message through n
 ****
 
 
-**Returned type:** `string`
+**Returned type:** `string`  : The error message if any
 
 ##### Additional facets: 
   	 			
-* **`command`** (string): command to execute
-
-##### Examples: 
-``` 
-
-```
-  
+* **`command`** (string): command to execute  
 	 
 #### **`fetch_message`**
 
@@ -963,8 +959,11 @@ The network skill provides new features to let agents exchange message through n
 
 ##### Examples: 
 ``` 
-do simulate_step;
-
+do fetch_message_from_network;//forces gama to get all the new messages since the begining of the cycle
+loop while:has_more_message(){ 
+		message mess <- fetch_message();
+		write message.contents;
+}
 ```
   
 	 
@@ -978,7 +977,7 @@ do simulate_step;
 	 
 #### **`join_group`**
 
-**allow an agent to join a group of agents in order to broadcast messages to other membersor to receive messages sent by other members. Note that all members of the group called : "ALL".**
+**Allow an agent to join a group of agents in order to broadcast messages to other membersor to receive messages sent by other members. Note that all members of the group called : "ALL".**
 
 
 **Returned type:** `bool`
@@ -990,7 +989,8 @@ do simulate_step;
 ##### Examples: 
 ``` 
 do join_group with_name:"group name"; 
-do join_group with_name:"group name";do send to:"group name" contents:"I am new in this group";
+do join_group with_name:"group name";
+do send to:"group name" contents:"I am new in this group";
 ```
   
 	 
