@@ -920,11 +920,11 @@ The network skill provides new features to let agents exchange message through n
 ##### Examples: 
 ``` 
  do connect  with_name:"any_name"; 
- do connect to:\"localhost\" port:9876 with_name:"any_name"; 
- do connect to:\"localhost\" protocol:\"MQTT\" port:9876 with_name:"any_name"; 
+ do connect to:"localhost" port:9876 with_name:"any_name"; 
+ do connect to:"localhost" protocol:"MQTT" port:9876 with_name:"any_name"; 
  do connect to:"localhost" protocol:"udp_server" port:9876 with_name:"Server";  
  do connect to:"localhost" protocol:"udp_client" port:9876 with_name:"Client"; 
-	do connect to:"localhost" protocol:"udp_server" port:9877 size_packet: 4096; 
+ do connect to:"localhost" protocol:"udp_server" port:9877 size_packet: 4096; 
  do connect to:"localhost" protocol:"tcp_client" port:9876; 
  do connect to:"localhost" protocol:"tcp_server" port:9876 raw:true;
 ```
@@ -1008,7 +1008,6 @@ do send to:"group name" contents:"I am new in this group";
 ##### Examples: 
 ``` 
  do leave_group with_name:"my_group";
-
 ```
 
     	
