@@ -83,9 +83,9 @@ issue on github (via the mailing list or internally for example).
 
 You can find here a detailed list of all the commits since 1.8.1 that are neither merges nor ci-related:
 * [5ab27e15b](https://github.com/gama-platform/gama/commit/5ab27e15b) Fix typos in model
-[082fb23bb](https://github.com/gama-platform/gama/commit/082fb23bb) [GHA] Remove release command when should not exist Duplicate 'publish.sh' script which was used as a full ci gateway from action to prevent calling release actions before every archives are done This did create a bug with cron jobs triggering * release when shouldn't (from latest commit message)
+* [082fb23bb](https://github.com/gama-platform/gama/commit/082fb23bb) [GHA] Remove release command when should not exist Duplicate 'publish.sh' script which was used as a full ci gateway from action to prevent calling release actions before every archives are done This did create a bug with cron jobs triggering release when shouldn't (from latest commit message)
 * [a644bd69e](https://github.com/gama-platform/gama/commit/a644bd69e) [GHA] Freeze release on not-latest JDK17.0.3+7
-[0c492b2d8](https://github.com/gama-platform/gama/commit/0c492b2d8) [FIX] Re-add removed xtext dependency Re-add org.apache.commons.lang next to lang3 (cf commit efa57054df0d55fe2f0adebea432c73f7e6abc7e ) as needed by xtext to compile. Without this dependency, after a 'clean' in Eclipse, Gama doesn't start * anymore
+* [0c492b2d8](https://github.com/gama-platform/gama/commit/0c492b2d8) [FIX] Re-add removed xtext dependency Re-add org.apache.commons.lang next to lang3 (cf commit efa57054df0d55fe2f0adebea432c73f7e6abc7e ) as needed by xtext to compile. Without this dependency, after a 'clean' in Eclipse, Gama doesn't start anymore
 * [989d0fab2](https://github.com/gama-platform/gama/commit/989d0fab2) Updating version number to 1.8.2-RC2 for installers
 * [48b6f0307](https://github.com/gama-platform/gama/commit/48b6f0307) Update MulticriteriaAnalyzeOperator.java
 * [ca726ace0](https://github.com/gama-platform/gama/commit/ca726ace0) Documentation fix
@@ -174,7 +174,7 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [6c67eb3de](https://github.com/gama-platform/gama/commit/6c67eb3de) Various enhancements and bugfixes
 * [e609f674c](https://github.com/gama-platform/gama/commit/e609f674c) Add a simple operator to play a sound
 * [5fc235b52](https://github.com/gama-platform/gama/commit/5fc235b52) Fixes an issue where all displays would be synchronized by default
-[cae14bd9b](https://github.com/gama-platform/gama/commit/cae14bd9b) [MVN] Bump Wagon from 2.12 to 3.5.1 Should fix deploy silent timeout error when SCP * May break on future v4 as SCP is now deprecated by Apache Maven...
+* [cae14bd9b](https://github.com/gama-platform/gama/commit/cae14bd9b) [MVN] Bump Wagon from 2.12 to 3.5.1 Should fix deploy silent timeout error when SCP May break on future v4 as SCP is now deprecated by Apache Maven...
 * [bc37007a5](https://github.com/gama-platform/gama/commit/bc37007a5) Reduces the flickering introduced on Windows by the last commit
 * [24b29d753](https://github.com/gama-platform/gama/commit/24b29d753) Fixes #3338 by implementing a new way to display experiments in editors
 * [722092ff6](https://github.com/gama-platform/gama/commit/722092ff6) local maven build on m1 in 20s
@@ -190,7 +190,7 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [8ac5b1b4d](https://github.com/gama-platform/gama/commit/8ac5b1b4d) Fixes #3426 on Linux (already fixed on macOS)
 * [15688bf3b](https://github.com/gama-platform/gama/commit/15688bf3b) Fixes a problem with the upscaling of java2D displays on HiDPI Windows
 * [816b04961](https://github.com/gama-platform/gama/commit/816b04961) Workaround a blocking problem on Windows with 2+ java2D displays
-[939fac5b5](https://github.com/gama-platform/gama/commit/939fac5b5) refix for #3418: messagebox's identifier is null as raw message from outside of gama is * not wellformed-gamamessage, so to avoid, push that raw message to ALL channel
+* [939fac5b5](https://github.com/gama-platform/gama/commit/939fac5b5) refix for #3418: messagebox's identifier is null as raw message from outside of gama is not wellformed-gamamessage, so to avoid, push that raw message to ALL channel
 * [e0ad73eb9](https://github.com/gama-platform/gama/commit/e0ad73eb9) Update windows_installer_script.iss
 * [a1b33f17a](https://github.com/gama-platform/gama/commit/a1b33f17a) Restricts the "reparenting" trick to macOS
 * [b9db7c7ab](https://github.com/gama-platform/gama/commit/b9db7c7ab) Fixes a rare case of interthread blocking on Windows
@@ -205,7 +205,7 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [2a7ed08ca](https://github.com/gama-platform/gama/commit/2a7ed08ca) Adds possibilities to parameters:
 * [2cce9edfd](https://github.com/gama-platform/gama/commit/2cce9edfd) Remove the public transport skill (linked to ESCAPE) from GAMA
 * [aff310769](https://github.com/gama-platform/gama/commit/aff310769) add the possibility to remove the "Agent says" from the tell action.
-[d3cbe8cd6](https://github.com/gama-platform/gama/commit/d3cbe8cd6) [SEARCH] Change inbuilt URL search Make it compatible with new search page with Algolia * with commit gama-platform/gama-platform.github.io/commit/15efbe199960c906414240976346fd5373acd09d
+* [d3cbe8cd6](https://github.com/gama-platform/gama/commit/d3cbe8cd6) [SEARCH] Change inbuilt URL search Make it compatible with new search page with Algolia with commit gama-platform/gama-platform.github.io/commit/15efbe199960c906414240976346fd5373acd09d
 * [6251ab01e](https://github.com/gama-platform/gama/commit/6251ab01e) Fixes quitting the application impossible with displays open.
 * [6def566aa](https://github.com/gama-platform/gama/commit/6def566aa) Generalizes the drawing within the SWT thread
 * [bcb8bd4de](https://github.com/gama-platform/gama/commit/bcb8bd4de) Fixes two problems of fullscreen views. Adds debug info.
@@ -224,14 +224,14 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [a505ed678](https://github.com/gama-platform/gama/commit/a505ed678) gamalistener add param when reload, add crs in output
 * [017238a1e](https://github.com/gama-platform/gama/commit/017238a1e) add a test in the driving skill to avoid an error
 * [3d39a5390](https://github.com/gama-platform/gama/commit/3d39a5390) Fix bat headless script #3393
-[0d5cae104](https://github.com/gama-platform/gama/commit/0d5cae104) [HEADLESS] Remove '-write-xmi' from help message Don't know how to use it, what it is * for, nor anything
+* [0d5cae104](https://github.com/gama-platform/gama/commit/0d5cae104) [HEADLESS] Remove '-write-xmi' from help message Don't know how to use it, what it is for, nor anything
 * [a40087a78](https://github.com/gama-platform/gama/commit/a40087a78) [REALEASE] Update predatorPrey xml sample More coherent with new documentation
-[4b5a826e9](https://github.com/gama-platform/gama/commit/4b5a826e9) [HEADLESS] Make wrapper executable file Remove the need to launch it with 'bash * ./gama-headless.sh'
+* [4b5a826e9](https://github.com/gama-platform/gama/commit/4b5a826e9) [HEADLESS] Make wrapper executable file Remove the need to launch it with 'bash ./gama-headless.sh'
 * [4b98046fd](https://github.com/gama-platform/gama/commit/4b98046fd) Remove preferences about spacialite in the preferences model
 * [ff3b41127](https://github.com/gama-platform/gama/commit/ff3b41127) Clean database code
 * [44accb3e6](https://github.com/gama-platform/gama/commit/44accb3e6) remove MySQL connector lib from  build.properties  as it  is not used anymore
 * [0ecdf213e](https://github.com/gama-platform/gama/commit/0ecdf213e) Remove the "support" of spatialite... sqlite is kept,  but  not its spatial component
-[26fc422c2](https://github.com/gama-platform/gama/commit/26fc422c2) Refactor of  the databases : rely on Geotools for MySQL and POSTGRES/POSTGIS connection - * remove the external library for mysql
+* [26fc422c2](https://github.com/gama-platform/gama/commit/26fc422c2) Refactor of  the databases : rely on Geotools for MySQL and POSTGRES/POSTGIS connection - remove the external library for mysql
 * [4a0bd1ce9](https://github.com/gama-platform/gama/commit/4a0bd1ce9) [JDK] Move release M1 on new JDK 17.0.3-7 LTS Same as every other release
 * [c76d955db](https://github.com/gama-platform/gama/commit/c76d955db) gamalistener some minorr cleanup
 * [0fea79018](https://github.com/gama-platform/gama/commit/0fea79018) Fixes a type problem on `all_indexes_of`
@@ -241,15 +241,15 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [365cc80ab](https://github.com/gama-platform/gama/commit/365cc80ab) [DOC] Generate doc every Saturday midnight
 * [3422b50da](https://github.com/gama-platform/gama/commit/3422b50da) gamalistener: add reload, paramset
 * [c15417eee](https://github.com/gama-platform/gama/commit/c15417eee) update databasr project
-[2c8ec9cb0](https://github.com/gama-platform/gama/commit/2c8ec9cb0) Update Databases : remove Oracle  and SQL Server support from GAMA core The support has * been moved in a dedicated experimental plugin
+* [2c8ec9cb0](https://github.com/gama-platform/gama/commit/2c8ec9cb0) Update Databases : remove Oracle  and SQL Server support from GAMA core The support has been moved in a dedicated experimental plugin
 * [c6d8366b1](https://github.com/gama-platform/gama/commit/c6d8366b1) update tree and season toy model
-[ad7ff429d](https://github.com/gama-platform/gama/commit/ad7ff429d) real fix for #3407 and some other toy comodel which has myself computation issue in * creation of micro experiment
+* [ad7ff429d](https://github.com/gama-platform/gama/commit/ad7ff429d) real fix for #3407 and some other toy comodel which has myself computation issue in creation of micro experiment
 * [a6dba9fc3](https://github.com/gama-platform/gama/commit/a6dba9fc3) Fixes an incorrect snapshot operation in opengl
 * [f6aae1234](https://github.com/gama-platform/gama/commit/f6aae1234) fix #3413
 * [a602503c2](https://github.com/gama-platform/gama/commit/a602503c2) Removes some useless preferences + improves slider presentation
 * [7cfc8a08e](https://github.com/gama-platform/gama/commit/7cfc8a08e) Fixes #3411.
 * [db74a08ba](https://github.com/gama-platform/gama/commit/db74a08ba) update database model for Postresql/postgis
-[7fcbb1562](https://github.com/gama-platform/gama/commit/7fcbb1562) [HEADLESS] Fix batch simulations not starting Link to * 1eeb4495690e10eb57b07643fb1fa601eae870df - HeadlessExperimentController.java
+* [7fcbb1562](https://github.com/gama-platform/gama/commit/7fcbb1562) [HEADLESS] Fix batch simulations not starting Link to 1eeb4495690e10eb57b07643fb1fa601eae870df - HeadlessExperimentController.java
 * [0a7366954](https://github.com/gama-platform/gama/commit/0a7366954) [HEADLESS] Finish fix #3376 Link to 0b00905a9317ac03f68a1839e04762d3a9138f54
 * [1eeb44956](https://github.com/gama-platform/gama/commit/1eeb44956) Prevents problems in non-NEWT Windows
 * [46c311354](https://github.com/gama-platform/gama/commit/46c311354) Repair the  connection with MYSQL
@@ -268,13 +268,13 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [dac13ed7e](https://github.com/gama-platform/gama/commit/dac13ed7e) Fix #3410
 * [43c47995e](https://github.com/gama-platform/gama/commit/43c47995e) [FIX] Remove need of removed HTML page for Headless
 * [aabf346c7](https://github.com/gama-platform/gama/commit/aabf346c7) for #3410
-[478c5fe97](https://github.com/gama-platform/gama/commit/478c5fe97) Update  doc and  processor to display some missing statements: address issue  #92 of the * website
+* [478c5fe97](https://github.com/gama-platform/gama/commit/478c5fe97) Update  doc and  processor to display some missing statements: address issue  #92 of the website
 * [e02fb9a7c](https://github.com/gama-platform/gama/commit/e02fb9a7c) Fixes #3400 by introducing the new 'text' statement in parameters
 * [34ec62fc6](https://github.com/gama-platform/gama/commit/34ec62fc6) for #3410
 * [306251231](https://github.com/gama-platform/gama/commit/306251231) Remove client server code from GAMA source (now in
 * [b9f590c02](https://github.com/gama-platform/gama/commit/b9f590c02) clean data of Buildings of Montpellier
 * [df186ccc7](https://github.com/gama-platform/gama/commit/df186ccc7) typos in library models
-[8b0489e05](https://github.com/gama-platform/gama/commit/8b0489e05) enables to define the maximal y value for radar chart (chart.... y_range: 100) - related * to: #3408
+* [8b0489e05](https://github.com/gama-platform/gama/commit/8b0489e05) enables to define the maximal y value for radar chart (chart.... y_range: 100) - related to: #3408
 * [927cacde1](https://github.com/gama-platform/gama/commit/927cacde1) fix #3407 , change error meesage of unavailable display type to warning
 * [9b7d99b0f](https://github.com/gama-platform/gama/commit/9b7d99b0f) Fix #3403 by initializing the torus in the Field DiffusionContext
 * [657b9648d](https://github.com/gama-platform/gama/commit/657b9648d) Follow up to the last commit
@@ -329,7 +329,7 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [2eff8d5b3](https://github.com/gama-platform/gama/commit/2eff8d5b3) Remove rotation in ants
 * [74d1aaf04](https://github.com/gama-platform/gama/commit/74d1aaf04) Fixes #3365.
 * [11b2a5f3d](https://github.com/gama-platform/gama/commit/11b2a5f3d) MapBox v1.0 Proof of concept
-[89a1811b9](https://github.com/gama-platform/gama/commit/89a1811b9) Remove RFile and the RCaller lib from GAMA The access to R is delegated to the external * plugin (cF. experimental)
+* [89a1811b9](https://github.com/gama-platform/gama/commit/89a1811b9) Remove RFile and the RCaller lib from GAMA The access to R is delegated to the external plugin (cF. experimental)
 * [cdb2394eb](https://github.com/gama-platform/gama/commit/cdb2394eb) Reorganizes the display views:
 * [8d5a571dc](https://github.com/gama-platform/gama/commit/8d5a571dc) Update doc / processor to generate pdf
 * [c34e95e64](https://github.com/gama-platform/gama/commit/c34e95e64) MapBox Client WIP (Code cleaning)
@@ -348,7 +348,7 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [cbe2ec283](https://github.com/gama-platform/gama/commit/cbe2ec283) Fixes #3338. Better display of editor buttons on Windows
 * [93ccdf7b6](https://github.com/gama-platform/gama/commit/93ccdf7b6) Adds native Apple Silicon launcher
 * [22c941cbb](https://github.com/gama-platform/gama/commit/22c941cbb) Adresses #3337, #3353, #3358. Please test and close issues if ok
-[dad367de1](https://github.com/gama-platform/gama/commit/dad367de1) [HEADLESS] More permissive JDK check Was very strict on the name format, but it can * create some issues like for AlpineLinux which is used as based for GAMA Dockers ci release
+* [dad367de1](https://github.com/gama-platform/gama/commit/dad367de1) [HEADLESS] More permissive JDK check Was very strict on the name format, but it can create some issues like for AlpineLinux which is used as based for GAMA Dockers ci release
 * [7a3eee23a](https://github.com/gama-platform/gama/commit/7a3eee23a) add more possibilities (and examples) for pie charts (related to issue #3343)
 * [ecb0b0c98](https://github.com/gama-platform/gama/commit/ecb0b0c98) address #3372
 * [059fddae3](https://github.com/gama-platform/gama/commit/059fddae3) [LIN] Apply workaround and fix #3373
@@ -363,46 +363,46 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [baabbd002](https://github.com/gama-platform/gama/commit/baabbd002) updated file operators and examples
 * [d74ebf7ec](https://github.com/gama-platform/gama/commit/d74ebf7ec) [GHA DOC] Change cron speed for CC purpose - ci docs
 * [ee2732065](https://github.com/gama-platform/gama/commit/ee2732065) fixes #3355: keep the order of the experiments in a file
-[c3a8f544c](https://github.com/gama-platform/gama/commit/c3a8f544c) should fix issue #102 (of the documentation) : improve the paring of files constructors * to avoid displaying empty example block
+* [c3a8f544c](https://github.com/gama-platform/gama/commit/c3a8f544c) should fix issue #102 (of the documentation) : improve the paring of files constructors to avoid displaying empty example block
 * [29219efd1](https://github.com/gama-platform/gama/commit/29219efd1) updated documentation for copy/rename
 * [eeb3d7f9f](https://github.com/gama-platform/gama/commit/eeb3d7f9f) Reinstiates the -Duse_native_opengl_window flag (false by default)
 * [acda6dbe1](https://github.com/gama-platform/gama/commit/acda6dbe1) complement for #3366
 * [dd33b001e](https://github.com/gama-platform/gama/commit/dd33b001e) Fix the restoration of simulations from files
-[6e78ecd57](https://github.com/gama-platform/gama/commit/6e78ecd57) Address  issue  #90 of the GAMA  website: generation of the documentation of skills' * actions
+* [6e78ecd57](https://github.com/gama-platform/gama/commit/6e78ecd57) Address  issue  #90 of the GAMA  website: generation of the documentation of skills' actions
 * [456b96840](https://github.com/gama-platform/gama/commit/456b96840) add a warning for the projection of grids (related to issue #3345)
 * [313ae572b](https://github.com/gama-platform/gama/commit/313ae572b) Fixes #3366 by providing a correct copy of function calls
-[0b3ab4333](https://github.com/gama-platform/gama/commit/0b3ab4333) [HEAD] Port ummisco.gama.product wrapper to w/jdk version + Check JDK version + catch * -write-xmi option + Update copyright year everywhere
+* [0b3ab4333](https://github.com/gama-platform/gama/commit/0b3ab4333) [HEAD] Port ummisco.gama.product wrapper to w/jdk version + Check JDK version + catch -write-xmi option + Update copyright year everywhere
 * [4996d15f2](https://github.com/gama-platform/gama/commit/4996d15f2) [GHA] Finish removing ArchLinux packages ci release
 * [0f456db01](https://github.com/gama-platform/gama/commit/0f456db01) fixes #3357 - propose a rename_file and a copy_file operators
 * [56fc5c3ea](https://github.com/gama-platform/gama/commit/56fc5c3ea) Fix previous revert
 * [9df63faaf](https://github.com/gama-platform/gama/commit/9df63faaf) Revert d4750ea51
 * [2aa74390e](https://github.com/gama-platform/gama/commit/2aa74390e) Fixing issue #3288
-[594da79e2](https://github.com/gama-platform/gama/commit/594da79e2) [GHA] Parallize better linux jobs No need to wait for debian installer test to start * packaging for ArchLinux
+* [594da79e2](https://github.com/gama-platform/gama/commit/594da79e2) [GHA] Parallize better linux jobs No need to wait for debian installer test to start packaging for ArchLinux
 * [d4750ea51](https://github.com/gama-platform/gama/commit/d4750ea51) [GHA RELEASE] Add format for ArchLinux based ci release
 * [67dd3df30](https://github.com/gama-platform/gama/commit/67dd3df30) [1.8.1] Cherrypick new ISSUE_TEMPLATE files
 * [b47e22bd9](https://github.com/gama-platform/gama/commit/b47e22bd9) gamalistener, try with json format standardized
 * [05324c17c](https://github.com/gama-platform/gama/commit/05324c17c) [GHA DEB] Fix switching java version Do for Debian installer test job ci release
 * [98eaa00be](https://github.com/gama-platform/gama/commit/98eaa00be) [GHA DEB TEST] Update Java Env before running test ci release
 * [d3da9813f](https://github.com/gama-platform/gama/commit/d3da9813f) [HEADLESS] Add catch if not running JDK 17
-[77638d097](https://github.com/gama-platform/gama/commit/77638d097) [GHA DEB] Fix fix path in headless helper for jdk build v2 Forgot to remove previous * command which was to fix... 🙈 ci release
+* [77638d097](https://github.com/gama-platform/gama/commit/77638d097) [GHA DEB] Fix fix path in headless helper for jdk build v2 Forgot to remove previous command which was to fix... 🙈 ci release
 * [40099a5f8](https://github.com/gama-platform/gama/commit/40099a5f8) Update TcpSkill.java
-[ed975e4e4](https://github.com/gama-platform/gama/commit/ed975e4e4) [GHA DEB] Fix fix path in headless helper for jdk build Set full path for the JDK * embedded binary ci release
+* [ed975e4e4](https://github.com/gama-platform/gama/commit/ed975e4e4) [GHA DEB] Fix fix path in headless helper for jdk build Set full path for the JDK embedded binary ci release
 * [990650117](https://github.com/gama-platform/gama/commit/990650117) fixing typos and error messages in tcp skill
-[4fcef7daa](https://github.com/gama-platform/gama/commit/4fcef7daa) [GHA DEB] Fix path relative path in headless helper We know where GAMA is install, so we * can hard-code it and limit future problem ci release
-[923f51b9e](https://github.com/gama-platform/gama/commit/923f51b9e) [GHA DEB] Explicit update apt database Prevent current error downloading inexisting * package ci release
+* [4fcef7daa](https://github.com/gama-platform/gama/commit/4fcef7daa) [GHA DEB] Fix path relative path in headless helper We know where GAMA is install, so we can hard-code it and limit future problem ci release
+* [923f51b9e](https://github.com/gama-platform/gama/commit/923f51b9e) [GHA DEB] Explicit update apt database Prevent current error downloading inexisting package ci release
 * [fd1ea5832](https://github.com/gama-platform/gama/commit/fd1ea5832) [GHA DEB] Apply previous commit for w/ JDK on the fly ci release
-[fe6782a2d](https://github.com/gama-platform/gama/commit/fe6782a2d) [DEB] Add Dependency and conflicts Will install JDK 17 automatically for light version * and replace version w/ JDK if already present
+* [fe6782a2d](https://github.com/gama-platform/gama/commit/fe6782a2d) [DEB] Add Dependency and conflicts Will install JDK 17 automatically for light version and replace version w/ JDK if already present
 * [4c374cab3](https://github.com/gama-platform/gama/commit/4c374cab3) address #3360
 * [ccc131834](https://github.com/gama-platform/gama/commit/ccc131834) [GHA DEB] Install local deb can't be chained in command ci release
 * [4f8f307c4](https://github.com/gama-platform/gama/commit/4f8f307c4) [DEB] Add GPL3 copyright in release ci release
 * [53ac2dae5](https://github.com/gama-platform/gama/commit/53ac2dae5) [GHA DEB] Fix test installer job
 * [71b32ae57](https://github.com/gama-platform/gama/commit/71b32ae57) [DEB] Copy icon in product Fix missing icon in drawer and task bar
-[dc7c65c22](https://github.com/gama-platform/gama/commit/dc7c65c22) [PUB] Fix macOS loop Empty cells in array are skipped in bash, which was missing some of * our builds ci release
+* [dc7c65c22](https://github.com/gama-platform/gama/commit/dc7c65c22) [PUB] Fix macOS loop Empty cells in array are skipped in bash, which was missing some of our builds ci release
 * [f2844873d](https://github.com/gama-platform/gama/commit/f2844873d) [GHA] Add auto-test deb install/remove package ci release
 * [b33f47921](https://github.com/gama-platform/gama/commit/b33f47921) [GHA DEB] Fix post remove script Fix deadlock script from bad copy-paste
 * [ff9fb14fe](https://github.com/gama-platform/gama/commit/ff9fb14fe) [GHA REL] Auto-scale archive upload loop ci release
 * [6779c531c](https://github.com/gama-platform/gama/commit/6779c531c) [GHA] Fix publish string var usage ci release
-[1b9794ff5](https://github.com/gama-platform/gama/commit/1b9794ff5) [GHA REL] Add linux zip in gama-zip-builds artifact Last thing missing for publish script * ci release
+* [1b9794ff5](https://github.com/gama-platform/gama/commit/1b9794ff5) [GHA REL] Add linux zip in gama-zip-builds artifact Last thing missing for publish script ci release
 * [585f5ed38](https://github.com/gama-platform/gama/commit/585f5ed38) [GHA REL] Fix echo var instead of command ci release
 * [ccad589fa](https://github.com/gama-platform/gama/commit/ccad589fa) [GHA] Fix publish string var usage ci release
 * [57835d20a](https://github.com/gama-platform/gama/commit/57835d20a) Fix some issues on unuserialize
@@ -421,54 +421,54 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [a42507214](https://github.com/gama-platform/gama/commit/a42507214) [MAC SIGN] Not deleting source file anymore ci release
 * [aa5109984](https://github.com/gama-platform/gama/commit/aa5109984) [GHA] Remove composite workflow for MacOS sign ci release
 * [b0f2d7d8d](https://github.com/gama-platform/gama/commit/b0f2d7d8d) [GHA MAC] Use result file from pre-sign job ci release
-[7734ed68f](https://github.com/gama-platform/gama/commit/7734ed68f) [GHA MAC] Add pre-signing CI step Use Linux VM to fetch list of jar to open and sign -> * Done to prevent silent hanging of heavy MacOS' Github runner
+* [7734ed68f](https://github.com/gama-platform/gama/commit/7734ed68f) [GHA MAC] Add pre-signing CI step Use Linux VM to fetch list of jar to open and sign -> Done to prevent silent hanging of heavy MacOS' Github runner
 * [d0d5fa9a4](https://github.com/gama-platform/gama/commit/d0d5fa9a4) [GHA MAC] Remove IS_WITH_JDK reverse var
-[70a6f1df9](https://github.com/gama-platform/gama/commit/70a6f1df9) restructure websocket, move to network plugin (to be a protocol beside tcp, udp) and to * be able to use tcp, udp in headless listener
+* [70a6f1df9](https://github.com/gama-platform/gama/commit/70a6f1df9) restructure websocket, move to network plugin (to be a protocol beside tcp, udp) and to be able to use tcp, udp in headless listener
 * [1a0a314aa](https://github.com/gama-platform/gama/commit/1a0a314aa) [RELEASE] Add exe installer
 * [97d23da34](https://github.com/gama-platform/gama/commit/97d23da34) [JDK] Start revert 993db9eb52 Still missing aarch64 build
-[14897659c](https://github.com/gama-platform/gama/commit/14897659c) [GHA DEB] Change permission for postinst script was bad permissions 644 (must be >=0555 * and <=0775) -> Is now 0775 ci release
+* [14897659c](https://github.com/gama-platform/gama/commit/14897659c) [GHA DEB] Change permission for postinst script was bad permissions 644 (must be >=0555 and <=0775) -> Is now 0775 ci release
 * [8deb4c4b6](https://github.com/gama-platform/gama/commit/8deb4c4b6) [GHA DEB] Fix unzip path ci release
 * [b0ecbf16c](https://github.com/gama-platform/gama/commit/b0ecbf16c) [GHA] Fix recursive parameter
-[45c0b9cb5](https://github.com/gama-platform/gama/commit/45c0b9cb5) [GHA DEB] Add postinst file Set permissions for freshly installed gama application ci * release
+* [45c0b9cb5](https://github.com/gama-platform/gama/commit/45c0b9cb5) [GHA DEB] Add postinst file Set permissions for freshly installed gama application ci release
 * [aa9b3cff8](https://github.com/gama-platform/gama/commit/aa9b3cff8) [GHA MAC] Un-parallelize signatures ci release
 * [4e03770a9](https://github.com/gama-platform/gama/commit/4e03770a9) [GHA MAC] Parallelize per archi Only run 2 VM at a time, 4 seems too big :( ci release
 * [c0ef62ebf](https://github.com/gama-platform/gama/commit/c0ef62ebf) [MAC SIGN] Clear some debug log
-[17b62c460](https://github.com/gama-platform/gama/commit/17b62c460) [GHA MAC] Re-parallelize 4 signing processes Error seems to come from old Xcode * application usage ci release
-[4f70217ea](https://github.com/gama-platform/gama/commit/4f70217ea) [GHA WIN] Write sed modification in file Command was applied only in log display text, * not an infile modification
+* [17b62c460](https://github.com/gama-platform/gama/commit/17b62c460) [GHA MAC] Re-parallelize 4 signing processes Error seems to come from old Xcode application usage ci release
+* [4f70217ea](https://github.com/gama-platform/gama/commit/4f70217ea) [GHA WIN] Write sed modification in file Command was applied only in log display text, not an infile modification
 * [9e5f0334f](https://github.com/gama-platform/gama/commit/9e5f0334f) [GHA MAC] Bump runner to JDK 17 LTS
-[17729e0cc](https://github.com/gama-platform/gama/commit/17729e0cc) [GHA MAC] Use default Xcode version Was hardcoded on 13.0 from before it turns default * one ci release
+* [17729e0cc](https://github.com/gama-platform/gama/commit/17729e0cc) [GHA MAC] Use default Xcode version Was hardcoded on 13.0 from before it turns default one ci release
 * [e12e3da31](https://github.com/gama-platform/gama/commit/e12e3da31) [GHA MAC] Signing one build at a time ci release
-[e7054f7bd](https://github.com/gama-platform/gama/commit/e7054f7bd) [GHA WIN] Fix msi needs + Add mendatory LICENSE file + Unzip ressources + Fix input * directory ci release
+* [e7054f7bd](https://github.com/gama-platform/gama/commit/e7054f7bd) [GHA WIN] Fix msi needs + Add mendatory LICENSE file + Unzip ressources + Fix input directory ci release
 * [c83950704](https://github.com/gama-platform/gama/commit/c83950704) [GHA] Init windows.msi built ci release
-[022fdc1c9](https://github.com/gama-platform/gama/commit/022fdc1c9) [GHA MAC] Explicit shell for composite Github Action ain't smart enough to know which * runner to run bash commands, so it needs to be explicited for each job step ci release
+* [022fdc1c9](https://github.com/gama-platform/gama/commit/022fdc1c9) [GHA MAC] Explicit shell for composite Github Action ain't smart enough to know which runner to run bash commands, so it needs to be explicited for each job step ci release
 * [9bbc6662c](https://github.com/gama-platform/gama/commit/9bbc6662c) [GHA MAC] Full checkout Less clean, but should work well ci release
 * [f9a7452f5](https://github.com/gama-platform/gama/commit/f9a7452f5) [GHA MAC] Checkout composite action first + soft parts comments ci release
-[46f4d4b48](https://github.com/gama-platform/gama/commit/46f4d4b48) [GHA MAC] Move from matrix to composite action Will allow to more easily/prettily * separate signature for 4 macOS built ci release
+* [46f4d4b48](https://github.com/gama-platform/gama/commit/46f4d4b48) [GHA MAC] Move from matrix to composite action Will allow to more easily/prettily separate signature for 4 macOS built ci release
 * [fcab28e66](https://github.com/gama-platform/gama/commit/fcab28e66) [GHA MAC] Try to reverse list on JDK ci release
-[993db9eb5](https://github.com/gama-platform/gama/commit/993db9eb5) [JDK] Temporary link hard-coded Temurin is releasing a new stable version, so hard code * link to have script still running ci release
+* [993db9eb5](https://github.com/gama-platform/gama/commit/993db9eb5) [JDK] Temporary link hard-coded Temurin is releasing a new stable version, so hard code link to have script still running ci release
 * [b07b88bd9](https://github.com/gama-platform/gama/commit/b07b88bd9) [GHA] Fix script
-[ff131d259](https://github.com/gama-platform/gama/commit/ff131d259) [GHA MAC] Sub-parallelize mac builds Only 2 VM at the time, should prevent signature * timeout ci release
+* [ff131d259](https://github.com/gama-platform/gama/commit/ff131d259) [GHA MAC] Sub-parallelize mac builds Only 2 VM at the time, should prevent signature timeout ci release
 * [6e88c1eab](https://github.com/gama-platform/gama/commit/6e88c1eab) [GHA MAC] Try to reverse list only for JDK ones ci release
 * [27653ff50](https://github.com/gama-platform/gama/commit/27653ff50) [GHA MAC] Print processed file only if opened ci release
-[b499af34f](https://github.com/gama-platform/gama/commit/b499af34f) [GHA MAC] Add delay between each mac VM + keep reverse list only for JDK ones   -> Try to * reduce submission concurrency ci release
+* [b499af34f](https://github.com/gama-platform/gama/commit/b499af34f) [GHA MAC] Add delay between each mac VM + keep reverse list only for JDK ones   -> Try to reduce submission concurrency ci release
 * [ed64a99ba](https://github.com/gama-platform/gama/commit/ed64a99ba) [JAR] Remove useless lib from jSerialComm ci release
 * [3bfbb74b9](https://github.com/gama-platform/gama/commit/3bfbb74b9) [GHA MAC] Apply job delay for JDK signing ci release
 * [1dbe17012](https://github.com/gama-platform/gama/commit/1dbe17012) Adding windows inno-setup script + icon
 * [f7abf5568](https://github.com/gama-platform/gama/commit/f7abf5568) [GHA MAC] Replace missing tac command ci release
 * [6005289b1](https://github.com/gama-platform/gama/commit/6005289b1) [GHA] Better clean-up ci release
 * [e50e817eb](https://github.com/gama-platform/gama/commit/e50e817eb) [GHA] Clean debug macos + Re-parallel + Reverse jar list order ci release
-[bcf391e06](https://github.com/gama-platform/gama/commit/bcf391e06) [GEOTOOLS] Clean jar file Remove useless native lib like for DragonBSD May help fix * signature script for MacOS
+* [bcf391e06](https://github.com/gama-platform/gama/commit/bcf391e06) [GEOTOOLS] Clean jar file Remove useless native lib like for DragonBSD May help fix signature script for MacOS
 * [64f67d8cd](https://github.com/gama-platform/gama/commit/64f67d8cd) [GHA MAC] Try to de-parallelize macos jobs ci release
 * [06707de9d](https://github.com/gama-platform/gama/commit/06707de9d) [GHA MAC] Add debug information while signing ci release
 * [f6aaae916](https://github.com/gama-platform/gama/commit/f6aaae916) [GHA DEB] Fix debian package preparation Forgot to change zip file name to process
-[43232545a](https://github.com/gama-platform/gama/commit/43232545a) [GHA MAC] Try to fix macOS hanging Send text console message every 25 seconds to not have * job timeouted ci release
+* [43232545a](https://github.com/gama-platform/gama/commit/43232545a) [GHA MAC] Try to fix macOS hanging Send text console message every 25 seconds to not have job timeouted ci release
 * [b123b2b45](https://github.com/gama-platform/gama/commit/b123b2b45) Revert 3ebee6152 - Can't use self hosted MacOS runner
-[3ebee6152](https://github.com/gama-platform/gama/commit/3ebee6152) [GHA] Use self-hosted MacOS Shared GH's macOS runners always loose in timeout... ci * release
+* [3ebee6152](https://github.com/gama-platform/gama/commit/3ebee6152) [GHA] Use self-hosted MacOS Shared GH's macOS runners always loose in timeout... ci release
 * [4580e65a2](https://github.com/gama-platform/gama/commit/4580e65a2) [PUBLISH] Refactor renaming loop ci release
 * [f0dded012](https://github.com/gama-platform/gama/commit/f0dded012) [GHA] Apply matrix refactor on Debian packaging
 * [a459a65a2](https://github.com/gama-platform/gama/commit/a459a65a2) [GHA] Fix matrix cleanup Did remove Signing script ci release
 * [3c1d3f587](https://github.com/gama-platform/gama/commit/3c1d3f587) [GHA] Refactor using Matrix
-[783111a78](https://github.com/gama-platform/gama/commit/783111a78) [GHA DOC] Disable latest commit message trigger Use only workflow ones to trigger doc * generation Prevent re-trigger release or else
+* [783111a78](https://github.com/gama-platform/gama/commit/783111a78) [GHA DOC] Disable latest commit message trigger Use only workflow ones to trigger doc generation Prevent re-trigger release or else
 * [2e117b691](https://github.com/gama-platform/gama/commit/2e117b691) [GHA DEB] Fix filename for post-package build check ci release
 * [8b8e56260](https://github.com/gama-platform/gama/commit/8b8e56260) [DEB] Fix wrong copy-paste ci release
 * [91462c461](https://github.com/gama-platform/gama/commit/91462c461) [DEB] Add EOL mark
@@ -476,12 +476,12 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [367d6e9c1](https://github.com/gama-platform/gama/commit/367d6e9c1) [GHA DEB] Fix missing folder ci release
 * [344933caa](https://github.com/gama-platform/gama/commit/344933caa) [DEB] Generate 2 release for GAMA w/ and w/o JDK
 * [bf39a8d71](https://github.com/gama-platform/gama/commit/bf39a8d71) [DEB] Get extra ressources from current branch
-[ebe09227c](https://github.com/gama-platform/gama/commit/ebe09227c) [DEB] Change default icon for linux Moving to icns like MacOS Will bring easier icon * evolution (only one file) and xpm ain't much supported by linux
-[c0ec45085](https://github.com/gama-platform/gama/commit/c0ec45085) [GHA] Add release in .deb archive This will allow smooth installation for every Debian * based linux distribution And is a first step for the issue #3350
+* [ebe09227c](https://github.com/gama-platform/gama/commit/ebe09227c) [DEB] Change default icon for linux Moving to icns like MacOS Will bring easier icon evolution (only one file) and xpm ain't much supported by linux
+* [c0ec45085](https://github.com/gama-platform/gama/commit/c0ec45085) [GHA] Add release in .deb archive This will allow smooth installation for every Debian based linux distribution And is a first step for the issue #3350
 * [a351c05a7](https://github.com/gama-platform/gama/commit/a351c05a7) [DOC] Trigger website rebuild with POST request instead of empty commit
 * [4724b0646](https://github.com/gama-platform/gama/commit/4724b0646) [GHA DOC] Fix publish git commands v2
-[57fa1a295](https://github.com/gama-platform/gama/commit/57fa1a295) [GHA DOC] Mini optimisation Doesn't generate product, not needed for documentation * workflow 🧐
-[f19fc1e14](https://github.com/gama-platform/gama/commit/f19fc1e14) [DOC] Remove WebsiteGeneration.md generation File removed since gama-platform/* gama-platform.github.io#86 Remove one error line while generating documentation
+* [57fa1a295](https://github.com/gama-platform/gama/commit/57fa1a295) [GHA DOC] Mini optimisation Doesn't generate product, not needed for documentation workflow 🧐
+* [f19fc1e14](https://github.com/gama-platform/gama/commit/f19fc1e14) [DOC] Remove WebsiteGeneration.md generation File removed since gama-platform/gama-platform.github.io#86 Remove one error line while generating documentation
 * [0e81712d2](https://github.com/gama-platform/gama/commit/0e81712d2) [GHA DOC] Fix wiki update git commands
 * [bf0c078d6](https://github.com/gama-platform/gama/commit/bf0c078d6) [GHA DOC] Fix paths broken since moved from Travis to Github Actions
 * [4d001b66f](https://github.com/gama-platform/gama/commit/4d001b66f) [GHA DOC] Remove push trigger Needed to enable workflow present only on non-default branch
@@ -519,10 +519,10 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [00531c7ff](https://github.com/gama-platform/gama/commit/00531c7ff) re-add old genstar operatirs
 * [a33244b09](https://github.com/gama-platform/gama/commit/a33244b09) headless listener, some manangement of stocking experiments
 * [dca10a2a9](https://github.com/gama-platform/gama/commit/dca10a2a9) Attempts to improve the appearance of GAMA on M1 macOS (see #3324)
-[93dbbfc62](https://github.com/gama-platform/gama/commit/93dbbfc62) add raw facet to connect statement, turn the message of only TCP to raw format, no * compositeMessage
+* [93dbbfc62](https://github.com/gama-platform/gama/commit/93dbbfc62) add raw facet to connect statement, turn the message of only TCP to raw format, no compositeMessage
 * [b6da01339](https://github.com/gama-platform/gama/commit/b6da01339) [GHA] Remove MacOS ZIP format release Only .dmg will be release now
 * [2e22a931a](https://github.com/gama-platform/gama/commit/2e22a931a) [GHA] Add M1 build in publish script ci release
-[61eb8a02c](https://github.com/gama-platform/gama/commit/61eb8a02c) Revert "Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into * GAMA_1.8.2"
+* [61eb8a02c](https://github.com/gama-platform/gama/commit/61eb8a02c) Revert "Merge branch 'GAMA_1.8.2' of https://github.com/gama-platform/gama into GAMA_1.8.2"
 * [4db2bbd3a](https://github.com/gama-platform/gama/commit/4db2bbd3a) Update TcpSkill.java
 * [3a640525f](https://github.com/gama-platform/gama/commit/3a640525f) adding basic documentation to tcp skill
 * [c9a3629eb](https://github.com/gama-platform/gama/commit/c9a3629eb) Adding raw tcp skill to the network plugin
@@ -530,7 +530,7 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [774ade107](https://github.com/gama-platform/gama/commit/774ade107) [GHA] Use self-hosted MacOS runners ci release
 * [b19e388f3](https://github.com/gama-platform/gama/commit/b19e388f3) [GHA] Re apply b90d5d46b
 * [53e71b35c](https://github.com/gama-platform/gama/commit/53e71b35c) [GHA] Optimize artefact move between jobs + re-add maven cache
-[b90d5d46b](https://github.com/gama-platform/gama/commit/b90d5d46b) [GHA] Remove maven cache Conflicts because previous run used Tycho 3.0.0-SNAPSHOT ci * release
+* [b90d5d46b](https://github.com/gama-platform/gama/commit/b90d5d46b) [GHA] Remove maven cache Conflicts because previous run used Tycho 3.0.0-SNAPSHOT ci release
 * [31fe58244](https://github.com/gama-platform/gama/commit/31fe58244) [GHA] Publish job waits M1 build signing jobs
 * [e22591225](https://github.com/gama-platform/gama/commit/e22591225) [GHA] Add M1 build and signing
 * [3730e24b9](https://github.com/gama-platform/gama/commit/3730e24b9) [TRAVIS] Add M1 build in zip w/ jdk script
@@ -538,7 +538,7 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [032202cfb](https://github.com/gama-platform/gama/commit/032202cfb) [BUILD] Add extraresource on M1 build
 * [af2b66aa3](https://github.com/gama-platform/gama/commit/af2b66aa3) [MAVEN] Move back Tycho on stable 2.6.0
 * [fdf60f9da](https://github.com/gama-platform/gama/commit/fdf60f9da) [MAVEN] Clean build target Sorry, but noone is using Linux ppc64le anymore...
-[4822a6220](https://github.com/gama-platform/gama/commit/4822a6220) [MAVEN] Fix commit d367474fbdc8b10d255a52420783b1b16704360e Properly link SWT M1 fragment * for Maven compilation
+* [4822a6220](https://github.com/gama-platform/gama/commit/4822a6220) [MAVEN] Fix commit d367474fbdc8b10d255a52420783b1b16704360e Properly link SWT M1 fragment for Maven compilation
 * [5faade08d](https://github.com/gama-platform/gama/commit/5faade08d) add environment aarch64 forr  #3331
 * [0a73a1b3f](https://github.com/gama-platform/gama/commit/0a73a1b3f) Tries to circumvent the bug in SWT regarding HiDPI handling...
 * [aa94633a5](https://github.com/gama-platform/gama/commit/aa94633a5) Removes autoscaleup in Java2D Displays
@@ -570,7 +570,7 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [750b85c86](https://github.com/gama-platform/gama/commit/750b85c86) Use of black magic to fix #3267 (genstar)
 * [6e3e9b798](https://github.com/gama-platform/gama/commit/6e3e9b798) First step to fix Genstar errors (#3267)
 * [b0ddba32c](https://github.com/gama-platform/gama/commit/b0ddba32c) Fixes #3327 by drawing visual affordances on foldable sections
-[80fd6050b](https://github.com/gama-platform/gama/commit/80fd6050b) Add 'cells_overlapping' to provide better results than the cells_in when geometry are * polylines.
+* [80fd6050b](https://github.com/gama-platform/gama/commit/80fd6050b) Add 'cells_overlapping' to provide better results than the cells_in when geometry are polylines.
 * [892a4c47d](https://github.com/gama-platform/gama/commit/892a4c47d) Genstar: replace genstar jar files by the code of Genstar
 * [5dcc57596](https://github.com/gama-platform/gama/commit/5dcc57596) Update ProjectSetForGama.psf
 * [d16d81026](https://github.com/gama-platform/gama/commit/d16d81026) Improves (by a factor of 10x !) the "smoothing" of mesh displays
@@ -582,8 +582,8 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [b33340288](https://github.com/gama-platform/gama/commit/b33340288) add a warning for Gamagrid file in case of problem with the CRS (#3304)
 * [2db246108](https://github.com/gama-platform/gama/commit/2db246108) [SLATE] Fix Dry-run option Wrong copy-paste
 * [23b52b349](https://github.com/gama-platform/gama/commit/23b52b349) [SLATE] Extreme dry-run before real bot launch
-[d807958e4](https://github.com/gama-platform/gama/commit/d807958e4) [BOT] Init Slate bot Automatically close stale Issues and Pull Requests that tend to * accumulate during a project. - https://github.com/marketplace/stale
-[3bf0bb666](https://github.com/gama-platform/gama/commit/3bf0bb666) [PRODUCT] Fix new guard options Related to conversation on commit * 492cf3b3d33bb0e398c75e1dfce2d4d5a6000e65
+* [d807958e4](https://github.com/gama-platform/gama/commit/d807958e4) [BOT] Init Slate bot Automatically close stale Issues and Pull Requests that tend to accumulate during a project. - https://github.com/marketplace/stale
+* [3bf0bb666](https://github.com/gama-platform/gama/commit/3bf0bb666) [PRODUCT] Fix new guard options Related to conversation on commit 492cf3b3d33bb0e398c75e1dfce2d4d5a6000e65
 * [906890ffd](https://github.com/gama-platform/gama/commit/906890ffd) Removes the fonts still residing in the opengl plugin (not used anymore)
 * [f00d44695](https://github.com/gama-platform/gama/commit/f00d44695) Fixes #3321 and reduces the pressure on memory when building textures
 * [edd183eb3](https://github.com/gama-platform/gama/commit/edd183eb3) Fix a Windows bug (incorrect "hidden" event sent to displays w/o tabs)
@@ -658,14 +658,14 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [d661d6990](https://github.com/gama-platform/gama/commit/d661d6990) Fixes #3279 Issue when upVector was aligned with the lookAt vector
 * [0e57d04c3](https://github.com/gama-platform/gama/commit/0e57d04c3) Adds a more meaningful documentation to 'seed' (cf. #3300)
 * [d23ad76c9](https://github.com/gama-platform/gama/commit/d23ad76c9) Fixes a problem where built-in variables were not correctly documented
-[66d774d65](https://github.com/gama-platform/gama/commit/66d774d65) [BATCH] rebuild Saatteli sampling correctly and add proper path for automatic output * batch file
+* [66d774d65](https://github.com/gama-platform/gama/commit/66d774d65) [BATCH] rebuild Saatteli sampling correctly and add proper path for automatic output batch file
 * [898ae1f7f](https://github.com/gama-platform/gama/commit/898ae1f7f) adding support for GamaColor serialization (see #3288 )
-[fe7d91523](https://github.com/gama-platform/gama/commit/fe7d91523) [BATCH] add raw result outputs for Sobol, need to extend to all batch, plus remove Set * from exploration algo
-[61e89ee82](https://github.com/gama-platform/gama/commit/61e89ee82) [HEADLESS] Error on batch XML GAMA will display an error message when generating an XML * for a batch experiment and inform about the '-batch' flag for this purpose Fix #2972
+* [fe7d91523](https://github.com/gama-platform/gama/commit/fe7d91523) [BATCH] add raw result outputs for Sobol, need to extend to all batch, plus remove Set from exploration algo
+* [61e89ee82](https://github.com/gama-platform/gama/commit/61e89ee82) [HEADLESS] Error on batch XML GAMA will display an error message when generating an XML for a batch experiment and inform about the '-batch' flag for this purpose Fix #2972
 * [8550de9ca](https://github.com/gama-platform/gama/commit/8550de9ca) [COMPILE] Finish bump GAMA version Forgot some extra pom.xml
 * [b523b9a09](https://github.com/gama-platform/gama/commit/b523b9a09) [COMPILE] Finish bump versions Comments / GAMA version / default project JDK
 * [7eeaa85ae](https://github.com/gama-platform/gama/commit/7eeaa85ae) fix warnings in library models
-[c0f101653](https://github.com/gama-platform/gama/commit/c0f101653) Cherrypick 673a0deab1b798e881edb5e0b0853f9d880fa665 ' fix for #3230 ' Picked to resolve * breaking auto-merging following commit
+* [c0f101653](https://github.com/gama-platform/gama/commit/c0f101653) Cherrypick 673a0deab1b798e881edb5e0b0853f9d880fa665 ' fix for #3230 ' Picked to resolve breaking auto-merging following commit
 * [6d3331b42](https://github.com/gama-platform/gama/commit/6d3331b42) complement for item of #2955
 * [0c6c8a190](https://github.com/gama-platform/gama/commit/0c6c8a190) add menu item for #2955
 * [648b3fb04](https://github.com/gama-platform/gama/commit/648b3fb04) Fixes #3299
@@ -700,10 +700,10 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [b6b0df7a8](https://github.com/gama-platform/gama/commit/b6b0df7a8) [JOGL] Add jzy3d maven repository
 * [faa736dae](https://github.com/gama-platform/gama/commit/faa736dae) [ZIP] Re-add sudo in JDK zipping script
 * [8c6006bba](https://github.com/gama-platform/gama/commit/8c6006bba) [JDK17] Set Tycho to properly use JDK 17
-[71363c6c7](https://github.com/gama-platform/gama/commit/71363c6c7) [ENHANCEMENT] Bump msi.gama.processor version Bump from 1.4.0 to 1.8.2 for more * homogeneous project
+* [71363c6c7](https://github.com/gama-platform/gama/commit/71363c6c7) [ENHANCEMENT] Bump msi.gama.processor version Bump from 1.4.0 to 1.8.2 for more homogeneous project
 * [bb7de69df](https://github.com/gama-platform/gama/commit/bb7de69df) [JOGL] Update local jar with jzy3d/jogl-maven-deployer 2.4 RC 4
 * [8c584b44f](https://github.com/gama-platform/gama/commit/8c584b44f) [JDK17] Change embedded version Downgrade to LTS version (17.0.1+12)
-[2bb9b4431](https://github.com/gama-platform/gama/commit/2bb9b4431) [JDK17] Init commit to new building architecture Bump from Tycho 2.4.0 to 2.6.0-SNAPSHOT (* waiting for official release) Bump SWT to 2021-03 to 2021-12 Bump JDK from 15 to 17
+* [2bb9b4431](https://github.com/gama-platform/gama/commit/2bb9b4431) [JDK17] Init commit to new building architecture Bump from Tycho 2.4.0 to 2.6.0-SNAPSHOT (waiting for official release) Bump SWT to 2021-03 to 2021-12 Bump JDK from 15 to 17
 * [fef1536a1](https://github.com/gama-platform/gama/commit/fef1536a1) [merge] merge with conflicting commit ce409d7b
 * [605551cad](https://github.com/gama-platform/gama/commit/605551cad) fixes #2945
 * [15839b2df](https://github.com/gama-platform/gama/commit/15839b2df) fixes #3273
@@ -726,7 +726,7 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [cffbdaf94](https://github.com/gama-platform/gama/commit/cffbdaf94) Fixes #3260 by getting rid of the 2 stat operators calling RCaller
 * [485f0260d](https://github.com/gama-platform/gama/commit/485f0260d) Fixes Issue #3264.
 * [d515ee511](https://github.com/gama-platform/gama/commit/d515ee511) Should fix #3258 by forcing the navigator to refresh its contents.
-[b1b66f30d](https://github.com/gama-platform/gama/commit/b1b66f30d) Fixes Issue #3254 by looking at subspecies members when a list whose contents type is a * species is passed as a filter.
+* [b1b66f30d](https://github.com/gama-platform/gama/commit/b1b66f30d) Fixes Issue #3254 by looking at subspecies members when a list whose contents type is a species is passed as a filter.
 * [1bef2f76f](https://github.com/gama-platform/gama/commit/1bef2f76f) Fixes Issue #3250 by adding a GraphicsScope
 * [be37bac1a](https://github.com/gama-platform/gama/commit/be37bac1a) [Batch] clean up doc of Sobol batch method
 * [76886804d](https://github.com/gama-platform/gama/commit/76886804d) Merge remote-tracking branch 'origin/GAMA_1.8.2' into GAMA_1.8.2_batch
@@ -753,7 +753,7 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [6936f735c](https://github.com/gama-platform/gama/commit/6936f735c) [Sobol] Try to output a report
 * [bf3533f43](https://github.com/gama-platform/gama/commit/bf3533f43) [Merge] pull back changes from main 1.8.2 branch
 * [749162ac5](https://github.com/gama-platform/gama/commit/749162ac5) [GHA] Better fix previous commit Prevent accidental command trigger
-[32567c431](https://github.com/gama-platform/gama/commit/32567c431) [GHA] Fix the release trigger condition Should change multi-line commit message in a * single line
+* [32567c431](https://github.com/gama-platform/gama/commit/32567c431) [GHA] Fix the release trigger condition Should change multi-line commit message in a single line
 * [5b5f851eb](https://github.com/gama-platform/gama/commit/5b5f851eb) Fixes an issue in the annotation processor
 * [f5c8a5b23](https://github.com/gama-platform/gama/commit/f5c8a5b23) [GitFix] roll back to a non pushed commit
 * [9f819c291](https://github.com/gama-platform/gama/commit/9f819c291) workaroung
@@ -773,7 +773,7 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [f65e6ec8b](https://github.com/gama-platform/gama/commit/f65e6ec8b) Corrects threading issues with OpenGL displays (esp. new NEWT ones)
 * [4c4645ee9](https://github.com/gama-platform/gama/commit/4c4645ee9) Adresses #3245.More a patch than a fix, however...
 * [43acab017](https://github.com/gama-platform/gama/commit/43acab017) [GHA] Fix archive publish - ci release Increase hard-coded loop iteration
-[068500146](https://github.com/gama-platform/gama/commit/068500146) [MAC] Release mac zip unsigned too - ci release Easier to use for building all-in-one * versions like in COMOKIT
+* [068500146](https://github.com/gama-platform/gama/commit/068500146) [MAC] Release mac zip unsigned too - ci release Easier to use for building all-in-one versions like in COMOKIT
 * [6468602e7](https://github.com/gama-platform/gama/commit/6468602e7) Fixes #3241 by setting a minimum size for parameters controls
 * [8ba72ba19](https://github.com/gama-platform/gama/commit/8ba72ba19) Fixes #3243. Please test for possible impact on parameters
 * [ebcdae8fe](https://github.com/gama-platform/gama/commit/ebcdae8fe) Correctly sets color and font of input dialogs. ci release
