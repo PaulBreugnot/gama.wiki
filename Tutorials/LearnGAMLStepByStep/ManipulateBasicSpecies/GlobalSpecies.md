@@ -174,8 +174,7 @@ global {
 
 [//]: # (keyword|concept_die)
 ### `die`
-* stops the simulation (in fact it kills the simulation).
-
+* stops the simulation (in fact it kills the simulation). 
 ```
 global {
     ...
@@ -184,7 +183,18 @@ global {
     }
 }
 ```
-
+But beware, it will not kill the simulation, instead the simulation will continue running with a dead global species (so everything will close and nothing will happen except for the cycles still increasing). If you want to completely stop the simulation you will have to call the `die` action of the `host` of the global species.
+```
+global {
+    ...
+    reflex halting when: empty (agents) {
+        ask host {
+            do die;
+        }
+    }
+}
+```
+### Other actions
 Other built-in actions are defined for the model species, just as in [any other regular species](RegularSpecies#built-in-action). 
 
 
