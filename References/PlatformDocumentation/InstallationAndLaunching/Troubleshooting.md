@@ -30,6 +30,39 @@ In case GAMA crashes whenever trying to display an OpenGL display or a Java2D, a
 When GAMA has just been downloaded and installed, it needs to be first launched in its GUI version before using it in the headless mode.
 If it is first launched in the headless mode, GAMA will be damaged and the installed version needs to be removed and re-installed.
 
+### Wrong dark theme
+
+GAMA have trouble managing custom GTK theme (specially dark ones, see [this issue](https://github.com/gama-platform/gama/issues/3137#issuecomment-881300323)). The simplest solution is to explicit change the theme to the default Adwaita as an override of the environment variable.
+
+#### Change desktop application
+
+Simply edit the file at `/usr/share/applications/gama-platform.desktop` and add `GTK_THEME=Adwaita` on the line starting by `Exec=`. You should have something like this : 
+
+```
+Exec=env GTK_THEME=Adwaita GDK_BACKEND=x11 /opt/gama-platform/Gama
+```
+
+Save the file wait a few seconds and restart GAMA normally.
+
+Note, if you want to force the dark mode, add this instead `GTK_THEME=Adwaita:dark`
+
+#### From command line (hard)
+
+If you are starting GAMA from the command line, use this command : 
+
+```
+GTK_THEME=Adwaita /path/to/Gama
+```
+
+or this one to use the dark theme variant :  
+
+```
+GTK_THEME=Adwaita:dark /path/to/Gama
+```
+
+
+
+
 
 ## On Windows
 
