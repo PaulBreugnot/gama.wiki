@@ -8,6 +8,7 @@ This page exposes some of the most common problems a user may encounter when run
     * [Table of contents](#table-of-contents)
     * [On Ubuntu (& Linux Systems)](#on-ubuntu--linux-systems)
         * [Workaround if OpenGL display crash GAMA](#workaround-if-opengl-display-crash-gama)
+        * [Wrong dark theme](#wrong-dark-theme)
     * [On macOS](#on-macos)
         * [First launch of GAMA should be in GUI mode](#first-launch-of-gama-should-be-in-gui-mode)
     * [On Windows](#on-windows)
@@ -21,14 +22,6 @@ This page exposes some of the most common problems a user may encounter when run
 
 ### Workaround if OpenGL display crash GAMA
 In case GAMA crashes whenever trying to display an OpenGL display or a Java2D, and you are running Ubuntu 21.10 (or earlier), it probably means that you're using **Wayland** as Display backend. You can fix it by running in a terminal `export GDK_BACKEND=x11` and launch GAMA from this same terminal. This workaround is described here: https://bugs.eclipse.org/bugs/show_bug.cgi?id=577515 and in [Issue 3373](https://github.com/gama-platform/gama/issues/3373).
-
-
-## On macOS 
-
-### First launch of GAMA should be in GUI mode
-
-When GAMA has just been downloaded and installed, it needs to be first launched in its GUI version before using it in the headless mode.
-If it is first launched in the headless mode, GAMA will be damaged and the installed version needs to be removed and re-installed.
 
 ### Wrong dark theme
 
@@ -61,8 +54,12 @@ GTK_THEME=Adwaita:dark /path/to/Gama
 ```
 
 
+## On macOS 
 
+### First launch of GAMA should be in GUI mode
 
+When GAMA has just been downloaded and installed, it needs to be first launched in its GUI version before using it in the headless mode.
+If it is first launched in the headless mode, GAMA will be damaged and the installed version needs to be removed and re-installed.
 
 ## On Windows
 
