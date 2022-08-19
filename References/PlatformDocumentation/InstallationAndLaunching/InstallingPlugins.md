@@ -41,8 +41,12 @@ msi.gama.experimental.p2updatesite - http://updates.gama-platform.org/experiment
 
 If it is not available, you can simply type the address of the update site in the text field:
 ```
-http://updates.gama-platform.org/experimental
+http://updates.gama-platform.org/experimental/<GAMA-VERSION>
 ```
+
+> Note: The `<GAMA-VERSION>` should be replaced by the version of GAMA you are using. 
+> 
+> For example, current latest version is _GAMA **1.8.2**_, then the address is this : `http://updates.gama-platform.org/experimental/1.8.2`
 
 Among all the plugins, select `RJava` in the category "Optional components of GAMA" and click on "Next >" button.
 
