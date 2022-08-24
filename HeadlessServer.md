@@ -19,7 +19,7 @@ to move to the right directory, then run the script to listen on port `6868` wit
 bash gama-headless.sh -socket 6868
 ```
 
-### from the command-line tool
+### From the command-line tool
 
 The users who installed gama through a `.deb` file or `aur` have access to the command `gama-headless` and thus only need to open a terminal and run `gama-headless -socket 6868` to run a Gama server on the port `6868`. 
 
@@ -30,9 +30,184 @@ In Eclipse, instantiate a headless server by running ```msi.gama.headless.id4_fu
 
 ## API description
 
+### Available commands
+
+Once a client connected, gama-server will sent back an id, it is the `socket_id` and represents the current connection. It must be saved by the client and reused in every command sent to gama-server.
+All the commands sent to gama-server must be formatted as a `json` object. 
+
+The available commands are:
+
+#### The `launch` command
+This command is used to ask the server to initialize a specific experiment in a file in the server's file-system. The command will return an id that represents the `experiment_id` that should be used in all the other commands used to control this specific experiment.
+It is triggered by sending a json object formatted as follows to the server
+```js
+{
+  "type": "launch",
+  "socket_id": "<socket_id>",
+  "model": "<gaml_file_path>",
+  "experiment": "<experiment_name>",
+  "parameters": "<params>", //optional
+  "until": "<end_condition>" //optional
+}
+```
+The `model` parameter indicates the path of the experiment file on the server's file-system, and `experiment` is the actual name of the experiment to run. 
+You can add an array of parameters that will be used to initialize the experiment's variables with the values you picked.
+The value of `parameters` should be formatted as follows:
+```js
+[
+  {
+    "type": "<type of the parameter>",
+    "value": "<value of the parameter>",
+    "name": "<name of the parameter in the gaml file>"
+  },
+  {
+    "type": "<type of the parameter>",
+    "value": "<value of the parameter>",
+    "name": "<name of the parameter in the gaml file>"
+  },
+ ...
+]
+```
+
+You can also add an ending condition to your simulation with the parameter `until`, the condition must be expressed in gaml.
+
+#### The `play` command
+
+This command is used to actually run an experimented already initialized.
+It is triggered by sending a json object formatted as follows to the server
+```js
+{
+  "type": "play",
+  "socket_id": "<socket_id>",
+  "exp_id": "<experiment_id>",
+}
+```
+
+#### The `step` command
+
+This command is used to process one (and only one) step of a simulation.
+It is triggered by sending a json object formatted as follows to the server
+```js
+{
+  "type": "step",
+  "socket_id": "<socket_id>",
+  "exp_id": "<experiment_id>",
+}
+```
+
+#### The `stepBack` command
+
+This command is used to rollback the simulation one (and only one) step back. This command only works on certain experiments.
+It is triggered by sending a json object formatted as follows to the server
+```js
+{
+  "type": "stepBack",
+  "socket_id": "<socket_id>",
+  "exp_id": "<experiment_id>",
+}
+```
+
+
+
+#### The `pause` command
+
+This command is used to pause a running experiment.
+It is triggered by sending a json object formatted as follows to the server
+```js
+{
+  "type": "pause",
+  "socket_id": "<socket_id>",
+  "exp_id": "<experiment_id>",
+}
+```
+
+#### The `stop` command
+
+This command is used to stop (kill) a running experiment.
+It is triggered by sending a json object formatted as follows to the server
+```js
+{
+  "type": "stop",
+  "socket_id": "<socket_id>",
+  "exp_id": "<experiment_id>",
+}
+```
+
+
+#### The `reload` command
+
+This command is used to reload an experiment. The experiment will be stop and the initialization process run again. You can use this command to change the simulation parameters or the ending condition. 
+It is triggered by sending a json object formatted as follows to the server
+```js
+{
+  "type": "reload",
+  "socket_id": "<socket_id>",
+  "exp_id": "<experiment_id>",
+  "parameters": "<params>", //optional
+  "until": "<end_condition>" //optional
+}
+```
+Just like for the `launch` command, the `parameters` and the `until` parameters are optional and must follow the same formatting.
+
+
+#### The `expression` command
+
+This command is used to ask the server to evaluate a `gaml` expression having an experiment as context.  
+It is triggered by sending a json object formatted as follows to the server
+```js
+{
+  "type": "expression",
+  "socket_id": "<socket_id>",
+  "exp_id": "<experiment_id>",
+  "expr": "<expression to evaluate>",
+}
+```
+For example if you want to know the number of a `people` agents currently present in the simulation represented by the id `123`, you could send this command to gama-server:
+```js
+{
+  "type": "expression",
+  "socket_id": "<socket_id>",
+  "exp_id": "123",
+  "expr": "length(people)",
+}
+```
+
+
+#### The `exit` command
+
+This command is used to kill gama-server. 
+It is triggered by sending a json object formatted as follows to the server
+```js
+{
+  "type": "exit",
+  "socket_id": "<socket_id>",
+}
+```
+
+
+
+#### The `compile` command
+
+This command is used to ask gama-server to compile a gaml file present on the server's file-system, it is useful to know if your gaml file contains any syntax error. 
+It is triggered by sending a json object formatted as follows to the server
+```js
+{
+  "type": "compile",
+  "socket_id": "<socket_id>",
+  "model": "<gaml_file_path>",
+  "experiment": "<experiment_name>",
+}
+```
+Just like for the `launch` command, the `model` and `experiment` parameters represent the path of the gaml file on the server's file-system, and the name of an experiment.
+
+
+### Answers format
+
+
+
 ## Python wrapper
 
-There is a python wrapper that can be used to interact with Gama server, it is available [here](https://github.com/gama-platform/Gama-client-python). It will take care of formatting the queries to the server and receive the answers. You simply have to import the `gama_client.py` file into your project and instantiate a GamaClient object to start communicating with Gama server. 
+A python package is available to interact with Gama server as a client, you can find it [here](https://github.com/gama-platform/Gama-client-python). It will take care of formatting the queries to the server and receiving the answers. You simply have to install the package into your python environment with the command `pip install gama-client` and then import `gama-client` into your python files and instantiate a GamaClient object to start communicating with Gama server. For more informations follow the `README.md` available on the package's github.
 
 Here is an example python program using it to run a gaml file:
 
