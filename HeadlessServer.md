@@ -211,7 +211,7 @@ A python package is available to interact with Gama server as a client, you can 
 
 Here is an example python program using it to run a gaml file:
 
-```Python
+```python
 import time
 import gama_client
 import asyncio
