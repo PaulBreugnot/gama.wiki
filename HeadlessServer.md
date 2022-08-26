@@ -32,7 +32,7 @@ In Eclipse, instantiate a headless server by running ```msi.gama.headless.id4_fu
 
 ### Available commands
 
-Once a client connected, gama-server will sent back an id, it is the `socket_id` and represents the current connection. It must be saved by the client and reused in every command sent to gama-server.
+Once a client connected, gama-server will send back an id, it is the `socket_id` and represents the current connection. It must be saved by the client and reused in every command sent to gama-server.
 All the commands sent to gama-server must be formatted as a `json` object. 
 
 The available commands are:
