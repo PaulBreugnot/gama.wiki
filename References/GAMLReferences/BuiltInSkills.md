@@ -907,7 +907,7 @@ The network skill provides new features to let agents exchange message through n
 
 ##### Additional facets: 
   	 			
-* **`protocol`** (string): protocol type (MQTT (by default), TCP, UDP, websocket, arduino): the possible value ares 'udp_server', 'udp_emitter', 'tcp_server', 'tcp_client', 'websocket_server', 'websocket_client', 'arduino', otherwise the MQTT protocol is used. 			
+* **`protocol`** (string): protocol type (MQTT (by default), TCP, UDP, websocket, arduino): the possible value ares 'udp_server', 'udp_emitter', 'tcp_server', 'tcp_client', 'websocket_server', 'websocket_client', 'http', 'arduino', otherwise the MQTT protocol is used. 			
 * **`port`** (int): Port number 			
 * **`raw`** (boolean): message type raw or rich 			
 * **`with_name`** (string): ID of the agent (its name) for the simulation 			
@@ -919,14 +919,16 @@ The network skill provides new features to let agents exchange message through n
 
 ##### Examples: 
 ``` 
- do connect  with_name:"any_name"; 
+ do connect with_name:"any_name"; 
  do connect to:"localhost" port:9876 with_name:"any_name"; 
  do connect to:"localhost" protocol:"MQTT" port:9876 with_name:"any_name"; 
- do connect to:"localhost" protocol:"udp_server" port:9876 with_name:"Server";  
+ do connect to:"localhost" protocol:"udp_server" port:9876 with_name:"Server"; 
  do connect to:"localhost" protocol:"udp_client" port:9876 with_name:"Client"; 
  do connect to:"localhost" protocol:"udp_server" port:9877 size_packet: 4096; 
  do connect to:"localhost" protocol:"tcp_client" port:9876; 
- do connect to:"localhost" protocol:"tcp_server" port:9876 raw:true;
+ do connect to:"localhost" protocol:"tcp_server" port:9876 raw:true; 
+ do connect to: "https://openlibrary.org" protocol: "http" port: 443 raw: true; 
+ do connect protocol: "arduino";
 ```
   
 	 
@@ -954,15 +956,15 @@ The network skill provides new features to let agents exchange message through n
 **Fetch all messages from network to mailbox. Use this in specific case only, this action is done at the end of each step.**
 
 
-**Returned type:** `bool`  : nothing
+**Returned type:** `bool`
 
 
 ##### Examples: 
 ``` 
 do fetch_message_from_network;//forces gama to get all the new messages since the begining of the cycle
-loop while:has_more_message(){ 
-		message mess <- fetch_message();
-		write message.contents;
+loop while: has_more_message(){ 
+	message mess <- fetch_message();
+	write message.contents;
 }
 ```
   
@@ -1051,7 +1053,7 @@ do send to:"group name" contents:"I am new in this group";
 
 ##### Examples: 
 ``` 
-do register agent: the_driver lane: 0
+do register agent: the_driver lane: 0;
 ```
   
 	 
@@ -1068,7 +1070,7 @@ do register agent: the_driver lane: 0
 
 ##### Examples: 
 ``` 
-do unregister agent: the_driver
+do unregister agent: the_driver;
 ```
 
     	

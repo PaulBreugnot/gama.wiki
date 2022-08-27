@@ -7,13 +7,13 @@
 ----
 
 ## Table of Contents
-[=](#=), [abort](#reflex), [action](#action), [add](#add), [agents](#agents), [annealing](#annealing), [ask](#ask), [aspect](#aspect), [assert](#assert), [benchmark](#benchmark), [break](#break), [browse](#inspect), [camera](#camera), [capture](#capture), [catch](#catch), [chart](#chart), [conscious_contagion](#conscious_contagion), [continue](#continue), [coping](#coping), [create](#create), [data](#data), [datalist](#datalist), [default](#default), [diffuse](#diffuse), [diffusion](#diffuse), [display](#display), [display_grid](#display_grid), [display_population](#display_population), [do](#do), [draw](#draw), [else](#else), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [enter](#enter), [equation](#equation), [error](#error), [event](#event), [exhaustive](#exhaustive), [exit](#exit), [experiment](#experiment), [explicit](#explicit), [focus](#focus), [focus_on](#focus_on), [generate](#generate), [genetic](#genetic), [global](#species), [graphics](#graphics), [grid](#species), [highlight](#highlight), [hill_climbing](#hill_climbing), [if](#if), [image](#image), [init](#reflex), [inspect](#inspect), [invoke](#do), [law](#law), [layout](#layout), [let](#let), [light](#light), [loop](#loop), [match](#match), [match_between](#match), [match_one](#match), [match_regex](#match), [mesh](#mesh), [migrate](#migrate), [monitor](#monitor), [morris](#morris), [norm](#norm), [output](#output), [output_file](#output_file), [overlay](#overlay), [parameter](#parameter), [perceive](#perceive), [permanent](#permanent), [plan](#plan), [pso](#pso), [put](#put), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [release](#release), [remove](#remove), [return](#return), [rotation](#rotation), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [save](#save), [set](#set), [setup](#setup), [simulate](#simulate), [sobol](#sobol), [socialize](#socialize), [solve](#solve), [species](#species), [start_simulation](#start_simulation), [state](#state), [status](#status), [switch](#switch), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [user_command](#user_command), [user_init](#user_init), [user_input](#user_input), [user_panel](#user_panel), [using](#using), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), [warn](#warn), [write](#write), 
+[=](#=), [abort](#reflex), [action](#action), [add](#add), [agents](#agents), [annealing](#annealing), [ask](#ask), [aspect](#aspect), [assert](#assert), [benchmark](#benchmark), [betad](#betad), [break](#break), [browse](#inspect), [camera](#camera), [capture](#capture), [catch](#catch), [chart](#chart), [conscious_contagion](#conscious_contagion), [continue](#continue), [coping](#coping), [create](#create), [data](#data), [datalist](#datalist), [default](#default), [diffuse](#diffuse), [diffusion](#diffuse), [display](#display), [display_grid](#display_grid), [display_population](#display_population), [do](#do), [draw](#draw), [else](#else), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [enter](#enter), [equation](#equation), [error](#error), [event](#event), [exhaustive](#exhaustive), [exit](#exit), [experiment](#experiment), [explicit](#explicit), [focus](#focus), [focus_on](#focus_on), [generate](#generate), [genetic](#genetic), [global](#species), [graphics](#graphics), [grid](#species), [highlight](#highlight), [hill_climbing](#hill_climbing), [if](#if), [image](#image), [init](#reflex), [inspect](#inspect), [invoke](#do), [law](#law), [layout](#layout), [let](#let), [light](#light), [loop](#loop), [match](#match), [match_between](#match), [match_one](#match), [match_regex](#match), [mesh](#mesh), [migrate](#migrate), [monitor](#monitor), [morris](#morris), [norm](#norm), [output](#output), [output_file](#output_file), [overlay](#overlay), [parameter](#parameter), [perceive](#perceive), [permanent](#permanent), [plan](#plan), [pso](#pso), [put](#put), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [release](#release), [remove](#remove), [return](#return), [rotation](#rotation), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [save](#save), [set](#set), [setup](#setup), [simulate](#simulate), [sobol](#sobol), [socialize](#socialize), [solve](#solve), [species](#species), [start_simulation](#start_simulation), [state](#state), [status](#status), [switch](#switch), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [user_command](#user_command), [user_init](#user_init), [user_input](#user_input), [user_panel](#user_panel), [using](#using), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), [warn](#warn), [write](#write), 
 
 
 ## Statements by kinds
 
 * **Batch method**
-  * [annealing](#annealing), [exhaustive](#exhaustive), [explicit](#explicit), [genetic](#genetic), [hill_climbing](#hill_climbing), [morris](#morris), [pso](#pso), [reactive_tabu](#reactive_tabu), [sobol](#sobol), [tabu](#tabu), 
+  * [annealing](#annealing), [betad](#betad), [exhaustive](#exhaustive), [explicit](#explicit), [genetic](#genetic), [hill_climbing](#hill_climbing), [morris](#morris), [pso](#pso), [reactive_tabu](#reactive_tabu), [sobol](#sobol), [tabu](#tabu), 
 * **Behavior**
   * [abort](#reflex), [aspect](#aspect), [coping](#coping), [init](#reflex), [norm](#norm), [plan](#plan), [reflex](#reflex), [rule](#rule), [sanction](#sanction), [state](#state), [task](#task), [test](#test), [user_init](#user_init), [user_panel](#user_panel), 
 * **Experiment**
@@ -45,7 +45,7 @@
 * **Environment**
   * [species](#species), 
 * **Experiment**
-  * [action](#action), [annealing](#annealing), [exhaustive](#exhaustive), [explicit](#explicit), [genetic](#genetic), [hill_climbing](#hill_climbing), [morris](#morris), [output](#output), [parameter](#parameter), [permanent](#permanent), [pso](#pso), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [rule](#rule), [setup](#setup), [simulate](#simulate), [sobol](#sobol), [state](#state), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
+  * [action](#action), [annealing](#annealing), [betad](#betad), [exhaustive](#exhaustive), [explicit](#explicit), [genetic](#genetic), [hill_climbing](#hill_climbing), [morris](#morris), [output](#output), [parameter](#parameter), [permanent](#permanent), [pso](#pso), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [rule](#rule), [setup](#setup), [simulate](#simulate), [sobol](#sobol), [state](#state), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
 * **Layer**
   * [add](#add), [ask](#ask), [benchmark](#benchmark), [draw](#draw), [error](#error), [focus_on](#focus_on), [highlight](#highlight), [if](#if), [let](#let), [loop](#loop), [put](#put), [remove](#remove), [set](#set), [status](#status), [switch](#switch), [trace](#trace), [try](#try), [using](#using), [warn](#warn), [write](#write), 
 * **Model**
@@ -282,7 +282,7 @@ map<string,string> workingMap <- [];add "val1" at: "x" to: workingMap;//workingM
 ```
 
 
-* If the at facet is omitted, a pair expr_item::expr_item will be added to the map. An important exception is the case where the expr_item is a pair: in this case the pair is added.
+* If the at facet is omitted, a pair (expr_item::expr_item) will be added to the map. An important exception is the case where the expr_item is a pair: in this case the pair is added.
 
 ```add "val2" to: workingMap;//workingMap equals ["x"::"val1", "val2"::"val2"]add "5"::"val4" to: workingMap; //workingMap equals ["x"::"val1", "val2"::"val2", "5"::"val4"]
 ```
@@ -459,7 +459,7 @@ ask ${one_agent} {
 * If the species of the receiver agent(s) cannot be determined, it is possible to force it using the `as` facet. An error is thrown if an agent is not a direct or undirect instance of this species
 
 ``` 
-ask${receiver_agent(s)} as: ${a_species_expression} { 
+ask ${receiver_agent(s)} as: ${a_species_expression} { 
      ${cursor} 
 }
 ```
@@ -603,6 +603,40 @@ Displays in the console the duration in ms of the execution of the statements in
 * The `benchmark` statement is of type: **Sequence of statements or action**
 * The `benchmark` statement can be embedded into: Behavior, Sequence of statements or action, Layer, 
 * The `benchmark` statement embeds statements: 
+
+----
+
+
+
+
+### betad 
+#### Facets 
+  
+* **`name`** (an identifier), (omissible) : The name of the method. For internal use only  
+* **`outputs`** (list): The list of output variables to analyse  
+* **`sampling`** (an identifier): The sampling method to build parameters sets
+* `report` (string): The path to the file where the Betad report will be written
+* `results` (string): The path to the file where the automatic batch report will be written 
+ 	
+#### Definition
+
+This algorithm runs an exploration with a given sampling to compute BetadKu - see doi: 10.1007/s10588-021-09358-5
+
+#### Usages
+
+* For example: 
+
+``` 
+method sobol sample_size:100 outputs:['my_var'] report:'../path/to/report/file.txt'; 
+```
+
+
+
+#### Embedments
+
+* The `betad` statement is of type: **Batch method**
+* The `betad` statement can be embedded into: Experiment, 
+* The `betad` statement embeds statements: 
 
 ----
 
@@ -929,7 +963,7 @@ enables to add or remove mantal states depending on the emotions of the agent, a
 * Other examples of use: 
 ```
  
-coping emotion: new_emotion("fear") when: flip(0.5) new_desire: new_predicate("test")
+coping emotion: new_emotion("fear") when: flip(0.5) new_desire: new_predicate("test");
 ``` 
   
 
@@ -964,12 +998,11 @@ Allows an agent to create `number` agents of species `species`, to create agents
 
 ``` 
 create a_species number: an_int; 
-create species_of(self) number: 5 returns: list5Agents; 
-5
+create species_of(self) number: 5 returns: list5Agents;
 ```
 
 
-* In GAML modelers can create agents of species `a_species  (with two attributes `type` and `nature` with types corresponding to the types of the shapefile attributes) from a shapefile `the_shapefile` while reading attributes 'TYPE_OCC' and 'NATURE' of the shapefile. One agent will be created by object contained in the shapefile:
+* In GAML modelers can create agents of species `a_species` (with two attributes `type` and `nature` with types corresponding to the types of the shapefile attributes) from a shapefile `the_shapefile` while reading attributes 'TYPE_OCC' and 'NATURE' of the shapefile. One agent will be created by object contained in the shapefile:
 
 ``` 
 create a_species from: the_shapefile with: [type:: read('TYPE_OCC'), nature::read('NATURE')];
@@ -988,7 +1021,7 @@ create toto from: "toto.csv" with:[att1::read(0), att2::read(1)]; //with read(in
 * Similarly to the creation from shapefile, modelers can create agents from a set of geometries. In this case, one agent per geometry will be created (with the geometry as shape)
 
 ``` 
-create species_of(self) from: [square(4),circle(4)]; 	// 2 agents have been created, with shapes respectively square(4) and circle(4)
+create species_of(self) from: [square(4), circle(4)]; 	// 2 agents have been created, with shapes respectively square(4) and circle(4)
 ```
 
 
@@ -1025,8 +1058,7 @@ create species(self) number: rnd (4) returns: children {
 
 ``` 
 // Simple syntax 
-create species: a_species number: an_int; 
-
+create species: a_species number: an_int;
 ```
 
 
@@ -1602,14 +1634,14 @@ emotional_contagion emotion_detected:fear emotion_created:fearConfirmed charisma
  	
 #### Definition
 
-applay a sanction if the norm specified is violated, or a reward if the norm is applied by the perceived agent
+apply a sanction if the norm specified is violated, or a reward if the norm is applied by the perceived agent
 
 #### Usages
 
 * Other examples of use: 
 ```
  
-focus var:speed /*where speed is a variable from a species that is being perceived*/
+focus var:speed; //where speed is a variable from a species that is being perceived
 ``` 
   
 
@@ -1637,12 +1669,12 @@ In an FSM architecture, `enter` introduces a sequence of statements to execute u
 * In the following example, at the step it enters into the state s_init, the message 'Enter in s_init' is displayed followed by the display of the state name:
 
 ``` 
-	state s_init { 
-		enter { write "Enter in" + state; } 
-			write "Enter in" + state; 
-		} 
-		write state; 
-	}
+state s_init { 
+	enter {  
+		write "Enter in" + state; 
+	} 
+	write state; 
+}
 ```
 
     
@@ -1694,7 +1726,7 @@ equation eqSIS type: SIS vars: [S,I,t] params: [N,beta,gamma];
 equation eqSIR type:SIR vars:[S,I,R,t] params:[N,beta,gamma]; 
 equation eqSIRS type: SIRS vars: [S,I,R,t] params: [N,beta,gamma,omega,mu]; 
 equation eqSEIR type: SEIR vars: [S,E,I,R,t] params: [N,beta,gamma,sigma,mu]; 
-equation eqLV type: LV vars: [x,y,t] params: [alpha,beta,delta,gamma] ;
+equation eqLV type: LV vars: [x,y,t] params: [alpha,beta,delta,gamma];
 ```
 
 
@@ -1801,9 +1833,10 @@ experiment Simple type:gui {
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only
-* `nb_levels` (int): The number of levels for morris sampling, 4 by default
-* `sample_size` (int): The number of sample required, 132 by default
-* `sampling_method` (string): The name of the method you want to use. saltelli/morris/latinhypercube 
+* `iterations` (int): The number of iteration for orthogonal sampling, 5 by default
+* `levels` (int): The number of levels for morris sampling, 4 by default
+* `sample` (int): The number of sample required, 132 by default
+* `sampling` (string): The name of the method you want to use. saltelli/morris/latinhypercube 
  	
 #### Definition
 
@@ -1850,14 +1883,14 @@ In an FSM architecture, `exit` introduces a sequence of statements to execute ri
 * In the following example, at the state it leaves the state s_init, he will display the message 'EXIT from s_init':
 
 ``` 
-	state s_init initial: true { 
-		write state; 
-		transition to: s1 when: (cycle > 2) { 
-			write "transition s_init -> s1"; 
-		} 
+state s_init initial: true { 
+	write state; 
+	transition to: s1 when: (cycle > 2) { 
+		write "transition s_init -> s1"; 
+	} 
 		exit { 
-			write "EXIT from "+state; 
-		} 
+		write "EXIT from "+state; 
+	} 
 	}
 ```
 
@@ -1917,7 +1950,8 @@ Declaration of a particular type of agent that can manage simulations. If the ex
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only  
-* **`parameter_sets`** (list): the list of parameter sets to explore; a parameter set is defined by a map: key: name of the variable, value: expression for the value of the variable 
+* **`parameter_sets`** (list): the list of parameter sets to explore; a parameter set is defined by a map: key: name of the variable, value: expression for the value of the variable
+* `CSV` (string): path to csv files for parameter value 
  	
 #### Definition
 
@@ -2004,7 +2038,7 @@ Allows to focus on the passed parameter in all available displays. Passing 'nil'
 
 #### Usages
 
-* Focuses on an agent, a geometry, a set of agents, etc...)
+* Focuses on an agent, a geometry, a set of agents, etc...
 
 ``` 
 focus_on my_species(0);
@@ -2429,7 +2463,7 @@ enables to add a desire or a belief or to remove a belief, a desire or an intent
 * Other examples of use: 
 ```
  
-rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("test")
+rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("test");
 ``` 
   
 
@@ -2534,9 +2568,9 @@ Allows to declare a temporary variable of the specified type and to initialize i
 * The general syntax is:
 
 ``` 
-light 1 type:point location:{20,20,20} color:255, linear_attenuation:0.01 quadratic_attenuation:0.0001 draw_light:true update:false 
-light 'spot1' type: #spot location:{20,20,20} direction:{0,0,-1} color:255 angle:25 linear_attenuation:0.01 quadratic_attenuation:0.0001 draw:true dynamic: false 
-light 'point2' type: #point direction:{1,1,-1} color:255 draw:true dynamic: false
+light 1 type:point location:{20,20,20} color:255, linear_attenuation:0.01 quadratic_attenuation:0.0001 draw_light:true update:false; 
+light 'spot1' type: #spot location:{20,20,20} direction:{0,0,-1} color:255 angle:25 linear_attenuation:0.01 quadratic_attenuation:0.0001 draw:true dynamic: false; 
+light 'point2' type: #point direction:{1,1,-1} color:255 draw:true dynamic: false;
 ```
 
     
@@ -3069,9 +3103,9 @@ Allow the agent, with a bdi architecture, to perceive others agents
 * the basic syntax to perceive agents inside a circle of perception
 
 ``` 
-perceive name_of-perception target: the_agents_you_want_to_perceive in: a_distance when: a_certain_condition { 
-Here you are in the context of the perceived agents. To refer to the agent who does the perception, use myself. 
-If you want to make an action (such as adding a belief for example), use ask myself{ do the_action} 
+perceive name_of_perception target: the_agents_you_want_to_perceive in: distance when: condition { 
+	//Here you are in the context of the perceived agents. To refer to the agent who does the perception, use myself. 
+	//If you want to make an action (such as adding a belief for example), use ask myself{ do the_action} 
 }
 ```
 
@@ -3183,7 +3217,7 @@ method pso [facet: value];
 * For example: 
 
 ``` 
-method pso iter_max: 50 num_particles: 10 weight_inertia:0.7 weight_cognitive: 1.5 weight_social: 1.5 maximize: food_gathered ; 
+method pso iter_max: 50 num_particles: 10 weight_inertia:0.7 weight_cognitive: 1.5 weight_social: 1.5 maximize: food_gathered; 
 ```
 
 
@@ -3222,7 +3256,7 @@ put all: expr in: expr_container;
 ```
 
 
-* In the case of a list, the position should an integer in the bound of the list. The facet all: is used to replace all the elements of the list by the given value.
+* In the case of a list, the position should be an integer in the bound of the list. The facet all: is used to replace all the elements of the list by the given value.
 
 ```list<int> 
 putList <- [1,2,3,4,5]; //putList equals [1,2,3,4,5]put -10 at: 1 in: putList;//putList equals [1,-10,3,4,5]put 10 all: true in: putList;//putList equals [10,10,10,10,10]
@@ -3273,7 +3307,7 @@ putMap <- ["x"::4,"y"::7]; //putMap equals ["x"::4,"y"::7]put -10 key: "y" in: p
  	
 #### Definition
 
-This algorithm is a simple implementation of the Reactive Tabu Search algorithm ((Battiti et al., 1993)). This Reactive Tabu Search is an enhance version of the Tabu search. It adds two new elements to the classic Tabu Search. The first one concerns the size of the tabu list: in the Reactive Tabu Search, this one is not constant anymore but it dynamically evolves according to the context. Thus, when the exploration process visits too often the same solutions, the tabu list is extended in order to favor the diversification of the search process. On the other hand, when the process has not visited an already known solution for a high number of iterations, the tabu list is shortened in order to favor the intensification of the search process. The second new element concerns the adding of cycle detection capacities. Thus, when a cycle is detected, the process applies random movements in order to break the cycle. See [batch161 the batch dedicated page].
+This algorithm is a simple implementation of the Reactive Tabu Search algorithm ((Battiti et al., 1993)). This Reactive Tabu Search is an enhance version of the Tabu search. It adds two new elements to the classic Tabu Search. The first one concerns the size of the tabu list: in the Reactive Tabu Search, this one is not constant anymore but it dynamically evolves according to the context. Thus, when the exploration process visits too often the same solutions, the tabu list is extended in order to favor the diversification of the search process. On the other hand, when the process has not visited an already known solution for a high number of iterations, the tabu list is shortened in order to favor the intensification of the search process. The second new element concerns the adding of cycle detection capacities. Thus, when a cycle is detected, the process applies random movements in order to break the cycle. See the batch dedicated page.
 
 #### Usages
 
@@ -3944,7 +3978,7 @@ enables to directly add a social link from a perceived agent.
 * Other examples of use: 
 ```
  
-socialize;
+do socialize;
 ``` 
   
 
@@ -4036,28 +4070,28 @@ The species statement allows modelers to define new species in the model. `globa
 * Here is an example of a species definition with a FSM architecture and the additional skill moving:
 
 ``` 
-species ant skills: [moving] control: fsm {
+species ant skills: [moving] control: fsm { }
 ```
 
 
 * In the case of a species aiming at mirroring another one:
 
 ``` 
-species node_agent mirrors: list(bug) parent: graph_node edge_species: edge_agent {
+species node_agent mirrors: list(bug) parent: graph_node edge_species: edge_agent { }
 ```
 
 
 * The definition of the single grid of a model will automatically create gridwidth x gridheight agents:
 
 ``` 
-grid ant_grid width: gridwidth height: gridheight file: grid_file neighbors: 8 use_regular_agents: false { 
+grid ant_grid width: gridwidth height: gridheight file: grid_file neighbors: 8 use_regular_agents: false { }
 ```
 
 
 * Using a file to initialize the grid can replace width/height facets:
 
 ``` 
-grid ant_grid file: grid_file neighbors: 8 use_regular_agents: false { 
+grid ant_grid file: grid_file neighbors: 8 use_regular_agents: false { }
 ```
 
 
@@ -4108,22 +4142,22 @@ A state, like a reflex, can contains several statements that can be executed at 
 * Here is an exemple integrating 2 states and the statements in the FSM architecture:
 
 ``` 
-	state s_init initial: true { 
-		enter { write "Enter in" + state; } 
-			write "Enter in" + state; 
-		} 
- 
-		write state; 
- 
-		transition to: s1 when: (cycle > 2) { 
-			write "transition s_init -> s1"; 
-		} 
- 
-		exit { 
-			write "EXIT from "+state; 
-		} 
+state s_init initial: true { 
+	enter {  
+		write "Enter in" + state; 
 	} 
-	state s1 { 
+ 
+	write state; 
+ 
+	transition to: s1 when: (cycle > 2) { 
+		write "transition s_init -> s1"; 
+	} 
+ 
+	exit { 
+		write "EXIT from "+state; 
+	} 
+} 
+state s1 { 
  
 	enter {write 'Enter in '+state;} 
  
@@ -4162,7 +4196,7 @@ The statement makes the agent output an arbitrary message in the status box.
 * Outputting a message
 
 ``` 
-status ('This is my status ' + self) color: #yellow;
+status ("This is my status " + self) color: #yellow;
 ```
 
 
@@ -4400,12 +4434,12 @@ In an FSM architecture, `transition` specifies the next state of the life cycle.
 * In the following example, the transition is executed when after 2 steps:
 
 ``` 
-	state s_init initial: true { 
-		write state; 
-		transition to: s1 when: (cycle > 2) { 
-			write "transition s_init -> s1"; 
-		} 
-	}
+state s_init initial: true { 
+	write state; 
+	transition to: s1 when: (cycle > 2) { 
+		write "transition s_init -> s1"; 
+	} 
+}
 ```
 
     
@@ -4793,7 +4827,7 @@ The statement makes the agent output an arbitrary message in the error view as a
 * Emmitting a warning
 
 ``` 
-warn 'This is a warning from ' + self;
+warn "This is a warning from " + self;
 ```
 
 
@@ -4824,7 +4858,7 @@ The statement makes the agent output an arbitrary message in the console.
 * Outputting a message
 
 ``` 
-write 'This is a message from ' + self;
+write "This is a message from " + self;
 ```
 
 
