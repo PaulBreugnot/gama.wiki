@@ -51,7 +51,7 @@ if speed = 5 {
 
 ## Table of Contents
 
-[advanced_driving](#advanced_driving), [driving](#driving), [dynamic_body](#dynamic_body), [fipa](#fipa), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), [static_body](#static_body), 
+[advanced_driving](#advanced_driving), [driving](#driving), [dynamic_body](#dynamic_body), [fipa](#fipa), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), [static_body](#static_body), [thread](#thread), 
     	
 ----
 
@@ -1256,5 +1256,61 @@ This skill allows agents to be provided with actions and attributes in order to 
 
 
 **Returned type:** `unknown`
+
+    	
+----
+
+
+
+
+## `thread`
+The thread skill is intended to define the minimal set of behaviours required for agents that are able to run an action in a thread
+ 
+
+### Variables
+
+	 
+ 	
+### Actions
+	  
+	 
+#### **`end_thread`**
+
+**End the current thread.**
+
+
+**Returned type:** `bool`  : true if the thread was well stopped, false otherwise
+
+
+##### Examples: 
+``` 
+do end_thread;
+```
+  
+	 
+#### **`runnable_action`**
+
+****
+
+
+**Returned type:** `unknown`
+  
+	 
+#### **`start_thread`**
+
+**Start a new thread that will run the runnable_action action (continuously by default).**
+
+
+**Returned type:** `bool`  : true if the thread was well created and started, false otherwise
+
+##### Additional facets: 
+  	 			
+* **`continuous`** (boolean): is the thread should run continuously or just once 			
+* **`interval`** (int): interval of time between two executions of the action
+
+##### Examples: 
+``` 
+do start_thread continuous: true;
+```
 
 	
