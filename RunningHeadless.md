@@ -21,22 +21,22 @@ The wrapper file can be found in the `headless` directory located inside [Gama's
 
 You can start using it like so :
 
-```
- bash ./gama-headless.sh [m/c/hpc/v] [launchingMode]
+```bash 
+./gama-headless.sh [m/c/hpc/v] [launchingMode]
 ```
 
-* with:
-	* general headless options [-m/c/t/hpc/v]
-		* `-m memory` : memory allocated to gama (e.g. `-m 8g` to set it at 8GiB)
-		* `-c` : console mode, the simulation description could be written with the stdin
-		* `-hpc nb_of_cores` : limit to a specific number of cores the number of simulation running in parallel (eg. `-hpc 3` to limit GAMA at using 3 cores/running 3 simulation at a time=
-		* `-v` : verbose mode. trace are displayed in the console 
-	* _launchingMode_ will depend on which headless mode you'll use and explained in following pages
+with:
+* general headless options [-m/c/hpc/v]:
+  * `-m memory` : memory allocated to gama (e.g. `-m 8g` to set it at 8GiB)
+  * `-c` : console mode, the simulation description could be written with the stdin
+  * `-hpc nb_of_cores` : limit to a specific number of cores the number of simulation running in parallel (eg. `-hpc 3` to limit GAMA at using 3 cores/running 3 simulation at a time)
+  * `-v` : verbose mode. trace are displayed in the console 
+* _launchingMode_ will depend on which headless mode you'll use and explained in following pages
 
 
 You also can display general help on every options with this command: 
-```
-bash ./gama-headless.sh -help
+```bash 
+./gama-headless.sh -help
 ```
 
 Which, for release 1.8.2, will output:
@@ -77,12 +77,12 @@ List of available options:
 
 As GAMA is developed in Java, you can start the Headless mode by load appropriate bundle and starting it like this:
 
-```
+```bash
 java -cp $GAMA_CLASSPATH -Xms512m -Xmx2048m -Djava.awt.headless=true org.eclipse.core.launcher.Main -application msi.gama.headless.id4 [options]
 ```
 
-* with:
-  * `$GAMA_CLASSPATH`: contains the relative or absolute path of jars inside the GAMA plugin directory and jars created by users
-  * _options_ as explained above and in following pages
+with:
+* `$GAMA_CLASSPATH`: contains the relative or absolute path of jars inside the GAMA plugin directory and jars created by users
+* _options_ as explained above and in following pages
 
 Note that we recommend you to open bash wrapper to have more detailed about how we imagine starting GAMA in headless mode.
