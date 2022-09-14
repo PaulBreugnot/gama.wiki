@@ -15,7 +15,7 @@ experiment saveSimu type: gui {
 
 	reflex store when: cycle = 5 {		
 		write "================ START SAVE + self " + " - " + cycle ;		
-		write "Save of simulation : " + saveSimulation('saveSimu.gsim');
+		write "Save of simulation : " + save_simulation('saveSimu.gsim');
 		write "================ END SAVE + self " + " - " + cycle ;			
 	}	
 	
