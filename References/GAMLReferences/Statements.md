@@ -865,7 +865,7 @@ display chart_display {
  	
 #### Definition
 
-enables to directly add an emotion of a perceived specie if the perceived agent ges a patricular emotion.
+enables to directly add an emotion of a perceived species if the perceived agent gets a particular emotion.
 
 #### Usages
 
@@ -1837,7 +1837,7 @@ experiment Simple type:gui {
 * `iterations` (int): The number of iteration for orthogonal sampling, 5 by default
 * `levels` (int): The number of levels for morris sampling, 4 by default
 * `sample` (int): The number of sample required, 132 by default
-* `sampling` (string): The name of the method you want to use. saltelli/morris/latinhypercube 
+* `sampling` (string): The name of the method you want to use. saltelli/morris/latinhypercube/orthogonal 
  	
 #### Definition
 
@@ -2006,7 +2006,7 @@ method explicit parameter_sets:[["a"::0.5, "b"::10],["a"::0.1, "b"::100]];
  	
 #### Definition
 
-enables to directly add a belief from the variable of a perceived specie.
+enables to directly add a belief from the variable of a perceived species.
 
 #### Usages
 
@@ -2063,9 +2063,9 @@ focus_on my_species(0);
   
 * **`attributes`** (map): To specify the explicit link between agent attributes and file based attributes  
 * **`from`** (any type): To specify the input data used to inform the generation process. Various data input can be used: 
-* list of csv_file: can be aggregated or micro data
-* matrix: describe the joint distribution of two attributes
-* genstar generator: a dedicated gaml type to enclose various genstar options all in one
+  * list of csv_file: can be aggregated or micro data
+  * matrix: describe the joint distribution of two attributes
+  * genstar generator: a dedicated gaml type to enclose various genstar options all in one
 * `species` (any type in [species, agent]), (omissible) : The species of the agents to be created.
 * `generator` (string): To specify the type of generator you want to use: as of now there is only DS (or DirectSampling) available
 * `number` (int): To specify the number of created agents interpreted as an int value. If facet is ommited or value is 0 or less, generator will treat data used in the 'from' facet as contingencies (i.e. a count of entities) and infer a number to generate (if distribution is used, then only one entity will be created 
@@ -2079,8 +2079,13 @@ Allows to create a synthetic population of agent from a set of given rules
 * The synthax to create a minimal synthetic population from aggregated file is:
 
 ``` 
-synthesis my_species from: [source_file]; attributes: [age::["below 18","19 to 45","more than 46"] 
-synthesis my_species from: my_matrix number: 5 returns: list5Agents;
+generate species:people number: 10000 
+from:[csv_file("../includes/Age & Sexe-Tableau 1.csv",";")] 
+attributes:["Age"::["Moins de 5 ans", "5 à 9 ans", "10 à 14 ans", "15 à 19 ans", "20 à 24 ans", 
+"25 à 29 ans", "30 à 34 ans", "35 à 39 ans", "40 à 44 ans", "45 à 49 ans", 
+"50 à 54 ans", "55 à 59 ans", "60 à 64 ans", "65 à 69 ans", "70 à 74 ans", "75 à 79 ans", 
+"80 à 84 ans", "85 à 89 ans", "90 à 94 ans", "95 à 99 ans", "100 ans ou plus"],
+"Sexe"::["Hommes", "Femmes"]];
 ```
 
 
@@ -2860,8 +2865,9 @@ monitor "nb preys" value: length(prey as list) refresh_every: 5;
 * **`levels`** (an identifier): Number of level for the Morris method, can't be 1  
 * **`outputs`** (list): The list of output variables to analyze through morris method  
 * **`sample`** (an identifier): The size of the sample for Morris samples
-* `csv_file_parameters` (string): The path of morris sample .csv file. If don't use, automatic morris sampling will be perform and saved in the corresponding file
-* `results` (string): The path to the file where the Morris report will be written 
+* `csv` (string): The path of morris sample .csv file. If don't use, automatic morris sampling will be perform and saved in the corresponding file
+* `report` (string): The path to the file where the Morris report will be written
+* `results` (string): The path to the file where the automatic batch report will be written 
  	
 #### Definition
 
@@ -4217,12 +4223,12 @@ status ("This is my status " + self) color: #yellow;
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only  
-* **`outputs`** (list): The list of output variables to analyse  
-* **`sampling`** (an identifier): The sampling method to build parameters sets
+* **`outputs`** (list): The list of output variables to analyse
 * `levels` (int): The number of level required, 4 by default
 * `results` (string): The path to the file where the automatic batch report will be written
-* `sample` (int): The number of sample required , 132 by default"
-* `threshold` (float): The threshold for the stochanalysis, 0.01 by default 
+* `sample` (int): The number of sample required , 10 by default
+* `sampling` (an identifier): The sampling method to build parameters sets. Available methods are: latinhypercube, orthogonal
+* `threshold` (float): The threshold for the stochanalysis, will perform an automatic analysis by default 
  	
 #### Definition
 
@@ -4233,7 +4239,7 @@ This algorithm runs an exploration with a given sampling to compute a Stochastic
 * For example: 
 
 ``` 
-method stochanalyse sampling:'saltelli' outputs:['my_var'] replicat:10 results:'../path/to/report/file.txt'; 
+method stochanalyse sampling:'latinhypercube' outputs:['my_var'] replicat:10 results:'../path/to/report/file.txt'; 
 ```
 
 
@@ -4549,7 +4555,7 @@ catch {
  	
 #### Definition
 
-enables to directly copy an emotion presents in the perceived specie.
+enables to directly copy an emotion present in the perceived species.
 
 #### Usages
 
