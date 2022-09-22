@@ -13,6 +13,7 @@ We made efforts to make the last release of GAMA (1.8.2) as easy as possible to 
       * [DMG version](#DMG-version)
       * [`brew` version](#brew-version)
     * [Step-by-step Ubuntu](#step-by-step-ubuntu)
+    * [Step-by-step Docker](#step-by-step-docker)
   * [System Requirements](#system-requirements)
 
 
@@ -84,6 +85,16 @@ In macOS we have two ways of installing gama: either the regular and user friend
 4. Done, you can start GAMA from your computer now 
 
 > NB: If you need to launch [GAMA Headless](RunningHeadless), GAMA is installed under `/opt/gama-platform`
+
+### Step-by-step Docker
+
+A Docker image of GAMA exists to execute [GAMA Headless](RunningHeadless) inside a container.
+
+1. Install docker on your system following the [official documentation](https://docs.docker.com/engine/install/)
+1. Pull the GAMA's docker you want to use (e.g. `docker pull gamaplatform/gama:1.8.1`)
+1. Run this GAMA's docker with your headless command (e.g. `docker run gamaplatform/gama:1.8.1 -help`)
+
+You can found all the tags and more detailed documentation on the [Docker Hub](https://hub.docker.com/r/gamaplatform/gama) or on the corresponding [Github's Repository](https://github.com/gama-platform/gama.docker)
 
 ## System Requirements
 
