@@ -722,7 +722,7 @@ A simple skill that provides agents with a mailbox than can be filled with messa
 	 
 #### **`send`**
 
-****
+**Action used to send a message (that can be of any kind of object) to an agent or a server.**
 
 
 **Returned type:** `message`
@@ -731,6 +731,12 @@ A simple skill that provides agents with a mailbox than can be filled with messa
   	 			
 * **`to`** (any type): The agent, or server, to which this message will be sent to 			
 * **`contents`** (any type): The contents of the message, an arbitrary object
+
+##### Examples: 
+``` 
+do send to:dest contents:"This message is sent by " + name + " to " + dest;
+```
+
     	
 ----
 
@@ -934,7 +940,7 @@ The network skill provides new features to let agents exchange message through n
 	 
 #### **`execute`**
 
-****
+**Action that executes a command in the OS, as if it is executed from a terminal.**
 
 
 **Returned type:** `string`  : The error message if any
@@ -945,10 +951,20 @@ The network skill provides new features to let agents exchange message through n
 	 
 #### **`fetch_message`**
 
-****
+**Fetch the first message from the mailbox (and remove it from the mailing box). If the mailbox is empty, it returns a nil message.**
 
 
 **Returned type:** `message`
+
+
+##### Examples: 
+``` 
+message mess <- fetch_message(); 
+loop while:has_more_message(){ 
+	message mess <- fetch_message();
+	write message.contents;
+}
+```
   
 	 
 #### **`fetch_message_from_network`**
@@ -971,10 +987,20 @@ loop while: has_more_message(){
 	 
 #### **`has_more_message`**
 
-****
+**Check whether the mailbox contains any message.**
 
 
 **Returned type:** `bool`
+
+
+##### Examples: 
+``` 
+bool mailbox_contain_messages <- has_more_message(); 
+loop while:has_more_message(){ 
+	message mess <- fetch_message();
+	write message.contents;
+}
+```
   
 	 
 #### **`join_group`**
@@ -1113,7 +1139,7 @@ This skill allows agents to be provided with actions and attributes in order to 
 	 
 #### **`executeUpdate`**
 
-****
+**Action used to execute any update query (CREATE, DROP, INSERT...) to the database (query written in SQL).**
 
 
 **Returned type:** `int`
@@ -1122,35 +1148,19 @@ This skill allows agents to be provided with actions and attributes in order to 
   	 			
 * **`params`** (map): Connection parameters 			
 * **`updateComm`** (string): SQL commands such as Create, Update, Delete, Drop with question mark 			
-* **`values`** (list): List of values that are used to replace question mark  
-	 
-#### **`getCurrentDateTime`**
+* **`values`** (list): List of values that are used to replace question mark
 
-****
-
-
-**Returned type:** `string`
-
-##### Additional facets: 
-  	 			
-* **`dateFormat`** (string): date format examples: 'yyyy-MM-dd' , 'yyyy-MM-dd HH:mm:ss'  
-	 
-#### **`getDateOffset`**
-
-****
-
-
-**Returned type:** `string`
-
-##### Additional facets: 
-  	 			
-* **`dateFormat`** (string): date format examples: 'yyyy-MM-dd' , 'yyyy-MM-dd HH:mm:ss' 			
-* **`dateStr`** (string): Start date 			
-* **`offset`** (string): number on day to increase or decrease  
+##### Examples: 
+``` 
+do executeUpdate params: PARAMS updateComm: "DROP TABLE IF EXISTS registration"; 
+do executeUpdate params: PARAMS updateComm: "INSERT INTO registration " + "VALUES(100, 'Zara', 'Ali', 18);"; 
+do executeUpdate params: PARAMS updateComm: "INSERT INTO registration " + "VALUES(?, ?, ?, ?);" values: [101, 'Mr', 'Mme', 45];
+```
+  
 	 
 #### **`insert`**
 
-****
+**Action used to insert new data in a database**
 
 
 **Returned type:** `int`
@@ -1160,11 +1170,18 @@ This skill allows agents to be provided with actions and attributes in order to 
 * **`params`** (map): Connection parameters 			
 * **`into`** (string): Table name 			
 * **`columns`** (list): List of column name of table 			
-* **`values`** (list): List of values that are used to insert into table. Columns and values must have same size  
+* **`values`** (list): List of values that are used to insert into table. Columns and values must have same size
+
+##### Examples: 
+``` 
+do insert params: PARAMS into: "registration" values: [102, 'Mahnaz', 'Fatma', 25]; 
+do insert params: PARAMS into: "registration" columns: ["id", "first", "last"] values: [103, 'Zaid tim', 'Kha'];
+```
+  
 	 
 #### **`list2Matrix`**
 
-****
+**Action that transforms the list of list of data and metadata (resulting from a query) into a matrix.**
 
 
 **Returned type:** `matrix`
@@ -1173,11 +1190,18 @@ This skill allows agents to be provided with actions and attributes in order to 
   	 			
 * **`param`** (list): Param: a list of records and metadata 			
 * **`getName`** (boolean): getType: a boolean value, optional parameter 			
-* **`getType`** (boolean): getType: a boolean value, optional parameter  
+* **`getType`** (boolean): getType: a boolean value, optional parameter
+
+##### Examples: 
+``` 
+list<list> t <- list<list> (select(PARAMS, "SELECT * FROM registration"));
+write list2Matrix(t, true, true);
+```
+  
 	 
 #### **`select`**
 
-****
+**Action used to restrieve data from a database**
 
 
 **Returned type:** `list`
@@ -1186,25 +1210,33 @@ This skill allows agents to be provided with actions and attributes in order to 
   	 			
 * **`params`** (map): Connection parameters 			
 * **`select`** (string): select string with question marks 			
-* **`values`** (list): List of values that are used to replace question marks  
+* **`values`** (list): List of values that are used to replace question marks
+
+##### Examples: 
+``` 
+list<list> t <- list<list> (select(PARAMS, "SELECT * FROM registration"));
+```
+  
 	 
 #### **`testConnection`**
 
-****
+**Action used to test the connection to a database**
 
 
 **Returned type:** `bool`
 
 ##### Additional facets: 
   	 			
-* **`params`** (map): Connection parameters  
-	 
-#### **`timeStamp`**
+* **`params`** (map): Connection parameters
 
-****
+##### Examples: 
+``` 
+if (!first(DB_Accessor).testConnection(PARAMS)) {
+			write "Connection impossible";
+			do pause;
+		}
 
-
-**Returned type:** `float`
+```
 
     	
 ----
