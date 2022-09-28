@@ -1320,29 +1320,29 @@ do end_thread;
 ```
   
 	 
-#### **`runnable_action`**
+#### **`run_thread`**
 
-****
-
-
-**Returned type:** `unknown`
-  
-	 
-#### **`start_thread`**
-
-**Start a new thread that will run the runnable_action action (continuously by default).**
+**Start a new thread that will run the 'thread_action' either once if no facets are defined, of at a fixed rate if 'every:' is defined or with a fixed delay if 'interval:' is defined.**
 
 
 **Returned type:** `bool`  : true if the thread was well created and started, false otherwise
 
 ##### Additional facets: 
   	 			
-* **`continuous`** (boolean): is the thread should run continuously or just once 			
-* **`interval`** (int): interval of time between two executions of the action
+* **`every`** (float): Rate in machine time at which this action is run. Default unit is in seconds, use explicit units to specify another, like 10 #ms. If no rate (and no interval) is specified, the action is run once. If the action takes longer than the interval to run, it it run immediately after the previous execution 			
+* **`interval`** (float): Interval -- or delay -- between two executions of the action. Default unit is in seconds, use explicit units to specify another, like 10 #ms. If no interval (and no rate) is specified, the action is run once. An interval of 0 will make the action run continuously without delays
 
 ##### Examples: 
 ``` 
-do start_thread continuous: true;
+do run_thread every: 10#ms;
 ```
+  
+	 
+#### **`thread_action`**
+
+**A virtual action, which contains what to execute in the thread. It needs to be redefined in the species that implement the `thread` skill**
+
+
+**Returned type:** `unknown`
 
 	
