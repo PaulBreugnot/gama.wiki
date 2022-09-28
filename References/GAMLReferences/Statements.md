@@ -1178,7 +1178,7 @@ Used in a switch match structure, the block prefixed by default is executed only
 #### Facets 
   
 * **`var`** (an identifier), (omissible) : the variable to be diffused. If diffused over a field, then this name will serve to identify the diffusion  
-* **`on`** (any type in [species, 31, list]): the list of agents (in general cells of a grid), or a field on which the diffusion will occur
+* **`on`** (any type in [species, field, list]): the list of agents (in general cells of a grid), or a field on which the diffusion will occur
 * `avoid_mask` (boolean): if true, the value will not be diffused in the masked cells, but will be restitute to the neighboring cells, multiplied by the proportion value (no signal lost). If false, the value will be diffused in the masked cells, but masked cells won't diffuse the value afterward (lost of signal). (default value : false)
 * `cycle_length` (int): the number of diffusion operation applied in one simulation step
 * `mask` (matrix): a matrix that masks the diffusion ( created from an image for instance). The cells corresponding to the values smaller than "-1" in the mask matrix will not diffuse, and the other will diffuse.

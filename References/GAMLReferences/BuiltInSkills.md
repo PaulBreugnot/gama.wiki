@@ -515,7 +515,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 
 ##### Additional facets: 
   	 			
-* **`message`** (24): The message to be replied 			
+* **`message`** (message): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`agree`**
@@ -527,7 +527,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 
 ##### Additional facets: 
   	 			
-* **`message`** (24): The message to be replied 			
+* **`message`** (message): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`cancel`**
@@ -539,7 +539,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 
 ##### Additional facets: 
   	 			
-* **`message`** (24): The message to be replied 			
+* **`message`** (message): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`cfp`**
@@ -551,7 +551,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 
 ##### Additional facets: 
   	 			
-* **`message`** (24): The message to be replied 			
+* **`message`** (message): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`end_conversation`**
@@ -563,7 +563,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 
 ##### Additional facets: 
   	 			
-* **`message`** (24): The message to be replied 			
+* **`message`** (message): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`failure`**
@@ -575,7 +575,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 
 ##### Additional facets: 
   	 			
-* **`message`** (24): The message to be replied 			
+* **`message`** (message): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`inform`**
@@ -587,7 +587,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 
 ##### Additional facets: 
   	 			
-* **`message`** (24): The message to be replied 			
+* **`message`** (message): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`propose`**
@@ -599,7 +599,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 
 ##### Additional facets: 
   	 			
-* **`message`** (24): The message to be replied 			
+* **`message`** (message): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`query`**
@@ -611,7 +611,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 
 ##### Additional facets: 
   	 			
-* **`message`** (24): The message to be replied 			
+* **`message`** (message): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`refuse`**
@@ -623,7 +623,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 
 ##### Additional facets: 
   	 			
-* **`message`** (24): The message to be replied 			
+* **`message`** (message): The message to be replied 			
 * **`contents`** (list): The contents of the replying message  
 	 
 #### **`reject_proposal`**
@@ -635,7 +635,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 
 ##### Additional facets: 
   	 			
-* **`message`** (24): The message to be replied 			
+* **`message`** (message): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`reply`**
@@ -647,7 +647,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 
 ##### Additional facets: 
   	 			
-* **`message`** (24): The message to be replied 			
+* **`message`** (message): The message to be replied 			
 * **`performative`** (string): The performative of the replying message 			
 * **`contents`** (list): The content of the replying message  
 	 
@@ -660,7 +660,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 
 ##### Additional facets: 
   	 			
-* **`message`** (24): The message to be replied 			
+* **`message`** (message): The message to be replied 			
 * **`contents`** (list): The content of the replying message  
 	 
 #### **`send`**
@@ -668,7 +668,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 **Starts a conversation/interaction protocol.**
 
 
-**Returned type:** `msi.gaml.extensions.fipa.FIPAMessage`
+**Returned type:** `message`
 
 ##### Additional facets: 
   	 			
@@ -682,7 +682,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 **Starts a conversation/interaction protocol.**
 
 
-**Returned type:** `msi.gaml.extensions.fipa.FIPAMessage`
+**Returned type:** `message`
 
 ##### Additional facets: 
   	 			
@@ -700,7 +700,7 @@ The fipa skill offers some primitives and built-in variables which enable agent 
 
 ##### Additional facets: 
   	 			
-* **`message`** (24): The message to be replied 			
+* **`message`** (message): The message to be replied 			
 * **`contents`** (list): The content of the replying message
     	
 ----
