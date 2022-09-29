@@ -33,37 +33,37 @@ The `gama-headless.sh` script can be found under the `headless` directory, in GA
 ### Modifying the script (a little bit)
 
 The original script looks like this : 
+```sh
+#! /bin/bash
+memory=2048m
+declare -i i	
 
-	#! /bin/bash
-	memory=2048m
-	declare -i i	
+i=0
+echo ${!i}	
 
-	i=0
-	echo ${!i}	
+for ((i=1;i<=$#;i=$i+1))
+do
+if test ${!i} = "-m"
+then
+    i=$i+1
+    memory=${!i}
+else
+    PARAM=$PARAM\ ${!i}
+    i=$i+1
+    PARAM=$PARAM\ ${!i}
+fi
+done	
 
-	for ((i=1;i<=$#;i=$i+1))
-	do
-	if test ${!i} = "-m"
-	then
-	    i=$i+1
-	    memory=${!i}
-	else
-	    PARAM=$PARAM\ ${!i}
-	    i=$i+1
-	    PARAM=$PARAM\ ${!i}
-	fi
-	done	
+echo "******************************************************************"
+echo "* GAMA version 1.7.0 V7                                          *"
+echo "* http://gama-platform.org                                       *"
+echo "* (c) 2007-2016 UMI 209 UMMISCO IRD/UPMC & Partners              *"
+echo "******************************************************************"
+passWork=.work$RANDOM	
 
-	echo "******************************************************************"
-	echo "* GAMA version 1.7.0 V7                                          *"
-	echo "* http://gama-platform.org                                       *"
-	echo "* (c) 2007-2016 UMI 209 UMMISCO IRD/UPMC & Partners              *"
-	echo "******************************************************************"
-	passWork=.work$RANDOM	
-
-	java -cp ../plugins/org.eclipse.equinox.launcher*.jar -Xms512m -Xmx$memory  -Djava.awt.headless=true org.eclipse.core.launcher.Main  -application msi.gama.headless.id4 -data $passWork $PARAM $mfull $outputFile
+java -cp ../plugins/org.eclipse.equinox.launcher*.jar -Xms512m -Xmx$memory  -Djava.awt.headless=true org.eclipse.core.launcher.Main  -application msi.gama.headless.id4 -data $passWork $PARAM $mfull $outputFile
 	rm -rf $passWork
-
+```
 
 Notice the final command of the script `rm -rf $passWork`. It is intended to remove the temporary file used during the execution of the script. For now, we should comment this commmand, in order to check the logs if an error appears: `#rm -rf $passWork`
 
@@ -74,7 +74,7 @@ Headless mode uses a XML file to describe the execution plan of a model. An exam
 
 The script looks like this :
 ** N.B. this version of the script, given as an example, is deprecated**
-
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <Experiment_plan>
 	<Simulation id="2" sourcePath="./predatorPrey/predatorPrey.gaml" finalStep="1000" experiment="predPrey">
@@ -90,7 +90,7 @@ The script looks like this :
 		</Outputs>
 	</Simulation>
 </Experiment_plan>
-
+```
 
 As you can see, you need to define 3 things in this minimal example:
 
