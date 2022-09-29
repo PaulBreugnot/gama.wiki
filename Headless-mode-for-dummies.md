@@ -33,7 +33,7 @@ The `gama-headless.sh` script can be found under the `headless` directory, in GA
 ### Modifying the script (a little bit)
 
 The original script looks like this : 
-```sh
+```bash
 #! /bin/bash
 memory=2048m
 declare -i i	
