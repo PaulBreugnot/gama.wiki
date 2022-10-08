@@ -39,7 +39,7 @@ create cluster_builder returns: clusterer;
 ### Variables
 
 	   
-* **`host`** (`-29`): Returns the agent that hosts the population of the receiver agent   
+* **`host`** (`agent`): Returns the agent that hosts the population of the receiver agent   
 * **`location`** (`point`): Returns the location of the agent   
 * **`name`** (`string`): Returns the name of the agent (not necessarily unique in its population)   
 * **`peers`** (`list`): Returns the population of agents of the same species, in the same host, minus the receiver agent   
@@ -226,7 +226,7 @@ An experiment is a declaration of the way to conduct simulations on a model. Any
 * **`rng`** (`string`): The random number generator to use for this simulation. Three different ones are at the disposal of the modeler: mersenne represents the default generator, based on the Mersenne-Twister algorithm. Very reliable; cellular is a cellular automaton based generator that should be a bit faster, but less reliable; and java invokes the standard Java generator   
 * **`rng_usage`** (`int`): Returns the number of times the random number generator of the experiment has been drawn   
 * **`seed`** (`float`): The seed of the random number generator. Each time it is set, the random number generator is reinitialized. WARNING: Setting it to zero actually means that you let GAMA choose a random seed   
-* **`simulation`** (`-27`): Contains a reference to the current simulation being run by this experiment   
+* **`simulation`** (`agent`): Contains a reference to the current simulation being run by this experiment   
 * **`simulations`** (`list`): Contains the list of currently running simulations   
 * **`warnings`** (`boolean`): The value of the preference 'Consider warnings as errors'   
 * **`workspace_path`** (`string`): Contains the absolute path to the workspace of GAMA 

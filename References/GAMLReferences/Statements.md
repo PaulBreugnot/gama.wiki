@@ -4758,11 +4758,13 @@ using topology(grid_ant) {
 #### Facets 
   
 * **`name`** (a new identifier), (omissible) : The name of the attribute
+* `<-` (any type): The initial value of the attribute. Same as init:
+* `->` (any type in [int, float, point, date]): Used to specify an expression that will be evaluated each time the attribute is accessed. Equivalent to 'function:'. This facet is incompatible with both 'init:' and 'update:' and 'on_change:' (or the equivalent final block)
 * `category` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
 * `const` (boolean): Indicates whether this attribute can be subsequently modified or not
-* `function` (any type): Used to specify an expression that will be evaluated each time the attribute is accessed. This facet is incompatible with both 'init:' and 'update:'
+* `function` (any type): Used to specify an expression that will be evaluated each time the attribute is accessed. Equivalent to '->'. This facet is incompatible with both 'init:', 'update:' and 'on_change:' (or the equivalent final block)
 * `index` (a datatype identifier): The type of the key used to retrieve the contents of this attribute
-* `init` (any type): The initial value of the attribute
+* `init` (any type): The initial value of the attribute. Same as <-
 * `of` (a datatype identifier): The type of the contents of this container attribute
 * `on_change` (any type): Provides a block of statements that will be executed whenever the value of the attribute changes
 * `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
@@ -4771,7 +4773,7 @@ using topology(grid_ant) {
  	
 #### Definition
 
-Allows to declare an attribute of a species or an experiment
+Declaration of an attribute of a species or an experiment
 
 #### Usages
 
@@ -4791,11 +4793,13 @@ Allows to declare an attribute of a species or an experiment
 #### Facets 
   
 * **`name`** (a new identifier), (omissible) : The name of the attribute
+* `<-` (any type in [int, float, point, date]): The initial value of the attribute. Same as 'init:'
+* `->` (any type in [int, float, point, date]): Used to specify an expression that will be evaluated each time the attribute is accessed. Equivalent to 'function:'. This facet is incompatible with both 'init:' and 'update:' and 'on_change:' (or the equivalent final block)
 * `among` (list): A list of constant values among which the attribute can take its value
 * `category` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
 * `const` (boolean): Indicates whether this attribute can be subsequently modified or not
-* `function` (any type in [int, float, point, date]): Used to specify an expression that will be evaluated each time the attribute is accessed. This facet is incompatible with both 'init:' and 'update:'
-* `init` (any type in [int, float, point, date]): The initial value of the attribute
+* `function` (any type in [int, float, point, date]): Used to specify an expression that will be evaluated each time the attribute is accessed. Equivalent to '->'. This facet is incompatible with both 'init:' and 'update:'
+* `init` (any type in [int, float, point, date]): The initial value of the attribute. Same as '<-'
 * `max` (any type in [int, float, point, date]): The maximum value this attribute can take. The value will be automatically clampled if it is higher.
 * `min` (any type in [int, float, point, date]): The minimum value this attribute can take. The value will be automatically clamped if it is lower.
 * `on_change` (any type): Provides a block of statements that will be executed whenever the value of the attribute changes
@@ -4806,7 +4810,7 @@ Allows to declare an attribute of a species or an experiment
  	
 #### Definition
 
-Allows to declare an attribute of a species or experiment; this type of attributes accepts min:, max: and step: facets, automatically clamping the value if it is lower than min or higher than max.
+Declaration of an attribute of a species or an experiment; this type of attributes accepts min:, max: and step: facets, automatically clamping the value if it is lower than min or higher than max.
 
 #### Usages
 
@@ -4826,12 +4830,14 @@ Allows to declare an attribute of a species or experiment; this type of attribut
 #### Facets 
   
 * **`name`** (a new identifier), (omissible) : The name of the attribute
+* `<-` (any type): The initial value of the attribute. Same as init:
+* `->` (any type in [int, float, point, date]): Used to specify an expression that will be evaluated each time the attribute is accessed. Equivalent to 'function:'. This facet is incompatible with both 'init:' and 'update:' and 'on_change:' (or the equivalent final block)
 * `among` (list): A list of constant values among which the attribute can take its value
 * `category` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
 * `const` (boolean): Indicates whether this attribute can be subsequently modified or not
 * `function` (any type): Used to specify an expression that will be evaluated each time the attribute is accessed. This facet is incompatible with both 'init:', 'update:' and 'on_change:' (or the equivalent final block)
 * `index` (a datatype identifier): The type of the index used to retrieve elements if the type of the attribute is a container type
-* `init` (any type): The initial value of the attribute
+* `init` (any type): The initial value of the attribute. Same as <-
 * `of` (a datatype identifier): The type of the elements contained in the type of this attribute if it is a container type
 * `on_change` (any type): Provides a block of statements that will be executed whenever the value of the attribute changes
 * `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
@@ -4840,7 +4846,7 @@ Allows to declare an attribute of a species or experiment; this type of attribut
  	
 #### Definition
 
-Allows to declare an attribute of a species or an experiment
+Declaration of an attribute of a species or an experiment
 
 #### Usages
 

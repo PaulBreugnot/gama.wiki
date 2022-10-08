@@ -1053,7 +1053,7 @@ do send to:"group name" contents:"I am new in this group";
 	   
 * **`agents_on`** (`list`): for each lane of the road, the list of agents for each segment   
 * **`all_agents`** (`list`): the list of agents on the road   
-* **`linked_road`** (`-199`): the linked road: the lanes of this linked road will be usable by drivers on the road   
+* **`linked_road`** (`agent`): the linked road: the lanes of this linked road will be usable by drivers on the road   
 * **`maxspeed`** (`float`): the maximal speed on the road   
 * **`num_lanes`** (`int`): the number of lanes   
 * **`num_segments`** (`int`): the number of road segments   
