@@ -271,32 +271,42 @@ add expr at: expr to: expr_container;   // Add at position expr
 * Case of a list, the expression in the facet at: should be an integer.
 
 ``` 
-list<int> workingList <- [];add 0 at: 0 to: workingList ;//workingList equals [0]add 10 at: 0 to: workingList ;//workingList equals [10,0]add 20 at: 2 to: workingList ;//workingList equals [10,0,20]add 50 to: workingList;//workingList equals [10,0,20,50]add [60,70] all: true to: workingList;//workingList equals [10,0,20,50,60,70]
+list<int> workingList <- []; 
+add 0 at: 0 to: workingList ; // workingList equals [0] 
+add 10 at: 0 to: workingList ; // workingList equals [10,0] 
+add 20 at: 2 to: workingList ; // workingList equals [10,0,20] 
+add 50 to: workingList; // workingList equals [10,0,20,50] 
+add [60,70] all: true to: workingList; // workingList equals [10,0,20,50,60,70]
 ```
 
 
 * Case of a map: As a map is basically a list of pairs key::value, we can also use the add statement on it. It is important to note that the behavior of the statement is slightly different, in particular in the use of the at facet, which denotes the key of the pair.
 
 ``` 
-map<string,string> workingMap <- [];add "val1" at: "x" to: workingMap;//workingMap equals ["x"::"val1"]
+map<string,string> workingMap <- []; 
+add "val1" at: "x" to: workingMap; // workingMap equals ["x"::"val1"]
 ```
 
 
 * If the at facet is omitted, a pair (expr_item::expr_item) will be added to the map. An important exception is the case where the expr_item is a pair: in this case the pair is added.
 
-```add "val2" to: workingMap;//workingMap equals ["x"::"val1", "val2"::"val2"]add "5"::"val4" to: workingMap; //workingMap equals ["x"::"val1", "val2"::"val2", "5"::"val4"]
+``` 
+add "val2" to: workingMap; // workingMap equals ["x"::"val1", "val2"::"val2"] 
+add "5"::"val4" to: workingMap;  // workingMap equals ["x"::"val1", "val2"::"val2", "5"::"val4"]
 ```
 
 
 * Notice that, as the key should be unique, the addition of an item at an existing position (i.e. existing key) will only modify the value associated with the given key.
 
-```add "val3" at: "x" to: workingMap;//workingMap equals ["x"::"val3", "val2"::"val2", "5"::"val4"]
+``` 
+add "val3" at: "x" to: workingMap; // workingMap equals ["x"::"val3", "val2"::"val2", "5"::"val4"]
 ```
 
 
 * On a map, the all facet will add all value of a container  in the map (so as pair val_cont::val_cont)
 
-```add ["val4","val5"] all: true at: "x" to: workingMap;//workingMap equals ["x"::"val3", "val2"::"val2", "5"::"val4","val4"::"val4","val5"::"val5"]
+``` 
+add ["val4","val5"] all: true at: "x" to: workingMap; // workingMap equals ["x"::"val3", "val2"::"val2", "5"::"val4","val4"::"val4","val5"::"val5"]
 ```
 
 
@@ -792,7 +802,7 @@ This statement cannot be used alone
 * `reverse_axes` (boolean): reverse X and Y axis (for example to get horizental bar charts
 * `series_label_position` (an identifier), takes values in: {default, none, legend, onchart, yaxis, xaxis}: Position of the Series names: default (best guess), none, legend, onchart, xaxis (for category plots) or yaxis (uses the first serie name).
 * `size` (point): the layer resize factor: {1,1} refers to the original size whereas {0.5,0.5} divides by 2 the height and the width of the layer. In case of a 3D layer, a 3D point can be used (note that {1,1} is equivalent to {1,1,0}, so a resize of a layer containing 3D objects with a 2D points will remove the elevation)
-* `style` (an identifier), takes values in: {line, whisker, area, bar, dot, step, spline, stack, 3d, ring, exploded, default}: The sub-style style, also default style for the series.
+* `style` (an identifier), takes values in: {line, area, bar, dot, step, spline, stack, 3d, ring, exploded, default}: The sub-style style, also default style for the series.
 * `tick_font` (any type in [string, font]): Tick font face. Either the name of a font face or a font. When used for a series chart, it will set the font of values on the axes, but When used with a pie, it will modify the font of messages associated to each pie section.
 * `tick_line_color` (rgb): the tick lines color
 * `title_font` (any type in [string, font]): Title font face. Either the name of a font face or a font
@@ -806,7 +816,7 @@ This statement cannot be used alone
 * `x_serie` (any type in [list, float, int]): for series charts, change the default common x serie (simulation cycle) for an other value (list or numerical).
 * `x_serie_labels` (any type in [list, float, int, a label]): change the default common x series labels (replace x value or categories) for an other value (string or numerical).
 * `x_tick_line_visible` (boolean): X tick line visible
-* `x_tick_unit` (float): the tick unit for the y-axis (distance between horyzontal lines and values on the left of the axis).
+* `x_tick_unit` (float): the tick unit for the y-axis (distance between horizontal lines and values on the left of the axis).
 * `x_tick_values_visible` (boolean): X tick values visible
 * `y_label` (string): the title for the Y axis
 * `y_log_scale` (boolean): use Log Scale for Y axis
@@ -870,8 +880,7 @@ enables to directly add an emotion of a perceived species if the perceived agent
 #### Usages
 
 * Other examples of use: 
-```
- 
+``` 
 conscious_contagion emotion_detected:fear emotion_created:fearConfirmed; 
 conscious_contagion emotion_detected:fear emotion_created:fearConfirmed charisma: 0.5 receptivity: 0.5;
 ``` 
@@ -962,8 +971,7 @@ enables to add or remove mantal states depending on the emotions of the agent, a
 #### Usages
 
 * Other examples of use: 
-```
- 
+``` 
 coping emotion: new_emotion("fear") when: flip(0.5) new_desire: new_predicate("test");
 ``` 
   
@@ -1088,7 +1096,7 @@ create species: a_species number: an_int;
 * `marker` (boolean): marker visible or not
 * `marker_shape` (an identifier), takes values in: {marker_empty, marker_square, marker_circle, marker_up_triangle, marker_diamond, marker_hor_rectangle, marker_down_triangle, marker_hor_ellipse, marker_right_triangle, marker_vert_rectangle, marker_left_triangle}: Shape of the marker
 * `marker_size` (float): Size in pixels of the marker
-* `style` (an identifier), takes values in: {line, whisker, area, bar, dot, step, spline, stack, 3d, ring, exploded}: Style for the serie (if not the default one sepecified on chart statement)
+* `style` (an identifier), takes values in: {line, area, bar, dot, step, spline, stack, 3d, ring, exploded}: Style for the serie (if not the default one sepecified on chart statement)
 * `thickness` (float): The thickness of the lines to draw
 * `use_second_y_axis` (boolean): Use second y axis for this serie
 * `x_err_values` (any type in [float, list]): the X Error bar values to display. Has to be a List. Each element can be a number or a list with two values (low and high value)
@@ -1125,7 +1133,7 @@ This statement allows to describe the values that will be displayed on the chart
 * `marker` (boolean): marker visible or not
 * `marker_shape` (an identifier), takes values in: {marker_empty, marker_square, marker_circle, marker_up_triangle, marker_diamond, marker_hor_rectangle, marker_down_triangle, marker_hor_ellipse, marker_right_triangle, marker_vert_rectangle, marker_left_triangle}: Shape of the marker. Same one for all series.
 * `marker_size` (list): the marker sizes to display. Can be a list of numbers (same size for each marker of the series) or a list of list (different sizes by point)
-* `style` (an identifier), takes values in: {line, whisker, area, bar, dot, step, spline, stack, 3d, ring, exploded}: Style for the serie (if not the default one sepecified on chart statement)
+* `style` (an identifier), takes values in: {line, area, bar, dot, step, spline, stack, 3d, ring, exploded}: Style for the serie (if not the default one sepecified on chart statement)
 * `thickness` (float): The thickness of the lines to draw
 * `use_second_y_axis` (boolean): Use second y axis for this serie
 * `x_err_values` (list): the X Error bar values to display. Has to be a List. Each element can be a number or a list with two values (low and high value)
@@ -1603,8 +1611,7 @@ enables to make conscious or unconscious emotional contagion
 #### Usages
 
 * Other examples of use: 
-```
- 
+``` 
 emotional_contagion emotion_detected:fearConfirmed; 
 emotional_contagion emotion_detected:fear emotion_created:fearConfirmed; 
 emotional_contagion emotion_detected:fear emotion_created:fearConfirmed charisma: 0.5 receptivity: 0.5;
@@ -1640,8 +1647,7 @@ apply a sanction if the norm specified is violated, or a reward if the norm is a
 #### Usages
 
 * Other examples of use: 
-```
- 
+``` 
 focus var:speed; //where speed is a variable from a species that is being perceived
 ``` 
   
@@ -2011,8 +2017,7 @@ enables to directly add a belief from the variable of a perceived species.
 #### Usages
 
 * Other examples of use: 
-```
- 
+``` 
 focus var:speed /*where speed is a variable from a species that is being perceived*/
 ``` 
   
@@ -2302,14 +2307,16 @@ if true {
 } 
 else { 
 	valTrue <- "false"; 
-}//valTrue equals "true" 
+} 
+ // valTrue equals "true" 
 string valFalse <- ""; 
 if false { 
 	valFalse <- "true"; 
 } 
 else { 
 	valFalse <- "false"; 
-}//valFalse equals "false"
+} 
+ // valFalse equals "false"
 ```
 
 
@@ -2467,8 +2474,7 @@ enables to add a desire or a belief or to remove a belief, a desire or an intent
 #### Usages
 
 * Other examples of use: 
-```
- 
+``` 
 rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("test");
 ``` 
   
@@ -3265,22 +3271,29 @@ put all: expr in: expr_container;
 
 * In the case of a list, the position should be an integer in the bound of the list. The facet all: is used to replace all the elements of the list by the given value.
 
-```list<int> 
-putList <- [1,2,3,4,5]; //putList equals [1,2,3,4,5]put -10 at: 1 in: putList;//putList equals [1,-10,3,4,5]put 10 all: true in: putList;//putList equals [10,10,10,10,10]
+``` 
+list<int>putList <- [1,2,3,4,5];  // putList equals [1,2,3,4,5] 
+put -10 at: 1 in: putList; // putList equals [1,-10,3,4,5] 
+put 10 all: true in: putList; // putList equals [10,10,10,10,10]
 ```
 
 
 * In the case of a matrix, the position should be a point in the bound of the matrix. The facet all: is used to replace all the elements of the matrix by the given value.
 
-```matrix<int> 
-putMatrix <- matrix([[0,1],[2,3]]); //putMatrix equals matrix([[0,1],[2,3]])put -10 at: {1,1} in: putMatrix;//putMatrix equals matrix([[0,1],[2,-10]])put 10 all: true in: putMatrix;//putMatrix equals matrix([[10,10],[10,10]])
+``` 
+matrix<int>putMatrix <- matrix([[0,1],[2,3]]);  // putMatrix equals matrix([[0,1],[2,3]]) 
+put -10 at: {1,1} in: putMatrix; // putMatrix equals matrix([[0,1],[2,-10]]) 
+put 10 all: true in: putMatrix; // putMatrix equals matrix([[10,10],[10,10]])
 ```
 
 
 * In the case of a map, the position should be one of the key values of the map. Notice that if the given key value does not exist in the map, the given pair key::value will be added to the map. The facet all is used to replace the value of all the pairs of the map.
 
-```map<string,int> 
-putMap <- ["x"::4,"y"::7]; //putMap equals ["x"::4,"y"::7]put -10 key: "y" in: putMap;//putMap equals ["x"::4,"y"::-10]put -20 key: "z" in: putMap;//putMap equals ["x"::4,"y"::-10, "z"::-20]put -30 all: true in: putMap;//putMap equals ["x"::-30,"y"::-30, "z"::-30]
+``` 
+map<string,int>putMap <- ["x"::4,"y"::7];  // putMap equals ["x"::4,"y"::7] 
+put -10 key: "y" in: putMap; // putMap equals ["x"::4,"y"::-10] 
+put -20 key: "z" in: putMap; // putMap equals ["x"::4,"y"::-10, "z"::-20] 
+put -30 all: true in: putMap; // putMap equals ["x"::-30,"y"::-30, "z"::-30]
 ```
 
 
@@ -3465,21 +3478,29 @@ remove all: expr from: expr_container;
 * In the case of list, the facet `item:` is used to remove the first occurence of a given expression, whereas `all` is used to remove all the occurrences of the given expression.
 
 ``` 
-list<int> removeList <- [3,2,1,2,3];remove 2 from: removeList;//removeList equals [3,1,2,3]remove 3 all: true from: removeList;//removeList equals [1,2]remove index: 1 from: removeList;//removeList equals [1]
+list<int> removeList <- [3,2,1,2,3]; 
+remove 2 from: removeList; // removeList equals [3,1,2,3] 
+remove 3 all: true from: removeList; // removeList equals [1,2] 
+remove index: 1 from: removeList; // removeList equals [1]
 ```
 
 
 * In the case of map, the facet `key:` is used to remove the pair identified by the given key.
 
 ``` 
-map<string,int> removeMap <- ["x"::5, "y"::7, "z"::7];remove key: "x" from: removeMap;//removeMap equals ["y"::7, "z"::7]remove 7 all: true from: removeMap;//removeMap equals map([])
+map<string,int> removeMap <- ["x"::5, "y"::7, "z"::7]; 
+remove key: "x" from: removeMap; // removeMap equals ["y"::7, "z"::7] 
+remove 7 all: true from: removeMap; // removeMap equals map([])
 ```
 
 
 * In addition, a map a be managed as a list with pair key as index. Given that, facets item:, all: and index: can be used in the same way:
 
 ``` 
-map<string,int> removeMapList <- ["x"::5, "y"::7, "z"::7, "t"::5];remove 7 from: removeMapList;//removeMapList equals ["x"::5, "z"::7, "t"::5]remove [5,7] all: true from: removeMapList;//removeMapList equals ["t"::5]remove index: "t" from: removeMapList;//removeMapList equals map([])
+map<string,int> removeMapList <- ["x"::5, "y"::7, "z"::7, "t"::5]; 
+remove 7 from: removeMapList; // removeMapList equals ["x"::5, "z"::7, "t"::5] 
+remove [5,7] all: true from: removeMapList; // removeMapList equals ["t"::5] 
+remove index: "t" from: removeMapList; // removeMapList equals map([])
 ```
 
 
@@ -3910,8 +3931,7 @@ Allows an agent, the sender agent (that can be the [Sections161#global world age
 #### Usages
 
 * Other examples of use: 
-```
- 
+``` 
 ask receiver_agent(s) { 
      // [statements] 
 }
@@ -3983,8 +4003,7 @@ enables to directly add a social link from a perceived agent.
 #### Usages
 
 * Other examples of use: 
-```
- 
+``` 
 do socialize;
 ``` 
   
@@ -4022,8 +4041,7 @@ Solves all equations which matched the given name, with all systems of agents th
 #### Usages
 
 * Other examples of use: 
-```
- 
+``` 
 solve SIR method: #rk4 step:0.001;
 ``` 
   
@@ -4560,8 +4578,7 @@ enables to directly copy an emotion present in the perceived species.
 #### Usages
 
 * Other examples of use: 
-```
- 
+``` 
 unconscious_contagion emotion:fearConfirmed;  
 unconscious_contagion emotion:fearConfirmed charisma: 0.5 receptivity: 0.5;
 ``` 
@@ -4659,8 +4676,7 @@ It allows to let the user define the value of a variable.
 #### Usages
 
 * Other examples of use: 
-```
- 
+``` 
 user_panel "Advanced Control" { 
 	user_input "Location" returns: loc type: point <- {0,0}; 
 	create cells number: 10 with: [location::loc]; 
