@@ -411,9 +411,9 @@ float var1 <- beta_index(graphEpidemio); // var1 equals the beta index of the gr
 #### Possible uses: 
   * `date` **`between`** `date` --->  `bool`
   * **`between`** (`date` , `date`) --->  `bool`
+  * **`between`** (`any expression`, `date`, `date`) --->  `bool`
   * **`between`** (`int`, `int`, `int`) --->  `bool`
   * **`between`** (`float`, `float`, `float`) --->  `bool`
-  * **`between`** (`any expression`, `date`, `date`) --->  `bool`
   * **`between`** (`date`, `date`, `date`) --->  `bool` 
 
 #### Result: 
@@ -672,13 +672,13 @@ geometry var2 <- box(10, 5 , 5); // var2 equals a geometry as a rectangle with w
   * **`brewer_colors`** (`string` , `int`) --->  `list<rgb>` 
 
 #### Result: 
-Build a list of colors of a given type (see website http://colorbrewer2.org/). The list of palettes can be obtained by calling brewer_palettes. This list can be safely modified afterwards (adding or removing colors)
 Build a list of colors of a given type (see website http://colorbrewer2.org/) with a given number of classes
+Build a list of colors of a given type (see website http://colorbrewer2.org/). The list of palettes can be obtained by calling brewer_palettes. This list can be safely modified afterwards (adding or removing colors)
 
 #### Examples: 
 ``` 
-list<rgb> var0 <- list<rgb> colors <- brewer_colors("OrRd");; // var0 equals a list of 6 blue colors 
-list<rgb> var1 <- list<rgb> colors <- brewer_colors("Pastel1", 5);; // var1 equals a list of 5 sequential colors in the palette named 'Pastel1'. The list of palettes can be obtained by calling brewer_palettes
+list<rgb> var0 <- list<rgb> colors <- brewer_colors("Pastel1", 5);; // var0 equals a list of 5 sequential colors in the palette named 'Pastel1'. The list of palettes can be obtained by calling brewer_palettes 
+list<rgb> var1 <- list<rgb> colors <- brewer_colors("OrRd");; // var1 equals a list of 6 blue colors
 ```
       
 
@@ -699,13 +699,13 @@ list<rgb> var1 <- list<rgb> colors <- brewer_colors("Pastel1", 5);; // var1 equa
   * **`brewer_palettes`** (`int` , `int`) --->  `list<string>` 
 
 #### Result: 
-returns the list a palette with a given min number of classes)
 returns the list a palette with a given min number of classes and max number of classes)
+returns the list a palette with a given min number of classes)
 
 #### Examples: 
 ``` 
-list<string> var0 <- list<string> palettes <- brewer_palettes(3);; // var0 equals a list of palettes that are composed of a min of 3 colors 
-list<string> var1 <- list<string> palettes <- brewer_palettes(5,10);; // var1 equals a list of palettes that are composed of a min of 5 colors and a max of 10 colors
+list<string> var0 <- list<string> palettes <- brewer_palettes(5,10);; // var0 equals a list of palettes that are composed of a min of 5 colors and a max of 10 colors 
+list<string> var1 <- list<string> palettes <- brewer_palettes(3);; // var1 equals a list of palettes that are composed of a min of 3 colors
 ```
       
 
@@ -1059,18 +1059,18 @@ list<point> var0 <- geom1 closest_points_with(geom2); // var0 equals [pt1, pt2] 
   * **`closest_to`** (`container<unknown,geometry>`, `geometry`, `int`) --->  `list<geometry>` 
 
 #### Result: 
-An agent or a geometry among the left-operand list of agents, species or meta-population (addition of species), the closest to the operand (casted as a geometry).
-The N agents or geometries among the left-operand list of agents, species or meta-population (addition of species), that are the closest to the operand (casted as a geometry).  
+The N agents or geometries among the left-operand list of agents, species or meta-population (addition of species), that are the closest to the operand (casted as a geometry).
+An agent or a geometry among the left-operand list of agents, species or meta-population (addition of species), the closest to the operand (casted as a geometry).  
 
 #### Comment: 
 the distance is computed in the topology of the calling agent (the agent in which this operator is used), with the distance algorithm specific to the topology.the distance is computed in the topology of the calling agent (the agent in which this operator is used), with the distance algorithm specific to the topology.
 
 #### Examples: 
 ``` 
-geometry var0 <- [ag1, ag2, ag3] closest_to(self); // var0 equals return the closest agent among ag1, ag2 and ag3 to the agent applying the operator. 
-(species1 + species2) closest_to self 
-list<geometry> var2 <- [ag1, ag2, ag3] closest_to(self, 2); // var2 equals return the 2 closest agents among ag1, ag2 and ag3 to the agent applying the operator. 
-(species1 + species2) closest_to (self, 5)
+list<geometry> var0 <- [ag1, ag2, ag3] closest_to(self, 2); // var0 equals return the 2 closest agents among ag1, ag2 and ag3 to the agent applying the operator. 
+(species1 + species2) closest_to (self, 5) 
+geometry var2 <- [ag1, ag2, ag3] closest_to(self); // var2 equals return the closest agent among ag1, ag2 and ag3 to the agent applying the operator. 
+(species1 + species2) closest_to self
 ```
       
 
@@ -1198,8 +1198,8 @@ the center of the cone is by default the location of the current agent in which 
 
 #### Examples: 
 ``` 
-geometry var0 <- cone(0, 45); // var0 equals a geometry as a cone with min angle is 0 and max angle is 45. 
-geometry var1 <- cone({0, 45}); // var1 equals a geometry as a cone with min angle is 0 and max angle is 45.
+geometry var0 <- cone({0, 45}); // var0 equals a geometry as a cone with min angle is 0 and max angle is 45. 
+geometry var1 <- cone(0, 45); // var1 equals a geometry as a cone with min angle is 0 and max angle is 45.
 ```
       
 
@@ -1250,15 +1250,15 @@ geometry var0 <- cone3D(10.0,5.0); // var0 equals a geometry as a cone with a ba
   * **`connected_components_of`** (`graph` , `bool`) --->  `list<list>` 
 
 #### Result: 
-returns the connected components of a graph, i.e. the list of all edges (if the boolean is true) or vertices (if the boolean is false) that are in the connected components. 
-returns the connected components of a graph, i.e. the list of all vertices that are in the maximally connected component together with the specified vertex.
+returns the connected components of a graph, i.e. the list of all vertices that are in the maximally connected component together with the specified vertex. 
+returns the connected components of a graph, i.e. the list of all edges (if the boolean is true) or vertices (if the boolean is false) that are in the connected components.
 
 #### Examples: 
 ``` 
-graph my_graph2 <- graph([]); 
-list<list> var1 <- connected_components_of (my_graph2, true); // var1 equals the list of all the components as list 
 graph my_graph <- graph([]); 
-list<list> var3 <- connected_components_of (my_graph); // var3 equals the list of all the components as list
+list<list> var1 <- connected_components_of (my_graph); // var1 equals the list of all the components as list 
+graph my_graph2 <- graph([]); 
+list<list> var3 <- connected_components_of (my_graph2, true); // var3 equals the list of all the components as list
 ```
       
 
@@ -1599,8 +1599,8 @@ returns a copy of the operand.
 ### `copy_between`
 
 #### Possible uses: 
-  * **`copy_between`** (`string`, `int`, `int`) --->  `string`
-  * **`copy_between`** (`list`, `int`, `int`) --->  `list` 
+  * **`copy_between`** (`list`, `int`, `int`) --->  `list`
+  * **`copy_between`** (`string`, `int`, `int`) --->  `string` 
 
 #### Result: 
 Returns a copy of the first operand between the indexes determined by the second (inclusive) and third operands (exclusive)
@@ -1612,8 +1612,8 @@ Returns a copy of the first operand between the indexes determined by the second
 
 #### Examples: 
 ``` 
-string var0 <- copy_between("abcabcabc", 2,6); // var0 equals "cabc" 
-list var1 <-  copy_between ([4, 1, 6, 9 ,7], 1, 3); // var1 equals [1, 6]
+list var0 <-  copy_between ([4, 1, 6, 9 ,7], 1, 3); // var0 equals [1, 6] 
+string var1 <- copy_between("abcabcabc", 2,6); // var1 equals "cabc"
 ```
   
     	
@@ -1896,8 +1896,8 @@ A cross, which radius is equal to the first operand (and eventually the width of
 
 #### Examples: 
 ``` 
-geometry var0 <- cross(10); // var0 equals a geometry as a cross of radius 10 
-geometry var1 <- cross(10,2); // var1 equals a geometry as a cross of radius 10, and with a width of 2 for the lines 
+geometry var0 <- cross(10,2); // var0 equals a geometry as a cross of radius 10, and with a width of 2 for the lines  
+geometry var1 <- cross(10); // var1 equals a geometry as a cross of radius 10
 ```
       
 
@@ -2001,17 +2001,17 @@ geometry var0 <- {8.35,47.22} CRS_transform("EPSG:4326","EPSG:4326"); // var0 eq
 ``` 
 
     
-  * returns the geometry corresponding to the transformation of the given geometry by the current CRS (Coordinate Reference System), the one corresponding to the world's agent one 
-  
-``` 
-geometry var1 <- CRS_transform(shape); // var1 equals a geometry corresponding to the agent geometry transformed into the current CRS
-``` 
-
-    
   * returns the geometry corresponding to the transformation of the given geometry by the left operand CRS (Coordinate Reference System) 
   
 ``` 
-geometry var2 <- shape CRS_transform("EPSG:4326"); // var2 equals a geometry corresponding to the agent geometry transformed into the EPSG:4326 CRS
+geometry var1 <- shape CRS_transform("EPSG:4326"); // var1 equals a geometry corresponding to the agent geometry transformed into the EPSG:4326 CRS
+``` 
+
+    
+  * returns the geometry corresponding to the transformation of the given geometry by the current CRS (Coordinate Reference System), the one corresponding to the world's agent one 
+  
+``` 
+geometry var2 <- CRS_transform(shape); // var2 equals a geometry corresponding to the agent geometry transformed into the current CRS
 ``` 
 
 
@@ -2155,15 +2155,15 @@ geometry var0 <- cube(10); // var0 equals a geometry as a square of side size 10
 ### `curve`
 
 #### Possible uses: 
-  * **`curve`** (`point`, `point`, `float`) --->  `geometry`
   * **`curve`** (`point`, `point`, `point`) --->  `geometry`
+  * **`curve`** (`point`, `point`, `float`) --->  `geometry`
   * **`curve`** (`point`, `point`, `point`, `int`) --->  `geometry`
-  * **`curve`** (`point`, `point`, `float`, `bool`) --->  `geometry`
   * **`curve`** (`point`, `point`, `point`, `point`) --->  `geometry`
+  * **`curve`** (`point`, `point`, `float`, `bool`) --->  `geometry`
   * **`curve`** (`point`, `point`, `float`, `float`) --->  `geometry`
   * **`curve`** (`point`, `point`, `float`, `bool`, `int`) --->  `geometry`
-  * **`curve`** (`point`, `point`, `point`, `point`, `int`) --->  `geometry`
   * **`curve`** (`point`, `point`, `float`, `int`, `float`) --->  `geometry`
+  * **`curve`** (`point`, `point`, `point`, `point`, `int`) --->  `geometry`
   * **`curve`** (`point`, `point`, `float`, `int`, `float`, `float`) --->  `geometry`
   * **`curve`** (`point`, `point`, `float`, `bool`, `int`, `float`) --->  `geometry` 
 
@@ -2179,73 +2179,73 @@ geometry var0 <- curve({0,0}, {0,10}, {10,10}, 20); // var0 equals a quadratic B
 ``` 
 
     
-  * When used with 2 points, a float coefficient, a boolean, and an integer number of points, it computes a cubic Bezier curve geometry built from the two given points with the given coefficient for the radius and composed of the given number of points - the boolean is used to specified if it is the right side. 
-  
-``` 
-geometry var1 <- curve({0,0},{10,10}, 0.5, false, 100); // var1 equals a cubic Bezier curve geometry composed of 100 points from p0 to p1 at the right side.
-``` 
-
-    
-  * When used with 2 points, a float coefficient and a boolean, it computes a cubic Bezier curve geometry built from the two given points with the given coefficient for the radius and composed of 10 points. The last boolean is used to specified if it is the right side. 
-  
-``` 
-geometry var2 <- curve({0,0},{10,10}, 0.5, false); // var2 equals a cubic Bezier curve geometry composed of 10 points from p0 to p1 at the left side.
-``` 
-
-    
-  * When used with 2 points and a float coefficient, it computes a cubic Bezier curve geometry built from the two given points with the given coefficient for the radius and composed of 10 points. 
-  
-``` 
-geometry var3 <- curve({0,0},{10,10}, 0.5); // var3 equals a cubic Bezier curve geometry composed of 10 points from p0 to p1.
-``` 
-
-    
-  * When used with 4 points and an integer number of  points, it computes a cubic Bezier curve geometry built from the four given points composed of a given number of points. If the number of points is  lower than 2, it returns nil. 
-  
-``` 
-geometry var4 <- curve({0,0}, {0,10}, {10,10}); // var4 equals a cubic Bezier curve geometry composed of 10 points from p0 to p3.
-``` 
-
-    
   * When used with 2 points, a float coefficient, a boolean, an integer number of points, a float proportion, and a float angle, it computes a cubic Bezier curve geometry built from the two given points with the given coefficient for the radius and composed of the given number of points, considering the given inflection point (between 0.0 and 1.0 - default 0.5), and the given rotation angle (90 = along the z axis). 
   
 ``` 
-geometry var5 <- curve({0,0},{10,10}, 0.5, 100, 0.8, 90); // var5 equals a cubic Bezier curve geometry composed of 100 points from p0 to p1 at the right side.
+geometry var1 <- curve({0,0},{10,10}, 0.5, 100, 0.8, 90); // var1 equals a cubic Bezier curve geometry composed of 100 points from p0 to p1 at the right side.
 ``` 
 
     
-  * When used with 2 points, a float coefficient, a boolean, an integer number of points, and a float proportion, it computes a cubic Bezier curve geometry built from the two given points with the given coefficient for the radius and composed of the given number of points - the boolean is used to specified if it is the right side and the last value to indicate where is the inflection point (between 0.0 and 1.0 - default 0.5). 
+  * When used with 2 points, a float coefficient, a boolean, and an integer number of points, it computes a cubic Bezier curve geometry built from the two given points with the given coefficient for the radius and composed of the given number of points - the boolean is used to specified if it is the right side. 
   
 ``` 
-geometry var6 <- curve({0,0},{10,10}, 0.5, false, 100, 0.8); // var6 equals a cubic Bezier curve geometry composed of 100 points from p0 to p1 at the right side.
-``` 
-
-    
-  * When used with 4 points, it computes, it computes a cubic Bezier curve geometry built from the four given points and composed of 10 points.  
-  
-``` 
-geometry var7 <- curve({0,0}, {0,10}, {10,10}); // var7 equals a cubic Bezier curve geometry composed of 10 points from p0 to p3.
-``` 
-
-    
-  * When used with 2 points, a float coefficient, and a float angle, it computes a cubic Bezier curve geometry built from the two given points with the given coefficient for the radius considering the given rotation angle (90 = along the z axis). 
-  
-``` 
-geometry var8 <- curve({0,0},{10,10}, 0.5, 90); // var8 equals a cubic Bezier curve geometry composed of 100 points from p0 to p1 at the right side.
-``` 
-
-    
-  * When used with 2 points, a float coefficient, a boolean, an integer number of points, and a float angle, it computes a cubic Bezier curve geometry built from the two given points with the given coefficient for the radius and composed of the given number of points, considering the given rotation angle (90 = along the z axis). 
-  
-``` 
-geometry var9 <- curve({0,0},{10,10}, 0.5, 100, 90); // var9 equals a cubic Bezier curve geometry composed of 100 points from p0 to p1 at the right side.
+geometry var2 <- curve({0,0},{10,10}, 0.5, false, 100); // var2 equals a cubic Bezier curve geometry composed of 100 points from p0 to p1 at the right side.
 ``` 
 
     
   * When used with 3 points, it computes a quadratic Bezier curve geometry built from the three given points and composed of 10 points. 
   
 ``` 
-geometry var10 <- curve({0,0}, {0,10}, {10,10}); // var10 equals a quadratic Bezier curve geometry composed of 10 points from p0 to p2.
+geometry var3 <- curve({0,0}, {0,10}, {10,10}); // var3 equals a quadratic Bezier curve geometry composed of 10 points from p0 to p2.
+``` 
+
+    
+  * When used with 2 points, a float coefficient, a boolean, an integer number of points, and a float proportion, it computes a cubic Bezier curve geometry built from the two given points with the given coefficient for the radius and composed of the given number of points - the boolean is used to specified if it is the right side and the last value to indicate where is the inflection point (between 0.0 and 1.0 - default 0.5). 
+  
+``` 
+geometry var4 <- curve({0,0},{10,10}, 0.5, false, 100, 0.8); // var4 equals a cubic Bezier curve geometry composed of 100 points from p0 to p1 at the right side.
+``` 
+
+    
+  * When used with 4 points, it computes, it computes a cubic Bezier curve geometry built from the four given points and composed of 10 points.  
+  
+``` 
+geometry var5 <- curve({0,0}, {0,10}, {10,10}); // var5 equals a cubic Bezier curve geometry composed of 10 points from p0 to p3.
+``` 
+
+    
+  * When used with 2 points, a float coefficient, a boolean, an integer number of points, and a float angle, it computes a cubic Bezier curve geometry built from the two given points with the given coefficient for the radius and composed of the given number of points, considering the given rotation angle (90 = along the z axis). 
+  
+``` 
+geometry var6 <- curve({0,0},{10,10}, 0.5, 100, 90); // var6 equals a cubic Bezier curve geometry composed of 100 points from p0 to p1 at the right side.
+``` 
+
+    
+  * When used with 2 points, a float coefficient and a boolean, it computes a cubic Bezier curve geometry built from the two given points with the given coefficient for the radius and composed of 10 points. The last boolean is used to specified if it is the right side. 
+  
+``` 
+geometry var7 <- curve({0,0},{10,10}, 0.5, false); // var7 equals a cubic Bezier curve geometry composed of 10 points from p0 to p1 at the left side.
+``` 
+
+    
+  * When used with 2 points and a float coefficient, it computes a cubic Bezier curve geometry built from the two given points with the given coefficient for the radius and composed of 10 points. 
+  
+``` 
+geometry var8 <- curve({0,0},{10,10}, 0.5); // var8 equals a cubic Bezier curve geometry composed of 10 points from p0 to p1.
+``` 
+
+    
+  * When used with 2 points, a float coefficient, and a float angle, it computes a cubic Bezier curve geometry built from the two given points with the given coefficient for the radius considering the given rotation angle (90 = along the z axis). 
+  
+``` 
+geometry var9 <- curve({0,0},{10,10}, 0.5, 90); // var9 equals a cubic Bezier curve geometry composed of 100 points from p0 to p1 at the right side.
+``` 
+
+    
+  * When used with 4 points and an integer number of  points, it computes a cubic Bezier curve geometry built from the four given points composed of a given number of points. If the number of points is  lower than 2, it returns nil. 
+  
+``` 
+geometry var10 <- curve({0,0}, {0,10}, {10,10}); // var10 equals a cubic Bezier curve geometry composed of 10 points from p0 to p3.
 ``` 
 
     
