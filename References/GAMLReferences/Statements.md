@@ -7,13 +7,13 @@
 ----
 
 ## Table of Contents
-[=](#=), [abort](#reflex), [action](#action), [add](#add), [agents](#agents), [annealing](#annealing), [ask](#ask), [aspect](#aspect), [assert](#assert), [benchmark](#benchmark), [betad](#betad), [break](#break), [browse](#inspect), [camera](#camera), [capture](#capture), [catch](#catch), [chart](#chart), [conscious_contagion](#conscious_contagion), [continue](#continue), [coping](#coping), [create](#create), [data](#data), [datalist](#datalist), [default](#default), [diffuse](#diffuse), [diffusion](#diffuse), [display](#display), [display_grid](#display_grid), [display_population](#display_population), [do](#do), [draw](#draw), [else](#else), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [enter](#enter), [equation](#equation), [error](#error), [event](#event), [exhaustive](#exhaustive), [exit](#exit), [experiment](#experiment), [explicit](#explicit), [focus](#focus), [focus_on](#focus_on), [generate](#generate), [genetic](#genetic), [global](#species), [graphics](#graphics), [grid](#species), [highlight](#highlight), [hill_climbing](#hill_climbing), [if](#if), [image](#image), [init](#reflex), [inspect](#inspect), [invoke](#do), [law](#law), [layout](#layout), [let](#let), [light](#light), [loop](#loop), [match](#match), [match_between](#match), [match_one](#match), [match_regex](#match), [mesh](#mesh), [migrate](#migrate), [monitor](#monitor), [morris](#morris), [norm](#norm), [output](#output), [output_file](#output_file), [overlay](#overlay), [parameter](#parameter), [perceive](#perceive), [permanent](#permanent), [plan](#plan), [pso](#pso), [put](#put), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [release](#release), [remove](#remove), [return](#return), [rotation](#rotation), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [save](#save), [set](#set), [setup](#setup), [simulate](#simulate), [sobol](#sobol), [socialize](#socialize), [solve](#solve), [species](#species), [start_simulation](#start_simulation), [state](#state), [status](#status), [stochanalyse](#stochanalyse), [switch](#switch), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [user_command](#user_command), [user_init](#user_init), [user_input](#user_input), [user_panel](#user_panel), [using](#using), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), [warn](#warn), [write](#write), 
+[=](#=), [abort](#reflex), [action](#action), [add](#add), [agents](#agents), [annealing](#annealing), [ask](#ask), [aspect](#aspect), [assert](#assert), [benchmark](#benchmark), [betad](#betad), [break](#break), [browse](#inspect), [camera](#camera), [capture](#capture), [catch](#catch), [chart](#chart), [conscious_contagion](#conscious_contagion), [continue](#continue), [coping](#coping), [create](#create), [data](#data), [datalist](#datalist), [default](#default), [diffuse](#diffuse), [diffusion](#diffuse), [display](#display), [display_grid](#display_grid), [display_population](#display_population), [do](#do), [draw](#draw), [else](#else), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [enter](#enter), [equation](#equation), [error](#error), [event](#event), [exit](#exit), [experiment](#experiment), [exploration](#exploration), [focus](#focus), [focus_on](#focus_on), [generate](#generate), [genetic](#genetic), [global](#species), [graphics](#graphics), [grid](#species), [highlight](#highlight), [hill_climbing](#hill_climbing), [if](#if), [image](#image), [init](#reflex), [inspect](#inspect), [invoke](#do), [law](#law), [layout](#layout), [let](#let), [light](#light), [loop](#loop), [match](#match), [match_between](#match), [match_one](#match), [match_regex](#match), [mesh](#mesh), [migrate](#migrate), [monitor](#monitor), [morris](#morris), [norm](#norm), [output](#output), [output_file](#output_file), [overlay](#overlay), [parameter](#parameter), [perceive](#perceive), [permanent](#permanent), [plan](#plan), [pso](#pso), [put](#put), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [release](#release), [remove](#remove), [return](#return), [rotation](#rotation), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [save](#save), [set](#set), [setup](#setup), [simulate](#simulate), [sobol](#sobol), [socialize](#socialize), [solve](#solve), [species](#species), [start_simulation](#start_simulation), [state](#state), [status](#status), [stochanalyse](#stochanalyse), [switch](#switch), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [user_command](#user_command), [user_init](#user_init), [user_input](#user_input), [user_panel](#user_panel), [using](#using), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), [warn](#warn), [write](#write), 
 
 
 ## Statements by kinds
 
 * **Batch method**
-  * [annealing](#annealing), [betad](#betad), [exhaustive](#exhaustive), [explicit](#explicit), [genetic](#genetic), [hill_climbing](#hill_climbing), [morris](#morris), [pso](#pso), [reactive_tabu](#reactive_tabu), [sobol](#sobol), [stochanalyse](#stochanalyse), [tabu](#tabu), 
+  * [annealing](#annealing), [betad](#betad), [exploration](#exploration), [genetic](#genetic), [hill_climbing](#hill_climbing), [morris](#morris), [pso](#pso), [reactive_tabu](#reactive_tabu), [sobol](#sobol), [stochanalyse](#stochanalyse), [tabu](#tabu), 
 * **Behavior**
   * [abort](#reflex), [aspect](#aspect), [coping](#coping), [init](#reflex), [norm](#norm), [plan](#plan), [reflex](#reflex), [rule](#rule), [sanction](#sanction), [state](#state), [task](#task), [test](#test), [user_init](#user_init), [user_panel](#user_panel), 
 * **Experiment**
@@ -45,7 +45,7 @@
 * **Environment**
   * [species](#species), 
 * **Experiment**
-  * [action](#action), [annealing](#annealing), [betad](#betad), [exhaustive](#exhaustive), [explicit](#explicit), [genetic](#genetic), [hill_climbing](#hill_climbing), [morris](#morris), [output](#output), [parameter](#parameter), [permanent](#permanent), [pso](#pso), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [rule](#rule), [setup](#setup), [simulate](#simulate), [sobol](#sobol), [state](#state), [stochanalyse](#stochanalyse), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
+  * [action](#action), [annealing](#annealing), [betad](#betad), [exploration](#exploration), [genetic](#genetic), [hill_climbing](#hill_climbing), [morris](#morris), [output](#output), [parameter](#parameter), [permanent](#permanent), [pso](#pso), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [rule](#rule), [setup](#setup), [simulate](#simulate), [sobol](#sobol), [state](#state), [stochanalyse](#stochanalyse), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
 * **Layer**
   * [add](#add), [ask](#ask), [benchmark](#benchmark), [draw](#draw), [error](#error), [focus_on](#focus_on), [highlight](#highlight), [if](#if), [let](#let), [loop](#loop), [put](#put), [remove](#remove), [set](#set), [status](#status), [switch](#switch), [trace](#trace), [try](#try), [using](#using), [warn](#warn), [write](#write), 
 * **Model**
@@ -624,7 +624,7 @@ Displays in the console the duration in ms of the execution of the statements in
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only  
 * **`outputs`** (list): The list of output variables to analyse  
-* **`sampling`** (an identifier): The sampling method to build parameters sets
+* **`sampling`** (an identifier): The sampling method to build parameters sets - default is uniform
 * `report` (string): The path to the file where the Betad report will be written
 * `results` (string): The path to the file where the automatic batch report will be written
 * `sample` (int): The number of sample required. 
@@ -1836,47 +1836,6 @@ experiment Simple type:gui {
 
 
 
-### exhaustive 
-#### Facets 
-  
-* **`name`** (an identifier), (omissible) : The name of the method. For internal use only
-* `iterations` (int): The number of iteration for orthogonal sampling, 5 by default
-* `levels` (int): The number of levels for morris sampling, 4 by default
-* `sample` (int): The number of sample required, 132 by default
-* `sampling` (string): The name of the method you want to use. saltelli/morris/latinhypercube/orthogonal 
- 	
-#### Definition
-
-This is the standard batch method. The exhaustive mode is defined by default when there is no method element present in the batch section. It explores all the combination of parameter values in a sequential way. You can also choose a sampling method for the exploration. See [batch161 the batch dedicated page].
-
-#### Usages
-
-* As other batch methods, the basic syntax of the exhaustive statement uses `method exhaustive` instead of the expected `exhaustive name: id` : 
-
-``` 
-method exhaustive [facet: value];
-```
-
-
-* For example: 
-
-``` 
-method exhaustive maximize: food_gathered;
-```
-
-
-
-#### Embedments
-
-* The `exhaustive` statement is of type: **Batch method**
-* The `exhaustive` statement can be embedded into: Experiment, 
-* The `exhaustive` statement embeds statements: 
-
-----
-
-
-
-
 ### exit 
 #### Facets 
  
@@ -1953,39 +1912,64 @@ Declaration of a particular type of agent that can manage simulations. If the ex
 
 
 
-### explicit 
+### exploration 
 #### Facets 
   
-* **`name`** (an identifier), (omissible) : The name of the method. For internal use only  
-* **`parameter_sets`** (list): the list of parameter sets to explore; a parameter set is defined by a map: key: name of the variable, value: expression for the value of the variable
-* `CSV` (string): path to csv files for parameter value 
+* **`name`** (an identifier), (omissible) : The name of the method. For internal use only
+* `from` (string): a path to a file where each lines correspond to one parameter set and each colon a parameter
+* `iterations` (int): The number of iteration for orthogonal sampling, 5 by default
+* `levels` (int): The number of levels for morris sampling, 4 by default
+* `sample` (int): The number of sample required, 132 by default
+* `sampling` (string): The name of the method (among saltelli/morris/latinhypercube/orthogonal/uniform)
+* `with` (list): the list of parameter sets to explore; a parameter set is defined by a map: key: name of the variable, value: expression for the value of the variable 
  	
 #### Definition
 
-This algorithm run simulations with the given parameter sets
+This is the standard batch method. The exhaustive mode is defined by default when there is no method element present in the batch section. It explores all the combination of parameter values in a sequential way. You can also choose a sampling method for the exploration. See [batch161 the batch dedicated page].
 
 #### Usages
 
-* As other batch methods, the basic syntax of the `explicit` statement uses `method explicit` instead of the expected `explicit name: id` : 
+* As other batch methods, the basic syntax of the exhaustive statement uses `method exhaustive` instead of the expected `exhaustive name: id` : 
 
 ``` 
-method explicit [facet: value];
+method exhaustive [facet: value];
 ```
 
 
-* For example: 
+* Simplest example: 
 
 ``` 
-method explicit parameter_sets:[["a"::0.5, "b"::10],["a"::0.1, "b"::100]]; 
+method exploration;
+```
+
+
+* Using sampling facet: 
+
+``` 
+method exploration sampling:latinhypercube sample:100; 
+```
+
+
+* Using from facet: 
+
+``` 
+method exploration from:"../path/to/my/exploration/plan.csv"; 
+```
+
+
+* Using with facet: 
+
+``` 
+method exploration with:[["a"::0.5, "b"::10],["a"::0.1, "b"::100]]; 
 ```
 
 
 
 #### Embedments
 
-* The `explicit` statement is of type: **Batch method**
-* The `explicit` statement can be embedded into: Experiment, 
-* The `explicit` statement embeds statements: 
+* The `exploration` statement is of type: **Batch method**
+* The `exploration` statement can be embedded into: Experiment, 
+* The `exploration` statement embeds statements: 
 
 ----
 
