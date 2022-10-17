@@ -166,7 +166,7 @@ After declaring all the attributes of your species, you can define an initial st
 species my_species {
     int variableA;
     init {
-	variableA <- 5;
+        variableA <- 5;
     }
 }
 ```
@@ -190,7 +190,7 @@ You can then define your aspect by using the statement [`draw`](Statements#draw)
 ```
 species my_species {
     aspect standard_aspect {
-	draw circle(1) color:#blue border: #black;
+        draw circle(1) color:#blue border: #black;
     }
 }
 ```
@@ -200,9 +200,9 @@ In the experiment block, you have to tell the program [to display a particular s
 ```
 experiment my_experiment type: gui {
     output{
-	display my_display {
-	    species my_species aspect:standard_aspect;
-	}
+        display my_display {
+            species my_species aspect:standard_aspect;
+        }
     }
 }
 ```
@@ -221,7 +221,7 @@ As already said quickly in the last session, the instantiation of the agents is 
 ```
 global {
     init{
-	create my_species number: 1 with: (location:{0,0},vA:8);
+        create my_species number: 1 with: (location:{0,0},vA:8);
     }
 }
 
@@ -241,22 +241,22 @@ global{
     geometry shape <- square(worldDimension);
 
     init{
-	point center <- {worldDimension/2,worldDimension/2};
-	create my_species number: 1 with: (location:center);
+        point center <- {worldDimension/2,worldDimension/2};
+        create my_species number: 1 with: (location:center);
     }
 }
 
 species my_species {
     aspect standard_aspect {
-	draw circle(1#m);
+        draw circle(1#m);
     }
 }
 
 experiment my_experiment type:gui {
     output{
-	display myDisplay {
-	    species my_species aspect:standard_aspect;
-	}
+        display myDisplay {
+            species my_species aspect:standard_aspect;
+        }
     }
 }
 ```
