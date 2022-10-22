@@ -624,7 +624,8 @@ Displays in the console the duration in ms of the execution of the statements in
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only  
 * **`outputs`** (list): The list of output variables to analyse  
-* **`sampling`** (an identifier): The sampling method to build parameters sets - default is uniform
+* **`sampling`** (an identifier): The sampling method to build parameters sets that must be factorial based to some extends - available are saltelli and default uniform
+* `factorial` (list): The number of sample required.
 * `report` (string): The path to the file where the Betad report will be written
 * `results` (string): The path to the file where the automatic batch report will be written
 * `sample` (int): The number of sample required. 
@@ -1916,11 +1917,12 @@ Declaration of a particular type of agent that can manage simulations. If the ex
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only
+* `factorial` (list): The number of sample required.
 * `from` (string): a path to a file where each lines correspond to one parameter set and each colon a parameter
 * `iterations` (int): The number of iteration for orthogonal sampling, 5 by default
 * `levels` (int): The number of levels for morris sampling, 4 by default
 * `sample` (int): The number of sample required, 132 by default
-* `sampling` (string): The name of the method (among saltelli/morris/latinhypercube/orthogonal/uniform)
+* `sampling` (string): The name of the method (among saltelli/morris/latinhypercube/orthogonal/uniform/factorial)
 * `with` (list): the list of parameter sets to explore; a parameter set is defined by a map: key: name of the variable, value: expression for the value of the variable 
  	
 #### Definition
@@ -3709,8 +3711,8 @@ enables to add a desire or a belief or to remove a belief, a desire or an intent
 * `core` (int): Indicates the number of cores to use to run the experiments
 * `end_cycle` (int): Indicates the cycle at which the experiment should stop
 * `seed` (int): Provides a predetermined seed instead of letting GAMA choose one
-* `with_output` (map): 
-* `with_param` (map): 
+* `with_output` (map): <i>This needs to be docummented</i>
+* `with_param` (map): The parameters to pass to the new experiment
 
 #### Embedments
 
@@ -4121,8 +4123,8 @@ grid ant_grid file: grid_file neighbors: 8 use_regular_agents: false { }
   
 * **`name`** (string), (omissible) : The name of the experiment to run  
 * **`of`** (string): The path to the model containing the experiment
-* `seed` (int): 
-* `with_param` (map): 
+* `seed` (int): The seed to use for initializing the random number generator of the new experiment
+* `with_param` (map): The parameters to pass to the new experiment
 
 #### Embedments
 
@@ -4226,6 +4228,7 @@ status ("This is my status " + self) color: #yellow;
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only  
 * **`outputs`** (list): The list of output variables to analyse
+* `factorial` (list): The number of sample required.
 * `levels` (int): The number of level required, 4 by default
 * `results` (string): The path to the file where the automatic batch report will be written
 * `sample` (int): The number of sample required , 10 by default
