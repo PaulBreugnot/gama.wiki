@@ -3,67 +3,103 @@
 ## Running a Gama Headless server:
 
 ### From the release
-Go to the `headless` directory in your Gama installation folder and run the script `gama-headless.sh` (or `gama-headless.bat`) with the argument `-socket` followed by the socket you want your Gama server to run on.
+Go to the `headless` directory in your Gama installation folder and run the script `gama-headless.sh` (or `gama-headless.bat`) with the argument `-socket` followed by the port number you want your Gama server to run on.
 
 For example on Mac OS you could do:
 
 
-```
+```bash
 cd Gama.app/Contents/headless
 ```
 
 
 to move to the right directory, then run the script to listen on port `6868` with:
 
-```
-bash gama-headless.sh -socket 6868
+```bash 
+gama-headless.sh -socket 6868
 ```
 
 ### From the command-line tool
 
-The users who installed gama through a `.deb` file or `aur` have access to the command `gama-headless` and thus only need to open a terminal and run `gama-headless -socket 6868` to run a Gama server on the port `6868`. 
+The users who installed gama through a `.deb` file or `aur` have access to the command `gama-headless` and thus only need to open a terminal and run 
+```bash
+gama-headless -socket 6868
+``` 
+to run a Gama server on the port `6868`. 
 
 ### From the source code
 In Eclipse, instantiate a headless server by running ```msi.gama.headless.id4_full``` with the following argument ```-os ${target.os} -ws ${target.ws} -arch ${target.arch} -nl ${target.nl} -socket 6868``` (you can specify any other port)
 
 # Interacting with Gama Server
 
+## Connection
+
+To connect to gama-server as a client you just need to access the following address: `ws://<ip>:<port>`. For example if you try to connect to a gama-server running on your current computer and started with the command `gama-headless -socket 6868`, you will have to connect to `ws://localhost:6868`.
+
+Once a client is connected, gama-server will send a connection object containing the `socket_id`, it is used to represents the current connection. It must be saved by the client and reused in every command sent to gama-server.
+
+## General description of interactions
+
+Once connected, you can ask gama-server to execute different commands to control the execution of different simulations. 
+
+If you close your client application (or just close the socket on client-side) **gama-server will destroy all running simulations** of that client, so you have to keep your client alive. 
+
+For every command treated by gama-server, it will send back a json object describing if the command has been executed correctly or if there was a problem. If an unexpected exception is raised in gama-server, it will try to send the connected clients a json-object describing it. 
+The same goes if a simulation throws an exception/error while running, the client that asked for it to run will receive it as a json-object. 
+
+In addition, the client can ask gama-server to receive (or not) the different outputs of a simulation: `write` statements, dialogs, status-bar changes etc. they will be sent as they come, in a specific json wrapper.
+
 ## API description
 
 ### Available commands
 
-Once a client connected, gama-server will send back an id, it is the `socket_id` and represents the current connection. It must be saved by the client and reused in every command sent to gama-server.
 All the commands sent to gama-server must be formatted as a `json` object. 
 
 The available commands are:
 
-#### The `launch` command
-This command is used to ask the server to initialize a specific experiment in a file in the server's file-system. The command will return an id that represents the `experiment_id` that should be used in all the other commands used to control this specific experiment.
+#### The `exit` command
+
+This command is used to kill gama-server. 
 It is triggered by sending a json object formatted as follows to the server
-```js
+```json
 {
-  "type": "launch",
+  "type": "exit"
+}
+```
+##### Answer from gama-server
+It is the only command that won't send back a json object and do not need a `socket_id`.
+
+#### The `load` command
+This command is used to ask the server to initialize a specific experiment in a gaml file on the server's file-system.
+It is triggered by sending a json object formatted as follows to the server:
+```yaml
+{
+  "type": "load",
   "socket_id": "<socket_id>",
   "model": "<gaml_file_path>",
   "experiment": "<experiment_name>",
+  "console": "<console>", //optional
+  "status": "<status>", //optional
+  "dialog": "<dialog>", //optional
   "parameters": "<params>", //optional
   "until": "<end_condition>" //optional
 }
 ```
-The `model` parameter indicates the path of the experiment file on the server's file-system, and `experiment` is the actual name of the experiment to run. 
+The `model` parameter indicates the path of the experiment file on the server's file-system, and `experiment` is the actual name of the experiment to run.
+The three parameters `console`, `status` and `dialog` are booleans used to set if the messages from respectively the console, the status-bar and the dialogs should be redirected to the client. They are optional as per default `console` is set to `true` and the two others to `false`. 
 You can add an array of parameters that will be used to initialize the experiment's variables with the values you picked.
 The value of `parameters` should be formatted as follows:
-```js
+```yaml
 [
   {
-    "type": "<type of the parameter>",
-    "value": "<value of the parameter>",
-    "name": "<name of the parameter in the gaml file>"
+    "type": "<type of the first parameter>",
+    "value": "<value of the first parameter>",
+    "name": "<name of the first parameter in the gaml file>"
   },
   {
-    "type": "<type of the parameter>",
-    "value": "<value of the parameter>",
-    "name": "<name of the parameter in the gaml file>"
+    "type": "<type of the second parameter>",
+    "value": "<value of the second parameter>",
+    "name": "<name of the second parameter in the gaml file>"
   },
  ...
 ]
@@ -71,74 +107,109 @@ The value of `parameters` should be formatted as follows:
 
 You can also add an ending condition to your simulation with the parameter `until`, the condition must be expressed in gaml.
 
+##### Answer from gama-server
+The `content` field of the response json sent by gama-server after processing this command is formatted as follows:
+```json
+"content": {"exp_id": "<the experiment id>"}
+```
+The experiment id should be used in all the other commands to refer to that specific experiment in order to control it.
+
 #### The `play` command
 
 This command is used to actually run an experimented already initialized.
 It is triggered by sending a json object formatted as follows to the server
-```js
+```yaml
 {
   "type": "play",
   "socket_id": "<socket_id>",
   "exp_id": "<experiment_id>",
+  "sync": "<synchronized>" //optional
 }
 ```
 
-#### The `step` command
+The `socket_id` is used to identify the client, the `experiment_id` to identify the experiment to play, and the optional `sync` is a boolean used in the case where there was an end condition defined in the `load` command, if it is true, gama-server will not send a response to the command, but only a end of simulation message once the condition is reached, if it's false gama-server will send both the response to the command and the end-condition-reached message.
 
-This command is used to process one (and only one) step of a simulation.
-It is triggered by sending a json object formatted as follows to the server
-```js
-{
-  "type": "step",
-  "socket_id": "<socket_id>",
-  "exp_id": "<experiment_id>",
-}
-```
+##### Answer from gama-server
 
-#### The `stepBack` command
-
-This command is used to rollback the simulation one (and only one) step back. This command only works on certain experiments.
-It is triggered by sending a json object formatted as follows to the server
-```js
-{
-  "type": "stepBack",
-  "socket_id": "<socket_id>",
-  "exp_id": "<experiment_id>",
-}
-```
-
+This command has an empty `content` field in the response json sent by gama-server after processing it.
+In case where the end condition is reached, a message of type `SimulationEnded` is sent to the client with an empty `content`.
 
 
 #### The `pause` command
 
 This command is used to pause a running experiment.
 It is triggered by sending a json object formatted as follows to the server
-```js
+```json
 {
   "type": "pause",
   "socket_id": "<socket_id>",
-  "exp_id": "<experiment_id>",
+  "exp_id": "<experiment_id>"
 }
 ```
+
+##### Answer from gama-server
+
+This command has an empty `content` field in the response json sent by gama-server after processing it.
+
+#### The `step` command
+
+This command is used to process one (or a defined number of) step(s) of a simulation that has already been loaded.
+It is triggered by sending a json object formatted as follows to the server
+```yaml
+{
+  "type": "step",
+  "socket_id": "<socket_id>",
+  "exp_id": "<experiment_id>",
+  "nb_step": "<number_of_steps>", //optional
+  "sync": "<synchronized>" // optional
+}
+```
+As usual `socket_id` refers to the id given at the client`s connection, and `exp_id` to the experiment you want to apply the command to. The `nb_step` parameter indicates how many steps you want to execute, if you do not give that parameter gama-server will execute one step. The `sync` parameter indicates whether gama-server must wait for the end of the step(s) to send back a success message (when its value is true), or just plan the step(s) and send one directly after (when its value is false), this parameter can be ignored and will be interpreted as if it were `false`. 
+
+##### Answer from gama-server
+
+This command has an empty `content` field in the response json sent by gama-server after processing it.
+
+#### The `stepBack` command
+
+This command is used to rollback the simulation one (or a defined number of) step(s) back. This command only works on experiments of type `memorize`.
+It is triggered by sending a json object formatted as follows to the server
+```yaml
+{
+  "type": "stepBack",
+  "socket_id": "<socket_id>",
+  "exp_id": "<experiment_id>",
+  "nb_step": "<number_of_steps>", //optional
+  "sync": "<synchronized>" // optional
+}
+```
+
+The parameters are exactly the same as in the `step` command.
+
+##### Answer from gama-server
+
+This command has an empty `content` field in the response json sent by gama-server after processing it.
 
 #### The `stop` command
 
 This command is used to stop (kill) a running experiment.
 It is triggered by sending a json object formatted as follows to the server
-```js
+```yaml
 {
   "type": "stop",
   "socket_id": "<socket_id>",
   "exp_id": "<experiment_id>",
 }
 ```
+##### Answer from gama-server
 
+This command has an empty `content` field in the response json sent by gama-server after processing it.
 
 #### The `reload` command
 
 This command is used to reload an experiment. The experiment will be stop and the initialization process run again. You can use this command to change the simulation parameters or the ending condition. 
 It is triggered by sending a json object formatted as follows to the server
-```js
+```yaml
 {
   "type": "reload",
   "socket_id": "<socket_id>",
@@ -147,62 +218,62 @@ It is triggered by sending a json object formatted as follows to the server
   "until": "<end_condition>" //optional
 }
 ```
-Just like for the `launch` command, the `parameters` and the `until` parameters are optional and must follow the same formatting.
+Just like for the `load` command, the `parameters` and the `until` parameters are optional and must follow the same formatting.
+
+##### Answer from gama-server
+
+This command has an empty `content` field in the response json sent by gama-server after processing it.
+
 
 
 #### The `expression` command
 
 This command is used to ask the server to evaluate a `gaml` expression having an experiment as context.  
 It is triggered by sending a json object formatted as follows to the server
-```js
+```yaml
 {
   "type": "expression",
   "socket_id": "<socket_id>",
   "exp_id": "<experiment_id>",
-  "expr": "<expression to evaluate>",
+  "expr": "<expression to evaluate>"
 }
 ```
-For example if you want to know the number of a `people` agents currently present in the simulation represented by the id `123`, you could send this command to gama-server:
-```js
+
+For example if you want to know the number of agents of species `people` currently present in the simulation represented by the id `123`, you could send this command to gama-server:
+```yaml
 {
   "type": "expression",
   "socket_id": "<socket_id>",
   "exp_id": "123",
-  "expr": "length(people)",
+  "expr": "length(people)"
 }
 ```
 
-
-#### The `exit` command
-
-This command is used to kill gama-server. 
-It is triggered by sending a json object formatted as follows to the server
-```js
-{
-  "type": "exit",
-  "socket_id": "<socket_id>",
-}
+##### Answer from gama-server
+If the command is executed successfully by gama-server the `content` field of the response json will look like this:
+```json
+"content": { "result": "<value of the expression>"}
 ```
 
 
+### The `output` command
 
-#### The `compile` command
+**TODO**
 
-This command is used to ask gama-server to compile a gaml file present on the server's file-system, it is useful to know if your gaml file contains any syntax error. 
-It is triggered by sending a json object formatted as follows to the server
-```js
-{
-  "type": "compile",
-  "socket_id": "<socket_id>",
-  "model": "<gaml_file_path>",
-  "experiment": "<experiment_name>",
-}
-```
-Just like for the `launch` command, the `model` and `experiment` parameters represent the path of the gaml file on the server's file-system, and the name of an experiment.
+##### Answer from gama-server
+
+**TODO**
 
 
-### Answers format
+### Gama-server messages
 
+#### Command answers
+**TODO**
+
+#### errors and exceptions
+**TODO**
+#### Simulations outputs
+**TODO**
 
 
 ## Python wrapper
