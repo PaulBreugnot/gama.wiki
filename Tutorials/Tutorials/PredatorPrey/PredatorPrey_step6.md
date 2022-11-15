@@ -79,8 +79,8 @@ species generic_species {
     reflex reproduce when: (energy >= energy_reproduce) and (flip(proba_reproduce)) {
         int nb_offsprings <- rnd(1, nb_max_offsprings);
         create species(self) number: nb_offsprings {
-            myCell <- myself.myCell ;
-            location <- myCell.location ;
+            my_cell <- myself.my_cell ;
+            location <- my_cell.location ;
             energy <- myself.energy / nb_offsprings ;
         }
         energy <- energy / nb_offsprings ;
