@@ -2053,13 +2053,15 @@ focus_on my_species(0);
 #### Facets 
   
 * **`attributes`** (map): To specify the explicit link between agent attributes and file based attributes  
-* **`from`** (any type): To specify the input data used to inform the generation process. Various data input can be used: 
-  * list of csv_file: can be aggregated or micro data
-  * matrix: describe the joint distribution of two attributes
-  * genstar generator: a dedicated gaml type to enclose various genstar options all in one
+* **`from`** (any type): To specify the input data used to inform the generation process. Various data input can be used:
+ * list of csv_file: can be aggregated or micro data
+ * matrix: describe the joint distribution of two attributes
+ * genstar generator: a dedicated gaml type to enclose various genstar options all in one
 * `species` (any type in [species, agent]), (omissible) : The species of the agents to be created.
 * `generator` (string): To specify the type of generator you want to use: as of now there is only DS (or DirectSampling) available
-* `number` (int): To specify the number of created agents interpreted as an int value. If facet is ommited or value is 0 or less, generator will treat data used in the 'from' facet as contingencies (i.e. a count of entities) and infer a number to generate (if distribution is used, then only one entity will be created 
+* `number` (int): To specify the number of created agents interpreted as an int value.
+If facet is ommited or value is 0 or less, generator will treat data used in the 'from' facet as contingencies
+(i.e. a count of entities) and infer a number to generate (if distribution is used, then only one entity will be created 
  	
 #### Definition
 
@@ -2070,11 +2072,11 @@ Allows to create a synthetic population of agent from a set of given rules
 * The synthax to create a minimal synthetic population from aggregated file is:
 
 ``` 
-generate species:people number: 10000 
-from:[csv_file("../includes/Age & Sexe-Tableau 1.csv",";")] 
-attributes:["Age"::["Moins de 5 ans", "5 à 9 ans", "10 à 14 ans", "15 à 19 ans", "20 à 24 ans", 
-"25 à 29 ans", "30 à 34 ans", "35 à 39 ans", "40 à 44 ans", "45 à 49 ans", 
-"50 à 54 ans", "55 à 59 ans", "60 à 64 ans", "65 à 69 ans", "70 à 74 ans", "75 à 79 ans", 
+generate species:people number: 10000
+from:[csv_file("../includes/Age & Sexe-Tableau 1.csv",";")]
+attributes:["Age"::["Moins de 5 ans", "5 à 9 ans", "10 à 14 ans", "15 à 19 ans", "20 à 24 ans",
+"25 à 29 ans", "30 à 34 ans", "35 à 39 ans", "40 à 44 ans", "45 à 49 ans",
+"50 à 54 ans", "55 à 59 ans", "60 à 64 ans", "65 à 69 ans", "70 à 74 ans", "75 à 79 ans",
 "80 à 84 ans", "85 à 89 ans", "90 à 94 ans", "95 à 99 ans", "100 ans ou plus"],
 "Sexe"::["Hommes", "Femmes"]];
 ```
