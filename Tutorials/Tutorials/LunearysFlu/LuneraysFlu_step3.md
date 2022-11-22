@@ -43,8 +43,8 @@ In order to set the right size (and position) of the world geometry, we define i
 ```
 global {
     //... other attributes
-    file roads_shapefile <- file("../includes/routes.shp");
-    file buildings_shapefile <- file("../includes/batiments.shp");
+    file roads_shapefile <- file("../includes/roads.shp");
+    file buildings_shapefile <- file("../includes/buildings.shp");
     geometry shape <- envelope(roads_shapefile);	
     //... init
 }
