@@ -265,18 +265,100 @@ If the command is executed successfully by gama-server the `content` field of th
 **TODO**
 
 
-### Gama-server messages
+## Gama-server messages
 
-#### Command answers
-**TODO**
 
-#### errors and exceptions
+All messages send by gama-server follow a json architecture that is formatted as follows:
+```yaml
+{
+  "type": "some string describing the type of message",
+  "content": "a field containing everything additional information for the message", //It can be a string, an int or a json object
+  "exp_id": "contains the experiment id (as a string) to which this message is linked to", //Optional, its presence depends on the message's type
+  "command": "a json containing the original command to which gama is responding",//Optional, is only present in messages responding directly to a command sent by the client
+}
+```
+
+### Messages types:
+So all messages have in common a `type` field that informs the client of the type of message sent.
+The different types possibles are:
+* `ConnectionSuccessful`: Used when a client connected without any problem to gama-server
+* `SimulationStatus`: Signals a message representing a simulation status
+* `SimulationStatusInform`: Signals a message representing a simulation inform status
+* `SimulationStatusError`: Signals a message representing a simulation error status
+* `SimulationStatusNeutral`: Signals a message representing a simulation neutral status
+* `SimulationOutput`: Signals a message as would be written in the console by a `write` statement in gama with an interface
+* `SimulationDebug`: Signals a message as would be written in the console by a `debug` statement in gama with an interface
+* `SimulationDialog`: Signals a message representing what would be a dialog in gama with an interface
+* `SimulationErrorDialog`: Signals a message representing what would be an dialog in gama with an interface
+* `SimulationError`: Signals a message representing an error raised in a running simulation
+* `RuntimeError`: Signals a message representing an exception raised in gama-server while trying to process a command
+* `GamaServerError`: Signals a message representing an unknown exception raised in gama-server (can be unrelated to any command)
+* `MalformedRequest`: Signals that a command sent by the client doesn't follow the expected format (lack of parameter, wrong type etc.)
+* `CommandExecutedSuccessfully`: Signals that a command sent by the client was executed without any problem on gama-server
+* `SimulationEnded`: Signals that a running simulation **reached its end condition** and stopped. Beware if the simulation stops for another reason, this message won't be send.
+* `UnableToExecuteRequest`: Signals that a command cannot be executed, though it may be formatted correctly. It mainly occurs when trying to execute a command on a simulation that is not currently running.
+
+
+
+### Connection related answers
+
+When your client is connected correctly to gama-server, a message is sent. Its **type** is `ConnectionSuccessful` and the **content** field contains an integer that should be used later as `socket_id` by the client to identify itself.
+In case of problem, the client may receive a message of **type** `GamaServerError` or just get a timeout/broken connection message at the socket level.
+
+### Command answers
+
+For every command described in the [commands section](#available-commands), the client will received a json answer formatted as follows:
+```yaml
+{
+  "type": "some string describing the type of message",
+  "content": "a field containing every additional information for the message", //It can be a string, an int or a json object, depending on the type of message, it could also be empty
+  "command": "a json containing the original command to which gama is responding"
+}
+```
+So for example if you send an expression command to gama, with a `socket_id` of value **3**, an `experiment_id` of value **2** and you want to evaluate the expression `length(people)` to know the number of agent **people** in that simulation. You may receive an answer looking like this:
+```yaml
+{
+  "type": "CommandExecutedSuccessfully", //The type indicates that everything went normally
+  "content": 102, //There are 102 agents of the species people in your simulation at the time of evaluation
+  "command": //The description of the command you sent, as interpreted by gama-server and turned into a json
+  {
+    "type": "expression",
+    "exp_id": "2",
+    "socket_id": "3",
+    "expr": "length(people)",
+  }
+}
+```
+
+The `command` field is very useful for clients that run multiple simulations and commands at the same time, as it can be used to retrace which command the message responds to. 
+**Note**: The `command` field contains all the parameters of the command sent by the client, including those that are not useful for GAMA to treat the command, you can thus use it to store more data, like an internal id used by the client, some kind of counter etc.. 
+
+In case there is an error resulting from the processing of your command, you may receive a of an error of type:
+* **MalformedRequest** if you forgot a mandatory parameter to execute the command or gave objects that couldn't be de-serialized. The list of required parameters will be sent as a string in the `content` field.
+* **UnableToExecuteRequest** if you are trying to execute a command on a simulation that is not currently running or some other problem of "logic". You will find more informations in the `content` field.
+* **RuntimeError** and **GamaServerError** if while executing your command, an exception happens, either in gaml code for **RuntimeError** or in gama's code for **GamaServerError**. The exception's description will be given in the `content` field, as a json object containing the error message and the stack trace.
+
+There is no 'exp_id' field in those messages, because it is already included in all the 'command' fields that are related to an experiment.
+
+### errors and exceptions
+
+* `SimulationStatusError`: Signals a message representing a simulation error status
+* `SimulationErrorDialog`: Signals a message representing what would be an dialog in gama with an interface
+* `SimulationError`: Signals a message representing an error raised in a running simulation
+* `RuntimeError`: Signals a message representing an exception raised in gama-server while trying to process a command
+* `GamaServerError`: Signals a message representing an unknown exception raised in gama-server (can be unrelated to any command)
+* `MalformedRequest`: Signals that a command sent by the client doesn't follow the expected format (lack of parameter, wrong type etc.)
+* `UnableToExecuteRequest`:
+
+
 **TODO**
-#### Simulations outputs
+### Simulations outputs
 **TODO**
 
 
 ## Python wrapper
+
+** TODO: that's the old version **
 
 A python package is available to interact with Gama server as a client, you can find it [here](https://github.com/gama-platform/Gama-client-python). It will take care of formatting the queries to the server and receiving the answers. You simply have to install the package into your python environment with the command `pip install gama-client` and then import `gama-client` into your python files and instantiate a GamaClient object to start communicating with Gama server. For more informations follow the `README.md` available on the package's github.
 
