@@ -49,15 +49,13 @@ The same goes if a simulation throws an exception/error while running, the clien
 
 In addition, the client can ask gama-server to receive (or not) the different outputs of a simulation: `write` statements, dialogs, status-bar changes etc. they will be sent as they come, in a specific json wrapper.
 
-## API description
-
-### Available commands
+## Available commands
 
 All the commands sent to gama-server must be formatted as a `json` object. 
 
 The available commands are:
 
-#### The `exit` command
+### The `exit` command
 
 This command is used to kill gama-server. 
 It is triggered by sending a json object formatted as follows to the server
@@ -66,10 +64,10 @@ It is triggered by sending a json object formatted as follows to the server
   "type": "exit"
 }
 ```
-##### Answer from gama-server
+#### Answer from gama-server
 It is the only command that won't send back a json object and do not need a `socket_id`.
 
-#### The `load` command
+### The `load` command
 This command is used to ask the server to initialize a specific experiment in a gaml file on the server's file-system.
 It is triggered by sending a json object formatted as follows to the server:
 ```yaml
@@ -107,14 +105,14 @@ The value of `parameters` should be formatted as follows:
 
 You can also add an ending condition to your simulation with the parameter `until`, the condition must be expressed in gaml.
 
-##### Answer from gama-server
+#### Answer from gama-server
 The `content` field of the response json sent by gama-server after processing this command is formatted as follows:
 ```json
 "content": {"exp_id": "<the experiment id>"}
 ```
 The experiment id should be used in all the other commands to refer to that specific experiment in order to control it.
 
-#### The `play` command
+### The `play` command
 
 This command is used to actually run an experimented already initialized.
 It is triggered by sending a json object formatted as follows to the server
@@ -129,13 +127,13 @@ It is triggered by sending a json object formatted as follows to the server
 
 The `socket_id` is used to identify the client, the `experiment_id` to identify the experiment to play, and the optional `sync` is a boolean used in the case where there was an end condition defined in the `load` command, if it is true, gama-server will not send a response to the command, but only a end of simulation message once the condition is reached, if it's false gama-server will send both the response to the command and the end-condition-reached message.
 
-##### Answer from gama-server
+#### Answer from gama-server
 
 This command has an empty `content` field in the response json sent by gama-server after processing it.
 In case where the end condition is reached, a message of type `SimulationEnded` is sent to the client with an empty `content`.
 
 
-#### The `pause` command
+### The `pause` command
 
 This command is used to pause a running experiment.
 It is triggered by sending a json object formatted as follows to the server
@@ -147,11 +145,11 @@ It is triggered by sending a json object formatted as follows to the server
 }
 ```
 
-##### Answer from gama-server
+#### Answer from gama-server
 
 This command has an empty `content` field in the response json sent by gama-server after processing it.
 
-#### The `step` command
+### The `step` command
 
 This command is used to process one (or a defined number of) step(s) of a simulation that has already been loaded.
 It is triggered by sending a json object formatted as follows to the server
@@ -166,11 +164,11 @@ It is triggered by sending a json object formatted as follows to the server
 ```
 As usual `socket_id` refers to the id given at the client's connection, and `exp_id` to the experiment you want to apply the command to. The `nb_step` parameter indicates how many steps you want to execute, if you do not give that parameter gama-server will execute one step. The `sync` parameter indicates whether gama-server must wait for the end of the step(s) to send back a success message (when its value is true), or just plan the step(s) and send one directly after (when its value is false), this parameter can be ignored and will be interpreted as if it were `false`. 
 
-##### Answer from gama-server
+#### Answer from gama-server
 
 This command has an empty `content` field in the response json sent by gama-server after processing it.
 
-#### The `stepBack` command
+### The `stepBack` command
 
 This command is used to rollback the simulation one (or a defined number of) step(s) back. This command only works on experiments of type `memorize`.
 It is triggered by sending a json object formatted as follows to the server
@@ -186,11 +184,11 @@ It is triggered by sending a json object formatted as follows to the server
 
 The parameters are exactly the same as in the `step` command.
 
-##### Answer from gama-server
+#### Answer from gama-server
 
 This command has an empty `content` field in the response json sent by gama-server after processing it.
 
-#### The `stop` command
+### The `stop` command
 
 This command is used to stop (kill) a running experiment.
 It is triggered by sending a json object formatted as follows to the server
@@ -201,11 +199,11 @@ It is triggered by sending a json object formatted as follows to the server
   "exp_id": "<experiment_id>",
 }
 ```
-##### Answer from gama-server
+#### Answer from gama-server
 
 This command has an empty `content` field in the response json sent by gama-server after processing it.
 
-#### The `reload` command
+### The `reload` command
 
 This command is used to reload an experiment. The experiment will be stop and the initialization process run again. You can use this command to change the simulation parameters or the ending condition. 
 It is triggered by sending a json object formatted as follows to the server
@@ -220,13 +218,13 @@ It is triggered by sending a json object formatted as follows to the server
 ```
 Just like for the `load` command, the `parameters` and the `until` parameters are optional and must follow the same formatting.
 
-##### Answer from gama-server
+#### Answer from gama-server
 
 This command has an empty `content` field in the response json sent by gama-server after processing it.
 
 
 
-#### The `expression` command
+### The `expression` command
 
 This command is used to ask the server to evaluate a `gaml` expression having an experiment as context.  
 It is triggered by sending a json object formatted as follows to the server
@@ -249,7 +247,7 @@ For example if you want to know the number of agents of species `people` current
 }
 ```
 
-##### Answer from gama-server
+#### Answer from gama-server
 If the command is executed successfully by gama-server the `content` field of the response json will look like this:
 ```json
 "content": { "result": "<value of the expression>"}
@@ -260,7 +258,7 @@ If the command is executed successfully by gama-server the `content` field of th
 
 **TODO**
 
-##### Answer from gama-server
+#### Answer from gama-server
 
 **TODO**
 
