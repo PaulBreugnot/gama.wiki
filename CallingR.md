@@ -5,73 +5,54 @@
 The R language is a powerful tool for statistical computing and graphics, and its community is very large in the world (See the [website](http://www.r-project.org/)). Adding a support for the R language is one of our strong endeavors to accelerate many statistical and data mining tools integration into the GAMA platform.
 
 
-## Table of contents 
-
-* [Introduction](#introduction)
-* [Installing R and rJava](#installing-r-and-rjava)
-* [Configuration in GAMA](#configuration-in-gama)
-    * [Linking the R connector](#linking-the-r-connector)
-    * [Installing the R plugin](#installing-the-r-plugin)
-* [Calling R from GAML](#calling-r-from-gaml)
-    * [Before computation](#before-computation)
-    * [Computation](#computation)
-        * [Evaluate an R expression](#evaluate-an-r-expression)
-        * [Evaluate an R script](#evaluate-an-r-script)
-        * [Convert GAMA object to R object](#convert-gama-object-to-r-object)
-        * [Convert a species to a dataframe](#convert-a-species-to-a-dataframe)
-
 ## Installing R and rJava
 
-1. Install R on your computer: please refer to the R [official website](https://www.r-project.org/), or to [RStudio](https://www.rstudio.com/) if you want in addition a nice IDE.
-
-2. Before running this model, you should install the rJava library in R. In the R (RStudio) console, write:
+* Install R on your computer: please refer to the R [official website](https://www.r-project.org/), or to [RStudio](https://www.rstudio.com/) if you want in addition a nice IDE.
+* Before running this model, you should install the rJava library in R. In the R (RStudio) console, write:
 `install.packages("rJava")` to install the library. To check that the install is correct, you load the library using `library(rJava)` (in the R console). If no error message appears, it means the installation is correct.
+* In case of trouble:
+  * On **MacOSX**, in recent versions you should first write in a terminal:
+  ```bash
+  R CMD javareconf
+  sudo ln -f -s $(/usr/libexec/java_home)/jre/lib/server/libjvm.dylib /usr/local/lib
+  ```
+  * For **Linux**, make sure you have the `default-jdk` and `default-jre` packages installed and then execute the command `sudo R CMD javareconf`
+  * For **Windows**, make sure you have a `JAVA_HOME` and a `CLASSPATH` environment variable setup, if not you need to create and set them, for example:
+  ```bash
+  JAVA_HOME="C:\Program Files\Java\OpenJDK17U-jdk_x64_windows_hotspot_17.0.2_8\jdk-17.0.2+8\bin\"
+  CLASSPATH="C:\Program Files\Java\OpenJDK17\bin\"
+  ```
+If the rJava library doesn't appear in the R library directory, copy the installed rJava library from where he was installed by `install.packages("rJava")` to `R\R-4.2.0\library`
+* You need to Configure the Environment Variable `R_HOME` (the procedure depends on your OS).
+  * **On Windows** set the environment variables as follows (adapting with your R version and R installation path if it's different)
+  ```bash
+  R_HOME="C:\Program Files\R\R-4.2.0\" 
+  ```
+  ```bash
+  R_PATH="C:\Program Files\R\R-4.2.0\bin\x64" 
+  ```
 
-3. In case of trouble:
-    * On **MacOSX**, in recent versions you should first write in a terminal:
-    ```
-    R CMD javareconf
-    sudo ln -f -s $(/usr/libexec/java_home)/jre/lib/server/libjvm.dylib /usr/local/lib
-    ```
-
-    * For **Linux**, make sure you have the `default-jdk` and `default-jre` packages installed and then execute the command `sudo R CMD javareconf`
-
-    * For **Windows**, make sure you have java environment variable setup
-
-     ```
-          JAVA_HOME = C:\Program Files\Java\OpenJDK17U-jdk_x64_windows_hotspot_17.0.2_8\jdk-17.0.2+8\bin\
-          CLASSPATH = C:\Program Files\Java\OpenJDK17\bin\
-      ```
-      If the rJava library doesnt appear in the R library directory, copy the installed rJava library from where he was installed by `install.packages("rJava")` to R\R-4.2.0\library
-
-4. You need to Configure the Environment Variable `R_HOME` (the procedure depends on your OS).
-    * **On Windows**,
-    ```
-          R_HOME = C:\Program Files\R\R-4.2.0\ 
-          R_PATH = C:\Program Files\R\R-4.2.0\bin\x64 
-      ```
-
-    * **On Linux**, by default it should be `/usr/lib/R`, you can thus just append the line `R_HOME=/usr/lib/R` to your `/etc/environment` file and reboot your computer    
-    * **On macOS**, you need to create (or update) the file `environment.plist` in the folder: `~/Library/LaunchAgents/` (for the current user, note that this folder is a hidden folder) or in `/Library/LaunchAgents/` (for all users)
+  * **On Linux**, by default it should be `/usr/lib/R`, you can thus just append the line `R_HOME=/usr/lib/R` to your `/etc/environment` file and reboot your computer    
+  * **On macOS**, you need to create (or update) the file `environment.plist` in the folder: `~/Library/LaunchAgents/` (for the current user, note that this folder is a hidden folder) or in `/Library/LaunchAgents/` (for all users)
 It should look like:
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-  <dict>
-    <key>Label</key>
-    <string>my.startup</string>
-    <key>ProgramArguments</key>
-    <array>
-      <string>sh</string>
-      <string>-c</string>
-      <string> launchctl setenv R_HOME /Library/Frameworks/R.framework/Resources/ </string>
-    </array>
-    <key>RunAtLoad</key>
-    <true/>
-  </dict>
-</plist>
-```
+  ```xml
+  <?xml version="1.0" encoding="UTF-8"?>
+  <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+  <plist version="1.0">
+    <dict>
+      <key>Label</key>
+      <string>my.startup</string>
+      <key>ProgramArguments</key>
+      <array>
+        <string>sh</string>
+        <string>-c</string>
+        <string> launchctl setenv R_HOME /Library/Frameworks/R.framework/Resources/ </string>
+      </array>
+      <key>RunAtLoad</key>
+      <true/>
+    </dict>
+  </plist>
+  ```
 
 
 ## Configuration in GAMA
