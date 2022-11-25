@@ -161,10 +161,10 @@ It is triggered by sending a json object formatted as follows to the server
   "socket_id": "<socket_id>",
   "exp_id": "<experiment_id>",
   "nb_step": "<number_of_steps>", //optional
-  "sync": "<synchronized>" // optional
+  "sync": "<synchronized>", // optional
 }
 ```
-As usual `socket_id` refers to the id given at the client`s connection, and `exp_id` to the experiment you want to apply the command to. The `nb_step` parameter indicates how many steps you want to execute, if you do not give that parameter gama-server will execute one step. The `sync` parameter indicates whether gama-server must wait for the end of the step(s) to send back a success message (when its value is true), or just plan the step(s) and send one directly after (when its value is false), this parameter can be ignored and will be interpreted as if it were `false`. 
+As usual `socket_id` refers to the id given at the client's connection, and `exp_id` to the experiment you want to apply the command to. The `nb_step` parameter indicates how many steps you want to execute, if you do not give that parameter gama-server will execute one step. The `sync` parameter indicates whether gama-server must wait for the end of the step(s) to send back a success message (when its value is true), or just plan the step(s) and send one directly after (when its value is false), this parameter can be ignored and will be interpreted as if it were `false`. 
 
 ##### Answer from gama-server
 
