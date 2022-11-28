@@ -55,7 +55,7 @@ It should look like:
   </plist>
   ```
 * **Recommended:** If the rJava library doesn't appear in the R library directory, copy the installed rJava library from where it was installed (with `install.packages("rJava")`) to the `library` folder in your `R_HOME`.
-* **On Windows:** You **need* to add to your `Path` environment variable the path to your `R` binaries, by default located in `C:\Program Files\R\R-4.2.2\bin\x64` for `R-4.2.2 64bits`.
+* **On Windows:** You **need** to add to your `Path` environment variable the path to your `R` binaries, by default located in `C:\Program Files\R\R-4.2.2\bin\x64` for `R-4.2.2 64bits`.
 
 ## Configuration in GAMA
 
