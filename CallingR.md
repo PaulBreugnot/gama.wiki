@@ -54,7 +54,8 @@ It should look like:
     </dict>
   </plist>
   ```
-* **Recommended**: If the rJava library doesn't appear in the R library directory, copy the installed rJava library from where it was installed (with `install.packages("rJava")`) to the `library` folder in your `R_HOME`.
+* **Recommended:** If the rJava library doesn't appear in the R library directory, copy the installed rJava library from where it was installed (with `install.packages("rJava")`) to the `library` folder in your `R_HOME`.
+* **On Windows:** You **need* to add to your `Path` environment variable the path to your `R` binaries, by default located in `C:\Program Files\R\R-4.2.2\bin\x64` for `R-4.2.2 64bits`.
 
 ## Configuration in GAMA
 
@@ -76,6 +77,7 @@ On Windows and Linux, the jri library could be in a different location than the 
 ```
 -Djava.library.path=/home/user_name/R/x86_64-pc-linux-gnu-library/3.6/rJava/jri/
 ```
+On Windows it can be located in the user's `AppData\local` or in `Documents\R`.
 
 ### Installing the R plugin
 
@@ -192,3 +194,7 @@ species people {
 	bool flipCoin <- flip(0.5);
 }
 ``` 
+
+## Troubleshooting
+
+It is possible that after installing everything, Gama works normally but crashes every time you try to use the skill `RSkill` without any error message. If that's the case, the problem is certainly that Gama is unable to load the `jri` library or its dependencies (other R packages). Make sure that the path you wrote in the `.ini` file is correct and that every environment variable is set with proper values.
