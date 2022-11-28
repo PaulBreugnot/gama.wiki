@@ -22,16 +22,17 @@ The R language is a powerful tool for statistical computing and graphics, and it
   JAVA_HOME="C:\Program Files\Java\OpenJDK17U-jdk_x64_windows_hotspot_17.0.2_8\jdk-17.0.2+8\bin\"
   CLASSPATH="C:\Program Files\Java\OpenJDK17\bin\"
   ```
-If the rJava library doesn't appear in the R library directory, copy the installed rJava library from where he was installed by `install.packages("rJava")` to `R\R-4.2.0\library`
+
 * You need to Configure the Environment Variable `R_HOME` (the procedure depends on your OS).
-  * **On Windows** set the environment variables as follows (adapting with your R version and R installation path if it's different)
+  * **On Windows** set the environment variables as follows.
+  `R_HOME` is the root directory where we can find the `library` folder in your `R` installation, so it should look like this:
   ```bash
-  R_HOME="C:\Program Files\R\R-4.2.0\" 
+  R_HOME="C:\Program Files\R\R-4.2.2\" 
   ```
+  `R_PATH` should point to the folder containing your `R` interpreter, the variable should be set with something similar to this (adapting with your R version and R installation path):
   ```bash
   R_PATH="C:\Program Files\R\R-4.2.0\bin\x64" 
   ```
-
   * **On Linux**, by default it should be `/usr/lib/R`, you can thus just append the line `R_HOME=/usr/lib/R` to your `/etc/environment` file and reboot your computer    
   * **On macOS**, you need to create (or update) the file `environment.plist` in the folder: `~/Library/LaunchAgents/` (for the current user, note that this folder is a hidden folder) or in `/Library/LaunchAgents/` (for all users)
 It should look like:
@@ -53,7 +54,7 @@ It should look like:
     </dict>
   </plist>
   ```
-
+* **Recommended**: If the rJava library doesn't appear in the R library directory, copy the installed rJava library from where it was installed (with `install.packages("rJava")`) to the `library` folder in your `R_HOME`.
 
 ## Configuration in GAMA
 
@@ -64,7 +65,7 @@ To this purpose, you need to add to either:
 2. **or** the launching configuration (if you use the source code version) the following line: (replace `PATH_TO_R` by the path to R, i.e. the value in `$R_HOME`):
     
     * **on macOS**:    `-Djava.library.path=PATH_TO_R/library/rJava/jri/rlibjri.jnilib`
-    * **on Windows**:  `-Djava.library.path=PATH_TO_R/library/rJava/jri/`
+    * **on Windows**:  `-Djava.library.path=PATH_TO_R\library\rJava\jri\`
     * **on Linux**:    `-Djava.library.path=PATH/TO/JRI`
 
 As an example, under macOS, you need to add:
@@ -118,10 +119,6 @@ As in an R session, the various evaluations are dependent on the previous ones.
 
 
 Example:
-
-
-
-
 
 ```
 global skills: [RSkill] {
