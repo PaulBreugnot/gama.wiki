@@ -49,13 +49,15 @@ Stay on the left hand side, we will now set up the field's characteristics, you 
 
 We want to create this attribute and associate to it variables that will be colors. We want to ask QGis to do that randomly on its own. Therefore, we have to provide the software a function. Go to the "function editor" tab, click on the "+" to add a new function file and write these lines down after having deleted the default help : 
 
-```from qgis.core import *
+```
+from qgis.core import *
 from qgis.gui import *
 import random, string
 
 @qgsfunction(args='auto', group='Custom')
 def myFun(value1, feature, parent):
-    return random.choice(["blue","red"])```
+    return random.choice(["blue","red"])
+```
 
 Save and run the function using the proper button on the bottom right corner. 
 
