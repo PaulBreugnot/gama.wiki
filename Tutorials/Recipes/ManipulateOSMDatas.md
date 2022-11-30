@@ -10,7 +10,7 @@ Note that GAMA can read and import OpenStreetMap data natively and create agents
 
 From the website [openstreetmap.org](https://www.openstreetmap.org/), we will choose a place (in this example, we will take a neighborhood in New York City). Directly from the website, you can export the chosen area in the osm format.
 
-![OpenStreetMap website to select a place.] ![openstreetmap](https://user-images.githubusercontent.com/104968829/204845707-8be0ce2a-0619-4405-b007-e2c95a7ad79e.png)
+![openstreetmap](https://user-images.githubusercontent.com/104968829/204845707-8be0ce2a-0619-4405-b007-e2c95a7ad79e.png)
 
 
 We have now to manipulate the attributes for the exported osm file.
@@ -73,7 +73,8 @@ Save your layer as an .shp file. Normally, there should be an existing file with
 
 The file is now ready to be used in GAMA for modelling. 
 
-```model OSMtutorial
+```
+model OSMtutorial
 
 global {
     // Global variables related to the Management units 
@@ -106,7 +107,8 @@ experiment main type: gui {
        species elementOfNewYork aspect: basic; 
     }
     }
-}```
+}
+```
 
 Here is the result, with a special colorization of the different elements regarding the value of the attribute "attrForGama", and an elevation regarding the value of the attribute "height".
 
