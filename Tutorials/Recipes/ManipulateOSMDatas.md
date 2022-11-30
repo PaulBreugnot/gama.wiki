@@ -112,7 +112,7 @@ experiment main type: gui {
 }
 ```
 
-Here is the result, with a special colorization of the different elements regarding the value of the attribute "attrForGama", and an elevation regarding the value of the attribute "height".
+Here is the result, with a special colorization of the different elements regarding the value of the attribute "attrForGama".
 
 ![FinalGama](https://user-images.githubusercontent.com/104968829/204850450-582c5161-1a64-42f0-b3ca-ab38c6ed3f04.png)
 
