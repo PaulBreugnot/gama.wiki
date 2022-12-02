@@ -77,6 +77,16 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ## Research papers that use GAMA as modeling/simulation support
 
+### 2022
+
+* [Misslin, R., Clivot, H., Levavasseur, F., Villerd, J., Soulié, J. C., Houot, S., & Therond, O., 2022. Integrated assessment and modeling of regional recycling of organic waste. Journal of Cleaner Production, 379, 134725.](https://www.sciencedirect.com/science/article/pii/S0959652622042974?casa_token=aeSTl_Eyp2YAAAAA:-BJNurVaO-CaJze0rqCvKkp_a6zddhBwDDoShFC4QUKTdFhQygr-mf_37ihIQwA1a66jq_-3odI)
+* [Pałka, P., Olszewski, R., Kęsik-Brodacka, M., Wendland, A., Nowak, K., Szczepankowska-Bednarek, U., & Liebers, D. T., 2022. Using multiagent modeling to forecast the spatiotemporal development of the COVID-19 pandemic in Poland. Scientific Reports, 12(1), 1-18.](https://www.nature.com/articles/s41598-022-15605-9)
+* [Frasheri, M., Struhar, V., Papadopoulos, A. V., & Causevic, A., 2022. Ethics of Autonomous Collective Decision-Making: The Caesar Framework. Science and Engineering Ethics, 28(6), 1-27.](https://link.springer.com/article/10.1007/s11948-022-00414-0)
+* [Estacio, I., Hadfi, R., Blanco, A., Ito, T., & Babaan, J., 2022. Optimization of tree positioning to maximize walking in urban outdoor spaces: A modeling and simulation framework. Sustainable Cities and Society, 86, 104105.](https://www.sciencedirect.com/science/article/pii/S2210670722004206?casa_token=oUJgnozD9e8AAAAA:8h3F2gogQIWAncZo9bJfqkJJbcL6aw4YjRT12v_RTfIuC8xn9HyYjEbCZcPjQHzAMpArpHQRdGc)
+* [Laatabi, A., Becu, N., Marilleau, N., Amalric, M., Pignon-Mussaud, C., Anselme, B., ... & Rousseaux, F., 2022. LittoSIM-GEN: A generic platform of coastal flooding management for participatory simulation. Environmental Modelling & Software, 149, 105319.](https://www.sciencedirect.com/science/article/pii/S1364815222000251?casa_token=HY5p9IcyVDIAAAAA:pRCW5jmIfhs4ZP7uALHvLLeJEcYb6DQHLsKIRlCkrR0L3vwpmrkL_Hai3h_jD41oF5Kclq9_R7s)
+* [Thierry, H., Rose, E., & Rogers, H., 2022. Landscape configuration and frugivore identity affect seed rain during restoration. Oikos, 2022(2).](https://onlinelibrary.wiley.com/doi/full/10.1111/oik.08323)
+
+
 ### 2021
 
 * [Bhowmick, D., Winter, S., Stevenson, M. and Vortisch, P., 2021. Exploring the viability of walk-sharing in outdoor urban spaces. Computers, Environment and Urban Systems, 88, p.101635.](https://doi.org/10.1016/j.compenvurbsys.2021.101635)
