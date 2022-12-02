@@ -77,7 +77,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ## Research papers that use GAMA as modeling/simulation support
 
-### 2022
+### 2022 [To complete]
 
 * [Misslin, R., Clivot, H., Levavasseur, F., Villerd, J., Soulié, J. C., Houot, S., & Therond, O., 2022. Integrated assessment and modeling of regional recycling of organic waste. Journal of Cleaner Production, 379, 134725.](https://www.sciencedirect.com/science/article/pii/S0959652622042974?casa_token=aeSTl_Eyp2YAAAAA:-BJNurVaO-CaJze0rqCvKkp_a6zddhBwDDoShFC4QUKTdFhQygr-mf_37ihIQwA1a66jq_-3odI)
 * [Pałka, P., Olszewski, R., Kęsik-Brodacka, M., Wendland, A., Nowak, K., Szczepankowska-Bednarek, U., & Liebers, D. T., 2022. Using multiagent modeling to forecast the spatiotemporal development of the COVID-19 pandemic in Poland. Scientific Reports, 12(1), 1-18.](https://www.nature.com/articles/s41598-022-15605-9)
@@ -87,7 +87,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 * [Thierry, H., Rose, E., & Rogers, H., 2022. Landscape configuration and frugivore identity affect seed rain during restoration. Oikos, 2022(2).](https://onlinelibrary.wiley.com/doi/full/10.1111/oik.08323)
 
 
-### 2021
+### 2021 [To complete]
 
 * [Bhowmick, D., Winter, S., Stevenson, M. and Vortisch, P., 2021. Exploring the viability of walk-sharing in outdoor urban spaces. Computers, Environment and Urban Systems, 88, p.101635.](https://doi.org/10.1016/j.compenvurbsys.2021.101635)
 * [Polanco, L.D. and Siller, M., 2021. Crowd management COVID-19. Annual Reviews in Control.](https://doi.org/10.1016/j.arcontrol.2021.04.006)
