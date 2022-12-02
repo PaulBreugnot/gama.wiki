@@ -45,9 +45,7 @@ If typed correctly, QGis should understand that you want to select only polygons
 
 ![8_SaveSelectedFeatures](https://user-images.githubusercontent.com/104968829/205203070-ad210146-6172-4c69-b3b6-a84ef25d3563.png)
 
-Then, we can create a new field for the new buildings layer to allow a better handling in GAMA platform do differenciate colors : first, enter you attribute table of the layer. 
-
-![8_OpenAttributes](https://user-images.githubusercontent.com/104968829/205203144-68f78fef-6229-4f63-8da0-cf5b18599052.png)
+Then, we can create a new field for the new buildings layer to allow a better handling in GAMA platform do differentiate colors : first, enter you attribute table of the layer. 
 
 Then, go to edit mode (the pen icon on the top left corner) and select field calculator. 
 
