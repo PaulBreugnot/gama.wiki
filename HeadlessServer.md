@@ -80,7 +80,7 @@ It is triggered by sending a json object formatted as follows to the server:
   "status": "<status>", //optional
   "dialog": "<dialog>", //optional
   "parameters": "<params>", //optional
-  "until": "<end_condition>" //optional
+  "until": "<end_condition>", //optional
 }
 ```
 The `model` parameter indicates the path of the experiment file on the server's file-system, and `experiment` is the actual name of the experiment to run.
@@ -121,7 +121,7 @@ It is triggered by sending a json object formatted as follows to the server
   "type": "play",
   "socket_id": "<socket_id>",
   "exp_id": "<experiment_id>",
-  "sync": "<synchronized>" //optional
+  "sync": "<synchronized>", //optional
 }
 ```
 
@@ -178,7 +178,7 @@ It is triggered by sending a json object formatted as follows to the server
   "socket_id": "<socket_id>",
   "exp_id": "<experiment_id>",
   "nb_step": "<number_of_steps>", //optional
-  "sync": "<synchronized>" // optional
+  "sync": "<synchronized>", // optional
 }
 ```
 
@@ -213,7 +213,7 @@ It is triggered by sending a json object formatted as follows to the server
   "socket_id": "<socket_id>",
   "exp_id": "<experiment_id>",
   "parameters": "<params>", //optional
-  "until": "<end_condition>" //optional
+  "until": "<end_condition>", //optional
 }
 ```
 Just like for the `load` command, the `parameters` and the `until` parameters are optional and must follow the same formatting.
@@ -276,8 +276,8 @@ All messages send by gama-server follow a json architecture that is formatted as
 }
 ```
 
-### Messages types:
-So all messages have in common a `type` field that informs the client of the type of message sent.
+### Messages types
+All messages have in common a `type` field that informs the client of the type of message sent.
 The different types possibles are:
 * `ConnectionSuccessful`: Used when a client connected without any problem to gama-server
 * `SimulationStatus`: Signals a message representing a simulation status
@@ -329,83 +329,73 @@ So for example if you send an expression command to gama, with a `socket_id` of 
 ```
 
 The `command` field is very useful for clients that run multiple simulations and commands at the same time, as it can be used to retrace which command the message responds to. 
-**Note**: The `command` field contains all the parameters of the command sent by the client, including those that are not useful for GAMA to treat the command, you can thus use it to store more data, like an internal id used by the client, some kind of counter etc.. 
+**Note**: The `command` field contains all the parameters of the command sent by the client, including those that are not useful for GAMA to execute the command, you can thus use it to store more data, like an internal id used by the client, some kind of counter etc.. 
 
-In case there is an error resulting from the processing of your command, you may receive a of an error of type:
+In case there is an error resulting from the processing of your command, you may receive an error message of type:
 * **MalformedRequest** if you forgot a mandatory parameter to execute the command or gave objects that couldn't be de-serialized. The list of required parameters will be sent as a string in the `content` field.
 * **UnableToExecuteRequest** if you are trying to execute a command on a simulation that is not currently running or some other problem of "logic". You will find more informations in the `content` field.
 * **RuntimeError** and **GamaServerError** if while executing your command, an exception happens, either in gaml code for **RuntimeError** or in gama's code for **GamaServerError**. The exception's description will be given in the `content` field, as a json object containing the error message and the stack trace.
 
-There is no 'exp_id' field in those messages, because it is already included in all the 'command' fields that are related to an experiment.
+There is no `exp_id` field in those messages, because it is already included in all the `command` fields that are related to an experiment.
 
 ### errors and exceptions
 
-* `SimulationStatusError`: Signals a message representing a simulation error status
-* `SimulationErrorDialog`: Signals a message representing what would be an dialog in gama with an interface
-* `SimulationError`: Signals a message representing an error raised in a running simulation
-* `RuntimeError`: Signals a message representing an exception raised in gama-server while trying to process a command
-* `GamaServerError`: Signals a message representing an unknown exception raised in gama-server (can be unrelated to any command)
-* `MalformedRequest`: Signals that a command sent by the client doesn't follow the expected format (lack of parameter, wrong type etc.)
-* `UnableToExecuteRequest`:
+In addition to the error messages you can receive when directly requesting to execute a command (`MalformedRequest`, `UnableToExecuteRequest`) described in the [command answers](#command-answers) section, or the network errors that can be raised for external problems, it is possible that gama-server encounters an exception while running. In that case gama-server will send a json message formatted as described in the [Gama-server messages](#gama-server-messages) section, the two different types would either be `GamaServerError`, `RuntimeError` or `SimulationError` and the `content` field would be filled as follows:
+```yaml
+{
+  "exception": "The java class of the exception",
+  "message": "The message describing the problem",
+  "stack": [],//The stack trace of the exception given as a list of strings
+}
+```
+the `exp_id` and `command` fields would be present if possible, depending on where the exception happens.
 
-
-**TODO**
 ### Simulations outputs
-**TODO**
 
+As mentioned in the [introduction](#general-description-of-interactions) and the description of the [load command](#the-load-command). You can ask gama-server to redirect the simulation's outputs. There are 3 different types of output produced by a simulation that you can chose to redirect or not:
+* the messages in the dialogs
+* the messages in the status-bar
+* the messages in the gama console
+Each has an associated boolean that you have to set to `true` in the [load command](#the-load-command) in order to have it redirected to the client.
+
+The output messages are sent directly to the client as soon as they are asked by the simulation. The format of the output messages follows the usual [message format](#gama-server-messages). The `exp_id` will always be filled with the current experiment id, the 'command' field won't be present.
+The different types of messages possible are:
+* for dialog messages: `SimulationDialog` and `SimulationErrorDialog` respectively for normal dialogs and error dialogs
+* for status messages: `SimulationStatusNeutral`, `SimulationStatusError`, `SimulationStatusInform`, `SimulationStatus`
+* for console messages: `SimulationOutput` for the messages written with the `write` statement and `SimulationDebug` for the ones written with the `debug` statement.
+
+The `content` field will be formatted as follows:
+* for dialog messages, it's directly a string containing the message
+* for status messages: 
+```yaml
+{
+  "message": "the status message",
+  "icon": "the name/path of the associated icon", //only present for some SimulationStatus and SimulationStatusInform messages
+  "color": 
+  {
+    "r": "red value", 
+    "g": "green value", 
+    "b": "blue value",
+  }, // The background color in the status-bar, only present in some SimulationStatus messages
+}
+```
+* for console messages:
+```yaml
+{
+  "message": "the message as it would be written in the console",
+  "color": 
+  {
+    "r": red_value, 
+    "g": green_value, 
+    "b": blue value,
+  }, // The text color
+  "cycle": simulation_cycle, // the cycle of the simulation at the moment the debug statement is executed, only for SimulationDebug messages
+}
+```
 
 ## Python wrapper
 
-** TODO: that's the old version **
-
-A python package is available to interact with Gama server as a client, you can find it [here](https://github.com/gama-platform/Gama-client-python). It will take care of formatting the queries to the server and receiving the answers. You simply have to install the package into your python environment with the command `pip install gama-client` and then import `gama-client` into your python files and instantiate a GamaClient object to start communicating with Gama server. For more informations follow the `README.md` available on the package's github.
-
-Here is an example python program using it to run a gaml file:
-
-```python
-import time
-import gama_client
-import asyncio
-
-
-async def main():
-	MY_SERVER_URL = "localhost"
-	MY_SERVER_PORT = 6868
-	GAML_FILE_PATH_ON_SERVER = "/opt/gama-platform/headless/samples/predatorPrey/predatorPrey.gaml"
-	EXPERIMENT_NAME = "prey_predatorExp"
-
-	client = gama_client.GamaClient(MY_SERVER_URL, MY_SERVER_PORT)
-
-	print("connecting to Gama server")
-	await client.connect()
-
-	print("initialize a gaml model")
-	experiment_id = await client.init_experiment(GAML_FILE_PATH_ON_SERVER, EXPERIMENT_NAME)
-	if experiment_id == "":
-		print("error while initializing")
-		return
-
-	print("initialization successful, running the model")
-	playing = await client.play(experiment_id)
-	if not playing:
-		print("error while trying to run the experiment", experiment_id)
-		return
-
-	print("model running, waiting a bit")
-	time.sleep(3)
-
-	print("pausing the model")
-	if not await client.pause(experiment_id):
-		print("unable to pause the experiment", experiment_id)
-		return
-
-	print("asking simulation the value of: cycle=", await client.expression(experiment_id, r"cycle"))
-	print("asking simulation the value of: nb_preys/nb_preys_init=", await client.expression(experiment_id, r"nb_preys/nb_preys_init"))
-
-if __name__ == "__main__":
-	asyncio.run(main())
-
-```
+A python package is available to interact with Gama server as a client, you can find it [here](https://github.com/gama-platform/Gama-client-python). It will take care of formatting the queries to the server and receiving the answers. You simply have to install the package into your python environment with the command `pip install gama-client` and then import `gama-client` into your python files and instantiate a `GamaClient` object to start communicating with Gama server. For more information follow the `README.md` available on the package's github.
 
 ## Javascript Client
 The current javascript client version is being developed in this repository [gama.client](https://github.com/gama-platform/gama.client)
