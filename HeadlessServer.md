@@ -125,7 +125,7 @@ It is triggered by sending a json object formatted as follows to the server
 }
 ```
 
-The `socket_id` is used to identify the client, the `experiment_id` to identify the experiment to play, and the optional `sync` is a boolean used in the case where there was an end condition defined in the `load` command, if it is true, gama-server will not send a response to the command, but only a end of simulation message once the condition is reached, if it's false gama-server will send both the response to the command and the end-condition-reached message.
+The `socket_id` is used to identify the client, the `experiment_id` to identify the experiment to play, and the optional `sync` is a boolean used in the case where there was an end condition defined in the `load` command, if it is true, gama-server will not send a response to the command, but only a end of simulation message once the condition is reached, if it's false gama-server will send both the response to the command and the `SimulationEnded` message.
 
 #### Answer from gama-server
 
