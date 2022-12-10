@@ -399,7 +399,7 @@ display Segregation {
 * `maximize` (float): the value the algorithm tries to maximize
 * `minimize` (float): the value the algorithm tries to minimize
 * `nb_iter_cst_temp` (int): number of iterations per level of temperature
-* `temp_decrease` (float): temperature decrease coefficient
+* `temp_decrease` (float): temperature decrease (mutiplicative) coefficient
 * `temp_end` (float): final temperature
 * `temp_init` (float): initial temperature 
  	
