@@ -30,6 +30,24 @@ to run a Gama server on the port `6868`.
 ### From the source code
 In Eclipse, instantiate a headless server by running ```msi.gama.headless.id4_full``` with the following argument ```-os ${target.os} -ws ${target.ws} -arch ${target.arch} -nl ${target.nl} -socket 6868``` (you can specify any other port)
 
+### From docker
+
+First ensure to pull the official docker image 
+
+```bash
+docker pull gamaplatform/gama:<version>
+```
+
+Then, run the container with the image you just pulled.
+
+Do not forget to (1) expose the port you're starting your server on, and (2) mount your workspace inside the started container as below :
+
+```bash
+docker run -v <path/to/your/workspace>:/working_dir -p 6868:6868 gamaplatform/gama:<version> -socket 6868
+```
+
+For more informations, please refer to [Docker's official documentation](https://docs.docker.com/engine/reference/commandline/run/) or [GAMA image's repository](https://github.com/gama-platform/gama.docker).
+
 # Interacting with Gama Server
 
 ## Connection
