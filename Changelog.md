@@ -1,4 +1,4 @@
-# Major changes from 1.8.1 to 1.8.2
+# Major changes from 1.8.1 to 1.9.0
 
 ## Population generation
 We can now completely generate a population of agents based on the description of its distribution thanks to the `generate` [statement](Statements#generate).
@@ -15,7 +15,7 @@ Pedestrian Skill & New Driving Skill
 * Server / Listener
 
 ## Installers & versions
-Gama 1.8.2 comes with a dedicated installer for every platform, so it's easier for newcomers to get it working.
+Gama 1.9.0 comes with a dedicated installer for every platform, so it's easier for newcomers to get it working.
 The MacOS version is now signed and we even have a special build for the M1 architecture which dramatically improves the performances.
 
 ## Physics
@@ -44,7 +44,7 @@ better use of threads
 ## Layouts
 
 ## Environment
-Gama 1.8.2 now works with JDK17 and has been tested with Windows 10 and 11, MacOS Big Sur and Monterey as well as Ubuntu 20.04 and 22.04.
+Gama 1.9.0 now works with JDK17 and has been tested with Windows 10 and 11, MacOS Big Sur and Monterey as well as Ubuntu 20.04 and 22.04.
 This version drops the support for 32 bits architectures.
 
 ## User interface
@@ -76,7 +76,7 @@ A huge work has been done to make this version more stable and bug free
 
 # Detailed closed issues
 
-You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=is%3Aclosed+label%3A"V.+1.8.2"). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any
+You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=+is%3Aclosed+label%3A%22V.+1.8.2%22%2C%22V.+1.9.0%22). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any
 issue on github (via the mailing list or internally for example).
 
 # Detailed commits list
