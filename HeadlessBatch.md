@@ -7,8 +7,8 @@ This headless mode is the _Batch_ one.
 The advantage of this mode is how easily it is to prepare and launch, contrarily to the [Headless Legacy](HeadlessLegacy), this mode do not need any other file than the GAML file holding the experiment of [_type_ `batch`](BatchExperiments).
 
 Once you finished preparing your batch experiment, you can run it with a command similar to this out:
-```
-bash ./gama-headless.sh [option] -batch experimentName /path/to/file.gaml
+```bash 
+./gama-headless.sh [option] -batch experimentName /path/to/file.gaml
 ```
 * with:
   * `-batch`: the runner flag to launch a batch exploration
