@@ -1,17 +1,5 @@
 # Headless Legacy
 
-## Table of contents 
-
-* [Headless Mode](#headless-mode)
-	* [Getting started](#getting-started)
-	* [Experiment Input File](#experiment-input-file)
-		* [Heading](#heading)
-		* [Parameters](#parameters)
-		* [Outputs](#outputs)
-	* [Output Directory](#output-directory)
-	* [Simulation Output](#simulation-output)
-
-
 ## Getting started
 
 This headless mode is the _Legacy_ one. So, if you are already familiar with headless from version 1.8.1 or older, nothing changed.
@@ -21,8 +9,8 @@ This mode relies on writing an explicit simulation plan in XML file. Those simul
 
 You can generate a first XML file corresponding to an existing experiment with the following command: 
 
-```
-bash ./gama-headless.sh -xml experimentName /path/to/inputFile.gaml /path/to/outputFile.xml
+```bash 
+./gama-headless.sh -xml experimentName /path/to/inputFile.gaml /path/to/outputFile.xml
 ```
 * with:
   * `-xml`: the flag asking the headless to generate a XML file well-formatted for our experiment
@@ -33,8 +21,8 @@ bash ./gama-headless.sh -xml experimentName /path/to/inputFile.gaml /path/to/out
 You can see more in details the content of the generated XML file (applied on the model _Predator Prey_) in [the Experiment Input File part](#experiment-input-file).
 
 Once you finished preparing your XML file, you can run it with a command similar to the following one:
-```
-bash ./gama-headless.sh /path/to/file.xml /path/to/generated/outputFolder
+```bash 
+./gama-headless.sh /path/to/file.xml /path/to/generated/outputFolder
 ```
 * with:
   * `/path/to/file.xml`: the path (relative or absolute) to the XML file containing the full exploration plan to run by the headless
@@ -46,7 +34,7 @@ You can see result output folder in [the Simulation Output part](#simulation-out
 
 The XML input file contains for example (you can find it next to the file `gama-headless.sh` at the path `samples/predatorPrey.xml`:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <Experiment_plan>
 	<Simulation experiment="prey_predatorExp" finalStep="1000" id="0" seed="1.0" sourcePath="./samples/predatorPrey/predatorPrey.gaml">
@@ -73,7 +61,7 @@ The XML input file contains for example (you can find it next to the file `gama-
 
 ### Heading
 
-```
+```xml
 <Simulation experiment="prey_predatorExp" finalStep="1000" id="0" seed="1.0" sourcePath="./samples/predatorPrey/predatorPrey.gaml">
 ```
 
@@ -89,7 +77,7 @@ The XML input file contains for example (you can find it next to the file `gama-
 ### Parameters
 One line per parameter you want to specify a value to:
 
-```
+```xml
 <Parameter name="Nb Preys: " type="INT" value="200" var="nb_preys_init"/>
 ```
 
@@ -104,7 +92,7 @@ One line per parameter you want to specify a value to:
 ### Outputs
 One line per output value you want to retrieve. Outputs can be the name of monitors or displays defined in the 'output' section of experiments, or the names of attributes defined in the experiment or the model itself (in the 'global' section).
 
-```
+```xml
     ... with the name of a monitor defined in the 'output' section of the experiment...
     <Output framerate="1" id="1" name="Number of predators"/>
     ... with the name of a (built-in) variable defined in the experiment itself...
@@ -148,7 +136,7 @@ out
 ## Simulation Output
 A file named `simulation-output.xml` is created with the following contents when the experiment runs.
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <Simulation id="0" >
 	<Step id='0' >
