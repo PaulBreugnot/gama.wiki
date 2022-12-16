@@ -51,7 +51,7 @@ if speed = 5 {
 
 ## Table of Contents
 
-[advanced_driving](#advanced_driving), [driving](#driving), [dynamic_body](#dynamic_body), [fipa](#fipa), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), [static_body](#static_body), [thread](#thread), 
+[advanced_driving](#advanced_driving), [driving](#driving), [dynamic_body](#dynamic_body), [fipa](#fipa), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [pedestrian](#pedestrian), [pedestrian_road](#pedestrian_road), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), [static_body](#static_body), [thread](#thread), 
     	
 ----
 
@@ -1036,6 +1036,192 @@ do send to:"group name" contents:"I am new in this group";
 ##### Examples: 
 ``` 
  do leave_group with_name:"my_group";
+```
+
+    	
+----
+
+
+
+
+## `pedestrian`
+
+ 
+
+### Variables
+
+	   
+* **`A_obstacles_SFM`** (`float`): Value of A in the SFM model for obstacles - the force of repulsive interactions (classic values : mean = 4.5, std = 0.3)   
+* **`A_pedestrians_SFM`** (`float`): Value of A in the SFM model for pedestrians - the force of repulsive interactions (classic values : mean = 4.5, std = 0.3)   
+* **`avoid_other`** (`boolean`): has the pedestrian to avoid other pedestrians?   
+* **`B_obstacles_SFM`** (`float`): Value of B in the SFM model for obstacles - the range (in meters) of repulsive interactions   
+* **`B_pedestrians_SFM`** (`float`): Value of B in the SFM model for pedestrians - the range (in meters) of repulsive interactions   
+* **`current_index`** (`int`): the current index of the agent waypoint (according to the waypoint list)   
+* **`current_waypoint`** (`geometry`): the current waypoint of the agent   
+* **`final_waypoint`** (`geometry`): the final waypoint of the agent   
+* **`forces`** (`map`): the map of forces   
+* **`gama_SFM`** (`float`): Value of gama in the SFM model  the amount of normal social force added in tangential direction. between 0.0 and 1.0 (classic values : mean = 0.35, std = 0.01)   
+* **`k_SFM`** (`float`): Value of k in the SFM model: force counteracting body compression   
+* **`kappa_SFM`** (`float`): Value of kappa in the SFM model: friction counteracting body compression   
+* **`lambda_SFM`** (`float`): Value of lambda in the SFM model - the (an-)isotropy (between 0.0 and 1.0)   
+* **`minimal_distance`** (`float`): Minimal distance between pedestrians   
+* **`n_prime_SFM`** (`float`): Value of n' in the SFM model (classic values : mean = 3.0, std = 0.7)   
+* **`n_SFM`** (`float`): Value of n in the SFM model (classic values : mean = 2.0, std = 0.1)   
+* **`obstacle_consideration_distance`** (`float`): Distance of consideration of obstacles (to compute the nearby obstacles, used as distance, the max between this value and (step * speed) - classic value: 3.5m   
+* **`obstacle_species`** (`list`): the list of species that are considered as obstacles   
+* **`pedestrian_consideration_distance`** (`float`): Distance of consideration of other pedestrians (to compute the nearby obstacles, used as distance, the max between this value and (step * speed) - classic value: 3.5m   
+* **`pedestrian_model`** (`string`): Model use for the movement of agents (Social Force Model). Can be either "simple" or "advanced" (default) for different versions of SFM Helbing model   
+* **`pedestrian_species`** (`list`): the list of species that are considered as pedestrians   
+* **`proba_detour`** (`float`): probability to accept to do a detour   
+* **`relaxion_SFM`** (`float`): Value of relaxion in the SFM model - the amount of delay time for an agent to adapt.(classic values : mean = 0.54, std = 0.05)   
+* **`roads_waypoints`** (`map`): for each waypoint, the associated road   
+* **`shoulder_length`** (`float`): The width of the pedestrian (in meters) - classic values: [0.39, 0.515]   
+* **`tolerance_waypoint`** (`float`): distance to a waypoint (in meters) to consider that an agent is arrived at the waypoint   
+* **`use_geometry_waypoint`** (`boolean`): use geometries as waypoint instead of points   
+* **`velocity`** (`point`): The velocity of the pedestrian (in meters)   
+* **`waypoints`** (`list`): the current list of points/shape that the agent has to reach (path) 
+ 	
+### Actions
+	  
+	 
+#### **`compute_virtual_path`**
+
+**action to compute a path to a location according to a given graph**
+
+
+**Returned type:** `path`  : the computed path, return nil if no path can be taken
+
+##### Additional facets: 
+  	 			
+* **`pedestrian_graph`** (graph): the graph on wich compute the path 			
+* **`target`** (geometry): the target to reach, can be any agent
+
+##### Examples: 
+``` 
+do compute_virtual_path graph: pedestrian_network target: any_point;
+```
+  
+	 
+#### **`release_path`**
+
+**clean all the interne state of the agent**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
+* **`current_road`** (agent): current road on which the agent is located (can be nil)  
+	 
+#### **`walk`**
+
+**action to walk toward the final target using the current_path (requires to use the compute_virtual_path action before)**
+
+
+**Returned type:** `bool`
+
+
+##### Examples: 
+``` 
+do walk;
+```
+  
+	 
+#### **`walk_to`**
+
+**action to walk toward a target**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
+* **`target`** (geometry): Move toward the target using the SFM model 			
+* **`bounds`** (geometry): the geometry (the localized entity geometry) that restrains this move (the agent moves inside this geometry
+
+##### Examples: 
+``` 
+do walk_to {10,10};
+```
+
+    	
+----
+
+
+
+
+## `pedestrian_road`
+
+ 
+
+### Variables
+
+	   
+* **`agents_on`** (`list`): for each people on the road   
+* **`exit_nodes`** (`map`): The exit hub (several exit connected to each road extremities) that makes it possible to reduce angular distance when travelling to connected pedestrian roads   
+* **`free_space`** (`geometry`): for each people on the road   
+* **`intersection_areas`** (`map`): map of geometries to connect segments linked to this road   
+* **`linked_pedestrian_roads`** (`list`): the close pedestrian roads   
+* **`road_status`** (`int`): When road status equals 1 it has 2D continuous space property for pedestrian; when equal to 2 is simply a 1D road 
+ 	
+### Actions
+	  
+	 
+#### **`build_exit_hub`**
+
+**Add exit hub to pedestrian corridor to reduce angular distance between node of the network**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
+* **`pedestrian_graph`** (graph): The pedestrian network from which to find connected corridors 			
+* **`distance_between_targets`** (float): min distances between 2 targets
+
+##### Examples: 
+``` 
+do build_exit_hub pedestrian_graph: pedestrian_network distance_between_targets: 10.0;
+```
+  
+	 
+#### **`build_intersection_areas`**
+
+**Build intersection areas with connected roads**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
+* **`pedestrian_graph`** (graph): The pedestrian network from which to find connected corridors
+
+##### Examples: 
+``` 
+do build_intersection_areas pedestrian_graph: pedestrian_network;
+```
+  
+	 
+#### **`initialize`**
+
+**action to initialize the free space of roads**
+
+
+**Returned type:** `bool`
+
+##### Additional facets: 
+  	 			
+* **`distance`** (float): the maximal distance to the road 			
+* **`obstacles`** (container): the list of species to consider as obstacles to remove from the free space 			
+* **`distance_extremity`** (float): the distance added to the extremimity to connect to other road (in meters) 			
+* **`bounds`** (container): the geometries (the localized entity geometries) that restrains the agent movement (the agent moves inside this geometry 			
+* **`masked_by`** (container): if defined, keep only the part of the geometry that is visible from the location of the road considering the given obstacles 			
+* **`masked_by_precision`** (int): if masked_by is defined, number of triangles used to compute the visible geometries (default: 120) 			
+* **`status`** (int): the status (int) of the road: 1 (default) for roads where agent move on a continuous 2D space and 0 for 1D roads with queu-in queu-out like movement
+
+##### Examples: 
+``` 
+do initialize distance: 10.0 obstacles: [building];
 ```
 
     	

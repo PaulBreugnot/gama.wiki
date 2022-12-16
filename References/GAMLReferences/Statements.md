@@ -399,7 +399,7 @@ display Segregation {
 * `maximize` (float): the value the algorithm tries to maximize
 * `minimize` (float): the value the algorithm tries to minimize
 * `nb_iter_cst_temp` (int): number of iterations per level of temperature
-* `temp_decrease` (float): temperature decrease (mutiplicative) coefficient
+* `temp_decrease` (float): temperature decrease coefficient. At each iteration, the current temperature is multiplied by this coefficient.
 * `temp_end` (float): final temperature
 * `temp_init` (float): initial temperature 
  	
@@ -2224,7 +2224,7 @@ highlight my_species(0) color: #blue;
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only
 * `aggregation` (a label), takes values in: {min, max, avr}: the agregation method
 * `init_solution` (map): init solution: key: name of the variable, value: value of the variable
-* `iter_max` (int): number of iterations
+* `iter_max` (int): number of iterations. this number corresponds to the number of "moves" in the parameter space. For each move, the algorithm will test the whole neighborhood of the current solution, each neighbor corresponding to a particular set of parameters and thus to a run. Thus, there can be several runs per iteration (maximum: 2^(number of parameters)).
 * `maximize` (float): the value the algorithm tries to maximize
 * `minimize` (float): the value the algorithm tries to minimize 
  	
@@ -3305,7 +3305,7 @@ put -30 all: true in: putMap; // putMap equals ["x"::-30,"y"::-30, "z"::-30]
 * `cycle_size_max` (int): minimal size of the considered cycles
 * `cycle_size_min` (int): maximal size of the considered cycles
 * `init_solution` (map): init solution: key: name of the variable, value: value of the variable
-* `iter_max` (int): number of iterations
+* `iter_max` (int): number of iterations. this number corresponds to the number of "moves" in the parameter space. For each move, the algorithm will test the whole neighborhood of the current solution, each neighbor corresponding to a particular set of parameters and thus to a run. Thus, there can be several runs per iteration (maximum: 2^(number of parameters)).
 * `maximize` (float): the value the algorithm tries to maximize
 * `minimize` (float): the value the algorithm tries to minimize
 * `nb_tests_wthout_col_max` (int): number of movements without collision before shortening the tabu list
@@ -3759,7 +3759,7 @@ declare the actions an agent execute when enforcing norms of others during a per
 * `header` (boolean): an expression that evaluates to a boolean, specifying whether the save will write a header if the file does not exist
 * `rewrite` (boolean): a boolean expression specifying whether to erase the file if it exists or append data at the end of it. Only applicable to "text" or "csv" files. Default is true
 * `to` (string): an expression that evaluates to an string, the path to the file, or directly to a file
-* `type` (an identifier), takes values in: {shp, text, csv, asc, geotiff, image, kml, kmz, json, dimacs, dot, gexf, graphml, gml, graph6}: an expression that evaluates to an string, the type of the output file (it can be only "shp", "asc", "geotiff", "image", "text" or "csv") 
+* `type` (an identifier), takes values in: {shp, text, csv, asc, geotiff, image, kml, kmz, json, dimacs, dot, gexf, graphml, gml, graph6}: an expression that evaluates to a string, the type of the output file (it can be only "shp", "asc", "geotiff", "image", "text" or "csv") 
  	
 #### Definition
 
@@ -4318,7 +4318,7 @@ switch 3 {
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only
 * `aggregation` (a label), takes values in: {min, max, avr}: the agregation method
 * `init_solution` (map): init solution: key: name of the variable, value: value of the variable
-* `iter_max` (int): number of iterations
+* `iter_max` (int): number of iterations. this number corresponds to the number of "moves" in the parameter space. For each move, the algorithm will test the whole neighborhood of the current solution, each neighbor corresponding to a particular set of parameters and thus to a run. Thus, there can be several runs per iteration (maximum: 2^(number of parameters)).
 * `maximize` (float): the value the algorithm tries to maximize
 * `minimize` (float): the value the algorithm tries to minimize
 * `tabu_list_size` (int): size of the tabu list 

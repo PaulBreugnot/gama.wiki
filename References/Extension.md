@@ -7,4 +7,3 @@
 ## Introduction
 This page provides a link to each of the extension pages. Extensions are the additional GAMA plugins that exist in the GAMA GitHub repository but will not be packaged with the release. **These extensions are not maintained by GAMA core team but by their authors.**
 * [ummisco.gaml.extensions.sound](PluginDocumentation/Extension_ummisco.gaml.extensions.sound)
-* [miat.gaml.extensions.pedestrian](PluginDocumentation/Extension_miat.gaml.extensions.pedestrian)
