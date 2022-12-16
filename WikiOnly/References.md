@@ -94,7 +94,8 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 * [Cantizano, A., Caro, R., Fernández, M., & Ayala, P. (2022). Human factors in the model of urban fire spread in Madrid (Spain) focused on the poor population. Sustainability, 14(8), 4486.](https://www.mdpi.com/2071-1050/14/8/4486)
 * [Truong, Q. C., Nguyen, T. H., Tatsumi, K., Pham, V. T., & Tri, V. P. D. (2022). A Land-Use Change Model to Support Land-Use Planning in the Mekong Delta (MEKOLUC). Land, 11(2), 297.](https://www.mdpi.com/2073-445X/11/2/297)
 * [Haddad, H., Bouyahia, Z., & Horchani, L. (2022). On the Sustainability of Shared Mobility Since COVID-19: From Socially Structured to Social Bubble Vanpooling. Sustainability, 14(23), 15764.](https://www.mdpi.com/2071-1050/14/23/15764)
-
+* [Ayoub, N., Jara-Figueroa, C., Grignard, A., & Larson, K. (2023). Proxymix: Influence of Spatial Configuration on Human Collaboration Through Agent-Based Visualization. In Proceedings of SAI Intelligent Systems Conference (pp. 354-362). Springer, Cham.](https://doi.org/10.1007/978-3-031-16078-3_23)
+* [Wedrychowicz, B., Maleszka, M., & Sinh, N. V. (2022). Agent Based Model of Elementary School Group Learning. In Asian Conference on Intelligent Information and Database Systems (pp. 697-710). Springer, Singapore.](https://doi.org/10.1007/978-981-19-8234-7_54)
 
 ### 2021 [To complete]
 
