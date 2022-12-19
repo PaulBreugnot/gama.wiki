@@ -2,22 +2,6 @@
 
 This page exposes some of the most common problems a user may encounter when running GAMA — and offers advices and workarounds for them. It will be regularly enriched with new contents. Note also that the [Issues section](https://github.com/gama-platform/gama/issues) of the website might contain precious information on crashes and bugs encountered by other users. If neither the workarounds described here nor the solutions provided by other users allow to solve your particular problem, please submit a new issue report to the developers.
 
-## Table of contents 
-
-* [Troubleshooting](#troubleshooting)
-    * [Table of contents](#table-of-contents)
-    * [On Ubuntu (& Linux Systems)](#on-ubuntu--linux-systems)
-        * [Workaround if OpenGL display crash GAMA](#workaround-if-opengl-display-crash-gama)
-        * [Wrong dark theme](#wrong-dark-theme)
-    * [On macOS](#on-macos)
-        * [First launch of GAMA should be in GUI mode](#first-launch-of-gama-should-be-in-gui-mode)
-    * [On Windows](#on-windows)
-        * [Problem with some Radeon graphics cards and Opengl display](#problem-with-some-radeon-graphics-cards-and-opengl-display)
-        * [Problem with High-DPI devices and Java2D display](#problem-with-high-dpi-devices-and-java2d-display)
-    * [Memory problems](#memory-problems)
-    * [Charting problems](#charting-problems)
-    * [Submitting an Issue](#submitting-an-issue)
-
 ## On Ubuntu (& Linux Systems)
 
 ### Workaround if OpenGL display crash GAMA
@@ -62,6 +46,11 @@ When GAMA has just been downloaded and installed, it needs to be first launched 
 If it is first launched in the headless mode, GAMA will be damaged and the installed version needs to be removed and re-installed.
 
 ## On Windows
+
+### Some scale factors break `#user_location`
+
+It has been reported that on Windows, for displays with a scale factor of 175%, 225%, 250% and 300%, the value of the variable `#user_location` is wrong (seems to be multiplied by 1.75, 2.25, 2.5 or 3) to avoid those problems we recommend that you stick to scaling factors of 100%, 125%, 150% or 200%.
+
 
 ### Problem with some Radeon graphics cards and Opengl display
 
