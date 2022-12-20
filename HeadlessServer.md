@@ -413,7 +413,7 @@ The `content` field will be formatted as follows:
 
 ## Python wrapper
 
-A python package is available to interact with Gama server as a client, you can find it [here](https://github.com/gama-platform/Gama-client-python). It will take care of formatting the queries to the server and receiving the answers. You simply have to install the package into your python environment with the command `pip install gama-client` and then import `gama-client` into your python files. For more information follow the `README.md` available on the package's github.
+A python package is available to interact with Gama server as a client, you can find it [here](https://github.com/gama-platform/Gama-client-python). It will take care of formatting the queries to the server and receiving the answers. You simply have to install the package into your python environment with the command `pip install gama-client` and then import `gama_client` into your python files. For more information follow the `README.md` available on the package's github.
 
 ## Javascript Client
 There is also a javascript client being developed in this repository [gama.client](https://github.com/gama-platform/gama.client)
