@@ -12,8 +12,9 @@ We can now completely generate a population of agents based on the description o
 * Display: heatmaps
 
 ## Headless
-* Batch
-* Server / Listener
+We have two new headless modes:
+* **batch** makes it possible to run a simulation in gama-headless without any external file in a simple command line
+* **gama-server** runs an instance of gama-headless that will just wait for commands and execute them live.
 
 ## Installers & versions
 Gama 1.9.0 comes with a dedicated installer for every platform, so it's easier for newcomers to get it working.
@@ -28,17 +29,13 @@ To increase the integration between Gama and other applications we improved a lo
 * Adding support for the websocket protocol in the `network` skill
 * General work on the network skill with communication outside of Gama in mind
 
-## Batch
-
 ## Parameters exploration methods 
 SOBOL, PSO, Custom
 
 ## Speed improvement
 better use of threads
 
-## Graphes
-
-## Saving / Loading files
+## Graphs
 
 ## Shortest path
 
@@ -49,17 +46,18 @@ Gama 1.9.0 now works with JDK17 and has been tested with Windows 10 and 11, MacO
 This version drops the support for 32 bits architectures.
 
 ## User interface
-Dark mode integration
+We integrated a full support for the dark mode on every platform.
 
 ## User interaction
-It is now possible to open wizards and Dialog from the GAML code.
+It is now possible to open wizards and dialogs from the GAML code thanks to the [user_confirm](OperatorsSZ#user_confirm), [user_input_dialog](OperatorsSZ#user_input_dialog), [wizard](OperatorsSZ#wizard) and [wizard_page](OperatorsSZ#wizard_page) operators.
 
 ## Display OpenGL
-* A lot faster (2 times)
-* Camera / Rotation / Light
+A huge work has been done on the displays and specifically on opengl ones. Keypoints are:
+* It is a lot faster (2 times)
+* It is more flexible and all the display's settings about the camera/rotation/light are now done with proper separate statements inside the display instead of through facets
 
 ## File manipulation
-Adding support for copy, remove, zip operations
+You can now completly manipulate files directly in the gama models with dedicated copy, remove, zip etc. operators.
 
 ## Bug fixes
 A huge work has been done to make this version more stable and bug free
