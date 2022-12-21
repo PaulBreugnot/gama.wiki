@@ -15,7 +15,6 @@ New variable type (field) to support the management (import and use) of large ra
 * import large mono/multi-band rasters 
 * display large rasters
 
-## Speed improvement
 
 ## Headless
 We have two new headless modes:
