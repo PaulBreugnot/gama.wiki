@@ -8,8 +8,11 @@ We can now completely generate a population of agents based on the description o
 * New Driving Skill: The driving skill has been completely redesigned in order to offer a more realistic representation of driver behavior (by explicitly using the Intelligent Driver Model and Lane-change Model MOBIL) and by allowing to take into account multi-lane vehicles - this allows for example to simulate mixed traffic composed of motorcycles and cars.
 
 ## Field & Mesh
-* Big/multiband rasters import
-* Display: heatmaps
+New variable type (field) to support the management (import and use) of large raster geographic data. It allows in particular to:
+* import large mono/multi-band rasters 
+* display large rasters
+
+## Speed improvement
 
 ## Headless
 We have two new headless modes:
