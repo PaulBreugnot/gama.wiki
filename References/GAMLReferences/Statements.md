@@ -2342,6 +2342,7 @@ else {
 * `color` (rgb): in the case of a shapefile, this the color used to fill in geometries of the shapefile. In the case of an image, it is used to tint the image
 * `file` (any type in [string, file]): the name/path of the image (in the case of a raster image)
 * `gis` (any type in [file, string]): the name/path of the shape file (to display a shapefile as background, without creating agents from it)
+* `matrix` (matrix): the matrix containing the values of each pixel as integer following ARGB format
 * `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer. In case of negative value OpenGl will position the layer out of the environment.
 * `refresh` (boolean): (openGL only) specify whether the image display is refreshed or not. (false by default, true should be used in cases of images that are modified over the simulation)
 * `rotate` (float): Defines the angle of rotation of this layer, in degrees, around the z-axis.
@@ -2369,6 +2370,15 @@ display my_display {
 ``` 
 display my_display { 
    image background file:"../images/my_backgound.jpg"; 
+}
+```
+
+
+* If you already have your image stored in a matrix
+
+``` 
+display my_display { 
+   image in_matrix value: my_image_matrix; 
 }
 ```
 
