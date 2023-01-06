@@ -54,7 +54,7 @@ For more informations, please refer to [Docker's official documentation](https:/
 
 To connect to gama-server as a client you just need to access the following address: `ws://<ip>:<port>`. For example if you try to connect to a gama-server running on your current computer and started with the command `gama-headless -socket 6868`, you will have to connect to `ws://localhost:6868`.
 
-Once a client is connected, gama-server will send a connection object containing the `socket_id`, it is used to represents the current connection. It must be saved by the client and reused in every command sent to gama-server.
+Once a client is connected, gama-server will send a json object of type `ConnectionSuccessful`.
 
 ## General description of interactions
 
@@ -83,7 +83,7 @@ It is triggered by sending a json object formatted as follows to the server
 }
 ```
 #### Answer from gama-server
-It is the only command that won't send back a json object and do not need a `socket_id`.
+It is the only command that won't send back a json object.
 
 ### The `load` command
 This command is used to ask the server to initialize a specific experiment in a gaml file on the server's file-system.
@@ -91,7 +91,6 @@ It is triggered by sending a json object formatted as follows to the server:
 ```yaml
 {
   "type": "load",
-  "socket_id": "<socket_id>",
   "model": "<gaml_file_path>",
   "experiment": "<experiment_name>",
   "console": "<console>", //optional
@@ -124,10 +123,7 @@ The value of `parameters` should be formatted as follows:
 You can also add an ending condition to your simulation with the parameter `until`, the condition must be expressed in gaml.
 
 #### Answer from gama-server
-The `content` field of the response json sent by gama-server after processing this command is formatted as follows:
-```json
-"content": {"exp_id": "<the experiment id>"}
-```
+The `content` field of the response json sent by gama-server after processing this command will directly contain the `experiment_id` value stored as a string.
 The experiment id should be used in all the other commands to refer to that specific experiment in order to control it.
 
 ### The `play` command
@@ -137,13 +133,12 @@ It is triggered by sending a json object formatted as follows to the server
 ```yaml
 {
   "type": "play",
-  "socket_id": "<socket_id>",
   "exp_id": "<experiment_id>",
   "sync": "<synchronized>", //optional
 }
 ```
 
-The `socket_id` is used to identify the client, the `experiment_id` to identify the experiment to play, and the optional `sync` is a boolean used in the case where there was an end condition defined in the `load` command, if it is true, gama-server will not send a response to the command, but only a end of simulation message once the condition is reached, if it's false gama-server will send both the response to the command and the `SimulationEnded` message.
+The `experiment_id` is used to identify the experiment to play, and the optional `sync` is a boolean used in the case where there was an end condition defined in the `load` command, if it is true, gama-server will not send a response to the command, but only a end of simulation message once the condition is reached, if it's false gama-server will send both the response to the command and the `SimulationEnded` message.
 
 #### Answer from gama-server
 
@@ -158,7 +153,6 @@ It is triggered by sending a json object formatted as follows to the server
 ```json
 {
   "type": "pause",
-  "socket_id": "<socket_id>",
   "exp_id": "<experiment_id>"
 }
 ```
@@ -174,13 +168,12 @@ It is triggered by sending a json object formatted as follows to the server
 ```yaml
 {
   "type": "step",
-  "socket_id": "<socket_id>",
   "exp_id": "<experiment_id>",
   "nb_step": "<number_of_steps>", //optional
   "sync": "<synchronized>", // optional
 }
 ```
-As usual `socket_id` refers to the id given at the client's connection, and `exp_id` to the experiment you want to apply the command to. The `nb_step` parameter indicates how many steps you want to execute, if you do not give that parameter gama-server will execute one step. The `sync` parameter indicates whether gama-server must wait for the end of the step(s) to send back a success message (when its value is true), or just plan the step(s) and send one directly after (when its value is false), this parameter can be ignored and will be interpreted as if it were `false`. 
+As usual `exp_id` refers to the experiment you want to apply the command to. The `nb_step` parameter indicates how many steps you want to execute, if you do not give that parameter gama-server will execute one step. The `sync` parameter indicates whether gama-server must wait for the end of the step(s) to send back a success message (when its value is true), or just plan the step(s) and send one directly after (when its value is false), this parameter can be ignored and will be interpreted as if it were `false`. 
 
 #### Answer from gama-server
 
@@ -193,7 +186,6 @@ It is triggered by sending a json object formatted as follows to the server
 ```yaml
 {
   "type": "stepBack",
-  "socket_id": "<socket_id>",
   "exp_id": "<experiment_id>",
   "nb_step": "<number_of_steps>", //optional
   "sync": "<synchronized>", // optional
@@ -213,7 +205,6 @@ It is triggered by sending a json object formatted as follows to the server
 ```yaml
 {
   "type": "stop",
-  "socket_id": "<socket_id>",
   "exp_id": "<experiment_id>",
 }
 ```
@@ -228,7 +219,6 @@ It is triggered by sending a json object formatted as follows to the server
 ```yaml
 {
   "type": "reload",
-  "socket_id": "<socket_id>",
   "exp_id": "<experiment_id>",
   "parameters": "<params>", //optional
   "until": "<end_condition>", //optional
@@ -249,7 +239,6 @@ It is triggered by sending a json object formatted as follows to the server
 ```yaml
 {
   "type": "expression",
-  "socket_id": "<socket_id>",
   "exp_id": "<experiment_id>",
   "expr": "<expression to evaluate>"
 }
@@ -259,30 +248,16 @@ For example if you want to know the number of agents of species `people` current
 ```yaml
 {
   "type": "expression",
-  "socket_id": "<socket_id>",
   "exp_id": "123",
   "expr": "length(people)"
 }
 ```
 
 #### Answer from gama-server
-If the command is executed successfully by gama-server the `content` field of the response json will look like this:
-```json
-"content": { "result": "<value of the expression>"}
-```
-
-
-### The `output` command
-
-**TODO**
-
-#### Answer from gama-server
-
-**TODO**
+If the command is executed successfully by gama-server the `content` field of the response json will directly contain the result of the evaluated expression as a string.
 
 
 ## Gama-server messages
-
 
 All messages send by gama-server follow a json architecture that is formatted as follows:
 ```yaml
@@ -318,7 +293,7 @@ The different types possibles are:
 
 ### Connection related answers
 
-When your client is connected correctly to gama-server, a message is sent. Its **type** is `ConnectionSuccessful` and the **content** field contains an integer that should be used later as `socket_id` by the client to identify itself.
+When your client is connected correctly to gama-server, a message is sent. Its **type** is `ConnectionSuccessful` with an empty content.
 In case of problem, the client may receive a message of **type** `GamaServerError` or just get a timeout/broken connection message at the socket level.
 
 ### Command answers
@@ -331,7 +306,7 @@ For every command described in the [commands section](#available-commands), the 
   "command": "a json containing the original command to which gama is responding"
 }
 ```
-So for example if you send an expression command to gama, with a `socket_id` of value **3**, an `experiment_id` of value **2** and you want to evaluate the expression `length(people)` to know the number of agent **people** in that simulation. You may receive an answer looking like this:
+So for example if you send an expression command to gama, with an `experiment_id` of value **2** and you want to evaluate the expression `length(people)` to know the number of agent **people** in that simulation. You may receive an answer looking like this:
 ```yaml
 {
   "type": "CommandExecutedSuccessfully", //The type indicates that everything went normally
@@ -340,7 +315,6 @@ So for example if you send an expression command to gama, with a `socket_id` of 
   {
     "type": "expression",
     "exp_id": "2",
-    "socket_id": "3",
     "expr": "length(people)",
   }
 }
