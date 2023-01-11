@@ -1,13 +1,13 @@
 # Installing the GIT version
 
 **Important note:** the current Git version contains 1 main branche:
-  * `GAMA_1.8.2`: that contains the code of the GAMA release (GAMA 1.8.2) (it works with **JDK 17 LTS** and **Eclipse 2022-03**).
+  * `GAMA_1.8.2`: that contains the code of the GAMA release (GAMA 1.9.0) (it works with **JDK 17 LTS** and **Eclipse 2022-03**).
 
 The following tutorial describes the installation for this version.
 
-## Install Eclipse **2022-03**
+## Install Eclipse **2022-12**
 
-Download the ["Installer of 2022-03"](https://www.eclipse.org/downloads/packages/release/2022-03/r) and choose to install the **Eclipse IDE for Java and DSL Developers** version. This is the latest version under which GAMA is certified to work. 
+Download the ["Installer of 2022-12"](https://www.eclipse.org/downloads/packages/release/2022-12/r/eclipse-ide-java-and-dsl-developers) and choose to install the **Eclipse IDE for Java and DSL Developers** version. This is the latest version under which GAMA is certified to work. 
 
 Note: Regarding Java, Eclipse embeds the [Adoptium (ex _Adopt-OpenJDK_) 17 LTS (HotSpot)](https://adoptium.net/releases.html?variant=openjdk17&jvmVariant=hotspot), which is the recommanded version for GAMA, you may be able to use another one, but we won't fix any related issue. 
 
