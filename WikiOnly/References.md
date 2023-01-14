@@ -54,6 +54,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 
 ## PhD theses that use GAMA as modeling/simulation support
+* **Debjit Bhowmick**, ["Walk-sharing-A smarter way to improve pedestrian safety and safety perception in urban spaces"](https://publikationen.bibliothek.kit.edu/1000150400/149297946), The University of Melbourne and Karlsruhe Institute of Technology, defended April, 2022.
 * **Robin Cura**, ["Modéliser des systèmes de peuplement en interdisciplinarité. Co-construction et exploration visuelle d'un modèle de simulation"](https://tel.archives-ouvertes.fr/tel-02944405/document), Université Paris 1 Panthéon-Sorbonne, defended March 6th, 2020.
 * **Alice Micolier**, ["Development of a methodology for a consistent and integrated evaluation of the health, energy and environmental performance of residential building design solutions"](https://tel.archives-ouvertes.fr/tel-03060399/document), Université de Bordeaux, defended December 13th,2019.
 * **Dimitrios Panagiotis Chapizanis**, ["Exposomic analysis: emerging methodologies for environmental exposure measurements"](https://www.didaktorika.gr/eadd/handle/10442/45788?locale=en), Aristotle University of Thessaloniki, 2019.
@@ -83,6 +84,14 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2022 [To complete]
 
+* [Cantizano, A., Caro, R., Fernández, M., & Ayala, P. (2022). Human factors in the model of urban fire spread in Madrid (Spain) focused on the poor population. Sustainability, 14(8), 4486.](https://www.mdpi.com/2071-1050/14/8/4486)
+* [Doussin, B., Verstaevel, N., Gaudou, B., Kaddoum, E., & Amblard, F. (2022). Une Simulation Multi-Agent Basée sur l'Affordance pour Contraindre l'Emergence. In Rencontres des Jeunes Chercheurs en Intelligence Artificielle (RJCIA 2022).](https://ut3-toulouseinp.hal.science/hal-03725040/)
+* [Haddad, H., Bouyahia, Z., Jabeur, N., & Yasar, A. U. H. (2022). Socially Structured Vanpooling: A Case Study in Salalah, Oman. IEEE Intelligent Transportation Systems Magazine, 14(1).](https://ieeexplore.ieee.org/document/9085331)
+* [Dinaharison, J. B., Marilleau, N., Rakotonirainy, H., Corson, N., Bernard, L., & Müller, J. P. (2022). Agent-based Spatial Model Coupling Using a Coordination Unit.](https://ceur-ws.org/Vol-3261/paper13.pdf)
+* [Adam, C., & Taillandier, F. (2022). Un jeu sérieux pour sensibiliser aux enjeux d’une mobilité urbaine durable. Academic Journal of Civil Engineering, 40(1), 29-32.](https://doi.org/10.26168/ajce.40.1.8)
+* [Adam, C., Jacquier, A., & Taillandier, F. (2022). Simulation à base d’agents de stratégies urbaines pour une mobilité plus durable. Academic Journal of Civil Engineering, 40(1), 33-36.](https://doi.org/10.26168/ajce.40.1.9)
+* [Moatty, A., & Sfiligoï Taillandier, F. (2022). Un jeu sérieux fondé sur un modèle Agent pour sensibiliser aux Solutions fondées sur la Nature pour gérer les inondations. Academic Journal of Civil Engineering, 40(1), 1-4.](https://doi.org/10.26168/ajce.40.1.1)
+* [Kevin, C., Isabelle, R., Alexis, D., Trang, N. T. T., Benoit, G., & Dũng, T. N. T. Vulnerability to Natural Disasters: Protection Behaviors and Evacuation Management in Case of Rapid Flooding, 2021. FAP : La Francophonie en Asie-Pacifique, 2021, Environnement et développement durable en Asie du Sud-Est, 6 (6), pp.1-18](https://ifi.vnu.edu.vn/uploads/news/2022_11/8final-chapuis-relu-che-ban.pdf)
 * [Misslin, R., Clivot, H., Levavasseur, F., Villerd, J., Soulié, J. C., Houot, S., & Therond, O., 2022. Integrated assessment and modeling of regional recycling of organic waste. Journal of Cleaner Production, 379, 134725.](https://www.sciencedirect.com/science/article/pii/S0959652622042974?casa_token=aeSTl_Eyp2YAAAAA:-BJNurVaO-CaJze0rqCvKkp_a6zddhBwDDoShFC4QUKTdFhQygr-mf_37ihIQwA1a66jq_-3odI)
 * [Pałka, P., Olszewski, R., Kęsik-Brodacka, M., Wendland, A., Nowak, K., Szczepankowska-Bednarek, U., & Liebers, D. T., 2022. Using multiagent modeling to forecast the spatiotemporal development of the COVID-19 pandemic in Poland. Scientific Reports, 12(1), 1-18.](https://www.nature.com/articles/s41598-022-15605-9)
 * [Frasheri, M., Struhar, V., Papadopoulos, A. V., & Causevic, A., 2022. Ethics of Autonomous Collective Decision-Making: The Caesar Framework. Science and Engineering Ethics, 28(6), 1-27.](https://link.springer.com/article/10.1007/s11948-022-00414-0)
