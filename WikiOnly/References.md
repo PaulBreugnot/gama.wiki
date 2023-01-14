@@ -71,7 +71,8 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ## Master theses that use GAMA as modeling/simulation support
 
-### 2020
+* [Booms, C., "Overcrowded Dutch natural areas: an agent-based exploration of visitor conflicts", Master's thesis, Utrecht University, 2022.](https://studenttheses.uu.nl/handle/20.500.12932/367)
+* [Pellegrino, M., "Evaluation and comparison of calibration techniques for urban mobility behaviour ABM", Master's thesis, Utrecht University, 2022.](https://studenttheses.uu.nl/handle/20.500.12932/41471)
 * [Claerhoudt, X. "How opinion leaders can manipulate opinion dynamics in hierarchical social networks", Master's thesis, Ghent University, 2020.](https://libstore.ugent.be/fulltxt/RUG01/002/945/717/RUG01-002945717_2021_0001_AC.pdf)
 * [Doelman, V. J. "An agent-based approach to the assessment of carrying capacity in Amsterdam", Master's thesis, GIMA program, Utrecht University, 2020.](https://dspace.library.uu.nl/bitstream/handle/1874/399964/Thesis_Vince_Doelman.pdf)
 * [de Maat, N.B., 2020. "Improving traffic system performance by combining tolling and intention-based prediction: an agent-based model", Master's thesis, GIMA program, Utrecht University, 2020.](http://dspace.library.uu.nl/bitstream/handle/1874/399960/Nino_de_Maat_final_thesis.pdf)
@@ -84,6 +85,9 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2022 [To complete]
 
+* [Grignard, A., Nguyen-Huu, T., Taillandier, P., Alonso, L., Ayoub, N., Elkatsha, M., ... & Larson, K. (2021, May). Using agent-based modelling to understand advantageous behaviours against COVID-19 transmission in the built environment. In International Workshop on Multi-Agent Systems and Agent-Based Simulation (pp. 86-98). Springer, Cham.](https://www.springerprofessional.de/en/using-agent-based-modelling-to-understand-advantageous-behaviour/20035612)
+* [Ribeiro-Rodrigues, E., & Bortoleto, A. P. (2022). Analyzing waste prevention behaviors by applying an ABMS framework. Detritus - Volume 21 Pages 3-16](https://doi.org/10.31025/2611-4135/2022.17226)
+* [Sadou, L., Couture, S., Thomopoulos, R., & Taillandier, P. (2022). Better Representing the Diffusion of Innovation Through the Theory of Planned Behavior and Formal Argumentation. In Advances in Social Simulation (pp. 423-435). Springer, Cham.](https://link.springer.com/chapter/10.1007/978-3-030-92843-8_32)
 * [Cantizano, A., Caro, R., Fernández, M., & Ayala, P. (2022). Human factors in the model of urban fire spread in Madrid (Spain) focused on the poor population. Sustainability, 14(8), 4486.](https://www.mdpi.com/2071-1050/14/8/4486)
 * [Doussin, B., Verstaevel, N., Gaudou, B., Kaddoum, E., & Amblard, F. (2022). Une Simulation Multi-Agent Basée sur l'Affordance pour Contraindre l'Emergence. In Rencontres des Jeunes Chercheurs en Intelligence Artificielle (RJCIA 2022).](https://ut3-toulouseinp.hal.science/hal-03725040/)
 * [Haddad, H., Bouyahia, Z., Jabeur, N., & Yasar, A. U. H. (2022). Socially Structured Vanpooling: A Case Study in Salalah, Oman. IEEE Intelligent Transportation Systems Magazine, 14(1).](https://ieeexplore.ieee.org/document/9085331)
