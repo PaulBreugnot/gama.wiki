@@ -85,6 +85,9 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2022 [To complete]
 
+* [Xu, B. (2022). ASIR: Robust Agent-based Representation Of SIR Model. arXiv preprint arXiv:2209.08214.](https://arxiv.org/pdf/2209.08214.pdf)
+* [Laatabi, A., Gaudou, B., Hanachi, C., Stolf, P., & Truptil, S. (2022). Coupling agent-based simulation with optimization to enhance population sheltering. In 19th Information Systems for Crisis Response and Management Conference (ISCRAM 2022) (pp. à-paraître).](https://ut3-toulouseinp.hal.science/hal-03633634/)
+* [Tsagkis, P. Urban growth models and calibration methods: a case study of Athens, Greece. Bulletin of Geography. Socio-economic Series [online]. 11 March 2022, nr 55, s. 107–121.](https://apcz.umk.pl/BGSS/article/view/34408)
 * [Grignard, A., Nguyen-Huu, T., Taillandier, P., Alonso, L., Ayoub, N., Elkatsha, M., ... & Larson, K. (2021, May). Using agent-based modelling to understand advantageous behaviours against COVID-19 transmission in the built environment. In International Workshop on Multi-Agent Systems and Agent-Based Simulation (pp. 86-98). Springer, Cham.](https://www.springerprofessional.de/en/using-agent-based-modelling-to-understand-advantageous-behaviour/20035612)
 * [Ribeiro-Rodrigues, E., & Bortoleto, A. P. (2022). Analyzing waste prevention behaviors by applying an ABMS framework. Detritus - Volume 21 Pages 3-16](https://doi.org/10.31025/2611-4135/2022.17226)
 * [Sadou, L., Couture, S., Thomopoulos, R., & Taillandier, P. (2022). Better Representing the Diffusion of Innovation Through the Theory of Planned Behavior and Formal Argumentation. In Advances in Social Simulation (pp. 423-435). Springer, Cham.](https://link.springer.com/chapter/10.1007/978-3-030-92843-8_32)
