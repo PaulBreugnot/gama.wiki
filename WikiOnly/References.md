@@ -77,6 +77,10 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ## Research papers that use GAMA as modeling/simulation support
 
+### 2023 
+* [Adam, C., Bailly, C., & Dugdale, J. (2023). Communication during bushfires, towards a serious game for a serious matter: communication during bushfires. In Research Anthology on Managing Crisis and Risk Communications (pp. 100-130). IGI Global.](https://www.igi-global.com/chapter/communication-during-bushfires-towards-a-serious-game-for-a-serious-matter/309891)
+* [da Silva Leitzke, B., & Adamatti, D. F. (2023). Land Use Management Using Multi-Agent Based Simulation in a Watershed in South of the Brazil. In International Workshop on Multi-Agent Systems and Agent-Based Simulation (pp. 1-15). Springer, Cham.](https://link.springer.com/chapter/10.1007/978-3-031-22947-3_1)
+
 ### 2022 [To complete]
 
 * [Misslin, R., Clivot, H., Levavasseur, F., Villerd, J., Soulié, J. C., Houot, S., & Therond, O., 2022. Integrated assessment and modeling of regional recycling of organic waste. Journal of Cleaner Production, 379, 134725.](https://www.sciencedirect.com/science/article/pii/S0959652622042974?casa_token=aeSTl_Eyp2YAAAAA:-BJNurVaO-CaJze0rqCvKkp_a6zddhBwDDoShFC4QUKTdFhQygr-mf_37ihIQwA1a66jq_-3odI)
