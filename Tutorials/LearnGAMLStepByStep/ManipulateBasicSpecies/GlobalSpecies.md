@@ -44,13 +44,15 @@ Directly in the `global` scope, you have to declare all your global attributes (
 [//]: # (keyword|concept_geometry)
 [//]: # (keyword|type_geometry)
 [//]: # (keyword|concept_dimension)
-In the global context, you have to define a size and a shape for your environment. In fact, an attribute already exists for the global species: it's called **`shape`**, and its type is a [`geometry`](DataTypes#geometry). By default, `shape` is equal to a 100m*100m square. You can change the geometry of the shape by affecting another value:
+In the global context, you have to define the size and shape for your environment. In fact, an attribute already exists for the global species (inherited from agent): it's called **`shape`**, and its type is a [`geometry`](DataTypes#geometry). By default, `shape` is equal to a 100m*100m square. You can change the geometry of the shape by initializing it with another value:
 
 ```
 geometry shape <- circle(50#mm);
 geometry shape <- rectangle(10#m,20#m);
 geometry shape <- polygon([{1°m,2°m},{3°m,50°cm},{3.4°m,60°dm}]);
 ```
+
+Note that the final shape of the world will always be a rectangle equal to the envelope of the geometry provided. 
 
 nb: there are just examples. Try to avoid mixing dimensions! If no dimensions are specified, it will be meter by default.
 
