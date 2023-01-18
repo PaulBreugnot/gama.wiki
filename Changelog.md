@@ -40,12 +40,10 @@ SOBOL, PSO, Custom
 ## Speed improvement
 better use of threads
 
-## Graphs
-
 ## Shortest path
 Integration of new algorithms for computing shortest paths in graphs.
 * BidirectionalDijkstra: default one - ensure to find the best shortest path - compute one shortest path at a time: https://www.homepages.ucl.ac.uk/~ucahmto/math/2020/05/30/bidirectional-dijkstra.html
-* DeltaStepping: ensure to find the best shortest path - compute one shortest path at a time: The delta-stepping algorithm is described in the paper: U. Meyer, P. Sanders, $\Delta$-stepping:  a parallelizable shortest path algorithm, Journal of Algorithms, Volume 49, Issue 1, 2003, Pages 114-152, ISSN 0196-6774
+* DeltaStepping: ensure to find the best shortest path - compute one shortest path at a time: The delta-stepping algorithm is described in the paper: U. Meyer, P. Sanders, $\Delta$-stepping: a parallelizable shortest path algorithm, Journal of Algorithms, Volume 49, Issue 1, 2003, Pages 114-152, ISSN 0196-6774
 * CHBidirectionalDijkstra: ensure to find the best shortest path - compute one shortest path at a time. Based on precomputations (first call of the algorithm). Implementation of the hierarchical query algorithm based on the bidirectional Dijkstra search. The query algorithm is originally described the article: Robert Geisberger, Peter Sanders, Dominik Schultes, and Daniel Delling. 2008. Contraction hierarchies: faster and simpler hierarchical routing in road networks. In Proceedings of the 7th international conference on Experimental algorithms (WEA'08), Catherine C. McGeoch (Ed.). Springer-Verlag, Berlin, Heidelberg, 319-333
 * TransitNodeRouting: ensure to find the best shortest path - compute one shortest path at a time. Based on precomputations (first call of the algorithm). The algorithm is designed to operate on sparse graphs with low average outdegree. the algorithm is originally described the article: Arz, Julian &amp; Luxen, Dennis &amp; Sanders, Peter. (2013). Transit Node Routing Reconsidered. 7933. 10.1007/978-3-642-38527-8_7.
 	
@@ -63,12 +61,12 @@ We integrated a full support for the dark mode on every platform.
 It is now possible to open wizards and dialogs from the GAML code thanks to the [user_confirm](OperatorsSZ#user_confirm), [user_input_dialog](OperatorsSZ#user_input_dialog), [wizard](OperatorsSZ#wizard) and [wizard_page](OperatorsSZ#wizard_page) operators.
 
 ## Display OpenGL
-A huge work has been done on the displays and specifically on opengl ones. Keypoints are:
+Great improvements have been done on the displays and specifically on opengl ones. Keypoints are:
 * It is a lot faster (2 times)
 * It is more flexible and all the display's settings about the camera/rotation/light are now done with proper separate statements inside the display instead of through facets
 
 ## File manipulation
-You can now completly manipulate files directly in the gama models with dedicated copy, remove, zip etc. operators.
+You can now completely manipulate files directly in the gama models with dedicated [`copy_file`](OperatorsBC#copy_file), [`delete_file`](OperatorsDH#delete_file), [`rename_file`](OperatorsNR#rename_file)(which can be used to move a file), [`zip`](OperatorsSZ#zip) and [`unzip`](OperatorsSZ#zip) operators.
 
 ## Bug fixes
 A huge work has been done to make this version more stable and bug free
@@ -81,13 +79,12 @@ A huge work has been done to make this version more stable and bug free
 
 ## File import
 
-## Network / serialization
+## Serialization
 
 
 # Detailed closed issues
 
-You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=+is%3Aclosed+label%3A%22V.+1.8.2%22%2C%22V.+1.9.0%22). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any
-issue on github (via the mailing list or internally for example).
+You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=+is%3Aclosed+label%3A%22V.+1.8.2%22%2C%22V.+1.9.0%22). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any issue on github (via the mailing list or internally for example).
 
 # Detailed commits list
 
