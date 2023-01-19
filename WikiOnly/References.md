@@ -80,6 +80,8 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 ## Research papers that use GAMA as modeling/simulation support
 
 ### 2023 
+
+* [Medaglia, A., Wilches-Mogollon, M., Sarmiento, O., Montes, F., Guzman, L., Sanchez-Silva, M., ... & Salamanca, L. (2023). Towards intelligent dynamics of an active transport system for biking. Safer Complex Systems Case Studies](https://engineeringx.raeng.org.uk/media/l3pjaya2/engx-towards-intelligent-dynamics-of-an-active-transport-system-for-biking-short.pdf)
 * [Braz, L.F., Bachert, C.M.D.A., Sichman, J.S. (2023). Simulating Work Teams Using MBTI Agents. In: Lorig, F., Norling, E. (eds) Multi-Agent-Based Simulation XXIII. MABS 2022. Lecture Notes in Computer Science(), vol 13743. Springer, Cham.](https://doi.org/10.1007/978-3-031-22947-3_5)
 * [Majic, I., Scholz, J., Bulbul, R., & Wallinger, S. (2023). Tourist Flow Simulation in GAMA Using Historical Data Parameters. In ENTER22 e-Tourism Conference (pp. 255-260). Springer, Cham.](https://link.springer.com/chapter/10.1007/978-3-031-25752-0_27)
 * [Adam, C., Bailly, C., & Dugdale, J. (2023). Communication during bushfires, towards a serious game for a serious matter: communication during bushfires. In Research Anthology on Managing Crisis and Risk Communications (pp. 100-130). IGI Global.](https://www.igi-global.com/chapter/communication-during-bushfires-towards-a-serious-game-for-a-serious-matter/309891)
