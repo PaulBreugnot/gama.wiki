@@ -1,6 +1,6 @@
 # Installation
 
-We made efforts to make the last release of GAMA (1.8.2) as easy as possible to install, by providing a version with an embedded Java JDK, limiting the installation to a 3-steps procedure: download, install and launch.
+We made efforts to make the last release of GAMA (1.9.0) as easy as possible to install, by providing a version with an embedded Java JDK, limiting the installation to a 3-steps procedure: download, install and launch.
 
 
 ## Table of contents 
@@ -19,7 +19,7 @@ We made efforts to make the last release of GAMA (1.8.2) as easy as possible to 
 
 ## Download GAMA
 
-GAMA 1.8.2 (the lastest release) comes in a version for each 3 environments Windows, macOS and Linux packaged in easy to use installers. You simply have to go on the [downloads page](https://gama-platform.org/download) and pick the one for your system.
+GAMA 1.9.0 (the lastest release) comes in a version for each 3 environments Windows, macOS and Linux packaged in easy to use installers. You simply have to go on the [downloads page](https://gama-platform.org/download) and pick the one for your system.
 
 > For advanced users : 
 > * GAMA provide also some versions without embedded JDK allowing you to download a lighter archive
@@ -91,12 +91,12 @@ In macOS we have two ways of installing gama: either the regular and user friend
 A Docker image of GAMA exists to execute [GAMA Headless](RunningHeadless) inside a container.
 
 1. Install docker on your system following the [official documentation](https://docs.docker.com/engine/install/)
-1. Pull the GAMA's docker you want to use (e.g. `docker pull gamaplatform/gama:1.8.1`)
-1. Run this GAMA's docker with your headless command (e.g. `docker run gamaplatform/gama:1.8.1 -help`)
+1. Pull the GAMA's docker you want to use (e.g. `docker pull gamaplatform/gama:1.9.0`)
+1. Run this GAMA's docker with your headless command (e.g. `docker run gamaplatform/gama:1.9.0 -help`)
 
 You can found all the tags and more detailed documentation on the [Docker Hub](https://hub.docker.com/r/gamaplatform/gama) or on the corresponding [Github's Repository](https://github.com/gama-platform/gama.docker)
 
 ## System Requirements
 
-GAMA 1.8.2 requires approximately 540MB of disk space and a minimum of 2GB of RAM (to increase the portion of memory usable by GAMA, please refer to [these instructions](Troubleshooting#Memory_problems)). 
+GAMA 1.9.0 requires approximately 540MB of disk space and a minimum of 2GB of RAM (to increase the portion of memory usable by GAMA, please refer to [these instructions](Troubleshooting#Memory_problems)). 
 
