@@ -12,7 +12,9 @@ We made efforts to make the last release of GAMA (1.9.0) as easy as possible to 
     * [Step-by-step macOS](#step-by-step-macos)
       * [DMG version](#DMG-version)
       * [`brew` version](#brew-version)
-    * [Step-by-step Ubuntu](#step-by-step-ubuntu)
+    * [Step-by-step Linux](#step-by-step-linux)
+      * [Debian/Ubuntu based](#debianubuntu-based)
+      * [Arch Linux based](#arch-linux-based)
     * [Step-by-step Docker](#step-by-step-docker)
   * [System Requirements](#system-requirements)
 
@@ -73,7 +75,9 @@ In macOS we have two ways of installing gama: either the regular and user friend
 3. Run the command `brew install gama` or `brew install gama-jdk` for the JDK version
 
 
-### Step-by-step Ubuntu
+### Step-by-step Linux
+
+#### Debian/Ubuntu based
 
 1. [Download](https://gama-platform.org/download) the installer `.deb` for Ubuntu (and any Debian-based systems)
 1. Double-click on the downloaded `.deb` file
@@ -85,6 +89,14 @@ In macOS we have two ways of installing gama: either the regular and user friend
 4. Done, you can start GAMA from your computer now 
 
 > NB: If you need to launch [GAMA Headless](RunningHeadless), GAMA is installed under `/opt/gama-platform`
+
+#### Arch Linux based
+
+AUR packages with latest version of GAMA exists for both version with and without embedded JDK. You can download them with a command as follows:
+
+```
+yay -S gama-platform{-jdk}
+```
 
 ### Step-by-step Docker
 
