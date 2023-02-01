@@ -122,7 +122,7 @@ reflex fetch {
 	//This second loop will only be reached once a message has been found into the agent's mailbox
 	loop while: has_more_message() {
 		message s <- fetch_message();
-		write "" + cycle + "received from server: " + s.contents;
+		write "at cycle: " + cycle + ", received from server: " + s.contents;
 	}
 }
 ```
