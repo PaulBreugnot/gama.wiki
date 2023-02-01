@@ -11,7 +11,7 @@ You must provide 2 arguments :
 * an **input experiment file **, used to describe the execution plan of your model, its inputs and the expected outputs.
 * an ** output directory **, where the results of the execution are stored
  
-Headless-mode is a little more technical to handle than the general GAMA use-case, and the following commands and code have been solely tested on a Linux Ubuntu 22.04 machine with the default GAMA 1.8.2 (installer version, with embedded JDK).
+Headless-mode is a little more technical to handle than the general GAMA use-case, and the following commands and code have been solely tested on a Linux Ubuntu 22.04 machine with the default GAMA 1.9.0 (installer version, with embedded JDK).
 
 You may have to perform some adjustments (such as paths definition) according to your machine, OS, java and GAMA versions and so on.
 
@@ -55,9 +55,9 @@ fi
 done	
 
 echo "******************************************************************"
-echo "* GAMA version 1.7.0 V7                                          *"
+echo "* GAMA version 1.9.0                                             *"
 echo "* http://gama-platform.org                                       *"
-echo "* (c) 2007-2016 UMI 209 UMMISCO IRD/UPMC & Partners              *"
+echo "* (c) 2007-2022 UMI 209 UMMISCO IRD/UPMC & Partners              *"
 echo "******************************************************************"
 passWork=.work$RANDOM	
 

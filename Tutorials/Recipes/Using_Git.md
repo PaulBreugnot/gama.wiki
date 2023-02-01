@@ -1,6 +1,6 @@
 # Using Git from GAMA to version and share models
 
-## Install the Git client [Tested on the GAMA 1.8.2]
+## Install the Git client [Tested on the GAMA 1.9.0]
 
 The Git client for GAMA needs to be installed as an external plugin.
 1. Help > Install new plugins...

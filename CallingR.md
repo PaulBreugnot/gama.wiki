@@ -60,7 +60,7 @@ It should look like:
 ## Configuration in GAMA
 
 ### Linking the R connector 
-From GAMA 1.8.2, you need to specify the path to the R connector library in the GAMA launching arguments.
+From GAMA 1.9.0, you need to specify the path to the R connector library in the GAMA launching arguments.
 To this purpose, you need to add to either:
 1. the `GAMA.ini` file if you use the release version of GAMA 
 2. **or** the launching configuration (if you use the source code version) the following line: (replace `PATH_TO_R` by the path to R, i.e. the value in `$R_HOME`):

@@ -27,7 +27,7 @@ The source is to be downloaded from GitHub in two steps: by creating a local clo
     * Other fields will be automatically filled in.
 ![Source GIT repository](resources/images/developpingExtension/GIT_source_git_repository.png)    
   * In **Branch Selection** windows, 
-    * check the `GAMA_1.8.2` branch
+    * check the `GAMA_1.9.0` branch
     * Next
 
 ![gama_import](https://user-images.githubusercontent.com/55246822/167071984-130df447-fa3b-490e-acdb-32831cf1f970.PNG)  
@@ -77,7 +77,7 @@ _**Note:** contrarily to previous Eclipse versions, import project from the Git 
 
 
 ### If you have errors...
-If errors continue to show on in the different projects, be sure to correctly set the JDK used in the Eclipse preferences. GAMA (version 1.8.2) is targeting JDK 17, and Eclipse could produce errors if it did not find in your environment. So, either you set the compatibility to 17 by default (in Preferences > Java > Compiler > Compiler Compliance Level) or you change the error produced by Eclipse to a warning only (in Preferences > Java > Compiler > Building > "No strictly compatible JRE for execution environment available).
+If errors continue to show on in the different projects, be sure to correctly set the JDK used in the Eclipse preferences. GAMA (version 1.9.0) is targeting JDK 17, and Eclipse could produce errors if it did not find in your environment. So, either you set the compatibility to 17 by default (in Preferences > Java > Compiler > Compiler Compliance Level) or you change the error produced by Eclipse to a warning only (in Preferences > Java > Compiler > Building > "No strictly compatible JRE for execution environment available).
 
 On Windows : if the project still dont compile, try to add the vm argument in eclipse.ini files (inside the directory where your eclipse is installed)
 before the -startup line

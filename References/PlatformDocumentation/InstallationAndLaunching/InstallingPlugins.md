@@ -4,9 +4,9 @@ Besides the plugins delivered by the developers of the GAMA platform, there are 
 
 There are, however, three important restrictions:
 
-1. The current version of GAMA is based on Eclipse 2021-12 (version number 4.22.0), which excludes de facto all the plugins targeting solely a specific different version of Eclipse. These will refuse to install anyway.
+1. The current version of GAMA is based on Eclipse 2022-12 (version number 4.26.0), which excludes de facto all the plugins targeting solely a specific different version of Eclipse. These will refuse to install anyway.
 2. The Eclipse foundations in GAMA are only a subset of the complete Eclipse platform, and a number of libraries or frameworks (for example the Java Development Toolkit) are not (and will never be) installed in GAMA. So plugins relying on their existence will refuse to install as well.
-3. Some components of GAMA rely on a specific version of other plugins and will refuse to work with other versions, essentially because their compatibility will not be ensured anymore. For instance, the parser and validator of the GAML language in GAMA 1.8.2 require [XText v. 2.25.0](http://www.eclipse.org/Xtext/) to be installed.
+3. Some components of GAMA rely on a specific version of other plugins and will refuse to work with other versions, essentially because their compatibility will not be ensured anymore. For instance, the parser and validator of the GAML language in GAMA 1.9.0 require [XText v. 2.29.0](http://www.eclipse.org/Xtext/) to be installed.
 
 With these restrictions in mind, it is, however, possible to install interesting additional plugins. We propose here a list of some of these plugins (known to work with GAMA), but feel free to either add a comment if you have tested plugins not listed here or [create an issue](Troubleshooting) if a plugin does not work, in order for us to see what the requirements to make it work are and how we can satisfy them (or not) in GAMA.
 
@@ -46,7 +46,7 @@ http://updates.gama-platform.org/experimental/<GAMA-VERSION>
 
 > Note: The `<GAMA-VERSION>` should be replaced by the version of GAMA you are using. 
 > 
-> For example, current latest version is _GAMA **1.8.2**_, then the address is this : `http://updates.gama-platform.org/experimental/1.8.2`
+> For example, current latest version is _GAMA **1.9.0**_, then the address is this : `http://updates.gama-platform.org/experimental/1.9.0`
 
 Among all the plugins, select `RJava` in the category "Optional components of GAMA" and click on "Next >" button.
 

@@ -241,7 +241,5 @@ output {
 ## Complete Model
 
 ```gaml reference
-https://github.com/gama-platform/gama/blob/GAMA_1.8.2/msi.gama.models/models/Tutorials/Luneray%20flu/models/model1.gaml
+https://github.com/gama-platform/gama/blob/GAMA_1.9.0/msi.gama.models/models/Tutorials/Luneray%20flu/models/model1.gaml
 ```
-
-[Next step: Definition of monitors and chart outputs](LuneraysFlu_step2)
