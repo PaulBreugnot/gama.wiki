@@ -132,6 +132,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2021 [To complete]
 
+* [de Oliveira, G. D., Porto, P. P. G., Alves, C. D. M. A., & Ralha, C. G. (2021). An Agent-Based Model for Simulating Irrigated Agriculture in the Samambaia Basin in Goias. Revista de Informática Teórica e Aplicada, 28(2), 107-123.](https://seer.ufrgs.br/rita/article/view/Vol28_Nr2_107)
 * [Bhowmick, D., Winter, S., Stevenson, M. and Vortisch, P., 2021. Exploring the viability of walk-sharing in outdoor urban spaces. Computers, Environment and Urban Systems, 88, p.101635.](https://doi.org/10.1016/j.compenvurbsys.2021.101635)
 * [Polanco, L.D. and Siller, M., 2021. Crowd management COVID-19. Annual Reviews in Control.](https://doi.org/10.1016/j.arcontrol.2021.04.006)
 * [Taillandier, P., Salliou, N. and Thomopoulos, R., 2021. Introducing the Argumentation Framework Within Agent-Based Models to Better Simulate Agents' Cognition in Opinion Dynamics: Application to Vegetarian Diet Diffusion. Journal of Artificial Societies and Social Simulation, 24(2).](http://jasss.soc.surrey.ac.uk/24/2/6.html)
