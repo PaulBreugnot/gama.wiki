@@ -394,12 +394,12 @@ There is also a javascript client being developed in this repository [gama.clien
 
 ### Hello World Visualization in MapBox
 - Clone the repository [gama.client](https://github.com/gama-platform/gama.client)
-- In ```Javascript/gama_client.js``` edit the following variable ```ABSOLUTE_PATH_TO_GAMA``` to your local path (e.g ```var ABSOLUTE_PATH_TO_GAMA = '/Users/arno/';``` 
-- open ```Javascript/index.html```in a browser
+- In `js/gama_client.js` edit the following variable `ABSOLUTE_PATH_TO_GAMA` to your local path (e.g `var ABSOLUTE_PATH_TO_GAMA = '/Users/arno/';`) 
+- open `index.html`in a browser
 
 ### Hello World Message example 
-- In ``` chain_messages.js``` edit the following variable ```ABSOLUTE_PATH_TO_GAMA``` to your local path (e.g ```var ABSOLUTE_PATH_TO_GAMA = '/Users/arno/';``` 
-- open ```Javascript/message_example```in a browser
+- In `js/simple_syntax.js` edit the following variable `modelPath` to your model's path 
+- open `syntax.html`in a browser
 
 ### Troubleshooting
 
