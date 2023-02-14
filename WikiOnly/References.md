@@ -81,6 +81,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2023 
 
+* [Novoa, D., Reyes-Silva, J. D., Helm, B., & Krebs, P. (2023). Development and Demonstration of an Interactive Tool in an Agent-Based Model for Assessing Pluvial Urban Flooding. Water, 15(4), 696.](https://www.mdpi.com/2073-4441/15/4/696)
 * [Soutif-Bellenger, M., Thirel, G., Therond, O., & Villerd, J. (2023). As simple as possible but not simpler?: the case of irrigation modeling at catchment scale in southwestern France. Irrigation Science, 1-24.](https://doi.org/10.1007/s00271-023-00846-x)
 * [Medaglia, A., Wilches-Mogollon, M., Sarmiento, O., Montes, F., Guzman, L., Sanchez-Silva, M., ... & Salamanca, L. (2023). Towards intelligent dynamics of an active transport system for biking. Safer Complex Systems Case Studies](https://engineeringx.raeng.org.uk/media/l3pjaya2/engx-towards-intelligent-dynamics-of-an-active-transport-system-for-biking-short.pdf)
 * [Braz, L.F., Bachert, C.M.D.A., Sichman, J.S. (2023). Simulating Work Teams Using MBTI Agents. In: Lorig, F., Norling, E. (eds) Multi-Agent-Based Simulation XXIII. MABS 2022. Lecture Notes in Computer Science(), vol 13743. Springer, Cham.](https://doi.org/10.1007/978-3-031-22947-3_5)
