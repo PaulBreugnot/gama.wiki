@@ -2776,6 +2776,7 @@ switch 3 {
 #### Facets 
   
 * **`source`** (any type in [file, matrix, species]), (omissible) : Allows to specify the elevation of each cell by passing a grid, a raster, image or csv file or directly a matrix of int/float. The dimensions of the field are those of the file or matrix.
+* `above` (float): Can be used to specify a 'minimal' value under which the render will not render the cells with this value
 * `border` (rgb): the color to draw lines (borders of cells)
 * `color` (any type in [rgb, list, map]): if true, and if neither 'grayscale' or 'texture' are specified, displays the field using the given color or colors. List of colors, palettes (with interpolation), gradients and scales are supported
 * `grayscale` (boolean): if true, gives a grey color to each polygon depending on its elevation (false by default). Supersedes 'color' if it is defined.
