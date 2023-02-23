@@ -81,6 +81,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2023 
 
+* [Arnejo, Z., Barua, L., Ramirez, P. J., Tiburan, C., & Bantayan, N. (2023). An Agent-Based Model of a Sustainable Forest Operation in a Theoretical Lowland Dipterocarp Forest Modeled after Mount Makiling Forest Reserve, Philippines. Forests, 14(2), 428.](https://www.mdpi.com/1999-4907/14/2/428)
 * [Novoa, D., Reyes-Silva, J. D., Helm, B., & Krebs, P. (2023). Development and Demonstration of an Interactive Tool in an Agent-Based Model for Assessing Pluvial Urban Flooding. Water, 15(4), 696.](https://www.mdpi.com/2073-4441/15/4/696)
 * [Soutif-Bellenger, M., Thirel, G., Therond, O., & Villerd, J. (2023). As simple as possible but not simpler?: the case of irrigation modeling at catchment scale in southwestern France. Irrigation Science, 1-24.](https://doi.org/10.1007/s00271-023-00846-x)
 * [Medaglia, A., Wilches-Mogollon, M., Sarmiento, O., Montes, F., Guzman, L., Sanchez-Silva, M., ... & Salamanca, L. (2023). Towards intelligent dynamics of an active transport system for biking. Safer Complex Systems Case Studies](https://engineeringx.raeng.org.uk/media/l3pjaya2/engx-towards-intelligent-dynamics-of-an-active-transport-system-for-biking-short.pdf)
