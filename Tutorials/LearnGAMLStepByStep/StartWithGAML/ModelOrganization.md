@@ -1,4 +1,3 @@
-[//]: # (startConcept|model_structure)
 # Organization of a model
 
 As already extensively detailed in the [introduction page](Introduction), defining a model in GAML amounts to defining a _model species_, which later allows to instantiate a _model agent_ (aka a _simulation_), which may or may not contain micro-species, and which can be flanked by _experiment plans_ in order to be simulated.
@@ -13,12 +12,12 @@ This conceptual structure is respected in the definition of model files, which f
 ## Table of contents 
 
 * [Model Header (model species)](#model-header-model-species)
+* [Import gaml file](#import-gaml-file)
 * [Species declarations](#species-declarations)
 * [Experiment declarations](#experiment-declarations)
 * [Basic skeleton of a model](#basic-skeleton-of_a_model)
 
 
-[//]: # (keyword|concept_model)
 ## Model Header (_model species_)
 
 The header of a model file begins with the declaration of the name of the model. Contrarily to other statements, this declaration **does not** end with a semi-colon.
@@ -31,7 +30,8 @@ model dummy
 ```
 will internally create a species called `dummy_model`, child of the abstract species `model`, from which simulations (called `dummy_model0`, `dummy_model1`, etc.) will be instantiated.
 
-[//]: # (keyword|concept_import)
+## Import gaml file
+
 This declaration is followed by optional import statements that indicate which other models this model is importing. Import statements **do not** end with a semi-colon.
 
 Importing a model can take two forms. The first one, called _inheritance import_, is declared as follows:
@@ -43,7 +43,8 @@ The second one, called _usage import_, is declared as follows:
 ```
 import "relative_path_to_a_model_file" as model_identifier
 ```
-When importing models using the first form, all the declarations of the model(s) imported will be merged with those of the current model (in the order with which the import statements are declared, i.e. the latest definitions of global attributes or behaviors superseding the previous ones).
+When importing models using the first form, all the declarations of the model(s) imported will be merged with those of the current model (in the order with which the import statements are declared, i.e. the latest definitions of global attributes or behaviors superseding the previous ones). You can found an example of potential behavior issue discussed [here](https://github.com/gama-platform/gama-platform.github.io/issues/137).
+
 The second form is reserved for [using models as _micro-models_ of the current model](Comodel). This possibility is still experimental in the current version of GAMA.
 
 The last part of the _header_ is the definition of the [`global` species](GlobalSpecies), which is the actual definition of the _model species_ itself.
@@ -176,5 +177,3 @@ experiment my_experiment /* + specify the type : "type:gui", "type:batch", "type
 }
 ```
 Don't forget this structure! This will be the basis for all the models you will create from now.
-
-[//]: # (endConcept|model_structure)
