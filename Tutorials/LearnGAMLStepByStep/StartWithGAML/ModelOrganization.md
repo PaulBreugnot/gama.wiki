@@ -43,7 +43,7 @@ The second one, called _usage import_, is declared as follows:
 ```
 import "relative_path_to_a_model_file" as model_identifier
 ```
-When importing models using the first form, all the declarations of the model(s) imported will be merged with those of the current model (in the order with which the import statements are declared, i.e. the latest definitions of global attributes or behaviors superseding the previous ones). You can found an example of potential behavior issue discussed [here](https://github.com/gama-platform/gama-platform.github.io/issues/137).
+When importing models using the first form, all the declarations of the model(s) imported will be merged with those of the current model (in the order with which the import statements are declared, i.e. the latest definitions of global attributes or behaviors superseding the previous ones).
 
 The second form is reserved for [using models as _micro-models_ of the current model](Comodel). This possibility is still experimental in the current version of GAMA.
 
