@@ -30,8 +30,8 @@ With an inheritance agent of species `AgentDB` or an agent of a species using `S
 The following DBMS are currently supported:
 
 * SQLite
-* MySQL Server
-* PostgreSQL Server
+* MySQL
+* PostgreSQL: **The GIS extension needs to be installed and activated in the database.**
 
 Note that, MySQL and Postgres DBMSs require a dedicated server to work while SQLite only needs a file to be accessed.
 
