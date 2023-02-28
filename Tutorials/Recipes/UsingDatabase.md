@@ -254,27 +254,28 @@ do executeUpdate (params: PARAMS, updateComm: "DROP TABLE registration");
 
 ## AgentDB
 
-AgentBD is a built-in species, which supports behaviors that look like actions in SQLSKILL but differs slightly with SQLSKILL in that it uses  only one connection for several actions. It means that AgentDB makes a connection to DBMS and keeps that connection for its later operations with DBMS.
+`AgentBD` is a built-in species, which supports behaviors that look like actions in `SQLSKILL` but differs in that it uses only one connection for several actions. It means that `AgentDB` creates a connection to the database and keeps that connection open for its later operations.
 
-### Define a species that is an inheritance of agentDB
+### Define a species that is an inheritance of `AgentDB`
+
 Example of declaration:
 
 ```
-species agentDB parent: AgentDB {  
+species agtDB parent: AgentDB {  
 	//insert your descriptions here
 } 
 ```
 
-### Connect to database
+### Action `connect`: Connect to a database
 
 **Syntax**:
 
-> _**connect** (param: connection`_`parameter)_
-This action makes a connection to DBMS. If a connection is established then it will assign the connection object into a built-in attribute of species (conn) otherwise it throws a GamaRuntimeException.
+> _**connect** (params: map<string,string>)_
+This action makes a connection to the database. If a connection is established then it will assign the connection object into a built-in attribute of the species (conn) otherwise it throws a GamaRuntimeException.
 
 * **Return**: connection
 * **Arguments**:
-  * _params_: (type = map) map containing the connection parameters
+  * `params` (type = map<string,string>): map containing the connection parameters
 * **Exceptions**: GamaRuntimeException
 
 **Example**: Connect to PostgreSQL
@@ -288,26 +289,26 @@ map <string, string>  POSTGRES <- [
                                         'port'::'5433',
                                         'user'::'postgres',
                                         'passwd'::'abc'];
-ask agentDB {
+ask agtDB {
       do connect (params: POSTGRES);
 }
 ```
 
-### Check agent is connected to a database or not
+### Action `isConnected`: Check whether an agent is connected to a database
 
 **Syntax**:
 
-> _**isConnected** (param: connection`_`parameter)_
-This action checks if an agent is connecting to database or not.
+> _**isConnected** (params: map<string,string>)_
+This action checks if an agent is connected to a database.
 
-* **Return**: Boolean.   If the agent is connecting to a database then isConnected returns true; otherwise it returns false.
+* **Return**: Boolean.  If the agent is connected to a database then isConnected returns true; otherwise it returns false.
 * **Arguments**:
-  * _params_: (type = map) map containing the connection parameters
+  * `params` (type = map<string,string>): map containing the connection parameters
 
-**Example**: Using action executeUpdate do sql commands (create, insert, update, delete and drop).
+**Example**: Check whether the agents agtDB are connected.
 
 ```
-ask agentDB {
+ask agtDB {
 	if (self isConnected){
               write "It already has a connection";
 	}else{
@@ -316,124 +317,128 @@ ask agentDB {
 }
 ```
 
-### Close the current connection
+### Action `close`: Close the current connection
 
 **Syntax**:
 
 > _**close**_
-This action closes the current database connection of species. If species does not has a database connection then it throws a GamaRuntimeException.
+This action closes the current database connection of the current agent. If the agent does not have any database connection then it throws a GamaRuntimeException.
 
-* **Return**: null
-
-If the current connection of species is close then the action return null value; otherwise it throws a GamaRuntimeException.
-
-**Example**:
+**Example**: close the connection of all the agtDB agents.
 
 ```
-ask agentDB {
-	if (self isConnected){
+ask agtDB {
+	if (self.isConnected()){
 	      do close;
 	}
 }
 ```
 
-### Get connection parameter
+### Action `getParameter`: Get connection parameters
 
 **Syntax**:
 
 > _**getParameter**_
-This action returns the connection parameter of species.
+This action returns the connection parameters of the current agent.
 
-* **Return**: map < string, string >
+* **Return**: `map<string,string>`
 
 **Example**:
 
 ```
-ask agentDB {
-	if (self isConnected){
-		write "the connection parameter: " +(self getParameter);
+ask agtDB {
+	if (self.isConnected()){
+		write "the connection parameter: " +self.getParameter();
         }
 }
 ```
 
-### Set connection parameter
+### Set connection parameters
 
 **Syntax**:
 
-> _**setParameter** (param: connection`_`parameter)_
-This action sets the new values for connection parameter and closes the current connection of species. If it can not close the current connection then it will throw GamaRuntimeException. If the species wants to make the connection to database with the new values then action connect must be called.
+> _**setParameter** (params: map<string,string>)_
+This action sets new values for connection parameters and closes the current connection of the agent. If it can not close the current connection then it will throw GamaRuntimeException. If the species wants to make the connection to database with the new values then action `connect` must be called.
 
 * **Return**: null
 * **Arguments**:
-  * _params_: (type = map) map containing the connection parameters
+  * `params` (type = map<string,string>): map containing the connection parameters
 * **Exceptions**: _GamaRuntimeException_
 
 **Example**:
 
 ```
-ask agentDB {
-	if (self isConnected){
-             do setParameter(params: MySQL);
-             do connect(params: (self getParameter));
+ask agtDB {
+	if (self.isConnected()){
+             do setParameter params: MySQL;
+             do connect params: self.getParameter();
         }
 }
 ```
 
-### Retrieve data from database by using AgentDB
-Because AgentDB's connection to database is kept alive, it can execute several SQL queries using only the `connect` action once. Hence AgentDB can do actions such as **select**, **insert**, **executeUpdate** with the same parameters as those of SQLSKILL _except for the **params** parameter which is always absent_.
+### Retrieve data from a database by using `AgentDB`
+Because `AgentDB`'s connection to the database is kept alive, it can execute several SQL queries using only the `connect` action once. Hence `AgentDB` can do actions such as `select`, `insert`, `executeUpdate` with the same parameters as those of `SQLSKILL` _except for the **params** parameter which is always absent_.
 
 **Examples**:
 
 ```
 map<string, string> PARAMS <- ['dbtype'::'sqlite', 'database'::'../../includes/Student.db'];
-ask agentDB {
-   do connect (params: PARAMS);
+ask agtDB {
+   do connect params: PARAMS;
+
    // Create table
-   do executeUpdate (updateComm: "CREATE TABLE registration" 
+   do executeUpdate updateComm: "CREATE TABLE registration" 
 	+ "(id INTEGER PRIMARY KEY, " 
         + " first TEXT NOT NULL, " + " last TEXT NOT NULL, " 
-        + " age INTEGER);");
+        + " age INTEGER);";
+
    // Insert into 
-   do executeUpdate ( updateComm: "INSERT INTO registration " 
-        + "VALUES(100, 'Zara', 'Ali', 18);");
-   do insert (into: "registration", 
-	 columns: ["id", "first", "last"], 
-	 values: [103, 'Zaid tim', 'Kha']);
+   do executeUpdate updateComm: "INSERT INTO registration " 
+        + "VALUES(100, 'Zara', 'Ali', 18);";
+   do insert into: "registration" columns: ["id", "first", "last"]
+	     values: [103, 'Zaid tim', 'Kha'];
+ 
    // executeUpdate with question marks
-   do executeUpdate (updateComm: "INSERT INTO registration VALUES(?, ?, ?, ?);",  
-	 values: [101, 'Mr', 'Mme', 45]);
+   do executeUpdate updateComm: "INSERT INTO registration VALUES(?, ?, ?, ?);" 
+	            values: [101, 'Mr', 'Mme', 45];
+   
    //select
-    list<list> t <- list<list> (self select( 
-	 select:"SELECT * FROM registration;"));
-    //update 
-    int n <-  executeUpdate (updateComm: "UPDATE registration SET age = 30 WHERE id IN (100, 101)");
-     // delete
-     int n <- executeUpdate ( updateComm: "DELETE FROM registration where id=? ",  values: [101] );
-     // Drop table
-      do executeUpdate (updateComm: "DROP TABLE registration");
+   list<list> t <- self.select("SELECT * FROM registration;");
+    
+   //update 
+   int n <- self.executeUpdate(updateComm: "UPDATE registration SET age = 30 WHERE id IN (100, 101)");
+     
+   // delete
+   int n <- executeUpdate ( updateComm: "DELETE FROM registration where id=? ",  values: [101] );
+     
+   // Drop table
+   do executeUpdate updateComm: "DROP TABLE registration";
 }
 ```
 
-## Using database features to define environment or create species
+## Using database features to define the environment and create agents
 
-In Gama, we can use results of select action of SQLSKILL or AgentDB to create species or define boundary of environment in the same way we do with shape files. Further more, we can also save simulation data that are generated by simulation including geometry data to database.
+In GAMA, it is possible to initialize the simulations from data stored in a database: we can use the results of the `select` action of `SQLSKILL` or `AgentDB` to create agents or to define the boundary of the environment in the same way we do with shape files. Further more, we can also save simulation data that are generated by the simulation including geometry data.
 
-### Define the boundary of the environment from database
+Note that GAMA only supports PostGIS and MySQL as spatial DBMS.
 
-* **Step 1**: specify select query by declaration a map object with keys as below:
+
+### Define the boundary of the environment from the database
+
+* **Step 1**: specify the SELECT query by declaration a map object with keys as below:
 
 | **Key** | **Optional** | **Description** |
 |:-------|:--------|:--------------------------------------------------------|
-| _dbtype_ | No | DBMS type value. Its value is a string. We must use "mysql" when we want to connect to a MySQL. That is the same for "postgres", "sqlite" or "sqlserver" (ignore case sensitive) |
-| _host_  | Yes | Host name or IP address of data server. It is absent when we work with SQlite. |
-| _port_  | Yes | Port of connection. It is not required when we work with SQLite. |
-| _database_ | No | Name of database. It is the file name including the path when we work with SQLite. |
-| _user_  | Yes | Username. It is  not required when we work with SQLite. |
-| _passwd_ | Yes | Password. It is  not required when we work with SQLite. |
+| _dbtype_ | No | DBMS type value. Its value is a string. We must use "mysql" when we want to connect to a MySQL. That is the same for "postgres" (ignore case sensitive) |
+| _host_  | No | Host name or IP address of data server.|
+| _port_  | No | Port of connection.|
+| _database_ | No | Name of database. |
+| _user_  | No | Username.|
+| _passwd_ | No | Password. |
 | _srid_  | Yes | srid (Spatial Reference Identifier)  corresponds to a spatial reference system. This value is specified when GAMA connects to spatial database. If it is absent then GAMA uses spatial reference system defined in Preferences->External configuration. |
-| _select_ | No |Selection string |
+| _select_ | No | Selection query |
 
-**Table 3**: Select boundary parameter description
+**Table 2**: Select boundary parameter description
 
 **Example**:
 
@@ -449,22 +454,23 @@ map<string,string> BOUNDS <- [
 	'select'::'SELECT ST_AsBinary(geom) as geom FROM bounds;' ];
 ```
 
-* **Step 2**: define boundary of environment by using the map object in first step.
+* **Step 2**: define the boundary of the environment by using the map object defined in the first step (in the `global` block of the model).
 
 ```
 geometry shape <- envelope(BOUNDS);
 ```
 
-Note: We can do the same way if we work with MySQL, SQLite, or SQLServer and we must convert Geometry format in GIS database to binary format.
+Note: We can do the same way if we work with MySQL and we must convert Geometry format in GIS database to binary format.
 
-### Create agents from the result of a select action
 
-If we are familiar with how to create agents from a shapefile then it becomes very simple to create agents from select result. We can do as below:
+### Create agents from the result of a `select` action
 
-* **Step 1**: Define a species with SQLSKILL or AgentDB
+If we are familiar with how to create agents from a shapefile then it becomes very simple to create agents from datbase data. We can do as below:
+
+* **Step 1**: Define a species with `SQLSKILL` or `AgentDB`
 
 ```
-species toto skills: SQLSKILL {
+species DB_accessor skills: SQLSKILL {
 	//insert your descriptions here	
 }	
 ```
@@ -473,10 +479,14 @@ species toto skills: SQLSKILL {
 
 ```
 global {
-	map<string,string>  PARAMS <- ['dbtype'::'sqlite','database'::'../includes/bph.sqlite'];
-	string location <- 'select ID_4, Name_4, ST_AsBinary(geometry) as geom from vnm_adm4 
-                                      where id_2=38253 or id_2=38254;';
-	...
+	map<string,string> PARAMS <- [	//'srid'::'32648', // optional
+					'host'::'localhost',
+					'dbtype'::'postgis',
+					'database'::'spatial_db',
+					'port'::'5432',
+					'user'::'postgres',
+					'passwd'::''];	
+	string QUERY <- "SELECT type, ST_AsEWKB(geom) as geom FROM buildings;";
 }      
 ```
 
@@ -484,22 +494,22 @@ global {
 
 ```
 init {
-   create toto { 
-	  create locations from: list(self select (params: PARAMS, 
-		                                   select: LOCATIONS)) 
-                                                   with:[ id:: "id_4", custom_name:: "name_4", shape::"geom"];
-	}
+	create DB_accessor {
+		create buildings from: select(PARAMS, QUERY)
+				 with:[ nature::"type", shape::"geom"];
+	 }
    ...
 }
 ```
 
 ### Save Geometry data to database
-If we are familiar with how to create agents from a shapefile then it becomes very simple to create agents from select result. We can do as below:
+
+Saving agents in a database will be simply a set of insertion into the database. We can do as below:
 
 * **Step 1**: Define a species with SQLSKILL or AgentDB
 
 ```
-species toto skills: SQLSKILL {  
+species DB_accessor skills: SQLSKILL {  
 	//insert your descriptions here
 } 
 ```
@@ -508,35 +518,37 @@ species toto skills: SQLSKILL {
 
 ```
 global {
-	map<string,string> PARAMS <-  ['host'::'localhost', 'dbtype'::'Postgres', 'database'::'', 
-                                                            'port'::'5433', 'user'::'postgres', 'passwd'::'tmt'];
+	map<string,string> PARAMS <-  [//'srid'::'4326', // optional
+					'host'::'localhost','dbtype'::'postgres','database'::'spatial_db',
+					'port'::'5432','user'::'postgres','passwd'::''];
 
 	init {
-		create toto ;
-		ask toto {
-			if (self testConnection[ params::PARAMS]){
-			    // create GIS database	
- 			    do executeUpdate(params:PARAMS, 
-		                updateComm: "CREATE DATABASE spatial_db with TEMPLATE = template_postgis;"); 
- 			    	remove key: "database" from: PARAMS;
-				put "spatial_db" key:"database" in: PARAMS;
-				//create table
-                            do executeUpdate params: PARAMS 
+	   create DB_accessor ;
+	   ask DB_accessor {
+		if (self.testConnection(PARAMS)){
+	           // create GIS database	
+ 		   do executeUpdate(params:PARAMS, 
+		      updateComm: "CREATE DATABASE spatial_db with TEMPLATE = template_postgis;"); 
+ 		   remove key: "database" from: PARAMS;
+		   put "spatial_db" key:"database" in: PARAMS;
+		
+                   //create table
+                   do executeUpdate params: PARAMS 
 				  updateComm : "CREATE TABLE buildings "+
 				  "( "  +
                    	               " name character varying(255), " + 
                                        " type character varying(255), " + 
                                        " geom GEOMETRY " + 
                                    ")";
-			}else {
- 				write "Connection to MySQL can not be established ";
- 			}	
+		    }else {
+ 			write "Connection to MySQL can not be established ";
+ 		    }	
 		}
 	}
 }
 ```
 
-* **Step 3**: Insert geometry data to GIS database
+* **Step 3**: Insert geometry data to the GIS database
 
 ```
 ask building {
@@ -544,9 +556,7 @@ ask building {
 	do insert(params: PARAMS, 
                   into: "buildings",
 		  columns: ["name", "type","geom"],
-		  values: [myself.name,myself.type,myself.shape];
+		  values: [myself.name, myself.type, myself.shape];
    }
 }
 ```
-
-[//]: # (endConcept|use_database)
