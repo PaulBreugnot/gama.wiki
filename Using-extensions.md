@@ -8,7 +8,8 @@ For instructions to install these additional plugins, interested readers can ref
 
 ## Selected plugins provided by the GAMA community
 
-The update site located at the address `http://updates.gama-platform.org/experimental` contains new plugins for GAMA mainly developed by the GAMA community ([its Github repository is available here](https://github.com/gama-platform/gama.experimental)). **As the name of the repository highlights it, these plugins are for most of them still in development, before integration in the kernel of GAMA.**
+The update site located at the address `http://updates.gama-platform.org/experimental` contains new plugins for GAMA mainly developed by the GAMA community ([its Github repository is available here](https://github.com/gama-platform/gama.experimental)). **As the name of the repository highlights it, these plugins are for most of them still in development, before integration in the kernel of GAMA.**.
+In addition, there are a few eclipse plugins that also work with gama.
 
 The following plugins have been tested and  are still supported:
 * **RJava**: to connect GAMA and R
@@ -33,6 +34,9 @@ The following plugins have been tested and  are still supported:
 * **Netcdf**: to add support for the NetCDF file format in gaml
 * **Webcam**: to add webcam handling primitives in gaml 
 * **Graphical editor**: to edit gaml models with graphical blocks instead of code
+* **Markdown documentation**: to add the possibility to generate the markdown documentation of a model
+* **Easy shell**: to add the eclipse [Easy shell](https://marketplace.eclipse.org/content/easyshell) plugin to the GAMA IDE
+* **git client**: to add the eclipse git client into the GAMA IDE
 
 ### `RJava` plugin
 
@@ -54,5 +58,11 @@ Similarly to `RJava`, `Matlab` and `Weka` plugins allow the modeler to run compu
 
 Notice that the `Matlab` plugin requires MATLAB 2019a to be installed and activated on your computer.
 
+### The graphical editor
 
+The graphical editor allows to create or edit existing GAMA models using only graphical elements, in a similar way to the [scratch programming language](https://scratch.mit.edu/). You can find a complete overview of the plugin [here](G__GraphicalEditor).
+
+### The Git client
+
+This plugin gives you the possibility to have the same git integration in GAMA than in eclipse, with dedicated views and contextual menus directly in the IDE. For more information you can go to it's [dedicated documentation](Using_Git).
 
