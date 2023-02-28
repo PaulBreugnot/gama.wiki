@@ -1,40 +1,28 @@
-[//]: # (startConcept|use_database)
-[//]: # (keyword|concept_database)
 # Using Database Access
 
-Database features of GAMA provide a set of actions on Database Management Systems (DBMS) and Multi-Dimensional Database for agents in GAMA. Database features are implemented in the irit.gaml.extensions.database plug-in with these features:
+Database features of GAMA provide a set of actions on Database Management Systems (DBMS). Database features are implemented in the irit.gaml.extensions.database plug-in with these features:
 
 * Agents can execute SQL queries (create, Insert, select, update, drop, delete) to various kinds of DBMS.
-* Agents can execute MDX (Multidimensional Expressions) queries to select multidimensional objects, such as cubes, and return multidimensional cellsets that contain the cube's data.
 
-These features are implemented in two kinds of component: _skills_ (SQLSKILL, MDXSKILL) and agent (AgentDB)
+These features are implemented in two kinds of components: skill (`SQLSKILL`) and agent (`AgentDB`).
 
-SQLSKILL and AgentDB provide almost the same features (a same set of actions on DBMS) but with certain slight differences:
+`SQLSKILL` and `AgentDB` provide almost the same features (the same set of actions on DBMS) but with certain slight differences:
 
-* An agent of species AgentDB will maintain a unique connection to the database during the whole simulation. The connection is thus initialized when the agent is created.
-* In contrast, an agent of a species with the SQLSKILL skill will open a connection each time he wants to execute a query. This means that each action will be composed of three running steps:
+* An agent of species `AgentDB` will maintain a unique connection to the database during the whole simulation. The connection is thus initialized when the agent is created and destroyed when it is killed.
+* In contrast, an agent of a species with the `SQLSKILL` skill will open a connection each time it wants to execute a query. This means that each action will be composed of three running steps:
   * Make a database connection.
-  * Execute SQL statement.
+  * Execute an SQL statement.
   * Close database connection.
 
-> An agent with the SQLSKILL spends lot of time to create/close the connection each time it needs to send a query; it saves the database connection (DBMS often limit the number of simultaneous connections). In contrast, an AgentDB agent only needs to establish one database connection and it can be used for any actions. Because it does not need to create and close database connection for each action: therefore, actions of AgentDB agents are executed faster than actions of SQLSKILL ones but we must pay a connection for each agent.
+> An agent with the `SQLSKILL` spends a lot of time to create/close the connection each time it needs to send a query; it saves the database connection (a DBMS often limits the number of simultaneous connections). In contrast, an `AgentDB` agent only needs to establish one database connection that can be used for any action. Because it does not need to create and close the database connection for each action, therefore actions of `AgentDB` agents are executed faster than the actions of `SQLSKILL` ones but we must pay a connection for each agent.
 
-* With an inheritance agent of species AgentDB  or an agent of a species using SQLSKILL, we can query data from relational database for creating species, defining environment or analyzing or storing simulation results into RDBMS. On the other hand, an agent of species with MDXKILL supports the OLAP technology to query data from data marts (multidimensional database).
-The database features help us to have more flexibility in management of simulation models and analysis of simulation results.
-
-
-
-
-
-
+With an inheritance agent of species `AgentDB` or an agent of a species using `SQLSKILL`, we can query data from relational database to create agents, define the environment, or analyze or store simulation results in RDBMS. The database features help us to have more flexibility in the management of simulation models and analysis of simulation results.
 
 
 ## Description
 
 * **Plug-in**: _irit.gaml.extensions.database_
 * **Author**: TRUONG Minh Thai, Frederic AMBLARD, Benoit GAUDOU, Christophe SIBERTIN-BLANC
-
-
 
 
 ## Supported DBMS
@@ -44,18 +32,14 @@ The following DBMS are currently supported:
 * SQLite
 * MySQL Server
 * PostgreSQL Server
-* SQL Server
-* Mondrian OLAP Server
-* SQL Server Analysis Services
 
-Note that, other DBMSs require a dedicated server to work while SQLite only needs a file to be accessed.
+Note that, MySQL and Postgres DBMSs require a dedicated server to work while SQLite only needs a file to be accessed.
 All the actions can be used independently from the chosen DBMS. Only the connection parameters are DBMS-dependent.
 
 
+## SQLSKILL skill
 
-
-## SQLSKILL
-### Define a species that uses the SQLSKILL skill
+### Define a species that uses the `SQLSKILL` skill
 
 Example of declaration:
 
@@ -65,15 +49,15 @@ species toto skills: [SQLSKILL] {
 }
 ```
 
-Agents with such a skill can use additional actions (defined in the skill)
+Agents with such a skill can use new actions defined in the skill. All these actions need information for the database connection.
 
 ### Map of connection parameters for SQL
 
-In the actions defined in the SQLSkill, a parameter containing the connection parameters is required. It is a map with the following _key::value_ pairs:
+In the actions defined in the `SQLSKILL`, a parameter containing the connection parameters is required. It is a map with the following _key::value_ pairs:
 
 | **Key** | **Optional** | **Description** |
 |:-------|:--------|:--------------------------------------------------------|
-| _dbtype_ | No | DBMS type value. Its value is a string. We must use "mysql" when we want to connect to a MySQL. That is the same for "postgres", "sqlite" or "sqlserver" (ignore case sensitive) |
+| _dbtype_ | No | DBMS type value. Its value is a string. We must use "mysql" when we want to connect to a MySQL. That is the same for "postgres", "sqlite" (ignore case sensitive) |
 | _host_  | Yes | Host name or IP address of data server. It is absent when we work with SQlite. |
 | _port_  | Yes | Port of connection. It is not required when we work with SQLite.|
 | _database_ | No | Name of database. It is the file name including the path when we work with SQLite. |
@@ -85,7 +69,7 @@ In the actions defined in the SQLSkill, a parameter containing the connection pa
 
 
 
-**Example**: Definitions of connection parameter
+**Example**: Definitions of connection parameters
 
 ```
 // POSTGRES connection parameter
@@ -93,7 +77,7 @@ map <string, string>  POSTGRES <- [
      'host'::'localhost',
      'dbtype'::'postgres',
      'database'::'BPH',
-     'port'::'5433',
+     'port'::'5432',
      'user'::'postgres',
      'passwd'::'abc'];
 
@@ -102,41 +86,36 @@ map <string, string>  SQLITE <- [
     'dbtype'::'sqlite',
     'database'::'../includes/meteo.db'];
 
-// SQLSERVER connection parameter
-map <string, string> SQLSERVER <- [
-    'host'::'localhost',
-    'dbtype'::'sqlserver',
-    'database'::'BPH',
-    'port'::'1433',
-    'user'::'sa',
-    'passwd'::'abc'];
-
 // MySQL connection parameter
 map <string, string>  MySQL <- [
     'host'::'localhost',
     'dbtype'::'MySQL',
-    'database'::'', // it may be a null string
+    'database'::'', // it may be a empty string
     'port'::'3306',
     'user'::'root',
     'passwd'::'abc'];
 ```
 
-### Test a connection to database
+### Action `testConnection`: test a connection to a database
+
 **Syntax**:
-> _**testConnection** (params: connection`_`parameter)_
+
+> _**testConnection** (connection\_params: map <string, string>)_
 The action tests the connection to a given database.
 
 * **Return**: boolean. It is:
-  * _true_: the agent can connect to the DBMS (to the given Database with given name and password)
-  * _false_: the agent cannot connect
+  * `true`: the agent can connect to the DBMS (to the given Database with the given name and password).
+  * `false`: the agent cannot connect (either the server is not started, the database does not exist or the user/password are not correct).
 * **Arguments**:
-  * _params_: (type = map) map of connection parameters
+  * `connection_params` (type = `map <string, string>`): map of connection parameters
 * **Exceptions**: _GamaRuntimeException_
 
-**Example**: Check a connection to MySQL
+**Example**: Check a connection to a MySQL database.
 
 ```
-if (self testConnection(params:MySQL)){
+// Needs to be executed in the context of an agent with the SQLSKILL skill.
+// MySQL is the connection parameters map defined above.
+if (testConnection(MySQL)){
 	write "Connection is OK" ;
 }else{
 	write "Connection is false" ;
@@ -144,36 +123,37 @@ if (self testConnection(params:MySQL)){
 
 ```
 
-### Select data from database
+### Action `select`: select data from a database
+
 **Syntax**:
-> _**select** (param: connection`_`parameter, select: selection`_`string,values: value`_`list)_
+
+> _**select** (connection_params: map <string, string>, select: string, values: list)_
 The action creates a connection to a DBMS and executes the select statement. If the connection or selection fails then it throws a GamaRuntimeException.
 
-* **Return**: list < list >. If the selection succeeds, it returns a list with three elements:
-  * The first element is a list of column name.
-  * The second element is a list of column type.
+* **Return**: `list<list>`. If the selection succeeds, it returns a list with three elements:
+  * The first element is a list of column names.
+  * The second element is a list of column types.
   * The third element is a data set.
 * **Arguments**:
-  * _params_: (type = map) map containing the connection parameters
-  * _select_: (type = string) select string. The selection string can contain question marks.
-  * _values_: List of values that are used to replace question marks in appropriate. This is an optional parameter.
+  * `connection_params` (type = map<string,string>): map containing the connection parameters
+  * `select` (type = string): A SQL query returning values, i.e. a SELECT query. The selection query can be a parametric query (i.e. it can contain question marks).
+  * `values` (type = list): List of values that are used to replace question marks. This is an optional parameter.
 * **Exceptions**: _GamaRuntimeException_
 
-**Example**: select data from table points
+**Example**: select data from table points.
 
 ```
 map <string, string>   PARAMS <- ['dbtype'::'sqlite', 'database'::'../includes/meteo.db'];
-list<list> t <- list<list> (self select(params:PARAMS, 
-		                 select:"SELECT * FROM points ;"));
+list<list> t <- select(PARAMS, "SELECT * FROM points ;");
 ```
 
 **Example**: select data from table point with question marks from table points
 
 ```
-map <string, string>   PARAMS <- ['dbtype'::'sqlite', 'database'::'../includes/meteo.db'];
-list<list> t <- list<list> (self select(params: PARAMS, 
-                                           select: "SELECT temp_min FROM points where (day>? and day<?);"
-                                           values: [10,20] ));
+map <string, string> PARAMS <- ['dbtype'::'sqlite', 'database'::'../includes/meteo.db'];
+list<list> t <- select(params: PARAMS, 
+                       select: "SELECT temp_min FROM points where (day>? and day<?);",
+                       values: [10,20] );
 ```
 
 ### Insert data into database
