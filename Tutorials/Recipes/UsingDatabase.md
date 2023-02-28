@@ -34,7 +34,13 @@ The following DBMS are currently supported:
 * PostgreSQL Server
 
 Note that, MySQL and Postgres DBMSs require a dedicated server to work while SQLite only needs a file to be accessed.
-All the actions can be used independently from the chosen DBMS. Only the connection parameters are DBMS-dependent.
+
+All the actions are independent from the chosen DBMS. Only the connection parameters are DBMS-dependent.
+
+We chose to implement 3 main query actions:
+* `select`: that will execute the SELECT SQL queries. It will return a result dataset.
+* `insert`: that will execute the INSERT SQL queries. It will return the number of records that are affected by the SQL query.
+* `executeUpdate`: that can execute any CREATE/INSERT/DROP/DELETE SQL queries (basically all the queries that do not return a dataset. It generalizes the `insert` action.
 
 
 ## SQLSKILL skill
@@ -100,14 +106,14 @@ map <string, string>  MySQL <- [
 
 **Syntax**:
 
-> _**testConnection** (connection\_params: map <string, string>)_
+> _**testConnection** (params: map <string, string>)_
 The action tests the connection to a given database.
 
 * **Return**: boolean. It is:
   * `true`: the agent can connect to the DBMS (to the given Database with the given name and password).
   * `false`: the agent cannot connect (either the server is not started, the database does not exist or the user/password are not correct).
 * **Arguments**:
-  * `connection_params` (type = `map <string, string>`): map of connection parameters
+  * `params` (type = `map <string, string>`): map of connection parameters
 * **Exceptions**: _GamaRuntimeException_
 
 **Example**: Check a connection to a MySQL database.
@@ -120,14 +126,13 @@ if (testConnection(MySQL)){
 }else{
 	write "Connection is false" ;
 }	
-
 ```
 
 ### Action `select`: select data from a database
 
 **Syntax**:
 
-> _**select** (connection_params: map <string, string>, select: string, values: list)_
+> _**select** (params: map <string, string>, select: string, values: list)_
 The action creates a connection to a DBMS and executes the select statement. If the connection or selection fails then it throws a GamaRuntimeException.
 
 * **Return**: `list<list>`. If the selection succeeds, it returns a list with three elements:
@@ -135,7 +140,7 @@ The action creates a connection to a DBMS and executes the select statement. If 
   * The second element is a list of column types.
   * The third element is a data set.
 * **Arguments**:
-  * `connection_params` (type = map<string,string>): map containing the connection parameters
+  * `params` (type = map<string,string>): map containing the connection parameters
   * `select` (type = string): A SQL query returning values, i.e. a SELECT query. The selection query can be a parametric query (i.e. it can contain question marks).
   * `values` (type = list): List of values that are used to replace question marks. This is an optional parameter.
 * **Exceptions**: _GamaRuntimeException_
@@ -147,7 +152,7 @@ map <string, string>   PARAMS <- ['dbtype'::'sqlite', 'database'::'../includes/m
 list<list> t <- select(PARAMS, "SELECT * FROM points ;");
 ```
 
-**Example**: select data from table point with question marks from table points
+**Example**: select data from table point with question marks from table points.
 
 ```
 map <string, string> PARAMS <- ['dbtype'::'sqlite', 'database'::'../includes/meteo.db'];
@@ -156,30 +161,32 @@ list<list> t <- select(params: PARAMS,
                        values: [10,20] );
 ```
 
-### Insert data into database
+### Action `insert`: Insert data into a database
+
 **Syntax**:
 
-> _**insert** (param: connection`_`parameter,  into:  table`_`name, columns: column`_`list, values: value`_list)_The action creates a connection to a DBMS and executes the insert statement. If the connection or insertion fails then it throws a_GamaRuntimeException_.
+> _**insert** (param: map<string,string>,  into:  string, columns: list<string>, values: list)_ 
+The action creates a connection to a DBMS and executes the insert statement. If the connection or insertion fails then it throws a_GamaRuntimeException_.
 
 * **Return**: int
 
 > If the insertion succeeds, it returns a number of records inserted by the insert.
 
 * **Arguments**:
-  *_params_: (type = map) map containing the connection parameters.
-  *_into_: (type = string) table name.
-  *_columns_: (type=list)  list of column names of table. It is an optional argument. If it is not applicable then all columns of table are selected.
-  *_values_: (type=list) list of values that are used to insert into table corresponding to columns. Hence the columns and values must have same size.
+  *`params` (type = map<string,string>): map containing the connection parameters.
+  *`into` (type = string): the table name.
+  *`columns` (type=list<string>): list of column names of the table. It is an optional argument. If it is not specified then all columns of table are selected.
+  *`values` (type=list): list of values that are used to insert into the table chosen columns. Hence the columns and values must have same size.
 * **Exceptions**:_GamaRuntimeException
 
-**Example**: Insert data into table registration
+**Example**: Insert data into table registration.
 
 ```
 map<string, string> PARAMS <- ['dbtype'::'sqlite', 'database'::'../../includes/Student.db'];
 
 do insert (params: PARAMS, 
-               into: "registration", 
-               values: [102, 'Mahnaz', 'Fatma', 25]);
+           into: "registration", 
+           values: [102, 'Mahnaz', 'Fatma', 25]);
 
 do insert (params: PARAMS, 
                 into: "registration", 
@@ -187,216 +194,61 @@ do insert (params: PARAMS,
                 values: [103, 'Zaid tim', 'Kha']);
 
 int n <- insert (params: PARAMS, 
-                        into: "registration", 
-                       columns: ["id", "first", "last"], 
-                       values: [104, 'Bill', 'Clark']);
+                 into: "registration", 
+                 columns: ["id", "first", "last"], 
+                 values: [104, 'Bill', 'Clark']);
 ```
 
-### Execution update commands
+### Action `executeUpdate`: Execution update commands
+
 **Syntax**:
 
-> _**executeUpdate** (param: connection`_`parameter,  updateComm:  table`_`name, values: value`_`list)_
-The action executeUpdate executes an update command (create/insert/delete/drop) by using the current database connection of the agent. If the database connection does not exist or the update command fails then it throws a GamaRuntimeException. Otherwise, it returns an integer value.
+> _**executeUpdate** (param: map<string,string>, updateComm:  string, columns: list<string>, values: list)_
+The action executeUpdate executes an update command (create/insert/delete/drop) by using the current database connection of the agent. If the database connection or the update command fails then it throws a GamaRuntimeException. Otherwise, it returns an integer value.
 
-* **Return**: int. If the insertion succeeds, it returns a number of records inserted by the insert.
+* **Return**: int. It returns a number of records affected by the SQL query.
 * **Arguments**:
-  * _params_: (type = map) map containing the connection parameters
-  * _updateComm_: (type = string) SQL command string. It may be commands: _create_, _update_, _delete_ and _drop_ with or without question marks.
-  * _columns_: (type=list)  list of column names of table.
-  * _values_: (type=list) list of values that are used to replace question marks if appropriate. This is an optional parameter.
+  * `params` (type = map<string,string>): map containing the connection parameters,
+  * `updateComm` (type = string): SQL query string. It may be one of the SQL commands: _create_, _update_, _delete_ and _drop_ with or without question marks.
+  * `columns` (type=list<string>):  list of column names of the table.
+  * `values` (type=list): list of values that are used to replace question marks if appropriate. This is an optional parameter.
 * **Exceptions**: _GamaRuntimeException_
 
-**Examples**: Using action executeUpdate do sql commands (create, insert, update, delete and drop).
+**Examples**: Using action `executeUpdate` to execute some SQL commands (create, insert, update, delete and drop).
 
 ```
 map<string, string> PARAMS <- ['dbtype'::'sqlite',  'database'::'../../includes/Student.db'];
 // Create table
 do executeUpdate (params: PARAMS, 
-                              updateComm: "CREATE TABLE registration" 
-                                             + "(id INTEGER PRIMARY KEY, " 
-                                             + " first TEXT NOT NULL, " + " last TEXT NOT NULL, " 
-                                             + " age INTEGER);");
+                  updateComm: "CREATE TABLE registration" 
+                              + "(id INTEGER PRIMARY KEY, " 
+                              + " first TEXT NOT NULL, " + " last TEXT NOT NULL, " 
+                              + " age INTEGER);");
 
 // Insert into 
-do executeUpdate (params: PARAMS ,  
-                             updateComm: "INSERT INTO registration " + "VALUES(100, 'Zara', 'Ali', 18);");
+do executeUpdate (params: PARAMS,  
+                  updateComm: "INSERT INTO registration " + "VALUES(100, 'Zara', 'Ali', 18);");
 do insert (params: PARAMS, into: "registration", 
-               columns: ["id", "first", "last"], 
-               values: [103, 'Zaid tim', 'Kha']);
+           columns: ["id", "first", "last"], 
+           values: [103, 'Zaid tim', 'Kha']);
 
 // executeUpdate with question marks
 do executeUpdate (params: PARAMS,
-                             updateComm: "INSERT INTO registration " + "VALUES(?, ?, ?, ?);" ,  
-                             values: [101, 'Mr', 'Mme', 45]);
+                  updateComm: "INSERT INTO registration " + "VALUES(?, ?, ?, ?);",  
+                 values: [101, 'Mr', 'Mme', 45]);
 
 //update 
 int n <-  executeUpdate (params: PARAMS, 
-                                       updateComm: "UPDATE registration SET age = 30 WHERE id IN (100, 101)" );
+                          updateComm: "UPDATE registration SET age = 30 WHERE id IN (100, 101)" );
 
 // delete
 int n <- executeUpdate (params: PARAMS, 
-                                      updateComm: "DELETE FROM registration where id=? ",  
-                                      values: [101] );
+                        updateComm: "DELETE FROM registration where id=? ",  
+                        values: [101] );
 
 // Drop table
 do executeUpdate (params: PARAMS, updateComm: "DROP TABLE registration");
 ```
-
-
-## MDXSKILL
-MDXSKILL plays the role of an OLAP tool using select to query data from OLAP server to GAMA environment and then species can use the queried data for any analysis purposes.
-
-### Define a species that uses the MDXSKILL skill
-Example of declaration:
-
-``` 
-	species olap skills: [MDXSKILL]
-	 {  
-		//insert your descriptions here
-		
-	 } 
-      ...
-```
-
-Agents with such a skill can use additional actions (defined in the skill)
-
-### Map of connection parameters for MDX
-In the actions defined in the SQLSkill, a parameter containing the connection parameters is required. It is a map with following key::value pairs:
-
-| **Key** | **Optional** | **Description** |
-|:-------|:--------|:--------------------------------------------------------|
-| _olaptype_ | No | OLAP Server type value. Its value is a string. We must use "SSAS/XMLA" when we want to connect to an SQL Server Analysis Services by using XML for Analysis. That is the same for "MONDRIAN/XML" or "MONDRIAN" (ignore case sensitive) |
-| _dbtype_ | No | DBMS type value. Its value is a string. We must use "mysql" when we want to connect to a MySQL. That is the same for "postgres" or "sqlserver" (ignore case sensitive) |
-| _host_ | No | Host name or IP address of data server. |
-| _port_ | No | Port of connection. It is no required when we work with SQLite. |
-| _database_ | No | Name of database. It is file name include path when we work with SQLite. |
-| _catalog_ | Yes | Name of catalog. It is an optional parameter. We do not need to use it when we connect to SSAS via XMLA and its file name includes the path when we connect a ROLAP database directly by using Mondrian API (see Example as below) |
-| _user_  | No | Username. |
-| _passwd_ | No | Password. |
-
-**Table 2**: OLAP Connection parameter description
-
-**Example**: Definitions of OLAP connection parameter
-
-```
-//Connect SQL Server Analysis Services via XMLA
-	map<string,string> SSAS <- [
-				'olaptype'::'SSAS/XMLA',
-				'dbtype'::'sqlserver',
-				'host'::'172.17.88.166',
-				'port'::'80',
-				'database'::'olap',
-				'user'::'test',
-				'passwd'::'abc'];
-
-//Connect Mondriam server via XMLA
-	map<string,string>  MONDRIANXMLA <- [
-				'olaptype'::"MONDRIAN/XMLA",
-				'dbtype'::'postgres',
-				'host'::'localhost',
-				'port'::'8080',
-				'database'::'MondrianFoodMart',
-				'catalog'::'FoodMart',
-				'user'::'test',
-				'passwd'::'abc'];
-
-//Connect a ROLAP server using Mondriam API	
-	map<string,string>  MONDRIAN <- [
-				'olaptype'::'MONDRIAN',
-				'dbtype'::'postgres',
-				'host'::'localhost',
-				'port'::'5433',
-				'database'::'foodmart',
-				'catalog'::'../includes/FoodMart.xml',
-				'user'::'test',
-                                'passwd'::'abc'];
-```
-
-### Test a connection to OLAP database
-
-**Syntax**:
-
-> _**testConnection** (params: connection`_`parameter)_
-The action tests the connection to a given OLAP database.
-
-* **Return**: boolean.  It is:
-  * _true_: the agent can connect to the DBMS (to the given Database with given name and password)
-  * _false_: the agent cannot connect
-* **Arguments**:
-  * _params_: (type = map) map of connection parameters
-* **Exceptions**: _GamaRuntimeException_
-
-**Example**: Check a connection to MySQL
-
-```
-if (self testConnection(params:MONDIRANXMLA)){
-	write "Connection is OK";
-}else{
-	write "Connection is false";
-}	
-```
-
-### Select data from OLAP database
-
-**Syntax**:
-
-> _**select** (param: connection`_`parameter, onColumns: column`_`string, onRows: row`_`string from: cube`_`string, where: condition`_`string, values: value`_`list)_
-The action creates a connection to an OLAP database and executes the select statement. If the connection or selection fails then it throws a _GamaRuntimeException_.
-
-* **Return**: list < list >.  If the selection succeeds, it returns a list with three elements:
-  * The first element is a list of column name.
-  * The second element is a list of column type.
-  * The third element is a data set.
-* **Arguments**:
-  * _params_: (type = map) map containing the connection parameters
-  * _onColumns_: (type = string) declare  the select string on columns. The selection string can contain question marks.
-  * _onRows_: (type = string) declare the selection string on rows. The selection string can contain question marks.
-  * _from_: (type = string) specify cube where data is selected. The cube\_string can contain question marks.
-  * where_: (type = string) specify the selection conditions. The condiction\_string can contains question marks. This is an optional parameter.
-  *_values_: List of values that are used to replace question marks if appropriate. This is an optional parameter.
-* **Exceptions**:_GamaRuntimeException
-
-**Example**: select data from SQL Server Analysis Service via XMLA
-
-```
-if (self testConnection[ params::SSAS]){
-	list l1  <- list(self select (params: SSAS ,
-		onColumns: " { [Measures].[Quantity], [Measures].[Price] }",
-		onRows:" { { { [Time].[Year].[All].CHILDREN } * "
-		+ " { [Product].[Product Category].[All].CHILDREN } * "
-		+"{ [Customer].[Company Name].&[Alfreds Futterkiste], " 
-		+"[Customer].[Company Name].&[Ana Trujillo Emparedadosy helados], " 
-		+ "[Customer].[Company Name].&[Antonio Moreno Taquería] } } } " ,
-		from : "FROM [Northwind Star] "));
-	write "result1:"+ l1;
-}else {
-	write "Connect error";
-}
-```
-
-**Example**: select data from Mondrian via XMLA with question marks in selection
-
-```
-if (self testConnection(params:MONDRIANXMLA)){
-	list<list> l2  <- list<list> (self select(params: MONDRIANXMLA, 
-	onColumns:" {[Measures].[Unit Sales], [Measures].[Store Cost], [Measures].[Store Sales]} ",
-	onRows:"  Hierarchize(Union(Union(Union({([Promotion Media].[All Media],"
- 	+" [Product].[All Products])}, "
-	+" Crossjoin([Promotion Media].[All Media].Children, "
-	+" {[Product].[All Products]})), "
-	+" Crossjoin({[Promotion Media].[Daily Paper, Radio, TV]}, "
-	+" [Product].[All Products].Children)), "
-	+" Crossjoin({[Promotion Media].[Street Handout]}, " 
-	+" [Product].[All Products].Children)))  ",
-	from:" from [?] " ,
-	where :" where [Time].[?] " ,
-	values:["Sales",1997]));
-	write "result2:"+ l2;
-}else {
-	write "Connect error";
-}
-```
-
 
 
 
@@ -417,7 +269,7 @@ species agentDB parent: AgentDB {
 
 **Syntax**:
 
-> _**Connect** (param: connection`_`parameter)_
+> _**connect** (param: connection`_`parameter)_
 This action makes a connection to DBMS. If a connection is established then it will assign the connection object into a built-in attribute of species (conn) otherwise it throws a GamaRuntimeException.
 
 * **Return**: connection
@@ -441,14 +293,14 @@ ask agentDB {
 }
 ```
 
-### Check agent connected a database or not
+### Check agent is connected to a database or not
 
 **Syntax**:
 
 > _**isConnected** (param: connection`_`parameter)_
 This action checks if an agent is connecting to database or not.
 
-* **Return**: Boolean.   If agent is connecting to a database then isConnected returns true; otherwise it returns false.
+* **Return**: Boolean.   If the agent is connecting to a database then isConnected returns true; otherwise it returns false.
 * **Arguments**:
   * _params_: (type = map) map containing the connection parameters
 
