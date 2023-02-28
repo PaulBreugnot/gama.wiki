@@ -1,42 +1,8 @@
 # The Graphical Editor
 
-The graphical editor that allows defining a GAMA model through a graphical interface (`gadl` files). It is based on the Graphiti Eclipse plugin. It allows as well to produce a graphical model (diagram) from a `gaml` model. A tutorial is available [here](G__GraphicalEditorTutorial).
-
+The graphical editor allows defining a GAMA model through a graphical interface (`gadl` files). It is based on the Graphiti Eclipse plugin. It allows as well to produce a graphical model (diagram) from a `gaml` model. A tutorial is available [here](G__GraphicalEditorTutorial).
 
 ![images/graphical_editor/gm_predator_prey.png](resources/images/graphicalEditor/gm_predator_prey.png)
-
-## Table of contents 
-
-* [The Graphical Editor](#the-graphical-editor)
-	* [Installing the graphical editor](#installing-the-graphical-editor)
-	* [Creating a first model](#creating-a-first-model)
-	* [Status of models in editors](#status-of-models-in-editors)
-	* [Diagram definition framework](#diagram-definition-framework)
-	* [Features](#features)
-		* [agents](#agents)
-			* [species](#species)
-			* [grid](#grid)
-			* [Inheriting link](#inheriting-link)
-			* [world](#world)
-		* [agent features](#agent-features)
-			* [action](#action)
-			* [reflex](#reflex)
-			* [aspect](#aspect)
-		* [experiment](#experiment)
-			* [GUI experiment](#gui-experiment)
-			* [display](#display)
-			* [batch experiment](#batch-experiment)
-		* [BDI Architecture](#BDI-Architecture)
-			* [plan](#plan)
-			* [rule](#rule)
-			* [perception](#perception)
-		* [Finite State Machine](#Finite-State-Machine-Architecture)
-			* [state](#state)
-		* [Tasked-based Architecture](#Task-based-Architecture)
-			* [task](#task)
-	* [Pictogram color modification](#pictogram-color-modification)
-	* [GAML Model generation](#gaml-model-generation)
-
 
 ## Installing the graphical editor
 Using the graphical editor requires to install the graphical modeling plug-in. See [here](InstallingPlugins) for information about plug-ins and their installation.
