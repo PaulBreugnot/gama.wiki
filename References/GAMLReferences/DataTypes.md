@@ -356,20 +356,14 @@ matrix mat3 <- matrix([["c11","c12","c13"],["c21","c22","c23"]]);
 ### pair
 * **Definition:** a datatype holding a key and its associated value.
 * **Built-in attributes:**
-  * key (type = string): the key of the pair, i.e. the first element of the pair
-  * value (type = string): the value of the pair, i.e. the second element of the pair
-* **Remark:** pairs are also a particular kind of container and can thus be manipulated using the container operators and commands.
-* **Litteral declaration:** a pair is defined by a key and a value separated by `::`.
-* **Other declarations:** a pair can also be built from:
-  * a point,
-  * a map (in this case the first element of the pair is the list of all the keys of the map and the second element is the list of all the values of the map),
-  * a list (in this case the two first element of the list are used to build the pair)
+  * key (type = any type, read-only): the key of the pair, i.e. the first element of the pair
+  * value (type = any type, read-only): the value of the pair, i.e. the second element of the pair
+* **Remark:** pairs are also a particular kind of container and can thus be manipulated using container operators and commands.
+* **Litteral declaration:** a pair is defined by a key and a value separated by `::`. The type of the key and value can also be specified.
 
 ```
 pair testPair <- "key"::56;
-pair testPairPoint <- {3,5};             // 3::5
-pair testPairList2 <- [6,7,8];           // 6::7
-pair testPairMap <- [2::6,5::8,12::45];  // [12,5,2]::[45,8,6]
+pair<string,int> pairWithType <- "tot"::23;
 ```
 [Top of the page](#table-of-contents)
 
