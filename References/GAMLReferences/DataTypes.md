@@ -356,8 +356,8 @@ matrix mat3 <- matrix([["c11","c12","c13"],["c21","c22","c23"]]);
 ### pair
 * **Definition:** a datatype holding a key and its associated value.
 * **Built-in attributes:**
-  * key (type = any type, read-only): the key of the pair, i.e. the first element of the pair
-  * value (type = any type, read-only): the value of the pair, i.e. the second element of the pair
+  * key (type = unknown, read-only): the key of the pair, i.e. the first element of the pair
+  * value (type = unknown, read-only): the value of the pair, i.e. the second element of the pair
 * **Remark:** pairs are also a particular kind of container and can thus be manipulated using container operators and commands.
 * **Litteral declaration:** a pair is defined by a key and a value separated by `::`. The type of the key and value can also be specified.
 
