@@ -14,38 +14,6 @@ The hierarchy of types in GAML (only primitive and complex types are displayed h
 
 
 
-## Table of contents 
-
-* [Types (Under Construction)](#types-under-construction)
-	* [Primitive built-in types](#primitive-built-in-types)
-		* [bool](#bool)
-		* [float](#float)
-		* [int](#int)
-		* [string](#string)
-	* [Complex built-in types](#complex-built-in-types)
-		* [agent](#agent)
-		* [container](#container)
-		* [conversation](#conversation)
-		* [field](#field)
-		* [file](#file)
-		* [geometry](#geometry)
-		* [graph](#graph)
-		* [list](#list)
-		* [map](#map)
-		* [matrix](#matrix)
-		* [message](#message)        
-		* [pair](#pair)
-		* [path](#path)
-		* [point](#point)
-		* [rgb](#rgb)
-		* [species](#species)
-		* [Species names as types](#species-names-as-types)
-		* [topology](#topology)
-	* [Defining custom types](#defining-custom-types)
-
-
-
-
 ## Primitive built-in types
 
 ### bool
