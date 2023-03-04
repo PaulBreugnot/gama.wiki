@@ -394,10 +394,10 @@ file f <-image_file("file.png");
 ### `in`
 
 #### Possible uses: 
-  * `unknown` **`in`** `container` --->  `bool`
-  * **`in`** (`unknown` , `container`) --->  `bool`
   * `string` **`in`** `string` --->  `bool`
-  * **`in`** (`string` , `string`) --->  `bool` 
+  * **`in`** (`string` , `string`) --->  `bool`
+  * `unknown` **`in`** `container` --->  `bool`
+  * **`in`** (`unknown` , `container`) --->  `bool` 
 
 #### Result: 
 true if the right operand contains the left operand, false otherwise  
@@ -406,16 +406,16 @@ true if the right operand contains the left operand, false otherwise
 the definition of in depends on the container
 
 #### Special cases:     
-  * if the right operand is nil or empty, in returns false    
-  * if both operands are strings, returns true if the left-hand operand patterns is included in to the right-hand string;
+  * if both operands are strings, returns true if the left-hand operand patterns is included in to the right-hand string;    
+  * if the right operand is nil or empty, in returns false
 
 #### Examples: 
 ``` 
-bool var0 <- 2 in [1,2,3,4,5,6]; // var0 equals true 
-bool var1 <- 7 in [1,2,3,4,5,6]; // var1 equals false 
-bool var2 <- 3 in [1::2, 3::4, 5::6]; // var2 equals false 
-bool var3 <- 6 in [1::2, 3::4, 5::6]; // var3 equals true 
-bool var4 <-  'bc' in 'abcded'; // var4 equals true
+bool var0 <-  'bc' in 'abcded'; // var0 equals true 
+bool var1 <- 2 in [1,2,3,4,5,6]; // var1 equals true 
+bool var2 <- 7 in [1,2,3,4,5,6]; // var2 equals false 
+bool var3 <- 3 in [1::2, 3::4, 5::6]; // var3 equals false 
+bool var4 <- 6 in [1::2, 3::4, 5::6]; // var4 equals true
 ```
       
 
@@ -589,16 +589,16 @@ map var0 <- [1,2,3,4,5,6,7,8] index_by (each - 1); // var0 equals [0::1, 1::2, 2
 ### `index_of`
 
 #### Possible uses: 
+  * `map<unknown,unknown>` **`index_of`** `unknown` --->  `unknown`
+  * **`index_of`** (`map<unknown,unknown>` , `unknown`) --->  `unknown`
+  * `list` **`index_of`** `unknown` --->  `int`
+  * **`index_of`** (`list` , `unknown`) --->  `int`
+  * `species` **`index_of`** `unknown` --->  `int`
+  * **`index_of`** (`species` , `unknown`) --->  `int`
   * `string` **`index_of`** `string` --->  `int`
   * **`index_of`** (`string` , `string`) --->  `int`
   * `matrix` **`index_of`** `unknown` --->  `point`
-  * **`index_of`** (`matrix` , `unknown`) --->  `point`
-  * `list` **`index_of`** `unknown` --->  `int`
-  * **`index_of`** (`list` , `unknown`) --->  `int`
-  * `map<unknown,unknown>` **`index_of`** `unknown` --->  `unknown`
-  * **`index_of`** (`map<unknown,unknown>` , `unknown`) --->  `unknown`
-  * `species` **`index_of`** `unknown` --->  `int`
-  * **`index_of`** (`species` , `unknown`) --->  `int` 
+  * **`index_of`** (`matrix` , `unknown`) --->  `point` 
 
 #### Result: 
 the index of the first occurence of the right operand in the left operand container  
@@ -609,32 +609,32 @@ The definition of index_of and the type of the index depend on the container
 #### Special cases:     
   * if the left operand is a map, index_of returns the index of a value or nil if the value is not mapped    
   * if the left operator is a species, returns the index of an agent in a species. If the argument is not an agent of this species, returns -1. Use int(agent) instead    
+  * if the left operand is a list, index_of returns the index as an integer 
+  
+``` 
+int var1 <- [1,2,3,4,5,6] index_of 4; // var1 equals 3 
+int var2 <- [4,2,3,4,5,4] index_of 4; // var2 equals 0
+``` 
+
+    
   * if both operands are strings, returns the index within the left-hand string of the first occurrence of the given right-hand string 
   
 ``` 
-int var0 <- "abcabcabc" index_of "ca"; // var0 equals 2
+int var3 <- "abcabcabc" index_of "ca"; // var3 equals 2
 ``` 
 
     
   * if the left operand is a matrix, index_of returns the index as a point 
   
 ``` 
-point var1 <- matrix([[1,2,3],[4,5,6]]) index_of 4; // var1 equals {1.0,0.0}
-``` 
-
-    
-  * if the left operand is a list, index_of returns the index as an integer 
-  
-``` 
-int var2 <- [1,2,3,4,5,6] index_of 4; // var2 equals 3 
-int var3 <- [4,2,3,4,5,4] index_of 4; // var3 equals 0
+point var4 <- matrix([[1,2,3],[4,5,6]]) index_of 4; // var4 equals {1.0,0.0}
 ``` 
 
 
 
 #### Examples: 
 ``` 
-unknown var4 <- [1::2, 3::4, 5::6] index_of 4; // var4 equals 3
+unknown var0 <- [1::2, 3::4, 5::6] index_of 4; // var0 equals 3
 ```
       
 
@@ -1575,14 +1575,14 @@ kappa simulation indicator for 2 map comparisons: kappa(list_valsInits,list_vals
   * kappa_sim can be used with an additional weights operand 
   
 ``` 
-float var1 <- kappa_sim(["cat1","cat1","cat2","cat2","cat2"],["cat1","cat3","cat2","cat1","cat3"],["cat1","cat3","cat2","cat3","cat1"],["cat1","cat2","cat3"], [1.0, 2.0, 3.0, 1.0, 5.0]); // var1 equals 0.2702702702702703
+float var0 <- kappa_sim(["cat1","cat1","cat2","cat2","cat2"],["cat1","cat3","cat2","cat1","cat3"],["cat1","cat3","cat2","cat3","cat1"],["cat1","cat2","cat3"], [1.0, 2.0, 3.0, 1.0, 5.0]); // var0 equals 0.2702702702702703
 ``` 
 
 
 
 #### Examples: 
 ``` 
-float var0 <- kappa_sim(["cat1","cat1","cat2","cat2","cat2"],["cat1","cat3","cat2","cat1","cat3"],["cat1","cat3","cat2","cat3","cat1"],["cat1","cat2","cat3"]); // var0 equals 0.3333333333333335
+float var1 <- kappa_sim(["cat1","cat1","cat2","cat2","cat2"],["cat1","cat3","cat2","cat1","cat3"],["cat1","cat3","cat2","cat3","cat1"],["cat1","cat2","cat3"]); // var1 equals 0.3333333333333335
 ```
   
     	
@@ -1684,8 +1684,8 @@ The algorithm is a near linear time algorithm capable of discovering communities
 ### `last`
 
 #### Possible uses: 
-  * **`last`** (`container<KeyType,ValueType>`) --->  `ValueType`
   * **`last`** (`string`) --->  `string`
+  * **`last`** (`container<KeyType,ValueType>`) --->  `ValueType`
   * `int` **`last`** `container` --->  `list`
   * **`last`** (`int` , `container`) --->  `list` 
 
@@ -1703,17 +1703,17 @@ the last operator behavior depends on the nature of the operand
   * if it is a matrix, last returns the element at {length-1,length-1} in the matrix    
   * for a matrix of int or float, it will return 0 if the matrix is empty    
   * for a matrix of object or geometry, it will return nil if the matrix is empty    
-  * if it is a list, last returns the last element of the list, or nil if the list is empty 
-  
-``` 
-int var0 <- last ([1, 2, 3]); // var0 equals 3
-``` 
-
-    
   * if it is a string, last returns a string composed of its last character, or an empty string if the operand is empty 
   
 ``` 
-string var1 <- last ('abce'); // var1 equals 'e'
+string var0 <- last ('abce'); // var0 equals 'e'
+``` 
+
+    
+  * if it is a list, last returns the last element of the list, or nil if the list is empty 
+  
+``` 
+int var1 <- last ([1, 2, 3]); // var1 equals 3
 ``` 
 
     
@@ -1730,14 +1730,14 @@ string var1 <- last ('abce'); // var1 equals 'e'
 ### `last_index_of`
 
 #### Possible uses: 
-  * `matrix` **`last_index_of`** `unknown` --->  `point`
-  * **`last_index_of`** (`matrix` , `unknown`) --->  `point`
   * `string` **`last_index_of`** `string` --->  `int`
   * **`last_index_of`** (`string` , `string`) --->  `int`
-  * `map<unknown,unknown>` **`last_index_of`** `unknown` --->  `unknown`
-  * **`last_index_of`** (`map<unknown,unknown>` , `unknown`) --->  `unknown`
   * `list` **`last_index_of`** `unknown` --->  `int`
   * **`last_index_of`** (`list` , `unknown`) --->  `int`
+  * `map<unknown,unknown>` **`last_index_of`** `unknown` --->  `unknown`
+  * **`last_index_of`** (`map<unknown,unknown>` , `unknown`) --->  `unknown`
+  * `matrix` **`last_index_of`** `unknown` --->  `point`
+  * **`last_index_of`** (`matrix` , `unknown`) --->  `point`
   * `species` **`last_index_of`** `unknown` --->  `int`
   * **`last_index_of`** (`species` , `unknown`) --->  `int` 
 
@@ -1749,32 +1749,32 @@ The definition of last_index_of and the type of the index depend on the containe
 
 #### Special cases:     
   * if the left operand is a species, the last index of an agent is the same as its index    
-  * if the left operand is a matrix, last_index_of returns the index as a point 
-  
-``` 
-point var0 <- matrix([[1,2,3],[4,5,4]]) last_index_of 4; // var0 equals {1.0,2.0}
-``` 
-
-    
   * if both operands are strings, returns the index within the left-hand string of the rightmost occurrence of the given right-hand string 
   
 ``` 
-int var1 <- "abcabcabc" last_index_of "ca"; // var1 equals 5
-``` 
-
-    
-  * if the left operand is a map, last_index_of returns the index as an int (the key of the pair) 
-  
-``` 
-unknown var2 <- [1::2, 3::4, 5::4] last_index_of 4; // var2 equals 5
+int var0 <- "abcabcabc" last_index_of "ca"; // var0 equals 5
 ``` 
 
     
   * if the left operand is a list, last_index_of returns the index as an integer 
   
 ``` 
-int var3 <- [1,2,3,4,5,6] last_index_of 4; // var3 equals 3 
-int var4 <- [4,2,3,4,5,4] last_index_of 4; // var4 equals 5
+int var1 <- [1,2,3,4,5,6] last_index_of 4; // var1 equals 3 
+int var2 <- [4,2,3,4,5,4] last_index_of 4; // var2 equals 5
+``` 
+
+    
+  * if the left operand is a map, last_index_of returns the index as an int (the key of the pair) 
+  
+``` 
+unknown var3 <- [1::2, 3::4, 5::4] last_index_of 4; // var3 equals 5
+``` 
+
+    
+  * if the left operand is a matrix, last_index_of returns the index as a point 
+  
+``` 
+point var4 <- matrix([[1,2,3],[4,5,4]]) last_index_of 4; // var4 equals {1.0,2.0}
 ``` 
 
     
@@ -1871,8 +1871,8 @@ layout_circle(graph, world.shape, false);
 layouts a GAMA graph using Force model (in a given spatial  bound and given coeff_force, cooling_rate, max_iteration, and equilibirum criterion parameters).
 
 #### Special cases:     
-  * usage: layoutForce(graph, bounds, coeff_force, cooling_rate, max_iteration, equilibirum criterion). graph is the graph to which applied the layout;  bounds is the shape (geometry) in which the graph should be located; coeff_force is the coefficien use to compute the force, typical value is 0.4; cooling rate is the decreasing coefficient of the temperature, typical value is 0.01;  max_iteration is the maximal number of iterations; equilibirum criterion is the maximaldistance of displacement for a vertice to be considered as in equilibrium    
-  * usage: layoutForce(graph, bounds, coeff_force, cooling_rate, max_iteration). graph is the graph to which applied the layout;  bounds is the shape (geometry) in which the graph should be located; coeff_force is the coefficient used to compute the force, typical value is 0.4; cooling rate is the decreasing coefficient of the temperature, typical value is 0.01;  max_iteration is the maximal number of iterationsdistance of displacement for a vertice to be considered as in equilibrium
+  * usage: layoutForce(graph, bounds, coeff_force, cooling_rate, max_iteration). graph is the graph to which applied the layout;  bounds is the shape (geometry) in which the graph should be located; coeff_force is the coefficient used to compute the force, typical value is 0.4; cooling rate is the decreasing coefficient of the temperature, typical value is 0.01;  max_iteration is the maximal number of iterationsdistance of displacement for a vertice to be considered as in equilibrium    
+  * usage: layoutForce(graph, bounds, coeff_force, cooling_rate, max_iteration, equilibirum criterion). graph is the graph to which applied the layout;  bounds is the shape (geometry) in which the graph should be located; coeff_force is the coefficien use to compute the force, typical value is 0.4; cooling rate is the decreasing coefficient of the temperature, typical value is 0.01;  max_iteration is the maximal number of iterations; equilibirum criterion is the maximaldistance of displacement for a vertice to be considered as in equilibrium
     	
 ----
 
@@ -2003,16 +2003,16 @@ A polyline geometry from the given list of points.
   * if a radius is added, the given list of points represented as a cylinder of radius r 
   
 ``` 
-geometry var3 <- polyline([{0,0}, {0,10}, {10,10}, {10,0}],0.2); // var3 equals a polyline geometry composed of the 4 points.
+geometry var0 <- polyline([{0,0}, {0,10}, {10,10}, {10,0}],0.2); // var0 equals a polyline geometry composed of the 4 points.
 ``` 
 
 
 
 #### Examples: 
 ``` 
-geometry var0 <- polyline([{0,0}, {0,10}, {10,10}]); // var0 equals a polyline geometry composed of the 3 points. 
-geometry var1 <- line([{10,10}, {10,0}]); // var1 equals a line from 2 points. 
-string var2 <- string(polyline([{0,0}, {0,10}, {10,10}])+line([{10,10}, {10,0}])); // var2 equals "MULTILINESTRING ((0 0, 0 10, 10 10), (10 10, 10 0))"
+geometry var1 <- polyline([{0,0}, {0,10}, {10,10}]); // var1 equals a polyline geometry composed of the 3 points. 
+geometry var2 <- line([{10,10}, {10,0}]); // var2 equals a line from 2 points. 
+string var3 <- string(polyline([{0,0}, {0,10}, {10,10}])+line([{10,10}, {10,0}])); // var3 equals "MULTILINESTRING ((0 0, 0 10, 10 10), (10 10, 10 0))"
 ```
       
 
@@ -2261,24 +2261,24 @@ float var0 <- lognormal_rnd(2,3); // var0 equals 0.731
 ### `lognormal_trunc_rnd`
 
 #### Possible uses: 
-  * **`lognormal_trunc_rnd`** (`float`, `float`, `float`, `float`) --->  `float`
-  * **`lognormal_trunc_rnd`** (`float`, `float`, `float`, `bool`) --->  `float` 
+  * **`lognormal_trunc_rnd`** (`float`, `float`, `float`, `bool`) --->  `float`
+  * **`lognormal_trunc_rnd`** (`float`, `float`, `float`, `float`) --->  `float` 
 
 #### Result: 
 returns a random value from a truncated Log-Normal distribution (in a range or given only one boundary) with specified values of the shape (alpha) and scale (beta) parameters. See https://en.wikipedia.org/wiki/Log-normal_distribution for more details.
 
 #### Special cases:     
-  * when 2 float operands are specified, they are taken as mininimum and maximum values for the result 
-  
-``` 
-lognormal_trunc_rnd(2,3,0,5)
-``` 
-
-    
   * when 1 float and a boolean (isMax) operands are specified, the float value represents the single boundary (max if the boolean is true, min otherwise), 
   
 ``` 
 lognormal_trunc_rnd(2,3,5,true)
+``` 
+
+    
+  * when 2 float operands are specified, they are taken as mininimum and maximum values for the result 
+  
+``` 
+lognormal_trunc_rnd(2,3,0,5)
 ``` 
 
     
