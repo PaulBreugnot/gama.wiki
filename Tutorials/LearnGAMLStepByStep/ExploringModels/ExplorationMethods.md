@@ -1,37 +1,40 @@
 [//]: # (startConcept|exploration_methods)
 [//]: # (keyword|concept_batch)
-# Exploration Methods
+# Exploration & calibration methods
 
-Several exploration methods are currently available in GAMA and described below.
-
+Several methods are currently available in GAMA to explore and calibrate your simulation model.
 
 ## Table of contents 
 
 * [The `method` statement](#the-method-statement)
-* [Exhaustive exploration of the parameter space: `exhaustive`](#exhaustive-exploration-of-the-parameter-space-exhaustive)
-* [Hill Climbing: `hill_climbing`](#hill-climbing-hill-climbing)
-* [Simulated Annealing: `annealing`](#simulated-annealing-annealing)
-* [Tabu Search: `tabu`](#tabu-search-tabu)
-* [Reactive Tabu Search: `reactive_tabu`](#reactive-tabu-search-reactive-tabu)
-* [Genetic Algorithm: `genetic`](#genetic-algorithm-genetic)
-* [Particle Swarm Optimization: `pso`](#particle-swarm-optimization-pso)
-* [Sobol Exploration: `sobol`](#sobol-exploration-sobol)
+* [Various type of methods can be define](#rationals-behind-using-batch-methods)
+* [The exploration method](#exploration-methods)
+> * [Exhaustive sampling: `exhaustive`](#exhaustive-exploration-of-the-parameter-space-exhaustive)
+> * [Random sampling: `uniform`](#random-exploration-of-the-parameter-space)
+> * [Latin Hypercube sampling: `latinhypercube`](#latin-hypercube-sampling)
+> * [Othrogonal sampling: `orthogonal`](#orthogonal-sampling)
+* [Analysis methods](#analysis-methods)
+> * [Analysis of stochasticity: `stochanalysis`](#stochastic-analysis)
+> * [Sobol analysis: `sobol`](#sobol-analysis)
+> * [Morris analysis: `morris`](#morris-analysis)
+> * [Beta analysis: `betad`](#beta-analysis)
+* [Calibration methods](#calibration-methods)
+> * [Hill Climbing: `hill_climbing`](#hill-climbing-hill-climbing)
+> * [Simulated Annealing: `annealing`](#simulated-annealing-annealing)
+> * [Tabu Search: `tabu`](#tabu-search-tabu)
+> * [Reactive Tabu Search: `reactive_tabu`](#reactive-tabu-search-reactive-tabu)
+> * [Genetic Algorithm: `genetic`](#genetic-algorithm-genetic)
+> * [Particle Swarm Optimization: `pso`](#particle-swarm-optimization-pso)
 
 [//]: # (keyword|concept_algorithm)
 ## The `method` statement
 The optional `method` statement controls the algorithm which drives the batch.
 
-If this element is omitted, the batch will run using the `exhaustive` method, changing one parameter value at each step until all the possible combinations of parameter values have been covered. See the [Exhaustive exploration of the parameter space](#exhaustive-exploration-of-the-parameter-space-exhaustive) for more details.
+If this element is omitted, the batch will run an `exploration` method with default facets, see the [exploration section](#exploration-methods) for more details.
 
-When used, this element must contain at least a name attribute to specify the algorithm to use. It has the following facets:
-
-* `minimize` or `maximize` (mandatory for optimization methods): a facet defining the expression to be optimized.
-* `aggregation` (optional): the possible values are `min` or `max` (string). Each combination of parameter values is tested `repeat` times. The aggregated fitness of one combination is by default the average of fitness values obtained with those repetitions. This aggregated fitness can be turned to the minimum or the maximum of the obtained fitness values using this facet.
-* other parameters that are specific to the exploration method (optional): see below for a description of these facets.
-
-Examples of the use of the `method` statement:
+Examples of the use of `method` statement:
 ```
-method exhaustive minimize: nb_infected ;
+method exploration;
 ```
 or
 ```
@@ -42,8 +45,22 @@ method genetic
     aggregation: "max";
 ```
 
-[//]: # (keyword|concept_parameter)
-## Exhaustive exploration of the parameter space: `exhaustive`
+## Rationals behind using batch methods
+
+Overall Gama provides three uses of batch `method` for [exploration](#exploration-methods), [analysis](#analysis-methods) and [calibration](#calibration-methods):
+* The first type stands for  classical exploration of simulation models by launching simulations for a given set of parameters. The purpose of such approach is to better understand the behavior of the model exploring different scenarios with various combination of values for designated parameters. 
+* The set of methods dedicated to analysis are meant to better understand how the model outputs are determined by stochastic processes and input parameters, what usually is referred to as Sensitivity Analysis. 
+* The last set of methods are used to choose a satisfying set of parameter value to achieve as close as possible desired outputs, what usually is referred to as Calibration.   
+
+## Exploration methods
+
+[TODO]
+
+Following facets : 
+* `sample`
+* ???
+
+### Exhaustive exploration of the parameter space: `exhaustive`
 
 This is the default batch exploration method. It explores all the combination of parameter values in a sequential way.
 
@@ -75,13 +92,70 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
     method exhaustive maximize: food_gathered;
 }
 ```
+### random exploration of the parameter space
+
+TODO
+
+### latin hypercube sampling
+
+TODO
+
+### orthogonal sampling
+
+TODO
+
+## analysis methods
+
+TODO
+
+### Stochastic Analysis: `stochanalysis`
+
+TODO
+
+### Sobol Analysis: `sobol`
+
+This is an implementation of the Sobol sensitivity analysis exploration. It is based on the implementation of the algorithm provided by http://moeaframework.org under the GPL GNU licence.
+
+Rational behind the Sobol sensitivity analysis can be found in Saltelli article (https://doi.org/10.1016/S0010-4655(02)00280-1). To put it simple, the procedure randomly drawn N x P points in the parameter space (with N defined by the `sample` parameter and P the number of parameters to explore), execute the set of associated simulation and compute first, second and total ordered sensitivity indexes. Intuitively, those values give an estimated contribution of the parameters to the variability of one or several outputs (the `outputs` list in parameter of the method). 
 
 
-## Hill Climbing: `hill_climbing`
+#### Method facets (i.e. parameters):
+
+* `outputs`, the list of output variables to analyse through sobol indexes.
+* `report`, the path to the file where the Sobol report will be written.
+* `results`, the path to the file where the automatic batch report will be written.
+* `sample`, the size of the sample for the sobol sequence.
+
+
+#### Example:
+
+```
+experiment Sobol type: batch keep_seed:true until:( time > 5000 ) {
+	parameter 'Infection rate' var: infection_rate min:0.0 max:1.0;
+	parameter 'Probability of dying' var:dying_proba min:0.01 max:0.25;
+	method sobol outputs:["num_dead"] sample:100 report:"Results/sobol.txt" results:"Results/sobol_raw.csv";
+}
+```
+
+### Morris Analysis: `morris`
+
+TODO
+
+## Calibration Methods
+
+TODO : principles
+
+Specific facets dedicated to calibration methods are:
+
+* `minimize` or `maximize` (mandatory for optimization methods): a facet defining the expression to be optimized.
+* `aggregation` (optional): the possible values are `min` or `max` (string). Each combination of parameter values is tested `repeat` times. The aggregated fitness of one combination is by default the average of fitness values obtained with those repetitions. This aggregated fitness can be turned to the minimum or the maximum of the obtained fitness values using this facet.
+* other parameters that are specific to the exploration method (optional): see below for a description of these facets.
+
+### Hill Climbing: `hill_climbing`
 
 This algorithm is an implementation of the Hill Climbing algorithm. [See the Wikipedia article for a more detailed explanation](https://en.wikipedia.org/wiki/Hill_climbing). This is a local search method that tries at each step, given a solution `s`, to find a solution `s'` in the neighborhood of `s` that increases (or decreases depending on the aim of the exploration) the fitness. This method is more efficient than the global exploration to find an optimum, but with the risk of finding a local optimum, whereas a global optimum could exist. 
 
-### Algorithm:
+#### Algorithm:
 
 ```
  Initialization of an initial solution s 
@@ -97,11 +171,11 @@ This algorithm is an implementation of the Hill Climbing algorithm. [See the Wik
  EndWhile
 ```
 
-### Method facets (i.e. parameters):
+#### Method facets (i.e. parameters):
 
 * `iter_max`: number of iterations before stoping the exploration.
 
-### Example:
+#### Example:
 
 ```
 experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = food_placed ) or ( time > 400 ) {
@@ -113,11 +187,11 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
 ```
 
 
-## Simulated Annealing: `annealing`
+### Simulated Annealing: `annealing`
 
 This algorithm is an implementation of the Simulated Annealing algorithm. [See the Wikipedia article](https://en.wikipedia.org/wiki/Simulated_annealing) for more details. This is a global search method able to find an approximation of a global optimum. The idea is close to the one of slow cooling: given a solution, the algorithm will look for a better one in its neighborhood. This size of the neighborhood (represented by the temperature) will decrease over the execution of the algorithm.
 
-### Algorithm:
+#### Algorithm:
 
 ```
  Initialization of an initial solution s 
@@ -141,14 +215,14 @@ This algorithm is an implementation of the Simulated Annealing algorithm. [See t
  EndWhile
 ```
 
-### Method facets (i.e. parameters):
+#### Method facets (i.e. parameters):
 
 * `temp_init`: Initial temperature.
 * `temp_end`: Final temperature.
 * `temp_decrease`: Temperature decrease coefficient.
 * `nb_iter_cst_temp`: Number of iterations per level of temperature.
 
-### Example:
+#### Example:
 
 ```
 experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = food_placed ) or ( time > 400 ) {
@@ -163,11 +237,11 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
 ```
 
 
-## Tabu Search: `tabu`
+### Tabu Search: `tabu`
 
 This algorithm is an implementation of the Tabu Search algorithm. [See the Wikipedia article](https://en.wikipedia.org/wiki/Tabu_search) for more details. This is a local search method. To avoid the issue of local optimum, two additional principals are added: (i) _worsening_, i.e. the algorithm can sometimes choose a worse solution, (ii) _prohibitions_, i.e. solutions that have already been explored will become **tabu** in order to avoid that the algorithm considers them repeatedly.
 
-### Algorithm:
+#### Algorithm:
 
 ```
  Initialization of an initial solution s 
@@ -186,13 +260,13 @@ This algorithm is an implementation of the Tabu Search algorithm. [See the Wikip
  EndWhile
 ```
 
-### Method facets (i.e. parameters):
+#### Method facets (i.e. parameters):
 
 * `iter_max`: number of iterations.
 * `tabu_list_size`: size of the tabu list.
 
 
-### Example: 
+#### Example: 
 
 ```
 experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = food_placed ) or ( time > 400 ) {
@@ -205,11 +279,11 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
 }
 ```
 
-## Reactive Tabu Search: `reactive_tabu`
+### Reactive Tabu Search: `reactive_tabu`
 
 This algorithm is a simple implementation of the Reactive Tabu Search algorithm (Battiti et al., 1993). This Reactive Tabu Search is an enhanced version of the Tabu search. It adds two new elements to the classic Tabu Search. The first one concerns the size of the tabu list: in the Reactive Tabu Search, this one is not constant anymore but it dynamically evolves according to the context. Thus, when the exploration process visits too often the same solutions, the tabu list is extended in order to favor the diversification of the search process. On the other hand, when the process has not visited an already known solution for a high number of iterations, the tabu list is shortened in order to favor the intensification of the search process. The second new element concerns the adding of cycle detection capacities. Thus, when a cycle is detected, the process applies random movements in order to break the cycle.
 
-### Method parameters:
+#### Method parameters:
 
 * `iter_max`: number of iterations.
 * `tabu_list_size_ini`: initial size of the tabu list.
@@ -219,7 +293,7 @@ This algorithm is a simple implementation of the Reactive Tabu Search algorithm 
 * `cycle_size_min`: minimal size of the considered cycles.
 * `cycle_size_max`: maximal size of the considered cycles.
 
-### Example: 
+#### Example: 
 
 ```
 experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = food_placed ) or ( time > 400 ) {
@@ -234,7 +308,7 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
 ```
 
 
-## Genetic Algorithm: `genetic`
+### Genetic Algorithm: `genetic`
 
 This is a simple implementation of Genetic Algorithms (GA). [See the Wikipedia article](https://en.wikipedia.org/wiki/Genetic_algorithm) for more details. The principle of GA is to search an optimal solution by applying evolution operators on an initial population of solutions. There are three types of evolution operators:
 
@@ -255,7 +329,7 @@ Mutation operator: The value of one parameter is modified. Ex: The solution {Par
 
 Crossover operator: A cut point is randomly selected and two new solutions are built by taking the half of each parent solution. Ex: let {Param1 = 4; Param2 = 1} and {Param1 = 2; Param2 = 3} be two solutions. The crossover operator builds two new solutions: {Param1 = 2; Param2 = 1} and {Param1 = 4; Param2 = 3}.
 
-### Method facets (i.e. parameters):
+#### Method facets (i.e. parameters):
 
 * `pop_dim`: size of the population (number of individual solutions).
 * `crossover_prob`: crossover probability between two individual solutions.
@@ -263,7 +337,7 @@ Crossover operator: A cut point is randomly selected and two new solutions are b
 * `nb_prelim_gen`: number of random populations used to build the initial population.
 * `max_gen`: number of generations.
 
-### Example:
+#### Example:
 
 ```
 experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = food_placed ) or ( time > 400 ) {
@@ -276,12 +350,12 @@ experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = f
 }
 ```
 
-## Particle Swarm Optimization: `pso`
+### Particle Swarm Optimization: `pso`
 
 This is an implementation of the Partical Swarm Optimization algorithme (PSO). [See the Wikipedia article](https://en.wikipedia.org/wiki/Particle_swarm_optimization) for more details. It solves a problem by having a population of candidate solutions, here dubbed particles, and moving these particles around in the search-space according to simple mathematical formula over the particle's position and velocity. Each particle's movement is influenced by its local best known position, but is also guided toward the best known positions in the search-space, which are updated as better positions are found by other particles. This is expected to move the swarm toward the best solutions. 
 
 
-### Method facets (i.e. parameters):
+#### Method facets (i.e. parameters):
 
 * `iter_max`, number of iterations.
 * `num_particles`, number of particles.
@@ -289,7 +363,7 @@ This is an implementation of the Partical Swarm Optimization algorithme (PSO). [
 * `weight_inertia`, weight for the inertia component.
 * `weight_social`, weight for the social component.
 
-### Example:
+#### Example:
 
 ```
 experiment PSO type: batch keep_seed: true repeat: 3 until: ( time > 5000 ) {
@@ -298,32 +372,5 @@ experiment PSO type: batch keep_seed: true repeat: 3 until: ( time > 5000 ) {
 	method pso num_particles: 3 weight_inertia:0.7 weight_cognitive: 1.5 weight_social: 1.5  iter_max: 5  minimize: num_dead  ; 
 }
 ```
-
-
-## Sobol Exploration: `sobol`
-
-This is an implementation of the Sobol sensitivity analysis exploration. It is based on the implementation of the algorithm provided by http://moeaframework.org under the GPL GNU licence.
-
-Rational behind the Sobol sensitivity analysis can be found in Saltelli article (https://doi.org/10.1016/S0010-4655(02)00280-1). To put it simple, the procedure randomly drawn N x P points in the parameter space (with N defined by the `sample` parameter and P the number of parameters to explore), execute the set of associated simulation and compute first, second and total ordered sensitivity indexes. Intuitively, those values give an estimated contribution of the parameters to the variability of one or several outputs (the `outputs` list in parameter of the method). 
-
-### Method facets (i.e. parameters):
-
-* `outputs`, the list of output variables to analyse through sobol indexes.
-* `report`, the path to the file where the Sobol report will be written.
-* `results`, the path to the file where the automatic batch report will be written.
-* `sample`, the size of the sample for the sobol sequence.
-
-
-### Example:
-
-```
-experiment Sobol type: batch keep_seed:true until:( time > 5000 ) {
-	parameter 'Infection rate' var: infection_rate min:0.0 max:1.0;
-	parameter 'Probability of dying' var:dying_proba min:0.01 max:0.25;
-	method sobol outputs:["num_dead"] sample:100 report:"Results/sobol.txt" results:"Results/sobol_raw.csv";
-}
-```
-
-
 
 [//]: # (endConcept|exploration_methods)
