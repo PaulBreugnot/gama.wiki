@@ -48,17 +48,20 @@ method genetic
 ## Rationals behind using batch methods
 
 Overall Gama provides three uses of batch `method` for [exploration](#exploration-methods), [analysis](#analysis-methods) and [calibration](#calibration-methods):
-* The first type stands for  classical exploration of simulation models by launching simulations for a given set of parameters. The purpose of such approach is to better understand the behavior of the model exploring different scenarios with various combination of values for designated parameters. 
-* The set of methods dedicated to analysis are meant to better understand how the model outputs are determined by stochastic processes and input parameters, what usually is referred to as Sensitivity Analysis. 
-* The last set of methods are used to choose a satisfying set of parameter value to achieve as close as possible desired outputs, what usually is referred to as Calibration.   
+* The first type stands for classical exploration of simulation models by launching simulations for a given set of parameters. The purpose of such approach is to better understand the behavior of the model exploring different scenarios corresponding to a set of points in the parameter space. See the section dedicated to [exploration](#exhaustive-exploration-of-the-parameter-space-exhaustive).
+* The set of methods dedicated to analysis are meant to better understand how the model outputs are determined by stochastic processes and input parameters, what usually is referred to as Sensitivity Analysis. See the section dedicated to [analysis](#analysis-methods)
+* The last set of methods are used to choose a satisfying set of parameter value to achieve as close as possible desired outputs, what usually is referred to as Calibration. See the section dedicated to [calibration](#calibration-methods)
 
 ## Exploration methods
 
 [TODO]
 
-Following facets : 
-* `sample`
-* ???
+### Generic method facets (i.e. parameters):
+
+* `sample`: number of points to explore in the parameter space
+* `sampling`: the methods used to automatically draw points from the parameter space 
+* `with`: the explicit list of points (map) to explore (it bypasses the two first facets).
+* `from`: the explicit list of points to explore, encoded in a csv file (one point a line, each column a parameter - bypasses the two first facets).
 
 ### Exhaustive exploration of the parameter space: `exhaustive`
 
@@ -82,19 +85,9 @@ The order of the simulations depends on the order of the parameters. In our exam
 * evaporation\_rate = 0.2, diffusion\_rate = 0.1, (2 times)
 * ...
 
-Note: this method can also be used for optimization by adding a `maximize` or a `minimize` facet to the `method` statement:
-
-```
-experiment Batch type: batch repeat: 2 keep_seed: true until: (food_gathered = food_placed ) or ( time > 400 ) {
-    parameter 'Evaporation:' var: evaporation_rate among: [ 0.1 , 0.2 , 0.5 , 0.8 , 1.0 ] unit: 'rate every cycle (1.0 means 100%)';
-    parameter 'Diffusion:' var: diffusion_rate min: 0.1 max: 1.0 unit: 'rate every cycle (1.0 means 100%)' step: 0.3;
-
-    method exhaustive maximize: food_gathered;
-}
-```
 ### random exploration of the parameter space
 
-TODO
+Provide 
 
 ### latin hypercube sampling
 
@@ -104,7 +97,7 @@ TODO
 
 TODO
 
-## analysis methods
+## Analysis Methods
 
 TODO
 
