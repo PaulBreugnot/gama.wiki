@@ -401,9 +401,9 @@ There is also a javascript client being developed in this repository [gama.clien
 - In `js/simple_syntax.js` edit the following variable `modelPath` to your model's path 
 - open `syntax.html`in a browser
 
-### Troubleshooting
+## Troubleshooting
 
-#### crash on `load` command
+### crash on `load` command
 
 It is possible that gama-server starts and accepts connections, but crashes when receiving a `load` command with a message of the type:
 ```
