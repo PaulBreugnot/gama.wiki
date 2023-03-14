@@ -3,15 +3,6 @@
 
 To explore a model, the easiest and the most intuitive way to proceed is running several simulations with several parameter value, and see the differences from the output. GAMA provides you the possibility to launch several simulations from the GUI.
 
-## Index
-
-* [Create a simulation](#create-a-simulation)
-* [Manipulate simulations](#manipulate-simulations)
-* [Random seed](#random-seed)
-  * [Defining the seed from the model](#defining-the-seed-from-the-model)
-  * [Defining the seed from the experiment](#defining-the-seed-from-the-experiment)
-  * [Run several simulations with the same random numbers](#run-several-simulations-with-the-same-random-numbers)
-  * [Change the RNG](#change-the-rng)
 
 ## Create a simulation
 
@@ -71,6 +62,8 @@ experiment my_experiment type:gui  {
 
 ## Manipulate simulations
 
+
+### Generate simulations on-the-fly
 When you think the simulations as agents, it gives you a lot of new possibilities. You can for example create a reflex from your experiment, asking to create simulations **during the experiment execution** !
 
 The following short model for example will create a new simulation at each 10 cycles :
@@ -95,7 +88,10 @@ experiment my_experiment type:gui  {
 }
 ```
 
-You may ask, what is the purpose of such a thing ? Well, with such a short model, it is not very interesting, for sure. But you can imagine running a simulation, and if the simulation reaches a certain state, it can be closed, and another simulation can be run instead with different parameters (a simulation can be closed by doing a "do die" on itself). You can also imagine to run two simulations, and to communicate from one to an other through the experiment, as it is shown in this easy model, where agents can move from one simulation to another :
+You may ask, what is the purpose of such a thing ? Well, with such a short model, it is not very interesting, for sure. But you can imagine running a simulation, and if the simulation reaches a certain state, it can be closed, and another simulation can be run instead with different parameters (a simulation can be closed by doing a "do die" on itself). 
+
+### Communication between simulations
+You can also imagine to run two simulations, and to communicate from one to an other through the experiment, as it is shown in this easy model, where agents can move from one simulation to another :
 
 ![resources/images/exploringModel/change_world.png](resources/images/exploringModel/change_world.png)
 
@@ -170,10 +166,29 @@ experiment fromWorldToWorld type: gui {
 	}
 }
 ```
+For more complex communication example you can look into the example models from the `network` plugin>
+`TCP Server And Client Example .gaml` runs a first simulation that will create two servers (one of them being the lead server), then the experiment will create a new simulation with different parameters, and this simulation will itself create two clients, after this, clients and servers from both simulations will communicate together through the TCP protocol. The same behavior can be found in the `WebSocket Server And Client Example .gaml` model but with the use of `websocket` instead of TCP.
 
-Here is an other example of application of application, available in the model library. Here we run 4 times the Ant Foraging model, with different parameters.
+Going a step further, `TCP Teleportation.gaml` recreates the same behavior as the `Small world` example from the previous statement but this time the whole agent is serialized and de-serialized from one simulation to another then sent through TCP. And this time you can chain as many simulation as you want thanks to an experiment parameter. `1 Pong Teleportation (send agent).gaml` exhibits the same behavior but uses the `MQTT` protocol.
 
-![resources/images/exploringModel/multi_foraging.jpg](resources/images/exploringModel/multi_foraging.jpg)
+### Permanent displays
+Here is an other example of application available in the model library under the name `Ant Foraging.gaml` with the experiment `3 Simulations`. In this simulation, we run 3 times the Ant Foraging model, with different parameters and plot in a unique graph the evolution of the total gathered food by each model. 
+
+![image](https://user-images.githubusercontent.com/6374469/224932099-e7cbebaa-3da0-4cb3-96dc-c454737becd9.png)
+
+This graph is done thanks to the `permanent` block:
+```
+permanent {
+	display Comparison background: #white {
+		chart "Food Gathered" type: series {
+			loop s over: simulations {
+				data "Food " + int(s) value: s.food_gathered color: s.color marker: false style: line thickness: 5;
+			}
+		}
+	}
+}
+```
+This block defines a display that is linked to the experiment only, it can thus access all the currently running simulations with the list `simulations`. From there you can define displays to summarize what's happening in all the simulations, display some statistics on them etc.
 
 [//]: # (endConcept|run_simulations_as_agents)
 [//]: # (startConcept|control_randomness)
