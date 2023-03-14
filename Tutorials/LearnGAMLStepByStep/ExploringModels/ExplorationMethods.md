@@ -7,17 +7,17 @@ Several methods are currently available in GAMA to explore and calibrate your si
 ## Table of contents 
 
 * [The `method` statement](#the-method-statement)
-* [Various type of methods can be define](#rationals-behind-using-batch-methods)
+* [Exploration, analysis and calibration methods in a nutshell](#rationals-behind-using-batch-methods)
 * [The exploration method](#exploration-methods)
 > * [Exhaustive sampling: `factorial`](#exhaustive-exploration-of-the-parameter-space-factorial-sampling)
 > * [Random sampling: `uniform`](#random-exploration-of-the-parameter-space-uniform-sampling)
 > * [Latin Hypercube sampling: `latinhypercube`](#latin-hypercube-sampling)
 > * [Othrogonal sampling: `orthogonal`](#orthogonal-sampling)
 * [Analysis methods](#analysis-methods)
-> * [Analysis of stochasticity: `stochanalysis`](#stochastic-analysis)
-> * [Sobol analysis: `sobol`](#sobol-analysis)
-> * [Morris analysis: `morris`](#morris-analysis)
-> * [Beta analysis: `betad`](#beta-analysis)
+> * [Analysis of stochasticity: `stochanalyse`](#stochastic-analysis-stochanalyse)
+> * [Sobol analysis: `sobol`](#sobol-analysis-sobol)
+> * [Morris analysis: `morris`](#morris-analysis-morris)
+> * [Beta analysis: `betad`](#beta-analysis-betad)
 * [Calibration methods](#calibration-methods)
 > * [Hill Climbing: `hill_climbing`](#hill-climbing-hill-climbing)
 > * [Simulated Annealing: `annealing`](#simulated-annealing-annealing)
@@ -120,9 +120,25 @@ The order of the simulations depends on the order of the parameters. In our exam
 
 Provides a quick and simple way to explore the parameter space, drawing uniformly each points. The drawing algorithm treat parameters in two distinctive ways: when `min` and `max` facet of the parameter is used, the value is drawn uniformly within the boundaries (included); when a list/set of values is defined, the value is drawn uniformly within this list/set. Each parameter value is treated independently. The algorithm select as many points as defined by the `sample` facet.   
 
+Example:
+
+```
+experiment exploration type: batch until:( time > 5000 ) repeat:40 {
+	method exploration sample:100 sampling:uniform;
+}
+```
+
 ### latin hypercube sampling
 
 The procedure of Latin Hypercube Sampling (LHS) works upon a grid view of the parameter space: each parameter is divided into _n_ slices, with _n_ based on `sample` facet, making up a matrix with _d_ dimensions, with _d_ the number of parameters. At first iteration, the procedure select one slice per parameter, draw a value for each ones (within the boundaries of the slice) and exclude each selected slice; then procedure continue until no more slices remains. For a simple yet more precise definition, see the [wikipedia](https://en.wikipedia.org/wiki/Latin_hypercube_sampling) page.  
+
+Example:
+
+```
+experiment exploration type: batch until:( time > 5000 ) repeat:40 {
+	method exploration sample:100 sampling:latinhypercube;
+}
+```
 
 ### orthogonal sampling
 
@@ -130,11 +146,38 @@ The procedure behind orthogonal sampling is an extension of LHS optimizing the d
 
 ## Analysis Methods
 
-TODO
+TODO : principle of SA
 
-### Stochastic Analysis: `stochanalysis`
+#### Common facets of all analysis methods:
+* `outputs`: the list of output variables to analyse through the chosen method. Mandatory.
+* `report`: the path to the file where the results of the chosen method will be written. Mandatory.
+* `results`: the path to the file where the variable designated in `outputs` and the corresponding parameter values (point) will be written. Optional.
 
-TODO
+### Stochastic Analysis: `stochanalyse`
+
+This method embedded three different index to measure the impact of stochastic processes. For each of them, given thresholds make it possible to outline the number of replicates required to satisfy statistical criteria such as p-value or student test.
+
+* TODO
+* TODO
+* TODO
+
+the measures are aggregated values for _n_ simulation points, with _n_ the value of facet `sample`, and _m_ replicates, with _m_ the value of facet experiment `repeat`
+
+#### Useful facets:
+* `sample`: the number of point of the parameter space to build. Optional, when omitted default value is 1.
+* `sampling`: the sampling algorithm used to draw `sample` number of points
+* `from`: a file with corresponding points of scenarios that might have higher stochastic impact. Optional.
+* `with`: a given list of points (map). Optional. 
+
+#### Exemple
+
+```
+experiment stoch type: batch until: time > end_cycle repeat:40 keep_simulations:false {
+	method stochanalyse outputs:["num_dead"] results:"Results/stochanalysis.txt" sample:3;
+} 
+```
+
+In this example, 40 x 3 simulations will be run; stochastic indexes will be computed over 3 different point in the parameter space.
 
 ### Sobol Analysis: `sobol`
 
@@ -143,27 +186,48 @@ This is an implementation of the Sobol sensitivity analysis exploration. It is b
 Rational behind the Sobol sensitivity analysis can be found in Saltelli article (https://doi.org/10.1016/S0010-4655(02)00280-1). To put it simple, the procedure randomly drawn N x P points in the parameter space (with N defined by the `sample` parameter and P the number of parameters to explore), execute the set of associated simulation and compute first, second and total ordered sensitivity indexes. Intuitively, those values give an estimated contribution of the parameters to the variability of one or several outputs (the `outputs` list in parameter of the method). 
 
 
-#### Method facets (i.e. parameters):
-
-* `outputs`, the list of output variables to analyse through sobol indexes.
-* `report`, the path to the file where the Sobol report will be written.
-* `results`, the path to the file where the automatic batch report will be written.
-* `sample`, the size of the sample for the sobol sequence.
-
+#### Useful facet:
+* `sample`, the size of the sample N for the sobol sequence. Mandatory.
 
 #### Example:
 
 ```
 experiment Sobol type: batch keep_seed:true until:( time > 5000 ) {
-	parameter 'Infection rate' var: infection_rate min:0.0 max:1.0;
-	parameter 'Probability of dying' var:dying_proba min:0.01 max:0.25;
 	method sobol outputs:["num_dead"] sample:100 report:"Results/sobol.txt" results:"Results/sobol_raw.csv";
 }
 ```
 
 ### Morris Analysis: `morris`
 
-TODO
+TODO description
+
+#### Useful facet:
+* `sample`: the size of the sample for the sobol sequence. Mandatory.
+* `level`: ???. Optional, when omitted default value is 4
+
+#### Example:
+
+```
+experiment Morris type: batch keep_seed:true until:( time > 5000 ) {
+	method morris outputs:["num_dead"] sample:100 level:4 report:"Results/morris.txt" results:"Results/morris_raw.csv";
+}
+```
+
+### Beta Analysis: `betad`
+
+TODO description
+
+#### Useful facet:
+* `sample`: the size of the sample for the sobol sequence. Mandatory.
+* `sampling`: contrary to sobol and morris, no particular sampling algorithm had been defined to fit `beta^d` index computation. Optional, when omitted default is factorial.
+
+#### Example:
+
+```
+experiment Morris type: batch keep_seed:true until:( time > 5000 ) {
+	method betad outputs:["num_dead"] sample:100 sampling:orthogonal report:"Results/betad.txt" results:"Results/beta_raw.csv";
+}
+```
 
 ## Calibration Methods
 
