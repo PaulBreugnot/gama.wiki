@@ -9,8 +9,8 @@ Several methods are currently available in GAMA to explore and calibrate your si
 * [The `method` statement](#the-method-statement)
 * [Various type of methods can be define](#rationals-behind-using-batch-methods)
 * [The exploration method](#exploration-methods)
-> * [Exhaustive sampling: `exhaustive`](#exhaustive-exploration-of-the-parameter-space-exhaustive)
-> * [Random sampling: `uniform`](#random-exploration-of-the-parameter-space)
+> * [Exhaustive sampling: `factorial`](#exhaustive-exploration-of-the-parameter-space-factorial-sampling)
+> * [Random sampling: `uniform`](#random-exploration-of-the-parameter-space-uniform-sampling)
 > * [Latin Hypercube sampling: `latinhypercube`](#latin-hypercube-sampling)
 > * [Othrogonal sampling: `orthogonal`](#orthogonal-sampling)
 * [Analysis methods](#analysis-methods)
@@ -36,7 +36,7 @@ Examples of the use of `method` statement:
 ```
 method exploration;
 ```
-or
+another examples with custom options
 ```
 method genetic 
     pop_dim: 3 crossover_prob: 0.7 mutation_prob: 0.1 
@@ -54,18 +54,49 @@ Overall Gama provides three uses of batch `method` for [exploration](#exploratio
 
 ## Exploration methods
 
-[TODO]
+Exploration is the simplest and the most intuitive way to get a better understanding of the behavior of a model simulation across various input conditions. Basically it consists in launching simulations replicates (using facet `repeat`) for a parameter set (a vector of parameter values), retrieve outcomes, going to explore another parameter set, retrieve outcomes, and so on so force. The list or set of points in the parameter space to explore depend on the sampling algorithms used, via the `sampling` facet. Gama provides 6 different algorithms, `saltelli`, `morris`, `latinhypercube`, `orthogonal`, `uniform` and `factorial`, among which 4 are detailed in the sections below. Another aspect is the outcome of the exploration: it is up to the modelers to define, in the model or the experiment how outputs of the simulation should be saved. Most detailed outputs will be a record of any variable of interest step by step for each simulation, or an aggregate value over the course of a simulation for each simulation and at the most, only an aggregate value over each simulations replications. It depends on what you want to observe and how you want to statistically explore results of simulation. For state of the art exploration strategy for agent-based simulation, see for instance Borgonovo et al., Sensitivity analysis of agent-based models: a new protocol. Comput Math Organ Theory 28, 52–94 (2022).
 
 ### Generic method facets (i.e. parameters):
 
-* `sample`: number of points to explore in the parameter space
-* `sampling`: the methods used to automatically draw points from the parameter space 
-* `with`: the explicit list of points (map) to explore (it bypasses the two first facets).
-* `from`: the explicit list of points to explore, encoded in a csv file (one point a line, each column a parameter - bypasses the two first facets).
+* `sample`: number of points to explore in the parameter space. Optional, when omitted default value is 124.
+* `sampling`: the methods used to automatically draw points from the parameter space. Optional, when omitted default sampling is `factorial`
+* `with`: the explicit list of points (map) to explore. Optional, when omitted no default value, when used the two previous facet are bypassed.
+* `from`: the explicit list of points to explore, encoded in a csv file where the line corresponds to one point in the parameter space, each column a parameter value. Optional, when omitted no default value, when used the two previous facet are bypassed.
 
-### Exhaustive exploration of the parameter space: `exhaustive`
+#### Example:
 
-This is the default batch exploration method. It explores all the combination of parameter values in a sequential way.
+When you want to explicitly define the points in the parameter space to explore, just put them (a point is a map of parameter name as key and parameter value as value) in a list
+
+```
+method exploration with: [
+		["parameter1"::0.1, "parameter2":: 0.01],
+		["parameter1"::0.5, "parameter2":: 0.2],
+		["parameter1"::1.0, "parameter2":: 0.05],
+	];
+```
+
+An alternative is to put the list of points in a csv file, where each lines will stands for a point in the parameter space, each column defining a parameter.
+
+```
+experiment exploration type: batch keep_seed:true until:( time > 5000 ) repeat:40 {
+	method exploration from:"../includes/my_custom_batch_exploration.csv";
+}
+```
+
+When no precise hypothesis is made on the configuration of the parameter space, Gama provides built-in exploration strategies using the `sampling` facet:
+
+```
+experiment exploration type: batch keep_seed:true until:( time > 5000 ) repeat:40 {
+	method exploration sample:100 sampling:uniform;
+}
+```
+
+
+In the next sub-sections we detail the various sampling methods modelers can use as exploration strategies.
+
+### Exhaustive exploration of the parameter space: `factorial` sampling
+
+This is the default batch exploration sampling algorithm. It explores all the combination of parameter values in a sequential way.
 
 Example:
 
@@ -85,17 +116,17 @@ The order of the simulations depends on the order of the parameters. In our exam
 * evaporation\_rate = 0.2, diffusion\_rate = 0.1, (2 times)
 * ...
 
-### random exploration of the parameter space
+### random exploration of the parameter space: `uniform` sampling
 
-Provide 
+Provides a quick and simple way to explore the parameter space, drawing uniformly each points. The drawing algorithm treat parameters in two distinctive ways: when `min` and `max` facet of the parameter is used, the value is drawn uniformly within the boundaries (included); when a list/set of values is defined, the value is drawn uniformly within this list/set. Each parameter value is treated independently. The algorithm select as many points as defined by the `sample` facet.   
 
 ### latin hypercube sampling
 
-TODO
+The procedure of Latin Hypercube Sampling (LHS) works upon a grid view of the parameter space: each parameter is divided into _n_ slices, with _n_ based on `sample` facet, making up a matrix with _d_ dimensions, with _d_ the number of parameters. At first iteration, the procedure select one slice per parameter, draw a value for each ones (within the boundaries of the slice) and exclude each selected slice; then procedure continue until no more slices remains. For a simple yet more precise definition, see the [wikipedia](https://en.wikipedia.org/wiki/Latin_hypercube_sampling) page.  
 
 ### orthogonal sampling
 
-TODO
+The procedure behind orthogonal sampling is an extension of LHS optimizing the density of points over the parameter space. It means that, based on the a grid view constraint, it will try to minimize the distance between each points. see the [wikipedia](https://en.wikipedia.org/wiki/Latin_hypercube_sampling) page of LHS. 
 
 ## Analysis Methods
 
