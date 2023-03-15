@@ -56,14 +56,14 @@ Overall Gama provides three uses of batch `method` for [exploration](#exploratio
 
 Exploration is the simplest and the most intuitive way to get a better understanding of the behavior of a model simulation across various input conditions. Basically it consists in launching simulations replicates (using facet `repeat`) for a parameter set (a vector of parameter values), retrieve outcomes, going to explore another parameter set, retrieve outcomes, and so on so force. The list or set of points in the parameter space to explore depend on the sampling algorithms used, via the `sampling` facet. Gama provides 6 different algorithms, `saltelli`, `morris`, `latinhypercube`, `orthogonal`, `uniform` and `factorial`, among which 4 are detailed in the sections below. Another aspect is the outcome of the exploration: it is up to the modelers to define, in the model or the experiment how outputs of the simulation should be saved. Most detailed outputs will be a record of any variable of interest step by step for each simulation, or an aggregate value over the course of a simulation for each simulation and at the most, only an aggregate value over each simulations replications. It depends on what you want to observe and how you want to statistically explore results of simulation. For state of the art exploration strategy for agent-based simulation, see for instance Borgonovo et al., Sensitivity analysis of agent-based models: a new protocol. Comput Math Organ Theory 28, 52–94 (2022).
 
-### Generic method facets (i.e. parameters):
+#### Generic method facets (i.e. parameters):
 
 * `sample`: number of points to explore in the parameter space. Optional, when omitted default value is 124.
 * `sampling`: the methods used to automatically draw points from the parameter space. Optional, when omitted default sampling is `factorial`
 * `with`: the explicit list of points (map) to explore. Optional, when omitted no default value, when used the two previous facet are bypassed.
 * `from`: the explicit list of points to explore, encoded in a csv file where the line corresponds to one point in the parameter space, each column a parameter value. Optional, when omitted no default value, when used the two previous facet are bypassed.
 
-#### Example:
+#### Examples:
 
 When you want to explicitly define the points in the parameter space to explore, just put them (a point is a map of parameter name as key and parameter value as value) in a list
 
@@ -144,24 +144,38 @@ experiment exploration type: batch until:( time > 5000 ) repeat:40 {
 
 The procedure behind orthogonal sampling is an extension of LHS optimizing the density of points over the parameter space. It means that, based on the a grid view constraint, it will try to minimize the distance between each points. see the [wikipedia](https://en.wikipedia.org/wiki/Latin_hypercube_sampling) page of LHS. 
 
+Example:
+
+```
+experiment exploration type: batch until:( time > 5000 ) repeat:40 {
+	method exploration sample:100 sampling:othogonal;
+}
+```
+
 ## Analysis Methods
 
-TODO : principle of SA
+Analysis methods provide statistical insights into the understanding of simulation model behavior. Contrary to mere exploration procedure, analysis methods refer in Gama to as statistical analysis of outputs based on input parameters; that is, sensitivity analysis. Gama embeds two types of such analysis : one to gauge the [impact of stochasticity](#stochastic-analysis-stochanalyse) and three other options to evaluate the contribution of parameters, i.e. [Sobol](#sobol-analysis-sobol), [Morris](#morris-analysis-morris) and [Beta_d](#beta-analysis-betad). 
+
+The first method relies on statistical tests to evaluate how much simulations output generated with the exact same input parameter values are correlated. Consequently modelers can decide, based on a correlation threshold of their choice, how many simulation replications they need to build coherent aggregated outputs (i.e. one that do not rely to much on stochastic discretion of results). More explanation is provided in the corresponding section. The other set of methods focuses on contribution of parameters over outputs variability. 
+
+Gama provides three different measurements of inputs contribution to outputs variability : the Sobol, Morris and Beta indexes. Each cover different aspect of output variability and provide various insight on parameters contribution. For instance Sobol depicts weights, whereas Morris proposes valence (i.e. positive or negative impacts) on parameters contributions. Beta index gains insight based on the general distribution of results, while the two other look at variance of results. More information to be found on corresponding sub-sections.
+
+There is generic parameters of such methods, in particular the targeted `outputs` which are to be determine for all analysis methods. However `sobol` and `morris` methods have specific facets, while `stochanalyse` and `betad` don't.
 
 #### Common facets of all analysis methods:
 * `outputs`: the list of output variables to analyse through the chosen method. Mandatory.
 * `report`: the path to the file where the results of the chosen method will be written. Mandatory.
-* `results`: the path to the file where the variable designated in `outputs` and the corresponding parameter values (point) will be written. Optional.
+* `results`: the path to the file where the variable designated in `outputs` and the corresponding parameter values (point) will be written. Optional, when omitted no raw result report will be written.
 
 ### Stochastic Analysis: `stochanalyse`
 
-This method embedded three different index to measure the impact of stochastic processes. For each of them, given thresholds make it possible to outline the number of replicates required to satisfy statistical criteria such as p-value or student test.
+This method embedded three different index to measure the impact of stochastic processes. For each of them, given thresholds make it possible to outline the number of replicates required to satisfy statistical criteria such as p-value or student test. The three indicators are:
 
-* TODO
-* TODO
-* TODO
+* student t test (see [Lee et al., 2015](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwii2v6Q4939AhVNTKQEHRt2AugQFnoECAcQAQ&url=https%3A%2F%2Fwww.jasss.org%2F18%2F4%2F4.html&usg=AOvVaw0XACedj9zAa5PFAL7ePiyG))
+* standard error (see [Bobachev and Morris, 2010](https://ieeexplore.ieee.org/abstract/document/5601895/))
+* coefficient of variation (see this [blog post](https://eracons.com/resources/mcs-post-processing) for neat concise explanation)
 
-the measures are aggregated values for _n_ simulation points, with _n_ the value of facet `sample`, and _m_ replicates, with _m_ the value of facet experiment `repeat`
+Each measure is made _n_ times, one for each simulation point, with _n_ the value of facet `sample`, and _m_ replicates for each point, with _m_ the value of facet experiment `repeat`. It means that, we provide _n_ statistical tests, for which we have _m_ instance. The tests are conducted with 2 replicates, then 3, 4, etc. up to _m_; repeated _n_ times. Tests gives you correlation, error and variation indexes, for 2 to _m_ replicates, with various build-in thresholds to decide if test is successful on not. Those tests are repeated _n_ times to ensure that the test is not only processed on a particular configuration of the simulation, for example a point in the parameter space that emphasis or decrease stochastic processes. 
 
 #### Useful facets:
 * `sample`: the number of point of the parameter space to build. Optional, when omitted default value is 1.
@@ -177,7 +191,7 @@ experiment stoch type: batch until: time > end_cycle repeat:40 keep_simulations:
 } 
 ```
 
-In this example, 40 x 3 simulations will be run; stochastic indexes will be computed over 3 different point in the parameter space.
+In this example, 40 x 3 simulations will be run; stochastic indexes will be computed over 3 different point in the parameter space and failure/success computed from 2 to 40 replicates.
 
 ### Sobol Analysis: `sobol`
 
