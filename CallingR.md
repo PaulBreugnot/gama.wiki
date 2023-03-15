@@ -7,55 +7,75 @@ The R language is a powerful tool for statistical computing and graphics, and it
 
 ## Installing R and rJava
 
-* Install R on your computer: please refer to the R [official website](https://www.r-project.org/), or to [RStudio](https://www.rstudio.com/) if you want in addition a nice IDE.
-* Before running this model, you should install the rJava library in R. In the R (RStudio) console, write:
-`install.packages("rJava")` to install the library. To check that the install is correct, you load the library using `library(rJava)` (in the R console). If no error message appears, it means the installation is correct.
-* In case of trouble:
-  * On **MacOSX**, in recent versions you should first write in a terminal:
-  ```bash
-  R CMD javareconf
-  sudo ln -f -s $(/usr/libexec/java_home)/jre/lib/server/libjvm.dylib /usr/local/lib
-  ```
-  * For **Linux**, make sure you have the `default-jdk` and `default-jre` packages installed and then execute the command `sudo R CMD javareconf`
-  * For **Windows**, make sure you have a `JAVA_HOME` and a `CLASSPATH` environment variable setup, if not you need to create and set them, for example:
-  ```bash
-  JAVA_HOME="C:\Program Files\Java\OpenJDK17U-jdk_x64_windows_hotspot_17.0.2_8\jdk-17.0.2+8\bin\"
-  CLASSPATH="C:\Program Files\Java\OpenJDK17\bin\"
-  ```
+### Install R on your computer 
+Please refer to the R [official website](https://www.r-project.org/), or to [RStudio](https://www.rstudio.com/) if you want in addition a nice IDE.
+### install the rJava library in R 
+In the R (RStudio) console, write:
+```
+install.packages("rJava")
+``` 
+to install the library. To check that the install is correct, you load the library using `library(rJava)` (in the R console). If no error message appears, it means the installation is correct.
 
-* You need to Configure the Environment Variable `R_HOME` (the procedure depends on your OS).
-  * **On Windows** set the environment variables as follows.
-  `R_HOME` is the root directory where we can find the `library` folder in your `R` installation, so it should look like this:
-  ```bash
-  R_HOME="C:\Program Files\R\R-4.2.2\" 
-  ```
-  `R_PATH` should point to the folder containing your `R` interpreter, the variable should be set with something similar to this (adapting with your R version and R installation path):
-  ```bash
-  R_PATH="C:\Program Files\R\R-4.2.0\bin\x64" 
-  ```
-  * **On Linux**, by default it should be `/usr/lib/R`, you can thus just append the line `R_HOME=/usr/lib/R` to your `/etc/environment` file and reboot your computer    
-  * **On macOS**, you need to create (or update) the file `environment.plist` in the folder: `~/Library/LaunchAgents/` (for the current user, note that this folder is a hidden folder) or in `/Library/LaunchAgents/` (for all users)
+#### In case of trouble
+##### For **MacOSX**
+in recent versions you should first write in a terminal:
+```bash
+R CMD javareconf
+sudo ln -f -s $(/usr/libexec/java_home)/jre/lib/server/libjvm.dylib /usr/local/lib
+```
+##### For **Linux**
+make sure you have the `default-jdk` and `default-jre` packages installed and then execute the command `sudo R CMD javareconf`
+
+##### For **Windows**
+make sure you have a `JAVA_HOME` and a `CLASSPATH` environment variable setup, if not you need to create and set them, for example:
+```bash
+JAVA_HOME="C:\Program Files\Java\OpenJDK17\"
+CLASSPATH="C:\Program Files\Java\OpenJDK17\bin\"
+```
+
+### Set the environment variable `R_HOME`
+#### **On Windows** 
+set the environment variables as follows.
+`R_HOME` is the root directory where we can find the `library` folder in your `R` installation, so it should look like this:
+```bash
+R_HOME="C:\Program Files\R\R-4.2.2\" 
+```
+`R_PATH` should point to the folder containing your `R` interpreter, the variable should be set with something similar to this (adapting with your R version and R installation path):
+```bash
+R_PATH="C:\Program Files\R\R-4.2.0\bin\x64" 
+```
+
+#### **On Linux** 
+By default it should be `/usr/lib/R`, you can thus just append the line `R_HOME=/usr/lib/R` to your `/etc/environment` file and reboot your computer    
+
+#### **On macOS**
+You need to create (or update) the file `environment.plist` in the folder: `~/Library/LaunchAgents/` (for the current user, note that this folder is a hidden folder) or in `/Library/LaunchAgents/` (for all users)
 It should look like:
-  ```xml
-  <?xml version="1.0" encoding="UTF-8"?>
-  <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-  <plist version="1.0">
-    <dict>
-      <key>Label</key>
-      <string>my.startup</string>
-      <key>ProgramArguments</key>
-      <array>
-        <string>sh</string>
-        <string>-c</string>
-        <string> launchctl setenv R_HOME /Library/Frameworks/R.framework/Resources/ </string>
-      </array>
-      <key>RunAtLoad</key>
-      <true/>
-    </dict>
-  </plist>
-  ```
-* **Recommended:** If the rJava library doesn't appear in the R library directory, copy the installed rJava library from where it was installed (with `install.packages("rJava")`) to the `library` folder in your `R_HOME`.
-* **On Windows:** You **need** to add to your `Path` environment variable the path to your `R` binaries, by default located in `C:\Program Files\R\R-4.2.2\bin\x64` for `R-4.2.2 64bits`.
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>Label</key>
+    <string>my.startup</string>
+    <key>ProgramArguments</key>
+    <array>
+      <string>sh</string>
+      <string>-c</string>
+      <string> launchctl setenv R_HOME /Library/Frameworks/R.framework/Resources/ </string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+  </dict>
+</plist>
+```
+#### **Recommended** 
+If the rJava library doesn't appear in the R library directory, copy the installed rJava library from where it was installed (with `install.packages("rJava")`) to the `library` folder in your `R_HOME`.
+
+### Updating the `Path` variable (Windows only)
+In addition, on Windows you also **need** to add to your `Path` environment variable the path to your `R` binaries, by default located in `C:\Program Files\R\R-4.2.2\bin\x64` for `R-4.2.2 64bits`.
+The `Path` variable is a variable already created by Windows, so you just have to edit it to **add** a new path, no need to delete anything.
+
 
 ## Configuration in GAMA
 
@@ -198,3 +218,7 @@ species people {
 ## Troubleshooting
 
 It is possible that after installing everything, Gama works normally but crashes every time you try to use the skill `RSkill` without any error message. If that's the case, the problem is certainly that Gama is unable to load the `jri` library or its dependencies (other R packages). Make sure that the path you wrote in the `.ini` file is correct and that every environment variable is set with proper values.
+
+Also on windows, check that the `Path` variable contains the path to your `R` installation.
+
+If after checking everything the problem is still there, you can try copying the `.dll` files at the `R_PATH` location and the `jri.dll` and paste them into your `JAVA_PATH` directory (the `bin` folder of your jdk).
