@@ -81,6 +81,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2023 
 
+* [Saval, A., Minh, D. P., Chapuis, K., Tranouez, P., Caron, C., Daudé, É., & Taillandier, P. (2023). Dealing with mixed and non-normative traffic. An agent-based simulation with the GAMA platform. Plos one, 18(3), e0281658.](https://doi.org/10.1371/journal.pone.0281658)
 * [Cao, Z., He, G., Mu, S., & Qu, H. (2023). Effects of Bee Density and Hive Distribution on Pollination Efficiency for Greenhouse Strawberries: A Simulation Study. Agronomy, 13(3), 731.](https://www.mdpi.com/2073-4395/13/3/731)
 * [Arnejo, Z., Barua, L., Ramirez, P. J., Tiburan, C., & Bantayan, N. (2023). An Agent-Based Model of a Sustainable Forest Operation in a Theoretical Lowland Dipterocarp Forest Modeled after Mount Makiling Forest Reserve, Philippines. Forests, 14(2), 428.](https://www.mdpi.com/1999-4907/14/2/428)
 * [Novoa, D., Reyes-Silva, J. D., Helm, B., & Krebs, P. (2023). Development and Demonstration of an Interactive Tool in an Agent-Based Model for Assessing Pluvial Urban Flooding. Water, 15(4), 696.](https://www.mdpi.com/2073-4441/15/4/696)
