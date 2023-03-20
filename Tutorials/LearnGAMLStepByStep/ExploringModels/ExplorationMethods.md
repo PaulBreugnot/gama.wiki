@@ -213,11 +213,13 @@ experiment Sobol type: batch keep_seed:true until:( time > 5000 ) {
 
 ### Morris Analysis: `morris`
 
-TODO description
+The corresponding method is an implementation of the Morris sensitivity analysis exploration. It is a Java re-implementation of the R package [sensitivity](https://cran.r-project.org/web/packages/sensitivity/index.html) and proposes two main feature : the sampling method and a sensitivity analysis, both attached to the statement `morris` (both as the name of an analysis method and a keyword to define a sampling method).
+
+Rational behind the Morris sensitivity analysis can be found in the [Morris's seminal article](https://www.tandfonline.com/doi/abs/10.1080/00401706.1991.10484804); more resources (including open access ones) can be found [here](https://www.sciencedirect.com/topics/engineering/morris-method). Compared to Sobol analysis, Morris does not include interaction effect between parameters but provide a positive/negative valence to the impact of parameters in addition to the magnitude of the contribution. In short, Morris analysis the contribution of parameter one factor at a time (OFAT), making it possible to elicit most impactful parameters, also giving insight on the direction of contribution of parameters, that is increasing the value of one parameter with a negative Morris index, will impact negatively the value of the outputs of interest.  
 
 #### Useful facet:
 * `sample`: the size of the sample for the sobol sequence. Mandatory.
-* `level`: ???. Optional, when omitted default value is 4
+* `level`: the number of times the Morris sampling will slightly change the value of parameters to evaluate sensitivity of outputs. Optional, when omitted default value is 4
 
 #### Example:
 
@@ -229,7 +231,9 @@ experiment Morris type: batch keep_seed:true until:( time > 5000 ) {
 
 ### Beta Analysis: `betad`
 
-TODO description
+This method corresponds to the proposed sensitivity analysis by [Baucells and Borgonovo](https://doi.org/10.1287/mnsc.2013.1719). Contrary to both Sobol and Morris SA methods, `betad` is not based on discretion of results (variance) but rely on the global distribution of results; which means that it includes full interactions between parameters in the assessment of one factor impact on the whole distribution of outputs.  
+
+Most important contribution of this method is to provide a third evaluation which may push or hinder results from Morris and Sobol. Used together, the three method provides solid understanding of input contribution over outputs of interests.
 
 #### Useful facet:
 * `sample`: the size of the sample for the sobol sequence. Mandatory.
