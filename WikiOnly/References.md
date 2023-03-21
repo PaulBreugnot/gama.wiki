@@ -81,6 +81,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2023 
 
+* [Truong, Q. C., Drogoul, A., Gaudou, B., Taillandier, P., Huynh, N. Q., Nguyen, T. H., ... & Espagne, E. (2023). An Agent-Based Model for Land-Use Change Adaptation Strategies in the Context of Climate Change and Land Subsidence in the Mekong Delta. Sustainability, 15(6), 5355.](https://www.mdpi.com/2071-1050/15/6/5355)
 * [Wang, R., Zhao, D., & Min, B. C. (2023). Initial Task Allocation for Multi-Human Multi-Robot Teams with Attention-based Deep Reinforcement Learning. arXiv preprint arXiv:2303.02486.](https://arxiv.org/pdf/2303.02486.pdf)
 * [Saval, A., Minh, D. P., Chapuis, K., Tranouez, P., Caron, C., Daudé, É., & Taillandier, P. (2023). Dealing with mixed and non-normative traffic. An agent-based simulation with the GAMA platform. Plos one, 18(3), e0281658.](https://doi.org/10.1371/journal.pone.0281658)
 * [Cao, Z., He, G., Mu, S., & Qu, H. (2023). Effects of Bee Density and Hive Distribution on Pollination Efficiency for Greenhouse Strawberries: A Simulation Study. Agronomy, 13(3), 731.](https://www.mdpi.com/2073-4395/13/3/731)
