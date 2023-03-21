@@ -45,6 +45,10 @@ GTK_THEME=Adwaita:dark /path/to/Gama
 When GAMA has just been downloaded and installed, it needs to be first launched in its GUI version before using it in the headless mode.
 If it is first launched in the headless mode, GAMA will be damaged and the installed version needs to be removed and re-installed.
 
+### Detached displays "vanish" when moved to a secondary monitor (see #3670)
+
+This is a know bug in Eclipse as well, only on macOS. The only workaround consists in (1) detaching the display as usual on the same monitor than GAMA; (2) pressing F3 to display all active windows on screen; (3) grabbing and moving "by hand" the window corresponding to the detached display to the second monitor. It will then work as usual. 
+
 ## On Windows
 
 ### Problem with some Radeon graphics cards and Opengl display
