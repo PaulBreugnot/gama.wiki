@@ -231,7 +231,7 @@ experiment Morris type: batch keep_seed:true until:( time > 5000 ) {
 
 ### Beta Analysis: `betad`
 
-This method corresponds to the proposed sensitivity analysis by [Baucells and Borgonovo](https://doi.org/10.1287/mnsc.2013.1719). Contrary to both Sobol and Morris SA methods, `betad` is not based on discretion of results (variance) but rely on the global distribution of results; which means that it includes full interactions between parameters in the assessment of one factor impact on the whole distribution of outputs.  
+This method corresponds to the proposed sensitivity analysis by [Baucells and Borgonovo](https://doi.org/10.1287/mnsc.2013.1719). Contrary to both Sobol and Morris SA methods, `betad` is not based on results variance but rely on the global distribution of results; which means that it includes full interactions between parameters in the assessment of one factor impact on the whole distribution of outputs. To put it simply, beta distribution evaluates how much variation on a parameter input will increase the maximum absolute differences 
 
 Most important contribution of this method is to provide a third evaluation which may push or hinder results from Morris and Sobol. Used together, the three method provides solid understanding of input contribution over outputs of interests.
 
@@ -249,7 +249,7 @@ experiment Morris type: batch keep_seed:true until:( time > 5000 ) {
 
 ## Calibration Methods
 
-TODO : principles
+Calibration is the third exploration feature of the batch experiments. Conversely to previous exploration methods, calibration will try to find the best combination of inputs to obtain best matching for desired outputs. In short, calibration is an optimization of input parameter values in order to be as close as possible to desired outputs. To elicit how close the input allows to be relatively to requested output, the algorithm uses a fitness measure, that is a variable, defined in the model, which evaluate the 'distance' between a specific simulation outputs and the requested one. It is up to modelers to define this variable within the model keeping in mind that the fitness could be minimize (with 0 a perfect match) or maximized (can always be improved).
 
 Specific facets dedicated to calibration methods are:
 
