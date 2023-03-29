@@ -3,11 +3,6 @@
 [//]: # (keyword|concept_load_file)
 # Defining export files
 
-## Index
-
-* [The Save Statement](#the-save-statement)
-* [Export files in experiment](#export-files-in-experiment)
-* [Autosave](#autosave)
 
 ## The Save Statement
 
@@ -21,50 +16,51 @@ Allows to save data in a file. The type of file can be "shp", "json" and "kml" f
   * `header`, optional, expects bool - an expression that evaluates to a boolean, specifying whether the save will write a header if the file does not exist
   * `rewrite`, optional, expects bool - a boolean expression specifying whether to erase the file if it exists or append data at the end of it. Only applicable to "text" or "csv" files. Default is true
   * `to`, optional, expects string - an expression that evaluates to an string, the path to the file, or directly to a file
-  * `type`, optional, expects an identifier, takes values in [shp, text, csv, asc, geotiff, image, kml, kmz, json, dimacs, dot, gexf, graphml, gml, graph6]. - an expression that evaluates to an string, the type of the output file. 
+  * `format`, optional, a string representing the format of the output file (e.g. `shp`, `asc`, `geotiff`, `png`, `text`, `csv`). If the file extension is non ambiguous in facet 'to:', this format does not need to be specified. However, in many cases, it can be useful to do it (for instance, when saving a string to a .pgw file, it is always better to clearly indicate that the expected format is 'text'). 
+  * `type`, optional, deprecated, use `format` instead. 
 
 ### Usages
 
 * Its simple syntax is:
 
 ```
-save data to: output_file type: a_type_file;
+save data to: output_file format: a_type_file;
 ```
 
 [//]: # (keyword|concept_text)
 * To save data in a text file:
 
 ```
-save (string(cycle) + "->"  + name + ":" + location) to: "save_data.txt" type: text;
+save (string(cycle) + "->"  + name + ":" + location) to: "save_data.txt" format: text;
 ```
 
 [//]: # (keyword|concept_csv)
 * To save the values of some attributes of the current agent in csv file:
 
 ```
-save [name, location, host] to: "save_data.csv" type: csv;
+save [name, location, host] to: "save_data.csv" format: csv;
 ```
 
 [//]: # (keyword|concept_shapefile)
 * To save the geometries of all the agents of a species into a shapefile or a geojson (with optional attributes):
 
 ```
-save species_of(self) to: "save_shapefile.shp" type: shp attributes: [name::"nameAgent", location::"locationAgent"] crs: "EPSG:4326";
-save species_of(self) to: "save_shapefile.geojson" type: json attributes: [name::"nameAgent", location::"locationAgent"] ;
+save species_of(self) to: "save_shapefile.shp" format: shp attributes: [name::"nameAgent", location::"locationAgent"] crs: "EPSG:4326";
+save species_of(self) to: "save_shapefile.geojson" format: json attributes: [name::"nameAgent", location::"locationAgent"] ;
 ```
 [//]: # (keyword|concept_grid)
 * To save a grid into a geotiff or a asc file (the value considered will be the "grid_value" attribute of the cell):
 
 ```
-save cell to:"../results/grid.tif" type:geotiff;
-save cell to:"../results/grid.asc" type:asc;
+save cell to:"../results/grid.tif" format:geotiff;
+save cell to:"../results/grid.asc" format:asc;
 
 ```
 [//]: # (keyword|concept_image)
 * To save a grid into an image file:
 
 ```
-save cell to:"../results/grid.png" type:image;
+save cell to:"../results/grid.png" format:image;
 
 ```
 ## Export files in an experiment
