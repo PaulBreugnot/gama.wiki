@@ -3,22 +3,6 @@
 We made efforts to make the last release of GAMA (1.9.0) as easy as possible to install, by providing a version with an embedded Java JDK, limiting the installation to a 3-steps procedure: download, install and launch.
 
 
-## Table of contents 
-
-* [Installation](#installation)
-  * [Download GAMA](#download-gama)
-  * [Install procedure](#install-procedure)
-    * [Step-by-step Windows](#step-by-step-windows)
-    * [Step-by-step macOS](#step-by-step-macos)
-      * [DMG version](#DMG-version)
-      * [`brew` version](#brew-version)
-    * [Step-by-step Linux](#step-by-step-linux)
-      * [Debian/Ubuntu based](#debianubuntu-based)
-      * [Arch Linux based](#arch-linux-based)
-    * [Step-by-step Docker](#step-by-step-docker)
-  * [System Requirements](#system-requirements)
-
-
 ## Download GAMA
 
 GAMA 1.9.0 (the lastest release) comes in a version for each 3 environments Windows, macOS and Linux packaged in easy to use installers. You simply have to go on the [downloads page](https://gama-platform.org/download) and pick the one for your system.
@@ -26,7 +10,7 @@ GAMA 1.9.0 (the lastest release) comes in a version for each 3 environments Wind
 > For advanced users : 
 > * GAMA provide also some versions without embedded JDK allowing you to download a lighter archive
 >   * This version requires **Java 17 JDK** to be installed on your computer (at least 17.0.3+7)
-> * It's also possible to download these 2 kinds of releases in simple zip archive (i.e. without installers)
+> * It's also possible to download these 2 kinds of releases in simple zip archive (i.e. without installers), if you do so, please refeer to the [post-installation procedure](#Windows-post-installation-setting-(only-for-`zip`-install)) at the end of this page
 > 
 > You'll find them on the [Github Release page](https://github.com/gama-platform/gama/releases/latest)
 
@@ -46,7 +30,8 @@ After downloading the chosen GAMA version from the [Downloads page](https://gama
 4. Follow the installer with the onscreen steps
 5. Done, you can start GAMA from your computer now.
 
-> NB: If you need to launch [GAMA Headless](RunningHeadless), GAMA is installed under `C:\Program Files\Gama`
+> NB: If you need to launch [GAMA Headless](RunningHeadless), GAMA is installed under `C:\Program Files\Gama` by default
+
 
 ### Step-by-step macOS
 
@@ -112,3 +97,15 @@ You can found all the tags and more detailed documentation on the [Docker Hub](h
 
 GAMA 1.9.0 requires approximately 540MB of disk space and a minimum of 2GB of RAM (to increase the portion of memory usable by GAMA, please refer to [these instructions](Troubleshooting#Memory_problems)). 
 
+## Windows post-installation setting (only for `zip` install)
+
+If you decided to install gama yourself from the `zip` file, it is important that you change the Windows HDPI compatibility settings.
+To do so, go to your `Gama.exe` file, right click and it and select `properties`, then go to the `Compatibility` tab and click on the `Change high DPI settings` button:
+
+![image](https://user-images.githubusercontent.com/6374469/226245626-d9e0652d-82e3-445f-839f-a0892dbc4a62.png)
+
+In the new window, check the `Override high DPI scaling behavior` option and select the `System` value. 
+
+![image](https://user-images.githubusercontent.com/6374469/226247023-d233cd47-919b-48cc-804d-000c3d72c8ef.png)
+
+These options are necessary to avoid most graphical problem using gama on Windows
