@@ -228,7 +228,6 @@ An experiment is a declaration of the way to conduct simulations on a model. Any
 * **`seed`** (`float`): The seed of the random number generator. Each time it is set, the random number generator is reinitialized. WARNING: Setting it to zero actually means that you let GAMA choose a random seed   
 * **`simulation`** (`agent`): Contains a reference to the current simulation being run by this experiment   
 * **`simulations`** (`list`): Contains the list of currently running simulations   
-* **`warnings`** (`boolean`): The value of the preference 'Consider warnings as errors'   
 * **`workspace_path`** (`string`): Contains the absolute path to the workspace of GAMA 
  	
 ### Actions

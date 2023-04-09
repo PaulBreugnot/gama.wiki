@@ -7,7 +7,7 @@
 ----
 
 ## Table of Contents
-[=](#=), [abort](#reflex), [action](#action), [add](#add), [agents](#agents), [annealing](#annealing), [ask](#ask), [aspect](#aspect), [assert](#assert), [benchmark](#benchmark), [betad](#betad), [break](#break), [browse](#inspect), [camera](#camera), [capture](#capture), [catch](#catch), [category](#category), [chart](#chart), [conscious_contagion](#conscious_contagion), [continue](#continue), [coping](#coping), [create](#create), [data](#data), [datalist](#datalist), [default](#default), [diffuse](#diffuse), [diffusion](#diffuse), [display](#display), [display_grid](#display_grid), [display_population](#display_population), [do](#do), [draw](#draw), [else](#else), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [enter](#enter), [equation](#equation), [error](#error), [event](#event), [exit](#exit), [experiment](#experiment), [exploration](#exploration), [focus](#focus), [focus_on](#focus_on), [generate](#generate), [genetic](#genetic), [global](#species), [graphics](#graphics), [grid](#species), [highlight](#highlight), [hill_climbing](#hill_climbing), [if](#if), [image](#image), [init](#reflex), [inspect](#inspect), [invoke](#do), [law](#law), [layout](#layout), [let](#let), [light](#light), [loop](#loop), [match](#match), [match_between](#match), [match_one](#match), [match_regex](#match), [mesh](#mesh), [migrate](#migrate), [monitor](#monitor), [morris](#morris), [norm](#norm), [output](#output), [output_file](#output_file), [overlay](#overlay), [parameter](#parameter), [perceive](#perceive), [permanent](#permanent), [plan](#plan), [pso](#pso), [put](#put), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [release](#release), [remove](#remove), [return](#return), [rotation](#rotation), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [save](#save), [set](#set), [setup](#setup), [sobol](#sobol), [socialize](#socialize), [solve](#solve), [species](#species), [start_simulation](#start_simulation), [state](#state), [status](#status), [stochanalyse](#stochanalyse), [switch](#switch), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [user_command](#user_command), [user_init](#user_init), [user_input](#user_input), [user_panel](#user_panel), [using](#using), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), [warn](#warn), [write](#write), 
+[=](#=), [abort](#reflex), [action](#action), [add](#add), [agents](#agents), [annealing](#annealing), [ask](#ask), [aspect](#aspect), [assert](#assert), [benchmark](#benchmark), [betad](#betad), [break](#break), [browse](#inspect), [camera](#camera), [capture](#capture), [catch](#catch), [category](#category), [chart](#chart), [conscious_contagion](#conscious_contagion), [continue](#continue), [coping](#coping), [create](#create), [data](#data), [datalist](#datalist), [default](#default), [diffuse](#diffuse), [diffusion](#diffuse), [display](#display), [display_grid](#display_grid), [do](#do), [draw](#draw), [else](#else), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [enter](#enter), [equation](#equation), [error](#error), [event](#event), [exit](#exit), [experiment](#experiment), [exploration](#exploration), [focus](#focus), [focus_on](#focus_on), [generate](#generate), [genetic](#genetic), [global](#species), [graphics](#graphics), [grid](#species), [highlight](#highlight), [hill_climbing](#hill_climbing), [if](#if), [image_layer](#image_layer), [init](#reflex), [inspect](#inspect), [invoke](#do), [law](#law), [layout](#layout), [let](#let), [light](#light), [loop](#loop), [match](#match), [match_between](#match), [match_one](#match), [match_regex](#match), [mesh](#mesh), [migrate](#migrate), [monitor](#monitor), [morris](#morris), [norm](#norm), [output](#output), [output_file](#output_file), [overlay](#overlay), [parameter](#parameter), [perceive](#perceive), [permanent](#permanent), [plan](#plan), [pso](#pso), [put](#put), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [release](#release), [remove](#remove), [return](#return), [rotation](#rotation), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [save](#save), [set](#set), [setup](#setup), [sobol](#sobol), [socialize](#socialize), [solve](#solve), [species](#species), [species_layer](#species_layer), [start_simulation](#start_simulation), [state](#state), [status](#status), [stochanalyse](#stochanalyse), [switch](#switch), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [user_command](#user_command), [user_init](#user_init), [user_input](#user_input), [user_panel](#user_panel), [using](#using), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), [warn](#warn), [write](#write), 
 
 
 ## Statements by kinds
@@ -19,7 +19,7 @@
 * **Experiment**
   * [experiment](#experiment), 
 * **Layer**
-  * [agents](#agents), [camera](#camera), [chart](#chart), [display_grid](#display_grid), [display_population](#display_population), [event](#event), [graphics](#graphics), [image](#image), [light](#light), [mesh](#mesh), [overlay](#overlay), [rotation](#rotation), 
+  * [agents](#agents), [camera](#camera), [chart](#chart), [display_grid](#display_grid), [event](#event), [graphics](#graphics), [image_layer](#image_layer), [light](#light), [mesh](#mesh), [overlay](#overlay), [rotation](#rotation), [species_layer](#species_layer), 
 * **Output**
   * [browse](#inspect), [display](#display), [inspect](#inspect), [layout](#layout), [monitor](#monitor), [output](#output), [output_file](#output_file), [permanent](#permanent), 
 * **Parameter**
@@ -65,9 +65,7 @@
 * **chart**
   * [add](#add), [ask](#ask), [data](#data), [datalist](#datalist), [do](#do), [put](#put), [remove](#remove), [set](#set), [using](#using), 
 * **display**
-  * [agents](#agents), [camera](#camera), [chart](#chart), [display_grid](#display_grid), [display_population](#display_population), [event](#event), [graphics](#graphics), [image](#image), [light](#light), [mesh](#mesh), [overlay](#overlay), [rotation](#rotation), 
-* **display_population**
-  * [display_population](#display_population), 
+  * [agents](#agents), [camera](#camera), [chart](#chart), [display_grid](#display_grid), [event](#event), [graphics](#graphics), [image_layer](#image_layer), [light](#light), [mesh](#mesh), [overlay](#overlay), [rotation](#rotation), [species_layer](#species_layer), 
 * **equation**
   * [=](#=), 
 * **fsm**
@@ -88,6 +86,8 @@
   * [coping](#coping), [rule](#rule), 
 * **sorted_tasks**
   * [task](#task), 
+* **species_layer**
+  * [species_layer](#species_layer), 
 * **state**
   * [enter](#enter), [exit](#exit), 
 * **switch**
@@ -377,7 +377,7 @@ display Segregation {
 ```
 
     
-* See also: [display](#display), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), [display_population](#display_population), 
+* See also: [display](#display), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image_layer](#image_layer), [overlay](#overlay), [species_layer](#species_layer), 
 
 #### Embedments
 
@@ -625,9 +625,9 @@ Displays in the console the duration in ms of the execution of the statements in
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only  
 * **`outputs`** (list): The list of output variables to analyse  
+* **`report`** (string): The path to the file where the Betad report will be written  
 * **`sampling`** (an identifier): The sampling method to build parameters sets that must be factorial based to some extends - available are saltelli and default uniform
 * `factorial` (list): The number of sample required.
-* `report` (string): The path to the file where the Betad report will be written
 * `results` (string): The path to the file where the automatic batch report will be written
 * `sample` (int): The number of sample required. 
  	
@@ -695,7 +695,7 @@ method sobol sample_size:100 outputs:['my_var'] report:'../path/to/report/file.t
 
 #### Usages
     
-* See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [display_population](#display_population), 
+* See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image_layer](#image_layer), [species_layer](#species_layer), 
 
 #### Embedments
 
@@ -874,7 +874,7 @@ display chart_display {
 ```
 
     
-* See also: [display](#display), [agents](#agents), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), [quadtree](#quadtree), [display_population](#display_population), [text](#text), 
+* See also: [display](#display), [agents](#agents), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image_layer](#image_layer), [overlay](#overlay), [quadtree](#quadtree), [species_layer](#species_layer), [text](#text), 
 
 #### Embedments
 
@@ -1315,7 +1315,7 @@ display gridWithElevationTriangulated type: opengl ambient_light: 100 {
 
 * The `display` statement is of type: **Output**
 * The `display` statement can be embedded into: output, permanent, 
-* The `display` statement embeds statements: [agents](#agents),  [camera](#camera),  [chart](#chart),  [display_grid](#display_grid),  [display_population](#display_population),  [event](#event),  [graphics](#graphics),  [image](#image),  [light](#light),  [mesh](#mesh),  [overlay](#overlay),  [rotation](#rotation),  
+* The `display` statement embeds statements: [agents](#agents),  [camera](#camera),  [chart](#chart),  [display_grid](#display_grid),  [event](#event),  [graphics](#graphics),  [image_layer](#image_layer),  [light](#light),  [mesh](#mesh),  [overlay](#overlay),  [rotation](#rotation),  [species_layer](#species_layer),  
 
 ----
 
@@ -1367,78 +1367,13 @@ display my_display {
 ```
 
     
-* See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [image](#image), [overlay](#overlay), [display_population](#display_population), 
+* See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [image](#image), [overlay](#overlay), [species_layer](#species_layer), 
 
 #### Embedments
 
 * The `display_grid` statement is of type: **Layer**
 * The `display_grid` statement can be embedded into: display, 
 * The `display_grid` statement embeds statements: 
-
-----
-
-
-
-
-### display_population 
-#### Facets 
-  
-* **`species`** (species), (omissible) : the species to be displayed
-* `aspect` (an identifier): the name of the aspect that should be used to display the species
-* `fading` (boolean): Used in conjunction with 'trace:', allows to apply a fading effect to the previous traces. Default is false
-* `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer. In case of negative value OpenGl will position the layer out of the environment.
-* `refresh` (boolean): (openGL only) specify whether the display of the species is refreshed. (true by default, usefull in case of agents that do not move)
-* `rotate` (float): Defines the angle of rotation of this layer, in degrees, around the z-axis.
-* `selectable` (boolean): Indicates whether the agents present on this layer are selectable by the user. Default is true
-* `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
-* `trace` (any type in [boolean, int]): Allows to aggregate the visualization of agents at each timestep on the display. Default is false. If set to an int value, only the last n-th steps will be visualized. If set to true, no limit of timesteps is applied.
-* `transparency` (float): the transparency level of the layer (between 0 -- opaque -- and 1 -- fully transparent)
-* `visible` (boolean): Defines whether this layer is visible or not 
- 	
-#### Definition
-
-The `display_population` statement is used using the `species keyword`. It allows modeler to display all the agent of a given species in the current display. In particular, modeler can choose the aspect used to display them.
-
-#### Usages
-
-* The general syntax is:
-
-``` 
-display my_display { 
-   species species_name [additional options]; 
-}
-```
-
-
-* Species can be superposed on the same plan (be careful with the order, the last one will be above all the others):
-
-``` 
-display my_display { 
-   species agent1 aspect: base; 
-   species agent2 aspect: base; 
-   species agent3 aspect: base; 
-}
-```
-
-
-* Each species layer can be placed at a different z value using the opengl display. position:{0,0,0} means the layer will be placed on the ground and position:{0,0,1} means it will be placed at an height equal to the maximum size of the environment.
-
-``` 
-display my_display type: opengl{ 
-   species agent1 aspect: base ; 
-   species agent2 aspect: base position:{0,0,0.5}; 
-   species agent3 aspect: base position:{0,0,1}; 
-}
-```
-
-    
-* See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), 
-
-#### Embedments
-
-* The `display_population` statement is of type: **Layer**
-* The `display_population` statement can be embedded into: display, display_population, 
-* The `display_population` statement embeds statements: [display_population](#display_population),  
 
 ----
 
@@ -1538,12 +1473,11 @@ do name_of_action_or_primitive {
 * `end_arrow` (any type in [int, float]): the size of the arrow, located at the end of the drawn geometry
 * `font` (any type in [font, string]): the font used to draw the text, if any. Applying this facet to geometries or images has no effect. You can construct here your font with the operator "font". ex : font:font("Helvetica", 20 , #plain)
 * `lighted` (boolean): Whether the object should be lighted or not (only applicable in the context of opengl displays)
-* `material` (material): Set a particular material to the object (only if you use it in an "opengl2" display).
-* `perspective` (boolean): Whether to render the text in perspective or facing the user. Default is true.
+* `perspective` (boolean): Whether to render the text in perspective or facing the user. Default is in perspective.
 * `precision` (float): (only if the display type is opengl and only for text drawing) controls the accuracy with which curves are rendered in glyphs. Between 0 and 1, the default is 0.1. Smaller values will output much more faithful curves but can be considerably slower, so it is better if they concern text that does not change and can be drawn inside layers marked as 'refresh: false'
 * `rotate` (any type in [float, int, pair]): orientation of the shape/text/icon; can be either an int/float (angle) or a pair float::point (angle::rotation axis). The rotation axis, when expressed as an angle, is by defaut {0,0,1}
 * `size` (any type in [float, point]): Size of the shape/icon/image to draw, expressed as a bounding box (width, height, depth; if expressed as a float, represents the box as a cube). Does not apply to texts: use a font with the required size instead
-* `texture` (any type in [string, list, file]): the texture(s) that should be applied to the geometry. Either a path to a file or a list of paths
+* `texture` (any type): the texture(s) that should be applied to the geometry. Either a path to a file or a list of paths
 * `width` (float): The line width to use for drawing this object
 * `wireframe` (boolean): a condition specifying whether to draw the geometry in wireframe or not 
  	
@@ -1811,10 +1745,9 @@ error 'This is an error raised by ' + self;
 ### event 
 #### Facets 
   
-* **`name`** (an identifier), (omissible) : the type of event captured: can be  "mouse_up", "mouse_down", "mouse_move", "mouse_exit", "mouse_enter", "mouse_menu" or a character
+* **`name`** (string), (omissible) : the type of event captured: basic events include #mouse_up, #mouse_down, #mouse_move, #mouse_exit, #mouse_enter, #mouse_menu, #arrow_down, #arrow_up, #arrow_left, #arrow_right, #escape, #tab, #enter, #page_up, #page_down or a character
 * `action` (action): The identifier of the action to be executed in the context of the simulation. This action needs to be defined in 'global' or in the current experiment, without any arguments. The location of the mouse in the world can be retrieved in this action with the pseudo-constant #user_location
-* `type` (string): Type of peripheric used to generate events. Defaults to 'default', which encompasses keyboard and mouse
-* `unused` (an identifier), takes values in: {mouse_up, mouse_down, mouse_move, mouse_enter, mouse_exit, mouse_menu}: an unused facet that serves only for the purpose of declaring the string values 
+* `type` (string): Type of device used to generate events. Defaults to 'default', which encompasses keyboard and mouse 
  	
 #### Definition
 
@@ -1844,13 +1777,13 @@ global {
  
 experiment Simple type:gui { 
    display my_display { 
-      event mouse_up action: myAction; 
+      event #mouse_up action: myAction; 
    } 
 }
 ```
 
     
-* See also: [display](#display), [agents](#agents), [chart](#chart), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), [display_population](#display_population), 
+* See also: [display](#display), [agents](#agents), [chart](#chart), [graphics](#graphics), [display_grid](#display_grid), [image_layer](#image_layer), [overlay](#overlay), [species_layer](#species_layer), 
 
 #### Embedments
 
@@ -1953,14 +1886,14 @@ Declaration of a particular type of agent that can manage simulations. If the ex
  	
 #### Definition
 
-This is the standard batch method. The exhaustive mode is defined by default when there is no method element present in the batch section. It explores all the combination of parameter values in a sequential way. You can also choose a sampling method for the exploration. See [batch161 the batch dedicated page].
+This is the standard batch method. The exploration mode is defined by default when there is no method element present in the batch section. It explores all the combination of parameter values in a sequential way. You can also choose a sampling method for the exploration. See [batch161 the batch dedicated page].
 
 #### Usages
 
-* As other batch methods, the basic syntax of the exhaustive statement uses `method exhaustive` instead of the expected `exhaustive name: id` : 
+* As other batch methods, the basic syntax of the exploration statement uses `method exploration` instead of the expected `exploration name: id` : 
 
 ``` 
-method exhaustive [facet: value];
+method exploration;
 ```
 
 
@@ -2200,7 +2133,7 @@ display my_display {
 ```
 
     
-* See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), [display_population](#display_population), 
+* See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image_layer](#image_layer), [overlay](#overlay), [species_layer](#species_layer), 
 
 #### Embedments
 
@@ -2361,14 +2294,12 @@ else {
 
 
 
-### image 
+### image_layer 
 #### Facets 
 
-* `name` (any type in [string, file]), (omissible) : Human readable title of the image layer
+* `name` (any type), (omissible) : the name/path of the image (in the case of a raster image), a matrix of int, an image file
 * `color` (rgb): in the case of a shapefile, this the color used to fill in geometries of the shapefile. In the case of an image, it is used to tint the image
-* `file` (any type in [string, file]): the name/path of the image (in the case of a raster image)
 * `gis` (any type in [file, string]): the name/path of the shape file (to display a shapefile as background, without creating agents from it)
-* `matrix` (matrix): the matrix containing the values of each pixel as integer following ARGB format
 * `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer. In case of negative value OpenGl will position the layer out of the environment.
 * `refresh` (boolean): (openGL only) specify whether the image display is refreshed or not. (false by default, true should be used in cases of images that are modified over the simulation)
 * `rotate` (float): Defines the angle of rotation of this layer, in degrees, around the z-axis.
@@ -2378,7 +2309,7 @@ else {
  	
 #### Definition
 
-`image` allows modeler to display an image (e.g. as background of a simulation). Note that this image will not be dynamically changed or moved in OpenGL, unless the refresh: facet is set to true.
+`image_layer` allows modeler to display an image (e.g. as background of a simulation). Note that this image will not be dynamically changed or moved in OpenGL, unless the refresh: facet is set to true.
 
 #### Usages
 
@@ -2386,7 +2317,7 @@ else {
 
 ``` 
 display my_display { 
-   image layer_name file: image_file [additional options]; 
+   image image_file [additional options]; 
 }
 ```
 
@@ -2395,7 +2326,7 @@ display my_display {
 
 ``` 
 display my_display { 
-   image background file:"../images/my_backgound.jpg"; 
+   image "../images/my_backgound.jpg"; 
 }
 ```
 
@@ -2404,7 +2335,7 @@ display my_display {
 
 ``` 
 display my_display { 
-   image in_matrix value: my_image_matrix; 
+   image my_image_matrix; 
 }
 ```
 
@@ -2422,20 +2353,20 @@ display my_display {
 
 ``` 
 display my_display { 
-  image image1 file:"../images/image1.jpg"; 
-  image image2 file:"../images/image2.jpg"; 
-  image image3 file:"../images/image3.jpg" position: {0,0,0.5}; 
+  image "../images/image1.jpg"; 
+  image "../images/image2.jpg"; 
+  image "../images/image3.jpg" position: {0,0,0.5}; 
 }
 ```
 
     
-* See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [overlay](#overlay), [display_population](#display_population), 
+* See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [overlay](#overlay), [species_layer](#species_layer), 
 
 #### Embedments
 
-* The `image` statement is of type: **Layer**
-* The `image` statement can be embedded into: display, 
-* The `image` statement embeds statements: 
+* The `image_layer` statement is of type: **Layer**
+* The `image_layer` statement can be embedded into: display, 
+* The `image_layer` statement embeds statements: 
 
 ----
 
@@ -2810,7 +2741,7 @@ display my_display {
 ```
 
     
-* See also: [display](#display), [agents](#agents), [grid](#grid), [event](#event), [graphics](#graphics), [image](#image), [overlay](#overlay), [display_population](#display_population), 
+* See also: [display](#display), [agents](#agents), [grid](#grid), [event](#event), [graphics](#graphics), [image](#image), [overlay](#overlay), [species_layer](#species_layer), 
 
 #### Embedments
 
@@ -2895,9 +2826,9 @@ monitor "nb preys" value: length(prey as list) refresh_every: 5;
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only  
 * **`levels`** (an identifier): Number of level for the Morris method, can't be 1  
 * **`outputs`** (list): The list of output variables to analyze through morris method  
+* **`report`** (string): The path to the file where the Morris report will be written  
 * **`sample`** (an identifier): The size of the sample for Morris samples
 * `csv` (string): The path of morris sample .csv file. If don't use, automatic morris sampling will be perform and saved in the corresponding file
-* `report` (string): The path to the file where the Morris report will be written
 * `results` (string): The path to the file where the automatic batch report will be written 
  	
 #### Definition
@@ -3050,7 +2981,7 @@ overlay "Cycle: " + (cycle) center: "Duration: " + total_duration + "ms" right: 
 ```
 
     
-* See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [display_population](#display_population), 
+* See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [species_layer](#species_layer), 
 
 #### Embedments
 
@@ -3640,7 +3571,7 @@ reflex writing {
 
 #### Usages
     
-* See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [display_population](#display_population), 
+* See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image_layer](#image_layer), [species_layer](#species_layer), 
 
 #### Embedments
 
@@ -3790,13 +3721,13 @@ declare the actions an agent execute when enforcing norms of others during a per
 ### save 
 #### Facets 
 
-* `data` (any type), (omissible) : the data that will be saved to the file
+* `data` (any type), (omissible) : the data that will be saved to the file or the file itself to save when data is used in its simplest form
 * `attributes` (any type in [map, list]): Allows to specify the attributes of a shape file or GeoJson file where agents are saved. Can be expressed as a list of string or as a literal map. When expressed as a list, each value should represent the name of an attribute of the shape or agent. The keys of the map are the names of the attributes that will be present in the file, the values are whatever expressions neeeded to define their value.
 * `crs` (any type): the name of the projection, e.g. crs:"EPSG:4326" or its EPSG id, e.g. crs:4326. Here a list of the CRS codes (and EPSG id): http://spatialreference.org
+* `format` (an identifier): a string representing the format of the output file (e.g. "shp", "asc", "geotiff", "png", "text", "csv"). If the file extension is non ambiguous in facet 'to:', this format does not need to be specified. However, in many cases, it can be useful to do it (for instance, when saving a string to a .pgw file, it is always better to clearly indicate that the expected format is 'text').
 * `header` (boolean): an expression that evaluates to a boolean, specifying whether the save will write a header if the file does not exist
 * `rewrite` (boolean): a boolean expression specifying whether to erase the file if it exists or append data at the end of it. Only applicable to "text" or "csv" files. Default is true
-* `to` (string): an expression that evaluates to an string, the path to the file, or directly to a file
-* `type` (an identifier), takes values in: {shp, text, csv, asc, geotiff, image, kml, kmz, json, dimacs, dot, gexf, graphml, gml, graph6}: an expression that evaluates to a string, the type of the output file (it can be only "shp", "asc", "geotiff", "image", "text" or "csv") 
+* `to` (string): an expression that evaluates to an string, the path to the file, or directly to a file 
  	
 #### Definition
 
@@ -3942,9 +3873,9 @@ species Tester {
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only  
 * **`outputs`** (list): The list of output variables to analyse through sobol indexes  
+* **`report`** (string): The path to the file where the Sobol report will be written  
 * **`sample`** (an identifier): The size of the sample for the sobol sequence
 * `path` (string): The path to the saltelli sample csv file. If the file doesn't exist automatic Saltelli sampling will be performed and saved in the corresponding location
-* `report` (string): The path to the file where the Sobol report will be written
 * `results` (string): The path to the file where the automatic batch report will be written 
  	
 #### Definition
@@ -4120,6 +4051,71 @@ grid ant_grid file: grid_file neighbors: 8 use_regular_agents: false { }
 
 
 
+### species_layer 
+#### Facets 
+  
+* **`species`** (species), (omissible) : the species to be displayed
+* `aspect` (an identifier): the name of the aspect that should be used to display the species
+* `fading` (boolean): Used in conjunction with 'trace:', allows to apply a fading effect to the previous traces. Default is false
+* `position` (point): position of the upper-left corner of the layer. Note that if coordinates are in [0,1[, the position is relative to the size of the environment (e.g. {0.5,0.5} refers to the middle of the display) whereas it is absolute when coordinates are greater than 1 for x and y. The z-ordinate can only be defined between 0 and 1. The position can only be a 3D point {0.5, 0.5, 0.5}, the last coordinate specifying the elevation of the layer. In case of negative value OpenGl will position the layer out of the environment.
+* `refresh` (boolean): (openGL only) specify whether the display of the species is refreshed. (true by default, usefull in case of agents that do not move)
+* `rotate` (float): Defines the angle of rotation of this layer, in degrees, around the z-axis.
+* `selectable` (boolean): Indicates whether the agents present on this layer are selectable by the user. Default is true
+* `size` (point): extent of the layer in the screen from its position. Coordinates in [0,1[ are treated as percentages of the total surface, while coordinates > 1 are treated as absolute sizes in model units (i.e. considering the model occupies the entire view). Like in 'position', an elevation can be provided with the z coordinate, allowing to scale the layer in the 3 directions
+* `trace` (any type in [boolean, int]): Allows to aggregate the visualization of agents at each timestep on the display. Default is false. If set to an int value, only the last n-th steps will be visualized. If set to true, no limit of timesteps is applied.
+* `transparency` (float): the transparency level of the layer (between 0 -- opaque -- and 1 -- fully transparent)
+* `visible` (boolean): Defines whether this layer is visible or not 
+ 	
+#### Definition
+
+The `species_layer` statement is used using the `species keyword`. It allows modeler to display all the agent of a given species in the current display. In particular, modeler can choose the aspect used to display them.
+
+#### Usages
+
+* The general syntax is:
+
+``` 
+display my_display { 
+   species species_name [additional options]; 
+}
+```
+
+
+* Species can be superposed on the same plan (be careful with the order, the last one will be above all the others):
+
+``` 
+display my_display { 
+   species agent1 aspect: base; 
+   species agent2 aspect: base; 
+   species agent3 aspect: base; 
+}
+```
+
+
+* Each species layer can be placed at a different z value using the opengl display. position:{0,0,0} means the layer will be placed on the ground and position:{0,0,1} means it will be placed at an height equal to the maximum size of the environment.
+
+``` 
+display my_display type: opengl{ 
+   species agent1 aspect: base ; 
+   species agent2 aspect: base position:{0,0,0.5}; 
+   species agent3 aspect: base position:{0,0,1}; 
+}
+```
+
+    
+* See also: [display](#display), [agents](#agents), [chart](#chart), [event](#event), [graphics](#graphics), [display_grid](#display_grid), [image](#image), [overlay](#overlay), 
+
+#### Embedments
+
+* The `species_layer` statement is of type: **Layer**
+* The `species_layer` statement can be embedded into: display, species_layer, 
+* The `species_layer` statement embeds statements: [species_layer](#species_layer),  
+
+----
+
+
+
+
 ### start_simulation 
 #### Facets 
   
@@ -4229,13 +4225,11 @@ status ("This is my status " + self) color: #yellow;
 #### Facets 
   
 * **`name`** (an identifier), (omissible) : The name of the method. For internal use only  
-* **`outputs`** (list): The list of output variables to analyse
-* `factorial` (list): The number of sample required.
-* `levels` (int): The number of level required, 4 by default
+* **`outputs`** (list): The list of output variables to analyse  
+* **`report`** (string): The path to the file where the Sobol report will be written
 * `results` (string): The path to the file where the automatic batch report will be written
 * `sample` (int): The number of sample required , 10 by default
-* `sampling` (an identifier): The sampling method to build parameters sets. Available methods are: latinhypercube, orthogonal
-* `threshold` (float): The threshold for the stochanalysis, will perform an automatic analysis by default 
+* `sampling` (an identifier): The sampling method to build parameters sets. Available methods are: latinhypercube, orthogonal, factorial, uniform, saltelli, morris 
  	
 #### Definition
 
