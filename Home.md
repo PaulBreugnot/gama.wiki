@@ -1,8 +1,7 @@
 # GAMA Platform
 
 GAMA is an open-source modeling and simulation development environment for building spatially explicit agent-based simulations. 
-It has been developed with a very general approach and can be used in any [application domain](Projects).
-). Some [additional plugins](InstallingPlugins#selected-plugins-provided-by-the-gama-community) have been developed to fit particular needs. The source code is available from the dedicated [Github repository](https://github.com/gama-platform/gama.experimental).
+It has been developed with a very general approach and can be used in any [application domain](Projects). Some [additional plugins](InstallingPlugins#selected-plugins-provided-by-the-gama-community) have been developed to fit particular needs. The source code is available from the dedicated [Github repository](https://github.com/gama-platform/gama.experimental).
 
 Its latest version, **1.9.0**, can be freely [downloaded](https://gama-platform.github.io/download) or built from [source](https://github.com/gama-platform/gama/), and comes preloaded with hundreds of models, [tutorials](Tutorials) and a complete [on-line documentation](Overview).
 
