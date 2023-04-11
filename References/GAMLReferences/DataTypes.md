@@ -24,7 +24,7 @@ The hierarchy of types in GAML (only primitive and complex types are displayed h
 ```
 bool (0) -> false
 ```
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### float
@@ -36,7 +36,7 @@ bool (0) -> false
 ```
 float (12) -> 12.0
 ```
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### int
@@ -48,7 +48,7 @@ float (12) -> 12.0
 ```
 int (234.5) -> 234.
 ```
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### string
@@ -58,7 +58,7 @@ int (234.5) -> 234.
 * **Other declarations:** see string
 * **Example:** see [string operators](Operators#strings-related-operators).
 
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 
@@ -88,7 +88,7 @@ bool fileTextReadable <- fileText.readable;
 * **Comments:** This datatype is barely used since species name can be directly used as datatypes themselves.
 * **Declaration:** the agent casting operator can be applied to any unknown object to cast it as an agent.
 
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### container
@@ -104,7 +104,7 @@ container c  <- map ["x"::5, "y"::12];
 container c  <- list species1;
 ```
 
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 ### conversation
 * **Definition:** a datatype that represents a conversation between agents in a  FIPA-ACL interaction. It contains in particular all the exchanged messages.
@@ -115,7 +115,7 @@ container c  <- list species1;
   * `participants` (type = list of agents): the list of agents that participate to this conversation
   * `ended` (type = bool): whether this conversation has ended or not 
 
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 ### date
 * **Definition:** a datatype that represents a date (day, month, year, and time). Any date variable can be created in the model. 2 built-in variables exist in a model: `starting_date` (containing the date at the start of the simulation), `current_date` (the date at the current step of the simulation, it is updated automatically from `starting_date`, `step` and `time`). In addition, the constant `#now` contains the current (real) date. Many operators can be used on dates (such as `+`, `-`, `add_years`...).
@@ -237,7 +237,7 @@ write(properties(a_string)) // returns a property file which is available for wr
 
 ```
 
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### geometry
@@ -264,7 +264,7 @@ geometry varGeom <- circle(5);
 geometry polygonGeom <- polygon([{3,5}, {5,6},{1,4}]);
 ```
 
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### graph
@@ -293,7 +293,7 @@ graph(a_graph)  --: a_graph
 graph(node1)    --: null
 ```
 
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### list
@@ -310,7 +310,7 @@ list (1) -> [1]
 list<int> myList <- [1,2,3,4]; 
 myList[2] => 3
 ```
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### map
@@ -329,7 +329,7 @@ map (1) -> [1::1]
 map ({1,5}) -> [x::1, y::5]
 []   // empty map 
 ```
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### matrix
@@ -352,7 +352,7 @@ matrix mat3 <- matrix([["c11","c12","c13"],["c21","c22","c23"]]);
        c12;c22
        c13;c23
 ```
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### message
@@ -377,7 +377,7 @@ matrix mat3 <- matrix([["c11","c12","c13"],["c21","c22","c23"]]);
 pair testPair <- "key"::56;
 pair<string,int> pairWithType <- "tot"::23;
 ```
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### path
@@ -412,7 +412,7 @@ path_between (a_graph, a_source, a_target) // idem with a the given graph as top
 
 ```
 
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### point
@@ -429,7 +429,7 @@ path_between (a_graph, a_source, a_target) // idem with a the given graph as top
 point ([12,123.45]) -> {12.0, 123.45} 
 point (2) -> {2.0, 2.0}
 ```
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### rgb
@@ -456,7 +456,7 @@ rgb test <- rgb(3,5,67);                     // rgb [3,5,67]
 rgb te <- rgb(340);                            // rgb [0,1,84]
 rgb tete <- rgb(["r"::34, "g"::56, "b"::345]); // rgb [34,56,255]
 ```
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### species
@@ -467,7 +467,7 @@ rgb tete <- rgb(["r"::34, "g"::56, "b"::345]); // rgb [34,56,255]
 * Litteral declaration: the name of a declared species is already a literal declaration of species.
 * Other declarations: the species casting operator, or its variant called species\_of can be applied to an agent in order to get its species.
 
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### Species names as types
@@ -496,7 +496,7 @@ entities {
 }
 ```
 
-[Top of the page](#table-of-contents)
+[Top of the page](#types)
 
 
 ### topology
