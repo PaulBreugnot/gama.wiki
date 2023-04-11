@@ -117,6 +117,50 @@ container c  <- list species1;
 
 [Top of the page](#table-of-contents)
 
+### date
+* **Definition:** a datatype that represents a date (day, month, year, and time). Any date variable can be created in the model. 2 built-in variables exist in a model: `starting_date` (containing the date at the start of the simulation), `current_date` (the date at the current step of the simulation, it is updated automatically from `starting_date`, `step` and `time`). In addition, the constant `#now` contains the current (real) date. Many operators can be used on dates (such as `+`, `-`, `add_years`...).
+* **Built-in attributes:**
+  * `year` (type = int): the year component of the date
+  * `month` (type = int): the month component of the date (1-12)
+  * `day` (type = int): the day component of the date (1-31)
+  * `hour` (type = int): the number of hours in the current day of this date (0-23)
+  * `minute` (type = int): the number of minutes in the current hour of this date (0-59) 
+  * `second` (type = int): the number of seconds in the current minute of this date (0-59) 
+  * `day_of_year` (type = int): the current day number in the year of this date (1-366)
+  * `day_of_week` (type = int): the index of the day in the current week (with Monday being 1)
+  * `second_of_day` (type = int): the index of seconds in the day of this date (0-86399)
+  * `minute_of_day` (type = int): the index of the minute in the day of this date  (0-1439)
+  * `week_of_year` (type = int): the index of the week in the current year (1-52)
+  * `days_in_month` (type = int): the number of days in the current month of this date (28-31) 
+  * `days_in_year` (type = int): the number of days in the current year of this date (365-366)
+  * `leap` (type = bool): returns true if the year is a leap year
+  * `date` (type = date): returns a new date object with only the year-month-day components of this date
+
+* **Declaration:** a date can be created using different sets of information.
+  * The simplest one consists in using a list of int values: [year,month of the year,day of the month, hour of the day, minute of the hour, second of the minute] or simply [year,month of the year,day of the month] (time is set to 0 in this case).
+```
+date my_date <- date([2010,3,23,17,30,10]); // the 23th of March 2010, at 17:30:10
+date my_date2 <- date([2010,3,23]); // the 23th of March 2010, at 00:00:00
+```
+  * Another way consists in using a string with the good format. The following one is perhaps the most complete, with year, month, day, hour, minute, second and also the time zone.
+```
+date my_date <- date("2010-3-23T17:30:10+07:00"); 
+```
+  * But the following ones can also be used:
+```
+// without time zone:
+my_date3 <- date("2010-03-23 17:30:10"); 
+//Dates (without time)
+my_date3 <- date("20100323");
+my_date3 <- date("2010-03-23");
+// Dates using some patterns:
+my_date3 <- date("03 23 2010","MM dd yyyy");
+my_date3 <- date("01 23 20","HH mm ss");
+```
+
+Note: date creation format have been defined in an ISO norm. More examples can be found here: [https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#patterns](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#patterns)
+
+[Top of the page](#table-of-contents)
 
 ###  field
 * **Definition:** Fields are two-dimensional matrices holding float values. They can be easily created from arbitrary sources (grid, raster or DEM files, matrices grids) and of course by hand. The values they hold are accessible by agents like grids are, using their current location. They can be the target of the 'diffuse' statement and can be displayed using the 'mesh' layer definition. As such, they represent a lightweight alternative to grids, as they hold spatialized discrete values without having to build agents, which can be particularly interesting for models with large raster data. Several fields can of course be defined, and it makes sense to define them in the global section as, for the moment, they cover by default the whole environment, exactly like grids, and are created alongside them.
