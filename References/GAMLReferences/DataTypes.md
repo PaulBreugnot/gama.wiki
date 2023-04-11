@@ -56,7 +56,7 @@ int (234.5) -> 234.
 * **Comments:** this datatype is internally backed up by the Java String class. However, contrary to Java, strings are considered as a primitive type, which means they do not contain character objects. This can be seen when casting a string to a list using the list operator: the result is a list of one-character strings, not a list of characters.
 * **Litteral declaration:** a sequence of characters enclosed in quotes, like 'this is a string' . If one wants to literally declare strings that contain quotes, one has to double these quotes in the declaration. Strings accept escape characters like `\n` (newline), `\r` (carriage return), `\t` (tabulation), as well as any Unicode character (`\uXXXX`).
 * **Other declarations:** see string
-* **Example:** see [string operators](Operators#strings-related-operators).
+* **Example:** see [string operators](OperatorsAA#strings-related-operators).
 
 [Top of the page](#types)
 
@@ -94,7 +94,7 @@ bool fileTextReadable <- fileText.readable;
 ### container
 * **Definition:** a generic datatype that represents a collection of data.
 * **Comments:**  a container variable can be a list, a matrix, a map... Conversely, each list, matrix, and map is a kind of container. In consequence, every container can be used in container-related operators.
-* **See also:** [Container operators](Operators#containers-related-operators)
+* **See also:** [Container operators](OperatorsAA#containers-related-operators)
 * **Declaration:**
 
 ```
@@ -137,12 +137,12 @@ container c  <- list species1;
   * `date` (type = date): returns a new date object with only the year-month-day components of this date
 
 * **Declaration:** a date can be created using different sets of information.
-  * The simplest one consists in using a list of int values: [year,month of the year,day of the month, hour of the day, minute of the hour, second of the minute] or simply [year,month of the year,day of the month] (time is set to 0 in this case).
+  * The simplest one consists in using a list of int values: [year, month of the year, day of the month, hour of the day, minute of the hour, second of the minute] or simply [year, month of the year, day of the month] (time is set to 0 in this case).
   ```
   date my_date <- date([2010,3,23,17,30,10]); // the 23th of March 2010, at 17:30:10
   date my_date2 <- date([2010,3,23]); // the 23th of March 2010, at 00:00:00
   ```
-  * Another way consists in using a string with the good format. The following one is perhaps the most complete, with year, month, day, hour, minute, second and also the time zone.
+  * Another way consists in using a string with the good format. The following one is perhaps the most complete, with year, month, day, hour, minute, second, and also the time zone.
   ```
   date my_date <- date("2010-3-23T17:30:10+07:00"); 
   ```
@@ -157,8 +157,8 @@ container c  <- list species1;
   my_date3 <- date("03 23 2010","MM dd yyyy");
   my_date3 <- date("01 23 20","HH mm ss");
   ```
-* **Note:** date creation format have been defined in an ISO norm. More examples can be found here: [https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#patterns](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#patterns)
-* **See also**: [Date operators](Operators#date-related-operators)
+* **Note:** date creation format has been defined in an ISO norm. More examples can be found here: [https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#patterns](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#patterns)
+* **See also**: [Date operators](OperatorsAA#date-related-operators)
 
 [Top of the page](#types)
 
@@ -223,7 +223,7 @@ grid cell width: 100 height: 100 {
   * properties files: files with the extension .properties. The `content` is by default a map of string::string.
   * folders. The `content` is by default a list of string.
 * **Remark:** Files are also a particular kind of container and can thus be read, written or iterated using the container operators and commands.
-* **See also:** [File operators](Operators#files-related-operators)
+* **See also:** [File operators](OperatorsAA#files-related-operators)
 * **Declaration:** a file can be created using the generic `file` (that opens a file in read only mode and tries to determine its contents), `folder` or the `new_folder` (to open an existing folder or create a new one) unary operators. But things can be specialized with the combination of the `read`/`write` and `image`/`text`/`shapefile`/`properties` unary operators.
 
 ```
@@ -256,7 +256,7 @@ write(properties(a_string)) // returns a property file which is available for wr
   * If this Geometry is the empty geometry, it is an empty point.
   * If the Geometry is a point, it is a non-empty point.
   * Otherwise, it is a Polygon whose points are (minx, miny), (maxx, miny), (maxx, maxy), (minx, maxy), (minx, miny).
-* **See also:** [Spatial operators](Operators#spatial-operators)
+* **See also:** [Spatial operators](OperatorsAA#spatial-operators)
 * **Declaration:** geometries can be built from a point, a list of points or by using specific operators (circle, square, triangle...).
 
 ```
@@ -279,7 +279,7 @@ geometry polygonGeom <- polygon([{3,5}, {5,6},{1,4}]);
   * graphs are also a particular kind of container and can thus be manipulated using the container operators and commands.
   * This algorithm used to compute the circuit requires that the graph be complete and the triangle inequality exists (if x,y,z are vertices then d(x,y)+d(y,z)>=d(x,z) for all x,y,z) then this algorithm will guarantee a hamiltonian cycle such that the total weight of the cycle is less than or equal to double the total weight of the optimal hamiltonian cycle.
   * The computation of the spanning tree uses an implementation of the Kruskal's minimum spanning tree algorithm. If the given graph is connected it computes the minimum spanning tree, otherwise it computes the minimum spanning forest.
-* **See also:** [Graph operators](Operators#graph-related-operators)
+* **See also:** [Graph operators](OperatorsAA#graph-related-operators)
 * **Declaration:** graphs can be built from a list of vertices (agents or geometries) or from a list of edges (agents or geometries) by using specific operators. They are often used to deal with a road network and are built from a shapefile.
 
 ```
@@ -299,7 +299,7 @@ graph(node1)    --: null
 ### list
 * **Definition:** a composite datatype holding an ordered collection of values.
 * **Comments:** lists are more or less equivalent to instances of ArrayList in Java (although they are backed up by a specific class). They grow and shrink as needed, can be accessed via an index (see @ or index\_of), support set operations (like union and difference), and provide the modeller with a number of utilities that make it easy to deal with collections of agents (see, for instance, shuffle, reverse,where,sort\_by,...).
-* **Remark:** lists can contain values of any datatypes, including other lists. Note, however, that due to limitations in the current parser, lists of lists cannot be declared litteraly; they have to be built using assignments. Lists are also a particular kind of container and can thus be manipulated using the container operators and commands.
+* **Remark:** lists can contain values of any datatypes, including other lists. Note, however, that due to limitations in the current parser, lists of lists cannot be declared literally; they have to be built using assignments. Lists are also a particular kind of container and can thus be manipulated using the container operators and commands.
 * **Litteral declaration:** a set of expressions separated by commas, enclosed in square brackets, like [12, 14, 'abc', self]. An empty list is noted `[]`.
 * **Other declarations:** lists can be built literally from a point, or a string, or any other element by using the list casting operator.
 
@@ -338,8 +338,8 @@ map ({1,5}) -> [x::1, y::5]
   * dimension (type = point): the dimension (columns x rows) of the receiver matrix
   * columns (type = int): the number of columns of the receiver matrix
   * rows (type = int): the number of rows of the receiver matrix
-* **Comments:** Matrices are fixed-size structures that can be accessed by index (point for two-dimensions matrices, integer for vectors).
-* **Litteral declaration:** Matrices cannot be defined literally. One-dimensions matrices can be built by using the matrix casting operator applied on a list. Two-dimensions matrices need to be declared as variables first, before being filled.
+* **Comments:** Matrices are fixed-size structures that can be accessed by index (point for two-dimension matrices, integer for vectors).
+* **Litteral declaration:** Matrices cannot be defined literally. One-dimension matrices can be built by using the matrix casting operator applied on a list. Two-dimensions matrices need to be declared as variables first, before being filled.
 
 ```
 //builds a one-dimension matrix, of size 5
