@@ -257,7 +257,7 @@ write(properties(a_string)) // returns a property file which is available for wr
   * If the Geometry is a point, it is a non-empty point.
   * Otherwise, it is a Polygon whose points are (minx, miny), (maxx, miny), (maxx, maxy), (minx, maxy), (minx, miny).
 * **See also:** [Spatial operators](OperatorsAA#spatial-operators)
-* **Declaration:** geometries can be built from a point, a list of points or by using specific operators (circle, square, triangle...).
+* **Declaration:** geometries can be built from a point, a list of points, or by using specific operators (circle, square, triangle...).
 
 ```
 geometry varGeom <- circle(5);
