@@ -139,7 +139,7 @@ b/ Configure pom.xml to recognize the parent pom.xml for Maven builds
 * Tab overview, Parent section, type in:
   * Group id: msi.gama
   * Artifact id: msi.gama.experimental.parent
-  * Version: 1.7.0-SNAPSHOT
+  * Version: 1.9.0-SNAPSHOT
   * Relative path: ../msi.gama.experimental.parent
 * Save
 
@@ -159,7 +159,7 @@ a/ Create new feature
   * Uncheck use default location, type in: `{current git repository}\aaa.bbb.feature.ccc`
   * Feature Version: 1.0.0.qualifier
   * Update Site URL: http://updates.gama-platform.org/experimental
-  * Update Site Name: GAMA 1.7.x Experimental Plugins Update Site
+  * Update Site Name: GAMA 1.9.x Experimental Plugins Update Site
 * Click Next
   * Initialize from the plugin list -> check all plugins needed:
     institution.gama.pluginsName (1.0.0.qualifier)
@@ -181,7 +181,7 @@ c/ Configure `pom.xml` to recognize the parent `pom.xml` for Maven builds
 * Tab overview, Parent section, type in:
   * Group id: msi.gama
   * Artifact id: msi.gama.experimental.parent
-  * Version: 1.7.0-SNAPSHOT
+  * Version: 1.9.0-SNAPSHOT
   * Relative path: ../msi.gama.experimental.parent
 * Save
 
@@ -189,48 +189,6 @@ d/ Update maven cache in eclipse (optional)
 It will fix this compilation error "Project configuration is not up-to-date with pom.xml. Select: Maven->Update Project... from the project context menu or use Quick Fix."
 
 * Right click -> Maven -> Update project
-
-
-### Update p2updatesite category.xml (this step will be done automatically by travis, soon)
-Open msi.gama.experimental.p2updatesite
-
-* Tab Managing the Categories -> Add feature -> institution.gama.feature.pluginsName
-
-
-
-## How to make a plug-in available as an extension for the GAMA release (obsolete)
-
-Once the plug-in has been tested in the GAMA SVN version, it can be made available for GAMA release users.
-
-First, the `update_site` should be checked out from the SVN repository:
-
-  * File > New > Other... > SVN > Project from SVN
-  * In Checkout Project from SVN repository
-    * Use existing repository location (it is the same location as for the GAMA code)
-    * Next
-  * In Select resource:
-    * Browse
-      * choose svn > update\_site
-    * Finish
-  * Finish
-
-Now the update\_site project is available in the project list (in Package Explorer).
-The sequel describes how to add a new feature to the update site.
-
-  * Open the `site.xml` file
-  * In update site Map:
-    * Click on Extensions
-    * click on the Add Feature... button
-      * Choose the feature to be added
-      * It should appear in Extensions
-    * Select the added feature and click on the Synchronize... button
-      * Check Synchronize selected features only
-      * Finish
-    * Select the added feature and click on the Build button
-  * All the files and folder of the update\_site project have been modified.
-  * Commit all the modifications on the SVN repository
-    * Richt-click on the project, Team > Update
-    * Richt-click on the project, Team > Commit...
 
 The plug-in is now available as an extension from the GAMA release.
 More details about the update of the GAMA release are available [on the dedicated page](Updating).
