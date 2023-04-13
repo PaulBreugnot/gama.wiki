@@ -166,3 +166,40 @@ A file named `simulation-output.xml` is created with the following contents when
 > NB: The value of an output is repeated according to the framerate defined in the input experiment file.
 >
 > NB2: The `value` of an output display gives the relative path to the generated image saved in '.png' format.
+## Calling GAMA headless legacy on Windows
+
+The example below assumes that your GAMA application is in folder `D:\software\` and your project (model) file is in folder `D:\my_models\`
+The data structure of the example model as in following. The example models can be found in the GAMA headless folder (GAMA_1.9.0_Windows_with_JDK\headless\samples\predatorPrey)
+```
+predatorPrey
+├── includes
+└── models
+    ├── ...
+    └── predatorPrey.gaml
+```
+In the predatorPrey model, we have a **GUI experiment** named **prey_predator**
+
+### Windows PowerShell
+* You can open Windows PowerShell, change your directory to the headless folder and run gama-headless command:
+```bash
+cd D:\software\GAMA_1.9.0_Windows_with_JDK\headless\
+.\gama-headless.bat -xml prey_predator D:\my_models\predatorPrey\models\predatorPrey.gaml D:\my_models\predatorPrey\models\predatorPrey.xml
+.\gama-headless.bat D:\my_models\predatorPrey\models\predatorPrey.xml D:\my_models\predatorPrey\results
+```
+### Command Prompt
+* You can open Command Prompt, change your directory to the headless folder D:\software\GAMA_1.9.0_Windows_with_JDK\headless\ then run the commands:
+```bash
+gama-headless.bat -xml prey_predator D:\my_models\predatorPrey\models\predatorPrey.gaml D:\my_models\predatorPrey\models\predatorPrey.xml
+gama-headless.bat D:\my_models\predatorPrey\models\predatorPrey.xml D:\my_models\predatorPrey\results
+```
+
+### Python Script
+
+* Your python script will have the following lines of code, mainly using the `os` package to run the native system commands
+
+```python
+import os
+os.chdir("D:\software\GAMA_1.9.0_Windows_with_JDK\headless")
+os.system("gama-headless.bat -xml prey_predator D:\my_models\predatorPrey\models\predatorPrey.gaml D:\my_models\predatorPrey\models\predatorPrey.xml")
+os.system("gama-headless.bat D:\my_models\predatorPrey\models\predatorPrey.xml D:\my_models\predatorPrey\results")
+```
