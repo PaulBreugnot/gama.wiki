@@ -28,7 +28,7 @@ The example below assumes that your GAMA application is in folder `D:\software\`
 ### Command Prompt
 
 
-* You can open **Command Prompt**, change your directory to the headless folder and run gama-headless command:
+* You can open Command Prompt, change your directory to the headless folder and run gama-headless command:
 ```bash
 cd D:\software\GAMA_1.9.0_Windows_with_JDK\headless\
 gama-headless.bat -batch Optimization D:\my_models\predatorPrey\predatorPrey.gaml
@@ -36,6 +36,8 @@ gama-headless.bat -batch Optimization D:\my_models\predatorPrey\predatorPrey.gam
 
 
 ### Python Script
+
+* Your python script will have the following lines of code, mainly using the `os` package to run the native system commands
 
 ```python
 import os
