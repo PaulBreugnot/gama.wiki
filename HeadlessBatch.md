@@ -27,7 +27,7 @@ Unfortunatly, this mode can't save output data automatically, the actual way to 
 cd D:\softs\GAMA_1.9.0_Windows_with_JDK\headless\
 gama-headless.bat -batch Optimization samples\predatorPrey\predatorPrey.gaml
 ```
-_Note: D:\softs\GAMA_1.9.0_Windows_with_JDK is the GAMA folder 
+_Note: D:\softs\GAMA_1.9.0_Windows_with_JDK is the GAMA folder _
 * You can open Command Prompt, change your directory to the headless folder and run gama-headless command:
 ```
 import os
