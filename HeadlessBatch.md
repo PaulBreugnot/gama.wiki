@@ -22,15 +22,15 @@ Unfortunatly, this mode can't save output data automatically, the actual way to 
 ## Calling GAMA headless using Command Prompt or Python on Windows
 
 * First you can download GAMA with JDK version [GAMA_1.9.0_Windows_with_JDK.zip](https://github.com/gama-platform/gama/releases/download/1.9.0/GAMA_1.9.0_Windows_with_JDK.zip)
-* You can open Command Prompt, change your directory to the headless folder and run gama-headless command:
+* You can open **Command Prompt**, change your directory to the headless folder and run gama-headless command:
 ```
 cd D:\softs\GAMA_1.9.0_Windows_with_JDK\headless\
 gama-headless.bat -batch Optimization samples\predatorPrey\predatorPrey.gaml
 ```
-_Note: D:\softs\GAMA_1.9.0_Windows_with_JDK is the GAMA folder _
-* You can open Command Prompt, change your directory to the headless folder and run gama-headless command:
+* You can also call gama-headless in with **Python** script :
 ```
 import os
 os.chdir("D:\softs\GAMA_1.9.0_Windows_with_JDK\headless")
 os.system("gama-headless.bat -batch Optimization samples\predatorPrey\predatorPrey.gaml") 
 ```
+Note: D:\softs\GAMA_1.9.0_Windows_with_JDK is the GAMA folder
