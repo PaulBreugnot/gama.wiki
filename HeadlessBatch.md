@@ -24,6 +24,13 @@ Unfortunatly, this mode can't save output data automatically, the actual way to 
 The example below assumes that your GAMA application is in folder `D:\software\` and your project (model) file is in folder `D:\my_models\`
 
 
+### Windows PowerShell
+
+* You can open Windows PowerShell, change your directory to the headless folder and run gama-headless command:
+```bash
+cd D:\software\GAMA_1.9.0_Windows_with_JDK\headless\
+.\gama-headless.bat -batch Optimization D:\my_models\predatorPrey\predatorPrey.gaml
+```
 
 ### Command Prompt
 
