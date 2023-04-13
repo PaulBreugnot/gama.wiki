@@ -59,7 +59,7 @@ The XML input file contains for example (you can find it next to the file `gama-
 
 > NB: Several simulations can be determined in one experiment plan. These simulations are run in parallel according to the number of allocated cores.
 
-### Heading
+### Simulation
 
 ```xml
 <Simulation experiment="prey_predatorExp" finalStep="1000" id="0" seed="1.0" sourcePath="./samples/predatorPrey/predatorPrey.gaml">
