@@ -23,12 +23,12 @@ Unfortunatly, this mode can't save output data automatically, the actual way to 
 
 * First you can download GAMA with JDK version [GAMA_1.9.0_Windows_with_JDK.zip](https://github.com/gama-platform/gama/releases/download/1.9.0/GAMA_1.9.0_Windows_with_JDK.zip)
 * You can open **Command Prompt**, change your directory to the headless folder and run gama-headless command:
-```
+```bash
 cd D:\softs\GAMA_1.9.0_Windows_with_JDK\headless\
 gama-headless.bat -batch Optimization samples\predatorPrey\predatorPrey.gaml
 ```
 * You can also call gama-headless in with **Python** script :
-```
+```python
 import os
 os.chdir("D:\softs\GAMA_1.9.0_Windows_with_JDK\headless")
 os.system("gama-headless.bat -batch Optimization samples\predatorPrey\predatorPrey.gaml") 
