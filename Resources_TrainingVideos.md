@@ -50,13 +50,11 @@
 3. [Version Control in GAMA for non-git users: GAMA Platform](https://www.youtube.com/watch?v=kXNQJImSwBQ&list=PLzq1o4btoEVhHdgETfmpYZCKm6VnKSCIp&index=3)
 4. [20 Chart facets in GAMA platform for Agent Based Modeling](https://www.youtube.com/watch?v=jza3JTdQ5ew)
 
-
-[GAMA + R (4 videos)](https://www.youtube.com/playlist?list=PLzq1o4btoEVitQZB92A7VmT0bmue2dk2n)
-
-    [Instructions to Connect R to GAMA on a windows 10 machine, GAMA Platform](https://www.youtube.com/watch?v=w1BYwEgPhzw&list=PLzq1o4btoEVitQZB92A7VmT0bmue2dk2n&index=1)
-    [Interacting with R in GAMA - gama-platform for Agent Based Modeling](https://www.youtube.com/watch?v=xHXaf0Nrp-4&list=PLzq1o4btoEVitQZB92A7VmT0bmue2dk2n&index=2)
-    [R examples in GAMA -- gama-platform for Agent Based Modeling](https://www.youtube.com/watch?v=bdOieChOj8I&list=PLzq1o4btoEVitQZB92A7VmT0bmue2dk2n&index=3)
-    [Rplots in GAMA gama-platform for Agent Based Modeling](https://www.youtube.com/watch?v=cM0c6mkwTV8&list=PLzq1o4btoEVitQZB92A7VmT0bmue2dk2n&index=4)
+#### GAMA + R 
+1. [Instructions to Connect R to GAMA on a windows 10 machine, GAMA Platform](https://www.youtube.com/watch?v=w1BYwEgPhzw&list=PLzq1o4btoEVitQZB92A7VmT0bmue2dk2n&index=1)
+2. [Interacting with R in GAMA - gama-platform for Agent Based Modeling](https://www.youtube.com/watch?v=xHXaf0Nrp-4&list=PLzq1o4btoEVitQZB92A7VmT0bmue2dk2n&index=2)
+3. [R examples in GAMA -- gama-platform for Agent Based Modeling](https://www.youtube.com/watch?v=bdOieChOj8I&list=PLzq1o4btoEVitQZB92A7VmT0bmue2dk2n&index=3)
+4. [Rplots in GAMA gama-platform for Agent Based Modeling](https://www.youtube.com/watch?v=cM0c6mkwTV8&list=PLzq1o4btoEVitQZB92A7VmT0bmue2dk2n&index=4)
 
 
 [GAMA Extras](https://www.youtube.com/playlist?list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2)
