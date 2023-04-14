@@ -147,7 +147,7 @@ Here are detailed steps to create and configure a new GAMA plug-in.
 
    10. Now, there should be a gaml directory. This gaml directory will later contain the package containing GamlAdditions.java, and other related files created after creating classes. If there is no package in the folder, try creating a class, then try to refresh or close the project and reopen it, or clean the projects by going into Project tabs, and clicking on clean.
 
-The plug-in is ready to accept any addition to the GAML language, e.g. skills, actions, operators.
+The plug-in is ready to accept any addition to the GAML language, e.g. skills, actions, operators. To proceed to creating a skill click on this [link](https://github.com/gama-platform/gama/wiki/DevelopingSkills).
 
 Do not forget to export the created packages that could be used by "clients", especially the packages containing the code of the additions (in the plugin.xml of the new project, tab "Runtime").
 
