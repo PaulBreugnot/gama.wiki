@@ -116,10 +116,7 @@
 6. [BDI Agents](BDIAgents)
 
 ## [Developing GAMA](developingGAMA)
-1. [Introduction to GAMA Java API](Introduction-To-Gama-Java-API)
-    1. [Installing the GIT version](InstallingGitVersion)
-    2. [Architecture of GAMA](GamaArchitecture)
-    3. [IScope](DevelopingIScope)
+1. [Installing the GIT version](InstallingGitVersion)
 2. [Developing Extensions](DevelopingExtensions)
     1. [Developing Plugins](DevelopingPlugins)
     2. [Developing Skills](DevelopingSkills)
@@ -129,8 +126,11 @@
     6. [Developing Species](DevelopingSpecies)
     7. [Developing Control Architectures](DevelopingControlArchitectures)
     9. [Index of annotations](DevelopingIndexAnnotations)
-3. [Creating a release of GAMA](CreatingAReleaseOfGama)
-4. [Documentation generation](Documentation)
+3. [Introduction to GAMA Java API](Introduction-To-Gama-Java-API)
+    1. [Architecture of GAMA](GamaArchitecture)
+    2. [IScope](DevelopingIScope)
+4. [Creating a release of GAMA](CreatingAReleaseOfGama)
+5. [Documentation generation](Documentation)
 
 
 ## [Projects using GAMA](Projects)
