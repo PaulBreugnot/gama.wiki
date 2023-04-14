@@ -31,7 +31,7 @@
 30. [Gama tutorial PRIMA 2013](https://www.youtube.com/watch?v=t4M8lxbA-LI)
 31. [Gama Platform 1.6 Trailer. Agent-based simulation platform](https://www.youtube.com/watch?v=ycbeYxV2B7M)
 
-## User's video - [Srirama Bhamidipati](https://www.youtube.com/@SriramaBhamidipati/featured)
+## User's videos - [Srirama Bhamidipati](https://www.youtube.com/@SriramaBhamidipati/featured)
 1. [Agent Based Modeling with GAMA Platform](https://www.youtube.com/watch?v=MFjS1vO3PJc)
 2. [Day 1- Part 1- Agent Based Modeling with GAMA Platform (updated July 2020)](https://www.youtube.com/watch?v=-G-Rq7OSUdc)
 3. [Agent Based Modeling with GAMA Platform (Day2: Guest Prof Arend Ligtenberg)](https://www.youtube.com/watch?v=RJ4rdSE47Qo)
@@ -61,7 +61,7 @@
 2. [Using markdown with GAMA 'standalone' to write model descriptions for Agent Based Modeling](https://www.youtube.com/watch?v=k-svfB5Pngo&list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2&index=4)
 3. [Using GAMA 'standalone' with GitHub for Agent Based Modeling](https://www.youtube.com/watch?v=fvNcYwA9Kxw&list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2&index=5)
 
-### [Patrick Taillandier](https://www.youtube.com/@patricktaillandier2851/featured)
+### User's videos - [Patrick Taillandier](https://www.youtube.com/@patricktaillandier2851/featured)
 1. [Soutenance d’Habilitation à Diriger des Recherches de Patrick Taillandier](https://www.youtube.com/watch?v=2CF5phhah1E)
 2. [MGM GAMA 1 Presentation of GAMA](https://www.youtube.com/watch?v=XuIIIvTHArw)
 3. [MGM GAMA 2 Running a simulation](https://www.youtube.com/watch?v=WGeIbfErrTs)
@@ -76,3 +76,24 @@
 12. [Diffusion Agent Le Havre](https://www.youtube.com/watch?v=jswSZF782Fg)
 13. [Diffusion LWR Man](https://www.youtube.com/watch?v=tZewYBjdih4)
 14. [Diffusion Agent Man](https://www.youtube.com/watch?v=W3IU3__ldFg)
+
+#### User's videos - [Arnaud Grignard](https://www.youtube.com/@arnaudgrignard3785/videos)
+1. [Arnaud Grignard, City Science, Overview](https://www.media.mit.edu/people/agrignar/overview/) by MIT Lab
+2. [#6 Conférence d’Arnaud Grignard « Simulation participative tangible (Septembre 2021)](https://www.youtube.com/watch?v=dNhn0YAqu30)by Labex IMU
+3. [CityScope Champs Elysées - Pavillon de l'Arsenal - PCA-Stream - MIT Media Lab - CityScience](https://www.youtube.com/watch?v=aRjzyOHHgyY)
+4. [A tangible city simulator: CityScope Lyon - MIT Media Lab - CityScience - EUL - Labex IMU - UdL](https://www.youtube.com/watch?v=V5sqsNWRgEI)
+5. [How MIT Builds Cities Using Lego and Augmented Reality | Science of Teams | WIRED](https://www.youtube.com/watch?v=AIuqJWcSKxc)
+6. [CityScope Hanoi: Water Management in the Red River](https://www.youtube.com/watch?v=ZPo2agUqong)
+7. [Andorra CityScope Data Observatory - MIT Media Lab - CityScience](https://www.youtube.com/watch?v=fLikAuFvVyg)
+8. [Andorra CityScope Deployment - June 2017 - MIT Media Lab - Changing Places](https://www.youtube.com/watch?v=42hfpzJXhhU)
+9. [Andorra CityScope RNC data visualization - MIT Media Lab](https://www.youtube.com/watch?v=aX6OHyIe8XI)
+10. [CityScope Andorra: A multi-level interactive and tangible agent-based visualization - MIT Media Lab](https://www.youtube.com/watch?v=hdL0aundHL4)1. 
+11. [CityScope Volpe ABM model - MIT Media Lab CityScience](https://www.youtube.com/watch?v=Xk7u78TTiW8)
+12. [THE ROAD AHEAD: REIMAGINING MOBILITY - The making of CityScope Cooper Hewitt](https://www.youtube.com/watch?v=uk0yfYPgnAM)
+13. [URBAMobility - Gama 1.8 Platform Cooper Hewitt Prototype](https://www.youtube.com/watch?v=6L6TCuCNaSw)
+14. [Proxymix: Influence of spatial configuration on human collaboration](https://www.youtube.com/watch?v=SrVCloReDAI)
+15. [UrbanSwarms: A new approach for autonomous cities - MIT Media Lab](https://www.youtube.com/watch?v=p38awHtjePA)
+16. [Game it](https://www.youtube.com/watch?v=6nT7gH5PdRY)
+17. [An agent based approach to a multi Employer Housing Market Simulation](https://www.youtube.com/watch?v=Ms6lh36FtK4)
+18. [URBAMobility (Long Version)](https://www.youtube.com/watch?v=iqvK5LcDXwo)
+19. [r_adiohead_10kandOK - Radiohead - Agent Based Visualization - Gama 1.8 - MIT Media Lab](https://www.youtube.com/watch?v=Uzzradxx0qU)
