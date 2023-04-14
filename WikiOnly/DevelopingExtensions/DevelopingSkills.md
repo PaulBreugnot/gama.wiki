@@ -16,16 +16,14 @@
    3. In the New Java Package dialog, set the Name to 'Skills'. 
        
       <br>
-         <img width="613" alt="Annotation 2023-04-14 065228_genPackageSkillAnnotation" src="https://user-images.githubusercontent.com/4437331/231944963-3a900ad2-2174-4a0b-b3c7-75b2c2+d2c9f1.png">
+         <img width="613" alt="Annotation 2023-04-14 065228_genPackageSkillAnnotation" src="https://user-images.githubusercontent.com/4437331/231970949-4908137c-60e6-4412-9c70-2518bae168d2.png">
       <br>
 
    4. Click on Finish. This will create the package Skill.
-
       <br>
          <img width="506" alt="Annotation 2023-04-14 091112_skillAnnotation" src="https://user-images.githubusercontent.com/4437331/231970435-7f6ff6a4-7ec3-4590-930c-3e596b696da2.png">
       <br>
 
-   
 2. Create class named FirstSkill
 
    1. Create the Java class in this package. Right click on the package -> New -> Class and name it 'FirstSkill'. Click on Finish.
