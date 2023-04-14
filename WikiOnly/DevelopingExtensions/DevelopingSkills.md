@@ -1,6 +1,6 @@
 ## Defining the class as a skill
 
-1. In the Project Exploper pane, go to your plugin, and then go to the src folder. 
+1. In the Project Explorer pane, go to your plugin, and then go to the src folder. 
 
    <br>
    
