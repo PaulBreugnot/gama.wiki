@@ -96,12 +96,13 @@ It is triggered by sending a json object formatted as follows to the server:
   "console": "<console>", //optional
   "status": "<status>", //optional
   "dialog": "<dialog>", //optional
+  "runtime": "<runtime>",//optional
   "parameters": "<params>", //optional
   "until": "<end_condition>", //optional
 }
 ```
 The `model` parameter indicates the path of the experiment file on the server's file-system, and `experiment` is the actual name of the experiment to run.
-The three parameters `console`, `status` and `dialog` are booleans used to set if the messages from respectively the console, the status-bar and the dialogs should be redirected to the client. They are optional as per default `console` is set to `true` and the two others to `false`. 
+The four parameters `console`, `status`, `dialog` and `runtime` are booleans used to determine if the messages from respectively the console, the status-bar, the dialogs and the runtime errors should be redirected to the client. They are optional as per default `console` and `runtime` are set to `true` and the two others to `false`. 
 You can add an array of parameters that will be used to initialize the experiment's variables with the values you picked.
 The value of `parameters` should be formatted as follows:
 ```yaml
