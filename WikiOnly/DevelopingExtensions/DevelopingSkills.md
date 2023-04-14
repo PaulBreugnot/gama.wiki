@@ -1,35 +1,45 @@
 ## Defining the class as a skill
 
-1. From the Project Explorer pane, go to your plugin's folder, and then go to the src folder. 
+1. Create Package name Skills
+   1. From the Project Explorer pane, go to your plugin's folder, and then go to the src folder. 
 
-   <br>
+      <br>
    
-      <img width="266" alt="Annotation 2023-04-14 062743_srcFolder" src="https://user-images.githubusercontent.com/4437331/231942371-9a97121c-b351-40de-a165-6d6ffc5ac8d7.png">
+         <img width="266" alt="Annotation 2023-04-14 062743_srcFolder" src="https://user-images.githubusercontent.com/4437331/231942371-9a97121c-b351-40de-a165-6d6ffc5ac8d7.png">
 
-   <br>
+      <br>
 
-2. Right click on the src folder. Click on New > Package, add the name 'Skills'. Click on Finish.
-
-   <br>
+   2. Right click on the src folder. Click on New > Package.
+      <br>
    
-      <img width="385" alt="Annotation 2023-04-14 063846_createNewPackage" src="https://user-images.githubusercontent.com/4437331/231943146-e04f9802-26e6-4c1c-919a-e80c9783e1fa.png">
+         <img width="385" alt="Annotation 2023-04-14 063846_createNewPackage" src="https://user-images.githubusercontent.com/4437331/231943146-e04f9802-26e6-4c1c-919a-e80c9783e1fa.png">
 
-   <br>
+      <br>
+  
+   3. In the New Java Package dialog, set the Name to 'Skills'. Click on Finish.
+       
+         <br>
+         <img width="613" alt="Annotation 2023-04-14 065228_genPackageSkillAnnotation" src="https://user-images.githubusercontent.com/4437331/231944963-3a900ad2-2174-4a0b-b3c7-75b2c2d2c9f1.png">
+         <br>
+
    
+2. Create class named FirstSkill
 
+   1. Create the Java class in this package. Right click on the package -> New -> Class and name it 'FirstSkill'. Click on Finish.
+Now we have an empty Java class.
 
-
-Create the Java class in this package. Right click on the package -> New -> Class and name it 'FirstSkill'. Click on Finish.
-Now we have an empty Java class. We need to tell gama that this class will be used as skill. To do that we will use annotation.
+3. Using Annotation to define class as skill
+ 
+   1. We need to tell gama that this class will be used as skill. To do that we will use annotation.
 
 ### @skill
 This annotations Allows to define a new skill (class grouping variables and actions that can be used by agents).
 
 This annotation contains:
-  * **name** (String): _a String representing the skill name in GAML (must be unique throughout GAML)_.
-  * **attach\_to** (set of strings): _an array of species names to which the skill will be automatically added (complements the "skills" parameter of species)_.
-  * **internal** (boolean, false by default): _return whether this skill is for internal use only_.
-  * **doc** (set of @doc, empty by default): _the documentation associated to the skill_.
+   * **name** (String): _a String representing the skill name in GAML (must be unique throughout GAML)_.
+   * **attach\_to** (set of strings): _an array of species names to which the skill will be automatically added (complements the "skills" parameter of species)_.
+   * **internal** (boolean, false by default): _return whether this skill is for internal use only_.
+   * **doc** (set of @doc, empty by default): _the documentation associated to the skill_.
 
 
 Note: GAMA annotations are classes defined into the `msi.gama.precompiler.GamlAnnotations` class.
