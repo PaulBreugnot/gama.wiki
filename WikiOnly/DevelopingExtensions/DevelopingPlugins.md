@@ -148,16 +148,14 @@ Your plug-in has been created.
              <img width="260" alt="Annotation 2023-04-14 045929_refresh" src="https://user-images.githubusercontent.com/4437331/231931242-72263058-c751-4c46-b523-6e0d12b48fea.png">
         <br>
 
-
-
     * Now, there should be a gaml directory. This gaml directory will later contain the package containing GamlAdditions.java, and other related files created after creating classes. If there is no package in the folder, try creating a class, then try to refresh or close the project and reopen it, or clean the projects by going into Project tabs, and clicking on clean.
-
 
 The plug-in is ready to accept any addition to the GAML language, e.g. skills, actions, operators.
 
 Do not forget to export the created packages that could be used by "clients", especially the packages containing the code of the additions (in the plugin.xml of the new project, tab "Runtime").
 
 To test the plug-in and use it into GAMA, developers have to define a new feature project containing your plugin and its dependencies, and adds this feature to the existing product (or a new .product file of your own).
+
 The use of feature is also mandatory to define a plug-in that can be uploaded on the update site and can be installed in the release of GAMA.
 
 
