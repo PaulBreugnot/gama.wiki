@@ -33,7 +33,7 @@
         <img width="355" alt="Annotation 2023-04-14 092415_annotatedSkillClass" src="https://user-images.githubusercontent.com/4437331/231973203-99ac36b3-1d89-4725-86c3-c6892dcd3ba2.png">
       <br>
 
-   2. Name it 'FirstSkill'. Click on Finish.
+   2. On the New Java class dialog, set the Name to 'FirstSkill'. Click on Finish.
 
      <br>  
        <img width="569" alt="Annotation 2023-04-14 093211_annotatedClass" src="https://user-images.githubusercontent.com/4437331/231975718-bf8901a6-2726-4ba2-99e9-d2188a04387f.png">
