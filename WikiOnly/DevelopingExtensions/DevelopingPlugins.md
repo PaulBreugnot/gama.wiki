@@ -6,40 +6,37 @@ We consider here that the developer version of GAMA has been installed (as detai
 
 
 
+## I. Creation of a plug-in
 
-
-
-## Creation of a plug-in
-
-Here are detailled steps to create and configure a new GAMA plug-in.
+Here are detailed steps to create and configure a new GAMA plug-in.
 
   
-  * From the Eclipse main menu tab, click on File, then New, then Project, then finally select plug-in project.
+  1. From the Eclipse main menu tab, click on File, then New, then Project, then finally select plug-in project.
   
      <br>
          <img width="317" alt="Annotation 2023-04-14 051051_fileNPP" src="https://user-images.githubusercontent.com/4437331/231932044-e687832c-b826-4363-876b-5858bad7102b.png">
      <br>
 
-  * In the "New plug-in Project" / "Plug-in project" window:
-    * Choose as **name** « name\_of\_the\_plugin » (or anything else)*
-       <li>Check "Use defaut location"</li>
-       <li>Check "Create a Java Project"</li>
-       <li>The project should be targeted to run with Eclipse</li>
-       <li>working set is unchecked</li>
-       <li>Click on "Next"</li>
-    </ol>    
+  2. In the "New plug-in Project" / "Plug-in project" window:
+     1. Choose as **name** « name\_of\_the\_plugin » (or anything else)*
+     2. Check "Use defaut location"
+     3. Check "Create a Java Project"
+     4. The project should be targeted to run with Eclipse
+     5. working set is unchecked
+     6. Click on "Next"
+        
         <br> 
         <img width="356" alt="Annotation 2023-04-13 1300361_NewPlug_0" src="https://user-images.githubusercontent.com/4437331/231739147-ecf4aeed-9be0-4a90-8fd9-5cf4da55dec2.png">
         <br>
 
-  * In the "New plug-in Project" / "Content" window:
-    * Id : could contain the name of your institution and/or your project, e.g. « irit.maelia.gaml.additions »
-    * version 1.0.0.qualifier (this latter mention is important if you plan on distributing the plugin on GAMA update site)
-    * Name «This is my First Plugin.»
-    * Uncheck "Generate an activator, a Java class that controls the plug-in's life cycle" ,
-    * Uncheck "This plug-in will make contributions to the UI"
-    * Check "No" when it asks "Would you like to create a rich client application ?"
-    * Click on "Next"
+  3. In the "New plug-in Project" / "Content" window:
+     1. Id : could contain the name of your institution and/or your project, e.g. « irit.maelia.gaml.additions »
+     2. version 1.0.0.qualifier (this latter mention is important if you plan on distributing the plugin on GAMA update site)
+     3. Name «This is my First Plugin.»
+     4. Uncheck "Generate an activator, a Java class that controls the plug-in's life cycle" ,
+     5. Uncheck "This plug-in will make contributions to the UI"
+     6. Check "No" when it asks "Would you like to create a rich client application ?"
+     7. Click on "Next"
 
          <br>
          <img width="358" alt="Annotation 2023-04-13 125516_NewPluginProject_1" src="https://user-images.githubusercontent.com/4437331/231737985-01040188-8ff9-4a85-b347-f6ae78d8a14a.png">
