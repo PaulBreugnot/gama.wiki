@@ -77,7 +77,7 @@
 13. [Diffusion LWR Man](https://www.youtube.com/watch?v=tZewYBjdih4)
 14. [Diffusion Agent Man](https://www.youtube.com/watch?v=W3IU3__ldFg)
 
-#### User's videos - [Arnaud Grignard](https://www.youtube.com/@arnaudgrignard3785/videos)
+### User's videos - [Arnaud Grignard](https://www.youtube.com/@arnaudgrignard3785/videos)
 1. [Arnaud Grignard, City Science, Overview](https://www.media.mit.edu/people/agrignar/overview/) 
 2. [#6 Conférence d’Arnaud Grignard « Simulation participative tangible by Labex IMU (Septembre 2021)](https://www.youtube.com/watch?v=dNhn0YAqu30)
 3. [CityScope Champs Elysées - Pavillon de l'Arsenal - PCA-Stream - MIT Media Lab - CityScience](https://www.youtube.com/watch?v=aRjzyOHHgyY)
@@ -97,3 +97,24 @@
 17. [An agent based approach to a multi Employer Housing Market Simulation](https://www.youtube.com/watch?v=Ms6lh36FtK4)
 18. [URBAMobility (Long Version)](https://www.youtube.com/watch?v=iqvK5LcDXwo)
 19. [Radiohead - Agent Based Visualization - Gama 1.8 - MIT Media Lab](https://www.youtube.com/watch?v=Uzzradxx0qU)
+
+### User's videos - [Edouard A.](https://www.youtube.com/@grodwar)
+[GAMAVI demo (july 1, 2010)](https://www.youtube.com/watch?v=htKb5jsUJVg)
+
+### User's videos - [Pierrick Tranouez](https://www.youtube.com/@PierrickTranouez/featured)
+1. [Saumur: Levee break](https://www.youtube.com/watch?v=PJEwziD5nK4)
+2. [Rouen trafic modelling in ESCAPE](https://www.youtube.com/watch?v=tBLamAtI0A4)
+3. [MOSAIIC](https://www.youtube.com/watch?v=17k6MRen8C0)
+4. [From MOSAIIC to ESCAPE](https://www.youtube.com/watch?v=oH9azzJLX0U)
+
+### User's videos - [Carole Adam](https://www.youtube.com/@CaroleAdam/featured)
+
+1. [Séminaire de Carole ADAM - Simulation interactive pour la gestion de crise](https://www.youtube.com/watch?v=t3wOSQ6s6MM)
+2. [GAMA Simulations, SWIFT Project](https://www.youtube.com/playlist?list=PLnXA4ZJHxfMqKhIgzwvXZ995LaRMCYDlR)
+3. [SMART Infrastructure Facility](https://www.youtube.com/watch?v=cblw6XyQ334) 
+
+### User's videos -  [Rouba Iskandar](https://www.youtube.com/@roubaiskandar4620) 
+1. [Agent based simulation in GAMA- Earthquake pedestrian evacuation in a city](https://www.youtube.com/watch?v=mxMCUtgn2Oc)
+2. [Simulation of seismic crisis](https://www.youtube.com/watch?v=CqTyuoY80dE)
+
+
