@@ -1,7 +1,7 @@
 ## Defining the class as a skill
 
 1. Create Package name Skills
-   1. From the Project Explorer pane, go to your plugin's folder, and then go to the src folder. 
+   1. From the Project Explorer pane, go to your plugin's folder, and then go to the src folderS. 
 
       <br>
    
