@@ -139,6 +139,9 @@
 3. [Events](Events)
 
 ## [Resources from Users](UserResources)
-1. 
+1. Training Videos 
+2. Previous Conferences
+3. Large Projects 
+4. 
 
 ## [Historical versions](OlderVersions)
