@@ -1,26 +1,29 @@
 ## Defining the class as a skill
 
 1. Create Package name Skills
-   1. From the Project Explorer pane, go to your plugin's folder, and then go to the src folderS. 
+   1. From the Project Explorer pane, go to your plugin's folder, and then go to the src folder. 
 
       <br>
-   
          <img width="266" alt="Annotation 2023-04-14 062743_srcFolder" src="https://user-images.githubusercontent.com/4437331/231942371-9a97121c-b351-40de-a165-6d6ffc5ac8d7.png">
-
       <br>
 
    2. Right click on the src folder. Click on New > Package.
-      <br>
-   
-         <img width="385" alt="Annotation 2023-04-14 063846_createNewPackage" src="https://user-images.githubusercontent.com/4437331/231943146-e04f9802-26e6-4c1c-919a-e80c9783e1fa.png">
 
+      <br>   
+         <img width="385" alt="Annotation 2023-04-14 063846_createNewPackage" src="https://user-images.githubusercontent.com/4437331/231943146-e04f9802-26e6-4c1c-919a-e80c9783e1fa.png">
       <br>
   
-   3. In the New Java Package dialog, set the Name to 'Skills'. Click on Finish.
+   3. In the New Java Package dialog, set the Name to 'Skills'. 
        
-         <br>
-         <img width="613" alt="Annotation 2023-04-14 065228_genPackageSkillAnnotation" src="https://user-images.githubusercontent.com/4437331/231944963-3a900ad2-2174-4a0b-b3c7-75b2c2d2c9f1.png">
-         <br>
+      <br>
+         <img width="613" alt="Annotation 2023-04-14 065228_genPackageSkillAnnotation" src="https://user-images.githubusercontent.com/4437331/231944963-3a900ad2-2174-4a0b-b3c7-75b2c2+d2c9f1.png">
+      <br>
+
+   4. Click on Finish. This will create the package Skill.
+
+      <br>
+         <img width="506" alt="Annotation 2023-04-14 091112_skillAnnotation" src="https://user-images.githubusercontent.com/4437331/231970435-7f6ff6a4-7ec3-4590-930c-3e596b696da2.png">
+      <br>
 
    
 2. Create class named FirstSkill
