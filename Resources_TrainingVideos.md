@@ -117,4 +117,30 @@
 1. [Agent based simulation in GAMA- Earthquake pedestrian evacuation in a city](https://www.youtube.com/watch?v=mxMCUtgn2Oc)
 2. [Simulation of seismic crisis](https://www.youtube.com/watch?v=CqTyuoY80dE)
 
+### User's videos - [Julius Bañgate](https://www.youtube.com/@juliusbangate3117/videos)
+1. [Multi agent modelling of Seismic Crisis](https://www.youtube.com/watch?v=-wYPzEjFk_k) Philgeos 2012 Conference (presentation @1:30:41)
+2. [PorterrSIM, Multi Agent Modelling of Logistics Flows in the Seine Maritime Axis, The Case of the Automotive Sector , Date: 2021-10-11](https://hal.science/hal-03465141/document)
+3. [Debugging social behaviour (GAMA experiment, 2017)](https://jbangate.wixsite.com/jmbangate/post/debugging-social-behaviour-gama-experiment)
+4. [Social Attachment for Crisis Evacuation (SOLACE) Demo 1-1,Earthquake Evacuation](https://www.youtube.com/watch?v=oNWGwu2xWuE)
+5. [Multi agent modelling of seismic crisis, Earthquake Evacuation](https://mamscgfr.weebly.com/simulation-bdi_2d.html)
+6. [3D Visualisation (City)](https://www.youtube.com/watch?v=ItW7eGGSEdM)
+
+### User's videos - [Lyuba Mancheva](https://www.youtube.com/@lyubamancheva5908/featured)
+1. [Simulation of bush fire evacuation with AI](https://www.youtube.com/watch?v=7zH2vKzKizM)
+2. [Trafic simulation in Grenoble city](https://www.youtube.com/watch?v=GgbNPXPdUzo)
+
+### User's videos - [Thibaut Demare](https://www.youtube.com/@ThibautDemare)
+1. [Freight Simulation in a Dynamic Multi-Modal transportation Network](https://www.youtube.com/watch?v=6AVtQfy1npM)
+2. [Simulation of a Logistic System: Traffic Evolution in a Dynamic Network](https://www.youtube.com/watch?v=gxo7GVM_AcA)
+3. [Effect of Port Attractivity on Goods traffic Thanks to the Simulation of a Logistic System](https://www.youtube.com/watch?v=X8Ooum8n1m8)
+4. [Comparing the effects of two restock strategies on stock shortages](https://www.youtube.com/watch?v=EbeiGwlko5c)
+
+
+### User's videos - [Agent Based](https://www.youtube.com/@agentbased3838/featured)
+[Agent-based model of multi-drone, multi-operator surveillance system in GAMA](https://www.youtube.com/watch?v=IxSaexuccbI)
+
+
+### User's videos - [Jonatan Almagor](https://www.youtube.com/@jonatanalmagor8535)
+[Agent-based model of children's physical activity in an urban environment](https://www.youtube.com/watch?v=RRvnboWudFk)
+[Agent-based model of the spread of infectious disease in a hospital](https://www.youtube.com/watch?v=7P9FYbpRGTE)
 
