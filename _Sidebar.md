@@ -141,7 +141,6 @@
 ## [Resources from Users](UserResources)
 1. [Training Videos](Resources_TrainingVideos) 
 2. [Previous Conferences](PreviousConferences)
-3. [Large Projects](LargeProjects) 
-4. 
+3. [Video from Projects](LargeProjects)  
 
 ## [Historical versions](OlderVersions)
