@@ -1,9 +1,14 @@
-## Training Videos
-### Introduction Videos
+# Training Videos
+## Introduction Videos
+### Introduction on Agent based modeling
+11. [Modélisation à base d'agents, explorer les futurs possibles](https://www.youtube.com/watch?v=AkCc7XGE-SQ) - IRD
+4. [ABM multi-level modeling](https://www.youtube.com/watch?v=K5WIw0NzhaE)
+
+### Introduction on GAMA
 1. [GAMA Platform](https://www.youtube.com/@gamaplatform3359)
 2. [Model of the evacuation of the Station Nightclub fire using BDI agents](https://www.youtube.com/watch?v=9Feb_pVfnpg)
 3. [An example of the new possibilities of Gama 1.7 : BIM models importation !](https://www.youtube.com/watch?v=2qu3-R2EwX0)
-4. [ABM multi-level modeling](https://www.youtube.com/watch?v=K5WIw0NzhaE)
+
 5. [SIR Agent-Based Model with different display](https://www.youtube.com/watch?v=DLSmp1lttKg)
 6. [Synthetic dynamical social graph](https://www.youtube.com/watch?v=RQHCBHphOZs)
 7. [Agent Based Visualization: interaction between agent](https://www.youtube.com/watch?v=lulbzzuHV6w)
@@ -67,6 +72,9 @@
 1. [GAMA Manual -- in a new format for desktop and mobile devices](https://www.youtube.com/watch?v=GaS9ZdnzJ0M&list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2&index=2)
 2. [Using markdown with GAMA 'standalone' to write model descriptions for Agent Based Modeling](https://www.youtube.com/watch?v=k-svfB5Pngo&list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2&index=4)
 3. [Using GAMA 'standalone' with GitHub for Agent Based Modeling](https://www.youtube.com/watch?v=fvNcYwA9Kxw&list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2&index=5)
+
+### User's videos - SMAC IRIT
+1. [Benoit Gaudou : Simulations tangibles et interactives: exemples de projets ](https://www.youtube.com/watch?v=vOWMsuzPaCs)SMAC IRIT
 
 ### User's videos - [Patrick Taillandier](https://www.youtube.com/@patricktaillandier2851/featured)
 1. [Soutenance d’Habilitation à Diriger des Recherches de Patrick Taillandier](https://www.youtube.com/watch?v=2CF5phhah1E)
