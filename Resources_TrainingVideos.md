@@ -1,8 +1,8 @@
 # Training Videos
 ## Introduction Videos
 ### Introduction on Agent based modeling
-1. [Modélisation à base d'agents, explorer les futurs possibles](https://www.youtube.com/watch?v=AkCc7XGE-SQ) - IRD
-2. [Supporting Climate Change Adaptation Planning and Disaster Risk Reduction with Models: the case of the Vietnamese Mekong Delta ](https://videos.univ-grenoble-alpes.fr/video/18506-supporting-climate-change-adaptation-planning-and-disaster-risk-reduction-with-models-the-case-of-the-vietnamese-mekong-delta/) by Alexis Drogoul
+1. [Modélisation à base d'agents, explorer les futurs possibles](https://www.youtube.com/watch?v=AkCc7XGE-SQ)
+2. [Supporting Climate Change Adaptation Planning and Disaster Risk Reduction with Models: the case of the Vietnamese Mekong Delta - by Alexis Drogoul](https://videos.univ-grenoble-alpes.fr/video/18506-supporting-climate-change-adaptation-planning-and-disaster-risk-reduction-with-models-the-case-of-the-vietnamese-mekong-delta/) 
 3. [Table ronde: Développement urbain & Nouveaux risques (2022) by Phápfrvn](https://www.youtube.com/watch?v=JCxf2AJOJtA) 
 
 
