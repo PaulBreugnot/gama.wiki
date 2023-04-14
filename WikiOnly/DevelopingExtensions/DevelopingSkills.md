@@ -66,13 +66,22 @@ Just before the class declaration, add this line to indicate that this class is 
  
  `@skill(name = "FirstSkill")`
 
+<img width="648" alt="Annotation 2023-04-14 112800_codingskill1_" src="https://user-images.githubusercontent.com/4437331/232006014-e2aa63c5-d444-4bd9-a968-b77f5facc44c.png">
+
+In line 3, a red broken line under the skill word can be seen. This is an error since at this point in the code. Hover your mouse over the error, and the message box would indicate that the skill cannot be resolved to a type.
+
+<img width="295" alt="Annotation 2023-04-14 114416_error" src="https://user-images.githubusercontent.com/4437331/232009910-15393956-fc92-43f2-ba55-1acb3da34fca.png">
+
+
+
+<img width="640" alt="Annotation 2023-04-14 105403_skillcode" src="https://user-images.githubusercontent.com/4437331/231996254-a66feef9-410a-4120-88b5-0f6942c9878c.png">
+
 It is a good practice to define all the names of plugins/actions/variables in the IKeyword class, which is located in the plugin msi.gama.common.interfaces.IKeyword.java.
 
 In this class you can define a string variable which contain the name of your plugin.
 
 `String FIRST_SKILL = "FirstSkill";`
 
-<img width="640" alt="Annotation 2023-04-14 105403_skillcode" src="https://user-images.githubusercontent.com/4437331/231996254-a66feef9-410a-4120-88b5-0f6942c9878c.png">
 
 Now that we have defined a global string containing the name of the plugin, we can use it in the annotation and in the code of the class.
 
