@@ -36,7 +36,7 @@
    2. On the New Java class dialog, set the Name to 'FirstSkill'. Click on Finish.
 
      <br>  
-       <img width="569" alt="Annotation 2023-04-14 093211_annotatedClass" src="https://user-images.githubusercontent.com/4437331/231975718-bf8901a6-2726-4ba2-99e9-d2188a04387f.png">
+          <img width="569" alt="Annotation 2023-04-14 093211_annotatedClass" src="https://user-images.githubusercontent.com/4437331/231975718-bf8901a6-2726-4ba2-99e9-d2188a04387f.png">
      <br>
 
    3. Now we have an empty Java class named FirstSkill. Note as well that the GamlAdditions.java file was also automatically added into the gaml/gaml.additions.myFirstPlugin folder.
