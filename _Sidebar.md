@@ -138,4 +138,6 @@
 2. [Training Session](TrainingSession)
 3. [Events](Events)
 
+## [Resources from Users](UserResources)
+
 ## [Historical versions](OlderVersions)
