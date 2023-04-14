@@ -56,9 +56,7 @@
 3. [R examples in GAMA -- gama-platform for Agent Based Modeling](https://www.youtube.com/watch?v=bdOieChOj8I&list=PLzq1o4btoEVitQZB92A7VmT0bmue2dk2n&index=3)
 4. [Rplots in GAMA gama-platform for Agent Based Modeling](https://www.youtube.com/watch?v=cM0c6mkwTV8&list=PLzq1o4btoEVitQZB92A7VmT0bmue2dk2n&index=4)
 
-
-[GAMA Extras](https://www.youtube.com/playlist?list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2)
-
-    [GAMA Manual -- in a new format for desktop and mobile devices](https://www.youtube.com/watch?v=GaS9ZdnzJ0M&list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2&index=2)
-    [Using markdown with GAMA 'standalone' to write model descriptions for Agent Based Modeling](https://www.youtube.com/watch?v=k-svfB5Pngo&list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2&index=4)
-    [Using GAMA 'standalone' with GitHub for Agent Based Modeling](https://www.youtube.com/watch?v=fvNcYwA9Kxw&list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2&index=5)
+#### GAMA Extras
+1. [GAMA Manual -- in a new format for desktop and mobile devices](https://www.youtube.com/watch?v=GaS9ZdnzJ0M&list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2&index=2)
+2. [Using markdown with GAMA 'standalone' to write model descriptions for Agent Based Modeling](https://www.youtube.com/watch?v=k-svfB5Pngo&list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2&index=4)
+3. [Using GAMA 'standalone' with GitHub for Agent Based Modeling](https://www.youtube.com/watch?v=fvNcYwA9Kxw&list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2&index=5)
