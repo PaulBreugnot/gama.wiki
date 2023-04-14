@@ -85,13 +85,11 @@ Here are detailed steps to create and configure a new GAMA plug-in.
 
    7. In the Project Explorer pane, Select the plugin, right_click, and in the dropdown menu select Properties:
    
-   <img width="258" alt="Annotation 2023-04-13 184528_properties" src="https://user-images.githubusercontent.com/4437331/231829183-4a740f6e-ed95-4bc7-a430-f443f549ff79.png">
-
+      <img width="258" alt="Annotation 2023-04-13 184528_properties" src="https://user-images.githubusercontent.com/4437331/231829183-4a740f6e-ed95-4bc7-a430-f443f549ff79.png">
 
       1. The Properties for myFIrstPlugin dialog opens as shown.
-       
-      <img width="614" alt="Annotation 2023-04-13 190352_annotationProcessing" src="https://user-images.githubusercontent.com/4437331/231832953-1023403f-8795-4e89-82e7-a53c4d5343d1.png">
-    
+          <br>
+          <img width="614" alt="Annotation 2023-04-13 190352_annotationProcessing" src="https://user-images.githubusercontent.com/4437331/231832953-1023403f-8795-4e89-82e7-a53c4d5343d1.png">
       2. In the Properties dialog .. Go to Java Compiler, then Annotation Processing: check "Enable project specific settings", then in "Generated Source Directory", change ".apt\_generated" to "gaml",
 
       <img width="614" alt="Annotation 2023-04-13 191019_agamlAnnotation" src="https://user-images.githubusercontent.com/4437331/231834418-a3a12596-2192-4665-b7d2-181e97d1f2a1.png">
