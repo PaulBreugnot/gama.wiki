@@ -1,106 +1,10 @@
-# Developing Skills
+## Defining the class as a skill
 
 
+Open the src folder in your plugin. Right click on it. Click on New > Package, add the name 'Skills'. Click on Finish.
+Create the Java class in this package. Right click on the package -> New -> Class and name it 'FirstSkill'. Click on Finish.
+Now we have an empty Java class. We need to tell gama that this class will be used as skill. To do that we will use annotation.
 
-A skill adds new features (attributes) and new capabilities (actions) to the instances of the species that use it.
-
-
-
-
-
-## Defining the class
-
-A Skill is basically a **singleton** and **stateless** Java class that:
-  * extends the abstract class `Skill`,
-  * begins by the annotation [@skill](DevelopingIndexAnnotations#@skill): `@skill(name = "name_of_the_skill_in_gaml")`.
-
-Note: GAMA annotations are classes defined into the `msi.gama.precompiler.GamlAnnotations` class.
-
-
-
-
-
-## Defining new attributes
-
-To add new attributes to the species that declares this skill, developers have to define them before the class using the [@vars](DevelopingIndexAnnotations#@vars) and `@variable` annotations.
-The `@vars` annotation contains a set of `@variable` elements.
-
-In a [@variable](DevelopingIndexAnnotations#@variable) element, one has to define the name, the type and the default value of the attribute. For example in MovingSkill:
-```
-@vars({
-  @variable(name = IKeyword.SPEED, type = IType.FLOAT, init = "1.0"),
-  @variable(name = IKeyword.HEADING, type = IType.INT, init = "rnd(359)")
-})
-```
-
-In order to detail how to access these new attributes (if needed), developers have to define a getter (using `@getter`) and a setter (using `@setter`) methods.
-If no getter (and setter) is defined, the attribute can nevertheless be set and get, using implicit by default getter and setter. But as soon as a getter and/or a setter is defined, they replace the implicit default ones.
-For example:
-```
-@getter(IKeyword.SPEED)
-public double getSpeed(final IAgent agent) {
-    return (Double) agent.getAttribute(IKeyword.SPEED);
-}
-
-@setter(IKeyword.SPEED)
-public void setSpeed(final IAgent agent, final double s) {
-    agent.setAttribute(IKeyword.SPEED, s);
-}
-```
-
-
-
-
-
-## Defining new actions
-An action (also called `primitive`) is basically a Java method that can be called from the GAML language using the same syntax as the one used for calling actions defined in a model. The method should be annotated with `@action`, supplying the name of the action as it will be available in GAML.
-
-The developer can also define parameters for this action using the annotation `@arg` will a set of parameters names. For example, the action `goto` of the MovingSkill is defined as follows:
-```
-@action(name="goto", args={ 
-    @arg(name = "target", type = { IType.AGENT, IType.POINT,IType.GEOMETRY }, optional = false),
-    @arg(name = IKeyword.SPEED, type = IType.FLOAT, optional = true),
-    @arg(name = "on", type = { IType.GRAPH }, optional = true)
-    }
-)
-
-public IPath primGoto(final IScope scope) throws GamaRuntimeException {
-...
-}
-```
-It is called in GAMA models with:
-```
-do goto (target: the_target, on: the_graph);
-```
-or
-```
-path path_followed <- self goto (target: the_target, on: the_graph, return_path: true);
-```
-
-
-
-
-
-### Access to parameters in actions
-To get the value of the arguments passed in GAML to the Java code, two methods can be useful:
-  * `scope.hasArg("name_of_argument")` returns a boolean value testing whether the argument "name\_of\_argument" has been defined by the modeler, since all the arguments to actions should be considered as optional.
-  * `getArg(name_arg,IType)`, `getFloatArg(name_param_of_float)`, `getIntArg(name_param_of_int)` and their variants return the value of the given parameter using a given (or predefined) type to cast it.
-
-
-
-
-
-### Warnings
-Developers should notice that:
-  * the method associated with an action has to return a non-void object.
-  * the method should have only one parameter: the scope (type IScope).
-  * the method can only throw `GamaRuntimeException`s. Other exceptions should be caught in the method and wrapped in a `GamaRuntimeException` before being thrown.
-
-
-
-
-
-## Annotations
 ### @skill
 This annotations Allows to define a new skill (class grouping variables and actions that can be used by agents).
 
@@ -110,6 +14,38 @@ This annotation contains:
   * **internal** (boolean, false by default): _return whether this skill is for internal use only_.
   * **doc** (set of @doc, empty by default): _the documentation associated to the skill_.
 
+
+Note: GAMA annotations are classes defined into the `msi.gama.precompiler.GamlAnnotations` class.
+
+Just before the class declaration, add this line to indicate that this class is a skill named "FirstSkill"
+ 
+ `@skill(name = "firstSkill")`
+
+It is a good practice to define all the names of plugins/actions/variables in the IKeyword class, which is located in the plugin msi.gama.common.interfaces.IKeyword.java.
+
+In this class you can define a string variable which contain the name of your plugin.
+
+`String FIRST_SKILL = "FirstSkill";`
+
+Now that we have defined a global string containing the name of the plugin, we can use it in the annotation and in the code of the class.
+
+`@skill(name = IKeyword.FIRST_SKILL)`
+
+We have now defined that our current class is a skill that can be used in GAMA.
+
+To use our plugin in gaml model, we have to create a species using the skill:
+
+```
+species tutorialSpecies skills:[FirstSkill]
+{
+}
+```
+
+## Defining new attributes for the skill
+
+Now we have a skill that is empty. So we need to add some variable for the plugin to have a purpose.
+
+To add new attributes to the species that declares this skill, we have to define them before the class using annotation like we did before.
 
 ### @variable
 This annotations is used to describe a single variable or field.
@@ -125,15 +61,26 @@ This annotation contains:
   * **internal** (boolean, false by default): _return whether this var is for internal use only_.
   * **doc** (set of @doc, empty by default): _the documentation associated to the variable_.
 
-### @doc
-It provides a unified way of attaching documentation to the various GAML elements tagged by the other annotations. The documentation is automatically assembled at compile time and also used at runtime in GAML editors.
-  * **value** (String, "" by default): _a String representing the documentation of a GAML element_.
-  * **deprecated** (String, "" by default): _a String indicating (if it is not empty) that the element is deprecated and defining, if possible, what to use instead_.
-  * **returns** (String, "" by default): _the documentation concerning the value(s) returned by this element (if any)._.
-  * **comment** (String, "" by default): _an optional comment that will appear differently from the documentation itself_.
-  * **special\_cases** (set of Strings, empty by default): _an array of String representing the documentation of the "special cases" in which the documented element takes part_.
-  * **examples** (set of Strings, empty by default): _an array of String representing some examples or use-cases about how to use this element_.
-  * **see** (set of Strings, empty by default): _an array of String representing cross-references to other elements in GAML_.
+The `@vars` annotation contains a set of `@variable` elements.
+
+Just like we did before with the declaration of the name of our skill, we can declare globally the name of our incomming new variables, in the IKeyword class.
+
+
+`String FIRST_VARIABLE = "FirstVariable";`
+`String SECOND_VARIABLE = "SecondVariable";`
+
+Now that we have defined the names of our variables, we need to declare them in our skill class.
+
+Here is how to declare the variables:
+
+```
+@vars({
+  @variable(name = IKeyword.FIRST_VARIABLE, type = IType.INT, init = "1"),
+  @variable(name = IKeyword.SECOND_VARIABLE, type = IType.FLOAT, init = "1.0")
+})
+```
+
+In order to access these new attributes, in the GAMA application, you need to define `@getter` and  `@setter` methods:
 
 ### @getter
 This annotations is used to indicate that a method is to be used as a getter for a variable defined in the class. The variable must be defined on its own (in vars).
@@ -148,6 +95,48 @@ This annotations is used to indicate that a method is to be used as a setter for
 This annotation contains:
   * **value** (String): the name of the variable for which the annotated method is to be considered as a setter.
 
+
+```
+@getter(IKeyword.FIRST_VARIABLE)
+public int getFirstVariable(final IAgent agent) {
+    return (int) agent.getAttribute(IKeyword.FIRST_VARIABLE);
+}
+
+@setter(IKeyword.FIRST_VARIABLE)
+public void setFirstVariable(final IAgent agent, final int value) {
+    agent.setAttribute(IKeyword.FIRST_VARIABLE, value);
+}
+
+@getter(IKeyword.SECOND_VARIABLE)
+public double getFirstVariable(final IAgent agent) {
+    return (double) agent.getAttribute(IKeyword.SECOND_VARIABLE);
+}
+
+@setter(IKeyword.SECOND_VARIABLE)
+public void setFirstVariable(final IAgent agent, final double value) {
+    agent.setAttribute(IKeyword.SECOND_VARIABLE, value);
+}
+
+```
+
+At this point we can use the variable defined directly in our agent :
+```
+species tutorialSpecies skills:[FirstSkill]
+{
+	init
+	{
+		write(firstVariable);
+		write(SecondVariable);
+	}
+}
+```
+
+
+## Defining new actions
+
+An action (also called `primitive`) is basically a Java method that can be called from the GAML language using the same syntax as the one used for calling actions defined in a model. The method should be annotated with `@action`, supplying the name of the action as it will be available in GAML.
+
+
 ### @action
 This annotations is used to tag a method that will be considered as an action (or primitive) in GAML.
 The method must have the following signature: ```
@@ -159,6 +148,8 @@ This annotation contains:
   * **args** (set of arg, empty by default): _the list of arguments passed to this action. Each argument is an instance of arg_.
   * **doc** (set of @doc, empty by default): _the documentation associated to the action_.
 
+We can also define parameters for this action using the annotation `@arg` will a set of parameters names. 
+
 ### @arg
 This annotations describes an argument passed to an action.
 
@@ -169,5 +160,174 @@ This annotation contains:
   * **doc** (set of @doc, empty by default): _the documentation associated to the argument._
 
 
+Here is an example of an empty action for our skill (dont forget to define every keywords like ```IKeyword.NUMBER_TO_ADD``` in the IKeyword class):
+
+
+```
+@action(name = "add", 
+		args = {
+			@arg(name = IKeyword.NUMBER_TO_ADD, type = IType.INT, optional = false)})
+@doc("Function to add a number to FirstVariable")
+public int add(final IScope scope){
+	return 0;
+}
+
+```
+
+Now that we have defined the action we can access the parameter ```IKeyword.NUMBER_TO_ADD``` and use it as we want.
+
+### Access to parameters in actions
+To get the value of the arguments passed in GAML to the Java code, two methods can be useful:
+  * `scope.hasArg("name_of_argument")` returns a boolean value testing whether the argument "name\_of\_argument" has been defined by the modeler, since all the arguments to actions should be considered as optional.
+  * `getArg(name_arg,IType)`, `getFloatArg(name_param_of_float)`, `getIntArg(name_param_of_int)` and their variants return the value of the given parameter using a given (or predefined) type to cast it.
+
+
+### Warnings
+Developers should notice that:
+  * the method should have only one parameter: the scope (type IScope).
+  * the method can only throw `GamaRuntimeExceptions`. Other exceptions should be caught in the method and wrapped in a `GamaRuntimeException` before being thrown.
+
+Here is the complete action code :
+
+```
+@action(name = "add", 
+		args = {
+			@arg(name = IKeyword.NUMBER_TO_ADD, type = IType.INT, optional = false)})
+@doc("Function to add a number to FirstVariable")
+public int add(final IScope scope)
+{
+	int firstVariable = getVariable(scope.getAgent());
+	int numberToAdd = (Integer) scope.getArg(IKeyword.NUMBER_TO_ADD);
+
+	setVariable(scope.getAgent(), firstVariable + numberToAdd);
+
+	return firstVariable + numberToAdd;
+}
+```
+
+It is called in GAMA models with:
+
+```
+species tutorialSpecies skills:[FirstSkill]
+{
+	init
+	{
+		do add(5);
+		int result <- add(10);
+		
+		write(firstVariable);
+		write(secondVariable);
+	}
+}
+```
+
+For our action we used the annotation `@doc` to give a description of what the purpose of the action.
+
+### @doc
+It provides a unified way of attaching documentation to the various GAML elements tagged by the other annotations. The documentation is automatically assembled at compile time and also used at runtime in GAML editors.
+  * **value** (String, "" by default): _a String representing the documentation of a GAML element_.
+  * **deprecated** (String, "" by default): _a String indicating (if it is not empty) that the element is deprecated and defining, if possible, what to use instead_.
+  * **returns** (String, "" by default): _the documentation concerning the value(s) returned by this element (if any)._.
+  * **comment** (String, "" by default): _an optional comment that will appear differently from the documentation itself_.
+  * **special\_cases** (set of Strings, empty by default): _an array of String representing the documentation of the "special cases" in which the documented element takes part_.
+  * **examples** (set of Strings, empty by default): _an array of String representing some examples or use-cases about how to use this element_.
+  * **see** (set of Strings, empty by default): _an array of String representing cross-references to other elements in GAML_.
 
 All these annotations are defined in the `GamlAnnotations.java` file of the `msi.gama.processor` plug-in.
+
+
+
+## Complete java class
+
+```
+package skills;
+
+import msi.gama.common.interfaces.IKeyword;
+import msi.gama.metamodel.agent.IAgent;
+import msi.gama.precompiler.GamlAnnotations.action;
+import msi.gama.precompiler.GamlAnnotations.arg;
+import msi.gama.precompiler.GamlAnnotations.doc;
+import msi.gama.precompiler.GamlAnnotations.getter;
+import msi.gama.precompiler.GamlAnnotations.setter;
+import msi.gama.precompiler.GamlAnnotations.skill;
+import msi.gama.precompiler.GamlAnnotations.variable;
+import msi.gama.precompiler.GamlAnnotations.vars;
+import msi.gama.runtime.IScope;
+import msi.gaml.skills.Skill;
+import msi.gaml.types.IType;
+
+@vars({
+	  @variable(name = IKeyword.FIRST_VARIABLE, type = IType.INT, init = "1"),
+	  @variable(name = IKeyword.SECOND_VARIABLE, type = IType.FLOAT, init = "1.0")
+	})
+@skill(name = "FirstSkill")
+public class FirstSkill extends Skill
+{
+	
+	@getter(IKeyword.FIRST_VARIABLE)
+	public int getFirstVariable(final IAgent agent) {
+	    return (Integer) agent.getAttribute(IKeyword.FIRST_VARIABLE);
+	}
+
+	@setter(IKeyword.FIRST_VARIABLE)
+	public void setFirstVariable(final IAgent agent, final int value) {
+		agent.setAttribute(IKeyword.FIRST_VARIABLE, value);
+	}
+
+	@getter(IKeyword.SECOND_VARIABLE)
+	public double getSecondVariable(final IAgent agent) {
+	    return (double) agent.getAttribute(IKeyword.SECOND_VARIABLE);
+	}
+	
+	@setter(IKeyword.SECOND_VARIABLE)
+	public void setSecondVariable(final IAgent agent, final double value) {
+	    agent.setAttribute(IKeyword.SECOND_VARIABLE, value);
+	}
+	
+	@action(name = "add", 
+			args = {
+					@arg(name = IKeyword.NUMBER_TO_ADD, type = IType.INT, optional = false)})
+	@doc("Function to add a number to FirstVariable")
+	public int add(final IScope scope)
+	{
+		int firstVariable = getFirstVariable(scope.getAgent());
+		int numberToAdd = (Integer) scope.getArg(IKeyword.NUMBER_TO_ADD);
+		
+		setFirstVariable(scope.getAgent(), firstVariable + numberToAdd);
+		
+		return firstVariable + numberToAdd;
+	}
+}
+```
+
+## Complete gaml model
+
+
+```
+/**
+* Name: FirstSkill
+* First skill tutorial. 
+* Author: Lucas Grosjean, Julius Bangate
+* Tags: tutorial, skill
+*/
+
+model FirstSkill
+
+global{
+	init {
+		create tutorial;
+	}
+}
+
+species tutorial skills:[FirstSkill] {
+	init {
+		do add(5);
+		int result <- add(10);
+		
+		write(firstVariable);
+		write(secondVariable);
+	}
+}
+
+experiment main{}
+```
