@@ -14,7 +14,7 @@
          <img width="385" alt="Annotation 2023-04-14 063846_createNewPackage" src="https://user-images.githubusercontent.com/4437331/231943146-e04f9802-26e6-4c1c-919a-e80c9783e1fa.png">
       <br>
   
-   3. In the New Java Package dialog, set the Name to 'Skills'. 
+   3. In the New Java Package dialog, set the Name to 'Skill'. 
        
       <br>
          <img width="613" alt="Annotation 2023-04-14 065228_genPackageSkillAnnotation" src="https://user-images.githubusercontent.com/4437331/231970949-4908137c-60e6-4412-9c70-2518bae168d2.png">
@@ -48,7 +48,7 @@
       
 ## Using Annotations to define class as a skill
 
-   1. We need to tell gama that this class will be used as skill. To do that we will use annotation.
+   1. We need to tell gama that this class will be used as skill. To do that we will use annotation in writing the code of the class.
 
 ### @skill
 This annotations Allows to define a new skill (class grouping variables and actions that can be used by agents).
@@ -64,7 +64,7 @@ Note: GAMA annotations are classes defined into the `msi.gama.precompiler.GamlAn
 
 Just before the class declaration, add this line to indicate that this class is a skill named "FirstSkill"
  
- `@skill(name = "firstSkill")`
+ `@skill(name = "FirstSkill")`
 
 It is a good practice to define all the names of plugins/actions/variables in the IKeyword class, which is located in the plugin msi.gama.common.interfaces.IKeyword.java.
 
