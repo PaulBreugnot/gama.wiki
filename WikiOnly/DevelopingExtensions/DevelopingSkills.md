@@ -17,12 +17,12 @@
    3. In the New Java Package dialog, set the Name to 'skills'. 
        
       <br>
-         <img width="613" alt="Annotation 2023-04-14 065228_genPackageSkillAnnotation" src="https://user-images.githubusercontent.com/4437331/231970949-4908137c-60e6-4412-9c70-2518bae168d2.png">
+         <img width="628" alt="Annotation 2023-04-14 192946_skillsAnnotate" src="https://user-images.githubusercontent.com/4437331/232116038-ba5d71de-bbb9-49fd-bec7-c2e2acb064c6.png">
       <br>
 
-   4. Click on Finish. This will create the package Skill.
+   4. Click on Finish. This will create the package skills.
       <br>
-         <img width="506" alt="Annotation 2023-04-14 091112_skillAnnotation" src="https://user-images.githubusercontent.com/4437331/231970435-7f6ff6a4-7ec3-4590-930c-3e596b696da2.png">
+         <img width="620" alt="Annotation 2023-04-14 193406_annotationSkillspackage" src="https://user-images.githubusercontent.com/4437331/232117116-a132c3ab-bd4b-461c-81d4-61bcb1d09d65.png">
       <br>
 
 2. Create class in the Package
@@ -30,7 +30,7 @@
    1. In the Project Explorer, go to the folder of the Plugin. We create the Java class in this package. To do this, right click on the package, then click on New, select Class.
 
       <br>      
-        <img width="355" alt="Annotation 2023-04-14 092415_annotatedSkillClass" src="https://user-images.githubusercontent.com/4437331/231973203-99ac36b3-1d89-4725-86c3-c6892dcd3ba2.png">
+        <img width="460" alt="Annotation 2023-04-14 193910_annotaClass" src="https://user-images.githubusercontent.com/4437331/232118107-19dba383-b6ab-428c-b425-6b61625a3063.png">
       <br>
 
    2. On the New Java class dialog, set the Name to 'FirstSkill'. Click on Finish.
