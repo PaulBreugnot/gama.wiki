@@ -72,7 +72,7 @@ In line 3, a red broken line under the skill word can be seen. This is an error 
 
 <img width="295" alt="Annotation 2023-04-14 114416_error" src="https://user-images.githubusercontent.com/4437331/232009910-15393956-fc92-43f2-ba55-1acb3da34fca.png">
 
-
+To correct this error, we take the suggestion of importing 'skill' (msi.gama.precompiler.GamaAnnotations). Click on this option.
 
 <img width="640" alt="Annotation 2023-04-14 105403_skillcode" src="https://user-images.githubusercontent.com/4437331/231996254-a66feef9-410a-4120-88b5-0f6942c9878c.png">
 
