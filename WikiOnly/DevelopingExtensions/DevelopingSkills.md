@@ -295,7 +295,7 @@ All these annotations are defined in the `GamlAnnotations.java` file of the `msi
 
 ## Complete java class
 
-```
+```java
 package skills;
 
 import msi.gama.common.interfaces.IKeyword;
