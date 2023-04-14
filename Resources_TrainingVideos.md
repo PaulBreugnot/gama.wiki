@@ -1,14 +1,13 @@
 # Training Videos
 ## Introduction Videos
 ### Introduction on Agent based modeling
-11. [Modélisation à base d'agents, explorer les futurs possibles](https://www.youtube.com/watch?v=AkCc7XGE-SQ) - IRD
-4. [ABM multi-level modeling](https://www.youtube.com/watch?v=K5WIw0NzhaE)
+1. [Modélisation à base d'agents, explorer les futurs possibles](https://www.youtube.com/watch?v=AkCc7XGE-SQ) - IRD
 
 ### Introduction on GAMA
 1. [GAMA Platform](https://www.youtube.com/@gamaplatform3359)
-2. [Model of the evacuation of the Station Nightclub fire using BDI agents](https://www.youtube.com/watch?v=9Feb_pVfnpg)
-3. [An example of the new possibilities of Gama 1.7 : BIM models importation !](https://www.youtube.com/watch?v=2qu3-R2EwX0)
-
+2. [Gama Platform 1.6 Trailer. Agent-based simulation platform](https://www.youtube.com/watch?v=ycbeYxV2B7M)
+3. [Model of the evacuation of the Station Nightclub fire using BDI agents](https://www.youtube.com/watch?v=9Feb_pVfnpg)
+4. [An example of the new possibilities of Gama 1.7 : BIM models importation !](https://www.youtube.com/watch?v=2qu3-R2EwX0)
 5. [SIR Agent-Based Model with different display](https://www.youtube.com/watch?v=DLSmp1lttKg)
 6. [Synthetic dynamical social graph](https://www.youtube.com/watch?v=RQHCBHphOZs)
 7. [Agent Based Visualization: interaction between agent](https://www.youtube.com/watch?v=lulbzzuHV6w)
@@ -16,32 +15,30 @@
 9. [Agent-Based Visualization Processus](https://www.youtube.com/watch?v=Vt0ascqdjL4)
 10. [South East Dengue Data Spacetime Visualization](https://www.youtube.com/watch?v=quVT7jNjhKE)
 11. [Epidemic detection on Dengue Data](https://www.youtube.com/watch?v=Q6EJusctdPY)
-12. [Agent-Based L-System](https://www.youtube.com/watch?v=9C2PTLjN7x4)
-13. [Aggregated boids](https://www.youtube.com/watch?v=mGkWWjP3zr4)
-14. [MODAVI: Multi Scale Online Data Analysis and Visualization](https://www.youtube.com/watch?v=hM_SdggAJdk)
-15. [Gama camera arcball and freefly demo](https://www.youtube.com/watch?v=rMIVQlul1Ag)
-16. [DENSEAT: Dengue South East Asia Timing](https://www.youtube.com/watch?v=60u-zoJA1cA)
-17. [Agent Based Visualization: tyding up algorithm on GIS data](https://www.youtube.com/watch?v=FWCHvKGNcq4)
-18. [Bubble sort 3D algorithm animation](https://www.youtube.com/watch?v=oVgZ6XWhnlo)
-19. [Mitchell’s best-candidate algorithm animation in Gama Platform](https://www.youtube.com/watch?v=GAFYMg1VNgI)
-20. [Agent-Based Visualization : Abstract - Analysis - Control](https://www.youtube.com/watch?v=5or6aauNIY8)
-21. [Archem Project - Gama 1.6.1 - Agent Based Visualization](https://www.youtube.com/watch?v=HWctj1ni5Qk)
-22. [SIR Augmented](https://www.youtube.com/watch?v=bFBk8mzhtGI)
-23. [Gama: Dynamic diffuse light](https://www.youtube.com/watch?v=op56elmEEYs)
-24. [Archives project](https://www.youtube.com/watch?v=hITBYKg6Efs)
-25. [Gama: Multiply the point of view using different display and dynamic camera parameters](https://www.youtube.com/watch?v=lQVGD8aDKZY)
-26. [Procedural city](https://www.youtube.com/watch?v=t4FcZp5FbCg)
-27. [Tuto3D model3](https://www.youtube.com/watch?v=6ZlBU6xTcfw)
-28. [Tuto3D model2](https://www.youtube.com/watch?v=_QqUbC0MWRU)
-29. [Demonstration of the new GAMA driving skill](https://www.youtube.com/watch?v=9sEXv0qJXzc)
-30. [Gama tutorial PRIMA 2013](https://www.youtube.com/watch?v=t4M8lxbA-LI)
-31. [Gama Platform 1.6 Trailer. Agent-based simulation platform](https://www.youtube.com/watch?v=ycbeYxV2B7M)
+12. [Aggregated boids](https://www.youtube.com/watch?v=mGkWWjP3zr4)
+13. [MODAVI: Multi Scale Online Data Analysis and Visualization](https://www.youtube.com/watch?v=hM_SdggAJdk)
+14. [Gama camera arcball and freefly demo](https://www.youtube.com/watch?v=rMIVQlul1Ag)
+15. [DENSEAT: Dengue South East Asia Timing](https://www.youtube.com/watch?v=60u-zoJA1cA)
+16. [Agent Based Visualization: tyding up algorithm on GIS data](https://www.youtube.com/watch?v=FWCHvKGNcq4)
+17. [Bubble sort 3D algorithm animation](https://www.youtube.com/watch?v=oVgZ6XWhnlo)
+18. [Mitchell’s best-candidate algorithm animation in Gama Platform](https://www.youtube.com/watch?v=GAFYMg1VNgI)
+19. [Agent-Based Visualization : Abstract - Analysis - Control](https://www.youtube.com/watch?v=5or6aauNIY8)
+20. [Archem Project - Gama 1.6.1 - Agent Based Visualization](https://www.youtube.com/watch?v=HWctj1ni5Qk)
+21. [SIR Augmented](https://www.youtube.com/watch?v=bFBk8mzhtGI)
+22. [Gama: Dynamic diffuse light](https://www.youtube.com/watch?v=op56elmEEYs)
+23. [Archives project](https://www.youtube.com/watch?v=hITBYKg6Efs)
+24. [Gama: Multiply the point of view using different display and dynamic camera parameters](https://www.youtube.com/watch?v=lQVGD8aDKZY)
+25. [Procedural city](https://www.youtube.com/watch?v=t4FcZp5FbCg)
+26. [Tuto3D model3](https://www.youtube.com/watch?v=6ZlBU6xTcfw)
+27. [Tuto3D model2](https://www.youtube.com/watch?v=_QqUbC0MWRU)
+28. [Demonstration of the new GAMA driving skill](https://www.youtube.com/watch?v=9sEXv0qJXzc)
+29. [Gama tutorial PRIMA 2013](https://www.youtube.com/watch?v=t4M8lxbA-LI)
 
 ### User's tutorial videos
 1. [Introduction to GAMA tutorial series - by ZEnMo Simulations](https://www.youtube.com/watch?v=Tjnx4nndwhg&list=PLdJRSvmO16YVv22Pki7bLnyRe_xsHJVWZ) 
 2. [GAMA Platform Simulation Multi agent - by TutorielGeo, GIS Center](https://www.youtube.com/watch?v=7Sypddu9RBE) 
 3. [10 Minute tutorial GAMA Platform  - by GAMA Platform](https://www.youtube.com/watch?v=YGHw1LSzd-E)
-4. [Gama tutorial PRIMA 2013](https://www.youtube.com/watch?v=t4M8lxbA-LI)
+
 
 ### User's videos - [Srirama Bhamidipati](https://www.youtube.com/@SriramaBhamidipati/featured)
 1. [Agent Based Modeling with GAMA Platform](https://www.youtube.com/watch?v=MFjS1vO3PJc)
@@ -113,8 +110,6 @@
 18. [URBAMobility (Long Version)](https://www.youtube.com/watch?v=iqvK5LcDXwo)
 19. [Radiohead - Agent Based Visualization - Gama 1.8 - MIT Media Lab](https://www.youtube.com/watch?v=Uzzradxx0qU)
 
-### User's videos - [Edouard A.](https://www.youtube.com/@grodwar)
-[GAMAVI demo (july 1, 2010)](https://www.youtube.com/watch?v=htKb5jsUJVg)
 
 ### User's videos - [Pierrick Tranouez](https://www.youtube.com/@PierrickTranouez/featured)
 1. [Saumur: Levee break](https://www.youtube.com/watch?v=PJEwziD5nK4)
@@ -151,11 +146,12 @@
 4. [Comparing the effects of two restock strategies on stock shortages](https://www.youtube.com/watch?v=EbeiGwlko5c)
 
 
-### User's videos - [Agent Based](https://www.youtube.com/@agentbased3838/featured)
-[Agent-based model of multi-drone, multi-operator surveillance system in GAMA](https://www.youtube.com/watch?v=IxSaexuccbI)
+### Other user's videos
+1. [GAMAVI demo - Edouard A. (july 1, 2010)](https://www.youtube.com/watch?v=htKb5jsUJVg)
+2. [Agent-based model of multi-drone, multi-operator surveillance system in GAMA](https://www.youtube.com/watch?v=IxSaexuccbI)
 
 
 ### User's videos - [Jonatan Almagor](https://www.youtube.com/@jonatanalmagor8535)
-[Agent-based model of children's physical activity in an urban environment](https://www.youtube.com/watch?v=RRvnboWudFk)
-[Agent-based model of the spread of infectious disease in a hospital](https://www.youtube.com/watch?v=7P9FYbpRGTE)
+1. [Agent-based model of children's physical activity in an urban environment](https://www.youtube.com/watch?v=RRvnboWudFk)
+2. [Agent-based model of the spread of infectious disease in a hospital](https://www.youtube.com/watch?v=7P9FYbpRGTE)
 
