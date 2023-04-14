@@ -1,9 +1,4 @@
----
-title:  Developing Plugins
----
-
-
-
+# Developing Plugins
 
 This page details how to create a new plug-in in order to extend the GAML language with new skills, species, displays or operators.
 It also details how to create a plug-in that can be  uploaded on an update site and can be installed into the GAMA release.
