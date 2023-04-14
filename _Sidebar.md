@@ -139,7 +139,7 @@
 3. [Events](Events)
 
 ## [Resources from Users](UserResources)
-1. Training Videos 
+1. [Training Videos](TrainingVideos) 
 2. Previous Conferences
 3. Large Projects 
 4. 
