@@ -72,6 +72,8 @@ In this class you can define a string variable which contain the name of your pl
 
 `String FIRST_SKILL = "FirstSkill";`
 
+<img width="640" alt="Annotation 2023-04-14 105403_skillcode" src="https://user-images.githubusercontent.com/4437331/231996254-a66feef9-410a-4120-88b5-0f6942c9878c.png">
+
 Now that we have defined a global string containing the name of the plugin, we can use it in the annotation and in the code of the class.
 
 `@skill(name = IKeyword.FIRST_SKILL)`
