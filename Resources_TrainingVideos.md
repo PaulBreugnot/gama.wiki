@@ -1,6 +1,6 @@
 ## Resources - Introduction Videos
-#[GAMA Platform](https://www.youtube.com/@gamaplatform3359)
-    [Home](https://www.youtube.com/@gamaplatform3359) - landing page
+# [GAMA Platform](https://www.youtube.com/@gamaplatform3359)
+[Home](https://www.youtube.com/@gamaplatform3359) - landing page
 
     [Videos](https://www.youtube.com/@gamaplatform3359/videos) - featured videos
 
