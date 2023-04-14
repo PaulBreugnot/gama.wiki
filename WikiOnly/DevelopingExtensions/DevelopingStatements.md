@@ -2,6 +2,8 @@
 
 Statements are a fundamental part of GAML, as they represent both commands (imperative programming style) or declarations (declarative programming style). Developing a new statement allows, then, to add a new instruction to GAML.
 
+Statements can be used in any context unlike action that need to be used from an agent context.
+
 
 ## Defining the class
 
@@ -236,4 +238,3 @@ It allows to declare a custom validator for Symbols (statements, var declaration
   * **value** (Class): _the validator class_.
 
 All these annotations are defined in the `GamlAnnotations.java` file of the `msi.gama.processor` plug-in.
-
