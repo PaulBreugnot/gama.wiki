@@ -1,4 +1,5 @@
-## Introduction Videos
+## Training Videos
+### Introduction Videos
 1. [GAMA Platform](https://www.youtube.com/@gamaplatform3359)
 2. [Model of the evacuation of the Station Nightclub fire using BDI agents](https://www.youtube.com/watch?v=9Feb_pVfnpg)
 3. [An example of the new possibilities of Gama 1.7 : BIM models importation !](https://www.youtube.com/watch?v=2qu3-R2EwX0)
@@ -37,7 +38,7 @@
 3. [10 Minute tutorial GAMA Platform  - by GAMA Platform](https://www.youtube.com/watch?v=YGHw1LSzd-E)
 4. [Gama tutorial PRIMA 2013](https://www.youtube.com/watch?v=t4M8lxbA-LI)
 
-## User's videos - [Srirama Bhamidipati](https://www.youtube.com/@SriramaBhamidipati/featured)
+### User's videos - [Srirama Bhamidipati](https://www.youtube.com/@SriramaBhamidipati/featured)
 1. [Agent Based Modeling with GAMA Platform](https://www.youtube.com/watch?v=MFjS1vO3PJc)
 2. [Day 1- Part 1- Agent Based Modeling with GAMA Platform (updated July 2020)](https://www.youtube.com/watch?v=-G-Rq7OSUdc)
 3. [Agent Based Modeling with GAMA Platform (Day2: Guest Prof Arend Ligtenberg)](https://www.youtube.com/watch?v=RJ4rdSE47Qo)
