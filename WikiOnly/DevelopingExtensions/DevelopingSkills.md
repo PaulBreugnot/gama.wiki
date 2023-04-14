@@ -14,7 +14,7 @@
          <img width="385" alt="Annotation 2023-04-14 063846_createNewPackage" src="https://user-images.githubusercontent.com/4437331/231943146-e04f9802-26e6-4c1c-919a-e80c9783e1fa.png">
       <br>
   
-   3. In the New Java Package dialog, set the Name to 'Skill'. 
+   3. In the New Java Package dialog, set the Name to 'skills'. 
        
       <br>
          <img width="613" alt="Annotation 2023-04-14 065228_genPackageSkillAnnotation" src="https://user-images.githubusercontent.com/4437331/231970949-4908137c-60e6-4412-9c70-2518bae168d2.png">
