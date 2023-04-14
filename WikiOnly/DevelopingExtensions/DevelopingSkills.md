@@ -46,10 +46,9 @@
       <br>
 
       
-3. Defining the skill class 
-   1. Using Annotation to define class as skill 
-      1. We need to tell gama that this class will be used as skill. To do that we will use annotation.
+## Using Annotations to define class as a skill
 
+   1. We need to tell gama that this class will be used as skill. To do that we will use annotation.
 
 ### @skill
 This annotations Allows to define a new skill (class grouping variables and actions that can be used by agents).
