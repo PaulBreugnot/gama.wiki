@@ -46,18 +46,18 @@
       <br>
 
       
-3. Using Annotation to define class as skill
- 
-   1. We need to tell gama that this class will be used as skill. To do that we will use annotation.
+3. Defining the skill class 
+   1. Using Annotation to define class as skill 
+      1. We need to tell gama that this class will be used as skill. To do that we will use annotation.
 
-### @skill
-This annotations Allows to define a new skill (class grouping variables and actions that can be used by agents).
+            ### @skill
+            This annotations Allows to define a new skill (class grouping variables and actions that can be used by agents).
 
-This annotation contains:
-   * **name** (String): _a String representing the skill name in GAML (must be unique throughout GAML)_.
-   * **attach\_to** (set of strings): _an array of species names to which the skill will be automatically added (complements the "skills" parameter of species)_.
-   * **internal** (boolean, false by default): _return whether this skill is for internal use only_.
-   * **doc** (set of @doc, empty by default): _the documentation associated to the skill_.
+            This annotation contains:
+               * **name** (String): _a String representing the skill name in GAML (must be unique throughout GAML)_.
+               * **attach\_to** (set of strings): _an array of species names to which the skill will be automatically added (complements the "skills" parameter of species)_.
+               * **internal** (boolean, false by default): _return whether this skill is for internal use only_.
+               * **doc** (set of @doc, empty by default): _the documentation associated to the skill_.
 
 
 Note: GAMA annotations are classes defined into the `msi.gama.precompiler.GamlAnnotations` class.
