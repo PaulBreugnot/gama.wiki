@@ -1,6 +1,6 @@
 1. Toy Models
    1. Ants (Foraging and Sorting)
-      1. [Ants Foraging.gaml](AntsForaging.gaml)
+      1. [Ants Foraging.gaml](AntsForaging.gaml), 3 experiments
    2. Art
       1. [Trees and Seasons](TreesAndSeasons), 3 experiments
    3. Epidemiology
