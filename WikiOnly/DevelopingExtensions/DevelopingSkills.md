@@ -91,7 +91,7 @@ We have now defined that our current class is a skill that can be used in GAMA.
 
 To use our plugin in gaml model, we have to create a species using the skill:
 
-```
+```java
 species tutorialSpecies skills:[FirstSkill]
 {
 }
@@ -129,7 +129,7 @@ Now that we have defined the names of our variables, we need to declare them in 
 
 Here is how to declare the variables:
 
-```
+```java
 @vars({
   @variable(name = IKeyword.FIRST_VARIABLE, type = IType.INT, init = "1"),
   @variable(name = IKeyword.SECOND_VARIABLE, type = IType.FLOAT, init = "1.0")
@@ -152,7 +152,7 @@ This annotation contains:
   * **value** (String): the name of the variable for which the annotated method is to be considered as a setter.
 
 
-```
+```java
 @getter(IKeyword.FIRST_VARIABLE)
 public int getFirstVariable(final IAgent agent) {
     return (int) agent.getAttribute(IKeyword.FIRST_VARIABLE);
@@ -176,7 +176,7 @@ public void setFirstVariable(final IAgent agent, final double value) {
 ```
 
 At this point we can use the variable defined directly in our agent :
-```
+```java
 species tutorialSpecies skills:[FirstSkill]
 {
 	init
@@ -219,7 +219,7 @@ This annotation contains:
 Here is an example of an empty action for our skill (dont forget to define every keywords like ```IKeyword.NUMBER_TO_ADD``` in the IKeyword class):
 
 
-```
+```java
 @action(name = "add", 
 		args = {
 			@arg(name = IKeyword.NUMBER_TO_ADD, type = IType.INT, optional = false)})
@@ -245,7 +245,7 @@ Developers should notice that:
 
 Here is the complete action code :
 
-```
+```java
 @action(name = "add", 
 		args = {
 			@arg(name = IKeyword.NUMBER_TO_ADD, type = IType.INT, optional = false)})
@@ -263,7 +263,7 @@ public int add(final IScope scope)
 
 It is called in GAMA models with:
 
-```
+```java
 species tutorialSpecies skills:[FirstSkill]
 {
 	init
@@ -359,7 +359,7 @@ public class FirstSkill extends Skill
 ## Complete gaml model
 
 
-```
+```java
 /**
 * Name: FirstSkill
 * First skill tutorial. 
