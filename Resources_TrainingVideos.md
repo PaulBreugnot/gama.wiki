@@ -30,3 +30,17 @@
 29. [Demonstration of the new GAMA driving skill](https://www.youtube.com/watch?v=9sEXv0qJXzc)
 30. [Gama tutorial PRIMA 2013](https://www.youtube.com/watch?v=t4M8lxbA-LI)
 31. [Gama Platform 1.6 Trailer. Agent-based simulation platform](https://www.youtube.com/watch?v=ycbeYxV2B7M)
+
+## User's video - [Srirama Bhamidipati](https://www.youtube.com/@SriramaBhamidipati/featured)
+1. [Agent Based Modeling with GAMA Platform](https://www.youtube.com/watch?v=MFjS1vO3PJc)
+2. [Day 1- Part 1- Agent Based Modeling with GAMA Platform (updated July 2020)](https://www.youtube.com/watch?v=-G-Rq7OSUdc)
+3. [Agent Based Modeling with GAMA Platform (Day2: Guest Prof Arend Ligtenberg)](https://www.youtube.com/watch?v=RJ4rdSE47Qo)
+4. [Agent Based Modeling with GAMA Platform (Scheduler, OSM)](https://www.youtube.com/watch?v=8yESgzlqmsA)
+5. [Agent Based Modeling with GAMA Platform 2](https://www.youtube.com/watch?v=I9D-Vmo63tI)
+6. [Agent Based Modeling with GAMA Platform (charts, MAIA)](https://www.youtube.com/watch?v=71Npr8OZDa8)
+7. [Agent Based Modeling with GAMA Platform, Grid Modelling](https://www.youtube.com/watch?v=oKzdvFS23A4)
+8. [Agent Based Modeling with GAMA Platform, Schelling Model](https://www.youtube.com/watch?v=IZ2sylZdVmQ)
+9. [Agent Based Modeling with GAMA Platform, Schelling Model 2 (You can ask questions in comments July 2020)](https://www.youtube.com/watch?v=Ns8djfpAdXk)
+10. [Agent Based Modeling with GAMA Platform, Schelling, GIS](https://www.youtube.com/watch?v=e0lcJffis2Y)
+11. [Srirama Bhamidipati GAMA Live Stream 1/2](https://www.youtube.com/watch?v=iiDz7C9KI2s)
+
