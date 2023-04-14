@@ -78,8 +78,8 @@
 14. [Diffusion Agent Man](https://www.youtube.com/watch?v=W3IU3__ldFg)
 
 #### User's videos - [Arnaud Grignard](https://www.youtube.com/@arnaudgrignard3785/videos)
-1. [Arnaud Grignard, City Science, Overview](https://www.media.mit.edu/people/agrignar/overview/) by MIT Lab
-2. [#6 Conférence d’Arnaud Grignard « Simulation participative tangible (Septembre 2021)](https://www.youtube.com/watch?v=dNhn0YAqu30)by Labex IMU
+1. [Arnaud Grignard, City Science, Overview](https://www.media.mit.edu/people/agrignar/overview/) 
+2. [#6 Conférence d’Arnaud Grignard « Simulation participative tangible by Labex IMU (Septembre 2021)](https://www.youtube.com/watch?v=dNhn0YAqu30)
 3. [CityScope Champs Elysées - Pavillon de l'Arsenal - PCA-Stream - MIT Media Lab - CityScience](https://www.youtube.com/watch?v=aRjzyOHHgyY)
 4. [A tangible city simulator: CityScope Lyon - MIT Media Lab - CityScience - EUL - Labex IMU - UdL](https://www.youtube.com/watch?v=V5sqsNWRgEI)
 5. [How MIT Builds Cities Using Lego and Augmented Reality | Science of Teams | WIRED](https://www.youtube.com/watch?v=AIuqJWcSKxc)
@@ -96,4 +96,4 @@
 16. [Game it](https://www.youtube.com/watch?v=6nT7gH5PdRY)
 17. [An agent based approach to a multi Employer Housing Market Simulation](https://www.youtube.com/watch?v=Ms6lh36FtK4)
 18. [URBAMobility (Long Version)](https://www.youtube.com/watch?v=iqvK5LcDXwo)
-19. [r_adiohead_10kandOK - Radiohead - Agent Based Visualization - Gama 1.8 - MIT Media Lab](https://www.youtube.com/watch?v=Uzzradxx0qU)
+19. [Radiohead - Agent Based Visualization - Gama 1.8 - MIT Media Lab](https://www.youtube.com/watch?v=Uzzradxx0qU)
