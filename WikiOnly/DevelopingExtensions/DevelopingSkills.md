@@ -1,6 +1,6 @@
 ## Defining the class as a skill
 
-1. In the Project Explorer pane, go to your plugin, and then go to the src folder. 
+1. From the Project Explorer pane, go to your plugin's folder, and then go to the src folder. 
 
    <br>
    
@@ -9,6 +9,13 @@
    <br>
 
 2. Right click on the src folder. Click on New > Package, add the name 'Skills'. Click on Finish.
+
+   <br>
+   
+      <img width="385" alt="Annotation 2023-04-14 063846_createNewPackage" src="https://user-images.githubusercontent.com/4437331/231943146-e04f9802-26e6-4c1c-919a-e80c9783e1fa.png">
+
+   <br>
+   
 
 
 
