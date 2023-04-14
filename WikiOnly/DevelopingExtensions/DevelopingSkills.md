@@ -1,6 +1,7 @@
 ## Defining the class as a skill
 
-1. Create Package name Skills
+1. Create Package
+
    1. From the Project Explorer pane, go to your plugin's folder, and then go to the src folder. 
 
       <br>
@@ -24,11 +25,27 @@
          <img width="506" alt="Annotation 2023-04-14 091112_skillAnnotation" src="https://user-images.githubusercontent.com/4437331/231970435-7f6ff6a4-7ec3-4590-930c-3e596b696da2.png">
       <br>
 
-2. Create class named FirstSkill
+2. Create class in the Package
 
-   1. Create the Java class in this package. Right click on the package -> New -> Class and name it 'FirstSkill'. Click on Finish.
-Now we have an empty Java class.
+   1. In the Project Explorer, go to the folder of the Plugin. We create the Java class in this package. To do this, right click on the package, then click on New, select Class.
 
+      <br>      
+        <img width="355" alt="Annotation 2023-04-14 092415_annotatedSkillClass" src="https://user-images.githubusercontent.com/4437331/231973203-99ac36b3-1d89-4725-86c3-c6892dcd3ba2.png">
+      <br>
+
+   2. Name it 'FirstSkill'. Click on Finish.
+
+     <br>  
+       <img width="569" alt="Annotation 2023-04-14 093211_annotatedClass" src="https://user-images.githubusercontent.com/4437331/231975718-bf8901a6-2726-4ba2-99e9-d2188a04387f.png">
+     <br>
+
+   3. Now we have an empty Java class.
+
+      <br>   
+      <img width="615" alt="Annotation 2023-04-14 093842_annotatedFirstSkillClass" src="https://user-images.githubusercontent.com/4437331/231976890-98735a91-be19-4414-8504-e69e277fd1ef.png">
+      <br>
+
+      
 3. Using Annotation to define class as skill
  
    1. We need to tell gama that this class will be used as skill. To do that we will use annotation.
