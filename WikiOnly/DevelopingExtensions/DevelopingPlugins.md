@@ -1,4 +1,7 @@
-# Developing Plugins
+---
+title:  Developing Plugins
+---
+
 
 
 
@@ -15,46 +18,144 @@ We consider here that the developer version of GAMA has been installed (as detai
 
 Here are detailled steps to create and configure a new GAMA plug-in.
 
-  * File > New > Project > plug-in project
+  
+  * From the Eclipse main menu tab, click on File, then New, then Project, then finally select plug-in project.
+  
+     <br>
+         <img width="317" alt="Annotation 2023-04-14 051051_fileNPP" src="https://user-images.githubusercontent.com/4437331/231932044-e687832c-b826-4363-876b-5858bad7102b.png">
+     <br>
+
   * In the "New plug-in Project" / "Plug-in project" window:
-    * Choose as **name** « name\_of\_the\_plugin » (or anything else)
-    * Check "Use défaut location"
-    * Check "Create a Java Project"
-    * The project should be targeted to run with Eclipse
-    * working set is unchecked
-    * Click on "Next"
+    * Choose as **name** « name\_of\_the\_plugin » (or anything else)*
+       <li>Check "Use defaut location"</li>
+       <li>Check "Create a Java Project"</li>
+       <li>The project should be targeted to run with Eclipse</li>
+       <li>working set is unchecked</li>
+       <li>Click on "Next"</li>
+    </ol>    
+        <br> 
+        <img width="356" alt="Annotation 2023-04-13 1300361_NewPlug_0" src="https://user-images.githubusercontent.com/4437331/231739147-ecf4aeed-9be0-4a90-8fd9-5cf4da55dec2.png">
+        <br>
+
   * In the "New plug-in Project" / "Content" window:
     * Id : could contain the name of your institution and/or your project, e.g. « irit.maelia.gaml.additions »
     * version 1.0.0.qualifier (this latter mention is important if you plan on distributing the plugin on GAMA update site)
-    * Name « Additions to GAML from Maelia project »
+    * Name «This is my First Plugin.»
     * Uncheck "Generate an activator, a Java class that controls the plug-in's life cycle" ,
     * Uncheck "This plug-in will make contributions to the UI"
     * Check "No" when it asks "Would you like to create a rich client application ?"
     * Click on "Next"
+
+         <br>
+         <img width="358" alt="Annotation 2023-04-13 125516_NewPluginProject_1" src="https://user-images.githubusercontent.com/4437331/231737985-01040188-8ff9-4a85-b347-f6ae78d8a14a.png">
+         <br>
+
   * In the "New plug-in Project" / "Templates" window:
     * Uncheck "Create a plug-in using one of the templates"
     * Click on "Finish"
 
+         <br>
+         <img width="352" alt="Annotation 2023-04-13 125838_NewPluginProject_2" src="https://user-images.githubusercontent.com/4437331/231738745-6adda952-2b04-4488-b521-d4731e64c2c6.png">
+         <br>
+
 Your plug-in has been created.
 
   * Edit the file "Manifest.MF":
-    * Overview pane:
-      * check « This plug-in is a singleton »
-    * Dependencies pane:
-      * add (at least minimum) the two plug-ins "msi.gama.core" and "msi.gama.ext" in the "Required Plug-ins". When you click on "Add", a new window will appear without any plug-in. Just write the beginning of the plug-in name in the text field under "Select a plug-in".
-    * Runtime pane:
-      * In exported Packages: nothing (but when you will have implemented new packages in the plug-in you should add them there)
-      * Add in the classpath all the additional libraries (.jar files) used in the project.
-    * Extensions pane:
-      * "Add" "gaml.extension"
-    * Save the file. This should create a "plugin.xml" file.
+       * From the Project Explorer pane, expand your plugin folder.
+       * Click on the META-INF folder.
+       * Click on the MANIFEST.MF file.
 
-  * Select the project and in menu Project > Properties:
-    * Java Compiler  > Annotation Processing: check "Enable project specific settings", then in "Generated Source Directory", change ".apt\_generated" to "gaml",
-    * Java Compiler  > Annotation Processing > Factory path: check "Enable project specific settings", then "Add Jars" and choose "msi.gama.processor/processor/plugins/msi.gama.processor.1.4.0.jar"
-    * Close the menu. It should compile the project and create the `gaml` directory.
-    * Return in the Project > Properties Menu.
-    * In Java Buildpath  > Source, check that the gaml directory has been added. Otherwise click on Add Folder and select the gaml directory
+         <br>
+         <img width="612" alt="Annotation 2023-04-13 171044_manifest_drawoverlays" src="https://user-images.githubusercontent.com/4437331/231804472-1143aaf6-79ae-457e-88be-77d0c440a88a.png">
+         <br> 
+
+    * Click on the Overview tab to open the **Overview pane**:
+      * On the Overview pane, check as shown « This plug-in is a singleton »
+    
+    * Dependencies pane:
+      * Click on the Dependencies tab to open the Dependencies Pane.
+       
+        <br>
+        <img width="651" alt="Annotation 2023-04-13 172748_dependenciesPane" src="https://user-images.githubusercontent.com/4437331/231809312-9feaaa1c-8b85-4a1d-a86c-6f9bd214fef3.png">
+        <br>
+
+      * add (at least minimum) the two plug-ins "msi.gama.core" and "msi.gama.ext" in the "Required Plug-ins". When you click on "Add", a new window will appear without any plug-in. Just write the beginning of the plug-in name in the text field under "Select a plug-in".
+      
+         <br>
+         <img width="614" alt="Annotation 2023-04-13 173511_dependenciesAnnotation" src="https://user-images.githubusercontent.com/4437331/231811258-2a354b27-1e00-43cc-ae4e-e1932e8ca796.png">
+         <br>
+      
+      * Click on the Runtime tab to open the Runtime pane:
+      
+         <br>
+         <img width="611" alt="Annotation 2023-04-13 180418_runtime" src="https://user-images.githubusercontent.com/4437331/231819103-3fda03ba-fcb4-4a76-aba2-0970bbfe9c83.png">
+         <br>
+    
+         * In exported Packages: nothing (but when you will have implemented new packages in the plug-in you should add them there)
+         * Add in the classpath all the additional libraries (.jar files) used in the project.
+         
+       * Click on the Extension tab to open the Extensions pane:
+         
+         <br>
+         <img width="614" alt="Annotation 2023-04-13 183311_extensions" src="https://user-images.githubusercontent.com/4437331/231825988-e1227adf-b81f-43b2-bc9f-0b76da0ba0d4.png">
+         <br>
+
+
+          * Click the Add button and add "gaml.extension"
+       
+     * On the main menu, click on File, then select, Save, to save the file. This should create a "plugin.xml" file.
+
+        <br>
+        <img width="613" alt="Annotation 2023-04-13 183950_pluginXML" src="https://user-images.githubusercontent.com/4437331/231827556-a7ad6ba5-46cf-45b5-acad-5ce58841f815.png">
+        <br>
+
+
+  * In the Project Explorer pane, Select the plugin, right_click, and in the dropdown menu select Properties:
+  * 
+       <br>
+                <img width="258" alt="Annotation 2023-04-13 184528_properties" src="https://user-images.githubusercontent.com/4437331/231829183-4a740f6e-ed95-4bc7-a430-f443f549ff79.png">
+       <br>
+
+
+    * The Properties for myFIrstPlugin dialog opens as shown.
+       
+       <br>
+             <img width="614" alt="Annotation 2023-04-13 190352_annotationProcessing" src="https://user-images.githubusercontent.com/4437331/231832953-1023403f-8795-4e89-82e7-a53c4d5343d1.png">
+       <br>
+    
+    * In the Properties dialog .. Go to Java Compiler, then Annotation Processing: check "Enable project specific settings", then in "Generated Source Directory", change ".apt\_generated" to "gaml",
+
+       <br>
+              <img width="614" alt="Annotation 2023-04-13 191019_agamlAnnotation" src="https://user-images.githubusercontent.com/4437331/231834418-a3a12596-2192-4665-b7d2-181e97d1f2a1.png">
+       <br>
+
+    * Go again to Java Compiler, then Annotation Processing, then Factory path: check "Enable project specific settings", then "Add Jars" and choose "msi.gama.processor/processor/plugins/msi.gama.processor.1.4.0.jar"
+    
+       <br>
+               <img width="611" alt="Annotation 2023-04-13 192132_factoryPath" src="https://user-images.githubusercontent.com/4437331/231836600-da9bdd60-e725-431d-ad07-f3cfc6f14607.png">  
+       <br>
+
+    * Close the menu. Click on Yes in the succeeding dialogs (Annotation settings changed ..). After, this should compile the project and create the `gaml` directory.
+
+        <br>
+              <img width="554" alt="Annotation 2023-04-13 193119_annotationChangeStop" src="https://user-images.githubusercontent.com/4437331/231838985-996868f0-f03a-4827-9ec9-6d348bdcc009.png">
+        <br>
+    
+    * Return to the Properties dialog of your plugin by clicking from the main menu bar, Project, then click on Properties. Go to Java Build Path, click on the Source Tab, and check that the gaml directory has been added. 
+
+        <br>
+            <img width="614" alt="Annotation 2023-04-14 044959_propertiesCheck" src="https://user-images.githubusercontent.com/4437331/231929493-ecd9577f-0bb2-4c68-94ed-0b7fe88f43e9.png">
+        <br>
+       
+    * Otherwise click on Add Folder and select the gaml directory. Right click on the project, then refresh it (F5 or from the File menu -> Refresh)
+       
+        <br>
+             <img width="260" alt="Annotation 2023-04-14 045929_refresh" src="https://user-images.githubusercontent.com/4437331/231931242-72263058-c751-4c46-b523-6e0d12b48fea.png">
+        <br>
+
+
+
+    * Now, there should be a gaml directory. This gaml directory will later contain the package containing GamlAdditions.java, and other related files created after creating classes. If there is no package in the folder, try creating a class, then try to refresh or close the project and reopen it, or clean the projects by going into Project tabs, and clicking on clean.
 
 
 The plug-in is ready to accept any addition to the GAML language, e.g. skills, actions, operators.
@@ -93,6 +194,20 @@ Here are detailled steps to create and configure a new feature.
 
 ## Addition of a feature to the product
 
+To load the plugin into GAMA, go into the project ummisco.gama.product and open gama.product and go into the overview tab, under the section Testing, click Synchronize, go into the contents tab, click on Add, and add the features related to your plugin. Click the Run tab in the main menu bar, click on Run Configuration, then you should have the gama runtime product window open, click on the plugins tab, and check your plugin in the list. Click on Apply. Now your plugin is accessible in GAMA, now we can run the application. Click on Run.
+
+
+**Remark:** To check whether the new plug-in has been taken into account by GAMA, after GAMA launch, it should appear in the Eclipse console in a line beginning by ">> GAMA bundle loaded in ".
+
+If you plan to deploy your plugin to be used by other users from the GAMA community, proceed with the succeeding steps. If not, we can proceed with the creation of skills and types.
+
+
+
+
+
+
+
+
 In the product, e.g. `gama.product` in the `ummisco.gama.product` project:
 
   * Contents pane
@@ -100,7 +215,6 @@ In the product, e.g. `gama.product` in the `ummisco.gama.product` project:
     * In the window select the feature
     * Click on OK.
 
-**Remark:** To check whether the new plug-in has been taken into account by GAMA, after GAMA launch, it should appear in the Eclipse console in a line beginning by ">> GAMA bundle loaded in ".
 
 
 
@@ -139,7 +253,7 @@ b/ Configure pom.xml to recognize the parent pom.xml for Maven builds
 * Tab overview, Parent section, type in:
   * Group id: msi.gama
   * Artifact id: msi.gama.experimental.parent
-  * Version: 1.9.0-SNAPSHOT
+  * Version: 1.7.0-SNAPSHOT
   * Relative path: ../msi.gama.experimental.parent
 * Save
 
@@ -159,7 +273,7 @@ a/ Create new feature
   * Uncheck use default location, type in: `{current git repository}\aaa.bbb.feature.ccc`
   * Feature Version: 1.0.0.qualifier
   * Update Site URL: http://updates.gama-platform.org/experimental
-  * Update Site Name: GAMA 1.9.x Experimental Plugins Update Site
+  * Update Site Name: GAMA 1.7.x Experimental Plugins Update Site
 * Click Next
   * Initialize from the plugin list -> check all plugins needed:
     institution.gama.pluginsName (1.0.0.qualifier)
@@ -181,14 +295,57 @@ c/ Configure `pom.xml` to recognize the parent `pom.xml` for Maven builds
 * Tab overview, Parent section, type in:
   * Group id: msi.gama
   * Artifact id: msi.gama.experimental.parent
-  * Version: 1.9.0-SNAPSHOT
+  * Version: 1.7.0-SNAPSHOT
   * Relative path: ../msi.gama.experimental.parent
 * Save
+
 
 d/ Update maven cache in eclipse (optional)
 It will fix this compilation error "Project configuration is not up-to-date with pom.xml. Select: Maven->Update Project... from the project context menu or use Quick Fix."
 
 * Right click -> Maven -> Update project
+
+
+### Update p2updatesite category.xml (this step will be done automatically by travis, soon)
+Open msi.gama.experimental.p2updatesite
+
+* Tab Managing the Categories -> Add feature -> institution.gama.feature.pluginsName
+
+
+
+## How to make a plug-in available as an extension for the GAMA release (obsolete)
+
+Once the plug-in has been tested in the GAMA SVN version, it can be made available for GAMA release users.
+
+First, the `update_site` should be checked out from the SVN repository:
+
+  * File > New > Other... > SVN > Project from SVN
+  * In Checkout Project from SVN repository
+    * Use existing repository location (it is the same location as for the GAMA code)
+    * Next
+  * In Select resource:
+    * Browse
+      * choose svn > update\_site
+    * Finish
+  * Finish
+
+Now the update\_site project is available in the project list (in Package Explorer).
+The sequel describes how to add a new feature to the update site.
+
+  * Open the `site.xml` file
+  * In update site Map:
+    * Click on Extensions
+    * click on the Add Feature... button
+      * Choose the feature to be added
+      * It should appear in Extensions
+    * Select the added feature and click on the Synchronize... button
+      * Check Synchronize selected features only
+      * Finish
+    * Select the added feature and click on the Build button
+  * All the files and folder of the update\_site project have been modified.
+  * Commit all the modifications on the SVN repository
+    * Richt-click on the project, Team > Update
+    * Richt-click on the project, Team > Commit...
 
 The plug-in is now available as an extension from the GAMA release.
 More details about the update of the GAMA release are available [on the dedicated page](Updating).
