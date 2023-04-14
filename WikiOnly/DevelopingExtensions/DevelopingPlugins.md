@@ -77,16 +77,16 @@ Here are detailed steps to create and configure a new GAMA plug-in.
          <img width="614" alt="Annotation 2023-04-13 173511_dependenciesAnnotation" src="https://user-images.githubusercontent.com/4437331/231811258-2a354b27-1e00-43cc-ae4e-e1932e8ca796.png">
          <br>
       
-      * Click on the Runtime tab to open the Runtime pane:
+      7. Click on the Runtime tab to open the Runtime pane:
       
          <br>
          <img width="611" alt="Annotation 2023-04-13 180418_runtime" src="https://user-images.githubusercontent.com/4437331/231819103-3fda03ba-fcb4-4a76-aba2-0970bbfe9c83.png">
          <br>
     
-         * In exported Packages: nothing (but when you will have implemented new packages in the plug-in you should add them there)
-         * Add in the classpath all the additional libraries (.jar files) used in the project.
+         1. In exported Packages: nothing (but when you will have implemented new packages in the plug-in you should add them there)
+         2. Add in the classpath all the additional libraries (.jar files) used in the project.
          
-       * Click on the Extension tab to open the Extensions pane:
+      8. Click on the Extension tab to open the Extensions pane:
          
          <br>
          <img width="614" alt="Annotation 2023-04-13 183311_extensions" src="https://user-images.githubusercontent.com/4437331/231825988-e1227adf-b81f-43b2-bc9f-0b76da0ba0d4.png">
@@ -95,57 +95,57 @@ Here are detailed steps to create and configure a new GAMA plug-in.
 
           * Click the Add button and add "gaml.extension"
        
-     * On the main menu, click on File, then select, Save, to save the file. This should create a "plugin.xml" file.
+   6. On the main menu, click on File, then select, Save, to save the file. This should create a "plugin.xml" file.
 
         <br>
         <img width="613" alt="Annotation 2023-04-13 183950_pluginXML" src="https://user-images.githubusercontent.com/4437331/231827556-a7ad6ba5-46cf-45b5-acad-5ce58841f815.png">
         <br>
 
 
-  * In the Project Explorer pane, Select the plugin, right_click, and in the dropdown menu select Properties:
-  * 
+   7. In the Project Explorer pane, Select the plugin, right_click, and in the dropdown menu select Properties:
+   
        <br>
                 <img width="258" alt="Annotation 2023-04-13 184528_properties" src="https://user-images.githubusercontent.com/4437331/231829183-4a740f6e-ed95-4bc7-a430-f443f549ff79.png">
        <br>
 
 
-    * The Properties for myFIrstPlugin dialog opens as shown.
+      1. The Properties for myFIrstPlugin dialog opens as shown.
        
        <br>
              <img width="614" alt="Annotation 2023-04-13 190352_annotationProcessing" src="https://user-images.githubusercontent.com/4437331/231832953-1023403f-8795-4e89-82e7-a53c4d5343d1.png">
        <br>
     
-    * In the Properties dialog .. Go to Java Compiler, then Annotation Processing: check "Enable project specific settings", then in "Generated Source Directory", change ".apt\_generated" to "gaml",
+      2. In the Properties dialog .. Go to Java Compiler, then Annotation Processing: check "Enable project specific settings", then in "Generated Source Directory", change ".apt\_generated" to "gaml",
 
        <br>
               <img width="614" alt="Annotation 2023-04-13 191019_agamlAnnotation" src="https://user-images.githubusercontent.com/4437331/231834418-a3a12596-2192-4665-b7d2-181e97d1f2a1.png">
        <br>
 
-    * Go again to Java Compiler, then Annotation Processing, then Factory path: check "Enable project specific settings", then "Add Jars" and choose "msi.gama.processor/processor/plugins/msi.gama.processor.1.4.0.jar"
+       3. Go again to Java Compiler, then Annotation Processing, then Factory path: check "Enable project specific settings", then "Add Jars" and choose "msi.gama.processor/processor/plugins/msi.gama.processor.1.4.0.jar"
     
        <br>
                <img width="611" alt="Annotation 2023-04-13 192132_factoryPath" src="https://user-images.githubusercontent.com/4437331/231836600-da9bdd60-e725-431d-ad07-f3cfc6f14607.png">  
        <br>
 
-    * Close the menu. Click on Yes in the succeeding dialogs (Annotation settings changed ..). After, this should compile the project and create the `gaml` directory.
+       4. Close the menu. Click on Yes in the succeeding dialogs (Annotation settings changed ..). After, this should compile the project and create the `gaml` directory.
 
         <br>
               <img width="554" alt="Annotation 2023-04-13 193119_annotationChangeStop" src="https://user-images.githubusercontent.com/4437331/231838985-996868f0-f03a-4827-9ec9-6d348bdcc009.png">
         <br>
     
-    * Return to the Properties dialog of your plugin by clicking from the main menu bar, Project, then click on Properties. Go to Java Build Path, click on the Source Tab, and check that the gaml directory has been added. 
+   8. Return to the Properties dialog of your plugin by clicking from the main menu bar, Project, then click on Properties. Go to Java Build Path, click on the Source Tab, and check that the gaml directory has been added. 
 
         <br>
             <img width="614" alt="Annotation 2023-04-14 044959_propertiesCheck" src="https://user-images.githubusercontent.com/4437331/231929493-ecd9577f-0bb2-4c68-94ed-0b7fe88f43e9.png">
         <br>
        
-    * Otherwise click on Add Folder and select the gaml directory. Right click on the project, then refresh it (F5 or from the File menu -> Refresh)
+   9. If the gaml folder is not present, click on Add Folder and select the gaml directory. Right click on the project, then refresh it (F5 or from the File menu -> Refresh)
        
         <br>
              <img width="260" alt="Annotation 2023-04-14 045929_refresh" src="https://user-images.githubusercontent.com/4437331/231931242-72263058-c751-4c46-b523-6e0d12b48fea.png">
         <br>
 
-    * Now, there should be a gaml directory. This gaml directory will later contain the package containing GamlAdditions.java, and other related files created after creating classes. If there is no package in the folder, try creating a class, then try to refresh or close the project and reopen it, or clean the projects by going into Project tabs, and clicking on clean.
+   10. Now, there should be a gaml directory. This gaml directory will later contain the package containing GamlAdditions.java, and other related files created after creating classes. If there is no package in the folder, try creating a class, then try to refresh or close the project and reopen it, or clean the projects by going into Project tabs, and clicking on clean.
 
 The plug-in is ready to accept any addition to the GAML language, e.g. skills, actions, operators.
 
