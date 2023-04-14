@@ -115,6 +115,8 @@
 5. [Luneray's flu](LuneraysFlu)
 6. [BDI Agents](BDIAgents)
 
+  2.[Code Examples](CodeExamples)
+
 ## [Developing GAMA](developingGAMA)
 1. [Installing the GIT version](InstallingGitVersion)
 2. [Developing Extensions](DevelopingExtensions)
