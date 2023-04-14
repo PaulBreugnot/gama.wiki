@@ -42,36 +42,36 @@ Here are detailed steps to create and configure a new GAMA plug-in.
          <img width="358" alt="Annotation 2023-04-13 125516_NewPluginProject_1" src="https://user-images.githubusercontent.com/4437331/231737985-01040188-8ff9-4a85-b347-f6ae78d8a14a.png">
          <br>
 
-  * In the "New plug-in Project" / "Templates" window:
-    * Uncheck "Create a plug-in using one of the templates"
-    * Click on "Finish"
+  4. In the "New plug-in Project" / "Templates" window:
+     1. Uncheck "Create a plug-in using one of the templates"
+     2.  Click on "Finish"
 
          <br>
          <img width="352" alt="Annotation 2023-04-13 125838_NewPluginProject_2" src="https://user-images.githubusercontent.com/4437331/231738745-6adda952-2b04-4488-b521-d4731e64c2c6.png">
          <br>
 
-Your plug-in has been created.
+     3. Your plug-in has been created.
 
-  * Edit the file "Manifest.MF":
-       * From the Project Explorer pane, expand your plugin folder.
-       * Click on the META-INF folder.
-       * Click on the MANIFEST.MF file.
+  5. Edit the file "Manifest.MF":
+     1. From the Project Explorer pane, expand your plugin folder.
+     2. Click on the META-INF folder.
+     3. Click on the MANIFEST.MF file.
 
          <br>
          <img width="612" alt="Annotation 2023-04-13 171044_manifest_drawoverlays" src="https://user-images.githubusercontent.com/4437331/231804472-1143aaf6-79ae-457e-88be-77d0c440a88a.png">
          <br> 
 
-    * Click on the Overview tab to open the **Overview pane**:
-      * On the Overview pane, check as shown « This plug-in is a singleton »
+     4. Click on the Overview tab to open the **Overview pane**:
+     5. On the Overview pane, check as shown « This plug-in is a singleton »
     
-    * Dependencies pane:
-      * Click on the Dependencies tab to open the Dependencies Pane.
+     6. Dependencies pane:
+        1. Click on the Dependencies tab to open the Dependencies Pane.
        
         <br>
         <img width="651" alt="Annotation 2023-04-13 172748_dependenciesPane" src="https://user-images.githubusercontent.com/4437331/231809312-9feaaa1c-8b85-4a1d-a86c-6f9bd214fef3.png">
         <br>
 
-      * add (at least minimum) the two plug-ins "msi.gama.core" and "msi.gama.ext" in the "Required Plug-ins". When you click on "Add", a new window will appear without any plug-in. Just write the beginning of the plug-in name in the text field under "Select a plug-in".
+        2. add (at least minimum) the two plug-ins "msi.gama.core" and "msi.gama.ext" in the "Required Plug-ins". When you click on "Add", a new window will appear without any plug-in. Just write the beginning of the plug-in name in the text field under "Select a plug-in".
       
          <br>
          <img width="614" alt="Annotation 2023-04-13 173511_dependenciesAnnotation" src="https://user-images.githubusercontent.com/4437331/231811258-2a354b27-1e00-43cc-ae4e-e1932e8ca796.png">
