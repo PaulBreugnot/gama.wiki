@@ -65,8 +65,8 @@ Here are detailed steps to create and configure a new GAMA plug-in.
      <img width="614" alt="Annotation 2023-04-13 173511_dependenciesAnnotation" src="https://user-images.githubusercontent.com/4437331/231811258-2a354b27-1e00-43cc-ae4e-e1932e8ca796.png">
       
       7. Click on the Runtime tab to open the Runtime pane:
-      
-     <img width="611" alt="Annotation 2023-04-13 180418_runtime" src="https://user-images.githubusercontent.com/4437331/231819103-3fda03ba-fcb4-4a76-aba2-0970bbfe9c83.png">
+
+         <img width="611" alt="Annotation 2023-04-13 180418_runtime" src="https://user-images.githubusercontent.com/4437331/231819103-3fda03ba-fcb4-4a76-aba2-0970bbfe9c83.png">
     
          1. In exported Packages: nothing (but when you will have implemented new packages in the plug-in you should add them there)
          2. Add in the classpath all the additional libraries (.jar files) used in the project.
