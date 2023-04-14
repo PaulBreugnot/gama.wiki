@@ -31,6 +31,12 @@
 30. [Gama tutorial PRIMA 2013](https://www.youtube.com/watch?v=t4M8lxbA-LI)
 31. [Gama Platform 1.6 Trailer. Agent-based simulation platform](https://www.youtube.com/watch?v=ycbeYxV2B7M)
 
+### User's tutorial videos
+1. [Introduction to GAMA tutorial series - by ZEnMo Simulations](https://www.youtube.com/watch?v=Tjnx4nndwhg&list=PLdJRSvmO16YVv22Pki7bLnyRe_xsHJVWZ) 
+2. [GAMA Platform Simulation Multi agent - by TutorielGeo, GIS Center](https://www.youtube.com/watch?v=7Sypddu9RBE) 
+3. [10 Minute tutorial GAMA Platform  - by GAMA Platform](https://www.youtube.com/watch?v=YGHw1LSzd-E)
+4. [Gama tutorial PRIMA 2013](https://www.youtube.com/watch?v=t4M8lxbA-LI)
+
 ## User's videos - [Srirama Bhamidipati](https://www.youtube.com/@SriramaBhamidipati/featured)
 1. [Agent Based Modeling with GAMA Platform](https://www.youtube.com/watch?v=MFjS1vO3PJc)
 2. [Day 1- Part 1- Agent Based Modeling with GAMA Platform (updated July 2020)](https://www.youtube.com/watch?v=-G-Rq7OSUdc)
