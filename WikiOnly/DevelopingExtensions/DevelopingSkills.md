@@ -1,7 +1,17 @@
 ## Defining the class as a skill
 
+1. In the Project Exploper pane, go to your plugin, and then go to the src folder. 
 
-Open the src folder in your plugin. Right click on it. Click on New > Package, add the name 'Skills'. Click on Finish.
+   <br>
+   
+      <img width="266" alt="Annotation 2023-04-14 062743_srcFolder" src="https://user-images.githubusercontent.com/4437331/231942371-9a97121c-b351-40de-a165-6d6ffc5ac8d7.png">
+
+   <br>
+
+2. Right click on the src folder. Click on New > Package, add the name 'Skills'. Click on Finish.
+
+
+
 Create the Java class in this package. Right click on the package -> New -> Class and name it 'FirstSkill'. Click on Finish.
 Now we have an empty Java class. We need to tell gama that this class will be used as skill. To do that we will use annotation.
 
