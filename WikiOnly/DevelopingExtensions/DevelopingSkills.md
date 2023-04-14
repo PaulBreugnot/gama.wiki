@@ -39,7 +39,7 @@
        <img width="569" alt="Annotation 2023-04-14 093211_annotatedClass" src="https://user-images.githubusercontent.com/4437331/231975718-bf8901a6-2726-4ba2-99e9-d2188a04387f.png">
      <br>
 
-   3. Now we have an empty Java class.
+   3. Now we have an empty Java class named FirstSkill. Note as well that the GamlAdditions.java file was also automatically added into the gaml/gaml.additions.myFirstPlugin folder.
 
       <br>   
       <img width="615" alt="Annotation 2023-04-14 093842_annotatedFirstSkillClass" src="https://user-images.githubusercontent.com/4437331/231976890-98735a91-be19-4414-8504-e69e277fd1ef.png">
