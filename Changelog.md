@@ -1,5 +1,5 @@
 # GAMA 1.9.1 is out
-**The GAMA development team is pleased to announce the release of GAMA 1.9. **
+**The GAMA development team is pleased to announce the release of GAMA 1.9**
 
 This version, while maintaining the power, stability, expressiveness and ease of use of GAMA, brings new capabilities and openings to the platform, making it even more intuitive to use by modelers and even more versatile in terms of applications. 
 
