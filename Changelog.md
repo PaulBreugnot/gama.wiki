@@ -31,6 +31,7 @@ We have two new headless modes:
   * Windows 10 and 11, 
   * MacOS Monterey, Ventura 
   * Ubuntu 20.04 and 22.04
+_Note that this version drops the support for 32 bits architectures._
 
 ## Installers & versions
 Gama 1.9.1 comes with a dedicated installer for every platform, so it's easier for newcomers to get it working.
@@ -65,9 +66,6 @@ Integration of new algorithms for computing shortest paths in graphs.
 
 * Allow to easily split or compose the displays 
 * Possibility to define borderless displays
-
-
-_Note that this version drops the support for 32 bits architectures._
 
 ## User interface
 * We integrated a full support for the dark mode on every platform.
