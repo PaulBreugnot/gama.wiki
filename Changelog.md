@@ -1,7 +1,5 @@
 # Major changes from 1.8.1 to 1.9.0
 
-## Population generation
-We can now completely generate a population of agents based on the description of its distribution thanks to the `generate` [statement](Statements#generate).
 
 ## Mobility modelling 
 * Pedestrian Skill: A new plugin has been integrated in GAMA that allows to simulate pedestrian movement. This plugin uses Helbing's social force model as a basis and offers tools to reconstruct paths from an open environment. Example models to illustrate how to use the plugin are provided.
@@ -15,6 +13,9 @@ New variable type (field) to support the management (import and use) of large ra
 * import large mono/multi-band rasters 
 * display large rasters
 
+##Images
+
+* Easier to work with images 
 
 ## Headless
 We have two new headless modes:
@@ -22,11 +23,12 @@ We have two new headless modes:
 * **gama-server** runs an instance of gama-headless that will just wait for commands and execute them live.
 
 ## Installers & versions
-Gama 1.9.0 comes with a dedicated installer for every platform, so it's easier for newcomers to get it working.
-The MacOS version is now signed and we even have a special build for the M1 architecture which dramatically improves the performances.
+Gama 1.9.1 comes with a dedicated installer for every platform, so it's easier for newcomers to get it working.
+The MacOS version is signed and we have a special build for the M1 architecture which dramatically improves the performances.
 
 ## Physics
 
+* Physics plugin has been completely rewritten and allows 
 
 ## Network
 To increase the integration between Gama and other applications we improved a lot the network capabilities:
@@ -34,11 +36,12 @@ To increase the integration between Gama and other applications we improved a lo
 * Adding support for the websocket protocol in the `network` skill
 * General work on the network skill with communication outside of Gama in mind
 
-## Parameters exploration methods 
+## Batch: Parameters exploration methods 
 SOBOL, PSO, Custom
 
 ## Speed improvement
-better use of threads
+* better use of threads
+* faster visualisation
 
 ## Shortest path
 Integration of new algorithms for computing shortest paths in graphs.
@@ -50,15 +53,19 @@ Integration of new algorithms for computing shortest paths in graphs.
 
 ## Layouts
 
-## Environment
-Gama 1.9.0 now works with JDK17 and has been tested with Windows 10 and 11, MacOS Big Sur and Monterey as well as Ubuntu 20.04 and 22.04.
+* Allow to easily split or compose the displays 
+
+## Environments
+
+* Gama 1.9.0 now works with JDK17 and has been tested with Windows 10 and 11, MacOS Monterey, Ventura as well as Ubuntu 20.04 and 22.04.
 This version drops the support for 32 bits architectures.
 
 ## User interface
-We integrated a full support for the dark mode on every platform.
+* We integrated a full support for the dark mode on every platform.
+* Full support of HiDPI 
 
 ## User interaction
-It is now possible to open wizards and dialogs from the GAML code thanks to the [user_confirm](OperatorsSZ#user_confirm), [user_input_dialog](OperatorsSZ#user_input_dialog), [wizard](OperatorsSZ#wizard) and [wizard_page](OperatorsSZ#wizard_page) operators.
+* It is now possible to open wizards and dialogs from the GAML code thanks to the [user_confirm](OperatorsSZ#user_confirm), [user_input_dialog](OperatorsSZ#user_input_dialog), [wizard](OperatorsSZ#wizard) and [wizard_page](OperatorsSZ#wizard_page) operators.
 
 ## Display OpenGL
 Great improvements have been done on the displays and specifically on opengl ones. Keypoints are:
@@ -69,11 +76,16 @@ Great improvements have been done on the displays and specifically on opengl one
 You can now completely manipulate files directly in the gama models with dedicated [`copy_file`](OperatorsBC#copy_file), [`delete_file`](OperatorsDH#delete_file), [`rename_file`](OperatorsNR#rename_file)(which can be used to move a file), [`zip`](OperatorsSZ#zip) and [`unzip`](OperatorsSZ#zip) operators.
 
 ## Bug fixes
-A huge work has been done to make this version more stable and bug free
+* A huge work has been done to make this version more stable and bug free
 
 ## Experiment Reproducibility
 
+* Great effort towards tracking and limiting the use of random generators outside the ones built in GAMA
+* New, faster, more robust and thread-ready Random Number Generators
+
 ## Better IDE
+
+
 
 ## GAML
 
