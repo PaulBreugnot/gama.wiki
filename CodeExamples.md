@@ -21,7 +21,8 @@
    1. Pedestrian Skill
       1. [Complex environment-walk.gaml](pedestrian_complex_environment), 1 experiment
    2. Physics Engine
-      1. [Flow on Terrain.gaml](Flow_on_Terrain), 1 experiment
-      2. [Play Pool.gaml](PlayPool), 1 experiment
+      1. [Eroding Volcano.gaml](Eroding_Volcano), 1 experiment, 3D
+      2. [Flow on Terrain.gaml](Flow_on_Terrain), 1 experiment, 3D
+      3. [Play Pool.gaml](PlayPool), 1 experiment, 3D
        
       
