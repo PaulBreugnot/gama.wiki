@@ -63,9 +63,15 @@ Try out:
 
 ## Experiment
 ### Batch methods
-SOBOL, PSO, Custom
+Batch experiments have been rework to better distinguish simulation exploration and model calibration. On the first hand, modelers should engage in simulation exploration if they want to launch many simulations across the parameter space, better understand the contribution of stochasticity and evaluate the specific contribution of given parameters to output variability. On the other hand, modelers should use calibration methods if they want to find parameters values of the models, so the simulation outputs are as close as possible to desired ones. A detailed description is provided in this [wiki page](https://github.com/gama-platform/gama/wiki/ExplorationMethods).
+
+Try out:
+* A walkthrough of all provided methods to explore, method ``` exploration```, and analyse the sensitivity of your model, including a tool to decide  method ```stochanalyse``` or  method ```sobol``` ([Exploration.gaml](https://github.com/gama-platform/gama/tree/GAMA_1.9.1/msi.gama.models/models/Model%20Exploration/Batch%20Simulation/Exploration.gaml))
+* A walkthrough of minimal way to setup calibration, including the new `PSO` algorithm ([Calibration.gaml](https://github.com/gama-platform/gama/tree/GAMA_1.9.1/msi.gama.models/models/Model%20Exploration/Batch%20Simulation/Calibration.gaml))
+
 ### Headless batch
-* **batch** makes it possible to run a simulation in gama-headless without any external file in a simple command line
+We implement a way to launch Gama `batch` experiment in headless with a simple command line, using the gama-headless.sh bash script with `-batch` option. For more information, see the related ([wiki page](https://github.com/gama-platform/gama/wiki/HeadlessBatch)). 
+
 ### Reproducibility and random number generation
 * Great effort towards tracking and limiting the use of random generators outside the ones built in GAMA
 * Addition of several new random number generators
@@ -162,14 +168,14 @@ The description of all preferences can be found at this [page](https://gama-plat
 #### Flags 
 #### Global or workspace scopes
 
-# Detailed closed issues
+# Bug fixes
 
 You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=created%3A%3E%3D2020-06-10+is%3Aopen). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any issue on github (via the mailing list or internally for example).
 
 # Changes that can impact models
 ### 🔴 Errors 🔴: concepts that cannot be used anymore 
 * `gama.pref_lib_r`, `gama.pref_lib_spatialite`, `gama.pref_optimize_agent_memory`, `gama.pref_display_triangulator` have been removed
-* the `method` statement in `batch` experiments does not exist anymore. See the documentation on `batch`.
+* In experiment, the method statement `exhaustive` and `explicit` does not exist anymore. Use `exploration` instead, see the related documentation on [`batch`](https://github.com/gama-platform/gama/wiki/ExplorationMethods).
 * the `material` type (and the corresponding `material:` facet in `draw:`) does not exist anymore and has not been replaced.
 * the built-in `equation` types (`SIR`, etc.) do not exist anymore and have not been replaced. 
 * `field` cannot be used anymore as a species or variable name. 
