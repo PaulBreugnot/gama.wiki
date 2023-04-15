@@ -41,16 +41,22 @@ Great improvements have been done on the displays and specifically on opengl one
 
 ## User Interface
 ### Support of HiDPI
-### Support of dark mode
+* HiDPI and various "display zooms" are now supported natively. Displays, text and icons scale up and down accordingly. Only issues remaining is that the text and icons can be blurry and pixelised on some configurations (Windows 10, Windows 11 with 150% zoom, etc.)
+### Support of dark mode 
+* Light and dark modes are also now supported out of the box. Preferences allow GAMA to impose its own theme or follow the one defined in the OS. A new syntax highlighting theme for dark mode is accessible from the preferences too.
 
 ## User Interaction
 ### Addition of wizards and dialogs
 * It is now possible to open wizards and dialogs from the GAML code thanks to the [user_confirm](OperatorsSZ#user_confirm), [user_input_dialog](OperatorsSZ#user_input_dialog), [wizard](OperatorsSZ#wizard) and [wizard_page](OperatorsSZ#wizard_page) operators.
 ### Addition of events
-* new events 
-### flag to prevent editing
+* new events can be defined as `display` layers: `#arrow_down`, `#arrow_up`, `#arrow_left`, `#arrow_right`, `#escape`, `#tab`, `#enter`, `#page_up`, `#page_down`
+### Clipboard
+* the clipboard can be written and read using the `copy_to_clipboard(value)` and `copy_from_clipboard(type)` operators
 
 ## Advanced programming usages
+### Additions to GAML
+* `on_change:` facet can be added to attributes and parameters to trigger any behaviour in response to a change of value. Particularly useful for defining interactive parameters.
+* `abort` statement can be defined in any agent (incl. `global` and `experiment`) and executed just before the agent is disposed of. 
 ### `thread` skill
 The new thread skill allows to run actions in a specific thread. In particular, this skill is intended to define the minimal set of behaviours required for agents that are able to run an action in a thread.
 ### File manipulations: `copy`, `zip`, `delete`, `save` improvements
