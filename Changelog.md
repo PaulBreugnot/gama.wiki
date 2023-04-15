@@ -82,21 +82,22 @@ Integration of new algorithms for computing shortest paths in graphs.
 * **gama-server** runs an instance of gama-headless that will just wait for commands and execute them live.
 
 ## OS and computing environments
-GAMA 1.9.0 has been tested with:
-  * Windows 10 and 11, 
+GAMA 1.9.1 has been tested on:
+
+  * Windows 10 and 11 on Intel processors
   * MacOS Monterey, Ventura on Intel & Apple Silicon computers
-  * Ubuntu 20.04 and 22.04
+  * Ubuntu 20.04 and 22.04 on Intel processors
+
 _Note that this version drops the support for 32 bits architectures._
 ### Support of JDK 17+
-* Gama 1.9.0 brings compatibility with JDK17+ 
+* Gama 1.9.1 brings compatibility with JDK17+ and should remain compatible for the following JDK versions.
 ### Support of ARM processors
+A specific version of GAMA is now built for Apple Silicon processors on macOS. Even if no specific version is produced for the ARM version of Windows, reports show that it works well in emulated mode.
 ### New installers for Windows, Mac (brew) and Linux (aur, deb)
 Gama 1.9.1 comes with a dedicated installer for every platform, so it's easier for newcomers to get it working.
-The MacOS version is signed and we have a special build for the M1 architecture which dramatically improves the performances.
+In addition, the macOS version is now fully signed. Linux and macOS users can also benefit from CLI installers.
 ### New versions of native libraries: SWT, JTS, GeoTools, bullet, JOGL, JGraphT
-
-## Models library 
-### Addition of several models
+All the major libraries on which GAMA is relying have been bumped to their latest versions, except GeoTools (version 25) and JGraphT (version 1.5.1).
 
 ## Preferences
 The description of all preferences can be found at this [page](https://gama-platform.org/wiki/next/Preferences).
@@ -160,6 +161,8 @@ You can also check the complete list of the closed issues on the [github reposit
 * the `with_optimizer_type` operator is deprecated and replaced by `with_shortestpath_algorithm`
 
 ## Added models
+The library of models has undergone some changes. Besides making sure all the models compile and run fine under the new version of GAMA, it also brings some new models, which are listed below:
+
 ### Usage of the `pedestrian` skill
 * [miat.gaml.extensions.pedestrian/models/Pedestrian Skill/models/Complex environment - walk.gaml](https://github.com/gama-platform/gama/tree/GAMA_1.9.1/miat.gaml.extensions.pedestrian/models/Pedestrian%20Skill/models/Complex%20environment%20-%20walk.gaml)
 * [miat.gaml.extensions.pedestrian/models/Pedestrian Skill/models/Generate pedestrian paths.gaml](https://github.com/gama-platform/gama/tree/GAMA_1.9.1/miat.gaml.extensions.pedestrian/models/Pedestrian%20Skill/models/Generate%20pedestrian%20paths.gaml)
