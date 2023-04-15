@@ -93,13 +93,19 @@ The MacOS version is signed and we have a special build for the M1 architecture 
 ### Addition of several models
 
 ## Preferences
+The description of all preferences can be found at this [page](https://gama-platform.org/wiki/next/Preferences).
 ### Addition of preferences
+#### Interface
+* **Startup** Remember Gama windows sizes
+* **Startup** Several prompts related to the use of workspaces (2 preferences)
+* **Startup** Setup a model to run at start (3 preferences)
+#### Editors
+* **Edition** More options (3) for automatic typing
+* **Edition** Turns experiment buttons into a drop down list
+* **Syntax** Coloring according to theme
 ### Preferences setting
 #### Flags 
 #### Global or workspace scopes
-
-
-
 
 # Detailed closed issues
 
