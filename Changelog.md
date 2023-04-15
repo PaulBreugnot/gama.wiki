@@ -9,11 +9,15 @@
 The new thread skill allows to run actions in a specific thread. In particular, this skill is intended to define the minimal set of behaviours required for agents that are able to run an action in a thread.
 
 ## Field & Mesh
-New variable type (field) to support the management (import and use) of large raster geographic data. It allows in particular to:
+A new variable type (field) to support the management (import and use) of large raster geographic data. It allows in particular to:
 * import large mono/multi-band rasters 
 * display large rasters
 
-##Images
+## More possibilities of interaction with displays
+
+* new events 
+
+## Images
 
 * Easier to work with images 
 
@@ -28,7 +32,7 @@ The MacOS version is signed and we have a special build for the M1 architecture 
 
 ## Physics
 
-* Physics plugin has been completely rewritten and allows 
+* Physics plugin has been completely rewritten and allows to use native implementations of the bullet library in a redesigned framework (where physical agents can coexist with non-physical ones).
 
 ## Network
 To increase the integration between Gama and other applications we improved a lot the network capabilities:
@@ -54,11 +58,16 @@ Integration of new algorithms for computing shortest paths in graphs.
 ## Layouts
 
 * Allow to easily split or compose the displays 
+* Possibility to define borderless displays
 
 ## Environments
 
-* Gama 1.9.0 now works with JDK17 and has been tested with Windows 10 and 11, MacOS Monterey, Ventura as well as Ubuntu 20.04 and 22.04.
-This version drops the support for 32 bits architectures.
+* Gama 1.9.0 now works with JDK17+ and has been tested with 
+** Windows 10 and 11, 
+** MacOS Monterey, Ventura 
+** Ubuntu 20.04 and 22.04.
+
+_Note that this version drops the support for 32 bits architectures._
 
 ## User interface
 * We integrated a full support for the dark mode on every platform.
