@@ -1,4 +1,8 @@
-1. Toy Models
+1. Modelling
+   1. Spatial Topology
+      1. Agent Movement
+         1. [Continuous Field of Vision.gaml](ContinuousFieldofVision.gaml)
+2. Toy Models
    1. Ants (Foraging and Sorting)
       1. [Ants Foraging.gaml](AntsForaging.gaml), 3 experiments
    2. Art
