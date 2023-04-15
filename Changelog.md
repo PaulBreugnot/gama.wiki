@@ -132,9 +132,7 @@ To increase the integration between Gama and other applications we improved a lo
 * Adding support for the websocket protocol in the `network` skill
 * General work on the network skill with communication outside of Gama in mind
 
-### Databases extension improvements
-
-
+[comment]: <> (### Databases extension improvements - SEE WITH BENOIT)
 
 ### Graph improvements
 
@@ -186,16 +184,34 @@ All the major libraries on which GAMA is relying have been bumped to their lates
 ## Preferences
 The description of all preferences can be found at this [page](https://gama-platform.org/wiki/next/Preferences).
 ### Addition of preferences
-#### Interface
-* **Startup** Remember Gama windows sizes
-* **Startup** Several prompts related to the use of workspaces (2 preferences)
-* **Startup** Setup a model to run at start (3 preferences)
-#### Editors
-* **Edition** More options (3) for automatic typing
-* **Edition** Turns experiment buttons into a drop down list
-* **Syntax** Coloring according to Gama theme (light|dark)
+#### Interface tab
+* _Startup_ Remember Gama windows sizes
+* _Startup_ Several prompts related to the use of workspaces
+* _Startup_ Setup a model to run at start
+#### Editors tab
+* _Edition_ More options (3) for automatic typing
+* _Edition_ Turns experiment buttons into a drop down list
+* _Syntax_ Coloring according to Gama theme (light|dark)
+#### Execution tab
+* (New) _Parameters_ Customize parameter view
+* _Parallelism_ Use all available threads in batch mode
+#### Display tab
+* _Chart preferences_ Choose resolution of charts
+* (Removed) _Advanced_
+* _OpenGL_ Limit the number of frames
+* _OpenGL_ Sensitivity of keyboard/mouse/trackpad
+* _OpenGL_ Ambiant light intensity
+* _OpenGL_ Default camera orientation
+#### Data and Operator
+* _Random Number Generator_ Display RNG in parameter view
+* (Removed) _Optimization_ Many options have been removed to enforce reproducibility
+#### (New) Experimental
+This tab holds experimental preferences that should be use with care
+
 ### Preferences setting
+
 #### Flags 
+
 #### Global or workspace scopes
 
 # Bug fixes
