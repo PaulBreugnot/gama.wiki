@@ -15,6 +15,18 @@ This major release of GAMA contains many new features and fixes, including:
 - **A much more fluid and powerful IDE**, offering support for all the latest technologies, from HiDPI displays to JDK 17 and Apple Silicon processors. 
 - **New and faster display capabilities**, offering more intuitive handling of agents and organisation of display surfaces, making it easier than ever to build interactive simulations, serious games or advanced scientific visualisations.
 
+### Comparison to previous version 
+
+  | Gama 1.8.1 | Gama 1.9.1
+-- | -- | --
+Java and materials support | Java 11 and x86 (intel architecture) | Java 17, x86 and ARM architecture (Silicon architecture)
+Server mode | - | Headless server / connection with python and R
+Model exploration | Exhaustive sampling and calibration | Several new sampling methods (e.g. latinhypercube), sensitivity analysis (e.g. Sobol) and calibration
+Physics modeling | Limited | Extended features native bullet library
+Mobility modeling | Move and driving skills | Move, advanced driving (non normative traffic) and pedestrian (Social force model) skills
+Raster data integration | Grid | Grid, fields and image
+Graph integration | Programmatic with static layout | Import / export to 6 graph file format (e.g. .graphml, .gml) with various dynamic layouts
+
 # Major changes from 1.8.1 to 1.9.1
 
 ***
