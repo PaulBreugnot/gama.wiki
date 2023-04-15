@@ -1,5 +1,7 @@
 ## Defining the class as a skill
 
+In this section we will be creating a class "FirstClass", that is included in a package named "skill". 
+
 1. Create Package
 
    1. From the Project Explorer pane, go to your plugin's folder, and then go to the src folder. 
@@ -14,13 +16,13 @@
          <img width="385" alt="Annotation 2023-04-14 063846_createNewPackage" src="https://user-images.githubusercontent.com/4437331/231943146-e04f9802-26e6-4c1c-919a-e80c9783e1fa.png">
       <br>
   
-   3. In the New Java Package dialog, set the Name to 'skills'. 
+   3. In the New Java Package dialog, set the Name to "skills".  
        
       <br>
          <img width="628" alt="Annotation 2023-04-14 192946_skillsAnnotate" src="https://user-images.githubusercontent.com/4437331/232116038-ba5d71de-bbb9-49fd-bec7-c2e2acb064c6.png">
       <br>
 
-   4. Click on Finish. This will create the package skills.
+   4. Click on Finish. This will create the package "skills".
       <br>
          <img width="620" alt="Annotation 2023-04-14 193406_annotationSkillspackage" src="https://user-images.githubusercontent.com/4437331/232117116-a132c3ab-bd4b-461c-81d4-61bcb1d09d65.png">
       <br>
@@ -50,7 +52,9 @@
       
 ## Using Annotations to define class as a skill
 
-   1. We need to tell gama that this class will be used as skill. To do that we will use annotation in writing the code of the class.
+Annotations are used to link Java methods and classes to GAML language. Note that GAMA annotations are classes defined into the `msi.gama.precompiler.GamlAnnotations` class.
+
+We need to tell GAMA that our class "FirstSkill" will be used as skill. To do that we will use Annotation in writing the code of the class. The annotations for skill is described as follows:
 
 ### @skill
 This annotations Allows to define a new skill (class grouping variables and actions that can be used by agents).
@@ -61,10 +65,7 @@ This annotation contains:
 * **internal** (boolean, false by default): _return whether this skill is for internal use only_.
 * **doc** (set of @doc, empty by default): _the documentation associated to the skill_.
 
-
-Note: GAMA annotations are classes defined into the `msi.gama.precompiler.GamlAnnotations` class.
-
-Just before the class declaration, add this line to indicate that this class is a skill named "FirstSkill"
+    1. Just before the class declaration, add this line to indicate that this class is a skill named "FirstSkill"
  
  `@skill(name = "FirstSkill")`
 
