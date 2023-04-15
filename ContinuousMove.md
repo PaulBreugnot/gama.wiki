@@ -1,3 +1,7 @@
+<img width="960" alt="Annotation 2023-04-14 184314_ContinuousMove" src="https://user-images.githubusercontent.com/4437331/232106501-e451f413-a52f-4585-b065-0b62bdc1cc94.png">
+
+Path: Library models/Toy Models/Evacuation/models/Continuous Move.gaml
+
 ```java
 
 /**
@@ -123,4 +127,3 @@ experiment main type: gui {
 
 ```
 
-<img width="960" alt="Annotation 2023-04-14 184314_ContinuousMove" src="https://user-images.githubusercontent.com/4437331/232106501-e451f413-a52f-4585-b065-0b62bdc1cc94.png">
