@@ -16,7 +16,6 @@
    5. Flood Simulation
       1. [Hydrological Model.gaml](HydrologicaModel), 1 experiment
    6. Segregation (Schelling)
-
       1. [Segregation (Agents).gaml](Segregation_Agents), 1 experiment
 3. Plugin Models
    1. Pedestrian Skill
