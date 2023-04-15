@@ -181,43 +181,6 @@ In addition, the macOS version is now fully signed. Linux and macOS users can al
 ### New versions of native libraries: SWT, JTS, GeoTools, bullet, JOGL, JGraphT
 All the major libraries on which GAMA is relying have been bumped to their latest versions, except GeoTools (version 25) and JGraphT (version 1.5.1).
 
-## Preferences
-The description of all preferences can be found at this [page](https://gama-platform.org/wiki/next/Preferences). A number of new preferences have been added to cover existing or new aspects of the platform. They are summarised below.
-### New preferences
-#### Interface tab
-* _Startup_ Remember Gama windows sizes
-* _Startup_ Several prompts related to the use of workspaces
-* _Startup_ Setup a model to run at start
-#### Editors tab
-* _Edition_ More options (3) for automatic typing
-* _Edition_ Turns experiment buttons into a drop down list
-* _Syntax_ Coloring according to Gama theme (light|dark)
-#### Execution tab
-* (New) _Parameters_ Customize parameter view
-* _Parallelism_ Use all available threads in batch mode
-#### Display tab
-* _Chart preferences_ Choose resolution of charts
-* (Removed) _Advanced_
-* _OpenGL_ Limit the number of frames
-* _OpenGL_ Sensitivity of keyboard/mouse/trackpad
-* _OpenGL_ Ambiant light intensity
-* _OpenGL_ Default camera orientation
-#### Data and Operator
-* _Random Number Generator_ Display RNG in parameter view
-* (Removed) _Optimization_ Many options have been removed to enforce reproducibility
-#### (New) Experimental
-This tab holds experimental preferences that should be use with care
-
-### Setting and sharing preferences
-Gama 1.9.1 brings new options for setting preferences and sharing them among models. 
-#### Passing preferences to GAMA at startup
-Modellers running the headless or gui versions of GAMA can now pass preferences to the executable using arguments (either in the headless script or in the `Gama.ini` file). The syntax is `-Dpref_name=value` (for instance `-Dpref_display_synchronized=true` to synchronise displays, including snapshots of headless GAMA, with the simulation).  
-#### Global or workspace scopes
-The default behaviour of GAMA makes sharing preferences between workspaces and models easy, since they are global to the user account. In some instances, however, it can be necessary to restrict them to a local scope (i.e. a workspace). In that case, launching GAMA with the `-Duse_global_preference_store=false` will make it save its preferences in the current workspace and not globally anymore. 
-
-# Bug fixes
-
-You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=created%3A%3E%3D2020-06-10+is%3Aopen). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any issue on github (via the mailing list or internally for example).
 
 # Changes that can impact models
 ### 🔴 Errors 🔴: concepts that cannot be used anymore 
@@ -260,6 +223,44 @@ You can also check the complete list of the closed issues on the [github reposit
 * `event` now takes a string for its default facet (preferably the defined constants like `#mouse_move`, `#left_arrow`, etc.)
 * `event` + `action:` is deprecated as the definition of the action should directly follow the statement definition
 * the `with_optimizer_type` operator is deprecated and replaced by `with_shortestpath_algorithm`
+
+## New Preferences
+The description of all preferences can be found at this [page](https://gama-platform.org/wiki/next/Preferences). A number of new preferences have been added to cover existing or new aspects of the platform. They are summarised below.
+### New preferences
+#### Interface tab
+* _Startup_ Remember Gama windows sizes
+* _Startup_ Several prompts related to the use of workspaces
+* _Startup_ Setup a model to run at start
+#### Editors tab
+* _Edition_ More options (3) for automatic typing
+* _Edition_ Turns experiment buttons into a drop down list
+* _Syntax_ Coloring according to Gama theme (light|dark)
+#### Execution tab
+* (New) _Parameters_ Customize parameter view
+* _Parallelism_ Use all available threads in batch mode
+#### Display tab
+* _Chart preferences_ Choose resolution of charts
+* (Removed) _Advanced_
+* _OpenGL_ Limit the number of frames
+* _OpenGL_ Sensitivity of keyboard/mouse/trackpad
+* _OpenGL_ Ambiant light intensity
+* _OpenGL_ Default camera orientation
+#### Data and Operator
+* _Random Number Generator_ Display RNG in parameter view
+* (Removed) _Optimization_ Many options have been removed to enforce reproducibility
+#### (New) Experimental
+This tab holds experimental preferences that should be use with care
+
+### Setting and sharing preferences
+Gama 1.9.1 brings new options for setting preferences and sharing them among models. 
+#### Passing preferences to GAMA at startup
+Modellers running the headless or gui versions of GAMA can now pass preferences to the executable using arguments (either in the headless script or in the `Gama.ini` file). The syntax is `-Dpref_name=value` (for instance `-Dpref_display_synchronized=true` to synchronise displays, including snapshots of headless GAMA, with the simulation).  
+#### Global or workspace scopes
+The default behaviour of GAMA makes sharing preferences between workspaces and models easy, since they are global to the user account. In some instances, however, it can be necessary to restrict them to a local scope (i.e. a workspace). In that case, launching GAMA with the `-Duse_global_preference_store=false` will make it save its preferences in the current workspace and not globally anymore. 
+
+# Bug fixes
+
+You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=created%3A%3E%3D2020-06-10+is%3Aopen). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any issue on github (via the mailing list or internally for example).
 
 ## Added models
 The library of models has undergone some changes. Besides making sure all the models compile and run fine under the new version of GAMA, it also brings some new models, which are listed below:
