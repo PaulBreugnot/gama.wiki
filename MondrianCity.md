@@ -1,4 +1,4 @@
-<img width="959" alt="Annotation 2023-04-15 125541_MondrianCity" src="https://user-images.githubusercontent.com/4437331/232210514-d99820bb-15a2-4c1a-b448-66c65d3de3f5.png">
+<img width="959" alt="Annotation 2023-04-15 125541_MondrianCity" src="https://user-images.githubusercontent.com/4437331/232210514-d99820bb-15a2-4c1a-b448-66c65d3de3f5.png"/>
 
 Path: Library models/Toy Models/Evacuation/models/Continuous Move.gaml
 
