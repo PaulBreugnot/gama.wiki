@@ -102,27 +102,42 @@ Great improvements have been done on the displays and specifically on opengl one
 ## User Interaction
 ### Addition of wizards and dialogs
 * It is now possible to open wizards and dialogs from the GAML code thanks to the [user_confirm](OperatorsSZ#user_confirm), [user_input_dialog](OperatorsSZ#user_input_dialog), [wizard](OperatorsSZ#wizard) and [wizard_page](OperatorsSZ#wizard_page) operators.
+
+Try out:
+* How to define a new wizard ([Wizard.gaml](https://github.com/gama-platform/gama/tree/GAMA_1.9.1/msi.gama.models/models/Visualization%20and%20User%20Interaction/User%20Interaction/models/Wizard.gaml))
+* detailed use of the new user_input ([User input.gaml](https://github.com/gama-platform/gama/tree/GAMA_1.9.1/msi.gama.models/models/Visualization%20and%20User%20Interaction/User%20Interaction/models/User%20input.gaml))
+
 ### Addition of events
 * new events can be defined as `display` layers: `#arrow_down`, `#arrow_up`, `#arrow_left`, `#arrow_right`, `#escape`, `#tab`, `#enter`, `#page_up`, `#page_down`
+
 ### Clipboard
 * the clipboard can be written and read using the `copy_to_clipboard(value)` and `copy_from_clipboard(type)` operators
 
 ## Advanced programming usages
+
 ### Additions to GAML
 * `on_change:` facet can be added to attributes and parameters to trigger any behaviour in response to a change of value. Particularly useful for defining interactive parameters.
 * `abort` statement can be defined in any agent (incl. `global` and `experiment`) and executed just before the agent is disposed of. 
+
 ### `thread` skill
 The new thread skill allows to run actions in a specific thread. In particular, this skill is intended to define the minimal set of behaviours required for agents that are able to run an action in a thread.
+
 ### File manipulations: `copy`, `zip`, `delete`, `save` improvements
 * One can now completely manipulate files directly in the gama models with dedicated [`copy_file`](OperatorsBC#copy_file), [`delete_file`](OperatorsDH#delete_file), [`rename_file`](OperatorsNR#rename_file)(which can be used to move a file), [`zip`](OperatorsSZ#zip) and [`unzip`](OperatorsSZ#zip) operators.
 * `save` accepts more file formats and provides a hook for developers to develop `ISaveDelegate`s
+
 ### `network` skill improvements
 To increase the integration between Gama and other applications we improved a lot the network capabilities:
 * The communication with *web-services* is now easier with the possibility to execute post/get/update/delete HTTP requests directly in gaml with extensions of the `send` action of the networking skill, as described in the `HTTP POST.gaml` and `HTTP GET.gaml` of the `Plugin models` library.
 * Adding support for the websocket protocol in the `network` skill
 * General work on the network skill with communication outside of Gama in mind
+
 ### Databases extension improvements
+
+
+
 ### Graph improvements
+
 #### Shortest paths
 Integration of new algorithms for computing shortest paths in graphs.
 * BidirectionalDijkstra: default one - ensure to find the best shortest path - compute one shortest path at a time: https://www.homepages.ucl.ac.uk/~ucahmto/math/2020/05/30/bidirectional-dijkstra.html
@@ -130,10 +145,21 @@ Integration of new algorithms for computing shortest paths in graphs.
 * CHBidirectionalDijkstra: ensure to find the best shortest path - compute one shortest path at a time. Based on precomputations (first call of the algorithm). Implementation of the hierarchical query algorithm based on the bidirectional Dijkstra search. The query algorithm is originally described the article: Robert Geisberger, Peter Sanders, Dominik Schultes, and Daniel Delling. 2008. Contraction hierarchies: faster and simpler hierarchical routing in road networks. In Proceedings of the 7th international conference on Experimental algorithms (WEA'08), Catherine C. McGeoch (Ed.). Springer-Verlag, Berlin, Heidelberg, 319-333
 * TransitNodeRouting: ensure to find the best shortest path - compute one shortest path at a time. Based on precomputations (first call of the algorithm). The algorithm is designed to operate on sparse graphs with low average outdegree. the algorithm is originally described the article: Arz, Julian &amp; Luxen, Dennis &amp; Sanders, Peter. (2013). Transit Node Routing Reconsidered. 7933. 10.1007/978-3-642-38527-8_7.
 #### Input/ouput
+
+You can now load / save your graph into dedicated file format such as .gml, .dot or .gefx to build your graph.
+
+Try out:
+* Load agents from a graph file ([Graph Agents Importation.gaml](https://github.com/gama-platform/gama/tree/GAMA_1.9.1/msi.gama.models/models/Data/Data%20Importation/models/Graph%20Agents%20Importation.gaml)) 
+* Load the entire graph from files ([Graph Importation.gaml](https://github.com/gama-platform/gama/tree/GAMA_1.9.1/msi.gama.models/models/Data/Data%20Importation/models/Graph%20Importation.gaml)) 
+* Save graphs into dedicated files format ([Save Graphs.gaml](https://github.com/gama-platform/gama/tree/GAMA_1.9.1/msi.gama.models/models/Data/Data%20Exportation/models/Save%20Graphs.gaml))
+
 #### Layout
 
+Non spatial graph can be rendered using operators to locate nodes on a circle, as a grid lattice or considering connection as forces.
+
 ## GAMA Server
-* **gama-server** runs an instance of gama-headless that will just wait for commands and execute them live.
+
+**gama-server** runs an instance of gama-headless that will just wait for commands and execute them live. See the corresponding [wiki page](https://github.com/gama-platform/gama/wiki/HeadlessServer) to setup a server instance of Gama.
 
 ## OS and computing environments
 GAMA 1.9.1 has been tested on:
@@ -143,13 +169,17 @@ GAMA 1.9.1 has been tested on:
   * Ubuntu 20.04 and 22.04 on Intel processors
 
 _Note that this version drops the support for 32 bits architectures._
+
 ### Support of JDK 17+
-* Gama 1.9.1 brings compatibility with JDK17+ and should remain compatible for the following JDK versions.
+Gama 1.9.1 brings compatibility with JDK17+ and should remain compatible for the following JDK versions.
+
 ### Support of ARM processors
 A specific version of GAMA is now built for Apple Silicon processors on macOS. Even if no specific version is produced for the ARM version of Windows, reports show that it works well in emulated mode.
+
 ### New installers for Windows, Mac (brew) and Linux (aur, deb)
 Gama 1.9.1 comes with a dedicated installer for every platform, so it's easier for newcomers to get it working.
 In addition, the macOS version is now fully signed. Linux and macOS users can also benefit from CLI installers.
+
 ### New versions of native libraries: SWT, JTS, GeoTools, bullet, JOGL, JGraphT
 All the major libraries on which GAMA is relying have been bumped to their latest versions, except GeoTools (version 25) and JGraphT (version 1.5.1).
 
@@ -163,7 +193,7 @@ The description of all preferences can be found at this [page](https://gama-plat
 #### Editors
 * **Edition** More options (3) for automatic typing
 * **Edition** Turns experiment buttons into a drop down list
-* **Syntax** Coloring according to theme
+* **Syntax** Coloring according to Gama theme (light|dark)
 ### Preferences setting
 #### Flags 
 #### Global or workspace scopes
