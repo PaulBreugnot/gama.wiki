@@ -12,6 +12,7 @@ Model_file = GAMA_folder_with_SDK + r"\samples\predatorPrey\predatorPrey.gaml"
 ExperimentName = "prey_predator"
 XML_file = GAMA_folder_with_SDK + r"\samples\predatorPrey.xml"
 Output_folder = GAMA_folder_with_SDK + r"\samples\predatorPrey"
+# We need to go to the folder of GAMA headless
 os.chdir(GAMA_folder_with_SDK)
 os.system("gama-headless.bat -xml " + ExperimentName + " " + Model_file + " " + XML_file)
 os.system("gama-headless.bat " + XML_file + " "+ Output_folder)
