@@ -109,7 +109,7 @@ The description of all preferences can be found at this [page](https://gama-plat
 
 # Detailed closed issues
 
-You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=+is%3Aclosed+label%3A%22V.+1.8.1%22%2C%22V.+1.9.1%22). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any issue on github (via the mailing list or internally for example).
+You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=created%3A%3E%3D2020-06-10+is%3Aopen). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any issue on github (via the mailing list or internally for example).
 
 # Changes that can impact models
 ### 🔴 Errors 🔴: concepts that cannot be used anymore 
