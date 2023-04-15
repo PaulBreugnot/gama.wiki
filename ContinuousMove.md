@@ -1,6 +1,12 @@
-<img width="960" alt="Annotation 2023-04-14 184314_ContinuousMove" src="https://user-images.githubusercontent.com/4437331/232106501-e451f413-a52f-4585-b065-0b62bdc1cc94.png">
+![Annotation 2023-04-15 141132](https://user-images.githubusercontent.com/4437331/232223246-be336b75-607f-402a-808d-ce6f3d3fec68.png)
+
 
 Path: Library models/Toy Models/Evacuation/models/Continuous Move.gaml
+
+<img width="960" alt="Annotation 2023-04-15 122128_SchellingAgents" src="https://user-images.githubusercontent.com/4437331/232223531-89bc1cc8-f892-4c48-b370-062a85ed52c2.png">
+
+[Annotation 2023-04-15 143112" src="https://user-images.githubusercontent.com/4437331/232223737-58ee9c1f-088e-49d3-b128-2a2287a512a4.png">
+
 
 ```java
 
