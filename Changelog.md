@@ -24,8 +24,8 @@ Server mode | - | Headless server / connection with python and R
 Model exploration | Exhaustive sampling and calibration | Several new sampling methods (e.g. latinhypercube), sensitivity analysis (e.g. Sobol) and calibration
 Physics modeling | Limited | Extended features native bullet library
 Mobility modeling | Move and driving skills | Move, advanced driving (non normative traffic) and pedestrian (Social force model) skills
-Raster data integration | Grid | Grid, fields and image
-Graph integration | Programmatic with static layout | Import / export to 6 graph file format (e.g. .graphml, .gml) with various dynamic layouts
+Raster data integration | Grid (low performance above 500x500) | Grid - fields and image (high performance, no size limitation)
+Graph integration | Programmatic with fixed layout | Import / export to 6 graph file formats (e.g. .graphml, .gml) with various layout rendering
 
 # Major changes from 1.8.1 to 1.9.1
 
