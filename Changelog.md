@@ -1,4 +1,4 @@
-# Major changes from 1.8.1 to 1.9.0
+# Major changes from 1.8.1 to 1.9.1
 
 ## Modelling improvements
 ### `field` type
@@ -19,6 +19,7 @@ SOBOL, PSO, Custom
 ### Headless batch
 * **batch** makes it possible to run a simulation in gama-headless without any external file in a simple command line
 ### Reproducibility and random number generation
+* Great effort towards tracking and limiting the use of random generators outside the ones built in GAMA
 * Addition of several new random number generators
 
 ## Displays
@@ -97,23 +98,7 @@ The MacOS version is signed and we have a special build for the M1 architecture 
 #### Flags 
 #### Global or workspace scopes
 
-## Bug fixes
-* A huge work has been done to make this version more stable and bug free
 
-## Experiment Reproducibility
-
-* Great effort towards tracking and limiting the use of random generators outside the ones built in GAMA
-* New, faster, more robust and thread-ready Random Number Generators
-
-## Better IDE
-
-
-
-## GAML
-
-## File import
-
-## Serialization
 
 
 # Detailed closed issues
@@ -2679,72 +2664,6 @@ You can find here a detailed list of all the commits since 1.8.1 that are neithe
 * [d384e0618](https://github.com/gama-platform/gama/commit/d384e0618) - Database bug fix on the testConnection actions of agentDB species. Update of library model to test all connections
 * [e342f0344](https://github.com/gama-platform/gama/commit/e342f0344) - Addresses [#2997](https://github.com/gama-platform/gama/issues/2997). Please test.
 
-## Deleted models
-
-* msi.gama.headless/ext/unix/samples/predatorPrey/predatorPrey.gaml
-* msi.gama.headless/ext/unix/samples/roadTraffic/models/model7.gaml
-* msi.gama.headless/ext/windows/samples/predatorPrey/predatorPrey.gaml
-* msi.gama.headless/ext/windows/samples/roadTraffic/models/model7.gaml
-* msi.gama.models/models/Data/Database Usage/models/Database/Connection Test.gaml
-* msi.gama.models/models/Data/Database Usage/models/Database/Simple SQLSKILL tests in SQLite.gaml
-* msi.gama.models/models/Data/Database Usage/models/Spatial Database/Agents from Database in MSSQL.gaml
-* msi.gama.models/models/Data/Database Usage/models/Spatial Database/Agents from Database in MySQL.gaml
-* msi.gama.models/models/Data/Database Usage/models/Spatial Database/Agents from Database in PostGIS.gaml
-* msi.gama.models/models/Data/Database Usage/models/Spatial Database/Agents from Database in SQLite.gaml
-* msi.gama.models/models/Data/Database Usage/models/Spatial Database/Agents from Database in SQLite_QGis.gaml
-* msi.gama.models/models/Data/Database Usage/models/Spatial Database/Agents to Database in MSSQL.gaml
-* msi.gama.models/models/Data/Database Usage/models/Spatial Database/Agents to Database in MySQL.gaml
-* msi.gama.models/models/Data/Database Usage/models/Spatial Database/Agents to Database in PostGIS.gaml
-* msi.gama.models/models/Data/Database Usage/models/Spatial Database/Agents to Database in PostGIS2D.gaml
-* msi.gama.models/models/Data/Database Usage/models/Spatial Database/Agents to Database in PostGIS3D.gaml
-* msi.gama.models/models/Data/Database Usage/models/Spatial Database/Agents to Database in SQLite.gaml
-* msi.gama.models/models/Data/Database Usage/models/Spatial Database/Create Spatial Table in MSSQL.gaml
-* msi.gama.models/models/Data/Database Usage/models/Spatial Database/Create Spatial Table in MySQL.gaml
-* msi.gama.models/models/Data/Database Usage/models/Spatial Database/Create Spatial Table in PostGIS.gaml
-* msi.gama.models/models/Data/Database Usage/models/Spatial Database/Create Spatial Table in SQLite.gaml
-* msi.gama.models/models/GAML Syntax/System/Syntax (1.6).gaml
-* msi.gama.models/models/Model Exploration/Batch Simulation/Batch.gaml
-* msi.gama.models/models/Modeling/Specific Operators/Noise Generation.gaml
-* msi.gama.models/models/Toy Models/Art/Mondrian City/models/Mondiran Generator.gaml
-* msi.gama.models/models/Toy Models/Comodels/Plant Growth and Weather/Comodel 0.gaml
-* msi.gama.models/models/Toy Models/Comodels/Plant Growth and Weather/Plant Growth Adapter.gaml
-* msi.gama.models/models/Toy Models/Epidemiology/models/SIR (Built-In).gaml
-* msi.gama.models/models/Toy Models/Segregation (Schelling)/models/Segregation (Google Map).gaml
-* msi.gama.models/models/Toy Models/Traffic/models/Simple Traffic Model.gaml
-* msi.gama.models/models/Visualization and User Interaction/GUI Design/Interactive Elements.gaml
-* msi.gama.models/models/Visualization and User Interaction/Visualization/3D Visualization/models/Camera_Position.gaml
-* msi.gama.models/models/Visualization and User Interaction/Visualization/3D Visualization/models/Moving 3D object.gaml
-* msi.gama.models/models/Visualization and User Interaction/Visualization/3D Visualization/models/Specular effects.gaml
-* simtools.gaml.extensions.physics/models/Physics Engine/models/Perfect Gas.gaml
-* simtools.gaml.extensions.physics/models/Physics Engine/models/Pool.gaml
-* simtools.gaml.extensions.physics/models/Physics Engine/models/Water Tank.gaml
-* simtools.gaml.extensions.traffic/models/Driving Skill/models/Driving skill.gaml
-* ummisco.gama.network/models/Network/2 Available protocols/TCP protocol/TCP Client Example.gaml
-* ummisco.gama.network/models/Network/2 Available protocols/TCP protocol/TCP Server Example .gaml
-* ummisco.gama.product/extraresources/headless/osx/samples/predatorPrey/predatorPrey.gaml
-* ummisco.gama.product/extraresources/headless/osx/samples/roadTraffic/models/model7.gaml
-* ummisco.gama.product/extraresources/headless/unix/samples/predatorPrey/predatorPrey.gaml
-* ummisco.gama.product/extraresources/headless/unix/samples/roadTraffic/models/model7.gaml
-* ummisco.gama.product/extraresources/headless/windows/samples/predatorPrey/predatorPrey.gaml
-* ummisco.gama.product/extraresources/headless/windows/samples/roadTraffic/models/model7.gaml
-* ummisco.gama.serialize/models/Serialization/models/Serialize Operators - Save simulation in file.gaml
-* ummisco.gama.serialize/models/Serialization/models/Serialize Operators - Serialize simulation.gaml
-* ummisco.gama.serialize/models/Serialization/models/test/Test - Create Simu From File - Container types.gaml
-* ummisco.gama.serialize/models/Serialization/models/test/Test - Create Simu From File - Crossreference in agents.gaml
-* ummisco.gama.serialize/models/Serialization/models/test/Test - Create Simu From File - Graph.gaml
-* ummisco.gama.serialize/models/Serialization/models/test/Test - Create Simu from File - Topology - Grid.gaml
-* ummisco.gama.serialize/models/Serialization/models/test/Test - Memorize Experiment - Topology - Graph.gaml
-* ummisco.gama.serialize/models/Serialization/models/test/Test - Memorize Experiment - Topology - Grid.gaml
-* ummisco.gama.serialize/models/Serialization/models/test/Test - Memorize Experiment - keep_seed.gaml
-* ummisco.gaml.extensions.maths/models/Diffusion Statement/models/Anisotropic Diffusion (Simple).gaml
-* ummisco.gaml.extensions.maths/models/Ordinary Differential Equations/models/Built-In Equations.gaml
-* ummisco.gaml.extensions.maths/models/Ordinary Differential Equations/models/Examples/GeneralizedLotkaVolterra.gaml
-* ummisco.gaml.extensions.maths/models/Ordinary Differential Equations/models/For Advanced Users/ContinuousCurves.gaml
-* ummisco.gaml.extensions.maths/models/Ordinary Differential Equations/models/For Advanced Users/SIR (Simple with advanced charts).gaml
-* ummisco.gaml.extensions.maths/models/Ordinary Differential Equations/models/SIR (Simple).gaml
-* ummisco.gaml.extensions.maths/models/Ordinary Differential Equations/models/Technical Details/Solve statement options.gaml
-* ummisco.gaml.extensions.maths/tests/ODE Tests/models/ConsistencyTest.gaml
-* ummisco.gaml.extensions.maths/tests/ODE Tests/models/Split SystemTest.gaml
 
 ## Added models
 
