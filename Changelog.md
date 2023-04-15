@@ -63,9 +63,9 @@ Integration of new algorithms for computing shortest paths in graphs.
 ## Environments
 
 * Gama 1.9.0 now works with JDK17+ and has been tested with 
-** Windows 10 and 11, 
-** MacOS Monterey, Ventura 
-** Ubuntu 20.04 and 22.04.
+ * Windows 10 and 11, 
+ * MacOS Monterey, Ventura 
+ * Ubuntu 20.04 and 22.04.
 
 _Note that this version drops the support for 32 bits architectures._
 
@@ -81,9 +81,9 @@ Great improvements have been done on the displays and specifically on opengl one
 * Lot faster (2 times) on geometries
 * Rendering of large-scale images, grids, fields or matrices using the new `mesh` layer, with several colouring options
 * More flexibility:
-** `camera` statement to specify the dynamic movements of the camera
-** `light` statements to specify the lighting(s) of the scene
-** `rotate` statement to specify the rotation of the full screen
+ * `camera` statement to specify the dynamic movements of the camera
+ * `light` statements to specify the lighting(s) of the scene
+ * `rotate` statement to specify the rotation of the full screen
 * Better and more accurate rendering of texts (with 3D, etc.)
 * Possibility to choose between several predefined cameras, to save cameras, etc.
 
