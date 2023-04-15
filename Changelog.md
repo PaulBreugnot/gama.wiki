@@ -26,6 +26,12 @@ We have two new headless modes:
 * **batch** makes it possible to run a simulation in gama-headless without any external file in a simple command line
 * **gama-server** runs an instance of gama-headless that will just wait for commands and execute them live.
 
+## Environments
+* Gama 1.9.0 brings compatibility with JDK17+ and has been tested with:
+  * Windows 10 and 11, 
+  * MacOS Monterey, Ventura 
+  * Ubuntu 20.04 and 22.04
+
 ## Installers & versions
 Gama 1.9.1 comes with a dedicated installer for every platform, so it's easier for newcomers to get it working.
 The MacOS version is signed and we have a special build for the M1 architecture which dramatically improves the performances.
@@ -60,12 +66,6 @@ Integration of new algorithms for computing shortest paths in graphs.
 * Allow to easily split or compose the displays 
 * Possibility to define borderless displays
 
-## Environments
-
-* Gama 1.9.0 now works with JDK17+ and has been tested with 
-* * Windows 10 and 11, 
-* * MacOS Monterey, Ventura 
-* * Ubuntu 20.04 and 22.04
 
 _Note that this version drops the support for 32 bits architectures._
 
