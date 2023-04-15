@@ -1,3 +1,7 @@
+<img width="960" alt="Annotation 2023-04-14 181339_TreesAndSeasons" src="https://user-images.githubusercontent.com/4437331/232099298-c58976d0-36fc-4ac3-b5f9-147113bd5489.png">
+
+Path: Library models/Toy Models/Art/L-Trees/models/Tree and Seasons.gaml
+
 ```java
 
 /**
@@ -463,4 +467,3 @@ experiment L_Tri type: gui autorun: true {
 
 ```
 
-<img width="960" alt="Annotation 2023-04-14 181339_TreesAndSeasons" src="https://user-images.githubusercontent.com/4437331/232099298-c58976d0-36fc-4ac3-b5f9-147113bd5489.png">
