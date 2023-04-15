@@ -1,15 +1,59 @@
 # Major changes from 1.8.1 to 1.9.0
 
 ## Modelling improvements
-### Field type
-### Image type
-### Pedestrian skill
-### Driving skill
-### Physics addition
+### `field` type
+### `image` type
+### `pedestrian` skill
+### `driving` skill
+### Physics extension overhaul
+
+## Experiment
+### Batch methods
+### Headless batch
+### Reproducibility and random number generation
+
+## Displays
+### OpenGL improvements
+### `mesh` layer
+### `layout` improvements
+
+## User Interface
+### Support of HiDPI
+### Support of dark mode
+
+## User Interaction
+### Addition of wizards
+### Addition of dialogs
+### Addition of events
+### flag to prevent editing
+
+## Advanced programming usages
+### `thread` skill
+### File manipulations: `copy`, `zip`, `delete`, `save` improvements
+### `network` skill improvements
+### Databases extension improvements
+### Graph improvements
+#### Shortest paths
+#### Input/ouput
+#### Layout
+
+## GAMA Server
 
 
+## OS and computing environments
+### Support of JDK 17+
+### Support of ARM processors
+### Installers for Windows, Mac (brew) and Linux (aur, deb)
+### New versions of native libraries: SWT, JTS, GeoTools, bullet, JOGL, JGraphT
 
+## Models library 
+### Addition of several models
 
+## Preferences
+### Addition of preferences
+### Preferences setting
+#### Flags 
+#### Global or workspace scopes
 
 
 ## Mobility modelling 
