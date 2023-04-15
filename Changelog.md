@@ -123,13 +123,13 @@ You can also check the complete list of the closed issues on the [github reposit
 * `load_graph_from_file` has been removed and replaced by the use of the corresponding graph file types (`graphml_file`, etc.)
 * `simplex_generator` has been removed and replaced by `generate_terrain`
 
-### Errors: concepts that need to be written differently
+### <red>Errors</>: concepts that need to be written differently
 * `timeStamp()` in `SQLSKILL` does not exist anymore. Use `machine_time` instead.
 * `dem(...)` operators do not exist anymore. Use a combination of `field` and `mesh` layer to load and draw a digital elevation model
 * `event ['k']` should be rewritten as `event 'k'`.
 * `generate_complete_graph`, `generate_barabasi_albert`, `generate_watts_strogatz`, and `as_distance_graph` now take different arguments. Please refer to their documentation. 
 
-
+### Warnings: 
 
 ## Added models
 
