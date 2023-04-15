@@ -63,9 +63,9 @@ Integration of new algorithms for computing shortest paths in graphs.
 ## Environments
 
 * Gama 1.9.0 now works with JDK17+ and has been tested with 
- * Windows 10 and 11, 
- * MacOS Monterey, Ventura 
- * Ubuntu 20.04 and 22.04.
+* * Windows 10 and 11, 
+* * MacOS Monterey, Ventura 
+* * Ubuntu 20.04 and 22.04
 
 _Note that this version drops the support for 32 bits architectures._
 
