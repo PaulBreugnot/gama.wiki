@@ -2,20 +2,32 @@
 
 ## Modelling improvements
 ### `field` type
+A new variable type (field) to support the management (import and use) of large raster geographic data. It allows in particular to:
+* import large mono/multi-band rasters 
 ### `image` type
+* Easier to work with images 
 ### `pedestrian` skill
+* Pedestrian Skill: A new plugin has been integrated in GAMA that allows to simulate pedestrian movement. This plugin uses Helbing's social force model as a basis and offers tools to reconstruct paths from an open environment. Example models to illustrate how to use the plugin are provided.
 ### `driving` skill
-### Physics extension overhaul
+* New Driving Skill: The driving skill has been completely redesigned in order to offer a more realistic representation of driver behavior (by explicitly using the Intelligent Driver Model and Lane-change Model MOBIL) and by allowing to take into account multi-lane vehicles - this allows for example to simulate mixed traffic composed of motorcycles and cars.
+### Physics extension improvement
+* Physics plugin has been completely rewritten and allows to use native implementations of the bullet library in a redesigned framework (where physical agents can coexist with non-physical ones).
 
 ## Experiment
 ### Batch methods
+SOBOL, PSO, Custom
 ### Headless batch
+* **batch** makes it possible to run a simulation in gama-headless without any external file in a simple command line
 ### Reproducibility and random number generation
 
 ## Displays
 ### OpenGL improvements
+* faster visualisation 
 ### `mesh` layer
+* display large rasters
 ### `layout` improvements
+* Allow to easily split or compose the displays 
+* Possibility to define borderless displays
 
 ## User Interface
 ### Support of HiDPI
@@ -25,25 +37,44 @@
 ### Addition of wizards
 ### Addition of dialogs
 ### Addition of events
+* new events 
 ### flag to prevent editing
 
 ## Advanced programming usages
 ### `thread` skill
+The new thread skill allows to run actions in a specific thread. In particular, this skill is intended to define the minimal set of behaviours required for agents that are able to run an action in a thread.
 ### File manipulations: `copy`, `zip`, `delete`, `save` improvements
 ### `network` skill improvements
+To increase the integration between Gama and other applications we improved a lot the network capabilities:
+* The communication with *web-services* is now easier with the possibility to execute post/get/update/delete HTTP requests directly in gaml with extensions of the `send` action of the networking skill, as described in the `HTTP POST.gaml` and `HTTP GET.gaml` of the `Plugin models` library.
+* Adding support for the websocket protocol in the `network` skill
+* General work on the network skill with communication outside of Gama in mind
 ### Databases extension improvements
 ### Graph improvements
 #### Shortest paths
+Integration of new algorithms for computing shortest paths in graphs.
+* BidirectionalDijkstra: default one - ensure to find the best shortest path - compute one shortest path at a time: https://www.homepages.ucl.ac.uk/~ucahmto/math/2020/05/30/bidirectional-dijkstra.html
+* DeltaStepping: ensure to find the best shortest path - compute one shortest path at a time: The delta-stepping algorithm is described in the paper: U. Meyer, P. Sanders, $\Delta$-stepping: a parallelizable shortest path algorithm, Journal of Algorithms, Volume 49, Issue 1, 2003, Pages 114-152, ISSN 0196-6774
+* CHBidirectionalDijkstra: ensure to find the best shortest path - compute one shortest path at a time. Based on precomputations (first call of the algorithm). Implementation of the hierarchical query algorithm based on the bidirectional Dijkstra search. The query algorithm is originally described the article: Robert Geisberger, Peter Sanders, Dominik Schultes, and Daniel Delling. 2008. Contraction hierarchies: faster and simpler hierarchical routing in road networks. In Proceedings of the 7th international conference on Experimental algorithms (WEA'08), Catherine C. McGeoch (Ed.). Springer-Verlag, Berlin, Heidelberg, 319-333
+* TransitNodeRouting: ensure to find the best shortest path - compute one shortest path at a time. Based on precomputations (first call of the algorithm). The algorithm is designed to operate on sparse graphs with low average outdegree. the algorithm is originally described the article: Arz, Julian &amp; Luxen, Dennis &amp; Sanders, Peter. (2013). Transit Node Routing Reconsidered. 7933. 10.1007/978-3-642-38527-8_7.
 #### Input/ouput
 #### Layout
 
 ## GAMA Server
-
+* **gama-server** runs an instance of gama-headless that will just wait for commands and execute them live.
 
 ## OS and computing environments
+GAMA 1.9.0 has been tested with:
+  * Windows 10 and 11, 
+  * MacOS Monterey, Ventura on Intel & Apple Silicon computers
+  * Ubuntu 20.04 and 22.04
+_Note that this version drops the support for 32 bits architectures._
 ### Support of JDK 17+
+* Gama 1.9.0 brings compatibility with JDK17+ 
 ### Support of ARM processors
-### Installers for Windows, Mac (brew) and Linux (aur, deb)
+### New installers for Windows, Mac (brew) and Linux (aur, deb)
+Gama 1.9.1 comes with a dedicated installer for every platform, so it's easier for newcomers to get it working.
+The MacOS version is signed and we have a special build for the M1 architecture which dramatically improves the performances.
 ### New versions of native libraries: SWT, JTS, GeoTools, bullet, JOGL, JGraphT
 
 ## Models library 
@@ -56,71 +87,6 @@
 #### Global or workspace scopes
 
 
-## Mobility modelling 
-* Pedestrian Skill: A new plugin has been integrated in GAMA that allows to simulate pedestrian movement. This plugin uses Helbing's social force model as a basis and offers tools to reconstruct paths from an open environment. Example models to illustrate how to use the plugin are provided.
-* New Driving Skill: The driving skill has been completely redesigned in order to offer a more realistic representation of driver behavior (by explicitly using the Intelligent Driver Model and Lane-change Model MOBIL) and by allowing to take into account multi-lane vehicles - this allows for example to simulate mixed traffic composed of motorcycles and cars.
-
-## Thread skill
-The new thread skill allows to run actions in a specific thread. In particular, this skill is intended to define the minimal set of behaviours required for agents that are able to run an action in a thread.
-
-## Field & Mesh
-A new variable type (field) to support the management (import and use) of large raster geographic data. It allows in particular to:
-* import large mono/multi-band rasters 
-* display large rasters
-
-## More possibilities of interaction with displays
-
-* new events 
-
-## Images
-
-* Easier to work with images 
-
-## Headless
-We have two new headless modes:
-* **batch** makes it possible to run a simulation in gama-headless without any external file in a simple command line
-* **gama-server** runs an instance of gama-headless that will just wait for commands and execute them live.
-
-## Environments
-* Gama 1.9.0 brings compatibility with JDK17+ and has been tested with:
-  * Windows 10 and 11, 
-  * MacOS Monterey, Ventura 
-  * Ubuntu 20.04 and 22.04
-_Note that this version drops the support for 32 bits architectures._
-
-## Installers & versions
-Gama 1.9.1 comes with a dedicated installer for every platform, so it's easier for newcomers to get it working.
-The MacOS version is signed and we have a special build for the M1 architecture which dramatically improves the performances.
-
-## Physics
-
-* Physics plugin has been completely rewritten and allows to use native implementations of the bullet library in a redesigned framework (where physical agents can coexist with non-physical ones).
-
-## Network
-To increase the integration between Gama and other applications we improved a lot the network capabilities:
-* The communication with *web-services* is now easier with the possibility to execute post/get/update/delete HTTP requests directly in gaml with extensions of the `send` action of the networking skill, as described in the `HTTP POST.gaml` and `HTTP GET.gaml` of the `Plugin models` library.
-* Adding support for the websocket protocol in the `network` skill
-* General work on the network skill with communication outside of Gama in mind
-
-## Batch: Parameters exploration methods 
-SOBOL, PSO, Custom
-
-## Speed improvement
-* better use of threads
-* faster visualisation
-
-## Shortest path
-Integration of new algorithms for computing shortest paths in graphs.
-* BidirectionalDijkstra: default one - ensure to find the best shortest path - compute one shortest path at a time: https://www.homepages.ucl.ac.uk/~ucahmto/math/2020/05/30/bidirectional-dijkstra.html
-* DeltaStepping: ensure to find the best shortest path - compute one shortest path at a time: The delta-stepping algorithm is described in the paper: U. Meyer, P. Sanders, $\Delta$-stepping: a parallelizable shortest path algorithm, Journal of Algorithms, Volume 49, Issue 1, 2003, Pages 114-152, ISSN 0196-6774
-* CHBidirectionalDijkstra: ensure to find the best shortest path - compute one shortest path at a time. Based on precomputations (first call of the algorithm). Implementation of the hierarchical query algorithm based on the bidirectional Dijkstra search. The query algorithm is originally described the article: Robert Geisberger, Peter Sanders, Dominik Schultes, and Daniel Delling. 2008. Contraction hierarchies: faster and simpler hierarchical routing in road networks. In Proceedings of the 7th international conference on Experimental algorithms (WEA'08), Catherine C. McGeoch (Ed.). Springer-Verlag, Berlin, Heidelberg, 319-333
-* TransitNodeRouting: ensure to find the best shortest path - compute one shortest path at a time. Based on precomputations (first call of the algorithm). The algorithm is designed to operate on sparse graphs with low average outdegree. the algorithm is originally described the article: Arz, Julian &amp; Luxen, Dennis &amp; Sanders, Peter. (2013). Transit Node Routing Reconsidered. 7933. 10.1007/978-3-642-38527-8_7.
-	
-
-## Layouts
-
-* Allow to easily split or compose the displays 
-* Possibility to define borderless displays
 
 ## User interface
 * We integrated a full support for the dark mode on every platform.
