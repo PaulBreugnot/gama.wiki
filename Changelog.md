@@ -120,6 +120,833 @@ You can also check the complete list of the closed issues on the [github reposit
 # Detailed commits list
 
 You can find here a detailed list of all the commits since 1.8.1 that are neither merges nor ci-related:
+* [29e5e3c33](https://github.com/gama-platform/gama/commit/29e5e3c33) [HEADLESS] Update wrapper for JDK version
+* [dbe8d7927](https://github.com/gama-platform/gama/commit/dbe8d7927) [MAVEN] Bump compiler plugin/feature version Bump every maven xml config files as well as Java Headers
+* [17b11a40f](https://github.com/gama-platform/gama/commit/17b11a40f) GAMA 1.9 IS OUT!.1
+* [c6467a3ff](https://github.com/gama-platform/gama/commit/c6467a3ff) [PRODUCT] Add empty folder dropins
+* [9ea83f986](https://github.com/gama-platform/gama/commit/9ea83f986) GAMA 1.9 IS OUT!
+* [a7963b048](https://github.com/gama-platform/gama/commit/a7963b048) Add a preferences for the execution  slider #3761
+* [ef1b6659f](https://github.com/gama-platform/gama/commit/ef1b6659f) Should fix #3711 -- icons are a bit smaller, and should not change size
+* [2ff275895](https://github.com/gama-platform/gama/commit/2ff275895) [MODELS] improve description of exhaustive_exploration in model library
+* [b2883eca1](https://github.com/gama-platform/gama/commit/b2883eca1) [BATCH] directly fix#3512 alongs with commit 1d1bf43fa869c079159c68d809bd63d9e4e9037c
+* [cf489e67e](https://github.com/gama-platform/gama/commit/cf489e67e) logarithmic slider (see #3761)
+* [27066ce4a](https://github.com/gama-platform/gama/commit/27066ce4a) An attempt to address #3711 -- please test on the release
+* [a12929942](https://github.com/gama-platform/gama/commit/a12929942) Fixes #3760; fixes #3761. maximum_cycle_duration: new var of experiments
+* [6b4f7221a](https://github.com/gama-platform/gama/commit/6b4f7221a) Enables org.eclipse.equinox.p2.reconciler.dropins in headless
+* [623c09bd9](https://github.com/gama-platform/gama/commit/623c09bd9) [PRODUCT] Fix headless wrapper for macos - Fix #3762
+* [1d1bf43fa](https://github.com/gama-platform/gama/commit/1d1bf43fa) Corrects a problem where the exploration parameters were not displayed
+* [4f25e41bc](https://github.com/gama-platform/gama/commit/4f25e41bc) Fix the fix of the fix
+* [fd65294be](https://github.com/gama-platform/gama/commit/fd65294be) follow up of the follow up
+* [eef8422f2](https://github.com/gama-platform/gama/commit/eef8422f2) Follow up for fix #3758
+* [9934346dc](https://github.com/gama-platform/gama/commit/9934346dc) Fixes #3758
+* [332343724](https://github.com/gama-platform/gama/commit/332343724) [BATCH] strongest criteria for stochanalysis with CV method
+* [a3a0188cc](https://github.com/gama-platform/gama/commit/a3a0188cc) Fixes #3763
+* [8c151dde0](https://github.com/gama-platform/gama/commit/8c151dde0) See #3755. Java2D/image displays have the possibility to draw field/mesh layers
+* [ad8f4644e](https://github.com/gama-platform/gama/commit/ad8f4644e) [BATCH] simplify and clarify the report of stochanalyse exploration method
+* [2f0fd3881](https://github.com/gama-platform/gama/commit/2f0fd3881) [physics plugin]update native dll (linux) to 15.0 (TO TEST)
+* [b3dcf9df2](https://github.com/gama-platform/gama/commit/b3dcf9df2) [physics plugin]update native dll to 15.0 (newer version has api changes)
+* [1c3d9db2a](https://github.com/gama-platform/gama/commit/1c3d9db2a) Fix #3757 (http to https)
+* [9a4ad199d](https://github.com/gama-platform/gama/commit/9a4ad199d) minor changes change include to includes for consistancy
+* [a5d8449ae](https://github.com/gama-platform/gama/commit/a5d8449ae) Solves a problem where simulations would not be stepped if 'pause' was invoked once in the experiment
+* [3236f1267](https://github.com/gama-platform/gama/commit/3236f1267) [PREFS] add warning to the definition of pref_parallel_simulations_all as a workaround for #3741
+* [d593b6264](https://github.com/gama-platform/gama/commit/d593b6264) Fixes #3748 - enables to have one outputManager per simulation in batch
+* [f65e8c505](https://github.com/gama-platform/gama/commit/f65e8c505) fixes #3754 (management of dx,dy in asc files)
+* [a8bed826a](https://github.com/gama-platform/gama/commit/a8bed826a) Close #3753
+* [895638a80](https://github.com/gama-platform/gama/commit/895638a80) Do only take "keep_simulations" facet into account for batch experiments
+* [28161679e](https://github.com/gama-platform/gama/commit/28161679e) [BATCH] add break statement in switch case
+* [9981cc26a](https://github.com/gama-platform/gama/commit/9981cc26a) [BATCH] remove error using uniform sampling in method exploration and error raised when using with facet without a list
+* [fa926deb0](https://github.com/gama-platform/gama/commit/fa926deb0) Again for #3712
+* [f96ac410b](https://github.com/gama-platform/gama/commit/f96ac410b) [GS] Fixes loading of batch experiment
+* [bbc7c862e](https://github.com/gama-platform/gama/commit/bbc7c862e) Corrects a number of problems wrt snapshots on headless displays (image)
+* [2f38cf3ad](https://github.com/gama-platform/gama/commit/2f38cf3ad) Fixes #3720 (by telling Java2D to build the menu "by agents" and not "by layer")
+* [959e41551](https://github.com/gama-platform/gama/commit/959e41551) Small example model for issue #3685
+* [a013f4a16](https://github.com/gama-platform/gama/commit/a013f4a16) Fixes #3744 by adding a real dialog for inputting zoom / lat+lon
+* [e77fbe38b](https://github.com/gama-platform/gama/commit/e77fbe38b) Clean the serialize models to address issue #3732
+* [479dbd55f](https://github.com/gama-platform/gama/commit/479dbd55f) Fixes #3710 (inspect hangs when simulation synchronized)
+* [28438b0c6](https://github.com/gama-platform/gama/commit/28438b0c6) Fixes #3729
+* [4eb867960](https://github.com/gama-platform/gama/commit/4eb867960) Fixes #3716
+* [969b5fd18](https://github.com/gama-platform/gama/commit/969b5fd18) Fixes #3722
+* [4a124aa2c](https://github.com/gama-platform/gama/commit/4a124aa2c) Fixes #3717
+* [06ad565f2](https://github.com/gama-platform/gama/commit/06ad565f2) Fixes #3727
+* [e9343d3a9](https://github.com/gama-platform/gama/commit/e9343d3a9) Addresses #3731 and #3730
+* [188e11edc](https://github.com/gama-platform/gama/commit/188e11edc) Fixes #3737
+* [f8f50256a](https://github.com/gama-platform/gama/commit/f8f50256a) Fixes #3742
+* [3dce7d7ea](https://github.com/gama-platform/gama/commit/3dce7d7ea) fixes #3725 (remove manager in the scheduler)
+* [03b9329b1](https://github.com/gama-platform/gama/commit/03b9329b1) fixes #3739 (multigraph model init)
+* [534dc45d1](https://github.com/gama-platform/gama/commit/534dc45d1) Fixes #3713
+* [8f7163da5](https://github.com/gama-platform/gama/commit/8f7163da5) Attemps to provide a solution to #3712
+* [e2065d27e](https://github.com/gama-platform/gama/commit/e2065d27e) [REMOVE] useless pom in msi.gama.parent and remove reference to genstar
+* [683adcf63](https://github.com/gama-platform/gama/commit/683adcf63) Fixes #3705 by reusing the triangulation drawing from 8e1837a64c2035b0a97a839e0a048cfa6bee96b7
+* [e25556a6e](https://github.com/gama-platform/gama/commit/e25556a6e) [GENSTAR] remove Gen* from Gama 1.9 and move to experimental plugins
+* [8688fc3f8](https://github.com/gama-platform/gama/commit/8688fc3f8) Create grid.png
+* [9df3008c0](https://github.com/gama-platform/gama/commit/9df3008c0) Allows to read the prj file of a world file image: linked to #3707
+* [af29fd690](https://github.com/gama-platform/gama/commit/af29fd690) Fixes a bug where displaying same-size fields with and w/o triangulation would fail
+* [5860f7653](https://github.com/gama-platform/gama/commit/5860f7653) Add type: 3d to a display with mesh, to prevent a warning in the model library models
+* [4dc17b4ac](https://github.com/gama-platform/gama/commit/4dc17b4ac) Update CHANGELOG.md
+* [08b673e40](https://github.com/gama-platform/gama/commit/08b673e40) Update README.md
+* [e6e34b61f](https://github.com/gama-platform/gama/commit/e6e34b61f) Update github-travis.yml
+* [1dc41d3cd](https://github.com/gama-platform/gama/commit/1dc41d3cd) Changes to the name of the product ci docs
+* [fb8395000](https://github.com/gama-platform/gama/commit/fb8395000) [HEADLESS] Fix memory option in wrapper Doesn't return error message 'Int value expected' anymore
+* [76de323a7](https://github.com/gama-platform/gama/commit/76de323a7) [batch] fix issue in reporting
+* [3e9626a95](https://github.com/gama-platform/gama/commit/3e9626a95) Fixes #3579
+* [7dee928b0](https://github.com/gama-platform/gama/commit/7dee928b0) Corrects a mistake in the build path
+* [3aa54f9e1](https://github.com/gama-platform/gama/commit/3aa54f9e1) Includes gama.png icon in the build
+* [0bb2199c8](https://github.com/gama-platform/gama/commit/0bb2199c8) Renames a built-in model to avoid a compilation error
+* [e3fbaa6ce](https://github.com/gama-platform/gama/commit/e3fbaa6ce) Follow-up
+* [597c7ba82](https://github.com/gama-platform/gama/commit/597c7ba82) Fixes #2537. #gama_logo is now available as a constant (500x500 image)
+* [d7a06abba](https://github.com/gama-platform/gama/commit/d7a06abba) Better handles transparency in images in OpenGL
+* [4f91aba53](https://github.com/gama-platform/gama/commit/4f91aba53) [DEBUG] remove verbose DEBUG ON in GeometryUtils
+* [dedfca6cf](https://github.com/gama-platform/gama/commit/dedfca6cf) [batch] remove a NPE due to nil init of facet
+* [2443bc68b](https://github.com/gama-platform/gama/commit/2443bc68b) [batch] remove LHS default sampling in stochastic exploration (multiplicative space exploration)
+* [fefeb753c](https://github.com/gama-platform/gama/commit/fefeb753c) Cf. #3485
+* [75585edf2](https://github.com/gama-platform/gama/commit/75585edf2) Validation of plugins is normally fully functional when enabled (#3468)
+* [be02c6b7f](https://github.com/gama-platform/gama/commit/be02c6b7f) Takes HiDPI into account on Windows for OpenGL regular snapshots
+* [06f5b7499](https://github.com/gama-platform/gama/commit/06f5b7499) Make sure snapshots are created at the specified intervals
+* [30369ed9d](https://github.com/gama-platform/gama/commit/30369ed9d) Various enhancements and bugfixes
+* [e5cc913e7](https://github.com/gama-platform/gama/commit/e5cc913e7) Centralises synchronize/desynchronize on GAMA
+* [4b74bd617](https://github.com/gama-platform/gama/commit/4b74bd617) Uses the direct method on GAMA to synchronize/desynchronize outputs
+* [df87780b6](https://github.com/gama-platform/gama/commit/df87780b6) Makes sure that drawing and updating the chart do not interfere
+* [3c0ddf988](https://github.com/gama-platform/gama/commit/3c0ddf988) Removes a probably useless synchronization within SceneHelper
+* [f6af1b647](https://github.com/gama-platform/gama/commit/f6af1b647) Uses the new DEBUG.WAIT utility
+* [b48d501b5](https://github.com/gama-platform/gama/commit/b48d501b5) Uses the new DEBUG.WAIT utility
+* [67a598fa8](https://github.com/gama-platform/gama/commit/67a598fa8) Removal of useless commented code
+* [7233f0ebb](https://github.com/gama-platform/gama/commit/7233f0ebb) Uses the new DEBUG.WAIT utility
+* [5bb0756b5](https://github.com/gama-platform/gama/commit/5bb0756b5) Uses the new DEBUG.WAIT utility and removes useless commented code
+* [07e0047eb](https://github.com/gama-platform/gama/commit/07e0047eb) Removal of useless commented code
+* [c84db4f8a](https://github.com/gama-platform/gama/commit/c84db4f8a) Addition of a comment
+* [89ef6d69e](https://github.com/gama-platform/gama/commit/89ef6d69e) Uses the new DEBUG.WAIT utility
+* [d2c9cbab6](https://github.com/gama-platform/gama/commit/d2c9cbab6) Uses the new DEBUG.WAIT utility
+* [690eae4af](https://github.com/gama-platform/gama/commit/690eae4af) Adds an utility allowing to let the current thread wait for xx ms
+* [c73fc1478](https://github.com/gama-platform/gama/commit/c73fc1478) For Baptiste : private testing =)
+* [fd3e278af](https://github.com/gama-platform/gama/commit/fd3e278af) Removes the synchronization on outputs in AbstractOutputManager.
+* [51b08ef44](https://github.com/gama-platform/gama/commit/51b08ef44) Revert "[DOC] Fix core documentation generation"
+* [1ccbe9a02](https://github.com/gama-platform/gama/commit/1ccbe9a02) Adds a warning when using 3d displays to only display charts.
+* [5c1913fe8](https://github.com/gama-platform/gama/commit/5c1913fe8) [DOC] Fix core documentation generation + Update constant RELEASE_PRODUCT - Remove each functions gathering plugins (no more used by documentation website + no more set in product file) ci docs
+* [b02b56d26](https://github.com/gama-platform/gama/commit/b02b56d26) follow the light of #3696 for GS
+* [e65468c0b](https://github.com/gama-platform/gama/commit/e65468c0b) Addresses #
+* [6be4f64ba](https://github.com/gama-platform/gama/commit/6be4f64ba) Addresses #3696 -- please test
+* [9e3631f27](https://github.com/gama-platform/gama/commit/9e3631f27) [HEADLESS] Make compilation error more explicit
+* [00971c714](https://github.com/gama-platform/gama/commit/00971c714) Bits of changes regarding the autosave feature and synchronisation
+* [8eda2f142](https://github.com/gama-platform/gama/commit/8eda2f142) Tests for a unique chart in the display and derives the snapshot to it.
+* [9caedae60](https://github.com/gama-platform/gama/commit/9caedae60) Makes ChartOutput getChart() a public method (instead of private)
+* [ea35e349b](https://github.com/gama-platform/gama/commit/ea35e349b) Adds onlyChart() to LayerManager
+* [5d7d47f1c](https://github.com/gama-platform/gama/commit/5d7d47f1c) Better fix of save statement in Manual Snapshot
+* [ebe1a15d5](https://github.com/gama-platform/gama/commit/ebe1a15d5) Fixes save statement in Manual Snapshot
+* [2ea0ebd8f](https://github.com/gama-platform/gama/commit/2ea0ebd8f) [HEADLESS] Gather default JVM value from Gama.ini file Fix #3688
+* [1a8ac58de](https://github.com/gama-platform/gama/commit/1a8ac58de) Adresses #3692, #3691, #3689 -- please test and report.
+* [91805e03f](https://github.com/gama-platform/gama/commit/91805e03f) Fix broken MANIFEST.MF
+* [a3ea67bf3](https://github.com/gama-platform/gama/commit/a3ea67bf3) [SAMPLE HL] Remove broken XML sample for preyPredator
+* [e5facd8b2](https://github.com/gama-platform/gama/commit/e5facd8b2) [SAMPLE HL] Remove broken parameter from RoadTraffic model Setting file variable in XML parameter have broken relative path behavior
+* [d36b4609a](https://github.com/gama-platform/gama/commit/d36b4609a) Update Event Layer.gaml
+* [08929be26](https://github.com/gama-platform/gama/commit/08929be26) Fixes a regression where displaying a matrix<int> would raise an error.
+* [9482dce30](https://github.com/gama-platform/gama/commit/9482dce30) Minor adjustments to ImageOperators (rotate)
+* [d7d8cbca5](https://github.com/gama-platform/gama/commit/d7d8cbca5) Moves SnapshotMaker to u.g.e.image and makes it a global service
+* [c4b482b5a](https://github.com/gama-platform/gama/commit/c4b482b5a) Adds u.g.e.image to the products and pom.xml files of GAMA
+* [5544bc9b2](https://github.com/gama-platform/gama/commit/5544bc9b2) Adding a pom.xml to ummisco.gaml.extensions.image
+* [1663871f9](https://github.com/gama-platform/gama/commit/1663871f9) Adding a feature to wrap ummisco.gaml.extension.image
+* [d44f1ec3a](https://github.com/gama-platform/gama/commit/d44f1ec3a) Adding an info marker if 'format:' is not specified in 'save' (#3684)
+* [a55d32f3b](https://github.com/gama-platform/gama/commit/a55d32f3b) Fixes #3684 by allowing 'save' to create new GamaFiles for saving data
+* [b3af891ee](https://github.com/gama-platform/gama/commit/b3af891ee) [HEADLESS] Fix path sample folder copy Fixing copy-pasting from macos familly
+* [aefc299f7](https://github.com/gama-platform/gama/commit/aefc299f7) windows : Fixes headless script header + installation script improvements
+* [ce50798c3](https://github.com/gama-platform/gama/commit/ce50798c3) Adds format to faulty save statements
+* [289706960](https://github.com/gama-platform/gama/commit/289706960) First commit of 'ummisco.gaml.extensions.image' (cf #1164)
+* [a3577b3a0](https://github.com/gama-platform/gama/commit/a3577b3a0) Improves the documentation of 'matrix_with'
+* [49c38bb91](https://github.com/gama-platform/gama/commit/49c38bb91) Fixes #3683 and removes warnings in the model library
+* [5a23708c9](https://github.com/gama-platform/gama/commit/5a23708c9) Works around a bug in ImageLayer that prevented it to draw some images
+* [46936e617](https://github.com/gama-platform/gama/commit/46936e617) Adds a model to demonstrate the usage of the clipboard
+* [061dff95f](https://github.com/gama-platform/gama/commit/061dff95f) Adds the operator type val <- copy_from_clipboard(type);
+* [2bb6ee491](https://github.com/gama-platform/gama/commit/2bb6ee491) [GS]add debug-info for expr
+* [9cbddd1b8](https://github.com/gama-platform/gama/commit/9cbddd1b8) Allows any element to be passed to texture:
+* [efa7c456f](https://github.com/gama-platform/gama/commit/efa7c456f) Reinstalls the fullscreen mode for OpenGL displays
+* [84098d065](https://github.com/gama-platform/gama/commit/84098d065) Uses 'image_layer' internally (rather than 'image')
+* [c8a039171](https://github.com/gama-platform/gama/commit/c8a039171) Reuses the existing method in GamaIntMatrix (matrix -> image)
+* [a9161d089](https://github.com/gama-platform/gama/commit/a9161d089) Adds the possibility to access the topLevel host from any agent
+* [bf6b164d6](https://github.com/gama-platform/gama/commit/bf6b164d6) Removes ambiguities in the grammar regarding the "image" symbol
+* [c0086d335](https://github.com/gama-platform/gama/commit/c0086d335) [FIX] change exploration model to fit latest commit
+* [5d9e39946](https://github.com/gama-platform/gama/commit/5d9e39946) [batch] clean up internship mess + add row output export to stochanalys exploration method
+* [d6a72a337](https://github.com/gama-platform/gama/commit/d6a72a337) Forgotten model with its #mouse_down event
+* [0a207ead1](https://github.com/gama-platform/gama/commit/0a207ead1) Should provide a solution for #3682
+* [658a0889e](https://github.com/gama-platform/gama/commit/658a0889e) Fixes #1918 and partially #3653.
+* [93a38bec8](https://github.com/gama-platform/gama/commit/93a38bec8) Fixes snake movements
+* [6f47d94ab](https://github.com/gama-platform/gama/commit/6f47d94ab) Makes sure the menuDetect event is correctly sent in OpenGL
+* [d90789350](https://github.com/gama-platform/gama/commit/d90789350) Addresses #3669
+* [24b87c5c6](https://github.com/gama-platform/gama/commit/24b87c5c6) Proxy plugin (WIP) initial commit
+* [98441216b](https://github.com/gama-platform/gama/commit/98441216b) revert files wrong commited
+* [2a9bce71c](https://github.com/gama-platform/gama/commit/2a9bce71c) ci release
+* [0e02a3438](https://github.com/gama-platform/gama/commit/0e02a3438) [GS] add param for secure socket wss
+* [6ef94da8f](https://github.com/gama-platform/gama/commit/6ef94da8f) Improves the robustness of snapshot taking on HiDPI/~HiDPI (cf. #3570)
+* [cb4b68ec3](https://github.com/gama-platform/gama/commit/cb4b68ec3) Make sure core tests are correctly loaded.
+* [b998cef3b](https://github.com/gama-platform/gama/commit/b998cef3b) Experiments a new way of updating overlays (for #3679) - please test
+* [368fc73f8](https://github.com/gama-platform/gama/commit/368fc73f8) [HEADLESS] Update sample and add batch experiment example Also, explain every steps in each README Fix #3663
+* [ca89ff773](https://github.com/gama-platform/gama/commit/ca89ff773) [PRODUCT] Copy same headless samples for each release Easier to maintain and reduce duplicated code in git repo - Related #3663
+* [32c807d4c](https://github.com/gama-platform/gama/commit/32c807d4c) [JDK] Add new headless config for w/ JDK releases
+* [db8556a2f](https://github.com/gama-platform/gama/commit/db8556a2f) Merge pull request #3680 from gama-platform/patch-issue-3657application & folder configuration command
+* [3437502bd](https://github.com/gama-platform/gama/commit/3437502bd) [HEADLESS] Move product to centralized ummisco.gama.product
+* [3a35155fe](https://github.com/gama-platform/gama/commit/3a35155fe) Should normally restore the correct icons for #3677
+* [32c094923](https://github.com/gama-platform/gama/commit/32c094923) Adds DPI settings in windows install script
+* [7f5ed3a33](https://github.com/gama-platform/gama/commit/7f5ed3a33) Moves "Validate All" from "Model" menu to "File" menu
+* [9594fa79e](https://github.com/gama-platform/gama/commit/9594fa79e) Switches to ImageDescriptor for the navigator contents
+* [e9629ce72](https://github.com/gama-platform/gama/commit/e9629ce72) Removes 1.5x & several useless disabled icons
+* [bfe6f89dc](https://github.com/gama-platform/gama/commit/bfe6f89dc) Rationalizes the features' organisation and their branding
+* [6e30942ea](https://github.com/gama-platform/gama/commit/6e30942ea) Adds @2x images to branding plugin
+* [22af53c65](https://github.com/gama-platform/gama/commit/22af53c65) Correctly uses URI & URL and not file access for loading icons
+* [e02d536f9](https://github.com/gama-platform/gama/commit/e02d536f9) Better documents the monitors used at startup
+* [0f37a25db](https://github.com/gama-platform/gama/commit/0f37a25db) Additions for the problems with zooms in Windows
+* [9fdf4f13e](https://github.com/gama-platform/gama/commit/9fdf4f13e) Fixes #3607 and introduces IMeshSmoothProvider
+* [3257e2bd5](https://github.com/gama-platform/gama/commit/3257e2bd5) Adds the possibility to redefine the population factory
+* [e053c5f19](https://github.com/gama-platform/gama/commit/e053c5f19) Moving around of icons to fix pressing issues in 1.9.0 (#3604)
+* [805b6a5be](https://github.com/gama-platform/gama/commit/805b6a5be) fixes #3668
+* [101902416](https://github.com/gama-platform/gama/commit/101902416) Tries to stop the early loading of icons (#3604)
+* [1f952b9fe](https://github.com/gama-platform/gama/commit/1f952b9fe) Revert "Tentative solution for blurry icons in the navigator."
+* [23760b80c](https://github.com/gama-platform/gama/commit/23760b80c) Tentative solution for blurry icons in the navigator.
+* [2cd3d574d](https://github.com/gama-platform/gama/commit/2cd3d574d) Addresses #3667. Likely a sync problem between UI and simulation
+* [7f9c33dd4](https://github.com/gama-platform/gama/commit/7f9c33dd4) Removal of the x2 version of the splash screen. Size reduction also.
+* [1f6596c7b](https://github.com/gama-platform/gama/commit/1f6596c7b) Automate production of the icons spotted in #3604 on Windows.
+* [648d692c2](https://github.com/gama-platform/gama/commit/648d692c2) Correctly pushes the 'build' icons (#3604)
+* [ceb23ab15](https://github.com/gama-platform/gama/commit/ceb23ab15) [UI] Don't ignore icon build folder
+* [9e6e8dfad](https://github.com/gama-platform/gama/commit/9e6e8dfad) Addition of several interfaces for facilitating the extension of GAMA
+* [b503fe801](https://github.com/gama-platform/gama/commit/b503fe801) Make sure that synchronization issues do not affect the output manager
+* [d39024c97](https://github.com/gama-platform/gama/commit/d39024c97) Trying to find a solution for #3604
+* [ba1f1ee05](https://github.com/gama-platform/gama/commit/ba1f1ee05) by taking into account the status of the experiment (batch & headless). Please test if it has the desired behavior.
+* [d61293671](https://github.com/gama-platform/gama/commit/d61293671) Cosmetic changes to CoreConstantsSupplier
+* [da27c50dd](https://github.com/gama-platform/gama/commit/da27c50dd) Removal of GamaMaterial and related items. Not used anymore since long.
+* [08e173dff](https://github.com/gama-platform/gama/commit/08e173dff) Allows plugins to declare constants using the gama.constants extension
+* [e9cba5bef](https://github.com/gama-platform/gama/commit/e9cba5bef) Fixes #3660
+* [28641bf81](https://github.com/gama-platform/gama/commit/28641bf81) [GS] add command to fetch system file
+* [12152aeab](https://github.com/gama-platform/gama/commit/12152aeab) Moves (again) all images / icons to ummisco.gama.ui.shared
+* [54f1e985f](https://github.com/gama-platform/gama/commit/54f1e985f) Adds the type to the 'save' statement
+* [1f8c0a3c6](https://github.com/gama-platform/gama/commit/1f8c0a3c6) Removes unnecessary icon setting in Workbench Window
+* [926a25378](https://github.com/gama-platform/gama/commit/926a25378) ci release
+* [3dc1da995](https://github.com/gama-platform/gama/commit/3dc1da995) Update README.md
+* [d79aba488](https://github.com/gama-platform/gama/commit/d79aba488) [HEADLESS] Set headless product
+* [5bd95c746](https://github.com/gama-platform/gama/commit/5bd95c746) Cont'd
+* [4f2882adb](https://github.com/gama-platform/gama/commit/4f2882adb) Cont'd simplification of the products/application (#3659)
+* [44e27812a](https://github.com/gama-platform/gama/commit/44e27812a) Addition of a comment regarding the location of icons
+* [ebde983ed](https://github.com/gama-platform/gama/commit/ebde983ed) Tries to address (again) #3654
+* [071601740](https://github.com/gama-platform/gama/commit/071601740) Tries to solve the issue exposed in #3634
+* [4b9ed4316](https://github.com/gama-platform/gama/commit/4b9ed4316) Adds log messages to refresh operations
+* [519929283](https://github.com/gama-platform/gama/commit/519929283) Removes org.eclipse.update.configurator from products
+* [51dfb7931](https://github.com/gama-platform/gama/commit/51dfb7931) Provides less burden at startup by computing savers on demand
+* [f5ea807bb](https://github.com/gama-platform/gama/commit/f5ea807bb) Addresses #3654 by updating links towards icons in the product
+* [dc7356aba](https://github.com/gama-platform/gama/commit/dc7356aba) Adds log messages in some critical points
+* [253e84c89](https://github.com/gama-platform/gama/commit/253e84c89) Removes a warning in the models library
+* [4c45caaf1](https://github.com/gama-platform/gama/commit/4c45caaf1) Provides the file types allowed for the save statement.
+* [f48f086c3](https://github.com/gama-platform/gama/commit/f48f086c3) [GS]fix a blank return of expr
+* [3a4522b45](https://github.com/gama-platform/gama/commit/3a4522b45) Finer handling of close ISaveDelegates
+* [11edffb53](https://github.com/gama-platform/gama/commit/11edffb53) Corrections to models/improvement of SaveStatement choice of delegate
+* [d9c06c169](https://github.com/gama-platform/gama/commit/d9c06c169) Fixes an issue where file extensions were not recognized on the web
+* [c5e03c803](https://github.com/gama-platform/gama/commit/c5e03c803) In prevision of #1164 / #2537 and possibly #2038
+* [8869d64a2](https://github.com/gama-platform/gama/commit/8869d64a2) Refactoring DrawStatement (like SaveStatement and CreateStatement)
+* [b53b1c209](https://github.com/gama-platform/gama/commit/b53b1c209) Various enhancements
+* [e22c12c13](https://github.com/gama-platform/gama/commit/e22c12c13) Improves snake model
+* [bdfe6a3d9](https://github.com/gama-platform/gama/commit/bdfe6a3d9) Update Snake.gaml
+* [8a09bc9dc](https://github.com/gama-platform/gama/commit/8a09bc9dc) Update Snake.gaml
+* [d5abd14fc](https://github.com/gama-platform/gama/commit/d5abd14fc) Update README.md
+* [6a8adb08a](https://github.com/gama-platform/gama/commit/6a8adb08a) Brings back the "window" icons to msi.gama.application (see #3654)
+* [c33404f60](https://github.com/gama-platform/gama/commit/c33404f60) add a new model (snake) in the model librarie
+* [6529a581b](https://github.com/gama-platform/gama/commit/6529a581b) Removes the production of GAMA icons from the runtime
+* [42261fe6d](https://github.com/gama-platform/gama/commit/42261fe6d) Skips the production of icons at startup (now only loads them)
+* [2bff63bf6](https://github.com/gama-platform/gama/commit/2bff63bf6) [OSX] Fix headless script for Monterey and previous - Fix #3617
+* [f79c4f3db](https://github.com/gama-platform/gama/commit/f79c4f3db) Eliminates a (harmless) error at startup
+* [005032a6b](https://github.com/gama-platform/gama/commit/005032a6b) Corrects icons with wrong width / height ratios
+* [fa90cde01](https://github.com/gama-platform/gama/commit/fa90cde01) Revises some icons
+* [2318c64b5](https://github.com/gama-platform/gama/commit/2318c64b5) For #3647 -- class GamaIconsProducer with no dependencies towards GAMA
+* [4be83b3d0](https://github.com/gama-platform/gama/commit/4be83b3d0) Update Issue3570.gaml
+* [777d03beb](https://github.com/gama-platform/gama/commit/777d03beb) Adds a model for #3570 + some tags to existing modelsummisco.gama.ui.shared/svg folder It uses eclipse-platform/eclipse.platform.images to generate every svg icons used in GAMA and deploy them in needed places in the repository (this generation is outside the JAVA project source, therefore the batik library isn't needed for that in the project) Doesn't do anything yet as it's a WIP, feel free to trigger it at your will for testing Related #3647
+* [2b4dcaec0](https://github.com/gama-platform/gama/commit/2b4dcaec0) Addresses #3445. Please test.
+* [a01f58a1b](https://github.com/gama-platform/gama/commit/a01f58a1b) Better handling of missing icons
+* [6180bf2da](https://github.com/gama-platform/gama/commit/6180bf2da) Cosmetic changes to the "issues" models
+* [90ade83b7](https://github.com/gama-platform/gama/commit/90ade83b7) Returns a custom missing icon
+* [421715308](https://github.com/gama-platform/gama/commit/421715308) Moves branding icons where they belong and removes some disabled ones
+* [a38f65109](https://github.com/gama-platform/gama/commit/a38f65109) Fixes #3624 with the addition of a small test model
+* [65ddc9a33](https://github.com/gama-platform/gama/commit/65ddc9a33) Reinstalls generated icons: ImgBot seems to have corrupted at least one.
+* [a75279523](https://github.com/gama-platform/gama/commit/a75279523) Reorganizes access to icons and provides faster/re
+* [1c0493e8c](https://github.com/gama-platform/gama/commit/1c0493e8c) Adds the generation and use of disabled icons.
+* [ddb948f08](https://github.com/gama-platform/gama/commit/ddb948f08) Moves window icons in msi.gama.application to ummisco.gama.ui.shared
+* [f24bf9800](https://github.com/gama-platform/gama/commit/f24bf9800) Adds window icons (used in msi.gama.application and products)
+* [74240eea6](https://github.com/gama-platform/gama/commit/74240eea6) Add branding icons + reduces loading time of GAMA when producing icons
+* [08c877d4d](https://github.com/gama-platform/gama/commit/08c877d4d) Removes lots of useless imports
+* [3e837ccb4](https://github.com/gama-platform/gama/commit/3e837ccb4) Removes a useless creation of instance
+* [b3049b1e4](https://github.com/gama-platform/gama/commit/b3049b1e4) Addresses #3583. Please test and report
+* [3a86e3306](https://github.com/gama-platform/gama/commit/3a86e3306) Eliminates a potential NPE
+* [db98d86db](https://github.com/gama-platform/gama/commit/db98d86db) Creates directly a synchronized wrapped map
+* [8f5de4cfb](https://github.com/gama-platform/gama/commit/8f5de4cfb) Removes a warning on unchecked type
+* [933580491](https://github.com/gama-platform/gama/commit/933580491) Removes unused retrieval of facet
+* [9b6c262f2](https://github.com/gama-platform/gama/commit/9b6c262f2) Enlarges the file icons (to 20x20)
+* [50cae1c6f](https://github.com/gama-platform/gama/commit/50cae1c6f) Corrects the size of the view tabs icons
+* [a4492a400](https://github.com/gama-platform/gama/commit/a4492a400) Ligthens the collapse/expand icons
+* [1c89f7a8b](https://github.com/gama-platform/gama/commit/1c89f7a8b) Update .imgbotconfig
+* [17e46f029](https://github.com/gama-platform/gama/commit/17e46f029) Corrects one issue on the "small.collapse" icon
+* [5bf4e077a](https://github.com/gama-platform/gama/commit/5bf4e077a) Corrects some glitches in the overlay icons
+* [ff60de921](https://github.com/gama-platform/gama/commit/ff60de921) Introducing GamaIconsRenderer, able to produce PNG from SVG files
+* [4b497c0f0](https://github.com/gama-platform/gama/commit/4b497c0f0) Commit of the first icons generated from SVG files
+* [6a98b10d3](https://github.com/gama-platform/gama/commit/6a98b10d3) Addition of a (temporary) flag for producing the PNG icons
+* [702ebf7c8](https://github.com/gama-platform/gama/commit/702ebf7c8) Addresses #3649. Please test and report.
+* [22b97234e](https://github.com/gama-platform/gama/commit/22b97234e) Small addition to previous model
+* [c6b831732](https://github.com/gama-platform/gama/commit/c6b831732) Adds one example model about the usage of 'abort'
+* [484330ef8](https://github.com/gama-platform/gama/commit/484330ef8) Corrects a small visual glitch in the 'warning marker' icon
+* [be82106d6](https://github.com/gama-platform/gama/commit/be82106d6) Following previous commit, cleans remaining static vars and annotations
+* [ceae843c8](https://github.com/gama-platform/gama/commit/ceae843c8) Addresses #3641. Please test and report.
+* [7c4fc5572](https://github.com/gama-platform/gama/commit/7c4fc5572) change the boundary file in the download Spatial Data model
+* [8a74b88d4](https://github.com/gama-platform/gama/commit/8a74b88d4) Possible solution for #3646. Please test and report.
+* [57e52c62a](https://github.com/gama-platform/gama/commit/57e52c62a) SVG icons regenerated to specify their best size. Improvements in loading time. Removal of some useless icons.
+* [90a0fdb71](https://github.com/gama-platform/gama/commit/90a0fdb71) fix similar issue with #3639 in gamaserver by forcing the queries in OneShotAction of Simulation Level
+* [506f9eb25](https://github.com/gama-platform/gama/commit/506f9eb25) [PROD] Add saved egit plugin repository and removed wron EasyShell link from runtime
+* [090a814ad](https://github.com/gama-platform/gama/commit/090a814ad) Fixes #3644 and improves waterflow field elevation's presentation
+* [fc1783459](https://github.com/gama-platform/gama/commit/fc1783459) [RELEASE] Remove updating tag action Breaking the legacy process of overwritting/creating new alpha release ci release
+* [17b286ea2](https://github.com/gama-platform/gama/commit/17b286ea2) Provides a solution for #3626. Please test and report
+* [9b83ac152](https://github.com/gama-platform/gama/commit/9b83ac152) Puts in comment possible developments for #3626
+* [165b4460a](https://github.com/gama-platform/gama/commit/165b4460a) Better comment for the previous commit
+* [7cbfb69b7](https://github.com/gama-platform/gama/commit/7cbfb69b7) Tries strategy for problem of non-initialized variables (#3626).
+* [e2a1ced25](https://github.com/gama-platform/gama/commit/e2a1ced25) Add the creation of the received agents in MQTT receive agent model
+* [08ad6d646](https://github.com/gama-platform/gama/commit/08ad6d646) Minor improvments of MQTT Send and Receive models
+* [39b3f7f7b](https://github.com/gama-platform/gama/commit/39b3f7f7b) remove small typo in the stringValue of messages
+* [4f4cf7cb9](https://github.com/gama-platform/gama/commit/4f4cf7cb9) Addition of a small Python script that can be run in a Flask server, that can be used to test the HTTP POST.gaml model
+* [e419223b4](https://github.com/gama-platform/gama/commit/e419223b4) Small syntax simplification in the DB models
+* [6b63ccfee](https://github.com/gama-platform/gama/commit/6b63ccfee) Some cleaning and doc improvment in database models
+* [4f1bceeff](https://github.com/gama-platform/gama/commit/4f1bceeff) Some docs related to PostGIS in the connection model
+* [8ca82f9cc](https://github.com/gama-platform/gama/commit/8ca82f9cc) Removes debugging code
+* [3c8ef528e](https://github.com/gama-platform/gama/commit/3c8ef528e) Removes the 0.5px of margin.
+* [56ea39c1f](https://github.com/gama-platform/gama/commit/56ea39c1f) Avoids NPEs/CMEs when adding an error to the runtime handler
+* [53a239c21](https://github.com/gama-platform/gama/commit/53a239c21) Avoid several NPEs by testing arguments first
+* [b6eaab489](https://github.com/gama-platform/gama/commit/b6eaab489) Synchronizes pop() and push() to avoir CME when creating sub-scopes
+* [b6cbb90ed](https://github.com/gama-platform/gama/commit/b6cbb90ed) Synchronizes outputs to avoir CME when reloading a simulation
+* [4fb83e2ea](https://github.com/gama-platform/gama/commit/4fb83e2ea) First instance of GAMA with dynamic/vector icons (disabled by default)
+* [099431c94](https://github.com/gama-platform/gama/commit/099431c94) Improves some models
+* [ca8798c25](https://github.com/gama-platform/gama/commit/ca8798c25) fixes #3603
+* [3b8e9c14e](https://github.com/gama-platform/gama/commit/3b8e9c14e) Fixes doc and model formatting
+* [5b34daa45](https://github.com/gama-platform/gama/commit/5b34daa45) Improves readability of disabled icons
+* [75c885123](https://github.com/gama-platform/gama/commit/75c885123) Guards against NPEs in retrieving features (cf #3638)
+* [e98c11370](https://github.com/gama-platform/gama/commit/e98c11370) Corrects a logical error (incorrect use of "-" on a field)
+* [edd453b92](https://github.com/gama-platform/gama/commit/edd453b92) Enables reading the alpha component from TIFF files if present.
+* [988728591](https://github.com/gama-platform/gama/commit/988728591) Adds whether a GAML file has errors in available metadata
+* [8787619af](https://github.com/gama-platform/gama/commit/8787619af) Improves exception/error reporting when creating GAML artefacts
+* [570be91a0](https://github.com/gama-platform/gama/commit/570be91a0) Improves error reporting in case of problems at initialisation
+* [84cabd460](https://github.com/gama-platform/gama/commit/84cabd460) Modifies osgi init sequence to rely on Activators rather than services
+* [1d928014a](https://github.com/gama-platform/gama/commit/1d928014a) [SOBOL] add the ability to use categorical (also points and date) parameter in Sobol AS
+* [3cd8da760](https://github.com/gama-platform/gama/commit/3cd8da760) Merge pull request #3637 from gama-platform/clean-travis
+* [573771ea3](https://github.com/gama-platform/gama/commit/573771ea3) [JDK] Bump to latest 17.0.6+10
+* [937a934d2](https://github.com/gama-platform/gama/commit/937a934d2) possible solution for #3635
+* [ac91b7a45](https://github.com/gama-platform/gama/commit/ac91b7a45) A possible solution to #3636
+* [86d57e6ba](https://github.com/gama-platform/gama/commit/86d57e6ba) Adds a "label:" facet to "assert" (cf. #3624).
+* [538d38ac9](https://github.com/gama-platform/gama/commit/538d38ac9) Removes some debugging leftover !
+* [e3849f048](https://github.com/gama-platform/gama/commit/e3849f048) Encapsulates "type", addresses #3627 in verifying if the arg is an id.
+* [65e56198c](https://github.com/gama-platform/gama/commit/65e56198c) Avoid creating empty lists for empty children of a symbol
+* [00b1745cd](https://github.com/gama-platform/gama/commit/00b1745cd) Adds an "id" facet to "arg", to make sure ids are correctly tracked
+* [a0c6aad91](https://github.com/gama-platform/gama/commit/a0c6aad91) Make sure (cf. #3627) that args defined as IDs are correctly labelled
+* [afbbfbd8c](https://github.com/gama-platform/gama/commit/afbbfbd8c) Adds a default method to retrieve an argument w/o specifying its type
+* [66d91ef81](https://github.com/gama-platform/gama/commit/66d91ef81) Fixes typos/doc/models
+* [87b08e73b](https://github.com/gama-platform/gama/commit/87b08e73b) Tries loading the parser without explicit loading of msi.gama.lang.gaml
+* [a8457bde1](https://github.com/gama-platform/gama/commit/a8457bde1) Improves embedded models
+* [37ddbb8f1](https://github.com/gama-platform/gama/commit/37ddbb8f1) Fixes edges name when generating graphs + doc
+* [26760db92](https://github.com/gama-platform/gama/commit/26760db92) Now preloads icons in the UI activator, paving the way for #3604
+* [61e835bc0](https://github.com/gama-platform/gama/commit/61e835bc0) Cleans the loading sequence and its log
+* [16eba8628](https://github.com/gama-platform/gama/commit/16eba8628) Make the parser load after constants (true, false, ..) are created
+* [c3a3d5f12](https://github.com/gama-platform/gama/commit/c3a3d5f12) Addresses #3625 by forcing the parser to load early
+* [3e45964ac](https://github.com/gama-platform/gama/commit/3e45964ac) Uses constants in IGamaIcons rather than strings to specify icons
+* [8b200e30e](https://github.com/gama-platform/gama/commit/8b200e30e) Addresses #3626 -- to be tested.
+* [c56ab25e8](https://github.com/gama-platform/gama/commit/c56ab25e8) Corrects the path to the zoom* icons.
+* [5bd5fb92b](https://github.com/gama-platform/gama/commit/5bd5fb92b) Last reorganisation of the icons, all sorted in different folders now
+* [39f4fc46c](https://github.com/gama-platform/gama/commit/39f4fc46c) Continue reorganising the icons in GAMA.
+* [8fb855ec6](https://github.com/gama-platform/gama/commit/8fb855ec6) Continue working on the reorganisation of icons
+* [7599f3011](https://github.com/gama-platform/gama/commit/7599f3011) Makes the type of experiment a dynamical choice based on annotations
+* [0a81c6279](https://github.com/gama-platform/gama/commit/0a81c6279) First step for the transition to SVG icons
+* [04e6e8aa4](https://github.com/gama-platform/gama/commit/04e6e8aa4) Cleansing code after the commit for #3604
+* [4399fefef](https://github.com/gama-platform/gama/commit/4399fefef) Addresses #3604 -
+* [96da02b7c](https://github.com/gama-platform/gama/commit/96da02b7c) Removes splash.bmp and adds splash.png
+* [c5b4aaecd](https://github.com/gama-platform/gama/commit/c5b4aaecd) Replaces old bmp splash by png version
+* [3d7d209d2](https://github.com/gama-platform/gama/commit/3d7d209d2) Addresses #3622
+* [8e1837a64](https://github.com/gama-platform/gama/commit/8e1837a64) Cleans the definitions of drawing data for grid/mesh
+* [731c18e4b](https://github.com/gama-platform/gama/commit/731c18e4b) Fixes #3621 by providing the correct type to experiment.simulation
+* [ea1a69052](https://github.com/gama-platform/gama/commit/ea1a69052) Update HTTP connector to better force the content of sent message
+* [73aa39989](https://github.com/gama-platform/gama/commit/73aa39989) See #3620-Allows "Browse xxx population" for 1 agent
+* [0988b919c](https://github.com/gama-platform/gama/commit/0988b919c) Fixes #3618 and corrects a problem in the colorization of lines
+* [c50fbcfbd](https://github.com/gama-platform/gama/commit/c50fbcfbd) Addresses #3619 by raising errors on iterators with more than 1 argument
+* [b01da6b87](https://github.com/gama-platform/gama/commit/b01da6b87) [ModelLibrary] adds folder primitives to FileUtils.gaml model library
+* [06016af91](https://github.com/gama-platform/gama/commit/06016af91) fix #3606 #3605
+* [f22528e14](https://github.com/gama-platform/gama/commit/f22528e14) Provides the correct type to the list of pairs of maps.
+* [63be76975](https://github.com/gama-platform/gama/commit/63be76975) Improves the display of the model Anisotropic Diffusion
+* [0906b4813](https://github.com/gama-platform/gama/commit/0906b4813) Improves the display of the model
+* [351ae0b04](https://github.com/gama-platform/gama/commit/351ae0b04) Minor updates (to prevent NPE)
+* [ef994a5db](https://github.com/gama-platform/gama/commit/ef994a5db) Improves the handling of colors in the mesh layers
+* [884b5c361](https://github.com/gama-platform/gama/commit/884b5c361) Adds an operator to build a field dynamically
+* [c4c48474b](https://github.com/gama-platform/gama/commit/c4c48474b) Fixes an issue appeared when dealing with #3587
+* [1af507559](https://github.com/gama-platform/gama/commit/1af507559) Reinstalls the correct flags
+* [22b2dce62](https://github.com/gama-platform/gama/commit/22b2dce62) Adds a is2D() method to display views
+* [6f9a54f4d](https://github.com/gama-platform/gama/commit/6f9a54f4d) mvn remove dummy warning not found gaml
+* [3936f393d](https://github.com/gama-platform/gama/commit/3936f393d) Relates to #3610. Improves the visualisation
+* [0495fceed](https://github.com/gama-platform/gama/commit/0495fceed) Removes useless variables
+* [6c331ffac](https://github.com/gama-platform/gama/commit/6c331ffac) Prevents a NPE when creating a new project / model
+* [a4d2a56e5](https://github.com/gama-platform/gama/commit/a4d2a56e5) Fixes #3615 by correctly browsing the rows of matrices
+* [793bec066](https://github.com/gama-platform/gama/commit/793bec066) Addresses #3613 and #3614.
+* [1d1f2da2a](https://github.com/gama-platform/gama/commit/1d1f2da2a) Improves the display of the model with fields, legend, etc.
+* [73b2cfd26](https://github.com/gama-platform/gama/commit/73b2cfd26) Minor improvements
+* [12097d451](https://github.com/gama-platform/gama/commit/12097d451) ci release
+* [06cd987e7](https://github.com/gama-platform/gama/commit/06cd987e7) add possiblity to declare the serial_port name for arduino
+* [e1063dfeb](https://github.com/gama-platform/gama/commit/e1063dfeb) Several changes in the visualisation of fields :
+* [a87f8a3cd](https://github.com/gama-platform/gama/commit/a87f8a3cd) reverse policy to manage content of an HTTP request : by default the content / body is kept as a String and need to transform it into JSON in the GAML code
+* [9de6e770c](https://github.com/gama-platform/gama/commit/9de6e770c) Fixes #3611
+* [4b82ffc72](https://github.com/gama-platform/gama/commit/4b82ffc72) Addresses #3308
+* [fb95b0edb](https://github.com/gama-platform/gama/commit/fb95b0edb) A few models visualization improvements
+* [e379444a7](https://github.com/gama-platform/gama/commit/e379444a7) Delete Comodel 0.gaml
+* [092ac9405](https://github.com/gama-platform/gama/commit/092ac9405) Delete Plant Growth Adapter.gaml
+* [79fb241fb](https://github.com/gama-platform/gama/commit/79fb241fb) Fixes some models' presentation and documentation
+* [fe97fc293](https://github.com/gama-platform/gama/commit/fe97fc293) ci release
+* [60bd2339e](https://github.com/gama-platform/gama/commit/60bd2339e) missed exporting jar
+* [cc28b236b](https://github.com/gama-platform/gama/commit/cc28b236b) Removes the exception noted in #3602 by using buffer() instead of copy()
+* [42549f952](https://github.com/gama-platform/gama/commit/42549f952) try #3588 ci release
+* [7cd1a6429](https://github.com/gama-platform/gama/commit/7cd1a6429) Fixes #3602 and rewrites "Moving Agents.gaml"
+* [3d38c8a52](https://github.com/gama-platform/gama/commit/3d38c8a52) Prevents  accidental modification of agents' shapes when drawing them
+* [ba0b63f86](https://github.com/gama-platform/gama/commit/ba0b63f86) Enforces the use of dispose() for getting rid of symbols and statements.
+* [aecf31294](https://github.com/gama-platform/gama/commit/aecf31294) Addresses #3576 by providing a synchronized version of the quadtree
+* [ee09d516f](https://github.com/gama-platform/gama/commit/ee09d516f) [Network skill] fixes websocket_server + add example clients to go with models
+* [86354c5b1](https://github.com/gama-platform/gama/commit/86354c5b1) Empties screen when no display & "None"/"Stack" is default layout.
+* [b8e5641a9](https://github.com/gama-platform/gama/commit/b8e5641a9) Removal of useless library
+* [62b1e9aa1](https://github.com/gama-platform/gama/commit/62b1e9aa1) Minor internal API changes.
+* [2d904408c](https://github.com/gama-platform/gama/commit/2d904408c) Improves the overlays.
+* [6592c4c0a](https://github.com/gama-platform/gama/commit/6592c4c0a) Removes the memoisation of values in the long series chart
+* [d8480754a](https://github.com/gama-platform/gama/commit/d8480754a) Fixes #3593 by using the latest API (v5) and a new key
+* [453f296c0](https://github.com/gama-platform/gama/commit/453f296c0) Uses the complete URL (incl. query) to cache downloaded files
+* [4f8cf15b8](https://github.com/gama-platform/gama/commit/4f8cf15b8) Eliminates a possible NPE during validation of parameters
+* [6a98e9cfe](https://github.com/gama-platform/gama/commit/6a98e9cfe) Better aligns the text in the search field on Windows
+* [8158fa44b](https://github.com/gama-platform/gama/commit/8158fa44b) Set the fractional computation of scales true by default
+* [06440e17d](https://github.com/gama-platform/gama/commit/06440e17d) Zooms cont'd (2)
+* [b97291bce](https://github.com/gama-platform/gama/commit/b97291bce) Zooms cont'd.
+* [5b8cb7803](https://github.com/gama-platform/gama/commit/5b8cb7803) Logs some info on monitor zooms
+* [f9bc0e502](https://github.com/gama-platform/gama/commit/f9bc0e502) Continues working on the combination of native / custom zooms
+* [51ac10c41](https://github.com/gama-platform/gama/commit/51ac10c41) Continues working on #3308 and #3596
+* [b7465ecd4](https://github.com/gama-platform/gama/commit/b7465ecd4) Tries to load scaling properties earlier
+* [74b23b2e8](https://github.com/gama-platform/gama/commit/74b23b2e8) Reinstalls (and renames) the flag "use_precise_scaling" for #3596
+* [53e12861f](https://github.com/gama-platform/gama/commit/53e12861f) Minor changes
+* [458cd102e](https://github.com/gama-platform/gama/commit/458cd102e) Addresses #3587. Please test (esp. on Linux/Windows)
+* [ea86c11ac](https://github.com/gama-platform/gama/commit/ea86c11ac) Add the possibility to send HTTP request with Content-Type=text/plain
+* [e23a9cf59](https://github.com/gama-platform/gama/commit/e23a9cf59) Correctly scales text in JOGL rendering.
+* [774222e4e](https://github.com/gama-platform/gama/commit/774222e4e) Addresses #3599 and a bunch of pixels-related problems. Please test !
+* [8df62c96b](https://github.com/gama-platform/gama/commit/8df62c96b) Eliminates a possible NPE when mixing points and geometries in the QT
+* [8c4eb96f5](https://github.com/gama-platform/gama/commit/8c4eb96f5) Address #3600 by removing a PartListener -- please test !
+* [dfdb5b410](https://github.com/gama-platform/gama/commit/dfdb5b410) Addresses #3600 by removing a MouseListener -- please test
+* [043800793](https://github.com/gama-platform/gama/commit/043800793) Addresses #3598 -- please test.
+* [c5f1bc590](https://github.com/gama-platform/gama/commit/c5f1bc590) Enable Properties on virtual folders. Shrinks left toolbar in navigator
+* [253acf9c2](https://github.com/gama-platform/gama/commit/253acf9c2) Addresses #3594 by removing the infobox and adding "Properties" to menu
+* [5a51dffc9](https://github.com/gama-platform/gama/commit/5a51dffc9) [NetworkSkill] set raw message for TCP server
+* [d7ac5ec98](https://github.com/gama-platform/gama/commit/d7ac5ec98) More meaningful casting examples + remove unused processing script
+* [73aee5461](https://github.com/gama-platform/gama/commit/73aee5461) [GS]no autorun in server mode
+* [6dc627a90](https://github.com/gama-platform/gama/commit/6dc627a90) fixes the exportation into CSV from the shapefile viewer
+* [03995301f](https://github.com/gama-platform/gama/commit/03995301f) fixes an issue with spatial data download model
+* [c119ed451](https://github.com/gama-platform/gama/commit/c119ed451) [DOC] Remove useless json database generation Now that the website use external search engine, there's no need for custom json database for old custom JS search engine
+* [d62d50e16](https://github.com/gama-platform/gama/commit/d62d50e16) [DOC] Purify logs from 'too much occurence' for concept stats
+* [1526e4ec6](https://github.com/gama-platform/gama/commit/1526e4ec6) Fix Library models
+* [6bc901ea9](https://github.com/gama-platform/gama/commit/6bc901ea9) Fixes a bug that prevented the online doc from being displayed
+* [3c1cf701c](https://github.com/gama-platform/gama/commit/3c1cf701c) Addresses #3592 and optimizes saving a grid to an image
+* [4f3058950](https://github.com/gama-platform/gama/commit/4f3058950) Corrects a compilation problem (species name conflict)
+* [c30be7e60](https://github.com/gama-platform/gama/commit/c30be7e60) Corrects a test problem due to #3590.
+* [f859b7128](https://github.com/gama-platform/gama/commit/f859b7128) Addresses #3590. Please test !
+* [c47f880be](https://github.com/gama-platform/gama/commit/c47f880be) Fixes some models rendering issues
+* [ba7232dcd](https://github.com/gama-platform/gama/commit/ba7232dcd) Adds a IPopulationFactory and removes GamaPopulation>createPopulation
+* [ac6ff2057](https://github.com/gama-platform/gama/commit/ac6ff2057) Update README.md
+* [0fde876c6](https://github.com/gama-platform/gama/commit/0fde876c6) Follow-up for #3570 with bool operands to `every`.
+* [00993dd89](https://github.com/gama-platform/gama/commit/00993dd89) Adds 3 new forms of `every` that return an object based on the cycle
+* [f6f4666ea](https://github.com/gama-platform/gama/commit/f6f4666ea) Addresses the first issue in #3570. Please test the fix.
+* [578386dd4](https://github.com/gama-platform/gama/commit/578386dd4) [GS]fix NPE when set param
+* [391dee3dd](https://github.com/gama-platform/gama/commit/391dee3dd) add an operator to define the hsb value from rgb
+* [a8eb2526f](https://github.com/gama-platform/gama/commit/a8eb2526f) Addresses #3581 by reworking the fix for min, max, step facets
+* [f96b6a127](https://github.com/gama-platform/gama/commit/f96b6a127) Addresses the problem in #3579 regarding the interactive console view.
+* [8dc0ed3df](https://github.com/gama-platform/gama/commit/8dc0ed3df) Adds saving matrix as an image in the save statement
+* [14ae192a4](https://github.com/gama-platform/gama/commit/14ae192a4) Fixes #3583 by adding attributes with 'parameter:' to the displayables
+* [ea2f08faf](https://github.com/gama-platform/gama/commit/ea2f08faf) Update link plugin EasyShell - related #3559
+* [974f96826](https://github.com/gama-platform/gama/commit/974f96826) [GS] Adds more flexibility with input parameters of commands
+* [f5e622db4](https://github.com/gama-platform/gama/commit/f5e622db4) fixes #3581
+* [1ac397a6b](https://github.com/gama-platform/gama/commit/1ac397a6b) add the possibility to use a negative step for parameter space exploration
+* [bac230b66](https://github.com/gama-platform/gama/commit/bac230b66) [BATCH] Init param on range depending on step While using a variable in a parameter range without init value The variable will be initialized with the min if step is incremental or max if decremental  - related #3574
+* [ab44027fa](https://github.com/gama-platform/gama/commit/ab44027fa) [BATCH] Init param with init or min value - related #3574
+* [9bed89bc7](https://github.com/gama-platform/gama/commit/9bed89bc7) Fixes run and simulation numbers in batch experiment
+* [c175ac8cd](https://github.com/gama-platform/gama/commit/c175ac8cd) [GS] Adds back socket_id as optional and simplifies LoadCommand's answer
+* [7cd7843df](https://github.com/gama-platform/gama/commit/7cd7843df) Provides a number of changes in random number generation.
+* [3cda0aa57](https://github.com/gama-platform/gama/commit/3cda0aa57) [GS] Removes useless socket_id requirements
+* [c03e2d697](https://github.com/gama-platform/gama/commit/c03e2d697) [GS] fix a wrong scope to get condition of gui
+* [73a69d5ed](https://github.com/gama-platform/gama/commit/73a69d5ed) Prevents an NPE when displaying monitors in parameters view
+* [58c7373f3](https://github.com/gama-platform/gama/commit/58c7373f3) Corrects a problem where the parallel: facet was not taken into account
+* [e123f0b6e](https://github.com/gama-platform/gama/commit/e123f0b6e) Possible solution for #3577. Please test.
+* [80e4f2b29](https://github.com/gama-platform/gama/commit/80e4f2b29) try to fix the issue with step facet
+* [1dce9e906](https://github.com/gama-platform/gama/commit/1dce9e906) Revert "Addresses #3571 by removing restrictions on the use of the pairs of facets cell_width-width and cell_height-height"
+* [97de76fd6](https://github.com/gama-platform/gama/commit/97de76fd6) Addresses #3571 by removing restrictions on the use of the pairs of facets cell_width-width and cell_height-height
+* [db25754ec](https://github.com/gama-platform/gama/commit/db25754ec) Moves constructBufferedImageFromMatrix to GamaIntMatrix.java
+* [e6190db59](https://github.com/gama-platform/gama/commit/e6190db59) Adds as_json_string operator to complete #3560
+* [883d9e837](https://github.com/gama-platform/gama/commit/883d9e837) Completes #3569
+* [4bcff7353](https://github.com/gama-platform/gama/commit/4bcff7353) Addresses #3569
+* [7ba26d66a](https://github.com/gama-platform/gama/commit/7ba26d66a) change the tests for the graph
+* [afd69764d](https://github.com/gama-platform/gama/commit/afd69764d) fix problem with content type of list of edges when computing shortest path
+* [74a2a856f](https://github.com/gama-platform/gama/commit/74a2a856f) [GM] fix an NPE when reload
+* [4678d24da](https://github.com/gama-platform/gama/commit/4678d24da) Addresses #3568, updates the "Parameters & Commands" library model
+* [159c000b7](https://github.com/gama-platform/gama/commit/159c000b7) A few fixes in knn demo model
+* [c7b8b8f74](https://github.com/gama-platform/gama/commit/c7b8b8f74) Issue #3566: improves UI of tests (autorun, summary in status, view to front...)
+* [a2b83d0a5](https://github.com/gama-platform/gama/commit/a2b83d0a5) Attempt to provide a solution to #3308. Needs to be tested on Windows !
+* [6633febbc](https://github.com/gama-platform/gama/commit/6633febbc) Addresses #3565 with a simple solution.
+* [2e9a6a039](https://github.com/gama-platform/gama/commit/2e9a6a039) Revert "Revert "Revert "Provides a possible solution to the issue #3561"""
+* [fb6e17d3c](https://github.com/gama-platform/gama/commit/fb6e17d3c) Addresses #3564. Please test !
+* [938d55d88](https://github.com/gama-platform/gama/commit/938d55d88) Allows to use fields (e.g. point.pairs, matrix.rows) as unary operators
+* [7f0491620](https://github.com/gama-platform/gama/commit/7f0491620) Removes the 3D axes when drawing charts in OpenGL
+* [61bea000a](https://github.com/gama-platform/gama/commit/61bea000a) Adds a pair editor in parameters (not activable for the moment)
+* [c10b39a82](https://github.com/gama-platform/gama/commit/c10b39a82) Avoids NPE in the parameters view
+* [a3756f8b5](https://github.com/gama-platform/gama/commit/a3756f8b5) Changes the text of some preferences for clarity
+* [d7d422b0b](https://github.com/gama-platform/gama/commit/d7d422b0b) Revert "Revert "Provides a possible solution to the issue #3561""
+* [a3a2d6981](https://github.com/gama-platform/gama/commit/a3a2d6981) Revert "Provides a possible solution to the issue #3561"
+* [f2612b942](https://github.com/gama-platform/gama/commit/f2612b942) Fixes return type of in_edges_of
+* [042768a21](https://github.com/gama-platform/gama/commit/042768a21) update to_geojson, with attributesFacet, fix a nullExp
+* [c650faff1](https://github.com/gama-platform/gama/commit/c650faff1) Fixes two bugs in graph functions
+* [791d16413](https://github.com/gama-platform/gama/commit/791d16413) Adds the possibility to directly display a matrix of int as an image
+* [53ee3e8ec](https://github.com/gama-platform/gama/commit/53ee3e8ec) [GS]remove OutputCommand
+* [9dab871f9](https://github.com/gama-platform/gama/commit/9dab871f9) Provides a possible solution to the issue #3561
+* [07e190853](https://github.com/gama-platform/gama/commit/07e190853) add to_geojson operator (to suppress the OutputCommand of GS)
+* [928e3a5ed](https://github.com/gama-platform/gama/commit/928e3a5ed) Addresses #3449 by providing an explicit warning on Windows.
+* [c50b4e424](https://github.com/gama-platform/gama/commit/c50b4e424) Removes some debug messages.
+* [6b28719b8](https://github.com/gama-platform/gama/commit/6b28719b8) [GS]simplify outputcommand (reuse core geojsonSaver)
+* [f13b0c063](https://github.com/gama-platform/gama/commit/f13b0c063) Temporarily adding back tabs in some library models for #3449
+* [1f21fd483](https://github.com/gama-platform/gama/commit/1f21fd483) Add knn operator
+* [955ef17e5](https://github.com/gama-platform/gama/commit/955ef17e5) Removes a useless debug information. Provides first info for #3449
+* [03fa32512](https://github.com/gama-platform/gama/commit/03fa32512) Addresses #3560 by adding a case to the casting to map
+* [ecd339597](https://github.com/gama-platform/gama/commit/ecd339597) Addresses #3558 by verifying that the parameters set is never empty
+* [dd1044547](https://github.com/gama-platform/gama/commit/dd1044547) [GS] better error message in case of NPE on socket
+* [86c30d1a2](https://github.com/gama-platform/gama/commit/86c30d1a2) Addresses #2759
+* [ddce9b7ec](https://github.com/gama-platform/gama/commit/ddce9b7ec) Merge pull request #3544 from gama-platform/swt22-12
+* [3799a4d5b](https://github.com/gama-platform/gama/commit/3799a4d5b) Tackle issue #3510 by being more flexible on the possibility to stepBack
+* [d843a5bc2](https://github.com/gama-platform/gama/commit/d843a5bc2) Fixes #3555
+* [c3ac271d9](https://github.com/gama-platform/gama/commit/c3ac271d9) Add a comment to explain the previous commit
+* [7d7204796](https://github.com/gama-platform/gama/commit/7d7204796) Reverting part of commit 3984a20e445092694c13c76c83560148009366c6
+* [9e4f75a25](https://github.com/gama-platform/gama/commit/9e4f75a25) Addresses #3538 by adding a new preference to enable/disable z-fighting
+* [9a7d434e1](https://github.com/gama-platform/gama/commit/9a7d434e1) Attempt to fix maven after renaming  the pedestrian skill
+* [2fae53394](https://github.com/gama-platform/gama/commit/2fae53394) Make the plugin and the folder have the same name (in order to produce the documentation of the pedestrian skill) cf.issue #123 of the gama-platform.github.io
+* [83e36e929](https://github.com/gama-platform/gama/commit/83e36e929) Fixes #3554. A stupid mistake of a default method not redefined.
+* [44b0d651a](https://github.com/gama-platform/gama/commit/44b0d651a) [JOGL] Apply fix for SWT above 4.21 on X11 This fix doesn't fix it on Wayland, but JOGL doesn't seem to be compatible with Wayland what so ever Following advice from Martin on the thread here : https://forum.jogamp.org/JOGL-incompatible-with-SWT-4-21-tp4041643p4041973.html Related issue #3553
+* [8ac67c445](https://github.com/gama-platform/gama/commit/8ac67c445) Quick and dirty solution to the problem with cycles in experiments
+* [72ba5f8f2](https://github.com/gama-platform/gama/commit/72ba5f8f2) Improve the documentation of one facet of simulatedAnnealing method
+* [cfeefe66f](https://github.com/gama-platform/gama/commit/cfeefe66f) try to fix #3543
+* [dd4f46304](https://github.com/gama-platform/gama/commit/dd4f46304) Addresses #3526 by forcing the reordering of species in the attributes
+* [8856cc174](https://github.com/gama-platform/gama/commit/8856cc174) Removes choice of individual fonts for highlighting configurations
+* [0b44e2900](https://github.com/gama-platform/gama/commit/0b44e2900) Addresses #3552 by providing an access point (at least for JSON)
+* [f00e76ffe](https://github.com/gama-platform/gama/commit/f00e76ffe) Uses the new instanceof operator
+* [59f3b9c46](https://github.com/gama-platform/gama/commit/59f3b9c46) Uses new instanceof operator
+* [259d31e40](https://github.com/gama-platform/gama/commit/259d31e40) Linked to #3537: change the default effect of the depth facet on lines and add an example model
+* [4c70ba823](https://github.com/gama-platform/gama/commit/4c70ba823) Update the documentation about the num of iterations in local search methods
+* [3984a20e4](https://github.com/gama-platform/gama/commit/3984a20e4) fixes #3550
+* [0c540db10](https://github.com/gama-platform/gama/commit/0c540db10) Remove a warning in the model library
+* [534917853](https://github.com/gama-platform/gama/commit/534917853) Update eclipse version
+* [b084a8106](https://github.com/gama-platform/gama/commit/b084a8106) [META] Rename 1.9.0-RC1 to raw 1.9.0
+* [1d94086fc](https://github.com/gama-platform/gama/commit/1d94086fc) New icons for branding
+* [9fb944d40](https://github.com/gama-platform/gama/commit/9fb944d40) Some changes in the branding / dates for 1.9.0
+* [4e9cda088](https://github.com/gama-platform/gama/commit/4e9cda088) Update splash.bmp
+* [a80a62f4c](https://github.com/gama-platform/gama/commit/a80a62f4c) Revert version bump for file documentation//toc1.8.2.xml
+* [c9ad672bb](https://github.com/gama-platform/gama/commit/c9ad672bb) Update project to version 1.9.0 Updat JAVA headers Update maven file.xml bundle version Update package meta-data version Update Travis' toolkit scripts
+* [88a37990a](https://github.com/gama-platform/gama/commit/88a37990a) Small enhancements :
+* [015208c66](https://github.com/gama-platform/gama/commit/015208c66) [CLEAN MVN] Remove unused variables
+* [0c26f0ca1](https://github.com/gama-platform/gama/commit/0c26f0ca1) [CLEAN] Remove unused pom filesExcept SWT
+* [d7def4d11](https://github.com/gama-platform/gama/commit/d7def4d11) [GS] adds sync stepBack option
+* [556379d90](https://github.com/gama-platform/gama/commit/556379d90) [FIX] patch issue #3543 - hill climbing neighbor solution exploration
+* [c4540540d](https://github.com/gama-platform/gama/commit/c4540540d) [BATCH] adjust return of stochanalysis
+* [72bfc37d4](https://github.com/gama-platform/gama/commit/72bfc37d4) [JDK] Enforce javaw only for Windows builds
+* [b19a9523f](https://github.com/gama-platform/gama/commit/b19a9523f) Adds one use of 'with_size'
+* [29d2cb4e3](https://github.com/gama-platform/gama/commit/29d2cb4e3) Add operators 'with_size' and 'with_style' to fonts
+* [7a0ed0d67](https://github.com/gama-platform/gama/commit/7a0ed0d67) Avoids NPE in FileUtils
+* [e685c61c8](https://github.com/gama-platform/gama/commit/e685c61c8) [JAVA] Change binary execution for embedded jdk - close #3528
+* [f790f3e6c](https://github.com/gama-platform/gama/commit/f790f3e6c) Addresses #3527 -- please test
+* [a74c44829](https://github.com/gama-platform/gama/commit/a74c44829) Fixes #3542 and addresses #1802 (with an example in 'Boids 3D Analysis')
+* [98ef1fb28](https://github.com/gama-platform/gama/commit/98ef1fb28) Addresses #3520 by correctly generating layouts from views
+* [e61ac14d0](https://github.com/gama-platform/gama/commit/e61ac14d0) Addresses #3525. Please test.
+* [0ea537959](https://github.com/gama-platform/gama/commit/0ea537959) [DEP] Clear some breaking dependencies
+* [812a18d2e](https://github.com/gama-platform/gama/commit/812a18d2e) [GEN*] Don't enforce apache lib version
+* [e32ba2750](https://github.com/gama-platform/gama/commit/e32ba2750) Simplifies operations
+* [2236f6fe6](https://github.com/gama-platform/gama/commit/2236f6fe6) Simplifies several operations ('instanceof', constant strings..)
+* [b787b3559](https://github.com/gama-platform/gama/commit/b787b3559) Addresses #3536 and simplifies some statements.
+* [d54337432](https://github.com/gama-platform/gama/commit/d54337432) Make sure variables respect Java standards
+* [462f81f3c](https://github.com/gama-platform/gama/commit/462f81f3c) Simplifies large strings used in documentation
+* [80c6e1a13](https://github.com/gama-platform/gama/commit/80c6e1a13) Simplifies some operatiosn (notably 'instanceof')
+* [b7504b0a4](https://github.com/gama-platform/gama/commit/b7504b0a4) Simplifies several operations (notably 'instanceof' operations)
+* [187641666](https://github.com/gama-platform/gama/commit/187641666) Simplifies a few chart operations (constant strings, switch)
+* [8223d6b5a](https://github.com/gama-platform/gama/commit/8223d6b5a) Simplifies a few boolean expressions
+* [293320167](https://github.com/gama-platform/gama/commit/293320167) Renames "var" variable/reuses constant strings
+* [6ffb334e7](https://github.com/gama-platform/gama/commit/6ffb334e7) Renames one method in Application to respect Java standards.
+* [2ced5879d](https://github.com/gama-platform/gama/commit/2ced5879d) Prevents simple NPE to happen when experiments/simulations are closed
+* [d599dbf76](https://github.com/gama-platform/gama/commit/d599dbf76) [MAVEN] Bump JDK version from forgotten package Also help to prevent errors like here https://pastebin.com/98YeZ1Xv
+* [1d2bf3946](https://github.com/gama-platform/gama/commit/1d2bf3946) [GITIGNORE] Remove compilation meta-data file
+* [2592fbc3f](https://github.com/gama-platform/gama/commit/2592fbc3f) [gamaserver] process direct reload command
+* [3e7dd067c](https://github.com/gama-platform/gama/commit/3e7dd067c) Bump Tycho version to 3.0.0 And clear duplicated import line from XML files as it is now breaking error in tycho
+* [b617d2d4e](https://github.com/gama-platform/gama/commit/b617d2d4e) update pom_m1
+* [f2888860f](https://github.com/gama-platform/gama/commit/f2888860f) Improves the logic of the startup process to answer #3534.
+* [4325c2aa1](https://github.com/gama-platform/gama/commit/4325c2aa1) Change the title
+* [fec9e9198](https://github.com/gama-platform/gama/commit/fec9e9198) Cleans the code following SonarCloud advices and reports
+* [57499d0e3](https://github.com/gama-platform/gama/commit/57499d0e3) Simplifies IGui further. Implement 3 missing try-with structures.
+* [f7cb766fa](https://github.com/gama-platform/gama/commit/f7cb766fa) Reduces the number of methods in IConsoleDisplayer
+* [1320ce892](https://github.com/gama-platform/gama/commit/1320ce892) Fixes #3529 + Normalizes a number of interfaces
+* [8ed97be7f](https://github.com/gama-platform/gama/commit/8ed97be7f) Fixes #3530. Please test.
+* [a4d3ddfab](https://github.com/gama-platform/gama/commit/a4d3ddfab) Addresses #3526. Simplifies some geometric/quadtree operations.
+* [8ec8018fd](https://github.com/gama-platform/gama/commit/8ec8018fd) Follow-up of the last commit (forgot to commit them)
+* [4c8068fbc](https://github.com/gama-platform/gama/commit/4c8068fbc) Addresses #3531. Groups all preferences related to parameters.
+* [acefe7242](https://github.com/gama-platform/gama/commit/acefe7242) improve the model about camera definition
+* [82d4c5c9f](https://github.com/gama-platform/gama/commit/82d4c5c9f) Update few points in the documentation of graphs.
+* [ea8fd31e8](https://github.com/gama-platform/gama/commit/ea8fd31e8) Fixes a bug where agents disappear from a 2D display when inspecting one
+* [29548897e](https://github.com/gama-platform/gama/commit/29548897e) add a VM arg for product
+* [48e3d3ff6](https://github.com/gama-platform/gama/commit/48e3d3ff6) [GamaServer] small commands fix and import cleanup
+* [148912307](https://github.com/gama-platform/gama/commit/148912307) Provides a possible solution for #3519. Please test.
+* [7aba956da](https://github.com/gama-platform/gama/commit/7aba956da) [GamaServer] last commit follow up, better message type
+* [36b035e2e](https://github.com/gama-platform/gama/commit/36b035e2e) Addresses #3524. Please test.
+* [76284eafd](https://github.com/gama-platform/gama/commit/76284eafd) [GamaServer] sends back the play command when simulation reach end conditionAdd custom GAMA sign certificate to embedded JDK
+* [bdc683f93](https://github.com/gama-platform/gama/commit/bdc683f93) add javax.activation.jar (linked to issue #3523)
+* [2879380f7](https://github.com/gama-platform/gama/commit/2879380f7) [DEBUG] Add extra log to failing msi.gama.processor signing Makes no sense to me as the ummisco.gama.annotation succeed on that exact same step...Proper XML reindent
+* [8b4bd6324](https://github.com/gama-platform/gama/commit/8b4bd6324) Generates less garbage when compiling large projects.
+* [b8f3774d9](https://github.com/gama-platform/gama/commit/b8f3774d9) Better computes the dependencies between model files
+* [1dc4117e8](https://github.com/gama-platform/gama/commit/1dc4117e8) Attempt to fix issue #3518:
+* [4cd1ce8aa](https://github.com/gama-platform/gama/commit/4cd1ce8aa) Adds a default light to the display
+* [052604ade](https://github.com/gama-platform/gama/commit/052604ade) Fixes two problems related to compilation
+* [2d4219389](https://github.com/gama-platform/gama/commit/2d4219389) Adds documentation for GAML
+* [787af097c](https://github.com/gama-platform/gama/commit/787af097c) Revert "[ECLIPSE] Bump version from 2022-03 to -09"
+* [31d250891](https://github.com/gama-platform/gama/commit/31d250891) Addresses #3515, reverts #3053 and provides different fixes agains NPE.
+* [2b4799663](https://github.com/gama-platform/gama/commit/2b4799663) [ECLIPSE] Bump version from 2022-03 to -09
+* [e8836a7d7](https://github.com/gama-platform/gama/commit/e8836a7d7) Fixes hiding monitors in the parameters view after invoking this command
+* [7b11a6852](https://github.com/gama-platform/gama/commit/7b11a6852) Addresses #3514 - maybe a possible fix for .SHP files
+* [7b09e525a](https://github.com/gama-platform/gama/commit/7b09e525a) addresses #3513, mistake, sorry
+* [46f08b7ca](https://github.com/gama-platform/gama/commit/46f08b7ca) addresses #3513
+* [2ad67ec82](https://github.com/gama-platform/gama/commit/2ad67ec82) Continue to clean the code, this time from warnings (incl. GAML's ones)
+* [4959b8c13](https://github.com/gama-platform/gama/commit/4959b8c13) [BATCH] force to use factorial sampling design for betad exploration, now default is exhaustive
+* [fc1458006](https://github.com/gama-platform/gama/commit/fc1458006) [BATCH] small fix in Exploration.gaml and random factorial sampling
+* [b40f49221](https://github.com/gama-platform/gama/commit/b40f49221) [BATCH] small bug fixes
+* [1db4d5b20](https://github.com/gama-platform/gama/commit/1db4d5b20) [BATCH] add random factorial sampling design, kind of exhaustive sampling with random
+* [1f73d6503](https://github.com/gama-platform/gama/commit/1f73d6503) Update README.md
+* [240559e36](https://github.com/gama-platform/gama/commit/240559e36) [HEADLESS] Fix command to work though symlink In preparation for issue #3474 - ensure that the command 'gama-headless' added in the system path with a symbolic link (symlink) grab properly files in installed directory
+* [58e5a4e59](https://github.com/gama-platform/gama/commit/58e5a4e59) GamaServer: add controls over the experiment name
+* [ea06a21f8](https://github.com/gama-platform/gama/commit/ea06a21f8) Fix for #3508
+* [a0ca6eaa3](https://github.com/gama-platform/gama/commit/a0ca6eaa3) Cleansing
+* [25ce587d8](https://github.com/gama-platform/gama/commit/25ce587d8) Cleansing: removes unecessary casting operations
+* [82c6d61bd](https://github.com/gama-platform/gama/commit/82c6d61bd) Possible solution to #3507. Please try it !
+* [d454000b9](https://github.com/gama-platform/gama/commit/d454000b9) More cleansing of unused bits in GAMA
+* [d34ded07f](https://github.com/gama-platform/gama/commit/d34ded07f) Fix conversion exception in step/stepback commands
+* [f2952e493](https://github.com/gama-platform/gama/commit/f2952e493) Bit of cleansing here and there. Mostly unused methods / classes
+* [dd6653dc7](https://github.com/gama-platform/gama/commit/dd6653dc7) Add the generation of Prism JS file for code highlighting, in the generation of the markdown files
+* [484ab0c54](https://github.com/gama-platform/gama/commit/484ab0c54) Removes unused src files of libraries.
+* [b1ff25e95](https://github.com/gama-platform/gama/commit/b1ff25e95) Bumps JTS to 1.19 with bug fixes + additions
+* [72d81a15c](https://github.com/gama-platform/gama/commit/72d81a15c) Bumps Streamex to version 0.8.1
+* [e3f505e95](https://github.com/gama-platform/gama/commit/e3f505e95) Replaces java2D and opengl by 2d and 3d in the models library
+* [64449be15](https://github.com/gama-platform/gama/commit/64449be15) GamaServer: add flags to disable console/dialog/status redirections in the LoadCommand
+* [3993e4d91](https://github.com/gama-platform/gama/commit/3993e4d91) [BATCH] adds a uniform random sampling methods
+* [04604148e](https://github.com/gama-platform/gama/commit/04604148e) [BATCH] try to consolidate results of stochastic analysis, still strange outputs
+* [988545435](https://github.com/gama-platform/gama/commit/988545435) [BATCH] try to debug beta distribution, but still work to carry
+* [967d9e72a](https://github.com/gama-platform/gama/commit/967d9e72a) [BATCH] finalize switch from sampling specific methods, to generic exploation method with a sampling facet
+* [0644030b1](https://github.com/gama-platform/gama/commit/0644030b1) [BATCH] add new SA exploration keywords and remove old ones
+* [331152cd4](https://github.com/gama-platform/gama/commit/331152cd4) [BATCH] reflect changes in exploration method definition in model library
+* [f8a34f9c6](https://github.com/gama-platform/gama/commit/f8a34f9c6) [BATCH] replace exhaustive and explicit by exploration, with dedicated sampling facet
+* [2d0dd4b35](https://github.com/gama-platform/gama/commit/2d0dd4b35) Adds the possibility to use 2d and 3d for defining displays
+* [4fa2a9bc2](https://github.com/gama-platform/gama/commit/4fa2a9bc2) Update xsl files for statements example generation to deal with issue #120 from gama-platform.github.io
+* [f53a785ca](https://github.com/gama-platform/gama/commit/f53a785ca) Adds the possibility to directly input 3d and 2d as keywords
+* [4d8702953](https://github.com/gama-platform/gama/commit/4d8702953) fix #3506
+* [b89a745d3](https://github.com/gama-platform/gama/commit/b89a745d3) Fixes #3504 by requiring a string for '3d' and removing 'whisker'
+* [381a0b870](https://github.com/gama-platform/gama/commit/381a0b870) Addresses #3498.
+* [5cd426a5d](https://github.com/gama-platform/gama/commit/5cd426a5d) GamaServer: add status-bar messages redirection
+* [a591cb4e0](https://github.com/gama-platform/gama/commit/a591cb4e0) GamaServer: redirect simulation outputs + general improvements
+* [638e3e6c6](https://github.com/gama-platform/gama/commit/638e3e6c6) Fixes #3499. switch was not thoroughly cleaning the `break`status
+* [87c632a9b](https://github.com/gama-platform/gama/commit/87c632a9b) Fixes #3501 -- due to an exception in the creation of a color
+* [741410afd](https://github.com/gama-platform/gama/commit/741410afd) Correctly computes the 'parameter:' facet
+* [d8fbde79c](https://github.com/gama-platform/gama/commit/d8fbde79c) Complements the fixes to #3493/#3494 by considering the parameter: facet
+* [ddda77c7f](https://github.com/gama-platform/gama/commit/ddda77c7f) Introduces a runtime error when no agent is available to run a code
+* [6821648df](https://github.com/gama-platform/gama/commit/6821648df) Avoids invisible NPE in the compilation of GAML code
+* [1f560005e](https://github.com/gama-platform/gama/commit/1f560005e) Addresses #3493 and #3494 on the compilation side
+* [04133e3ab](https://github.com/gama-platform/gama/commit/04133e3ab) Addresses #3493 and #3494
+* [1808fb28a](https://github.com/gama-platform/gama/commit/1808fb28a) Update of the processor to manage more datatypes (to display them properly in the doc) cf. issue gama-platform/gama-platform.github.io#119
+* [2a3adec7e](https://github.com/gama-platform/gama/commit/2a3adec7e) Fixes #3495. Fixes #3491
+* [344bfcd07](https://github.com/gama-platform/gama/commit/344bfcd07) In the light of the #3495, introduces a level of abstraction for doc
+* [a04494195](https://github.com/gama-platform/gama/commit/a04494195) Fix commands error messages and add Exception to Jsoner
+* [8a70c9ffb](https://github.com/gama-platform/gama/commit/8a70c9ffb) gamaserver remove 'savehelper'
+* [861e47970](https://github.com/gama-platform/gama/commit/861e47970) Better command protections for GamaServer + cleanup
+* [70b20d87a](https://github.com/gama-platform/gama/commit/70b20d87a) Improves the coherence of the actions documentation in the editor
+* [91eb8f113](https://github.com/gama-platform/gama/commit/91eb8f113) gamaserver add sync to step (wait for finish)
+* [0cfbdc2f8](https://github.com/gama-platform/gama/commit/0cfbdc2f8) Switch to openMessageDialog()/openErrorDialog() instead of tell/error
+* [dbbb2530c](https://github.com/gama-platform/gama/commit/dbbb2530c) Passes the scope to tell / error dialogs opening
+* [cde69477d](https://github.com/gama-platform/gama/commit/cde69477d) Additional commit to IScope / ExecutionScope
+* [9d6319dea](https://github.com/gama-platform/gama/commit/9d6319dea) Adds the possibility to store arbitrary data in the scope
+* [0c2da86c9](https://github.com/gama-platform/gama/commit/0c2da86c9) Eases the definition of a headless logger for GAMA server
+* [9d718c8dd](https://github.com/gama-platform/gama/commit/9d718c8dd) Update of the processor to manage more datatypes (to display them properly in the doc) cf. issue https://github.com/gama-platform/gama-platform.github.io/issues/119
+* [c1984d5af](https://github.com/gama-platform/gama/commit/c1984d5af) Adds some doc to the virtual 'thread_action' action
+* [86e15df74](https://github.com/gama-platform/gama/commit/86e15df74) GamaServer fix json + cleanup + followup of #3478  in GamaWebSocketServer
+* [581e4d0a1](https://github.com/gama-platform/gama/commit/581e4d0a1) gamaserver an condition in commandresponse for built-in geojson
+* [159979c11](https://github.com/gama-platform/gama/commit/159979c11) Fix for GamaServerMessage and CommandResponse toJson
+* [f8c7e9930](https://github.com/gama-platform/gama/commit/f8c7e9930) First attempt for #3479 and #3478
+* [2a6e27ebd](https://github.com/gama-platform/gama/commit/2a6e27ebd) gamaserver fix bug 0 of nb_step
+* [ff3a653be](https://github.com/gama-platform/gama/commit/ff3a653be) GamaServer add  nb_step parameter - ci release
+* [627a5d865](https://github.com/gama-platform/gama/commit/627a5d865) gamaserver restructure the big switch
+* [6bd1d0861](https://github.com/gama-platform/gama/commit/6bd1d0861) Remove console input in gamalistener loop - ci release
+* [c7754be77](https://github.com/gama-platform/gama/commit/c7754be77) gamaserver add verbose for debug
+* [17b113397](https://github.com/gama-platform/gama/commit/17b113397) Addresses #3491 -- please test
+* [96f421292](https://github.com/gama-platform/gama/commit/96f421292) Forces species/models implementing `thread` to redefine `thread_action`
+* [da86b056a](https://github.com/gama-platform/gama/commit/da86b056a) Improves the ThreadSkill by providing both 'every' and 'interval'
+* [94394d73a](https://github.com/gama-platform/gama/commit/94394d73a) Improves the ThreadSkill to have a real "rate" of execution
+* [ab89eb1af](https://github.com/gama-platform/gama/commit/ab89eb1af) Improves the thread skill to operate multiple skills in parallel.
+* [1db9828e0](https://github.com/gama-platform/gama/commit/1db9828e0) Changed ThreadSkill so that interval respects GAML default unit (sec)
+* [ff0a0f228](https://github.com/gama-platform/gama/commit/ff0a0f228) Still simplifying headless operations for #3482
+* [29713d1a8](https://github.com/gama-platform/gama/commit/29713d1a8) Simplifies further Jobs and Executors in headless
+* [65b1660f1](https://github.com/gama-platform/gama/commit/65b1660f1) update documentation (for issue #117 in gamaplatform.io)
+* [4fab92ca4](https://github.com/gama-platform/gama/commit/4fab92ca4) update documentation (for issue #117 in gamaplatform.io) and remove irrelevant time related actions
+* [d94a387f3](https://github.com/gama-platform/gama/commit/d94a387f3) Further addresses #3482
+* [ee036a7c0](https://github.com/gama-platform/gama/commit/ee036a7c0) Offers some possible fix for #3482
+* [3a515c36d](https://github.com/gama-platform/gama/commit/3a515c36d) Improves the startup log
+* [774402a64](https://github.com/gama-platform/gama/commit/774402a64) Small changes to metadata handling
+* [cc0f5d454](https://github.com/gama-platform/gama/commit/cc0f5d454) [HEADLESS] Doesn't use workspace in workspace with flag -socketgama.docker/commit/3cf37fa6d497933b41e39880dcab5897b0e9569b
+* [892e09245](https://github.com/gama-platform/gama/commit/892e09245) [BATCH] fix Exploration model
+* [e589a7d6b](https://github.com/gama-platform/gama/commit/e589a7d6b) [BATCH] update Exploration model
+* [174e2d460](https://github.com/gama-platform/gama/commit/174e2d460) fixes #3488
+* [908f8f643](https://github.com/gama-platform/gama/commit/908f8f643) Handcrafted merge because I don't know how to end a mergetool correctly
+* [06dd02ec6](https://github.com/gama-platform/gama/commit/06dd02ec6) [Batch] move exhaustive and explicit from method to sampling facet
+* [315639435](https://github.com/gama-platform/gama/commit/315639435) [Batch] remove ugly main in explicit exploration
+* [1d248249a](https://github.com/gama-platform/gama/commit/1d248249a) [Batch] fix error in beta d
+* [88429f3c7](https://github.com/gama-platform/gama/commit/88429f3c7) [Models library] little changes exploration.gaml
+* [6103d4b0a](https://github.com/gama-platform/gama/commit/6103d4b0a) [SAMPLING] Change the way to call sampling methods (static methods)
+* [972c449b8](https://github.com/gama-platform/gama/commit/972c449b8) [BATCH] Small fix for Sobol exploration
+* [363b20677](https://github.com/gama-platform/gama/commit/363b20677) [MORRIS] Fix the Morris stat method
+* [01d70db9c](https://github.com/gama-platform/gama/commit/01d70db9c) [MORRIS] Fix due to Morris method
+* [a90097810](https://github.com/gama-platform/gama/commit/a90097810) [MORRIS] Fix the morris method
+* [cb33e89d7](https://github.com/gama-platform/gama/commit/cb33e89d7) [BATCH] small fix on morris exploration
+* [b23bc1b56](https://github.com/gama-platform/gama/commit/b23bc1b56) [STOCHANALYSIS] Little ajustement on report for stochanalysis
+* [5897cf6f9](https://github.com/gama-platform/gama/commit/5897cf6f9) [BATCH] fix stochastic analysis
+* [7e73dae8d](https://github.com/gama-platform/gama/commit/7e73dae8d) [Batch] new model library on exploration and calibration (replace Batch.gaml), plus minor changes in exploration pckg
+* [04928c4ac](https://github.com/gama-platform/gama/commit/04928c4ac) add dependency slf4j for java_websocket
+* [3d9ffe610](https://github.com/gama-platform/gama/commit/3d9ffe610) Simplifies ParametersSet further (see #3487)
+* [a25536855](https://github.com/gama-platform/gama/commit/a25536855) Addresses #3487. Please test.
+* [4c9eff4d2](https://github.com/gama-platform/gama/commit/4c9eff4d2) ci release
+* [6597f6f9f](https://github.com/gama-platform/gama/commit/6597f6f9f) non automatic merge not a good news
+* [908d303df](https://github.com/gama-platform/gama/commit/908d303df) Explicitly sets the new -Denable_debug flag to true in the produts
+* [7cfcfc670](https://github.com/gama-platform/gama/commit/7cfcfc670) Changes some DEBUG.ON() statements and creates a new flag
+* [58e29110d](https://github.com/gama-platform/gama/commit/58e29110d) Add default step in exhaustive because no more mandatory
+* [e160ea133](https://github.com/gama-platform/gama/commit/e160ea133) [STOCHANALYSIS] Changes on the way to perform the StochanalysisExploration
+* [f38a8ff7a](https://github.com/gama-platform/gama/commit/f38a8ff7a) Relax constraint on explorable parameter - no more step required
+* [50c54b584](https://github.com/gama-platform/gama/commit/50c54b584) [STOCHANALYSIS] Add new method for stochanalysis
+* [e9938b50b](https://github.com/gama-platform/gama/commit/e9938b50b) add stochanalysis to batch model library
+* [6fae1042e](https://github.com/gama-platform/gama/commit/6fae1042e) manage import in stats extension of sobol classes after refactoring
+* [046e278f4](https://github.com/gama-platform/gama/commit/046e278f4) Fix bug with among facet and latin hypercube sampling, plus stochanalysis doc
+* [06c7404ff](https://github.com/gama-platform/gama/commit/06c7404ff) Move updates.gama-platform.org links from HTTP to HTTPS
+* [de25e6b37](https://github.com/gama-platform/gama/commit/de25e6b37) Removes strict requirements
+* [3e9621bf0](https://github.com/gama-platform/gama/commit/3e9621bf0) Gets rid of slf4j and log4j due to conflicts of libraries
+* [29f21be9b](https://github.com/gama-platform/gama/commit/29f21be9b) Removes mentions to ICU4J
+* [e51dfb3e3](https://github.com/gama-platform/gama/commit/e51dfb3e3) Replaces equinox.ds by felix.scr
+* [8d57296c8](https://github.com/gama-platform/gama/commit/8d57296c8) Removes dependencies to equinox.ds
+* [c8af71cc4](https://github.com/gama-platform/gama/commit/c8af71cc4) Put the correct ids in the pom.xml
+* [8b2fbbead](https://github.com/gama-platform/gama/commit/8b2fbbead) Enforces the 1.8.2.qualifier scheme to all plugins (2)
+* [676595946](https://github.com/gama-platform/gama/commit/676595946) Enforces the 1.8.2.qualifier scheme to all plugins
+* [1460cd6a6](https://github.com/gama-platform/gama/commit/1460cd6a6) Adds correct version numbers to plugins (1.8.2.qualifier)
+* [751494c29](https://github.com/gama-platform/gama/commit/751494c29) Builds two forgottent branding plugins
+* [77c04e711](https://github.com/gama-platform/gama/commit/77c04e711) Remove equinox.security plugin from the new UI dependencies
+* [823ace086](https://github.com/gama-platform/gama/commit/823ace086) Trying to remove org.osgi.services.prefs from dependencies
+* [5cad24f3b](https://github.com/gama-platform/gama/commit/5cad24f3b) Making required dependencies explicit
+* [e17e1ad4b](https://github.com/gama-platform/gama/commit/e17e1ad4b) Trying to get around the compilation errors in Github actions
+* [41e9bebb9](https://github.com/gama-platform/gama/commit/41e9bebb9) Adds org.osgi.service.prefs to the dependencies
+* [a6fef8216](https://github.com/gama-platform/gama/commit/a6fef8216) Update category.xml
+* [cf5d885dc](https://github.com/gama-platform/gama/commit/cf5d885dc) Separates UI and non-UI dependencies into two separate plugins
+* [d9e670b67](https://github.com/gama-platform/gama/commit/d9e670b67) Update compile.sh
+* [393cb5575](https://github.com/gama-platform/gama/commit/393cb5575) More work on cleaning the plugin definitions
+* [50af7a403](https://github.com/gama-platform/gama/commit/50af7a403) Update compile.sh
+* [33f493b74](https://github.com/gama-platform/gama/commit/33f493b74) Further tweaking the build properties of the audio plugin
+* [30203a7c2](https://github.com/gama-platform/gama/commit/30203a7c2) Tries to fix the compilation problem on Maven
+* [51414002a](https://github.com/gama-platform/gama/commit/51414002a) Update compile.sh
+* [5456e2225](https://github.com/gama-platform/gama/commit/5456e2225) Adds maven information to the new empty plugins for branding
+* [8bdc09e29](https://github.com/gama-platform/gama/commit/8bdc09e29) Tries to circumvent API changes in Xtext between 2.6 and 2.7
+* [8e860d138](https://github.com/gama-platform/gama/commit/8e860d138) Adds some runtime information to resources, features and plugins
+* [703299fed](https://github.com/gama-platform/gama/commit/703299fed) Simplifies some computations in charts
+* [dadcee918](https://github.com/gama-platform/gama/commit/dadcee918) Fixes bugs in websocket raw clients + cleaning up - ci release
+* [f2a6c27f9](https://github.com/gama-platform/gama/commit/f2a6c27f9) Temp fix for #3485 + provides an explicit default encoding to projects
+* [22b8e769a](https://github.com/gama-platform/gama/commit/22b8e769a) Removes useless (but error prone) builders from the project
+* [79dbe4226](https://github.com/gama-platform/gama/commit/79dbe4226) Possibility to generate classic graphs from existing nodes
+* [bcbaf76ef](https://github.com/gama-platform/gama/commit/bcbaf76ef) Fixing documentation
+* [2a07df81d](https://github.com/gama-platform/gama/commit/2a07df81d) Export stochanalysis to prevent compilation error in Stats
+* [13a225904](https://github.com/gama-platform/gama/commit/13a225904) [STOCHANALYSE] Adjustement for the calcul of the minimum number of sample required
+* [4ab5dc474](https://github.com/gama-platform/gama/commit/4ab5dc474) [STOCHANALYSE] Add Stochanalyse from CSV file method
+* [022c85c4b](https://github.com/gama-platform/gama/commit/022c85c4b) [BETAD][STOCHANALYSE] Add keyword for stochanalyse (STO) and add to METHOD: STO and BETAD
+* [d85438e8c](https://github.com/gama-platform/gama/commit/d85438e8c) [SALTELLI] Fix the batchValidator for saltelli sampling in exhaustive exploration
+* [2e987be94](https://github.com/gama-platform/gama/commit/2e987be94) [BETAD][STOCHANALYSE] Add method class BetaExploration and StochanalysisExploration
+* [b5e27d002](https://github.com/gama-platform/gama/commit/b5e27d002) [STOCHANALYSE] Add the StochanalysisExploration file
+* [9386a0d24](https://github.com/gama-platform/gama/commit/9386a0d24) [STOCHANALYSE] Add the Stochanalysis class
+* [2ad547410](https://github.com/gama-platform/gama/commit/2ad547410) [MORRIS] Fix morris sampling
+* [d8d5783af](https://github.com/gama-platform/gama/commit/d8d5783af) [BETAD] Fix bug on betaexploration
+* [b5e599104](https://github.com/gama-platform/gama/commit/b5e599104) Add a thread skill to run an action in a thread
+* [ef4e002f0](https://github.com/gama-platform/gama/commit/ef4e002f0) [MODELS] add exhaustive with sampling method in Batch.gaml model exemples
+* [f3b7e5910](https://github.com/gama-platform/gama/commit/f3b7e5910) [FIX] no parameters in exhaustive batch with sampling facet
+* [b2dd3bd69](https://github.com/gama-platform/gama/commit/b2dd3bd69) [BATCH] add beta d based on kuiper distance for SA
+* [f8f4e5c21](https://github.com/gama-platform/gama/commit/f8f4e5c21) [EXT] remove reference to ext lib removed still in build.properties
+* [eedeba9ba](https://github.com/gama-platform/gama/commit/eedeba9ba) Delete com.github.haifengl.smile-math-2.6.0.jar
+* [724e6ca82](https://github.com/gama-platform/gama/commit/724e6ca82) [BATCH] remove ext import, plz one day we'll have a good way to rely on ext lib
+* [b570e03c5](https://github.com/gama-platform/gama/commit/b570e03c5) [BATCH] clean up and continue betad implem
+* [f2e40d5c9](https://github.com/gama-platform/gama/commit/f2e40d5c9) Merge pull request #3481 from Quittqick/GAMA_1.8.2
+* [b9b3438c1](https://github.com/gama-platform/gama/commit/b9b3438c1) [STATS] update sobol opertor to reflect package changes
+* [c6cfde2ae](https://github.com/gama-platform/gama/commit/c6cfde2ae) [STATS] add the smile math lib for empirical distribution
+* [98e363e71](https://github.com/gama-platform/gama/commit/98e363e71) [BATCH] refactor exploration methods and start implementing betad
+* [e093a579f](https://github.com/gama-platform/gama/commit/e093a579f) [EXPLICIT] Add the possibility to read a CSV in the explicit method
+* [ed469269d](https://github.com/gama-platform/gama/commit/ed469269d) Completing network's documentation
+* [7f6a1bc3e](https://github.com/gama-platform/gama/commit/7f6a1bc3e) Typos in the doc (again)
+* [5e3b623d3](https://github.com/gama-platform/gama/commit/5e3b623d3) Typos and formatting in documentation
+* [cd8e2ac03](https://github.com/gama-platform/gama/commit/cd8e2ac03) [SAMPLING] Fix bug on Morris sampling
+* [d5e8565d7](https://github.com/gama-platform/gama/commit/d5e8565d7) [SAMPLING] Fix bug on LatinHypercube sampling
+* [59b9a2c62](https://github.com/gama-platform/gama/commit/59b9a2c62) Fixes a bug in the control flow regarding loop and if statements
+* [73eae2485](https://github.com/gama-platform/gama/commit/73eae2485) Update GamlResource.java
+* [cfb6b5c35](https://github.com/gama-platform/gama/commit/cfb6b5c35) Begins transition to getLocation(IScope) from getLocation() (agents)
+* [9dc84854a](https://github.com/gama-platform/gama/commit/9dc84854a) getLocation(scope) introduced too early. Reverting (again !)
+* [f6344f5b2](https://github.com/gama-platform/gama/commit/f6344f5b2) getLocation(scope) introduced too early. Reverting the previous commit
+* [9bf55c5bf](https://github.com/gama-platform/gama/commit/9bf55c5bf) Moves to functional switch
+* [05aa77ea7](https://github.com/gama-platform/gama/commit/05aa77ea7) Fixes a bug introduced in EGaml related to the spe
+* [680f6209b](https://github.com/gama-platform/gama/commit/680f6209b) Update GamaBundleLoader.java
+* [e596b792d](https://github.com/gama-platform/gama/commit/e596b792d) Simplifies Mesh and Text drawing operations
+* [491a3c666](https://github.com/gama-platform/gama/commit/491a3c666) Simplifies and removes commented code
+* [91f28c294](https://github.com/gama-platform/gama/commit/91f28c294) Simplifies the instantiation of DrawingData
+* [9627a6d96](https://github.com/gama-platform/gama/commit/9627a6d96) Follow-up on #3476 (and also #3477)
+* [fdacafd3e](https://github.com/gama-platform/gama/commit/fdacafd3e) Performance related commit [compilation] #3476
+* [0fc27f5ea](https://github.com/gama-platform/gama/commit/0fc27f5ea) Various optimizations to the graphic context/runtime context
+* [555892a62](https://github.com/gama-platform/gama/commit/555892a62) Continue addressing #3472; turns boolean into EnumSet in descriptions
+* [9a4bba9cb](https://github.com/gama-platform/gama/commit/9a4bba9cb) Prevents a NPE from happening in batch experiments
+* [8f6e454da](https://github.com/gama-platform/gama/commit/8f6e454da) Ommitted to commit these files previously
+* [92f4db211](https://github.com/gama-platform/gama/commit/92f4db211) Addresses #3472, #3468 and marginally #3473
+* [515ea9e19](https://github.com/gama-platform/gama/commit/515ea9e19) for #3473
+* [cb114a046](https://github.com/gama-platform/gama/commit/cb114a046) GamaServer sends a message when the command is unknown
+* [4140ebccb](https://github.com/gama-platform/gama/commit/4140ebccb) Prevents GamaServer from shutting down when loading wrong file
+* [d5896315d](https://github.com/gama-platform/gama/commit/d5896315d) Add support for parameters without type in gama-server - ci release
+* [0cad59886](https://github.com/gama-platform/gama/commit/0cad59886) Allows to import attributes (for nodes and edges) from GraphML datafile.
+* [2271b8716](https://github.com/gama-platform/gama/commit/2271b8716) Merge pull request #3471 from Quittqick/GAMA_1.8.2
+* [6f5782096](https://github.com/gama-platform/gama/commit/6f5782096) [SAMPLING] Changing some parameters names and comments
+* [7ad4d6b04](https://github.com/gama-platform/gama/commit/7ad4d6b04) [SAMPLING] Add some new warning in BatchValidator for Exhaustive method
+* [844d6f7dd](https://github.com/gama-platform/gama/commit/844d6f7dd) [SAMPLING] Add the Orthogonal exploration to ExhaustiveSearch exploration
+* [69317d0e3](https://github.com/gama-platform/gama/commit/69317d0e3) [SAMPLING] Creation of the JAVA Class OrthogonalSampling.java
+* [c543d67bd](https://github.com/gama-platform/gama/commit/c543d67bd) [SAMPLING] Add a new Keyword ORTHOGONAL
+* [6955f925a](https://github.com/gama-platform/gama/commit/6955f925a) [SAMPLING] Add warnings in the BatchValidator in ExperimentPlan.java
+* [78b65c8f6](https://github.com/gama-platform/gama/commit/78b65c8f6) Remove dependencies only used for compiling the grammar
+* [390c3a19b](https://github.com/gama-platform/gama/commit/390c3a19b) ALlows to declare a list following a pragma name
+* [fa14283b6](https://github.com/gama-platform/gama/commit/fa14283b6) Three fixes:
+* [c3add7f05](https://github.com/gama-platform/gama/commit/c3add7f05) Removes useless logging
+* [7dc3888c9](https://github.com/gama-platform/gama/commit/7dc3888c9) [SAMPLING] Reorganized batch.exploration file
+* [99f048daa](https://github.com/gama-platform/gama/commit/99f048daa) [EXHAUSTIVE] Add the possibility to run a Saltelli/Morris/LatinHypercube sampling in Exhaustive method
+* [71ae1531c](https://github.com/gama-platform/gama/commit/71ae1531c) [SAMPLING] Creation of the JAVA Class SaltelliSampling.java
+* [4aa42bca9](https://github.com/gama-platform/gama/commit/4aa42bca9) [SAMPLING] Creation of the JAVA Class MorrisSampling.java
+* [b689ec201](https://github.com/gama-platform/gama/commit/b689ec201) [SAMPLING] Creation of the JAVA Class LatinHypercubeSampling.java
+* [028ea3fec](https://github.com/gama-platform/gama/commit/028ea3fec) [SAMPLING] Creation of a package sampling in batch.exploration with the new JAVA Class SamplingUtils.java
+* [36cd6467d](https://github.com/gama-platform/gama/commit/36cd6467d) [MORRIS] Add the Morris Analysis function in class Stats.java
+* [36e39970b](https://github.com/gama-platform/gama/commit/36e39970b) [MORRIS] Add Keyword MORRIS in class IKeyword.java and MORRIS tag in METHODS List
+* [c426c7194](https://github.com/gama-platform/gama/commit/c426c7194) [MORRIS] Add MorrisExploration.class in CLASSES in class IExploration.java
+* [19ec2083c](https://github.com/gama-platform/gama/commit/19ec2083c) [MORRIS] Creation of the JAVA Class MorrisExploration.java
+* [51de652fa](https://github.com/gama-platform/gama/commit/51de652fa) [MORRIS] Creation of the JAVA Class Morris.java
+* [724d0bb9f](https://github.com/gama-platform/gama/commit/724d0bb9f) Merge pull request #3469 from Quittqick/GAMA_1.8.2
+* [4d15c0b63](https://github.com/gama-platform/gama/commit/4d15c0b63) Merge branch 'gama-platform:GAMA_1.8.2' into GAMA_1.8.2
+* [a131d0294](https://github.com/gama-platform/gama/commit/a131d0294) [Regression] add an operator residuals to compute residuals for regression and update GamaRegression class
+* [c075a2089](https://github.com/gama-platform/gama/commit/c075a2089) Last commit follow-up
+* [cf4861a24](https://github.com/gama-platform/gama/commit/cf4861a24) [Regression] add an operator rSquare to compute adjusted R² for regression
+* [54949eb0d](https://github.com/gama-platform/gama/commit/54949eb0d) [Regression] fix regression operator build documentation
+* [813d7e0c1](https://github.com/gama-platform/gama/commit/813d7e0c1) [Sobol] update model exploration example for Sobol method
+* [c2519a27c](https://github.com/gama-platform/gama/commit/c2519a27c) [Sobol] add a sobolAnalysis operator to perform Sobol on .csv file
+* [2181a4bc2](https://github.com/gama-platform/gama/commit/2181a4bc2) [Sobol] update SobolExploration to use the Sobol class
+* [eb11a7273](https://github.com/gama-platform/gama/commit/eb11a7273) [Sobol] add a Sobol class
+* [111ae8c81](https://github.com/gama-platform/gama/commit/111ae8c81) TCP messages sent won't be escaped nor have automaticaly end-of-line appended in raw mode
+* [ba7b7e007](https://github.com/gama-platform/gama/commit/ba7b7e007) tcp raw dont send additional character on connected
+* [8fa52a277](https://github.com/gama-platform/gama/commit/8fa52a277) ci release
+* [d98ae7921](https://github.com/gama-platform/gama/commit/d98ae7921) Update ClientService.java
+* [7c7f0e94c](https://github.com/gama-platform/gama/commit/7c7f0e94c) Should provide a solution to #3460. Please test and report !
+* [e7373db1b](https://github.com/gama-platform/gama/commit/e7373db1b) Fixes #3465 and improves the consistency of views regarding color/themes
+* [a09ac6293](https://github.com/gama-platform/gama/commit/a09ac6293) gamaserver try ssl socket
+* [6c4f70775](https://github.com/gama-platform/gama/commit/6c4f70775) gamaserver catch an exception
+* [ca9d94a39](https://github.com/gama-platform/gama/commit/ca9d94a39) ci release
+* [0bd6ff841](https://github.com/gama-platform/gama/commit/0bd6ff841) Tentative fix for #3467 please test
+* [b6bc9f8b4](https://github.com/gama-platform/gama/commit/b6bc9f8b4) small message in websocket
+
 * [5ab27e15b](https://github.com/gama-platform/gama/commit/5ab27e15b) - Fix typos in model
 * [0c492b2d8](https://github.com/gama-platform/gama/commit/0c492b2d8) - [FIX] Re-add removed xtext dependency Re-add org.apache.commons.lang next to lang3 (cf commit efa57054df0d55fe2f0adebea432c73f7e6abc7e ) as needed by xtext to compile. Without this dependency, after a 'clean' in Eclipse, Gama doesn't start anymore
 * [989d0fab2](https://github.com/gama-platform/gama/commit/989d0fab2) - Updating version number to 1.8.2-RC2 for installers
