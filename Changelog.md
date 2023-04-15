@@ -112,7 +112,7 @@ The description of all preferences can be found at this [page](https://gama-plat
 You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=+is%3Aclosed+label%3A%22V.+1.8.1%22%2C%22V.+1.9.1%22). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any issue on github (via the mailing list or internally for example).
 
 # Changes that can impact models
-### Errors: concepts that cannot be used anymore 
+### 🔴 Errors 🔴: concepts that cannot be used anymore 
 * `gama.pref_lib_r`, `gama.pref_lib_spatialite`, `gama.pref_optimize_agent_memory`, `gama.pref_display_triangulator` have been removed
 * the `method` statement in `batch` experiments does not exist anymore. See the documentation on `batch`.
 * the `material` type (and the corresponding `material:` facet in `draw:`) does not exist anymore and has not been replaced.
@@ -129,7 +129,29 @@ You can also check the complete list of the closed issues on the [github reposit
 * `event ['k']` should be rewritten as `event 'k'`.
 * `generate_complete_graph`, `generate_barabasi_albert`, `generate_watts_strogatz`, and `as_distance_graph` now take different arguments. Please refer to their documentation. 
 
-### Warnings: 
+### 🟠 Warnings 🟠: 
+* `grid` + `lines:` is deprecated and replaced by `border:`
+* `save` + `type:` is deprecated and replaced by `format:`
+* `display` + `draw_env:` is deprecated and replaced by `axes:`
+* `display` + `synchronized:` is deprecated. `synchronized:` should now be defined on `output:`
+* `display` + `camera_pos:` is deprecated. Should be replaced by `location:` defined on a `camera` statement inside the `display`
+* `display` + `camera_interaction:` is deprecated. Should be replaced by `locked:` defined on a `camera` statement inside the `display`
+* `display` + `camera_up_vector:` is deprecated. Not used anymore.
+* `display` + `camera_look_pos:` is deprecated. Should be replaced by `target:` defined on a `camera` statement inside the `display`
+* `display` + `focus:` is deprecated. Should be replaced by `target:` defined on a `camera` statement inside the `display`
+* `display` + `ambient_light:` is deprecated. Should be replaced by `intensity:` defined on a `light #ambient` statement inside the `display`
+* `light` + `position:` is deprecated and replaced by `location:`
+* `light` + `update:` is deprecated and replaced by `dynamic:`
+* `light` + `color:` is deprecated and replaced by `intensity:`
+* `light` + `name:` now takes a `string` and not an `int`
+* `light` + `draw_light:` is deprecated and replaced by `show:`
+* `light` + `type:` now takes a `string` among `#spot`, `#point` or `#direction`
+* `user_input` is deprecated and should be replaced by `user_input_dialog`
+* `draw` + `empty:` is deprecated and replaced by `wireframe:`
+* `image` (layer) + `file:` is deprecated and replaced by the direct use of the file name as the default facet
+* `event` now takes a string for its default facet (preferably the defined constants like `#mouse_move`, `#left_arrow`, etc.)
+* `event` + `action:` is deprecated as the definition of the action should directly follow the statement definition
+* the `with_optimizer_type` operator is deprecated and replaced by `with_shortestpath_algorithm`
 
 ## Added models
 
