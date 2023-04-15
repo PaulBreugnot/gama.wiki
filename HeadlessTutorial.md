@@ -5,7 +5,7 @@ All the files related to this tutorial (images and models) are available in the 
 
 ## Example using python with Headless legacy
  
-```
+```python
 import os
 
 # GAMA Folder is the full path to you GAMA headless folder. 
