@@ -1,18 +1,18 @@
 # GAMA 1.9.1 is out
-The GAMA development team is pleased to announce the release of GAMA 1.9. 
+**The GAMA development team is pleased to announce the release of GAMA 1.9. **
 
 This version, while maintaining the power, stability, expressiveness and ease of use of GAMA, brings new capabilities and openings to the platform, making it even more intuitive to use by modelers and even more versatile in terms of applications. 
 
-This major release of GAMA contains many new features and fixes, including 
+This major release of GAMA contains many new features and fixes, including:
 
-- a server mode of GAMA, offering a clear and extensible exchange protocol, which completely revolutionizes the way to interact with the platform from R, Python or any web client. 
-- increased model exploration possibilities thanks to new calibration and optimization methods, also directly usable in the server mode. 
-- the addition of two new data types, `field` and `image`, which make it even easier to load, analyze, visualize and produce raster data
-- a much more powerful graph manipulation than previous versions, but still easy to couple with agents
-- a focus on urban mobility applications, with `skill` `advanced_driving` and `pedestrian`, which make it much easier to produce realistic large-scale models.
-- the possibility to simulate in GAMA physical interactions between agents thanks to the new `skill`s `static_body`, `dynamic_body` and `physical_simulation`, which rely on the native `bullet` library. 
-- a much more fluid and powerful IDE, offering support for all the latest technologies, from HiDPI displays to JDK 17 and Apple Silicon processors. 
-- New and faster display capabilities, offering more intuitive handling of agents and display surfaces. 
+- **A new server mode** of GAMA, offering a clear and extensible exchange protocol, which completely revolutionizes the way to interact with the platform from R, Python or any web client. 
+- **Increased model exploration possibilities** thanks to new calibration and optimization methods, also directly usable in the server mode. 
+- **The addition of the two new data types `field` and `image`**, which make it even easier to load, analyze, visualize and produce raster data
+- **A much more powerful graph manipulation** than previous versions, but still easy to couple with agents
+- **A focus on urban mobility applications**, with `skill` `advanced_driving` and `pedestrian`, which make it much easier to produce realistic large-scale models.
+- **The possibility to simulate physical interactions between agents** thanks to the new `skill`s `static_body`, `dynamic_body` and `physical_simulation`, which rely on the native `bullet` library. 
+- **A much more fluid and powerful IDE**, offering support for all the latest technologies, from HiDPI displays to JDK 17 and Apple Silicon processors. 
+- **New and faster display capabilities**, offering more intuitive handling of agents and organisation of display surfaces, making it easier than ever to build interactive simulations, serious games or advanced scientific visualisations.
 
 
 # Major changes from 1.8.1 to 1.9.1
