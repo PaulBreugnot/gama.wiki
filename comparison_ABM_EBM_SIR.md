@@ -1,3 +1,8 @@
+<img width="960" alt="Annotation 2023-04-14 174555_toy_epid_models_sir_abmvebm" src="https://user-images.githubusercontent.com/4437331/232093651-c88e5b83-0984-4d73-8b80-2ebed872aaa0.png">
+
+
+Path: Library models/Toy Models/Epidemiology/models/SIR (ABM vs EBM).gaml
+
 ```java
 
 /**
@@ -167,10 +172,5 @@ experiment Simulation_ABM_EBM type: gui {
 }
 
 ```
-
-SCREENSHOT
-
-<img width="960" alt="Annotation 2023-04-14 174555_toy_epid_models_sir_abmvebm" src="https://user-images.githubusercontent.com/4437331/232093651-c88e5b83-0984-4d73-8b80-2ebed872aaa0.png">
-
 
 
