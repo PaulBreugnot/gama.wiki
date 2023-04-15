@@ -108,15 +108,15 @@
 8. [Exhaustive list of GAMA Keywords](Exhaustive-list-of-GAMA-Keywords)
 
 ## [Tutorials](Tutorials)
-  1.[Pedagogical materials](Pedagogical-Materials)
-1. [Predator Prey](PredatorPrey)
-2. [Road Traffic](RoadTrafficModel)
-3. [3D Tutorial](ThreeD)
-4. [Incremental Model](IncrementalModel)
-5. [Luneray's flu](LuneraysFlu)
-6. [BDI Agents](BDIAgents)
+1. [Pedagogical materials](Pedagogical-Materials)
+  1. [Predator Prey](PredatorPrey)
+  2. [Road Traffic](RoadTrafficModel)
+  3. [3D Tutorial](ThreeD)
+  4. [Incremental Model](IncrementalModel)
+  5. [Luneray's flu](LuneraysFlu)
+  6. [BDI Agents](BDIAgents)
 
-  2.[Code Examples](CodeExamples)
+2. [Code Examples](CodeExamples)
 
 ## [Developing GAMA](developingGAMA)
 1. [Installing the GIT version](InstallingGitVersion)
