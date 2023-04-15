@@ -2,7 +2,8 @@
 
 This tutorial presents an example for using Headless. The tutorial shows how to use Headless Legacy mode, Headless batch and Headless server.
 All the files related to this tutorial (images and models) are available in the Headless folder (headless/samples/predatorPrey).
-## Example on using Headless legacy
+
+## Example using python with Headless legacy
 
 ```
 import os
@@ -23,6 +24,8 @@ os.system("gama-headless.bat " + XML_file + " "+ Output_folder)
 print("Results of the model is in the folder:" + Output_folder)
 print("Snapshot is store in the folder:" + Output_folder + r"\snapshot")
 ```
+The results of the experiment is stored in the set folder. In which the snapshot for every step is also saved in the snapshot folder.
+![Uploading image.png…]()
 
 ## Example on using Headless batch
 
