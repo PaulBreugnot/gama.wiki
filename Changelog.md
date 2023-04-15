@@ -1,8 +1,15 @@
-# 
-## 
-
-
 # Major changes from 1.8.1 to 1.9.0
+
+## Modelling improvements
+### Field type
+### Image type
+### Pedestrian skill
+### Driving skill
+### Physics addition
+
+
+
+
 
 
 ## Mobility modelling 
