@@ -1,4 +1,4 @@
-<img width="960" alt="Annotation 2023-04-15 122128_SchellingAgents" src="https://user-images.githubusercontent.com/4437331/232208772-3b0100af-bc7e-4e1d-af8a-605b2adc44ab.png">
+<img width="960" alt="Annotation 2023-04-15 122128_SchellingAgents" src="https://user-images.githubusercontent.com/4437331/232208772-3b0100af-bc7e-4e1d-af8a-605b2adc44ab.png"/>
 
 Path: Library models/Toy Models/Segregation (Schelling)/models/Segregation (Agents).gaml
 
