@@ -19,10 +19,19 @@ SOBOL, PSO, Custom
 ### Headless batch
 * **batch** makes it possible to run a simulation in gama-headless without any external file in a simple command line
 ### Reproducibility and random number generation
+* Addition of several new random number generators
 
 ## Displays
 ### OpenGL improvements
-* faster visualisation 
+Great improvements have been done on the displays and specifically on opengl ones. Key points are:
+* Lot faster (2 times) on geometries
+* Rendering of large-scale images, grids, fields or matrices using the new `mesh` layer, with several colouring options
+* More flexibility:
+ * `camera` statement to specify the dynamic movements of the camera
+ * `light` statements to specify the lighting(s) of the scene
+ * `rotate` statement to specify the rotation of the full screen
+* Better and more accurate rendering of texts (with 3D, etc.)
+* Possibility to choose between several predefined cameras, to save cameras, etc.
 ### `mesh` layer
 * display large rasters
 ### `layout` improvements
@@ -44,6 +53,8 @@ SOBOL, PSO, Custom
 ### `thread` skill
 The new thread skill allows to run actions in a specific thread. In particular, this skill is intended to define the minimal set of behaviours required for agents that are able to run an action in a thread.
 ### File manipulations: `copy`, `zip`, `delete`, `save` improvements
+* One can now completely manipulate files directly in the gama models with dedicated [`copy_file`](OperatorsBC#copy_file), [`delete_file`](OperatorsDH#delete_file), [`rename_file`](OperatorsNR#rename_file)(which can be used to move a file), [`zip`](OperatorsSZ#zip) and [`unzip`](OperatorsSZ#zip) operators.
+* `save` accepts more file formats and provides a hook for developers to develop `ISaveDelegate`s
 ### `network` skill improvements
 To increase the integration between Gama and other applications we improved a lot the network capabilities:
 * The communication with *web-services* is now easier with the possibility to execute post/get/update/delete HTTP requests directly in gaml with extensions of the `send` action of the networking skill, as described in the `HTTP POST.gaml` and `HTTP GET.gaml` of the `Plugin models` library.
@@ -85,26 +96,6 @@ The MacOS version is signed and we have a special build for the M1 architecture 
 ### Preferences setting
 #### Flags 
 #### Global or workspace scopes
-
-
-## User interaction
-* It is now possible to open wizards and dialogs from the GAML code thanks to the [user_confirm](OperatorsSZ#user_confirm), [user_input_dialog](OperatorsSZ#user_input_dialog), [wizard](OperatorsSZ#wizard) and [wizard_page](OperatorsSZ#wizard_page) operators.
-
-## OpenGL displays
-Great improvements have been done on the displays and specifically on opengl ones. Key points are:
-* Lot faster (2 times) on geometries
-* Rendering of large-scale images, grids, fields or matrices using the new `mesh` layer, with several colouring options
-* More flexibility:
- * `camera` statement to specify the dynamic movements of the camera
- * `light` statements to specify the lighting(s) of the scene
- * `rotate` statement to specify the rotation of the full screen
-* Better and more accurate rendering of texts (with 3D, etc.)
-* Possibility to choose between several predefined cameras, to save cameras, etc.
-
-
-
-## File manipulation
-You can now completely manipulate files directly in the gama models with dedicated [`copy_file`](OperatorsBC#copy_file), [`delete_file`](OperatorsDH#delete_file), [`rename_file`](OperatorsNR#rename_file)(which can be used to move a file), [`zip`](OperatorsSZ#zip) and [`unzip`](OperatorsSZ#zip) operators.
 
 ## Bug fixes
 * A huge work has been done to make this version more stable and bug free
