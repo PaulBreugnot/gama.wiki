@@ -7,6 +7,8 @@
       1. [SIR (ABM vs EBM).gaml](comparison_ABM_EBM_SIR), 1 experiment
    4. Evacuation
       1. [Continuous Move.gaml](ContinuousMove), 1 experiment
-   4. Flood Simulation
+   5. Flood Simulation
       1. [Hydrological Model.gaml](HydrologicaModel), 1 experiment
+   6. Segragation (Schelling)
+      1. [Segregation (Agents).gaml](Segregation_Agents), 1 experiment
       
