@@ -13,6 +13,8 @@ GAMA_folder_with_SDK = r"D:\software\GAMA_1.9.0_Windows_with_JDK\headless"
 
 # The example model can be found in the sample model.
 Model_file = GAMA_folder_with_SDK + r"\samples\predatorPrey\predatorPrey.gaml"
+
+# The experiment should be the GUI experiment.
 ExperimentName = "prey_predator"
 XML_file = GAMA_folder_with_SDK + r"\samples\predatorPrey.xml"
 Output_folder = GAMA_folder_with_SDK + r"\samples\predatorPrey"
@@ -25,8 +27,8 @@ print("Results of the model is in the folder:" + Output_folder)
 print("Snapshot is store in the folder:" + Output_folder + r"\snapshot")
 ```
 The results of the experiment is stored in the set folder. In which the snapshot for every step is also saved in the snapshot folder.
-![Editors pane in Preferences.](https://user-images.githubusercontent.com/11825516/232184826-53d83320-6cc2-4025-b619-632eb10739d2.png)
-<img width="590" alt="predatorPreSnapshot" src="https://user-images.githubusercontent.com/11825516/232184826-53d83320-6cc2-4025-b619-632eb10739d2.png">
+![Snapshot folder of Headless legacy](https://user-images.githubusercontent.com/11825516/232184826-53d83320-6cc2-4025-b619-632eb10739d2.png)
+
 
 ## Example on using Headless batch
 
