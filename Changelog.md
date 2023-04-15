@@ -15,8 +15,9 @@ This major release of GAMA contains many new features and fixes, including:
 - **A much more fluid and powerful IDE**, offering support for all the latest technologies, from HiDPI displays to JDK 17 and Apple Silicon processors. 
 - **New and faster display capabilities**, offering more intuitive handling of agents and organisation of display surfaces, making it easier than ever to build interactive simulations, serious games or advanced scientific visualisations.
 
-
 # Major changes from 1.8.1 to 1.9.1
+
+***
 
 ## Modelling improvements
 ### `field` type
@@ -61,6 +62,8 @@ Try out:
 * Interaction between static (skill ```static_body```) and dynamic (skill ```dynamic_body```) 3D objects ([Eroding Vulcano.gaml](https://github.com/gama-platform/gama/tree/GAMA_1.9.1/simtools.gaml.extensions.physics/models/Physics%20Engine/models/Eroding%20Vulcano.gaml))
 * Manage 3D objects movement based on a Digital Elevation Model ([Flow on Terrain.gaml](https://github.com/gama-platform/gama/tree/GAMA_1.9.1/simtools.gaml.extensions.physics/models/Physics%20Engine/models/Flow%20on%20Terrain.gaml))
 
+***
+
 ## Experiment
 ### Batch methods
 Batch experiments have been rework to better distinguish simulation exploration and model calibration. On the first hand, modelers should engage in simulation exploration if they want to launch many simulations across the parameter space, better understand the contribution of stochasticity and evaluate the specific contribution of given parameters to output variability. On the other hand, modelers should use calibration methods if they want to find parameters values of the models, so the simulation outputs are as close as possible to desired ones. A detailed description is provided in this [wiki page](https://github.com/gama-platform/gama/wiki/ExplorationMethods).
@@ -75,6 +78,8 @@ We implement a way to launch Gama `batch` experiment in headless with a simple c
 ### Reproducibility and random number generation
 * Great effort towards tracking and limiting the use of random generators outside the ones built in GAMA
 * Addition of several new random number generators
+
+***
 
 ## Displays
 ### OpenGL improvements
@@ -93,11 +98,15 @@ Great improvements have been done on the displays and specifically on opengl one
 * Allow to easily split or compose the displays 
 * Possibility to define borderless displays
 
+***
+
 ## User Interface
 ### Support of HiDPI
 * HiDPI and various "display zooms" are now supported natively. Displays, text and icons scale up and down accordingly. Only issues remaining is that the text and icons can be blurry and pixelised on some configurations (Windows 10, Windows 11 with 150% zoom, etc.)
 ### Support of dark mode 
 * Light and dark modes are also now supported out of the box. Preferences allow GAMA to impose its own theme or follow the one defined in the OS. A new syntax highlighting theme for dark mode is accessible from the preferences too.
+
+***
 
 ## User Interaction
 ### Addition of wizards and dialogs
@@ -112,6 +121,8 @@ Try out:
 
 ### Clipboard
 * the clipboard can be written and read using the `copy_to_clipboard(value)` and `copy_from_clipboard(type)` operators
+
+***
 
 ## Advanced programming usages
 
@@ -155,6 +166,8 @@ Try out:
 
 Non spatial graph can be rendered using operators to locate nodes on a circle, as a grid lattice or considering connection as forces.
 
+***
+
 ## GAMA Server
 
 **gama-server** runs an instance of gama-headless that will just wait for commands and execute them live. See the corresponding [wiki page](https://github.com/gama-platform/gama/wiki/HeadlessServer) to setup a server instance of Gama.
@@ -181,8 +194,9 @@ In addition, the macOS version is now fully signed. Linux and macOS users can al
 ### New versions of native libraries: SWT, JTS, GeoTools, bullet, JOGL, JGraphT
 All the major libraries on which GAMA is relying have been bumped to their latest versions, except GeoTools (version 25) and JGraphT (version 1.5.1).
 
+***
 
-# Changes that can impact models
+## Changes that can impact models
 ### 🔴 Errors 🔴: concepts that cannot be used anymore 
 * `gama.pref_lib_r`, `gama.pref_lib_spatialite`, `gama.pref_optimize_agent_memory`, `gama.pref_display_triangulator` have been removed
 * In experiment, the method statement `exhaustive` and `explicit` does not exist anymore. Use `exploration` instead, see the related documentation on [`batch`](https://github.com/gama-platform/gama/wiki/ExplorationMethods).
@@ -224,7 +238,9 @@ All the major libraries on which GAMA is relying have been bumped to their lates
 * `event` + `action:` is deprecated as the definition of the action should directly follow the statement definition
 * the `with_optimizer_type` operator is deprecated and replaced by `with_shortestpath_algorithm`
 
-## New Preferences
+***
+
+## Preferences
 The description of all preferences can be found at this [page](https://gama-platform.org/wiki/next/Preferences). A number of new preferences have been added to cover existing or new aspects of the platform. They are summarised below.
 ### New preferences
 #### Interface tab
@@ -258,9 +274,12 @@ Modellers running the headless or gui versions of GAMA can now pass preferences 
 #### Global or workspace scopes
 The default behaviour of GAMA makes sharing preferences between workspaces and models easy, since they are global to the user account. In some instances, however, it can be necessary to restrict them to a local scope (i.e. a workspace). In that case, launching GAMA with the `-Duse_global_preference_store=false` will make it save its preferences in the current workspace and not globally anymore. 
 
-# Bug fixes
+***
 
+## Bug fixes
 You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=created%3A%3E%3D2020-06-10+is%3Aopen). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any issue on github (via the mailing list or internally for example).
+
+***
 
 ## Added models
 The library of models has undergone some changes. Besides making sure all the models compile and run fine under the new version of GAMA, it also brings some new models, which are listed below:
