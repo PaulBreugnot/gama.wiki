@@ -62,7 +62,7 @@ Here are detailed steps to create and configure a new GAMA plug-in.
  
         2. add (at least minimum) the two plug-ins "msi.gama.core" and "msi.gama.ext" in the "Required Plug-ins". When you click on "Add", a new window will appear without any plug-in. Just write the beginning of the plug-in name in the text field under "Select a plug-in".
       
-     <img width="614" alt="Annotation 2023-04-13 173511_dependenciesAnnotation" src="https://user-images.githubusercontent.com/4437331/231811258-2a354b27-1e00-43cc-ae4e-e1932e8ca796.png">
+     <img width="614" alt="Annotation 2023-04-13 173511_dependenciesAnnotation" src="https://user-images.githubusercontent.com/4437331/231811258-2a354b27-1e00-43cc-ae4e-e1932e8ca796.png"/>
       
       7. Click on the Runtime tab to open the Runtime pane:
 
