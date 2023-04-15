@@ -5,7 +5,7 @@ Path: Plugin models/Physics Engine/models/Play Pool.gaml
 ```java
 
 /**
-* Name: Pool using Physic Engine
+* Name: Pool using Physics Engine
 * Author: Arnaud Grignard (2012) --revised by Alexis Drogoul (2021)
 * Description: This is a model that allows the user to play a (simplistic) game of pool in order to show how the physics engine works. It also
 * demonstrates the effect of different physical properties (friction, restitution, etc.) 
