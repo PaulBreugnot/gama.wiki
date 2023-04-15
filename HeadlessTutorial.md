@@ -11,7 +11,7 @@ import os
 # GAMA Folder is the full path to you GAMA headless folder. 
 GAMA_folder_with_SDK = r"D:\software\GAMA_1.9.0_Windows_with_JDK\headless"
 
-# The example model can be found in the sample model.
+# The example model can be found in the sample folder.
 Model_file = GAMA_folder_with_SDK + r"\samples\predatorPrey\predatorPrey.gaml"
 
 # The experiment should be the GUI experiment.
