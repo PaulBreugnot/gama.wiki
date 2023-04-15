@@ -1,4 +1,4 @@
-<img width="960" alt="Annotation 2023-04-14 182942_AntForaging" src="https://user-images.githubusercontent.com/4437331/232103699-b1b21e2f-c178-4e84-96f5-de945a87c715.png">
+<img width="960" alt="Annotation 2023-04-14 182942_AntForaging" src="https://user-images.githubusercontent.com/4437331/232103699-b1b21e2f-c178-4e84-96f5-de945a87c715.png"/>
 
 Path: Library models/Toy Models/Ants (Foraging and Sorting)/models/Ant Foraging.gaml
 
