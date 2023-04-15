@@ -81,6 +81,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 
 ### 2023 
 
+* [Laclef, E., Lurette, A., Taillandier, P., Hassoun, P., Parisot, S., Allain, C., ... & González-García, E. (2023). Alternative hormone-free reproduction management of a dairy sheep flock disrupts the farm's annual feeding system calendar and its associated strategies. Journal of Dairy Science.](https://www.sciencedirect.com/science/article/pii/S0022030223001674)
 * [Truong, Q. C., Drogoul, A., Gaudou, B., Taillandier, P., Huynh, N. Q., Nguyen, T. H., ... & Espagne, E. (2023). An Agent-Based Model for Land-Use Change Adaptation Strategies in the Context of Climate Change and Land Subsidence in the Mekong Delta. Sustainability, 15(6), 5355.](https://www.mdpi.com/2071-1050/15/6/5355)
 * [Perrette, B., Cruz, C., Cherifi, H. A local Agent-Based Model of COVID-19 spreading and interventions. French Regional Conference on Complex Systems, CSS France, May 2023, Le Havre, France.](https://hal.science/hal-04055099/document)
 * [Wang, R., Zhao, D., & Min, B. C. (2023). Initial Task Allocation for Multi-Human Multi-Robot Teams with Attention-based Deep Reinforcement Learning. arXiv preprint arXiv:2303.02486.](https://arxiv.org/pdf/2303.02486.pdf)
