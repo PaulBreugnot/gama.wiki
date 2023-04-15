@@ -4,7 +4,20 @@ This tutorial presents an example for using Headless. The tutorial shows how to 
 All the files related to this tutorial (images and models) are available in the Headless folder (headless/samples/predatorPrey).
 ## Example on using Headless legacy
 
+```
+import os
 
+GAMA_folder_with_SDK = r"D:\software\GAMA_1.9.0_Windows_with_JDK\headless"
+Model_file = GAMA_folder_with_SDK + r"\samples\predatorPrey\predatorPrey.gaml"
+ExperimentName = "prey_predator"
+XML_file = GAMA_folder_with_SDK + r"\samples\predatorPrey.xml"
+Output_folder = GAMA_folder_with_SDK + r"\samples\predatorPrey"
+os.chdir(GAMA_folder_with_SDK)
+os.system("gama-headless.bat -xml " + ExperimentName + " " + Model_file + " " + XML_file)
+os.system("gama-headless.bat " + XML_file + " "+ Output_folder)
+print("Results of the model is in the folder:" + Output_folder)
+print("Snapshot is store in the folder:" + Output_folder + r"\snapshot")
+```
 ## Example on using Headless batch
 
 
