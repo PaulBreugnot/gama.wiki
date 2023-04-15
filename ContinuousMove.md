@@ -1,5 +1,4 @@
-![Annotation 2023-04-15 141132](https://user-images.githubusercontent.com/4437331/232223246-be336b75-607f-402a-808d-ce6f3d3fec68.png)
-
+<img width="960" alt="Annotation 2023-04-14 184314_ContinuousMove" src="https://user-images.githubusercontent.com/4437331/232225645-73d26e9b-141e-4e82-912d-355baefa6840.png"/>
 
 Path: Library models/Toy Models/Evacuation/models/Continuous Move.gaml
 
