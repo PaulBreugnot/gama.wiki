@@ -19,6 +19,12 @@ This major release of GAMA contains many new features and fixes, including:
 
 ***
 
+## GAMA Server mode
+
+**gama-server** is a new way of running GAMA experiments. It consists in an instance of gama-headless that, once launched, waits for commands sent through websockets and executes them. These commands follow a clear and extensible protocol, enabling its use in many contexts, from the definition of experiment plans in R to the design of dashboards in JavaScript. See the corresponding [wiki page](https://github.com/gama-platform/gama/wiki/HeadlessServer) to setup a server instance of Gama.
+
+***
+
 ## Modelling improvements
 ### `field` type
 A new variable type (field) to support the management (import and use) of large raster geographic data. It allows in particular to:
@@ -167,10 +173,6 @@ Try out:
 Non spatial graph can be rendered using operators to locate nodes on a circle, as a grid lattice or considering connection as forces.
 
 ***
-
-## GAMA Server
-
-**gama-server** runs an instance of gama-headless that will just wait for commands and execute them live. See the corresponding [wiki page](https://github.com/gama-platform/gama/wiki/HeadlessServer) to setup a server instance of Gama.
 
 ## OS and computing environments
 GAMA 1.9.1 has been tested on:
