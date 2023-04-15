@@ -76,10 +76,18 @@ _Note that this version drops the support for 32 bits architectures._
 ## User interaction
 * It is now possible to open wizards and dialogs from the GAML code thanks to the [user_confirm](OperatorsSZ#user_confirm), [user_input_dialog](OperatorsSZ#user_input_dialog), [wizard](OperatorsSZ#wizard) and [wizard_page](OperatorsSZ#wizard_page) operators.
 
-## Display OpenGL
-Great improvements have been done on the displays and specifically on opengl ones. Keypoints are:
-* It is a lot faster (2 times)
-* It is more flexible and all the display's settings about the camera/rotation/light are now done with proper separate statements inside the display instead of through facets
+## OpenGL displays
+Great improvements have been done on the displays and specifically on opengl ones. Key points are:
+* Lot faster (2 times) on geometries
+* Rendering of large-scale images, grids, fields or matrices using the new `mesh` layer, with several colouring options
+* More flexibility:
+** `camera` statement to specify the dynamic movements of the camera
+** `light` statements to specify the lighting(s) of the scene
+** `rotate` statement to specify the rotation of the full screen
+* Better and more accurate rendering of texts (with 3D, etc.)
+* Possibility to choose between several predefined cameras, to save cameras, etc.
+
+
 
 ## File manipulation
 You can now completely manipulate files directly in the gama models with dedicated [`copy_file`](OperatorsBC#copy_file), [`delete_file`](OperatorsDH#delete_file), [`rename_file`](OperatorsNR#rename_file)(which can be used to move a file), [`zip`](OperatorsSZ#zip) and [`unzip`](OperatorsSZ#zip) operators.
