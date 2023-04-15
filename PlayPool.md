@@ -1,4 +1,4 @@
-<img width="960" alt="Annotation 2023-04-15 183519_PlayPool" src="https://user-images.githubusercontent.com/4437331/232238579-c7393159-041d-4ec6-9b19-eee2ac6927d7.png"/>
+<img width="960" alt="Annotation 2023-04-15 184506_playpool" src="https://user-images.githubusercontent.com/4437331/232238771-6cdcfb07-f41b-497d-a335-89e6281a655a.png"/>
 
 Path: Plugin models/Physics Engine/models/Play Pool.gaml
 
