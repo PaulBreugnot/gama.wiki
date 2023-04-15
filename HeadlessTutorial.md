@@ -4,7 +4,7 @@ This tutorial presents an example for using Headless. The tutorial shows how to 
 All the files related to this tutorial (images and models) are available in the Headless folder (headless/samples/predatorPrey).
 
 ## Example using python with Headless legacy
-
+ 
 ```
 import os
 
