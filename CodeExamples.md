@@ -17,6 +17,8 @@
       1. [Hydrological Model.gaml](HydrologicaModel), 1 experiment
    6. Segregation (Schelling)
       1. [Segregation (Agents).gaml](Segregation_Agents), 1 experiment
+   7. Sugarscape
+      1. [Sugarscape.gaml](Sugarscape), 1 experiment
 3. Plugin Models
    1. Pedestrian Skill
       1. [Complex environment-walk.gaml](pedestrian_complex_environment), 1 experiment
