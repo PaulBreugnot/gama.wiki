@@ -182,8 +182,8 @@ In addition, the macOS version is now fully signed. Linux and macOS users can al
 All the major libraries on which GAMA is relying have been bumped to their latest versions, except GeoTools (version 25) and JGraphT (version 1.5.1).
 
 ## Preferences
-The description of all preferences can be found at this [page](https://gama-platform.org/wiki/next/Preferences).
-### Addition of preferences
+The description of all preferences can be found at this [page](https://gama-platform.org/wiki/next/Preferences). A number of new preferences have been added to cover existing or new aspects of the platform. They are summarised below.
+### New preferences
 #### Interface tab
 * _Startup_ Remember Gama windows sizes
 * _Startup_ Several prompts related to the use of workspaces
@@ -208,11 +208,12 @@ The description of all preferences can be found at this [page](https://gama-plat
 #### (New) Experimental
 This tab holds experimental preferences that should be use with care
 
-### Preferences setting
-
-#### Flags 
-
+### Setting and sharing preferences
+Gama 1.9.1 brings new options for setting preferences and sharing them among models. 
+#### Passing preferences to GAMA at startup
+Modellers running the headless or gui versions of GAMA can now pass preferences to the executable using arguments (either in the headless script or in the `Gama.ini` file). The syntax is `-Dpref_name=value` (for instance `-Dpref_display_synchronized=true` to synchronise displays, including snapshots of headless GAMA, with the simulation).  
 #### Global or workspace scopes
+The default behaviour of GAMA makes sharing preferences between workspaces and models easy, since they are global to the user account. In some instances, however, it can be necessary to restrict them to a local scope (i.e. a workspace). In that case, launching GAMA with the `-Duse_global_preference_store=false` will make it save its preferences in the current workspace and not globally anymore. 
 
 # Bug fixes
 
