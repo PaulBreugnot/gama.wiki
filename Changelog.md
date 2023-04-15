@@ -103,7 +103,7 @@ The MacOS version is signed and we have a special build for the M1 architecture 
 
 # Detailed closed issues
 
-You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=+is%3Aclosed+label%3A%22V.+1.8.2%22%2C%22V.+1.9.0%22). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any issue on github (via the mailing list or internally for example).
+You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=+is%3Aclosed+label%3A%22V.+1.8.1%22%2C%22V.+1.9.1%22). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any issue on github (via the mailing list or internally for example).
 
 # Detailed commits list
 
