@@ -25,7 +25,8 @@ print("Results of the model is in the folder:" + Output_folder)
 print("Snapshot is store in the folder:" + Output_folder + r"\snapshot")
 ```
 The results of the experiment is stored in the set folder. In which the snapshot for every step is also saved in the snapshot folder.
-![Uploading image.png…]()
+
+<img width="590" alt="predatorPreSnapshot" src="https://user-images.githubusercontent.com/11825516/232184826-53d83320-6cc2-4025-b619-632eb10739d2.png">
 
 ## Example on using Headless batch
 
