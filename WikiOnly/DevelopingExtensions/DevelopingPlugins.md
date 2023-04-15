@@ -13,7 +13,7 @@ Here are detailed steps to create and configure a new GAMA plug-in.
   
   1. From the Eclipse main menu tab, click on File, then New, then Project, then finally select plug-in project.
 
-     <img width="317" alt="Annotation 2023-04-14 051051_fileNPP" src="https://user-images.githubusercontent.com/4437331/231932044-e687832c-b826-4363-876b-5858bad7102b.png">
+     <img width="317" alt="Annotation 2023-04-14 051051_fileNPP" src="https://user-images.githubusercontent.com/4437331/231932044-e687832c-b826-4363-876b-5858bad7102b.png"/>
 
   2. In the "New plug-in Project" / "Plug-in project" window:
      1. Choose as **name** « name\_of\_the\_plugin » (or anything else)*
@@ -23,7 +23,7 @@ Here are detailed steps to create and configure a new GAMA plug-in.
      5. working set is unchecked
      6. Click on "Next"
 
-     <img width="356" alt="Annotation 2023-04-13 1300361_NewPlug_0" src="https://user-images.githubusercontent.com/4437331/231739147-ecf4aeed-9be0-4a90-8fd9-5cf4da55dec2.png">
+     <img width="356" alt="Annotation 2023-04-13 1300361_NewPlug_0" src="https://user-images.githubusercontent.com/4437331/231739147-ecf4aeed-9be0-4a90-8fd9-5cf4da55dec2.png"/>
 
   3. In the "New plug-in Project" / "Content" window:
      1. Id : could contain the name of your institution and/or your project, e.g. « irit.maelia.gaml.additions »
@@ -34,13 +34,13 @@ Here are detailed steps to create and configure a new GAMA plug-in.
      6. Check "No" when it asks "Would you like to create a rich client application ?"
      7. Click on "Next"
 
-     <img width="358" alt="Annotation 2023-04-13 125516_NewPluginProject_1" src="https://user-images.githubusercontent.com/4437331/231737985-01040188-8ff9-4a85-b347-f6ae78d8a14a.png">
+     <img width="358" alt="Annotation 2023-04-13 125516_NewPluginProject_1" src="https://user-images.githubusercontent.com/4437331/231737985-01040188-8ff9-4a85-b347-f6ae78d8a14a.png"/>
      
   4. In the "New plug-in Project" / "Templates" window:
      1. Uncheck "Create a plug-in using one of the templates"
      2.  Click on "Finish"
 
-     <img width="352" alt="Annotation 2023-04-13 125838_NewPluginProject_2" src="https://user-images.githubusercontent.com/4437331/231738745-6adda952-2b04-4488-b521-d4731e64c2c6.png">
+     <img width="352" alt="Annotation 2023-04-13 125838_NewPluginProject_2" src="https://user-images.githubusercontent.com/4437331/231738745-6adda952-2b04-4488-b521-d4731e64c2c6.png"/>
      
      3. Your plug-in has been created.
 
@@ -49,7 +49,7 @@ Here are detailed steps to create and configure a new GAMA plug-in.
      2. Click on the META-INF folder.
      3. Click on the MANIFEST.MF file.
 
-     <img width="612" alt="Annotation 2023-04-13 171044_manifest_drawoverlays" src="https://user-images.githubusercontent.com/4437331/231804472-1143aaf6-79ae-457e-88be-77d0c440a88a.png">
+     <img width="612" alt="Annotation 2023-04-13 171044_manifest_drawoverlays" src="https://user-images.githubusercontent.com/4437331/231804472-1143aaf6-79ae-457e-88be-77d0c440a88a.png"/>
 
 
      4. Click on the Overview tab to open the **Overview pane**:
@@ -58,7 +58,7 @@ Here are detailed steps to create and configure a new GAMA plug-in.
      6. Dependencies pane:
         1. Click on the Dependencies tab to open the Dependencies Pane.
        
-        <img width="651" alt="Annotation 2023-04-13 172748_dependenciesPane" src="https://user-images.githubusercontent.com/4437331/231809312-9feaaa1c-8b85-4a1d-a86c-6f9bd214fef3.png">
+        <img width="651" alt="Annotation 2023-04-13 172748_dependenciesPane" src="https://user-images.githubusercontent.com/4437331/231809312-9feaaa1c-8b85-4a1d-a86c-6f9bd214fef3.png"/>
  
         2. add (at least minimum) the two plug-ins "msi.gama.core" and "msi.gama.ext" in the "Required Plug-ins". When you click on "Add", a new window will appear without any plug-in. Just write the beginning of the plug-in name in the text field under "Select a plug-in".
       
@@ -66,49 +66,50 @@ Here are detailed steps to create and configure a new GAMA plug-in.
       
       7. Click on the Runtime tab to open the Runtime pane:
 
-         <img width="611" alt="Annotation 2023-04-13 180418_runtime" src="https://user-images.githubusercontent.com/4437331/231819103-3fda03ba-fcb4-4a76-aba2-0970bbfe9c83.png">
+         <img width="611" alt="Annotation 2023-04-13 180418_runtime" src="https://user-images.githubusercontent.com/4437331/231819103-3fda03ba-fcb4-4a76-aba2-0970bbfe9c83.png"/>
     
          1. In exported Packages: nothing (but when you will have implemented new packages in the plug-in you should add them there)
          2. Add in the classpath all the additional libraries (.jar files) used in the project.
          
       8. Click on the Extension tab to open the Extensions pane:
          
-     <img width="614" alt="Annotation 2023-04-13 183311_extensions" src="https://user-images.githubusercontent.com/4437331/231825988-e1227adf-b81f-43b2-bc9f-0b76da0ba0d4.png">
+     <img width="614" alt="Annotation 2023-04-13 183311_extensions" src="https://user-images.githubusercontent.com/4437331/231825988-e1227adf-b81f-43b2-bc9f-0b76da0ba0d4.png"/>
 
 
           * Click the Add button and add "gaml.extension"
        
    6. On the main menu, click on File, then select, Save, to save the file. This should create a "plugin.xml" file.
 
-   <img width="613" alt="Annotation 2023-04-13 183950_pluginXML" src="https://user-images.githubusercontent.com/4437331/231827556-a7ad6ba5-46cf-45b5-acad-5ce58841f815.png">
+   <img width="613" alt="Annotation 2023-04-13 183950_pluginXML" src="https://user-images.githubusercontent.com/4437331/231827556-a7ad6ba5-46cf-45b5-acad-5ce58841f815.png"/>
  
 
    7. In the Project Explorer pane, Select the plugin, right_click, and in the dropdown menu select Properties:
    
-      <img width="258" alt="Annotation 2023-04-13 184528_properties" src="https://user-images.githubusercontent.com/4437331/231829183-4a740f6e-ed95-4bc7-a430-f443f549ff79.png">
+      <img width="258" alt="Annotation 2023-04-13 184528_properties" src="https://user-images.githubusercontent.com/4437331/231829183-4a740f6e-ed95-4bc7-a430-f443f549ff79.png"/>
 
       1. The Properties for myFIrstPlugin dialog opens as shown.
-          <br>
-          <img width="614" alt="Annotation 2023-04-13 190352_annotationProcessing" src="https://user-images.githubusercontent.com/4437331/231832953-1023403f-8795-4e89-82e7-a53c4d5343d1.png">
+          
+          <img width="614" alt="Annotation 2023-04-13 190352_annotationProcessing" src="https://user-images.githubusercontent.com/4437331/231832953-1023403f-8795-4e89-82e7-a53c4d5343d1.png"/>
+
       2. In the Properties dialog .. Go to Java Compiler, then Annotation Processing: check "Enable project specific settings", then in "Generated Source Directory", change ".apt\_generated" to "gaml",
 
-      <img width="614" alt="Annotation 2023-04-13 191019_agamlAnnotation" src="https://user-images.githubusercontent.com/4437331/231834418-a3a12596-2192-4665-b7d2-181e97d1f2a1.png">
+      <img width="614" alt="Annotation 2023-04-13 191019_agamlAnnotation" src="https://user-images.githubusercontent.com/4437331/231834418-a3a12596-2192-4665-b7d2-181e97d1f2a1.png"/>
 
        3. Go again to Java Compiler, then Annotation Processing, then Factory path: check "Enable project specific settings", then "Add Jars" and choose "msi.gama.processor/processor/plugins/msi.gama.processor.1.4.0.jar"
     
-       <img width="611" alt="Annotation 2023-04-13 192132_factoryPath" src="https://user-images.githubusercontent.com/4437331/231836600-da9bdd60-e725-431d-ad07-f3cfc6f14607.png">  
+       <img width="611" alt="Annotation 2023-04-13 192132_factoryPath" src="https://user-images.githubusercontent.com/4437331/231836600-da9bdd60-e725-431d-ad07-f3cfc6f14607.png"/>  
 
        4. Close the menu. Click on Yes in the succeeding dialogs (Annotation settings changed ..). After, this should compile the project and create the `gaml` directory.
 
-       <img width="554" alt="Annotation 2023-04-13 193119_annotationChangeStop" src="https://user-images.githubusercontent.com/4437331/231838985-996868f0-f03a-4827-9ec9-6d348bdcc009.png">
+       <img width="554" alt="Annotation 2023-04-13 193119_annotationChangeStop" src="https://user-images.githubusercontent.com/4437331/231838985-996868f0-f03a-4827-9ec9-6d348bdcc009.png"/>
      
    8. Return to the Properties dialog of your plugin by clicking from the main menu bar, Project, then click on Properties. Go to Java Build Path, click on the Source Tab, and check that the gaml directory has been added. 
 
-   <img width="614" alt="Annotation 2023-04-14 044959_propertiesCheck" src="https://user-images.githubusercontent.com/4437331/231929493-ecd9577f-0bb2-4c68-94ed-0b7fe88f43e9.png">
+   <img width="614" alt="Annotation 2023-04-14 044959_propertiesCheck" src="https://user-images.githubusercontent.com/4437331/231929493-ecd9577f-0bb2-4c68-94ed-0b7fe88f43e9.png"/>
         
    9. If the gaml folder is not present, click on Add Folder and select the gaml directory. Right click on the project, then refresh it (F5 or from the File menu -> Refresh)
        
-   <img width="260" alt="Annotation 2023-04-14 045929_refresh" src="https://user-images.githubusercontent.com/4437331/231931242-72263058-c751-4c46-b523-6e0d12b48fea.png">
+   <img width="260" alt="Annotation 2023-04-14 045929_refresh" src="https://user-images.githubusercontent.com/4437331/231931242-72263058-c751-4c46-b523-6e0d12b48fea.png"/>
  
    10. Now, there should be a gaml directory. This gaml directory will later contain the package containing GamlAdditions.java, and other related files created after creating classes. If there is no package in the folder, try creating a class, then try to refresh or close the project and reopen it, or clean the projects by going into Project tabs, and clicking on clean.
 
