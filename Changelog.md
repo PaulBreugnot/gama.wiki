@@ -123,7 +123,7 @@ You can also check the complete list of the closed issues on the [github reposit
 * `load_graph_from_file` has been removed and replaced by the use of the corresponding graph file types (`graphml_file`, etc.)
 * `simplex_generator` has been removed and replaced by `generate_terrain`
 
-### <red>Errors</>: concepts that need to be written differently
+### 🔴Errors: concepts that need to be written differently
 * `timeStamp()` in `SQLSKILL` does not exist anymore. Use `machine_time` instead.
 * `dem(...)` operators do not exist anymore. Use a combination of `field` and `mesh` layer to load and draw a digital elevation model
 * `event ['k']` should be rewritten as `event 'k'`.
