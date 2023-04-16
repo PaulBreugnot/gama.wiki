@@ -16,7 +16,8 @@
    5. Flood Simulation
       1. [Hydrological Model.gaml](HydrologicaModel), 1 experiment
    6. Multi-level Data Analysis
-      1. [MODAVI.gaml](MODAVI), 1 experiment
+      1. [Graph from Bug (Mirror Graph).gaml](SpatialGraph3d), 1 experiment 
+      2. [MODAVI.gaml](MODAVI), 1 experiment
    7. Segregation (Schelling)
       1. [Segregation (Agents).gaml](Segregation_Agents), 1 experiment
    7. Sugarscape
