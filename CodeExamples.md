@@ -21,7 +21,7 @@
       1. [Graph from Bug (Mirror Graph).gaml](SpatialGraph3d), 1 experiment, 3D 
       2. [MODAVI.gaml](MODAVI), 1 experiment, 2D
    8. Predator Prey
-      1. [Lotka-Volterra (Influence of Integration Step).gaml](ODE_LotkaVolterra)
+      1. [Lotka-Volterra (Influence of Integration Step).gaml](ODE_LotkaVolterra), 2D, Charts
    9. Segregation (Schelling)
       1. [Segregation (Agents).gaml](Segregation_Agents), 1 experiment, 2D
    10. Sugarscape
