@@ -15,18 +15,20 @@
       1. [Continuous Move.gaml](ContinuousMove), _1 experiment_
    5. Flood Simulation
       1. [Hydrological Model.gaml](HydrologicaModel), _1 experiment_
-   6. Learning
+   6. K Neareast Neighbours
+      1. [knn.gaml](K Nearest Neighbors), _1 experiment, 2D_ 
+   7. Learning
       1. [Mas KMeans.gaml](Agent_Based_Clustering), _2 experiments, 2D, 3D_
-   7. Life
+   8. Life
       1. [Life.gaml](Life), _1 experiment, 2D_
-   8. Multi-level Data Analysis
+   9. Multi-level Data Analysis
       1. [Graph from Bug (Mirror Graph).gaml](SpatialGraph3d), _1 experiment, 3D_ 
       2. [MODAVI.gaml](MODAVI), _1 experiment, 2D_
-   9. Predator Prey
+  10. Predator Prey
       1. [Lotka-Volterra (Influence of Integration Step).gaml](ODE_LotkaVolterra), _1 experiment, 2D, Charts_
-  10. Segregation (Schelling)
+  11. Segregation (Schelling)
       1. [Segregation (Agents).gaml](Segregation_Agents), _1 experiment, 2D_
-  11. Sugarscape
+  12. Sugarscape
       1. [Sugarscape.gaml](Sugarscape), _1 experiment_
 3. Plugin Models
    1. Pedestrian Skill
