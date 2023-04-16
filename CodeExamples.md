@@ -7,7 +7,7 @@
    1. Ants (Foraging and Sorting)
       1. [Ants Foraging.gaml](AntsForaging), 3 experiments
    2. Art
-      1. [Trees and Seasons](TreesAndSeasons), 3 experiments
+      1. [Trees and Seasons](TreesAndSeasons), 3 experiments, 3D
       2. [Mondrian City.gaml](MondrianCity), 1 experiment
    3. Epidemiology
       1. [SIR (ABM vs EBM).gaml](comparison_ABM_EBM_SIR), 1 experiment
@@ -15,7 +15,9 @@
       1. [Continuous Move.gaml](ContinuousMove), 1 experiment
    5. Flood Simulation
       1. [Hydrological Model.gaml](HydrologicaModel), 1 experiment
-   6. Segregation (Schelling)
+   6. Multi-level Data Analysis
+      1. [MODAVI.gaml](MODAVI), 1 experiment
+   7. Segregation (Schelling)
       1. [Segregation (Agents).gaml](Segregation_Agents), 1 experiment
    7. Sugarscape
       1. [Sugarscape.gaml](Sugarscape), 1 experiment
