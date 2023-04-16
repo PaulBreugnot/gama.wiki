@@ -15,17 +15,17 @@ This major release of GAMA contains many new features and fixes, including:
 - **The possibility to simulate physical interactions between agents** thanks to the new `skill`s `static_body`, `dynamic_body` and `physical_simulation`, which rely on the native `bullet` library. 
 - **New and faster display capabilities**, offering more intuitive handling of agents and organisation of display surfaces, making it easier than ever to build interactive simulations, serious games or advanced scientific visualisations.
 
-### Comparison to previous version 
+### Comparison chart 
 
   | Gama 1.8.1 | Gama 1.9.1
 -- | -- | --
-Java and materials support | Java 11 and x86 (intel architecture) | Java 17, x86 and ARM architecture (Silicon architecture)
-Server mode | - | Headless server / connection with python and R
+Java and environments | Java 11 and x86 (intel architecture) | Java 17, x86 and ARM architectures (notably Apple Silicon)
+Server mode | - | Headless server / connection with Python and R
 Model exploration | Exhaustive sampling and calibration | Several new sampling methods (e.g. latinhypercube), sensitivity analysis (e.g. Sobol) and calibration
-Physics modeling | Limited | Extended features native bullet library
-Mobility modeling | Move and driving skills | Move, advanced driving (non normative traffic) and pedestrian (Social force model) skills
-Raster data integration | Grid (low performance above 500x500) | Grid - fields and image (high performance, no size limitation)
-Graph integration | Programmatic with fixed layout | Import / export to 6 graph file formats (e.g. .graphml, .gml) with various layout rendering
+Physics modeling | Limited | Extended features with native bullet library and influences/forces computations
+Mobility modeling | `moving` and `driving` skills | `moving`, `advanced_driving` (non normative traffic) and `pedestrian` (Social force model) skills
+Raster data integration | Limited with `grid` (bad performances above 500x500) | New `field` and `image` types allow larger sizes and better performances
+Graph integration | Programmatic with fixed layout | Import / export to 6 graph file formats (e.g. .graphml, .gml) with various spatial layouts rendering
 
 # Major changes from 1.8.1 to 1.9.1
 
