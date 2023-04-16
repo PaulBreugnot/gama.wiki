@@ -2,7 +2,7 @@
 
 Path: Library models/Toy Models/Life/Life.gaml
 
-```Life
+```java
 
 /**
 * Name: Life
