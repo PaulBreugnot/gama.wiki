@@ -14,7 +14,7 @@ GAMA_folder_with_SDK = r"D:\software\GAMA_1.9.0_Windows_with_JDK\headless"
 # The example model can be found in the sample folder.
 Model_file = GAMA_folder_with_SDK + r"\samples\predatorPrey\predatorPrey.gaml"
 
-# The experiment should be the GUI experiment.
+# The experiment should be a GUI experiment.
 ExperimentName = "prey_predator"
 XML_file = GAMA_folder_with_SDK + r"\samples\predatorPrey.xml"
 Output_folder = GAMA_folder_with_SDK + r"\samples\predatorPrey"
@@ -34,16 +34,20 @@ The results of the experiment is stored in the set folder. In which the snapshot
 
 ```python
 import os
-
+# GAMA Folder is the full path to you GAMA headless folder. 
 GAMA_folder_with_SDK = r"D:\software\GAMA_1.9.0_Windows_with_JDK\headless"
+
+# The example model can be found in the sample folder.
 Model_file = GAMA_folder_with_SDK + r"\samples\predatorPrey\predatorPrey.gaml"
+
+# The experiment should be the GUI experiment. Optimization is an experiment batch of the model. 
 ExperimentName = "Optimization"
-#ExperimentName = "prey_predator_autosave"
 
 os.chdir(GAMA_folder_with_SDK)
 os.system("gama-headless.bat -batch " + ExperimentName + " " + Model_file)
 
-print("The result is store in the folder:" + GAMA_folder_with_SDK + r"\samples\predatorPrey")
+# The results of optimization is stored in a csv file as defined in the experiment. 
+print("The result is store in the file:" + GAMA_folder_with_SDK + r"\samples\predatorPrey\results.csv")
 ```
 
 ## Example on using Headless server 
