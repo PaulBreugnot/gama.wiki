@@ -33,6 +33,7 @@ The results of the experiment is stored in the set folder. In which the snapshot
 ## Example on using Headless batch
 
 ```python
+# This is an example using python to call GAMA headless batch.
 import os
 # GAMA Folder is the full path to you GAMA headless folder. 
 GAMA_folder_with_SDK = r"D:\software\GAMA_1.9.0_Windows_with_JDK\headless"
