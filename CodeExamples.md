@@ -16,7 +16,7 @@
    5. Flood Simulation
       1. [Hydrological Model.gaml](HydrologicaModel), 1 experiment
    6. Learning
-      1. [Mas KMeans.gaml](Agent Based Clustering), 2 experiments, 2D,3D
+      1. [Mas KMeans.gaml](Agent_Based_Clustering), 2 experiments, 2D+3D
    7. Life
       1. [Life.gaml](Life), 1 experiment, 2D
    8. Multi-level Data Analysis
