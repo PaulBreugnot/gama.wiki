@@ -1,40 +1,40 @@
 1. Modelling
    1. Spatial Topology
       1. Agent Movement
-         1. [Continuous Field of Vision.gaml](ContinuousFieldofVision.gaml), 1 experiment
-         2. [Moving3D.gaml](Moving3D), 5 experiments
+         1. [Continuous Field of Vision.gaml](ContinuousFieldofVision.gaml), _1 experiment_
+         2. [Moving3D.gaml](Moving3D), _5 experiments_
 2. Toy Models
    1. Ants (Foraging and Sorting)
-      1. [Ants Foraging.gaml](AntsForaging), 3 experiments
+      1. [Ants Foraging.gaml](AntsForaging), _3 experiments_
    2. Art
-      1. [Trees and Seasons](TreesAndSeasons), 3 experiments, 3D
-      2. [Mondrian City.gaml](MondrianCity), 1 experiment
+      1. [Trees and Seasons](TreesAndSeasons), _3 experiments, 3D_
+      2. [Mondrian City.gaml](MondrianCity), _1 experiment_
    3. Epidemiology
-      1. [SIR (ABM vs EBM).gaml](comparison_ABM_EBM_SIR), 1 experiment
+      1. [SIR (ABM vs EBM).gaml](comparison_ABM_EBM_SIR), _1 experiment_
    4. Evacuation
-      1. [Continuous Move.gaml](ContinuousMove), 1 experiment
+      1. [Continuous Move.gaml](ContinuousMove), _1 experiment_
    5. Flood Simulation
-      1. [Hydrological Model.gaml](HydrologicaModel), 1 experiment
+      1. [Hydrological Model.gaml](HydrologicaModel), _1 experiment_
    6. Learning
-      1. [Mas KMeans.gaml](Agent_Based_Clustering), 2 experiments, 2D, 3D
+      1. [Mas KMeans.gaml](Agent_Based_Clustering), _2 experiments, 2D, 3D_
    7. Life
-      1. [Life.gaml](Life), 1 experiment, 2D
+      1. [Life.gaml](Life), _1 experiment, 2D_
    8. Multi-level Data Analysis
-      1. [Graph from Bug (Mirror Graph).gaml](SpatialGraph3d), 1 experiment, 3D 
-      2. [MODAVI.gaml](MODAVI), 1 experiment, 2D
+      1. [Graph from Bug (Mirror Graph).gaml](SpatialGraph3d), _1 experiment, 3D_ 
+      2. [MODAVI.gaml](MODAVI), _1 experiment, 2D_
    9. Predator Prey
-      1. [Lotka-Volterra (Influence of Integration Step).gaml](ODE_LotkaVolterra), 2D, Charts
+      1. [Lotka-Volterra (Influence of Integration Step).gaml](ODE_LotkaVolterra), _1 experiment, 2D, Charts_
   10. Segregation (Schelling)
-      1. [Segregation (Agents).gaml](Segregation_Agents), 1 experiment, 2D
+      1. [Segregation (Agents).gaml](Segregation_Agents), _1 experiment, 2D_
   11. Sugarscape
-      1. [Sugarscape.gaml](Sugarscape), 1 experiment
+      1. [Sugarscape.gaml](Sugarscape), _1 experiment_
 3. Plugin Models
    1. Pedestrian Skill
-      1. [Complex environment-walk.gaml](pedestrian_complex_environment), 1 experiment
+      1. [Complex environment-walk.gaml](pedestrian_complex_environment), _1 experiment_
    2. Physics Engine
-      1. [Eroding Volcano.gaml](Eroding_Volcano), 1 experiment, 3D
-      2. [Flow on Terrain.gaml](Flow_on_Terrain), 1 experiment, 3D
-      3. [Hello World.gaml](FallingObjects), 1 experiment, 3D
-      4. [Play Pool.gaml](PlayPool), 1 experiment, 3D
+      1. [Eroding Volcano.gaml](Eroding_Volcano), _1 experiment, 3D_
+      2. [Flow on Terrain.gaml](Flow_on_Terrain), _1 experiment, 3D_
+      3. [Hello World.gaml](FallingObjects), _1 experiment, 3D_
+      4. [Play Pool.gaml](PlayPool), _1 experiment, 3D_
        
       
