@@ -138,7 +138,6 @@
 ## [Projects using GAMA](Projects)
 1. [Scientific References](References)
 2. [Training Session](TrainingSession)
-3. [Events](Events)
 
 ## [Resources from Users](UserResources)
 1. [Training Videos](Resources_TrainingVideos) 
