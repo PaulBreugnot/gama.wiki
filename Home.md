@@ -1,6 +1,6 @@
 # GAMA
 
-[![Gama 1.6 Trailer. Agent-based simulation platform](resources/images/introduction/youtubeVideo2.jpg)](http://www.youtube.com/watch?v=ycbeYxV2B7M)
+[![Demonstration of some of the features of the GAMA Platform](resources/images/introduction/youtubeVideo1.jpg)](http://www.youtube.com/watch?v=6m_-UY8UBuk)
 
 GAMA is an easy-to-use open source modeling and simulation environment for creating spatially explicit agent-based simulations. 
 It has been developed to be used in any [application domain](projects): urban mobility, climate change adaptation, epidemiology, disaster evacuation strategy design, urban planning, are some of the application domains in which GAMA users are involved and for which they create models.
