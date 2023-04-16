@@ -31,11 +31,12 @@
   12. Sugarscape
       1. [Sugarscape.gaml](Sugarscape), _1 experiment_
 3. Plugin Models
-   1. Pedestrian Skill
+   1. Diffusion Statement
+      1. [Anisotropic Diffusion (Simple, Field).gaml](Anisotropic_Diffusion_Simple_Field) 
+   2. Pedestrian Skill
       1. [Complex environment-walk.gaml](pedestrian_complex_environment), _1 experiment_
       2. [Simple environment-walk_to.gaml](pedestrian_simple_environment), _3 experiments_
-
-   2. Physics Engine
+   3. Physics Engine
       1. [Eroding Volcano.gaml](Eroding_Volcano), _1 experiment, 3D_
       2. [Flow on Terrain.gaml](Flow_on_Terrain), _1 experiment, 3D_
       3. [Hello World.gaml](FallingObjects), _1 experiment, 3D_
