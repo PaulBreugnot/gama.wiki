@@ -59,21 +59,15 @@ Agents with such a skill can use new actions defined in the skill. All these act
 
 ### Map of connection parameters for SQL
 
-In the actions defined in the `SQLSKILL`, a parameter containing the connection parameters is required. It is a map with the following _key::value_ pairs:
+In the actions defined in the `SQLSKILL`, a parameter containing the connection parameters is required. It is a map with _key::value_ pairs with the following **keys**:
 
-| **Key** | **Optional** | **Description** |
-|:-------|:--------|:--------------------------------------------------------|
-| _dbtype_ | No | DBMS type value. Its value is a string. We must use "mysql" when we want to connect to a MySQL. That is the same for "postgres", "sqlite" (ignore case sensitive) |
-| _host_  | Yes | Host name or IP address of data server. It is absent when we work with SQlite. |
-| _port_  | Yes | Port of connection. It is not required when we work with SQLite.|
-| _database_ | No | Name of database. It is the file name including the path when we work with SQLite. |
-| _user_  | Yes | Username. It is not required when we work with SQLite. |
-| _passwd_ | Yes | Password. It is not required when we work with SQLite. |
-| srid    | Yes | srid (Spatial Reference Identifier)  corresponds to a spatial reference system. This value is specified when GAMA connects to spatial database. If it is absent then GAMA uses spatial reference system defined in _Preferences->External_ configuration. |
-
-**Table 1**: Connection parameter description
-
-
+  * `dbtype` (mandatory): DBMS type value. Its value is a string. We must use "mysql" when we want to connect to a MySQL. That is the same for "postgres", "sqlite" (ignore case sensitive)
+  * `host` (optional): Host name or IP address of data server. It is absent when we work with SQlite.
+  * `port` (optional): Port of connection. It is not required when we work with SQLite.
+  * `database`  (mandatory): Name of database. It is the file name including the path when we work with SQLite. 
+  * `user` (optional): Username. It is not required when we work with SQLite.
+  * `passwd`  (optional): Password. It is not required when we work with SQLite.
+  * `srid` (optional): srid (Spatial Reference Identifier) corresponds to a spatial reference system. This value is specified when GAMA connects to spatial database. If it is absent then GAMA uses spatial reference system defined in _Preferences->External_ configuration. 
 
 **Example**: Definitions of connection parameters
 
@@ -425,20 +419,17 @@ Note that GAMA only supports PostGIS and MySQL as spatial DBMS.
 
 ### Define the boundary of the environment from the database
 
-* **Step 1**: specify the SELECT query by declaration a map object with keys as below:
+* **Step 1**: specify the SELECT query by declaring a map object with keys as below:
 
-| **Key** | **Optional** | **Description** |
-|:-------|:--------|:--------------------------------------------------------|
-| _dbtype_ | No | DBMS type value. Its value is a string. We must use "mysql" when we want to connect to a MySQL. That is the same for "postgres" (ignore case sensitive) |
-| _host_  | No | Host name or IP address of data server.|
-| _port_  | No | Port of connection.|
-| _database_ | No | Name of database. |
-| _user_  | No | Username.|
-| _passwd_ | No | Password. |
-| _srid_  | Yes | srid (Spatial Reference Identifier)  corresponds to a spatial reference system. This value is specified when GAMA connects to spatial database. If it is absent then GAMA uses spatial reference system defined in Preferences->External configuration. |
-| _select_ | No | Selection query |
+  * `dbtype` (mandatory): DBMS type value. Its value is a string. We must use "mysql" when we want to connect to a MySQL. That is the same for "postgres", "sqlite" (ignore case sensitive)
+  * `host` (optional): Host name or IP address of data server.
+  * `port` (optional): Port of connection. 
+  * `database`  (mandatory): Name of database.  
+  * `user` (optional): Username. 
+  * `passwd`  (optional): Password. 
+  * `srid` (optional): srid (Spatial Reference Identifier) corresponds to a spatial reference system. This value is specified when GAMA connects to spatial database. If it is absent then GAMA uses spatial reference system defined in _Preferences->External_ configuration. 
+  * `select` (mandatory): selection query.
 
-**Table 2**: Select boundary parameter description
 
 **Example**:
 
