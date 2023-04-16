@@ -16,7 +16,7 @@
    5. Flood Simulation
       1. [Hydrological Model.gaml](HydrologicaModel), _1 experiment_
    6. K Neareast Neighbours
-      1. [knn.gaml](K Nearest Neighbors), _1 experiment, 2D_ 
+      1. [knn.gaml](K_Nearest_Neighbors), _1 experiment, 2D_ 
    7. Learning
       1. [Mas KMeans.gaml](Agent_Based_Clustering), _2 experiments, 2D, 3D_
    8. Life
