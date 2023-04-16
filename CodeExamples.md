@@ -31,7 +31,9 @@
   12. Sugarscape
       1. [Sugarscape.gaml](Sugarscape), _1 experiment_
 3. Plugin Models
-   1. Diffusion Statement
+   1. BDI Architecture
+      1. [CityEscape_BDI_Emotions.gaml](City_Evacuation), 1 experiment, 2D
+   2. Diffusion Statement
       1. [Anisotropic Diffusion (Simple, Field).gaml](Anisotropic_Diffusion_Simple_Field) 
    2. Pedestrian Skill
       1. [Complex environment-walk.gaml](pedestrian_complex_environment), _1 experiment_
