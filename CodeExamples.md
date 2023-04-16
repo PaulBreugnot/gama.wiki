@@ -20,9 +20,11 @@
    7. Multi-level Data Analysis
       1. [Graph from Bug (Mirror Graph).gaml](SpatialGraph3d), 1 experiment, 3D 
       2. [MODAVI.gaml](MODAVI), 1 experiment, 2D
-   7. Segregation (Schelling)
+   8. Predator Prey
+      1. [Lotka-Volterra (Influence of Integration Step).gaml](Lotka-Volterra_(Influence of Integration Step))
+   9. Segregation (Schelling)
       1. [Segregation (Agents).gaml](Segregation_Agents), 1 experiment, 2D
-   7. Sugarscape
+   10. Sugarscape
       1. [Sugarscape.gaml](Sugarscape), 1 experiment
 3. Plugin Models
    1. Pedestrian Skill
