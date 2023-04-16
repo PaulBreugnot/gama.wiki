@@ -28,7 +28,7 @@
     1. [Headless Legacy](HeadlessLegacy)
     2. [Headless Batch](HeadlessBatch)
     3. [Headless Server](HeadlessServer)
-    4. [Tutorial with Headless](HeadlessTutorial)
+    4. [Tutorials with Headless](HeadlessTutorial)
 6. [Preferences](Preferences)
 7. [Troubleshooting](Troubleshooting)
 
