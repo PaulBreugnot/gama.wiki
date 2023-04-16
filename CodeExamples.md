@@ -24,9 +24,9 @@
       2. [MODAVI.gaml](MODAVI), 1 experiment, 2D
    9. Predator Prey
       1. [Lotka-Volterra (Influence of Integration Step).gaml](ODE_LotkaVolterra), 2D, Charts
-   10. Segregation (Schelling)
+  10. Segregation (Schelling)
       1. [Segregation (Agents).gaml](Segregation_Agents), 1 experiment, 2D
-   11. Sugarscape
+  11. Sugarscape
       1. [Sugarscape.gaml](Sugarscape), 1 experiment
 3. Plugin Models
    1. Pedestrian Skill
