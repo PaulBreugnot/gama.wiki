@@ -12,20 +12,22 @@ The latest version of GAMA, labeled **1.9.1**, can be freely [downloaded](https:
 
 The relevance of agent-based models depends largely on the quality of the data on which they are built and the ease with which they can access it. GAMA offers the possibility to load and manipulate easily GIS (Geographic Information System) data in the models, in order to make them the environment of artificial agents. It is also possible to directly import and use directly in models a [large number of data types](DataTypes), such as CSV files, Shapefiles, [OSM](ManipulateOSMDatas) data, grids, images, SVG files, but also 3D files, such as 3DS or OBJ. GAMA also offers models the possibility to connect directly to databases (UsingDatabase) and to use external tools and environments such as [R](CallingR).
 
-![Data-driven models](resources/images/general/data_driven_models.png)  
 
-## High-level and intuitive agent-based language
+## GAML, a high-level, intuitive agent-based language
 
-Thanks to GAML, its high-level and intuitive language, GAMA has been developed to be used by non-computer scientists: one can actually create a simulated world, declare species of agents, provide them with behaviors, and display them and their interactions in [less than 10 minutes](https://www.youtube.com/watch?v=YGHw1LSzd-E). GAML also offers all the power needed by advanced modellers: being an agent-oriented language coded in Java, it provides the possibility to build integrated models with [several paradigms of modeling](MultiParadigmModeling), to [explore their parameters space and calibrate them](ExploringModels) and to run virtual experiments, all of these without leaving the platform.
+GAMA, although dedicated to providing a scientific approach to model building and exploration, was also developed to be used by non-computer scientists: it is possible to create a simulated world, declare agent species, assign behaviors to them and display them and their interactions in [less than 10 minutes] (https://www.youtube.com/watch?v=YGHw1LSzd-E). 
 
-GAML can be learnt easily by following first the [step by step tutorial](LearnGAMLStepByStep) and then exploring the other [tutorials](Tutorials) and pedagogical resources available throughout this site. Since 2007, the developers behind GAMA also provide a continuous support through the [active mailing list](https://groups.google.com/forum/#!forum/gama-platform). Finally, in addition to this online support, [training sessions](TrainingSession) for specialised audiences, on topics such as "urban management", "epidemiology", "risk management" are also organised and delivered by GAMA developers and users. 
+GAML also offers all the power needed by advanced modelers: being an agent-oriented language coded in Java, it offers the possibility to build integrated models with [several modeling paradigms] (MultiParadigmModeling), to [explore their parameter space and calibrate them] (ExploringModels) and to run virtual experiments with powerful visualization capabilities, all without leaving the platform.
+
+GAML can be learned easily by first following the [step-by-step tutorial](LearnGAMLStepByStep) and then exploring the other [tutorials](Tutorials) and educational resources available on this site. Since 2007, the GAMA developers have also provided ongoing support via the [active mailing list](https://groups.google.com/forum/#!forum/gama-platform). Finally, in addition to this online support, [training sessions](TrainingSession) for specialized audiences, on topics such as urban management, epidemiology, risk management, are also organized and delivered by GAMA developers and users. 
 
 ## Declarative user interface
 
-The user interface for both writing models and running experiments is one of the strongest points of GAMA. The platform indeed provides the possibility to have multiple displays for the same model, add as many visual representations as needed for the agents and therefore highlight the elements of interest in the simulations easily and beautifully. 
-Advanced [3D displays](Defining3DDisplays) are provided with all the support required for realistic renderings. Of course, dedicated statements allow to easily define [charts](DefiningCharts) for more dashboard-like presentations.
+The user interface for writing models and running experiments is one of the strong points of GAMA. The platform offers the possibility to have several displays for the same model, to add as many visual representations as necessary for the agents and thus to highlight the elements of interest in the simulations easily and nicely. 
 
-During simulations, interactive features can be made available to [inspect the population of agents](InspectorsAndMonitors), define [user-controlled action panels, or interactions with the displays](DefiningUserInteraction) and external devices. 
+The [3D displays] (Defining3DDisplays) are provided with all the necessary support for realistic rendering. A rich set of instructions makes it easy to define [graphics] (DefiningCharts) for more dashboard-like presentations.
+
+During simulations, interactive features can be made available to [inspect the population of agents](InspectorsAndMonitors), define [user-controlled action panels, or interactions with the displays](DefiningUserInteraction) and external devices. GAMA also includes specific modules and plugins to handle the interactivity with the users through networks, handhelds, and other remote devices. 
 
 ![Declarative User Interface](resources/images/general/welcome_page_modeling_simulation_perspective.png)  
 
