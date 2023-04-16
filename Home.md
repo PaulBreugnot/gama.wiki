@@ -1,13 +1,16 @@
-# GAMA Platform
+# GAMA
 
-GAMA is an open-source modeling and simulation development environment for building spatially explicit agent-based simulations. 
-It has been developed with a very general approach and can be used in any [application domain](Projects). Some [additional plugins](InstallingPlugins#selected-plugins-provided-by-the-gama-community) have been developed to fit particular needs. The source code is available from the dedicated [Github repository](https://github.com/gama-platform/gama.experimental).
+GAMA is an easy-to-use open source modeling and simulation environment for creating spatially explicit agent-based simulations. 
+It has been developed to be used in any [application domain](projects): urban mobility, climate change adaptation, epidemiology, disaster evacuation strategy design, urban planning, are some of the application domains in which GAMA users are involved and for which they create models.
 
-Its latest version, **1.9.1**, can be freely [downloaded](https://gama-platform.github.io/download) or built from [source](https://github.com/gama-platform/gama/), and comes preloaded with hundreds of models, [tutorials](Tutorials) and a complete [on-line documentation](Overview).
+The generality of the agent-based approach advocated by GAMA is accompanied by a high degree of openness, which is manifested, for example, in the development of [plugins](InstallingPlugins#selected-plugins-provided-by-the-gama-community) designed to meet specific needs, or by the possibility of calling GAMA from other software or languages (such as R or Python). 
+This openness allows the more than 2000 users of GAMA to use it for a wide variety of purposes: scientific simulation, scenario exploration and visualization, negotiation assistance, serious games, mediation or communication tools, the possibilities are endless! 
 
-## Large data-driven models
+The latest version of GAMA, labeled **1.9.1**, can be freely [downloaded](https://gama-platform.github.io/download) or built from [source](https://github.com/gama-platform/gama/), and comes with hundreds of templates, [tutorials](Tutorials), and extensive [online documentation](Overview).
 
-GAMA provides, since its creation, the possibility to load and manipulate GIS (Geographic Information System) data in the models. One can also import and directly use a [large number of data types](DataTypes), such as CSV files, shapefiles, OSM ([open street map data](ManipulateOSMDatas)), grid, images, SVG, but also 3D files, such as 3DS or OBJ. It also provides models with the possibility to directly [connect to databases](UsingDatabase) and use external tools and environments such as [R](CallingR).
+## Data-driven models
+
+The relevance of agent-based models depends largely on the quality of the data on which they are built and the ease with which they can access it. GAMA offers the possibility to load and manipulate easily GIS (Geographic Information System) data in the models, in order to make them the environment of artificial agents. It is also possible to directly import and use directly in models a [large number of data types](DataTypes), such as CSV files, Shapefiles, [OSM](ManipulateOSMDatas) data, grids, images, SVG files, but also 3D files, such as 3DS or OBJ. GAMA also offers models the possibility to connect directly to databases (UsingDatabase) and to use external tools and environments such as [R](CallingR).
 
 ![Data-driven models](resources/images/general/data_driven_models.png)  
 
