@@ -15,11 +15,13 @@
       1. [Continuous Move.gaml](ContinuousMove), 1 experiment
    5. Flood Simulation
       1. [Hydrological Model.gaml](HydrologicaModel), 1 experiment
-   6. Multi-level Data Analysis
-      1. [Graph from Bug (Mirror Graph).gaml](SpatialGraph3d), 1 experiment 
-      2. [MODAVI.gaml](MODAVI), 1 experiment
+   6. Life
+      1. [Life.gaml](Life), 1 experiment, 2D
+   7. Multi-level Data Analysis
+      1. [Graph from Bug (Mirror Graph).gaml](SpatialGraph3d), 1 experiment, 3D 
+      2. [MODAVI.gaml](MODAVI), 1 experiment, 2D
    7. Segregation (Schelling)
-      1. [Segregation (Agents).gaml](Segregation_Agents), 1 experiment
+      1. [Segregation (Agents).gaml](Segregation_Agents), 1 experiment, 2D
    7. Sugarscape
       1. [Sugarscape.gaml](Sugarscape), 1 experiment
 3. Plugin Models
