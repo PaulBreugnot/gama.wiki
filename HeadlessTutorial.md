@@ -32,5 +32,18 @@ The results of the experiment is stored in the set folder. In which the snapshot
 
 ## Example on using Headless batch
 
+```python
+import os
+
+GAMA_folder_with_SDK = r"D:\software\GAMA_1.9.0_Windows_with_JDK\headless"
+Model_file = GAMA_folder_with_SDK + r"\samples\predatorPrey\predatorPrey.gaml"
+ExperimentName = "Optimization"
+#ExperimentName = "prey_predator_autosave"
+
+os.chdir(GAMA_folder_with_SDK)
+os.system("gama-headless.bat -batch " + ExperimentName + " " + Model_file)
+
+print("The result is store in the folder:" + GAMA_folder_with_SDK + r"\samples\predatorPrey")
+```
 
 ## Example on using Headless server 
