@@ -5,7 +5,7 @@
 2. Modelling
    1. Spatial Topology
       1. Agent Movement
-         1. [Continuous Field of Vision.gaml](ContinuousFieldofVision.gaml), _1 experiment_
+         1. [Continuous Field of Vision.gaml](ContinuousFieldofVision.gaml), _1 experiment, 2D_
          2. [Moving3D.gaml](Moving3D), _5 experiments_
 3. Toy Models
    1. Ants (Foraging and Sorting)
