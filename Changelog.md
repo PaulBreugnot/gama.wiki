@@ -161,7 +161,7 @@ To increase the integration between Gama and other applications we improved a lo
 * Adding support for the websocket protocol in the `network` skill
 * General work on the network skill with communication outside of Gama in mind
 
-[comment]: <> (### Databases extension improvements - SEE WITH BENOIT)
+[comment]: # (### Databases extension improvements - SEE WITH BENOIT)
 
 ### Graph improvements
 
