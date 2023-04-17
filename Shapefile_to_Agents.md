@@ -1,5 +1,5 @@
 
-<img width="960" alt="Annotation 2023-04-17 045858_shpImport" src="https://user-images.githubusercontent.com/4437331/232368120-c0eece0e-edf2-454f-96e3-f0555aca09df.png">
+<img width="960" alt="Annotation 2023-04-17 045858_shpImport" src="https://user-images.githubusercontent.com/4437331/232368120-c0eece0e-edf2-454f-96e3-f0555aca09df.png"/>
 
 
 Path: Library models/Data/Data Importation/models/SHP Import.gaml
