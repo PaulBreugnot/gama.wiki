@@ -44,7 +44,7 @@
    1. BDI Architecture
       1. [CityEscape_BDI_Emotions.gaml](City_Evacuation), _1 experiment, 2D_
    2. Diffusion Statement
-      1. [Anisotropic Diffusion (Simple, Field).gaml](Anisotropic_Diffusion_Simple_Field), _1 experiment_
+      1. [Anisotropic Diffusion (Simple, Field).gaml](Anisotropic_Diffusion_Simple_Field), _1 experiment, 3D_
    3. Images
       1. [Image Manipulation.gaml](Image_Manipulation), _1 experiment, 2D_  
    4. Pedestrian Skill
