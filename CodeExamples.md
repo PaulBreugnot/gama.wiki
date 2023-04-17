@@ -42,7 +42,9 @@
        1. [Lotka-Volterra (Influence of Integration Step).gaml](ODE_LotkaVolterra), _1 experiment, 2D, Charts_
    13. Segregation (Schelling)
        1. [Segregation (Agents).gaml](Segregation_Agents), _1 experiment, 2D_
-   14. Sugarscape
+   14. Soccer
+       1. [Soccer.gaml](Soccer_Game), _1 experiment, 2D_
+   15. Sugarscape
        1. [Sugarscape.gaml](Sugarscape), _1 experiment, 2D_
 4. Plugin Models
    1. BDI Architecture
