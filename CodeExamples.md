@@ -46,7 +46,7 @@
    2. Diffusion Statement
       1. [Anisotropic Diffusion (Simple, Field).gaml](Anisotropic_Diffusion_Simple_Field) 
    3. Images
-      1. [Image Manipulation.gaml](Image_Manipulation), 1 experiment, 2D  
+      1. [Image Manipulation.gaml](Image_Manipulation), _1 experiment, 2D_  
    4. Pedestrian Skill
       1. [Complex environment-walk.gaml](pedestrian_complex_environment), _1 experiment_
       2. [Simple environment-walk_to.gaml](pedestrian_simple_environment), _3 experiments_
