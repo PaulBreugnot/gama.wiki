@@ -27,8 +27,7 @@
 5. [Running Headless](RunningHeadless)
     1. [Headless Batch](HeadlessBatch)
     2. [Headless Server](HeadlessServer)
-    3. [Tutorials with Headless](HeadlessTutorial)
-    4. [Headless Legacy](HeadlessLegacy)
+    3. [Headless Legacy](HeadlessLegacy)
 6. [Preferences](Preferences)
 7. [Troubleshooting](Troubleshooting)
 
@@ -116,6 +115,7 @@
     5. [Luneray's flu](LuneraysFlu)
     6. [BDI Agents](BDIAgents)
 2. [Code Examples](CodeExamples)
+3. [Using Headless](HeadlessTutorial)
 
 ## [Developing GAMA](developingGAMA)
 1. [Installing the GIT version](InstallingGitVersion)
