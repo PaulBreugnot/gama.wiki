@@ -36,11 +36,11 @@
       1. [Graph from Bug (Mirror Graph).gaml](SpatialGraph3d), _1 experiment, 3D_ 
       2. [MODAVI.gaml](MODAVI), _1 experiment, 2D_
    10. Predator Prey
-      1. [Lotka-Volterra (Influence of Integration Step).gaml](ODE_LotkaVolterra), _1 experiment, 2D, Charts_
+       1. [Lotka-Volterra (Influence of Integration Step).gaml](ODE_LotkaVolterra), _1 experiment, 2D, Charts_
    11. Segregation (Schelling)
-      1. [Segregation (Agents).gaml](Segregation_Agents), _1 experiment, 2D_
+       1. [Segregation (Agents).gaml](Segregation_Agents), _1 experiment, 2D_
    12. Sugarscape
-      1. [Sugarscape.gaml](Sugarscape), _1 experiment_
+       1. [Sugarscape.gaml](Sugarscape), _1 experiment_
 4. Plugin Models
    1. BDI Architecture
       1. [CityEscape_BDI_Emotions.gaml](City_Evacuation), 1 experiment, 2D
