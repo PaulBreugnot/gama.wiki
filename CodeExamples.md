@@ -1,8 +1,10 @@
 1. Data
    1. Data Importation
       1. [3D shapefile loading.gaml](3D_shapefile_loading), _1 experiment, 3D_
-      2. [SHP Import.gaml](Shapefile_to_Agents), _1 experiment, 3D_
+      2. [DXF File Import.gaml](DXF_to_Agents_Model), _1 experiment, 2D_
       3. [OSM File Import.gaml](OSM_file_to_Agents), _2 experiments, 2D_
+      4. [SHP Import.gaml](Shapefile_to_Agents), _1 experiment, 3D_
+
 2. Modelling
    1. Spatial Topology
       1. Agent Movement
