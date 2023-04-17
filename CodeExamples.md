@@ -4,8 +4,9 @@
       2. [DXF File Import.gaml](DXF_to_Agents_Model), _1 experiment, 2D_
       3. [GEOJSON File Import](GEOJSON_File_Loading), _1 experiment, 3D_
       4. [Grid DEM.gaml](ASCII_File_to_DEM_Representation), 3 experiments, 3D
-      5. [OSM File Import.gaml](OSM_file_to_Agents), _2 experiments, 2D_
-      6. [SHP Import.gaml](Shapefile_to_Agents), _1 experiment, 3D_
+      5. [Image Vectorisation.gaml](Image_Vectorisation), 1 experiment, 2D
+      6. [OSM File Import.gaml](OSM_file_to_Agents), _2 experiments, 2D_
+      7. [SHP Import.gaml](Shapefile_to_Agents), _1 experiment, 3D_
 
 2. Modelling
    1. Spatial Topology
