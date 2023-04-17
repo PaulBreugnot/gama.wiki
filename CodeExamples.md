@@ -51,7 +51,11 @@
        2. [Traffic and pollution.gaml](Traffic_and_Pollution), _1 experiment, 3D_
    17. Waterflow
        1. [Waterflow Field Elevation.gaml](Waterflowgridelevation), _1 experiment, 3D_
-4. Plugin Models
+4. Visualisation and User Interaction
+   1. Visualisation
+      1. 3D Visualisation
+         1. [Moving 3D Object.gaml](Moving_3D_Object), _1 experiment, 3D_
+5. Plugin Models
    1. BDI Architecture
       1. [CityEscape_BDI_Emotions.gaml](City_Evacuation), _1 experiment, 2D_
    2. Diffusion Statement
