@@ -48,8 +48,8 @@
    3. Images
       1. [Image Manipulation.gaml](Image_Manipulation), _1 experiment, 2D_  
    4. Pedestrian Skill
-      1. [Complex environment-walk.gaml](pedestrian_complex_environment), _1 experiment_
-      2. [Simple environment-walk_to.gaml](pedestrian_simple_environment), _3 experiments_
+      1. [Complex environment-walk.gaml](pedestrian_complex_environment), _1 experiment, 2D_
+      2. [Simple environment-walk_to.gaml](pedestrian_simple_environment), _3 experiments, 2D_
    5. Physics Engine
       1. [Eroding Volcano.gaml](Eroding_Volcano), _1 experiment, 3D_
       2. [Flow on Terrain.gaml](Flow_on_Terrain), _1 experiment, 3D_
