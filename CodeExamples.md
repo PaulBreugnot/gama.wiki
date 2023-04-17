@@ -8,7 +8,6 @@
       5. [Image Vectorisation.gaml](Image_Vectorisation), 1 experiment, 2D
       6. [OSM File Import.gaml](OSM_file_to_Agents), _2 experiments, 2D_
       7. [SHP Import.gaml](Shapefile_to_Agents), _1 experiment, 3D_
-
 2. Modelling
    1. Spatial Topology
       1. Agent Movement
@@ -46,10 +45,12 @@
       1. [CityEscape_BDI_Emotions.gaml](City_Evacuation), 1 experiment, 2D
    2. Diffusion Statement
       1. [Anisotropic Diffusion (Simple, Field).gaml](Anisotropic_Diffusion_Simple_Field) 
-   2. Pedestrian Skill
+   3. Images
+      1. [Image Manipulation.gaml](Image_Manipulation), 1 experiment, 2D  
+   4. Pedestrian Skill
       1. [Complex environment-walk.gaml](pedestrian_complex_environment), _1 experiment_
       2. [Simple environment-walk_to.gaml](pedestrian_simple_environment), _3 experiments_
-   3. Physics Engine
+   5. Physics Engine
       1. [Eroding Volcano.gaml](Eroding_Volcano), _1 experiment, 3D_
       2. [Flow on Terrain.gaml](Flow_on_Terrain), _1 experiment, 3D_
       3. [Hello World.gaml](FallingObjects), _1 experiment, 3D_
