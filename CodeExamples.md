@@ -1,9 +1,12 @@
-1. Modelling
+1. Data
+   1. Data Importation
+      1. [3D shapefile loading.gaml](3D_shapefile_loading)
+2. Modelling
    1. Spatial Topology
       1. Agent Movement
          1. [Continuous Field of Vision.gaml](ContinuousFieldofVision.gaml), _1 experiment_
          2. [Moving3D.gaml](Moving3D), _5 experiments_
-2. Toy Models
+3. Toy Models
    1. Ants (Foraging and Sorting)
       1. [Ants Foraging.gaml](AntsForaging), _3 experiments_
    2. Art
@@ -30,7 +33,7 @@
       1. [Segregation (Agents).gaml](Segregation_Agents), _1 experiment, 2D_
   12. Sugarscape
       1. [Sugarscape.gaml](Sugarscape), _1 experiment_
-3. Plugin Models
+4. Plugin Models
    1. BDI Architecture
       1. [CityEscape_BDI_Emotions.gaml](City_Evacuation), 1 experiment, 2D
    2. Diffusion Statement
