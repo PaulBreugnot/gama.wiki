@@ -34,10 +34,10 @@
    9. Learning
       1. [Mas KMeans.gaml](Agent_Based_Clustering), _2 experiments, 2D, 3D_
    10. Life
-      1. [Life.gaml](Life), _1 experiment, 2D_
+       1. [Life.gaml](Life), _1 experiment, 2D_
    11. Multi-level Data Analysis
-      1. [Graph from Bug (Mirror Graph).gaml](SpatialGraph3d), _1 experiment, 3D_ 
-      2. [MODAVI.gaml](MODAVI), _1 experiment, 2D_
+       1. [Graph from Bug (Mirror Graph).gaml](SpatialGraph3d), _1 experiment, 3D_ 
+       2. [MODAVI.gaml](MODAVI), _1 experiment, 2D_
    12. Predator Prey
        1. [Lotka-Volterra (Influence of Integration Step).gaml](ODE_LotkaVolterra), _1 experiment, 2D, Charts_
    13. Segregation (Schelling)
