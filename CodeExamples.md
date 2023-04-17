@@ -47,7 +47,8 @@
    15. Sugarscape
        1. [Sugarscape.gaml](Sugarscape), _1 experiment, 2D_
    16. Traffic
-       1. [Traffic and pollution.gaml](Traffic_and_Pollution), _1 experiment, 3D_
+       1. [Netlogo Traffic Model-2 Roads.gaml](NetlogoTrafficmodel2), _1 experiment, 2D_
+       2. [Traffic and pollution.gaml](Traffic_and_Pollution), _1 experiment, 3D_
 4. Plugin Models
    1. BDI Architecture
       1. [CityEscape_BDI_Emotions.gaml](City_Evacuation), _1 experiment, 2D_
