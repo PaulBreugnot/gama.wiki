@@ -4,8 +4,8 @@
       2. [Contour Lines.gaml](Contour_Lines_Import), _1 experiment, 3D_
       2. [DXF File Import.gaml](DXF_to_Agents_Model), _1 experiment, 2D_
       3. [GEOJSON File Import](GEOJSON_File_Loading), _1 experiment, 3D_
-      4. [Grid DEM.gaml](ASCII_File_to_DEM_Representation), 3 experiments, 3D
-      5. [Image Vectorisation.gaml](Image_Vectorisation), 1 experiment, 2D
+      4. [Grid DEM.gaml](ASCII_File_to_DEM_Representation), _3 experiments, 3D_
+      5. [Image Vectorisation.gaml](Image_Vectorisation), _1 experiment, 2D_
       6. [OSM File Import.gaml](OSM_file_to_Agents), _2 experiments, 2D_
       7. [SHP Import.gaml](Shapefile_to_Agents), _1 experiment, 3D_
 2. Modelling
@@ -42,9 +42,9 @@
        1. [Sugarscape.gaml](Sugarscape), _1 experiment_
 4. Plugin Models
    1. BDI Architecture
-      1. [CityEscape_BDI_Emotions.gaml](City_Evacuation), 1 experiment, 2D
+      1. [CityEscape_BDI_Emotions.gaml](City_Evacuation), _1 experiment, 2D_
    2. Diffusion Statement
-      1. [Anisotropic Diffusion (Simple, Field).gaml](Anisotropic_Diffusion_Simple_Field) 
+      1. [Anisotropic Diffusion (Simple, Field).gaml](Anisotropic_Diffusion_Simple_Field), _1 experiment_
    3. Images
       1. [Image Manipulation.gaml](Image_Manipulation), _1 experiment, 2D_  
    4. Pedestrian Skill
