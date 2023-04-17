@@ -12,23 +12,23 @@
    1. Spatial Topology
       1. Agent Movement
          1. [Continuous Field of Vision.gaml](ContinuousFieldofVision.gaml), _1 experiment, 2D_
-         2. [Moving3D.gaml](Moving3D), _5 experiments_
+         2. [Moving3D.gaml](Moving3D), _5 experiments, 3D_
 3. Toy Models
    1. Ants (Foraging and Sorting)
-      1. [Ants Foraging.gaml](AntsForaging), _3 experiments_
+      1. [Ants Foraging.gaml](AntsForaging), _3 experiments, 2D_
    2. Art
       1. [Trees and Seasons](TreesAndSeasons), _3 experiments, 3D_
-      2. [Mondrian City.gaml](MondrianCity), _1 experiment_
+      2. [Mondrian City.gaml](MondrianCity), _1 experiment, 2D_
    3. Boids
       1. [Boids 3D Motion.gaml](Boids_3D_Motion), _1 experiment, 3D_ 
    4. Bubble Sort
       1. [Bubble Sort 3D.gaml](Creating_color_and_sort_cubes_by_color), _1 experiment, 3D_
    5. Epidemiology
-      1. [SIR (ABM vs EBM).gaml](comparison_ABM_EBM_SIR), _1 experiment_
+      1. [SIR (ABM vs EBM).gaml](comparison_ABM_EBM_SIR), _1 experiment, 2D_
    6. Evacuation
-      1. [Continuous Move.gaml](ContinuousMove), _1 experiment_
+      1. [Continuous Move.gaml](ContinuousMove), _1 experiment, 3D_
    7. Flood Simulation
-      1. [Hydrological Model.gaml](HydrologicaModel), _1 experiment_
+      1. [Hydrological Model.gaml](HydrologicaModel), _1 experiment, 3D_
    8. K Neareast Neighbours
       1. [knn.gaml](K_Nearest_Neighbors), _1 experiment, 2D_ 
    9. Learning
@@ -43,7 +43,7 @@
    13. Segregation (Schelling)
        1. [Segregation (Agents).gaml](Segregation_Agents), _1 experiment, 2D_
    14. Sugarscape
-       1. [Sugarscape.gaml](Sugarscape), _1 experiment_
+       1. [Sugarscape.gaml](Sugarscape), _1 experiment, 2D_
 4. Plugin Models
    1. BDI Architecture
       1. [CityEscape_BDI_Emotions.gaml](City_Evacuation), _1 experiment, 2D_
