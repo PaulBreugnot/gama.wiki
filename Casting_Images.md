@@ -1,4 +1,4 @@
-![Annotation 2023-04-18 115103_castingImages](https://user-images.githubusercontent.com/4437331/232741907-300deb85-b381-4ba5-8bf6-7944c52b6ee0.png)
+![Annotation 2023-04-18 120319_castingImages](https://user-images.githubusercontent.com/4437331/232743972-9aefca4d-e95a-4141-a4d0-1665dbdac181.png)
 
 Path: Plugin models/Images/models/Casting Images.gaml
 
