@@ -1,45 +1,8 @@
-<img width="960" alt="Annotation 2023-04-17 063146_geojsonFileImport" src="https://user-images.githubusercontent.com/4437331/232380245-e29c5381-85e0-4fc5-ab6f-584d171a08a4.png"/>
+![Annotation 2023-04-17 063146_geojsonFileImport](https://user-images.githubusercontent.com/4437331/232380245-e29c5381-85e0-4fc5-ab6f-584d171a08a4.png)
 
 Path: Library models/Data/Data Importation/models/GEOJSON File Import.gaml
 
-```java
-/**
-* Name: GEOJSON File Loading
-* Author:  Alexis Drogoul
-* Description: Initialize a set of geometries from a GEOJSON FIle. 
-* Tags:  load_file, grid, json, gis
-*/
-
-model geojson_loading   
-
-global {
-	file geo_file <- geojson_file("../includes/countries.geojson");
-	geometry shape <- envelope(geo_file);
-	init {
-		create countries from: geo_file with: [name::read("name")];
-	}
-} 
-
-species countries {
-	rgb color <- rnd_color(255);
-	rgb text_color <- (color.brighter);
-	
-	init {
-		shape <- (simplification(shape,0.01));
-	}
-	aspect default {
-		draw shape color: color depth: 10;
-		draw name font: font("Helvetica", 12 + #zoom, #bold) color: #black at: location + {0,0,12} perspective:false;
-	}
-}
-
-experiment Display  type: gui {
-	output {
-		display Countries type: 3d{	
-			species countries;			
-		}
-	}
-}
-
-
+```gaml reference
+https://github.com/gama-platform/gama/blob/1.9.1/msi.gama.models/models/Data/Data%20Importation/models/GEOJSON%20File%20Import.gaml
 ```
+
