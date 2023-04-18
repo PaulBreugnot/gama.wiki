@@ -75,7 +75,8 @@
          1. [Stochastic Differential Equation.gaml](Stochastic_Differential_Equations), _1 experiment, 2D, charts_ 
    6. Pedestrian Skill
       1. [Complex environment-walk.gaml](pedestrian_complex_environment), _1 experiment, 2D_
-      2. [Simple environment-walk_to.gaml](pedestrian_simple_environment), _3 experiments, 2D_
+      2. [Generate pedestrian paths.gaml](generate_pedestrian_path), _1 experiment, 2D_  
+      3. [Simple environment-walk_to.gaml](pedestrian_simple_environment), _3 experiments, 2D_
    7. Physics Engine
       1. [Eroding Volcano.gaml](Eroding_Volcano), _1 experiment, 3D_
       2. [Flow on Terrain.gaml](Flow_on_Terrain), _1 experiment, 3D_
