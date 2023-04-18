@@ -70,10 +70,13 @@
          1. [Simple Traffic Model](Simple_Traffic_Model), _1 experiment, 2D_
    4. Images
       1. [Image Manipulation.gaml](Image_Manipulation), _1 experiment, 2D_  
-   5. Pedestrian Skill
+   5. Ordinary Differential Equations
+      1. Examples
+         1. [Stochastic Differential Equation.gaml](Stochastic_Differential_Equations), _1 experiment, 2D, charts_ 
+   6. Pedestrian Skill
       1. [Complex environment-walk.gaml](pedestrian_complex_environment), _1 experiment, 2D_
       2. [Simple environment-walk_to.gaml](pedestrian_simple_environment), _3 experiments, 2D_
-   6. Physics Engine
+   7. Physics Engine
       1. [Eroding Volcano.gaml](Eroding_Volcano), _1 experiment, 3D_
       2. [Flow on Terrain.gaml](Flow_on_Terrain), _1 experiment, 3D_
       3. [Hello World.gaml](FallingObjects), _1 experiment, 3D_
