@@ -1,4 +1,4 @@
-<img width="959" alt="Annotation 2023-04-18 053533_SimpleTrafficModel" src="https://user-images.githubusercontent.com/4437331/232665163-6aec8d7f-97db-4b7d-9dd9-b05fc5ae1c9e.png"/
+<img width="959" alt="Annotation 2023-04-18 053533_SimpleTrafficModel" src="https://user-images.githubusercontent.com/4437331/232665163-6aec8d7f-97db-4b7d-9dd9-b05fc5ae1c9e.png"/>
 
 
 Path: Plugin models/Driving Skill/models/Simple model/Simple Traffic Model.gaml
