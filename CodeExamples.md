@@ -61,12 +61,17 @@
       1. [CityEscape_BDI_Emotions.gaml](City_Evacuation), _1 experiment, 2D_
    2. Diffusion Statement
       1. [Anisotropic Diffusion (Simple, Field).gaml](Anisotropic_Diffusion_Simple_Field), _1 experiment, 3D_
-   3. Images
+   3. Driving Skill
+      1. Advanced Models
+         1. [Drive Random.gaml](Drive_Random), 2 experiments, 2D
+      2. Simple model
+         1. [Simple Traffic Model](Simple_Traffic_Model)
+   4. Images
       1. [Image Manipulation.gaml](Image_Manipulation), _1 experiment, 2D_  
-   4. Pedestrian Skill
+   5. Pedestrian Skill
       1. [Complex environment-walk.gaml](pedestrian_complex_environment), _1 experiment, 2D_
       2. [Simple environment-walk_to.gaml](pedestrian_simple_environment), _3 experiments, 2D_
-   5. Physics Engine
+   6. Physics Engine
       1. [Eroding Volcano.gaml](Eroding_Volcano), _1 experiment, 3D_
       2. [Flow on Terrain.gaml](Flow_on_Terrain), _1 experiment, 3D_
       3. [Hello World.gaml](FallingObjects), _1 experiment, 3D_
