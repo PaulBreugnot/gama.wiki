@@ -74,7 +74,9 @@
       2. [Image Manipulation.gaml](Image_Manipulation), _1 experiment, 2D_  
    5. Ordinary Differential Equations
       1. Examples
-         1. [Stochastic Differential Equation.gaml](Stochastic_Differential_Equations), _1 experiment, 2D, charts_ 
+         1. [Stochastic Differential Equation.gaml](Stochastic_Differential_Equations), _1 experiment, 2D, charts_
+      2. For Advanced Users
+         1. [SIR (Split in Agents, Multiple Strains).gaml](SIR_Split_in_Agents_Multiple_Strains), _1 experiment, 2D, charts_
    6. Pedestrian Skill
       1. [Complex environment-walk.gaml](pedestrian_complex_environment), _1 experiment, 2D_
       2. [Generate pedestrian paths.gaml](generate_pedestrian_paths), _1 experiment, 2D_  
