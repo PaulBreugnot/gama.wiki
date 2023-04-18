@@ -1,33 +1,33 @@
 # Training Videos
 ## Introduction Videos
-### Introduction on Agent based modeling
+### Introduction to Agent-based modeling
 1. [Modélisation à base d'agents, explorer les futurs possibles](https://www.youtube.com/watch?v=AkCc7XGE-SQ)
 2. [Supporting Climate Change Adaptation Planning and Disaster Risk Reduction with Models: the case of the Vietnamese Mekong Delta - by Alexis Drogoul](https://videos.univ-grenoble-alpes.fr/video/18506-supporting-climate-change-adaptation-planning-and-disaster-risk-reduction-with-models-the-case-of-the-vietnamese-mekong-delta/) 
 3. [Table ronde: Développement urbain & Nouveaux risques (2022) by Phápfrvn](https://www.youtube.com/watch?v=JCxf2AJOJtA) 
 
 
 
-### Introduction on GAMA
+### Introduction to GAMA
 1. [GAMA Platform](https://www.youtube.com/@gamaplatform3359)
 2. [Gama Platform 1.6 Trailer. Agent-based simulation platform](https://www.youtube.com/watch?v=ycbeYxV2B7M)
 3. [Model of the evacuation of the Station Nightclub fire using BDI agents](https://www.youtube.com/watch?v=9Feb_pVfnpg)
-4. [An example of the new possibilities of Gama 1.7 : BIM models importation !](https://www.youtube.com/watch?v=2qu3-R2EwX0)
+4. [An example of the new possibilities of Gama 1.7: BIM models importation !](https://www.youtube.com/watch?v=2qu3-R2EwX0)
 5. [SIR Agent-Based Model with different display](https://www.youtube.com/watch?v=DLSmp1lttKg)
 6. [Synthetic dynamical social graph](https://www.youtube.com/watch?v=RQHCBHphOZs)
-7. [Agent Based Visualization: interaction between agent](https://www.youtube.com/watch?v=lulbzzuHV6w)
+7. [Agent-Based Visualization: interaction between agent](https://www.youtube.com/watch?v=lulbzzuHV6w)
 8. [South East Dengue Data Timelapse Visualization](https://www.youtube.com/watch?v=aVG0vZOKkQc)
 9. [Agent-Based Visualization Processus](https://www.youtube.com/watch?v=Vt0ascqdjL4)
 10. [South East Dengue Data Spacetime Visualization](https://www.youtube.com/watch?v=quVT7jNjhKE)
 11. [Epidemic detection on Dengue Data](https://www.youtube.com/watch?v=Q6EJusctdPY)
 12. [Aggregated boids](https://www.youtube.com/watch?v=mGkWWjP3zr4)
-13. [MODAVI: Multi Scale Online Data Analysis and Visualization](https://www.youtube.com/watch?v=hM_SdggAJdk)
+13. [MODAVI: Multi-Scale Online Data Analysis and Visualization](https://www.youtube.com/watch?v=hM_SdggAJdk)
 14. [Gama camera arcball and freefly demo](https://www.youtube.com/watch?v=rMIVQlul1Ag)
 15. [DENSEAT: Dengue South East Asia Timing](https://www.youtube.com/watch?v=60u-zoJA1cA)
 16. [Agent Based Visualization: tyding up algorithm on GIS data](https://www.youtube.com/watch?v=FWCHvKGNcq4)
 17. [Bubble sort 3D algorithm animation](https://www.youtube.com/watch?v=oVgZ6XWhnlo)
 18. [Mitchell’s best-candidate algorithm animation in Gama Platform](https://www.youtube.com/watch?v=GAFYMg1VNgI)
-19. [Agent-Based Visualization : Abstract - Analysis - Control](https://www.youtube.com/watch?v=5or6aauNIY8)
-20. [Archem Project - Gama 1.6.1 - Agent Based Visualization](https://www.youtube.com/watch?v=HWctj1ni5Qk)
+19. [Agent-Based Visualization: Abstract - Analysis - Control](https://www.youtube.com/watch?v=5or6aauNIY8)
+20. [Archem Project - Gama 1.6.1 - Agent-Based Visualization](https://www.youtube.com/watch?v=HWctj1ni5Qk)
 21. [SIR Augmented](https://www.youtube.com/watch?v=bFBk8mzhtGI)
 22. [Gama: Dynamic diffuse light](https://www.youtube.com/watch?v=op56elmEEYs)
 23. [Archives project](https://www.youtube.com/watch?v=hITBYKg6Efs)
@@ -45,15 +45,15 @@
 
 
 ### User's videos - [Srirama Bhamidipati](https://www.youtube.com/@SriramaBhamidipati/featured)
-1. [Agent Based Modeling with GAMA Platform](https://www.youtube.com/watch?v=MFjS1vO3PJc)
-2. [Day 1- Part 1- Agent Based Modeling with GAMA Platform (updated July 2020)](https://www.youtube.com/watch?v=-G-Rq7OSUdc)
+1. [Agent-Based Modeling with GAMA Platform](https://www.youtube.com/watch?v=MFjS1vO3PJc)
+2. [Day 1- Part 1- Agent-Based Modeling with GAMA Platform (updated July 2020)](https://www.youtube.com/watch?v=-G-Rq7OSUdc)
 3. [Agent Based Modeling with GAMA Platform (Day2: Guest Prof Arend Ligtenberg)](https://www.youtube.com/watch?v=RJ4rdSE47Qo)
-4. [Agent Based Modeling with GAMA Platform (Scheduler, OSM)](https://www.youtube.com/watch?v=8yESgzlqmsA)
-5. [Agent Based Modeling with GAMA Platform 2](https://www.youtube.com/watch?v=I9D-Vmo63tI)
-6. [Agent Based Modeling with GAMA Platform (charts, MAIA)](https://www.youtube.com/watch?v=71Npr8OZDa8)
-7. [Agent Based Modeling with GAMA Platform, Grid Modelling](https://www.youtube.com/watch?v=oKzdvFS23A4)
-8. [Agent Based Modeling with GAMA Platform, Schelling Model](https://www.youtube.com/watch?v=IZ2sylZdVmQ)
-9. [Agent Based Modeling with GAMA Platform, Schelling Model 2 (You can ask questions in comments July 2020)](https://www.youtube.com/watch?v=Ns8djfpAdXk)
+4. [Agent-Based Modeling with GAMA Platform (Scheduler, OSM)](https://www.youtube.com/watch?v=8yESgzlqmsA)
+5. [Agent-Based Modeling with GAMA Platform 2](https://www.youtube.com/watch?v=I9D-Vmo63tI)
+6. [Agent-Based Modeling with GAMA Platform (charts, MAIA)](https://www.youtube.com/watch?v=71Npr8OZDa8)
+7. [Agent-Based Modeling with GAMA Platform, Grid Modelling](https://www.youtube.com/watch?v=oKzdvFS23A4)
+8. [Agent-Based Modeling with GAMA Platform, Schelling Model](https://www.youtube.com/watch?v=IZ2sylZdVmQ)
+9. [Agent-Based Modeling with GAMA Platform, Schelling Model 2 (You can ask questions in comments July 2020)](https://www.youtube.com/watch?v=Ns8djfpAdXk)
 10. [Agent Based Modeling with GAMA Platform, Schelling, GIS](https://www.youtube.com/watch?v=e0lcJffis2Y)
 11. [Srirama Bhamidipati GAMA Live Stream 1/2](https://www.youtube.com/watch?v=iiDz7C9KI2s)
 
