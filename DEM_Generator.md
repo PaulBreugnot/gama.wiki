@@ -1,4 +1,4 @@
-[Annotation 2023-04-17 175914_DEMGenerator](https://user-images.githubusercontent.com/4437331/232657633-0cf84068-8074-4ccd-94e6-2e8cd1f567ab.png)
+![Annotation 2023-04-17 175914_DEMGenerator](https://user-images.githubusercontent.com/4437331/232657633-0cf84068-8074-4ccd-94e6-2e8cd1f567ab.png)
 
 Path: Library models/Visualisation and User Interaction/Visualisation/DEM Generator.gaml
 
