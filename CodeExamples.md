@@ -55,7 +55,7 @@
    1. Visualisation
       1. 3D Visualisation
          1. [Moving 3D Object.gaml](Moving_3D_Object), _1 experiment, 3D_
-      2. Dharts
+      2. Charts
          1. [Series.gaml](Series), _1 experiment, 2D, charts_
       3. [DEM Generator.gaml](DEM_Generator), _1 experiment, 3D_
 5. Plugin Models
