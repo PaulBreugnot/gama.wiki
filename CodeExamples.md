@@ -69,7 +69,8 @@
       2. Simple model
          1. [Simple Traffic Model](Simple_Traffic_Model), _1 experiment, 2D_
    4. Images
-      1. [Image Manipulation.gaml](Image_Manipulation), _1 experiment, 2D_  
+      1. [Casting Images.gaml](Casting_Images), _1 experiment, 2D, 3D_
+      2. [Image Manipulation.gaml](Image_Manipulation), _1 experiment, 2D_  
    5. Ordinary Differential Equations
       1. Examples
          1. [Stochastic Differential Equation.gaml](Stochastic_Differential_Equations), _1 experiment, 2D, charts_ 
