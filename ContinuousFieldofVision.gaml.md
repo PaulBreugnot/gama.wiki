@@ -1,4 +1,4 @@
-![Annotation 2023-04-15 141132_continuousFieldOfVision" src="https://user-images.githubusercontent.com/4437331/232223027-6ef84a3e-3e37-4dfe-84cb-82939ca44235.png]
+![Annotation 2023-04-15 141132_continuousFieldOfVision](https://user-images.githubusercontent.com/4437331/232223027-6ef84a3e-3e37-4dfe-84cb-82939ca44235.png)
 
 Path: Library models/Modeling/Spatial Topology/Agent movement/Continuous Field of Vision.gaml
 
