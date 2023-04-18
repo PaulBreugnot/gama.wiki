@@ -65,7 +65,7 @@
       1. Advanced Models
          1. [Drive Random.gaml](Drive_Random), 2 experiments, 2D
       2. Simple model
-         1. [Simple Traffic Model](Simple_Traffic_Model)
+         1. [Simple Traffic Model](Simple_Traffic_Model), _1 experiment, 2D_
    4. Images
       1. [Image Manipulation.gaml](Image_Manipulation), _1 experiment, 2D_  
    5. Pedestrian Skill
