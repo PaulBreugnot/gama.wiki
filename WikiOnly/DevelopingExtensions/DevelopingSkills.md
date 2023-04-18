@@ -6,48 +6,33 @@ In this section we will be creating a class "FirstClass", that is included in a 
 
    1. From the Project Explorer pane, go to your plugin's folder, and then go to the src folder. 
 
-      <br/>
-         <img width="266" alt="Annotation 2023-04-14 062743_srcFolder" src="https://user-images.githubusercontent.com/4437331/231942371-9a97121c-b351-40de-a165-6d6ffc5ac8d7.png"/>
-      <br/>
+   ![Annotation 2023-04-14 062743_srcFolder](https://user-images.githubusercontent.com/4437331/231942371-9a97121c-b351-40de-a165-6d6ffc5ac8d7.png)
 
    2. Right click on the src folder. Click on New > Package.
 
-      <br/>   
-         <img width="385" alt="Annotation 2023-04-14 063846_createNewPackage" src="https://user-images.githubusercontent.com/4437331/231943146-e04f9802-26e6-4c1c-919a-e80c9783e1fa.png"/>
-      <br/>
+   ![Annotation 2023-04-14 063846_createNewPackage](https://user-images.githubusercontent.com/4437331/231943146-e04f9802-26e6-4c1c-919a-e80c9783e1fa.png)
   
    3. In the New Java Package dialog, set the Name to "skills".  
        
-      <br/>
-         <img width="628" alt="Annotation 2023-04-14 192946_skillsAnnotate" src="https://user-images.githubusercontent.com/4437331/232116038-ba5d71de-bbb9-49fd-bec7-c2e2acb064c6.png"/>
-      <br/>
+   ![Annotation 2023-04-14 192946_skillsAnnotate](https://user-images.githubusercontent.com/4437331/232116038-ba5d71de-bbb9-49fd-bec7-c2e2acb064c6.png)
 
    4. Click on Finish. This will create the package "skills".
-      <br/>
-         <img width="620" alt="Annotation 2023-04-14 193406_annotationSkillspackage" src="https://user-images.githubusercontent.com/4437331/232117116-a132c3ab-bd4b-461c-81d4-61bcb1d09d65.png"/>
-      <br/>
+   
+   ![Annotation 2023-04-14 193406_annotationSkillspackage](https://user-images.githubusercontent.com/4437331/232117116-a132c3ab-bd4b-461c-81d4-61bcb1d09d65.png)
 
 2. Create class in the Package
 
    1. In the Project Explorer, go to the folder of the Plugin. We create the Java class in this package. To do this, right click on the package, then click on New, select Class.
 
-      <br/>      
-        <img width="460" alt="Annotation 2023-04-14 193910_annotaClass" src="https://user-images.githubusercontent.com/4437331/232118107-19dba383-b6ab-428c-b425-6b61625a3063.png"/>
-      <br/>
+   ![Annotation 2023-04-14 193910_annotaClass](https://user-images.githubusercontent.com/4437331/232118107-19dba383-b6ab-428c-b425-6b61625a3063.png)
 
    2. On the New Java class dialog, set the Name to 'FirstSkill'. Click on Finish.
 
-     <br/>  
-        
-     <img width="421" alt="Annotation 2023-04-14 194703_firqstSkill" src="https://user-images.githubusercontent.com/4437331/232119595-95cc1f38-8e5b-4f24-91f3-55ccc70a0ca9.png"/>
-  
-     <br/>
+   ![Annotation 2023-04-14 194703_firqstSkill](https://user-images.githubusercontent.com/4437331/232119595-95cc1f38-8e5b-4f24-91f3-55ccc70a0ca9.png)
 
    3. Now we have an empty Java class named FirstSkill. Note as well that the GamlAdditions.java file was also automatically added into the gaml/gaml.additions.myFirstPlugin folder.
 
-      <br/>
-        <img width="541" alt="Annotation 2023-04-14 195443_annotationskillsfirstskill" src="https://user-images.githubusercontent.com/4437331/232121164-f77195ca-287a-45f0-adfd-137cfbe95e44.png"/>
-      <br/>
+   ![Annotation 2023-04-14 195443_annotationskillsfirstskill](https://user-images.githubusercontent.com/4437331/232121164-f77195ca-287a-45f0-adfd-137cfbe95e44.png)
 
       
 ## Using Annotations to define class as a skill
@@ -70,16 +55,16 @@ This annotation contains:
  `@skill(name = "FirstSkill")`
 
 
-<img width="648" alt="Annotation 2023-04-14 112800_codingskill1_" src="https://user-images.githubusercontent.com/4437331/232006014-e2aa63c5-d444-4bd9-a968-b77f5facc44c.png"/>
+![Annotation 2023-04-14 112800_codingskill1_](https://user-images.githubusercontent.com/4437331/232006014-e2aa63c5-d444-4bd9-a968-b77f5facc44c.png)
 
 
 In line 3, a red broken line under the skill word can be seen. This is an error since at this point in the code. Hover your mouse over the error, and the message box would indicate that the skill cannot be resolved to a type.
 
-<img width="295" alt="Annotation 2023-04-14 114416_error" src="https://user-images.githubusercontent.com/4437331/232009910-15393956-fc92-43f2-ba55-1acb3da34fca.png"/>
+![Annotation 2023-04-14 114416_error](https://user-images.githubusercontent.com/4437331/232009910-15393956-fc92-43f2-ba55-1acb3da34fca.png)
 
 To correct this error, we take the suggestion of importing 'skill' (msi.gama.precompiler.GamaAnnotations). Click on this option.
 
-<img width="640" alt="Annotation 2023-04-14 105403_skillcode" src="https://user-images.githubusercontent.com/4437331/231996254-a66feef9-410a-4120-88b5-0f6942c9878c.png"/>
+![Annotation 2023-04-14 105403_skillcode](https://user-images.githubusercontent.com/4437331/231996254-a66feef9-410a-4120-88b5-0f6942c9878c.png)
 
 It is a good practice to define all the names of plugins/actions/variables in the IKeyword class, which is located in the plugin msi.gama.common.interfaces.IKeyword.java.
 
@@ -96,7 +81,7 @@ We have now defined that our current class is a skill that can be used in GAMA.
 
 To use our plugin in gaml model, we have to create a species using the skill:
 
-```java
+```gaml
 species tutorialSpecies skills:[FirstSkill]
 {
 }
@@ -181,7 +166,7 @@ public void setFirstVariable(final IAgent agent, final double value) {
 ```
 
 At this point we can use the variable defined directly in our agent :
-```java
+```gaml
 species tutorialSpecies skills:[FirstSkill]
 {
 	init
@@ -268,7 +253,7 @@ public int add(final IScope scope)
 
 It is called in GAMA models with:
 
-```java
+```gaml
 species tutorialSpecies skills:[FirstSkill]
 {
 	init
@@ -364,7 +349,7 @@ public class FirstSkill extends Skill
 ## Complete gaml model
 
 
-```java
+```gaml
 /**
 * Name: FirstSkill
 * First skill tutorial. 
