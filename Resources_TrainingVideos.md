@@ -96,7 +96,7 @@
 ### User's videos - [Arnaud Grignard](https://www.youtube.com/@arnaudgrignard3785/videos)
 1. [Arnaud Grignard, City Science, Overview](https://www.media.mit.edu/people/agrignar/overview/) 
 2. [#6 Conférence d’Arnaud Grignard « Simulation participative tangible by Labex IMU (Septembre 2021)](https://www.youtube.com/watch?v=dNhn0YAqu30)
-3. [CityScope Champs Elysées - Pavillon de l'Arsenal - PCA-Stream - MIT Media Lab - CityScience](https://www.youtube.com/watch?v=aRjzyOHHgyY)
+3. [CityScope Champs Elysées - Pavillon de l'Arsenal - PCA-Stream - MIT Media Lab - CityScience](https://www.youtube.com/watch?v=aRjzyOHHgyY)
 4. [A tangible city simulator: CityScope Lyon - MIT Media Lab - CityScience - EUL - Labex IMU - UdL](https://www.youtube.com/watch?v=V5sqsNWRgEI)
 5. [How MIT Builds Cities Using Lego and Augmented Reality | Science of Teams | WIRED](https://www.youtube.com/watch?v=AIuqJWcSKxc)
 6. [CityScope Hanoi: Water Management in the Red River](https://www.youtube.com/watch?v=ZPo2agUqong)
