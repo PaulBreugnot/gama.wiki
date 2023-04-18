@@ -65,7 +65,8 @@
       1. [Anisotropic Diffusion (Simple, Field).gaml](Anisotropic_Diffusion_Simple_Field), _1 experiment, 3D_
    3. Driving Skill
       1. Advanced Models
-         1. [Drive Random.gaml](Drive_Random), 2 experiments, 2D
+         1. [Drive Random.gaml](Drive_Random), _2 experiments, 2D_
+         2. [Simple Intersection.gaml](Simple_Intersection), _1 experiment, 2D_
       2. Simple model
          1. [Simple Traffic Model](Simple_Traffic_Model), _1 experiment, 2D_
    4. Images
