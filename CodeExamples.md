@@ -82,5 +82,6 @@
       2. [Flow on Terrain.gaml](Flow_on_Terrain), _1 experiment, 3D_
       3. [Hello World.gaml](FallingObjects), _1 experiment, 3D_
       4. [Play Pool.gaml](PlayPool), _1 experiment, 3D_
+      5. [Stairs.gaml](stairs), _1 experiment, 3D_
        
       
