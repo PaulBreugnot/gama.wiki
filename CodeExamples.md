@@ -12,9 +12,9 @@
    1. Spatial Topology
       1. Agent Movement
          1. [Continuous Field of Vision.gaml](ContinuousFieldofVision.gaml), _1 experiment, 2D_
-         2. [Follow Path.gaml](Movement_of_an_agent_on_different_paths), _1 experiment, 2D_
-         3. [Goto Grid.gaml](Movement_on_a_Grid_of_Cells_), _1 experiment, 2D_
-         4. [Goto Grid Weights.gaml](Movement_on_a_Grid_of_Cells), _1 experiment, 2D_
+         2. [Follow Path.gaml](Movement_of_an_agent_on_different_paths) -_Movement of an agent on different paths, 1 experiment, 2D_
+         3. [Goto Grid.gaml](Movement_on_a_Grid_of_Cells_) - _Movement on a Grid of Cells, 1 experiment, 2D_
+         4. [Goto Grid Weights.gaml](Movement_on_a_Grid_of_Cells) - _Movement on a Grid of Cells, 1 experiment, 2D_
          5. [Goto Polygon.gaml](Movement_on_a_Graph_created_by_Polygons), _1 experiment, 2D_
          6. [Moving3D.gaml](Moving3D), _5 experiments, 3D_
          7. [Wander on Graph](Wander), _1 experiment, 2D_
