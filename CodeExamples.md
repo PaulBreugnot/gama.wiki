@@ -1,18 +1,18 @@
 1. Data
    1. Data Importation
       1. [3D shapefile loading.gaml](3D_shapefile_loading), _1 experiment, 3D_
-      2. [Contour Lines.gaml](Contour_Lines_Import), _1 experiment, 3D_
+      2. [Contour Lines.gaml](Contour_Lines_Import) - _Contour Lines Import, 1 experiment, 3D_
       2. [DXF File Import.gaml](DXF_to_Agents_Model), _1 experiment, 2D_
       3. [GEOJSON File Import](GEOJSON_File_Loading), _1 experiment, 3D_
-      4. [Grid DEM.gaml](ASCII_File_to_DEM_Representation), _3 experiments, 3D_
+      4. [Grid DEM.gaml](ASCII_File_to_DEM_Representation) - _ASCII File to DEM Representation, 3 experiments, 3D_
       5. [Image Vectorisation.gaml](Image_Vectorisation), _1 experiment, 2D_
-      6. [OSM File Import.gaml](OSM_file_to_Agents), _2 experiments, 2D_
-      7. [SHP Import.gaml](Shapefile_to_Agents), _1 experiment, 3D_
+      6. [OSM File Import.gaml](OSM_file_to_Agents) - _OSM file to Agents, 2 experiments, 2D_
+      7. [SHP Import.gaml](Shapefile_to_Agents) - _Shapefile to Agents, 1 experiment, 3D_
 2. Modelling
    1. Spatial Topology
       1. Agent Movement
          1. [Continuous Field of Vision.gaml](ContinuousFieldofVision.gaml), _1 experiment, 2D_
-         2. [Follow Path.gaml](Movement_of_an_agent_on_different_paths) -_Movement of an agent on different paths, 1 experiment, 2D_
+         2. [Follow Path.gaml](Movement_of_an_agent_on_different_paths) - _Movement of an agent on different paths, 1 experiment, 2D_
          3. [Goto Grid.gaml](Movement_on_a_Grid_of_Cells_) - _Movement on a Grid of Cells, 1 experiment, 2D_
          4. [Goto Grid Weights.gaml](Movement_on_a_Grid_of_Cells) - _Movement on a Grid of Cells, 1 experiment, 2D_
          5. [Goto Polygon.gaml](Movement_on_a_Graph_created_by_Polygons), _1 experiment, 2D_
