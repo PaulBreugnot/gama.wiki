@@ -52,3 +52,5 @@ print("The result is store in the file:" + GAMA_folder_with_SDK + r"\samples\pre
 ```
 
 ## Example on using Headless server 
+
+The legacy version allows you to access the headless feature of GAMA by controling the model parameters and experiment plan from oustide GAMA model file . The headless batch, allows you to access the headless feature of GAMA with the model parameters and experiment plans defined inside the GAMA model file. The headless server, allows you to not only to access the headless feature but also to interact with the currently running GAMA experiment. You can load, play, pause, reload, stop and exit an experiment with very specific commands as described [here](https://github.com/gama-platform/gama/wiki/HeadlessServer#available-commands)
