@@ -110,6 +110,9 @@ if __name__ == "__main__":
 
 ### It gets even better !
 
+**A word of caution** 
+It is recommended that you slowly build on to the above script by adding [commands](https://github.com/gama-platform/gama/wiki/HeadlessServer#available-commands) step by step. You may use the script below as guidance to learn and to stay on course and not having to search a lot through the documentation. Blindly copy-pasting  the code and changing the parameters without understanding is not advised.  
+
 The python wrapper makes it even easier for beginners. So easy that you just have to change values of the following 5 variables in the sample python script below to make use of GAMA server.
 
 ```
