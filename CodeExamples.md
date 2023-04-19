@@ -12,11 +12,12 @@
    1. Spatial Topology
       1. Agent Movement
          1. [Continuous Field of Vision.gaml](ContinuousFieldofVision.gaml), _1 experiment, 2D_
-         2. [Goto Grid.gaml](Movement_on_a_Grid_of_Cells_), _1 experiment, 2D_
-         3. [Goto Grid Weights.gaml](Movement_on_a_Grid_of_Cells), _1 experiment, 2D_
-         4. [Goto Polygon.gaml](Movement_on_a_Graph_created_by_Polygons), _1 experiment, 2D_
-         5. [Moving3D.gaml](Moving3D), _5 experiments, 3D_
-         6. [Wander on Graph](Wander), _1 experiment, 2D_
+         2. [Follow Path.gaml](Movement_of_an_agent_on_different paths), _1 experiment, 2D_
+         3. [Goto Grid.gaml](Movement_on_a_Grid_of_Cells_), _1 experiment, 2D_
+         4. [Goto Grid Weights.gaml](Movement_on_a_Grid_of_Cells), _1 experiment, 2D_
+         5. [Goto Polygon.gaml](Movement_on_a_Graph_created_by_Polygons), _1 experiment, 2D_
+         6. [Moving3D.gaml](Moving3D), _5 experiments, 3D_
+         7. [Wander on Graph](Wander), _1 experiment, 2D_
 3. Toy Models
    1. Ants (Foraging and Sorting)
       1. [Ants Foraging.gaml](AntsForaging), _3 experiments, 2D_
