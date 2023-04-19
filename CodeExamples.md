@@ -27,6 +27,8 @@
          2. [Classic Graph Generation.gaml](Graph_Generation) - _Graph Generation, 1 experiment, 2D_
          3. [Graph Building from Agents.gaml](Graph_Generation_using_Agents) - _Graph Generation using Agents, 1 experiment, 2D_
          4. [Strahler.gaml](Strahler) - _Strahler, 1 experiment, 2D_
+      4. Grids
+         1. [Weighted Shortest Path on Grid.gaml](Computation_of_the_shortest_path_on_a_Grid_of_Cells), _Computation of the shortest path on a Grid of Cells, 1 experiment, 2D_
 3. Toy Models
    1. Ants (Foraging and Sorting)
       1. [Ants Foraging.gaml](AntsForaging), _3 experiments, 2D_
