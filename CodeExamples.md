@@ -25,6 +25,7 @@
       3. Graphs
          1. [Classic Graph Generation.gaml](Graph_Generation) - _Graph Generation, 1 experiment, 2D_
          2. [Graph Building from Agents.gaml](Graph_Generation_using_Agents) - _Graph Generation using Agents, 1 experiment, 2D_
+         3. [Strahler.gaml](Strahler) - _Strahler, 1 experiment, 2D_
 3. Toy Models
    1. Ants (Foraging and Sorting)
       1. [Ants Foraging.gaml](AntsForaging), _3 experiments, 2D_
