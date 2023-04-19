@@ -174,36 +174,36 @@ container c  <- list species1;
 * **See also:** [Field operators](OperatorsAA#grid-related-operators)
 * **Declaration:** a field can be created from a raster datafile (such as .asc of .tif files), a matrix or be specifying its dimensions.
   * a field can be created from a raster datafile
-```
-// Initialize a field from a asc simple raster file
-field field_from_asc <- field(grid_file("includes/grid.asc"));
-
-// initialize using a tiff raster file
-field field_from_tiff  <-  field(grid_file("includes/Lesponne.tif"));
-```
+  ```
+  // Initialize a field from a asc simple raster file
+  field field_from_asc <- field(grid_file("includes/grid.asc"));
+  
+  // initialize using a tiff raster file
+  field field_from_tiff  <-  field(grid_file("includes/Lesponne.tif"));
+  ```
   * a field can be created manually:
-```	
-// Init from a user defined matrix
-field field_from_matrix  <- field(matrix([[1,2,3],[4,5,6],[7,8,9]]));
-
-//  init an empty field of a given size
-field empty_field_from_size <- field(10,10);
-
-// init a field for of a given value
-field full_field_from_size<- field(10,10,1.0);  
-
-// init a field of given size, with a given value and no data
-field full_field_from_size_with_nodata <- field (1,1,1.0,0.0);
-```
+  ```	
+  // Init from a user defined matrix
+  field field_from_matrix  <- field(matrix([[1,2,3],[4,5,6],[7,8,9]]));
+  
+  //  init an empty field of a given size
+  field empty_field_from_size <- field(10,10);
+  
+  // init a field for of a given value
+  field full_field_from_size<- field(10,10,1.0);  
+  
+  // init a field of given size, with a given value and no data
+  field full_field_from_size_with_nodata <- field (1,1,1.0,0.0);
+  ```
   * a field can be created from a grid of cells, the value stored will be the grid's grid_value attribute
-```
-global {
+  ```
+  global {
 	field field_from_grid <- field(matrix(cell));
-}
-grid cell width: 100 height: 100 {
+  }
+  grid cell width: 100 height: 100 {
 	float grid_value <- rnd(1.0,self distance_to world.location);
-}
-```
+  }
+  ```
 
 ### file
 * **Definition:** a datatype that represents a file.

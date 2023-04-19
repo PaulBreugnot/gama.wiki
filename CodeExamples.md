@@ -1,18 +1,23 @@
 1. Data
    1. Data Importation
       1. [3D shapefile loading.gaml](3D_shapefile_loading), _1 experiment, 3D_
-      2. [Contour Lines.gaml](Contour_Lines_Import), _1 experiment, 3D_
+      2. [Contour Lines.gaml](Contour_Lines_Import) - _Contour Lines Import, 1 experiment, 3D_
       2. [DXF File Import.gaml](DXF_to_Agents_Model), _1 experiment, 2D_
       3. [GEOJSON File Import](GEOJSON_File_Loading), _1 experiment, 3D_
-      4. [Grid DEM.gaml](ASCII_File_to_DEM_Representation), _3 experiments, 3D_
+      4. [Grid DEM.gaml](ASCII_File_to_DEM_Representation) - _ASCII File to DEM Representation, 3 experiments, 3D_
       5. [Image Vectorisation.gaml](Image_Vectorisation), _1 experiment, 2D_
-      6. [OSM File Import.gaml](OSM_file_to_Agents), _2 experiments, 2D_
-      7. [SHP Import.gaml](Shapefile_to_Agents), _1 experiment, 3D_
+      6. [OSM File Import.gaml](OSM_file_to_Agents) - _OSM file to Agents, 2 experiments, 2D_
+      7. [SHP Import.gaml](Shapefile_to_Agents) - _Shapefile to Agents, 1 experiment, 3D_
 2. Modelling
    1. Spatial Topology
       1. Agent Movement
          1. [Continuous Field of Vision.gaml](ContinuousFieldofVision.gaml), _1 experiment, 2D_
-         2. [Moving3D.gaml](Moving3D), _5 experiments, 3D_
+         2. [Follow Path.gaml](Movement_of_an_agent_on_different_paths) - _Movement of an agent on different paths, 1 experiment, 2D_
+         3. [Goto Grid.gaml](Movement_on_a_Grid_of_Cells_) - _Movement on a Grid of Cells, 1 experiment, 2D_
+         4. [Goto Grid Weights.gaml](Movement_on_a_Grid_of_Cells) - _Movement on a Grid of Cells, 1 experiment, 2D_
+         5. [Goto Polygon.gaml](Movement_on_a_Graph_created_by_Polygons), _1 experiment, 2D_
+         6. [Moving3D.gaml](Moving3D), _5 experiments, 3D_
+         7. [Wander on Graph](Wander), _1 experiment, 2D_
 3. Toy Models
    1. Ants (Foraging and Sorting)
       1. [Ants Foraging.gaml](AntsForaging), _3 experiments, 2D_
@@ -55,7 +60,9 @@
    1. Visualisation
       1. 3D Visualisation
          1. [Moving 3D Object.gaml](Moving_3D_Object), _1 experiment, 3D_
-      2. [DEM Generator.gaml](DEM_Generator), _1 experiment, 3D_
+      2. Charts
+         1. [Series.gaml](Series), _1 experiment, 2D, charts_
+      3. [DEM Generator.gaml](DEM_Generator), _1 experiment, 3D_
 5. Plugin Models
    1. BDI Architecture
       1. [CityEscape_BDI_Emotions.gaml](City_Evacuation), _1 experiment, 2D_
@@ -63,18 +70,27 @@
       1. [Anisotropic Diffusion (Simple, Field).gaml](Anisotropic_Diffusion_Simple_Field), _1 experiment, 3D_
    3. Driving Skill
       1. Advanced Models
-         1. [Drive Random.gaml](Drive_Random), 2 experiments, 2D
+         1. [Drive Random.gaml](Drive_Random), _2 experiments, 2D_
+         2. [Simple Intersection.gaml](Simple_Intersection), _1 experiment, 2D_
       2. Simple model
          1. [Simple Traffic Model](Simple_Traffic_Model), _1 experiment, 2D_
    4. Images
-      1. [Image Manipulation.gaml](Image_Manipulation), _1 experiment, 2D_  
-   5. Pedestrian Skill
+      1. [Casting Images.gaml](Casting_Images), _1 experiment, 2D, 3D_
+      2. [Image Manipulation.gaml](Image_Manipulation), _1 experiment, 2D_  
+   5. Ordinary Differential Equations
+      1. Examples
+         1. [Stochastic Differential Equation.gaml](Stochastic_Differential_Equations), _1 experiment, 2D, charts_
+      2. For Advanced Users
+         1. [SIR (Split in Agents, Multiple Strains).gaml](SIR_Split_in_Agents_Multiple_Strains), _1 experiment, 2D, charts_
+   6. Pedestrian Skill
       1. [Complex environment-walk.gaml](pedestrian_complex_environment), _1 experiment, 2D_
-      2. [Simple environment-walk_to.gaml](pedestrian_simple_environment), _3 experiments, 2D_
-   6. Physics Engine
+      2. [Generate pedestrian paths.gaml](generate_pedestrian_paths), _1 experiment, 2D_  
+      3. [Simple environment-walk_to.gaml](pedestrian_simple_environment), _3 experiments, 2D_
+   7. Physics Engine
       1. [Eroding Volcano.gaml](Eroding_Volcano), _1 experiment, 3D_
       2. [Flow on Terrain.gaml](Flow_on_Terrain), _1 experiment, 3D_
       3. [Hello World.gaml](FallingObjects), _1 experiment, 3D_
       4. [Play Pool.gaml](PlayPool), _1 experiment, 3D_
+      5. [Stairs.gaml](stairs), _1 experiment, 3D_
        
       

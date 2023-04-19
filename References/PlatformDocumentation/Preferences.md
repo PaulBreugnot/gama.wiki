@@ -1,14 +1,17 @@
 # Preferences
 
-Various preferences are accessible in GAMA to allow users and modelers to personalize their working environment. This section reviews the different preference tabs available in the current version of GAMA, as well as how to access the preferences and settings inherited by GAMA from Eclipse.
+Various preferences are accessible in GAMA to allow users and modelers to personalize their working environment, runtime options and simulation displays. This section reviews the different preference tabs available in the current version of GAMA, as well as how to access the preferences and settings inherited by GAMA from Eclipse.
 
-Please note that the preferences specific to GAMA will be shared, on the same machine, and for the same user, among all the workspaces managed by GAMA. [Changing workspace](ChangingWorkspace) will not alter them. If you happen to run several instances of GAMA, they will also share these preferences.
+Please note that, as **default** behavior the preferences specific to GAMA will be shared, on the same machine, and for the same user, among all the workspaces managed by GAMA. If you want your preferences to be workspace specific you have to turn `use_global_preference_store` preferences to false using [tags](#tags)
 
 
 ## Table of contents 
 
+* [Manage preferences](#manage-preferences)
+  * [Preferences panel](#preferences-panel)
+  * [Within model](#within-model)
+  * [Tags](#tags)
 * [Preferences](#preferences)
-  * [Opening Preferences](#opening-preferences)
   * [Interface](#interface)
   * [Editors](#editors)
   * [Execution](#execution)
@@ -17,12 +20,20 @@ Please note that the preferences specific to GAMA will be shared, on the same ma
   * [Manage preferences in GAML](#manage-preferences-in-gaml)
   * [Advanced Preferences](#advanced-preferences)
 
+## Manage preferences
 
-## Opening Preferences
+There is three different way to specify the preferences you want Gama to use. The first, and most intuitive way, is to open preference panel in the user interface of Gama. The second is to specify preferences within your model (global) using gaml syntax, like in this [example model code](https://github.com/gama-platform/gama/blob/GAMA_1.9.2/msi.gama.models/models/GAML%20Syntax/System/Preferences.gaml). Last and least intuitive for modelers, is to use tags when launching Gama either from git or command line. The three methods are exposed below.
+
+### Preferences panel
 To open the preferences dialog of GAMA, either click on the small "form" button on the top-left corner of the window or select "Preferences..." from the Gama, "Help" or "Views" menu depending on your OS.
 
 ![Open the Preferences from the "Help" menu of the interface.](resources/images/preferences/pref_open_mac.png)
 
+### Within model
+To modify one or several preferences for a specific execution of a model, one can use gaml references to the corresponding preferences and directly assigne the desired value. For instance, if you want your batch experiment to use all core when simulation are running in parallel, you can add this line to the `init` block of your model ``` gama.pref_parallel_simulations_all <- true; ```. The same can be done for every preferences. A non exhaustive list, with code example can be found [here](https://github.com/gama-platform/gama/blob/GAMA_1.9.2/msi.gama.models/models/GAML%20Syntax/System/Preferences.gaml); while having the mouse pointer over preferences in the preference panel, display the associated name.
+
+### Tags
+The last way to customize preferences attached to Gama is to use `tags`. Those are passed to the Gama execution (when Gama is launched) using the eclipse syntax: `-Dname_of_the_preference=true/false` where name_of_the_preference is the name of the variable associated with the preference, and true/false one of the possible value for the preference (which is not limited to boolean but can be number, specific string or any value type). There is two main ways to input those tags: with Gama git using eclipse Run configuration, in tab called Arguments and when launching Gama from the java command line (e.g. see the [headless-game.sh](https://github.com/gama-platform/gama/blob/GAMA_1.9.2/ummisco.gama.product/extraresources/headless/osx/gama-headless.sh) to have an example).
 
 ## Interface
 
