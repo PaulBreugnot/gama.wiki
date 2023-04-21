@@ -61,7 +61,9 @@ This annotation contains:
 
 In line 3, a red broken line under the skill word can be seen. This is an error since at this point in the code. Hover your mouse over the error, and the message box would indicate that the skill cannot be resolved to a type.
 
-![Annotation 2023-04-14 114416_error](https://user-images.githubusercontent.com/4437331/232009910-15393956-fc92-43f2-ba55-1acb3da34fca.png)
+![Annotation 2023-04-21 074530_errorModif](https://user-images.githubusercontent.com/4437331/233550370-9481ff4f-8bf2-4ed6-aaf8-205b8a91d001.png)
+
+
 
 To correct this error, we take the suggestion of importing 'skill' (msi.gama.precompiler.GamaAnnotations). Click on this option.
 
