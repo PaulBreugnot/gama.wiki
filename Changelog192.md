@@ -1,8 +1,8 @@
 # Major changes from 1.9.1 to 1.9.2
 
-**The GAMA development team is pleased to announce the release of GAMA 1.9.2**
+**The GAMA development team is pleased to announce the release of GAMA 1.9.2**. This is a maintenance release, aiming at fixing bugs observed in 1.9.1 and clarifying some of its concepts. No new features have been added, except the possibility to define `#mouse_drag` `event`s. 
 
-# Major changes from 1.9.1 to 1.9.2
+# Detailed changes.
 
 This release of GAMA contains new features and fixes, including:
 
