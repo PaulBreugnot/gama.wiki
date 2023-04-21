@@ -1,4 +1,4 @@
-# GAMA 1.9.1 is out
+# Major changes from 1.8.1 to 1.9.1
 
 **The GAMA development team is pleased to announce the release of GAMA 1.9.1**
 
@@ -27,8 +27,7 @@ Mobility modeling | `moving` and `driving` skills | `moving`, `advanced_driving`
 Raster data integration | Limited with `grid` (bad performances above 500x500) | New `field` and `image` types allow larger sizes and better performances
 Graph integration | Programmatic with fixed layout | Import / export to 6 graph file formats (e.g. .graphml, .gml) with various spatial layouts rendering
 
-# Major changes from 1.8.1 to 1.9.1
-
+# Detailed changes
 ***
 
 ## GAMA Server mode
