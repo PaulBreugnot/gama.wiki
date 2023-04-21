@@ -54,8 +54,7 @@ This annotation contains:
  
  `@skill(name = "FirstSkill")`
 
-
-![Annotation 2023-04-14 112800_codingskill1_](https://user-images.githubusercontent.com/4437331/232006014-e2aa63c5-d444-4bd9-a968-b77f5facc44c.png)
+![Annotation 2023-04-21 072722_firstSkillModif](https://user-images.githubusercontent.com/4437331/233548660-f149f5cb-3300-484d-aaf2-8d474cc69576.png)
 
 
 In line 3, a red broken line under the skill word can be seen. This is an error since at this point in the code. Hover your mouse over the error, and the message box would indicate that the skill cannot be resolved to a type.
