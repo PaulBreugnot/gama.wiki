@@ -1,4 +1,4 @@
-# GAMA 1.9.2 is out
+# Major changes from 1.9.1 to 1.9.2
 
 **The GAMA development team is pleased to announce the release of GAMA 1.9.2**
 
