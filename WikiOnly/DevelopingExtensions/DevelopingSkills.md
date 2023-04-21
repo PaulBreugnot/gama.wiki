@@ -67,7 +67,10 @@ In line 3, a red broken line under the skill word can be seen. This is an error 
 
 To correct this error, we take the suggestion of importing 'skill' (msi.gama.precompiler.GamaAnnotations). Click on this option.
 
-![Annotation 2023-04-14 105403_skillcode](https://user-images.githubusercontent.com/4437331/231996254-a66feef9-410a-4120-88b5-0f6942c9878c.png)
+![Annotation 2023-04-21 074953_importskill](https://user-images.githubusercontent.com/4437331/233551037-ab339f1c-be52-42d9-8f33-f2b11f21cc3b.png)
+
+
+
 
 It is a good practice to define all the names of plugins/actions/variables in the IKeyword class, which is located in the plugin msi.gama.common.interfaces.IKeyword.java.
 
