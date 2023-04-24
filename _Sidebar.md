@@ -107,6 +107,8 @@
     10. [Operators [S-Z]](OperatorsSZ)
 8. [Exhaustive list of GAMA Keywords](Exhaustive-list-of-GAMA-Keywords)
 
+---
+
 ## [Tutorials](Tutorials)
 1. [Pedagogical materials](Pedagogical-Materials)
     1. [Predator Prey](PredatorPrey)
@@ -117,6 +119,8 @@
     6. [BDI Agents](BDIAgents)
 2. [Code Examples](CodeExamples)
 3. [Using Headless](HeadlessTutorial)
+
+---
 
 ## [Developing GAMA](developingGAMA)
 1. [Installing the GIT version](InstallingGitVersion)
