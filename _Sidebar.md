@@ -136,12 +136,10 @@
 5. [Documentation generation](Documentation)
 
 
-## [Projects using GAMA](Projects)
-1. [Scientific References](References)
-2. [Training Session](TrainingSession)
+1. [Projects using GAMA](Projects)
+2. [Scientific References](References)
+3. [Training Sessions](TrainingSession)
+4. [Videos](Resources_TrainingVideos) 
+5. [Conferences](PreviousConferences)
 
-## [Resources from Users](UserResources)
-1. [Training Videos](Resources_TrainingVideos) 
-2. [Previous Conferences](PreviousConferences)
-
-## [Historical versions](OlderVersions)
+## [Versions of GAMA](OlderVersions)
