@@ -135,7 +135,7 @@
 4. [Creating a release of GAMA](CreatingAReleaseOfGama)
 5. [Documentation generation](Documentation)
 
-
+## Resources
 1. [Projects using GAMA](Projects)
 2. [Scientific References](References)
 3. [Training Sessions](TrainingSession)
