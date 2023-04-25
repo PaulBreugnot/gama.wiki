@@ -12,7 +12,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 * [Papers about GAMA](#papers-about-gama)
 * [HDR theses](#hdr-theses)
 * [PhD theses](#phd-theses)
-* [PhD theses that using GAMA as support](#phd-theses-that-using-gama-as-support)
+* [PhD theses using GAMA as support](#phd-theses-using-gama-as-support)
 * [Master theses using GAMA as support](#master-theses-using-gama-as-support)
 * [Research papers using GAMA as support](#research-papers-using-gama-as-support)
 
