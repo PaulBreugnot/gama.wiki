@@ -6,11 +6,11 @@ Nevertheless, GAMA provides several ways to speed up simulations runs, e.g. by m
 
 ## How to ensure reproducibility of a model? 
 
-If you aim at reproducibility, you need to reduce as many as possible all the sources of uncertainty.
-* Set the random number generator seed (give a given value to the model `seed` global attribute).
+If you aim at reproducibility, you need to reduce as much as possible all the sources of uncertainty.
+* Set the random number generator seed (explicitly set a value to the model's `seed` global attribute).
 * Reduce the parallel execution of agents' behaviors. 
   * remove all the explicitly parallel execution, in particular remove / set to false all the `parallel` facets (e.g. in the loop, ask...).
-  * Set the values of some dedicated preferences to remove automatic parallel executions. This can be done in the experiment block.
+  * Set all of GAMA's settings regarding parallelization to false. You can find them in the `Preferences` menu, then under the tab `Execution` at the section `Parallelism` to disable them globally, or you can set them to false only in your experiment with the corresponding variables as shown belown:
 
 ```
 experiment 'any exp' {
@@ -29,4 +29,5 @@ experiment 'any exp' {
   * Remove any modification of the model in the aspects.
   * Do not use any random operators in the aspects (e.g. `rnd`, `one_of`, `any` ...).
 * The use of asynchronous communications (using network) with external applications, the use of files (in particular if they are changed  externally) can also modify the behavior of simulations
+* As a safety measure, you can also set your random number generator to `mersenne` as others may not have been as much tested for reproducibility
 
