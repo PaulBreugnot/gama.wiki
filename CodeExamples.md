@@ -1,3 +1,7 @@
+---
+title: Code Examples
+---
+
 1. Data
    1. Data Importation
       1. [3D shapefile loading.gaml](3D_shapefile_loading), _1 experiment, 3D_
