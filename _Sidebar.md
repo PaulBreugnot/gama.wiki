@@ -81,9 +81,10 @@
 10. [Save and restore Simulations](Save-and-restore-simulations)
 11. [Using network](UsingNetwork)
 12. [Headless mode](Headless-mode-for-dummies)
-13. [Writing Unit Tests](Writing_Tests)
-14. [Ensure model's reproducibility](Ensure-model-reproducibility)
-15. [Going further with extensions](Using-extensions)
+13. [Using Headless](HeadlessTutorial)
+14. [Writing Unit Tests](Writing_Tests)
+15. [Ensure model's reproducibility](Ensure-model-reproducibility)
+16. [Going further with extensions](Using-extensions)
     1. [Calling R](CallingR)
     2. [Using Graphical Editor](G__GraphicalEditor)
     3. [Using Git from GAMA](Using_Git)
@@ -135,8 +136,6 @@
     4. [Incremental Model](IncrementalModel)
     5. [Luneray's flu](LuneraysFlu)
     6. [BDI Agents](BDIAgents)
-2. [Code Examples](CodeExamples)
-3. [Using Headless](HeadlessTutorial)
 
 ---
 
@@ -146,5 +145,7 @@
 3. [Training Sessions](TrainingSession)
 4. [Videos](Resources_TrainingVideos) 
 5. [Conferences](PreviousConferences)
+6. [Code Examples](CodeExamples)
+
 
 ## [Versions of GAMA](OlderVersions)
