@@ -47,13 +47,14 @@
 28. [Demonstration of the new GAMA driving skill](https://www.youtube.com/watch?v=9sEXv0qJXzc)
 29. [Gama tutorial PRIMA 2013](https://www.youtube.com/watch?v=t4M8lxbA-LI)
 
-## User's tutorial videos
+## Videos from users
+### Tutorial videos
 1. [Introduction to GAMA tutorial series - by ZEnMo Simulations](https://www.youtube.com/watch?v=Tjnx4nndwhg&list=PLdJRSvmO16YVv22Pki7bLnyRe_xsHJVWZ) 
 2. [GAMA Platform Simulation Multi agent - by TutorielGeo, GIS Center](https://www.youtube.com/watch?v=7Sypddu9RBE) 
 3. [10 Minute tutorial GAMA Platform  - by GAMA Platform](https://www.youtube.com/watch?v=YGHw1LSzd-E)
 
 
-## User's videos - [Srirama Bhamidipati](https://www.youtube.com/@SriramaBhamidipati/featured)
+### [Srirama Bhamidipati](https://www.youtube.com/@SriramaBhamidipati/featured)
 1. [Agent-Based Modeling with GAMA Platform](https://www.youtube.com/watch?v=MFjS1vO3PJc)
 2. [Day 1- Part 1- Agent-Based Modeling with GAMA Platform (updated July 2020)](https://www.youtube.com/watch?v=-G-Rq7OSUdc)
 3. [Agent Based Modeling with GAMA Platform (Day2: Guest Prof Arend Ligtenberg)](https://www.youtube.com/watch?v=RJ4rdSE47Qo)
@@ -66,27 +67,27 @@
 10. [Agent Based Modeling with GAMA Platform, Schelling, GIS](https://www.youtube.com/watch?v=e0lcJffis2Y)
 11. [Srirama Bhamidipati GAMA Live Stream 1/2](https://www.youtube.com/watch?v=iiDz7C9KI2s)
 
-### GAMA Interface 
+#### GAMA Interface 
 1. [Interactive Console in GAMA, GAMA Platform for Agent Based Modeling](https://www.youtube.com/watch?v=GAPFCKCT1q8&list=PLzq1o4btoEVhHdgETfmpYZCKm6VnKSCIp&index=1)
 2. [Search Options inside GAMA Editor - GAMA Platform for Agent Based Modeling](https://www.youtube.com/watch?v=ufaFbuP_Bh4&list=PLzq1o4btoEVhHdgETfmpYZCKm6VnKSCIp&index=2)
 3. [Version Control in GAMA for non-git users: GAMA Platform](https://www.youtube.com/watch?v=kXNQJImSwBQ&list=PLzq1o4btoEVhHdgETfmpYZCKm6VnKSCIp&index=3)
 4. [20 Chart facets in GAMA platform for Agent Based Modeling](https://www.youtube.com/watch?v=jza3JTdQ5ew)
 
-### GAMA + R 
+#### GAMA + R 
 1. [Instructions to Connect R to GAMA on a windows 10 machine, GAMA Platform](https://www.youtube.com/watch?v=w1BYwEgPhzw&list=PLzq1o4btoEVitQZB92A7VmT0bmue2dk2n&index=1)
 2. [Interacting with R in GAMA - gama-platform for Agent Based Modeling](https://www.youtube.com/watch?v=xHXaf0Nrp-4&list=PLzq1o4btoEVitQZB92A7VmT0bmue2dk2n&index=2)
 3. [R examples in GAMA -- gama-platform for Agent Based Modeling](https://www.youtube.com/watch?v=bdOieChOj8I&list=PLzq1o4btoEVitQZB92A7VmT0bmue2dk2n&index=3)
 4. [Rplots in GAMA gama-platform for Agent Based Modeling](https://www.youtube.com/watch?v=cM0c6mkwTV8&list=PLzq1o4btoEVitQZB92A7VmT0bmue2dk2n&index=4)
 
-### GAMA Extras
+#### GAMA Extras
 1. [GAMA Manual -- in a new format for desktop and mobile devices](https://www.youtube.com/watch?v=GaS9ZdnzJ0M&list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2&index=2)
 2. [Using markdown with GAMA 'standalone' to write model descriptions for Agent Based Modeling](https://www.youtube.com/watch?v=k-svfB5Pngo&list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2&index=4)
 3. [Using GAMA 'standalone' with GitHub for Agent Based Modeling](https://www.youtube.com/watch?v=fvNcYwA9Kxw&list=PLzq1o4btoEVhRGX0Wc1HJEj_ofARzjbx2&index=5)
 
-## User's videos - SMAC IRIT
+### SMAC IRIT
 1. [Benoit Gaudou : Simulations tangibles et interactives: exemples de projets ](https://www.youtube.com/watch?v=vOWMsuzPaCs)SMAC IRIT
 
-## User's videos - [Patrick Taillandier](https://www.youtube.com/@patricktaillandier2851/featured)
+### [Patrick Taillandier](https://www.youtube.com/@patricktaillandier2851/featured)
 1. [Soutenance d’Habilitation à Diriger des Recherches de Patrick Taillandier](https://www.youtube.com/watch?v=2CF5phhah1E)
 2. [MGM GAMA 1 Presentation of GAMA](https://www.youtube.com/watch?v=XuIIIvTHArw)
 3. [MGM GAMA 2 Running a simulation](https://www.youtube.com/watch?v=WGeIbfErrTs)
@@ -102,7 +103,7 @@
 13. [Diffusion LWR Man](https://www.youtube.com/watch?v=tZewYBjdih4)
 14. [Diffusion Agent Man](https://www.youtube.com/watch?v=W3IU3__ldFg)
 
-## User's videos - [Arnaud Grignard](https://www.youtube.com/@arnaudgrignard3785/videos)
+### [Arnaud Grignard](https://www.youtube.com/@arnaudgrignard3785/videos)
 1. [Arnaud Grignard, City Science, Overview](https://www.media.mit.edu/people/agrignar/overview/) 
 2. [#6 Conférence d’Arnaud Grignard « Simulation participative tangible by Labex IMU (Septembre 2021)](https://www.youtube.com/watch?v=dNhn0YAqu30)
 3. [CityScope Champs Elysées - Pavillon de l'Arsenal - PCA-Stream - MIT Media Lab - CityScience](https://www.youtube.com/watch?v=aRjzyOHHgyY)
@@ -124,23 +125,23 @@
 19. [Radiohead - Agent Based Visualization - Gama 1.8 - MIT Media Lab](https://www.youtube.com/watch?v=Uzzradxx0qU)
 
 
-## User's videos - [Pierrick Tranouez](https://www.youtube.com/@PierrickTranouez/featured)
+### [Pierrick Tranouez](https://www.youtube.com/@PierrickTranouez/featured)
 1. [Saumur: Levee break](https://www.youtube.com/watch?v=PJEwziD5nK4)
 2. [Rouen trafic modelling in ESCAPE](https://www.youtube.com/watch?v=tBLamAtI0A4)
 3. [MOSAIIC](https://www.youtube.com/watch?v=17k6MRen8C0)
 4. [From MOSAIIC to ESCAPE](https://www.youtube.com/watch?v=oH9azzJLX0U)
 
-## User's videos - [Carole Adam](https://www.youtube.com/@CaroleAdam/featured)
+### [Carole Adam](https://www.youtube.com/@CaroleAdam/featured)
 
 1. [Séminaire de Carole ADAM - Simulation interactive pour la gestion de crise](https://www.youtube.com/watch?v=t3wOSQ6s6MM)
 2. [GAMA Simulations, SWIFT Project](https://www.youtube.com/playlist?list=PLnXA4ZJHxfMqKhIgzwvXZ995LaRMCYDlR)
 3. [SMART Infrastructure Facility](https://www.youtube.com/watch?v=cblw6XyQ334) 
 
-## User's videos -  [Rouba Iskandar](https://www.youtube.com/@roubaiskandar4620) 
+### [Rouba Iskandar](https://www.youtube.com/@roubaiskandar4620) 
 1. [Agent based simulation in GAMA- Earthquake pedestrian evacuation in a city](https://www.youtube.com/watch?v=mxMCUtgn2Oc)
 2. [Simulation of seismic crisis](https://www.youtube.com/watch?v=CqTyuoY80dE)
 
-## User's videos - [Julius Bañgate](https://www.youtube.com/@juliusbangate3117/videos)
+### [Julius Bañgate](https://www.youtube.com/@juliusbangate3117/videos)
 1. [Multi agent modelling of Seismic Crisis](https://www.youtube.com/watch?v=-wYPzEjFk_k) Philgeos 2012 Conference (presentation @1:30:41)
 2. [PorterrSIM, Multi Agent Modelling of Logistics Flows in the Seine Maritime Axis, The Case of the Automotive Sector , Date: 2021-10-11](https://hal.science/hal-03465141/document)
 3. [Debugging social behaviour (GAMA experiment, 2017)](https://jbangate.wixsite.com/jmbangate/post/debugging-social-behaviour-gama-experiment)
@@ -148,18 +149,18 @@
 5. [Multi agent modelling of seismic crisis, Earthquake Evacuation](https://mamscgfr.weebly.com/simulation-bdi_2d.html)
 6. [3D Visualisation (City)](https://www.youtube.com/watch?v=ItW7eGGSEdM)
 
-## User's videos - [Lyuba Mancheva](https://www.youtube.com/@lyubamancheva5908/featured)
+### [Lyuba Mancheva](https://www.youtube.com/@lyubamancheva5908/featured)
 1. [Simulation of bush fire evacuation with AI](https://www.youtube.com/watch?v=7zH2vKzKizM)
 2. [Trafic simulation in Grenoble city](https://www.youtube.com/watch?v=GgbNPXPdUzo)
 
-## User's videos - [Thibaut Demare](https://www.youtube.com/@ThibautDemare)
+### [Thibaut Demare](https://www.youtube.com/@ThibautDemare)
 1. [Freight Simulation in a Dynamic Multi-Modal transportation Network](https://www.youtube.com/watch?v=6AVtQfy1npM)
 2. [Simulation of a Logistic System: Traffic Evolution in a Dynamic Network](https://www.youtube.com/watch?v=gxo7GVM_AcA)
 3. [Effect of Port Attractivity on Goods traffic Thanks to the Simulation of a Logistic System](https://www.youtube.com/watch?v=X8Ooum8n1m8)
 4. [Comparing the effects of two restock strategies on stock shortages](https://www.youtube.com/watch?v=EbeiGwlko5c)
 
 
-## Other user's videos
+### Other users' videos
 1. [GAMAVI demo - Edouard A. (july 1, 2010)](https://www.youtube.com/watch?v=htKb5jsUJVg)
 2. [Agent-based model of multi-drone, multi-operator surveillance system in GAMA](https://www.youtube.com/watch?v=IxSaexuccbI)
 
