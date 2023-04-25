@@ -12,9 +12,9 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 * [Papers about GAMA](#papers-about-gama)
 * [HDR theses](#hdr-theses)
 * [PhD theses](#phd-theses)
-* [PhD theses that use GAMA as modeling/simulation support](#phd-theses-that-use-gama-as-modelingsimulation-support)
-* [Master theses that use GAMA as modeling/simulation support](#master-theses-that-use-gama-as-modelingsimulation-support)
-* [Research papers that use GAMA as modeling/simulation support](#research-papers-that-use-gama-as-modelingsimulation-support)
+* [PhD theses that using GAMA as support](#phd-theses-that-using-gama-as-support)
+* [Master theses using GAMA as support](#master-theses-using-gama-as-support)
+* [Research papers using GAMA as support](#research-papers-using-gama-as-support)
 
 
 ## Papers about GAMA
@@ -53,7 +53,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 * **Nguyen Ngoc Doanh**, ["Coupling Equation-Based and Individual-Based Models in the Study of Complex Systems: A Case Study in Theoretical Population Ecology"](https://docs.google.com/file/d/0B5s1B4Qq19ycMDg4MTNhMmUtMDNlMC00NzQyLWFlZjEtMjZhOGY5YjRhNWU5/edit?hl=fr), University of Paris 6, defended Dec. 14th, 2010.
 
 
-## PhD theses that use GAMA as modeling/simulation support
+## PhD theses using GAMA as support
 * **Debjit Bhowmick**, ["Walk-sharing-A smarter way to improve pedestrian safety and safety perception in urban spaces"](https://publikationen.bibliothek.kit.edu/1000150400/149297946), The University of Melbourne and Karlsruhe Institute of Technology, defended April, 2022.
 * **Robin Cura**, ["Modéliser des systèmes de peuplement en interdisciplinarité. Co-construction et exploration visuelle d'un modèle de simulation"](https://tel.archives-ouvertes.fr/tel-02944405/document), Université Paris 1 Panthéon-Sorbonne, defended March 6th, 2020.
 * **Alice Micolier**, ["Development of a methodology for a consistent and integrated evaluation of the health, energy and environmental performance of residential building design solutions"](https://tel.archives-ouvertes.fr/tel-03060399/document), Université de Bordeaux, defended December 13th,2019.
@@ -69,7 +69,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 * **Hugo Thierry**, ["Élaboration d'un modèle spatialisé pour favoriser le contrôle biologique de ravageurs de cultures par gestion du paysage agricole"](https://oatao.univ-toulouse.fr/14665/1/thierry.pdf), INPT, defended November 11th, 2015. 
 * **Inès Hassoumi**, [Approche multi-agents de couplage de modèles pour la modélisation des systèmes complexes spatiaux. Application à l'aménagement urbain de la ville de Métouia](https://tel.archives-ouvertes.fr/tel-01212713/document), Université Pierre et Marie Curie – Paris VI et université de Tunis, defended December, 2014.
 
-## Master theses that use GAMA as modeling/simulation support
+## Master theses using GAMA as support
 
 * [Booms, C., "Overcrowded Dutch natural areas: an agent-based exploration of visitor conflicts", Master's thesis, Utrecht University, 2022.](https://studenttheses.uu.nl/handle/20.500.12932/367)
 * [Pellegrino, M., "Evaluation and comparison of calibration techniques for urban mobility behaviour ABM", Master's thesis, Utrecht University, 2022.](https://studenttheses.uu.nl/handle/20.500.12932/41471)
@@ -77,7 +77,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 * [Doelman, V. J. "An agent-based approach to the assessment of carrying capacity in Amsterdam", Master's thesis, GIMA program, Utrecht University, 2020.](https://dspace.library.uu.nl/bitstream/handle/1874/399964/Thesis_Vince_Doelman.pdf)
 * [de Maat, N.B., 2020. "Improving traffic system performance by combining tolling and intention-based prediction: an agent-based model", Master's thesis, GIMA program, Utrecht University, 2020.](http://dspace.library.uu.nl/bitstream/handle/1874/399960/Nino_de_Maat_final_thesis.pdf)
 
-## Research papers that use GAMA as modeling/simulation support
+## Research papers using GAMA as support
 
 ### 2023 
 
@@ -139,7 +139,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 * [Ayoub, N., Jara-Figueroa, C., Grignard, A., & Larson, K. (2023). Proxymix: Influence of Spatial Configuration on Human Collaboration Through Agent-Based Visualization. In Proceedings of SAI Intelligent Systems Conference (pp. 354-362). Springer, Cham.](https://doi.org/10.1007/978-3-031-16078-3_23)
 * [Wedrychowicz, B., Maleszka, M., & Sinh, N. V. (2022). Agent Based Model of Elementary School Group Learning. In Asian Conference on Intelligent Information and Database Systems (pp. 697-710). Springer, Singapore.](https://doi.org/10.1007/978-981-19-8234-7_54)
 
-### 2021 [To complete]
+### 2021 
 
 * [de Oliveira, G. D., Porto, P. P. G., Alves, C. D. M. A., & Ralha, C. G. (2021). An Agent-Based Model for Simulating Irrigated Agriculture in the Samambaia Basin in Goias. Revista de Informática Teórica e Aplicada, 28(2), 107-123.](https://seer.ufrgs.br/rita/article/view/Vol28_Nr2_107)
 * [Bhowmick, D., Winter, S., Stevenson, M. and Vortisch, P., 2021. Exploring the viability of walk-sharing in outdoor urban spaces. Computers, Environment and Urban Systems, 88, p.101635.](https://doi.org/10.1016/j.compenvurbsys.2021.101635)
@@ -214,7 +214,7 @@ As stated in [the first page](Overview), if you need to cite GAMA in a paper, we
 * [Sobieraj, J., Nouveliere, L., Hutzler, G. and Klaudel, H., 2018, October. Modélisation du changement de voie de véhicules autonomes à différents niveaux d'abstraction. Journées Francophones sur les Systèmes Multi-Agents 2018 (JFSMA’2018), Oct 2018, Métabief, France. pp.21–30.](https://hal.archives-ouvertes.fr/hal-02062425)
 * [Tsagkis, P. and Photis, Y.N., 2018. Using Gama platform and Urban Atlas Data to predict urban growth. The case of Athens. 13th International Conference of the Hellenic Geographical Society.](http://www.hellenicgeosociety.org/en/system/files/tsagkis_urban_growth_gama_athens.pdf)
 * [Marilleau, N., Lang, C., Giraudoux, P., 2018. Coupling agent-based with equation-based models to study spatially explicit megapopulation dynamics. Ecol. Model. 384, 34–42. https://doi.org/10.1016/j.ecolmodel.2018.06.011](https://www.sciencedirect.com/science/article/pii/S0304380018302163)
-* [Adam, C., Taillandier, F., 2018. Games ready to use: A serious game for teaching natural risk management.](https://halshs.archives-ouvertes.fr/halshs-02115959/document) Simulation and Gaming, SAGE Publications, 2018. 
+* [Adam, C., Taillandier, F., 2018. Games ready to use: A serious game for teaching natural risk management. Simulation and Gaming, SAGE Publications, 2018.](https://halshs.archives-ouvertes.fr/halshs-02115959/document) 
 * [Alfeo, A.L., Ferrer, E.C., Carrillo, Y.L., Grignard, A., Pastor, L.A., Sleeper, D.T., Cimino, M.G.C.A., Lepri, B., Vaglini, G., Larson, K., Dorigo, M., Pentland, A. `Sandy’, 2018. Urban Swarms: A new approach for autonomous waste management. ArXiv181007910 Cs.](https://arxiv.org/pdf/1810.07910.pdf?fbclid=IwAR1l03b-whlHCWsKG6B_0Dv8CboY12epzCHyNYbcft_CZKHWpZETZvBcGis)
 * [Qu, H., Drummond, F., 2018. Simulation-based modeling of wild blueberry pollination. Comput. Electron. Agric. 144, 94–101. https://doi.org/10.1016/j.compag.2017.11.003](https://www.sciencedirect.com/science/article/pii/S0168169916310274?fbclid=IwAR2pwkfBJAfZFl6B0En6uZvSloIqLw8ge_oEQ9Bnt0eKk-QgUbNapl2Ke_E)
 * [Shaham, Y., Benenson, I., 2018. Modeling fire spread in cities with non-flammable construction. Int. J. Disaster Risk Reduct. 31, 1337–1353. https://doi.org/10.1016/j.ijdrr.2018.03.010](https://www.sciencedirect.com/science/article/pii/S2212420918302991?fbclid=IwAR2zpwWzjazONUVbYjU-YyriG76HViaI-lJn0ShejD2AAkp8MX5siejsNYE)
