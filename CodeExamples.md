@@ -1,6 +1,4 @@
----
-title: Code Examples
----
+# Code Examples
 
 1. Data
    1. Data Importation
