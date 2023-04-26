@@ -15,7 +15,7 @@ eat grass on the vegetation cells and predators eat preys. At each simulation st
 
 ## Step List
 
-This tutorial is composed of 12 incremental steps corresponding to 12 models. For each step, we present its purpose, an explicit formulation and the corresponding GAML code of the model.
+This tutorial is composed of 12 steps corresponding to 12 models which are incremental representation of the same model, starting with the simplest model 1 and finishing with the latest one, model 12. For each step, we will present its purpose, an explicit formulation and the corresponding GAML code of the model.
 
 1. [Basic model (prey agents)](PredatorPrey_step1)
 1. [Dynamic of the vegetation (grid)](PredatorPrey_step2)
