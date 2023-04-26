@@ -138,14 +138,15 @@
     6. [BDI Agents](BDIAgents)
 
 ---
+## Community
+1. [Community](Community)
+2. [Projects using GAMA](Projects)
+3. [Scientific References](References)
 
 ## Resources
-1. [Projects using GAMA](Projects)
-2. [Scientific References](References)
-3. [Training Sessions](TrainingSession)
-4. [Videos](Resources_TrainingVideos) 
-5. [Conferences](PreviousConferences)
-6. [Code Examples](CodeExamples)
-
+1. [Training Sessions](TrainingSession)
+2. [Videos](Resources_TrainingVideos) 
+3. [Conferences](PreviousConferences)
+4. [Code Examples](CodeExamples)
 
 ## [Versions of GAMA](OlderVersions)
