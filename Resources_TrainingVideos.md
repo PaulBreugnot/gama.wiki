@@ -1,4 +1,7 @@
 # Videos
+
+This page is an attempt to keep track of all the videos made about/around the GAMA platform.
+
 ## Introduction to Agent-based modeling
 1. [Modélisation à base d'agents, explorer les futurs possibles](https://www.youtube.com/watch?v=AkCc7XGE-SQ)
 2. [Supporting Climate Change Adaptation Planning and Disaster Risk Reduction with Models: the case of the Vietnamese Mekong Delta - by Alexis Drogoul](https://videos.univ-grenoble-alpes.fr/video/18506-supporting-climate-change-adaptation-planning-and-disaster-risk-reduction-with-models-the-case-of-the-vietnamese-mekong-delta/) 
