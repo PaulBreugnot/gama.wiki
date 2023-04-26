@@ -14,3 +14,7 @@ You can find models shared by the community in the [experimental repository](htt
 
 If you want to share your model to the community you can simply click on the `add file` button on the main page and upload the directory containing your GAMA project.
 ![image](https://user-images.githubusercontent.com/6374469/166864887-499169d8-d3be-466e-a07a-03dce5c65385.png)
+
+## Social media
+
+You can find all the official communication and GAMA related news on the GAMA-platform's [facebook](https://www.facebook.com/GamaPlatform/), to follow job offers of projects revolving around the platform go to the GAMA's [LinkedIn profile](https://www.linkedin.com/company/gama-platform). You can also check on our [Youtube channel](https://www.youtube.com/channel/UCWJ1kWGDDI-9u2f2uD0gcaQ) for official video tutorials or presentations.
