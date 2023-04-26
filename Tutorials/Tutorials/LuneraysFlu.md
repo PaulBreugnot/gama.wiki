@@ -33,7 +33,7 @@ From the data collected, we made some modeling choice:
 
 ## Step List
 
-This tutorial is composed of 5 steps corresponding to 5 models. For each step, we present its purpose, an explicit formulation, and the corresponding GAML code.
+This tutorial is composed of 5 steps corresponding to 5 models which are incremental representation of the same model, starting with the simplest model 1 and finishing with the latest one, model 5. For each step, we will present its purpose, an explicit formulation, and the corresponding GAML code.
 
 1. [Creation of a first basic disease spreading model](LuneraysFlu_step1)
 1. [Definition of monitors and chart outputs](LuneraysFlu_step2)
