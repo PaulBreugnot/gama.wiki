@@ -5,6 +5,8 @@
 3. [Table ronde: Développement urbain & Nouveaux risques (2022) by Phápfrvn](https://www.youtube.com/watch?v=JCxf2AJOJtA) 
 
 ## Projects using GAMA
+For more details about some of those projects and their scope, visit the [Projects](Projects) page.
+
 1. [Covid19, COMOKIT](https://www.youtube.com/playlist?list=PLIf4h7zpeBeHXuA-Q9Fy93p7bj9CMwcen)
 2. [WANASEA - AWP 2019 - Using Simulations to Design Evacuation Strategies in Case of Flooding (Alexis Drogoul)](https://www.youtube.com/watch?v=JtmKBYPLsUs) 
 3. [WANASEA - AWP 2018 - Some Examples about Environmental and Social Challenges - Alexis Drogoul, IRD](https://www.youtube.com/watch?v=hIYVjPU9VXg)- WANASEA Official
