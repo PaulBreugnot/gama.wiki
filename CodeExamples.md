@@ -1,4 +1,5 @@
 # Code Examples
+This page references a number of code examples with a capture of it running in GAMA.
 
 ## Data
 ### Data Importation
