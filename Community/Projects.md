@@ -3,7 +3,7 @@
 ## Publications
 
 This page is an attempt to list the projects using the GAMA  platform as a modeling and simulation platform. 
-Interesting readers can also have a look at [the page listing the Ph.D. theses and articles related to and/or using GAMA  platform](https://github.com/gama-platform/gama/wiki/References).
+Interesting readers can also have a look at [the page listing the Ph.D. theses and articles related to and/or using GAMA  platform](References).
 
 
 ## Projects
