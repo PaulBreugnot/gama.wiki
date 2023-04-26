@@ -1,4 +1,6 @@
-# Some pedagogical materials
+# Pedagogical materials
+
+This page references a some pedagogical materials, like lessons, exercises, cheat-sheet etc.
 
 ## Initiation to algorithms with Scratch
 A set of exercises for your first step to algorithms using the graphical tool Scratch: [PDF](resources/other/PedagogicalMaterial/InitiationtoAlgorithmicswithScratch.pdf).
@@ -22,14 +24,14 @@ This is a set of slides used to introduce GAMA in a practical way to master stud
 7. [Application exercise: Evacuation of the Phuc Xa district of Hanoi](resources/other/PedagogicalMaterial/1.9.0/Courses/7-Exercice_model-Evacuation_of_Phuc_Xa.pdf)
     * **Data files:** [Environment files](resources/other/PedagogicalMaterial/1.9.0/Courses/Data/DataPhucXa.zip)
 
-## First Exercices (*)
+## First Exercises (*)
 A set of exercises going from the building of simple models (opinion diffusion) to training exercises about specific modeling aspects (iterators on containers, scheduling...)
 * **Keywords:** grid, displays, plot, containers, iterators, scheduling.
 * **Subject:** [PDF](resources/other/PedagogicalMaterial/1.9.0/PedagogicalMaterials-Exercices-GAMAv1.9.0.pdf)
 * **A correction:** [gaml files](resources/other/PedagogicalMaterial/1.9.0/PedagogicalMaterials-Exercices-GAMAv1.9.0.zip)
 
 
-## Exercice (*): Firefly synchronization
+## Exercise (*): Firefly synchronization
 From UML diagram, implement a GAMA model simulating the synchronization of fireflies.
 
 * **Keywords:** grid, displays, plot, synchronization.
@@ -37,7 +39,7 @@ From UML diagram, implement a GAMA model simulating the synchronization of firef
 * **A correction:** [gaml file](resources/other/PedagogicalMaterial/1.9.0/Exercice-FireFly/luciole_on_grid.gaml)
 
 
-## Exercice (*): Firefighter model
+## Exercise (*): Firefighter model
 Implement the model given in the model description file. The guide file helps you to separate the implementation of the structure of the model, its initialization, its dynamics, and ways to visualize it.
 
 * **Keywords:** grid, inheritance, displays, plot, 3D.
@@ -46,7 +48,7 @@ Implement the model given in the model description file. The guide file helps yo
 * **A correction:** [gaml file](resources/other/PedagogicalMaterial/1.9.0/Exercice-Firefighter/Exercice-Firefighters.zip)
 
 
-## Exercice (**): Wolves, Goats, Cabbages model
+## Exercise (**): Wolves, Goats, Cabbages model
 Implement an extended version of the Prey-Predator model. It allows you to manipulate grids and inheritance.
 
 * **Keywords:** grid, inheritance, displays, plot, prey-predator model.
@@ -54,7 +56,7 @@ Implement an extended version of the Prey-Predator model. It allows you to manip
 * **Data file:** [Environment asc file](resources/other/PedagogicalMaterial/1.9.0/Exercice-ChouChevLoup/hab10.asc)
 * **A correction:** [gaml file](resources/other/PedagogicalMaterial/1.9.0/Exercice-ChouChevLoup/Exercice-ChouChevLoup.zip)
 
-## Exercice (**): Schelling model
+## Exercise (**): Schelling model
 Implement the segregation Schelling model on an environment (either a grid or a shafile).
 
 * **Keywords:** grid, GIS data, displays, plot, Graphical modeling, Schelling model.
@@ -63,7 +65,7 @@ Implement the segregation Schelling model on an environment (either a grid or a 
 * **A correction:** [gaml file](resources/other/PedagogicalMaterial/1.9.0/Exercice-Schelling/Exercice-Schelling.zip)
 
 
-## Exercice (**): Traffic model
+## Exercise (**): Traffic model
 
 * **Keywords:** GIS data, graph, skills, moving skill, displays, plot, mobility model.
 * **Subject:** [PDF](resources/other/PedagogicalMaterial/1.9.0/Exercice-Traffic/MISSABMS2014-Traffic.pdf)
@@ -71,7 +73,7 @@ Implement the segregation Schelling model on an environment (either a grid or a 
 * **A correction:** [gaml file](resources/other/PedagogicalMaterial/1.9.0/Exercice-Traffic/Exercice-Traffic.zip)
 
 
-## Exercice (***): Shortest path on a grid by distance diffusion
+## Exercise (***): Shortest path on a grid by distance diffusion
 
 An algorithm-oriented exercise to compute shortest paths on a grid.
 
