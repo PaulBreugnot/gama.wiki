@@ -160,12 +160,12 @@
 4. [Comparing the effects of two restock strategies on stock shortages](https://www.youtube.com/watch?v=EbeiGwlko5c)
 
 
+## [Jonatan Almagor](https://www.youtube.com/@jonatanalmagor8535)
+1. [Agent-based model of children's physical activity in an urban environment](https://www.youtube.com/watch?v=RRvnboWudFk)
+2. [Agent-based model of the spread of infectious disease in a hospital](https://www.youtube.com/watch?v=7P9FYbpRGTE)
+
+
 ### Other users' videos
 1. [GAMAVI demo - Edouard A. (july 1, 2010)](https://www.youtube.com/watch?v=htKb5jsUJVg)
 2. [Agent-based model of multi-drone, multi-operator surveillance system in GAMA](https://www.youtube.com/watch?v=IxSaexuccbI)
-
-
-## User's videos - [Jonatan Almagor](https://www.youtube.com/@jonatanalmagor8535)
-1. [Agent-based model of children's physical activity in an urban environment](https://www.youtube.com/watch?v=RRvnboWudFk)
-2. [Agent-based model of the spread of infectious disease in a hospital](https://www.youtube.com/watch?v=7P9FYbpRGTE)
 
