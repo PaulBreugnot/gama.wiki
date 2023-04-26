@@ -141,11 +141,11 @@
 ## [Community](Community)
 1. [Projects using GAMA](Projects)
 2. [Scientific References](References)
+3. [Training Sessions](TrainingSession)
 
 ## Resources
-1. [Training Sessions](TrainingSession)
-2. [Videos](Resources_TrainingVideos) 
-3. [Conferences](PreviousConferences)
-4. [Code Examples](CodeExamples)
+1. [Videos](Resources_TrainingVideos) 
+2. [Conferences](PreviousConferences)
+3. [Code Examples](CodeExamples)
 
 ## [Versions of GAMA](OlderVersions)
