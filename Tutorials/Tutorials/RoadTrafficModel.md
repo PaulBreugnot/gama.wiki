@@ -15,7 +15,7 @@ The model built in this tutorial concerns the study of road traffic in a small c
 
 ## Step List
 
-This tutorial is composed of 7 steps corresponding to 7 models. For each step, we present its purpose, an explicit formulation, and the corresponding GAML code.
+This tutorial is composed of 7 steps corresponding to 7 models which are incremental representation of the same model, starting with the simplest model 1 and finishing with the latest one, model 7. For each step, we will present its purpose, an explicit formulation, and the corresponding GAML code.
 
 1. [Loading of GIS data (buildings and roads)](RoadTrafficModel_step1)
 1. [Definition of people agents](RoadTrafficModel_step2)
