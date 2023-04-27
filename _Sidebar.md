@@ -137,7 +137,7 @@
 6. [BDI Agents](BDIAgents)
 
 ---
-## [Community](WhatsNext)
+## [Community](Community)
 1. [Team](Team)
 2. [Projects using GAMA](Projects)
 3. [Scientific References](References)
