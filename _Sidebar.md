@@ -138,14 +138,15 @@
 
 ---
 ## [Community](WhatsNext)
-1. [Projects using GAMA](Projects)
-2. [Scientific References](References)
-3. [Training Sessions](TrainingSession)
+1. [Team](Team)
+2. [Projects using GAMA](Projects)
+3. [Scientific References](References)
+4. [Training Sessions](TrainingSession)
+
+## [Versions of GAMA](OlderVersions)
 
 ## Resources
 1. [Videos](Resources_TrainingVideos) 
 2. [Conferences](PreviousConferences)
 3. [Code Examples](CodeExamples)
 4. [Pedagogical materials](Pedagogical-Materials)
-
-## [Versions of GAMA](OlderVersions)
