@@ -1,6 +1,6 @@
 # Launching GAMA
 
-Running GAMA for the first time requires that you launch the application (`Gama.app` on MacOS X, `Gama.exe` on Windows, `Gama` on Linux, located in the folder called `GAMA_1.8_YOUR_OS_NAME` once you have unzipped the downloaded archive). In case you are unable to launch the application, or if error messages appear, please refer to the [installation](Installation) or [troubleshooting](Troubleshooting) instructions.
+Running GAMA for the first time requires that you launch the application (`Gama.app` on MacOS X, `Gama.exe` on Windows, `Gama` on Linux, located in the folder called `GAMA_VERSION.NUMBER_YOUR_OS_NAME` once you have unzipped the downloaded archive). In case you are unable to launch the application, or if error messages appear, please refer to the [installation](Installation) or [troubleshooting](Troubleshooting) instructions.
 
 ## Table of contents 
 
