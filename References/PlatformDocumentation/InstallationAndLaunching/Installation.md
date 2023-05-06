@@ -21,6 +21,10 @@ After downloading the chosen GAMA version from the [Downloads page](https://gama
 
 ### Step-by-step Windows
 
+On windows, in addition to running GAMA from the zip file, we have to ways of installing it: the standard installer that you can get from our website, or the winget command.
+
+#### Installer from the website
+This is the standard way of installing GAMA on windows.
 1. [Download](https://gama-platform.org/download) the installer `.exe` for Windows
 1. Double-click on the downloaded `.exe` file
 1. Accept to run the app
@@ -31,6 +35,16 @@ After downloading the chosen GAMA version from the [Downloads page](https://gama
 5. Done, you can start GAMA from your computer now.
 
 > NB: If you need to launch [GAMA Headless](RunningHeadless), GAMA is installed under `C:\Program Files\Gama` by default
+
+#### From winget
+For advanced users, you may want to install GAMA from winget, the process is very simple:
+1. Open PowerShell
+2. Run the command
+```
+winget.exe install GamaPlatform.Gama
+```
+That's it, GAMA is installed on your computer!
+
 
 
 ### Step-by-step macOS
