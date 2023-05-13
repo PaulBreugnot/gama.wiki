@@ -81,6 +81,7 @@ As stated in [the home page](Home), if you need to cite GAMA in a paper, we kind
 
 ### 2023 
 
+* [Estacio, I., Sianipar, C. P., Onitsuka, K., Basu, M., & Hoshino, S. (2023). A statistical model of land use/cover change integrating logistic and linear models: An application to agricultural abandonment. International Journal of Applied Earth Observation and Geoinformation, 120, 103339.](https://doi.org/10.1016/j.jag.2023.103339)
 * [Chour, K., Reddinger, J. P., Dotterweich, J., Childers, M., Humann, J., Rathinam, S., & Darbha, S. (2023). An agent-based modeling framework for the multi-UAV rendezvous recharging problem. Robotics and Autonomous Systems, 104442.](https://doi.org/10.1016/j.robot.2023.104442)
 * [Laclef, E., Lurette, A., Taillandier, P., Hassoun, P., Parisot, S., Allain, C., ... & González-García, E. (2023). Alternative hormone-free reproduction management of a dairy sheep flock disrupts the farm's annual feeding system calendar and its associated strategies. Journal of Dairy Science.](https://www.sciencedirect.com/science/article/pii/S0022030223001674)
 * [Truong, Q. C., Drogoul, A., Gaudou, B., Taillandier, P., Huynh, N. Q., Nguyen, T. H., ... & Espagne, E. (2023). An Agent-Based Model for Land-Use Change Adaptation Strategies in the Context of Climate Change and Land Subsidence in the Mekong Delta. Sustainability, 15(6), 5355.](https://www.mdpi.com/2071-1050/15/6/5355)
