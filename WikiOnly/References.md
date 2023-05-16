@@ -81,6 +81,7 @@ As stated in [the home page](Home), if you need to cite GAMA in a paper, we kind
 
 ### 2023 
 
+* [Xiang, Y., Fan, Q., Qian, K., Li, J., Tang, Y., & Gao, Z. (2023). Decentralized Governance for Virtual Community (DeGov4VC): Optimal Policy Design of Human-plant Symbiosis Co-creation. arXiv preprint arXiv:2305.06674.](https://arxiv.org/pdf/2305.06674.pdf)
 * [Estacio, I., Sianipar, C. P., Onitsuka, K., Basu, M., & Hoshino, S. (2023). A statistical model of land use/cover change integrating logistic and linear models: An application to agricultural abandonment. International Journal of Applied Earth Observation and Geoinformation, 120, 103339.](https://doi.org/10.1016/j.jag.2023.103339)
 * [Chour, K., Reddinger, J. P., Dotterweich, J., Childers, M., Humann, J., Rathinam, S., & Darbha, S. (2023). An agent-based modeling framework for the multi-UAV rendezvous recharging problem. Robotics and Autonomous Systems, 104442.](https://doi.org/10.1016/j.robot.2023.104442)
 * [Laclef, E., Lurette, A., Taillandier, P., Hassoun, P., Parisot, S., Allain, C., ... & González-García, E. (2023). Alternative hormone-free reproduction management of a dairy sheep flock disrupts the farm's annual feeding system calendar and its associated strategies. Journal of Dairy Science.](https://www.sciencedirect.com/science/article/pii/S0022030223001674)
