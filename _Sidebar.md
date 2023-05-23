@@ -112,7 +112,7 @@
 ## [Developing GAMA](developingGAMA)
 1. [Installing the GIT version](InstallingGitVersion)
 2. [Developing Extensions](DevelopingExtensions)
-    1. [Developing Plugins](Developing Plugins)
+    1. [Developing Plugins](Developing-Plugins)
     2. [Developing Skills](DevelopingSkills)
     3. [Developing Statements](DevelopingStatements)
     4. [Developing Operators](DevelopingOperators)
