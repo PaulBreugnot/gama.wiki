@@ -1,3 +1,5 @@
+# Developing Skills
+
 ## Defining the class as a skill
 
 In this section we will be creating a class "FirstClass", that is included in a package named "skill". 
