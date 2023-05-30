@@ -54,6 +54,7 @@ As stated in [the home page](Home), if you need to cite GAMA in a paper, we kind
 
 
 ## PhD theses using GAMA as support
+* **Jaye Deborah Newman**, ["Determining the influence of organism level processes on the population dynamics of Bactrocera tryoni"](https://eprints.qut.edu.au/239788/), Queensland University of Technology, defended May, 2023.
 * **Debjit Bhowmick**, ["Walk-sharing-A smarter way to improve pedestrian safety and safety perception in urban spaces"](https://publikationen.bibliothek.kit.edu/1000150400/149297946), The University of Melbourne and Karlsruhe Institute of Technology, defended April, 2022.
 * **Robin Cura**, ["Modéliser des systèmes de peuplement en interdisciplinarité. Co-construction et exploration visuelle d'un modèle de simulation"](https://tel.archives-ouvertes.fr/tel-02944405/document), Université Paris 1 Panthéon-Sorbonne, defended March 6th, 2020.
 * **Alice Micolier**, ["Development of a methodology for a consistent and integrated evaluation of the health, energy and environmental performance of residential building design solutions"](https://tel.archives-ouvertes.fr/tel-03060399/document), Université de Bordeaux, defended December 13th,2019.
