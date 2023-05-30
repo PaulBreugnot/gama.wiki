@@ -82,6 +82,7 @@ As stated in [the home page](Home), if you need to cite GAMA in a paper, we kind
 
 ### 2023 
 
+* [Schmid, S., Schraudner, D., & Harth, A. (2023, May). MOSAIK: An Agent-Based Decentralized Control System with Stigmergy for a Transportation Scenario. In The Semantic Web: 20th International Conference, ESWC 2023, Hersonissos, Crete, Greece, May 28–June 1, 2023, Proceedings (pp. 697-714). Cham: Springer Nature Switzerland.](https://link.springer.com/chapter/10.1007/978-3-031-33455-9_41)
 * [Xiang, Y., Fan, Q., Qian, K., Li, J., Tang, Y., & Gao, Z. (2023). Decentralized Governance for Virtual Community (DeGov4VC): Optimal Policy Design of Human-plant Symbiosis Co-creation. arXiv preprint arXiv:2305.06674.](https://arxiv.org/pdf/2305.06674.pdf)
 * [Estacio, I., Sianipar, C. P., Onitsuka, K., Basu, M., & Hoshino, S. (2023). A statistical model of land use/cover change integrating logistic and linear models: An application to agricultural abandonment. International Journal of Applied Earth Observation and Geoinformation, 120, 103339.](https://doi.org/10.1016/j.jag.2023.103339)
 * [Chour, K., Reddinger, J. P., Dotterweich, J., Childers, M., Humann, J., Rathinam, S., & Darbha, S. (2023). An agent-based modeling framework for the multi-UAV rendezvous recharging problem. Robotics and Autonomous Systems, 104442.](https://doi.org/10.1016/j.robot.2023.104442)
