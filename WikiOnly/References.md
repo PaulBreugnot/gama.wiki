@@ -40,6 +40,7 @@ As stated in [the home page](Home), if you need to cite GAMA in a paper, we kind
 
 ## PhD theses
 
+* ****, [Giannoni, S., Noblet, S., & Bisgambiglia, P. A. Chapitre 8 Surtourisme, sur-fréquentation et hyper-concentration des touristes: enseignements et perspectives pour la Corse. In: ESTATE – Etude de la SouTenAbilité des recompositions TErritoriales de la Corse, 2023](https://www.researchgate.net/profile/Sauveur-Giannoni/publication/371339852_Chapitre_8_Surtourisme_sur-frequentation_et_hyper-concentration_des_touristes_enseignements_et_perspectives_pour_la_Corse/links/647f6881b3dfd73b77698a63/Chapitre-8-Surtourisme-sur-frequentation-et-hyper-concentration-des-touristes-enseignements-et-perspectives-pour-la-Corse.pdf)
 * **Mathieu Bourgais**, ["Vers des agents cognitifs, affectifs et sociaux dans la simulation"](https://tel.archives-ouvertes.fr/tel-01959903), Normandie Université, defended November 30th, 2018.
 * **Huynh Quang Nghi**, ["CoModels, engineering dynamic compositions of coupled models to support the simulation of complex systems"](https://tel.archives-ouvertes.fr/tel-01544874/document), University of Paris 6, defended December 5th, 2016.
 * **Truong Chi Quang**, ["Integrating cognitive models of human decision-makingin agent-based models : an application to land useplanning under climate change in the Mekong river delta"](https://tel.archives-ouvertes.fr/tel-01543066/document), University of Paris 6 & Can Tho University, defended December 7th, 2016.
