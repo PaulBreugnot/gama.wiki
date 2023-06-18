@@ -83,6 +83,7 @@ As stated in [the home page](Home), if you need to cite GAMA in a paper, we kind
 
 ### 2023 
 
+* [Vinyals, M., Sabbadin, R., Couture, S., Sadou, L., Thomopoulos, R., Chapuis, K., ... & Taillandier, P. (2023). Toward AI-designed innovation diffusion policies using agent-based simulations and reinforcement learning: The case of digital tool adoption in agriculture. Frontiers in Applied Mathematics and Statistics, 9, 1000785.](https://doi.org/10.3389/fams.2023.1000785)
 * [Andry, T., Bonaccorsi, J., Gesquière, G., Grignard, A., & Joliveau, T. (2022). À quoi rêvent les maquettes? Maquette augmentée et médiation urbaine, un défi pluridisciplinaire. In SHS Web of Conferences (Vol. 147). EDP Sciences.](https://doi.org/10.1051/shsconf/202214702004)
 * [Kaziyeva, D., Stutz, P., Wallentin, G., & Loidl, M. (2023). Agent-based simulation model of cyclists and pedestrians at a regional scale. AGILE: GIScience Series, 4, 30.](https://doi.org/10.5194/agile-giss-4-30-2023)
 * [Richa, A., Hanachi, C., & Stolf, P. (2023, June). Simulating and Analyzing Crowdsourcing Impacts in Flood Management: A Geo-spatial Agent-Based Approach. In International Conference on Advanced Information Systems Engineering (pp. 107-122). Cham: Springer Nature Switzerland.](https://doi.org/10.1007/978-3-031-34560-9_7)
