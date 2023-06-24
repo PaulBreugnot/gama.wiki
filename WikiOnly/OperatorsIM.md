@@ -352,8 +352,8 @@ map<geometry,float> var0 <- IDW([ag1, ag2, ag3, ag4, ag5],[{10,10}::25.0, {10,80
 
 #### Result: 
 Builds a new blank image with the specified dimensions and indicates if it will support transparency or not
-Builds a new image with the specified dimensions and already filled with the given rgb color
 Builds a new blank image of the specified dimensions, which does not accept transparency
+Builds a new image with the specified dimensions and already filled with the given rgb color
     	
 ----
 
@@ -410,10 +410,10 @@ file f <-image_file("file.png");
 ### `in`
 
 #### Possible uses: 
-  * `string` **`in`** `string` --->  `bool`
-  * **`in`** (`string` , `string`) --->  `bool`
   * `unknown` **`in`** `container` --->  `bool`
-  * **`in`** (`unknown` , `container`) --->  `bool` 
+  * **`in`** (`unknown` , `container`) --->  `bool`
+  * `string` **`in`** `string` --->  `bool`
+  * **`in`** (`string` , `string`) --->  `bool` 
 
 #### Result: 
 true if the right operand contains the left operand, false otherwise  
@@ -422,16 +422,16 @@ true if the right operand contains the left operand, false otherwise
 the definition of in depends on the container
 
 #### Special cases:     
-  * if both operands are strings, returns true if the left-hand operand patterns is included in to the right-hand string;    
-  * if the right operand is nil or empty, in returns false
+  * if the right operand is nil or empty, in returns false    
+  * if both operands are strings, returns true if the left-hand operand patterns is included in to the right-hand string;
 
 #### Examples: 
 ``` 
-bool var0 <-  'bc' in 'abcded'; // var0 equals true 
-bool var1 <- 2 in [1,2,3,4,5,6]; // var1 equals true 
-bool var2 <- 7 in [1,2,3,4,5,6]; // var2 equals false 
-bool var3 <- 3 in [1::2, 3::4, 5::6]; // var3 equals false 
-bool var4 <- 6 in [1::2, 3::4, 5::6]; // var4 equals true
+bool var0 <- 2 in [1,2,3,4,5,6]; // var0 equals true 
+bool var1 <- 7 in [1,2,3,4,5,6]; // var1 equals false 
+bool var2 <- 3 in [1::2, 3::4, 5::6]; // var2 equals false 
+bool var3 <- 6 in [1::2, 3::4, 5::6]; // var3 equals true 
+bool var4 <-  'bc' in 'abcded'; // var4 equals true
 ```
       
 
@@ -605,16 +605,16 @@ map var0 <- [1,2,3,4,5,6,7,8] index_by (each - 1); // var0 equals [0::1, 1::2, 2
 ### `index_of`
 
 #### Possible uses: 
-  * `species` **`index_of`** `unknown` --->  `int`
-  * **`index_of`** (`species` , `unknown`) --->  `int`
-  * `map<unknown,unknown>` **`index_of`** `unknown` --->  `unknown`
-  * **`index_of`** (`map<unknown,unknown>` , `unknown`) --->  `unknown`
-  * `string` **`index_of`** `string` --->  `int`
-  * **`index_of`** (`string` , `string`) --->  `int`
   * `list` **`index_of`** `unknown` --->  `int`
   * **`index_of`** (`list` , `unknown`) --->  `int`
+  * `string` **`index_of`** `string` --->  `int`
+  * **`index_of`** (`string` , `string`) --->  `int`
+  * `map<unknown,unknown>` **`index_of`** `unknown` --->  `unknown`
+  * **`index_of`** (`map<unknown,unknown>` , `unknown`) --->  `unknown`
   * `matrix` **`index_of`** `unknown` --->  `point`
-  * **`index_of`** (`matrix` , `unknown`) --->  `point` 
+  * **`index_of`** (`matrix` , `unknown`) --->  `point`
+  * `species` **`index_of`** `unknown` --->  `int`
+  * **`index_of`** (`species` , `unknown`) --->  `int` 
 
 #### Result: 
 the index of the first occurence of the right operand in the left operand container  
@@ -623,20 +623,20 @@ the index of the first occurence of the right operand in the left operand contai
 The definition of index_of and the type of the index depend on the container
 
 #### Special cases:     
-  * if the left operator is a species, returns the index of an agent in a species. If the argument is not an agent of this species, returns -1. Use int(agent) instead    
   * if the left operand is a map, index_of returns the index of a value or nil if the value is not mapped    
-  * if both operands are strings, returns the index within the left-hand string of the first occurrence of the given right-hand string 
-  
-``` 
-int var1 <- "abcabcabc" index_of "ca"; // var1 equals 2
-``` 
-
-    
+  * if the left operator is a species, returns the index of an agent in a species. If the argument is not an agent of this species, returns -1. Use int(agent) instead    
   * if the left operand is a list, index_of returns the index as an integer 
   
 ``` 
-int var2 <- [1,2,3,4,5,6] index_of 4; // var2 equals 3 
-int var3 <- [4,2,3,4,5,4] index_of 4; // var3 equals 0
+int var1 <- [1,2,3,4,5,6] index_of 4; // var1 equals 3 
+int var2 <- [4,2,3,4,5,4] index_of 4; // var2 equals 0
+``` 
+
+    
+  * if both operands are strings, returns the index within the left-hand string of the first occurrence of the given right-hand string 
+  
+``` 
+int var3 <- "abcabcabc" index_of "ca"; // var3 equals 2
 ``` 
 
     
@@ -1622,14 +1622,14 @@ returns the list of clusters (list of instance indices) computed with the kmeans
   * The maximum number of (third operand) can be omitted. 
   
 ``` 
-list<list> var0 <- kmeans ([[2,4,5], [3,8,2], [1,1,3], [4,3,4]],2); // var0 equals [[0,2,3],[1]]
+list<list> var1 <- kmeans ([[2,4,5], [3,8,2], [1,1,3], [4,3,4]],2); // var1 equals [[0,2,3],[1]]
 ``` 
 
 
 
 #### Examples: 
 ``` 
-list<list> var1 <- kmeans ([[2,4,5], [3,8,2], [1,1,3], [4,3,4]],2,10); // var1 equals [[0,2,3],[1]]
+list<list> var0 <- kmeans ([[2,4,5], [3,8,2], [1,1,3], [4,3,4]],2,10); // var0 equals [[0,2,3],[1]]
 ```
   
     	
@@ -1661,17 +1661,17 @@ casts the operand in a kml object.
   * **`kurtosis`** (`float` , `float`) --->  `float` 
 
 #### Result: 
-Returns the kurtosis from a moment and a standard deviation
 Returns the kurtosis (aka excess) of a list of values (kurtosis = { [n(n+1) / (n -1)(n - 2)(n-3)] sum[(x_i - mean)^4] / std^4 } - [3(n-1)^2 / (n-2)(n-3)])
+Returns the kurtosis from a moment and a standard deviation
 
 #### Special cases:     
   * if the length of the list is lower than 3, returns NaN
 
 #### Examples: 
 ``` 
-float var0 <- kurtosis(3,12) with_precision(4); // var0 equals -2.9999 
-float var1 <- kurtosis ([1,2,3,4,5]); // var1 equals -1.200000000000002 
-float var2 <- kurtosis([13,2,1,4,1,2]) with_precision(4); // var2 equals 4.8083
+float var0 <- kurtosis ([1,2,3,4,5]); // var0 equals -1.200000000000002 
+float var1 <- kurtosis([13,2,1,4,1,2]) with_precision(4); // var1 equals 4.8083 
+float var2 <- kurtosis(3,12) with_precision(4); // var2 equals -2.9999
 ```
   
     	
@@ -1748,14 +1748,14 @@ string var1 <- last ('abce'); // var1 equals 'e'
 #### Possible uses: 
   * `map<unknown,unknown>` **`last_index_of`** `unknown` --->  `unknown`
   * **`last_index_of`** (`map<unknown,unknown>` , `unknown`) --->  `unknown`
+  * `matrix` **`last_index_of`** `unknown` --->  `point`
+  * **`last_index_of`** (`matrix` , `unknown`) --->  `point`
   * `string` **`last_index_of`** `string` --->  `int`
   * **`last_index_of`** (`string` , `string`) --->  `int`
   * `list` **`last_index_of`** `unknown` --->  `int`
   * **`last_index_of`** (`list` , `unknown`) --->  `int`
   * `species` **`last_index_of`** `unknown` --->  `int`
-  * **`last_index_of`** (`species` , `unknown`) --->  `int`
-  * `matrix` **`last_index_of`** `unknown` --->  `point`
-  * **`last_index_of`** (`matrix` , `unknown`) --->  `point` 
+  * **`last_index_of`** (`species` , `unknown`) --->  `int` 
 
 #### Result: 
 the index of the last occurence of the right operand in the left operand container  
@@ -1772,25 +1772,25 @@ unknown var0 <- [1::2, 3::4, 5::4] last_index_of 4; // var0 equals 5
 ``` 
 
     
+  * if the left operand is a matrix, last_index_of returns the index as a point 
+  
+``` 
+point var1 <- matrix([[1,2,3],[4,5,4]]) last_index_of 4; // var1 equals {1.0,2.0}
+``` 
+
+    
   * if both operands are strings, returns the index within the left-hand string of the rightmost occurrence of the given right-hand string 
   
 ``` 
-int var1 <- "abcabcabc" last_index_of "ca"; // var1 equals 5
+int var2 <- "abcabcabc" last_index_of "ca"; // var2 equals 5
 ``` 
 
     
   * if the left operand is a list, last_index_of returns the index as an integer 
   
 ``` 
-int var2 <- [1,2,3,4,5,6] last_index_of 4; // var2 equals 3 
-int var3 <- [4,2,3,4,5,4] last_index_of 4; // var3 equals 5
-``` 
-
-    
-  * if the left operand is a matrix, last_index_of returns the index as a point 
-  
-``` 
-point var4 <- matrix([[1,2,3],[4,5,4]]) last_index_of 4; // var4 equals {1.0,2.0}
+int var3 <- [1,2,3,4,5,6] last_index_of 4; // var3 equals 3 
+int var4 <- [4,2,3,4,5,4] last_index_of 4; // var4 equals 5
 ``` 
 
     
@@ -1953,8 +1953,8 @@ layout_grid(graph, world.shape);
 ### `length`
 
 #### Possible uses: 
-  * **`length`** (`container<KeyType,ValueType>`) --->  `int`
-  * **`length`** (`string`) --->  `int` 
+  * **`length`** (`string`) --->  `int`
+  * **`length`** (`container<KeyType,ValueType>`) --->  `int` 
 
 #### Result: 
 the number of elements contained in the operand  
@@ -1965,25 +1965,25 @@ the length operator behavior depends on the nature of the operand
 #### Special cases:     
   * if it is a population, length returns number of agents of the population    
   * if it is a graph, length returns the number of vertexes or of edges (depending on the way it was created)    
+  * if it is a string, length returns the number of characters 
+  
+``` 
+int var0 <- length ("I am an agent"); // var0 equals 13
+``` 
+
+    
   * if it is a list or a map, length returns the number of elements in the list or map 
   
 ``` 
-int var0 <- length([12,13]); // var0 equals 2 
-int var1 <- length([]); // var1 equals 0
+int var1 <- length([12,13]); // var1 equals 2 
+int var2 <- length([]); // var2 equals 0
 ``` 
 
     
   * if it is a matrix, length returns the number of cells 
   
 ``` 
-int var2 <- length(matrix([["c11","c12","c13"],["c21","c22","c23"]])); // var2 equals 6
-``` 
-
-    
-  * if it is a string, length returns the number of characters 
-  
-``` 
-int var3 <- length ("I am an agent"); // var3 equals 13
+int var3 <- length(matrix([["c11","c12","c13"],["c21","c22","c23"]])); // var3 equals 6
 ``` 
 
 
@@ -2019,16 +2019,16 @@ A polyline geometry from the given list of points.
   * if a radius is added, the given list of points represented as a cylinder of radius r 
   
 ``` 
-geometry var0 <- polyline([{0,0}, {0,10}, {10,10}, {10,0}],0.2); // var0 equals a polyline geometry composed of the 4 points.
+geometry var3 <- polyline([{0,0}, {0,10}, {10,10}, {10,0}],0.2); // var3 equals a polyline geometry composed of the 4 points.
 ``` 
 
 
 
 #### Examples: 
 ``` 
-geometry var1 <- polyline([{0,0}, {0,10}, {10,10}]); // var1 equals a polyline geometry composed of the 3 points. 
-geometry var2 <- line([{10,10}, {10,0}]); // var2 equals a line from 2 points. 
-string var3 <- string(polyline([{0,0}, {0,10}, {10,10}])+line([{10,10}, {10,0}])); // var3 equals "MULTILINESTRING ((0 0, 0 10, 10 10), (10 10, 10 0))"
+geometry var0 <- polyline([{0,0}, {0,10}, {10,10}]); // var0 equals a polyline geometry composed of the 3 points. 
+geometry var1 <- line([{10,10}, {10,0}]); // var1 equals a line from 2 points. 
+string var2 <- string(polyline([{0,0}, {0,10}, {10,10}])+line([{10,10}, {10,0}])); // var2 equals "MULTILINESTRING ((0 0, 0 10, 10 10), (10 10, 10 0))"
 ```
       
 
@@ -2115,8 +2115,8 @@ list var0 <- list_with(5,2); // var0 equals [2,2,2,2,2]
 ### `ln`
 
 #### Possible uses: 
-  * **`ln`** (`int`) --->  `float`
-  * **`ln`** (`float`) --->  `float` 
+  * **`ln`** (`float`) --->  `float`
+  * **`ln`** (`int`) --->  `float` 
 
 #### Result: 
 Returns the natural logarithm (base e) of the operand.
@@ -2126,8 +2126,8 @@ Returns the natural logarithm (base e) of the operand.
 
 #### Examples: 
 ``` 
-float var0 <- ln(1); // var0 equals 0.0 
-float var1 <- ln(exp(1)); // var1 equals 1.0
+float var0 <- ln(exp(1)); // var0 equals 1.0 
+float var1 <- ln(1); // var1 equals 0.0
 ```
       
 
@@ -2182,8 +2182,8 @@ loaded submodel
 ### `log`
 
 #### Possible uses: 
-  * **`log`** (`float`) --->  `float`
-  * **`log`** (`int`) --->  `float` 
+  * **`log`** (`int`) --->  `float`
+  * **`log`** (`float`) --->  `float` 
 
 #### Result: 
 Returns the logarithm (base 10) of the operand.
@@ -2193,8 +2193,8 @@ Returns the logarithm (base 10) of the operand.
 
 #### Examples: 
 ``` 
-float var0 <- log(10); // var0 equals 1.0 
-float var1 <- log(1); // var1 equals 0.0
+float var0 <- log(1); // var0 equals 0.0 
+float var1 <- log(10); // var1 equals 1.0
 ```
       
 
