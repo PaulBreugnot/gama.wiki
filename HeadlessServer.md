@@ -1,6 +1,6 @@
 # Headless Server
 
-## Running a Gama Headless server:
+## Running a Gama Headless server
 
 Before doing anything, make sure that you possess the rights to create files and directories at the location you are running gama-server because it will need it to create workspaces on the fly.
 
@@ -365,7 +365,7 @@ In case there is an error resulting from the processing of your command, you may
 
 There is no `exp_id` field in those messages, because it is already included in all the `command` fields that are related to an experiment.
 
-### errors and exceptions
+### Errors and exceptions
 
 In addition to the error messages you can receive when directly requesting to execute a command (`MalformedRequest`, `UnableToExecuteRequest`) described in the [command answers](#command-answers) section, or the network errors that can be raised for external problems, it is possible that gama-server encounters an exception while running. In that case gama-server will send a json message formatted as described in the [Gama-server messages](#gama-server-messages) section, the two different types would either be `GamaServerError`, `RuntimeError` or `SimulationError` and the `content` field would be filled as follows:
 ```yaml
