@@ -257,6 +257,40 @@ For example if you want to know the number of agents of species `people` current
 #### Answer from gama-server
 If the command is executed successfully by gama-server the `content` field of the response json will directly contain the result of the evaluated expression as a string.
 
+### The `download` command
+
+This command is used to download a file from the gama-server file system. 
+It is triggered by sending a json object formatted as follows to the server
+```yaml
+{
+  "type": "download",
+  "file": "<path_to_file>",
+}
+```
+The `file` parameter is mandatory, it represents the path of the file to download expressed in gama-server's file system.
+
+#### Answer from gama-server
+
+On success, this command will trigger a json response message which `content` field will be filled with the file's content.
+
+
+### The `upload` command
+
+This command is used to upload a file to the gama-server file system. 
+It is triggered by sending a json object formatted as follows to the server
+```yaml
+{
+  "type": "download",
+  "file": "<path_to_file>",
+  "content": "<file_content>",
+}
+```
+The `file` and `content` parameters are mandatory, they represent respectively the path where the file will be uploaded on gama-server's file system and the content of the file as a string of characters.
+
+#### Answer from gama-server
+
+This command has an empty `content` field in the response json sent by gama-server after processing it.
+
 
 ## Gama-server messages
 
