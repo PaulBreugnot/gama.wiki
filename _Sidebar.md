@@ -123,8 +123,9 @@
 3. [Introduction to GAMA Java API](Introduction-To-Gama-Java-API)
     1. [Architecture of GAMA](GamaArchitecture)
     2. [IScope](DevelopingIScope)
-4. [Creating a release of GAMA](CreatingAReleaseOfGama)
-5. [Documentation generation](Documentation)
+4. [Using GAMA flags](UsingGamaFlags)
+5. [Creating a release of GAMA](CreatingAReleaseOfGama)
+6. [Documentation generation](Documentation)
 
 ---
 
