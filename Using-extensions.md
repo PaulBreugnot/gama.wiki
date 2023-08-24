@@ -14,7 +14,7 @@ In addition, there are a few eclipse plugins that also work with GAMA.
 The following plugins have been tested and  are still supported:
 * **RJava**: to connect GAMA and R
 * **Weka**: to connect GAMA and Weka
-* [**Matlab**: to connect GAMA and Matlab](https://github.com/gama-platform/gama.experimental/tree/GAMA_1.9.0/ummisco.gama.extensions.matlab#readme)
+* [**Matlab**: to connect GAMA and Matlab](https://github.com/gama-platform/gama.experimental/tree/GAMA_1.9.2/ummisco.gama.extensions.matlab#readme)
 * **Argumentation feature**: to allow agents to reason on an argument system
 * **Bayesian Network feature**: to use Bayesian Network to make decision
 * **Fuzzy logic**: to use fuzzy logic model to make decision
