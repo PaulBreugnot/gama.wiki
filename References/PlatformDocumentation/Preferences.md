@@ -17,6 +17,7 @@ Please note that, as **default** behavior the preferences specific to GAMA will 
   * [Execution](#execution)
   * [Displays](#displays) 
   * [Data and Operators](#data-and-operators)
+  * [Experimental](#experimental)
   * [Manage preferences in GAML](#manage-preferences-in-gaml)
   * [Advanced Preferences](#advanced-preferences)
 
@@ -227,6 +228,13 @@ These preferences pertain to the use of external libraries or data with GAMA.
   * **Default date pattern for writing dates (i.e. string(date1))**
   * **Default starting date of models**: set the default value of the [global variable `starting_date`](ManipulateDates#the-date-variable-type-and-the-use-of-a-real-calendar).
   * **Default time step of models**: define the default duration of a simulation step, i.e. the value of the variable `step` ([by default, it is set to 1s](ManipulateDates#definition-of-the-step-and-use-of-temporal-unity-values)).
+
+## Experimental 
+* **Automatically add the plugins required to compile and run a model when editing it**
+* **Verify that the required plugins are present before compiling a model**
+* **Optimize spatial queries: add agents only when necessary in the quadtree (still experimental)**
+* **Forces the spatial index to synchronize its operations. Useful for interactive models where the users interface or parallel models with concurrency errors. Note that it may slow down simulations with a lot of mobile agents**
+
 
 ## Manage preferences in GAML
 
