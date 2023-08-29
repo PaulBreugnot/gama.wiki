@@ -64,8 +64,8 @@ The Interface pane gathers all the preferences related to the appearance and beh
   * **Append the name of simulations to their outputs**: if true, the name of the simulation is added after the name of the display or monitor (interesting in case of multi-simulations).
   * **Color of Simulation X in the UI (console, view tabs)**: each simulation has a specific color. This is particularly interesting in case of a multi-simulations experiment to identify the displays of each simulation and its console messages.
 * **Appearance**
-  * **Follow OS theme** : If true, GAMA theme will match the OS theme.
-  * **Light theme** : If true, GAMA theme will be Light.
+  * **Follow OS theme** : if true, GAMA theme will match the OS theme.
+  * **Light theme** : if true, GAMA theme will be Light.
   * **Highlight in yellow the title of value editors when they change**
   * **Shapefile viewer fill color**
   * **Shapefile viewer line color**
@@ -98,7 +98,7 @@ Most of the settings and preferences regarding editors can also be found in the 
   * **Font of editors**
   * **Background color of editors**
   * **Mark occurrences of symbols**: if true, when a symbol is selected, all its other occurrences are also highlighted.
-  * **Always display experiments as a menu bar rather than button**: if true, all experiment will be displayed in a single menu bar rather than having a button for each experiment
+  * **Always display experiments as a menu bar rather than button**: if true, all experiment will be displayed in a single menu bar rather than having a button for each experiment.
   * **Display experiments as a menu bar when the combined width of the buttons exceed the width of the toolbar**: if true, display a menu bar instead of having a button for each experiment when the total width of the buttons exceed the width of the toolbar.
 
 
@@ -111,8 +111,12 @@ This pane gathers all the preferences related to the execution of experiments, m
 * **Experiments**: various settings regarding the execution of experiments.
   * **Auto-run experiments when they are launched**: see [this page](LaunchingExperiments#Running_Experiments_Automatically).
   * **Ask to close the previous simulation before launching a new one**: if false, previous simulations (if any) will be closed without warning.
-  * **Ask to go to fullscreen mode**: if true, ask the modeler before switching to the fullscreen mode.
+  * **Set the step duration slider incrementation to linear. If false set to logarithmic**: if true, the slider will follow a linear incrementation. If false, the slider will follow a logarithmic incrementation.
   * **Synchronize outputs with the simulation**: if true, simulation cycles will wait for the displays to have finished their rendering before passing to the next cycle (this setting can be changed on an individual basis dynamically [here](Displays)).
+* **Parameters**
+  * **Automatically expand the parameters categories** : if true, automatically expand the parameters categories.
+  * **Display monitors in the parameters view** : if true, display monitors within the parameters view.
+  * **Include random number generation parameters in the parameters view** : if true, display the random number generator in the parameter view.
 * **Tests**
   * **Sorts the results of tests by severity**
   * **Run tests at each start of the platform**
