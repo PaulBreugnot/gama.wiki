@@ -127,6 +127,7 @@ This pane gathers all the preferences related to the execution of experiments, m
   * **Trigger warnings when the percentage of available memory is below**
   * **Interval (in seconds) at which memory should be monitored**
   * **If true, when running out of memory, GAMA will try to close the experiment, otherwise it exits**
+     * **The max memory allocated in Megabytes. It can be modified in Eclipse (developer version) or in Gama.ini file**
 * **Runtime errors**: how to manage and consider simulation errors.
   * **Show execution errors**: whether errors should be displayed or not.
   * **Show errors thrown in displays and outputs**: the code defined inside the `aspect` block of a species will be executed each time the agents are repainted in a display. In particular, when the displays are not synchronized, some errors can occur due to some inconsistency between the model and the display (e.g. drawing a dead agent). As a consequence, the code executed inside an aspect should be limited as much as possible.
@@ -139,6 +140,7 @@ This pane gathers all the preferences related to the execution of experiments, m
   * **Text color of warnings**
 * **Parallelism**: various settings regarding the parallel execution of experiments.
   * **Make experiments run simulations in parallel**: if true, in the case of a multi-simulations experiment, the simulation will be executed in parallel (note that the number of simulations that can be executed in parallel will depend on the number of threads to use).
+  * **In batch, allows to run simulations with all available processors [WARNING: disables reflexes and permanent display of batch experiments]**
   * **Make grids schedule their agents in parallel**: the agents of grid species will be executed in parallel. Depending on the model, this could increase the simulation speed, but the modeler cannot have any control over the execution order of the agents.
   * **Make species schedule their agents in parallel**
   * **Number under which agents are executed sequentially**
