@@ -43,8 +43,13 @@ The Interface pane gathers all the preferences related to the appearance and beh
 
 * **Startup**
   * **Display welcome page**: if true, and if no editors are opened, the [welcome page](Launching#Welcome_Page) is displayed when opening GAMA.
+  * **Remember GAMA windows size and position**: if true, the windows size and position will be saved.
   * **Maximize GAMA window**: if true, the GAMA window is open with the maximal dimensions at startup.
-  * **Maintain the state of the navigator across sessions**: if true, the context of the navigator (project opened, file selected...) will be saved when GAMA is closed and reloaded next start.  
+  * **Ask before rebuilding a corrupted workspace**: if true, GAMA will ask if the user want to rebuild a detected corrupted workspace. 
+  * **Ask before using a workspace created by another version**: if true, GAMA will ask if the user want to use the workspace detected as generated from another version of GAMA.
+   * **Open a model or an experiment at startup**: if true, GAMA display a model or an experiment at startup.
+        * **Choose the model to open at startup**: Model to open at startup.
+        * **Choose the experiment to run at startup**: Experiment to run at startup.
 * **Menus**
   * **Break down agents in menu every**: when [inspecting](InspectorsAndMonitors) a large number of agents, this preference sets how many should be displayed before the decision is made to separate the population in sub-menus.
   * **Sort operators menu by**: among [category, name], this preference sets how the operators should be displayed in the menu `"Model" > "Operators"` ([available only in Modeling perspective](GamlEditorToolbar#vocabulary-tools-in-the-menu), when a model editor is active).
