@@ -77,7 +77,7 @@ The Interface pane gathers all the preferences related to the appearance and beh
 
 Most of the settings and preferences regarding editors can also be found in the [advanced preferences](#advanced-preferences).
 
-![Editors pane in Preferences.](resources/images/preferences/pref_editors.png)
+![Editors pane in Preferences.](https://github.com/gama-platform/gama/assets/55246822/7afcfcd6-332a-49ac-8c5f-1331527ef391)
 
 
 * **Options**
@@ -107,7 +107,7 @@ Most of the settings and preferences regarding editors can also be found in the 
 
 This pane gathers all the preferences related to the execution of experiments, memory management, the errors management, and the parallelism.
 
-![Execution pane in Preferences.](resources/images/preferences/pref_execution.png)
+![Execution pane in Preferences.](https://github.com/gama-platform/gama/assets/55246822/21b51b09-6974-4ccf-90b6-4605dd6365c2)
 
 * **Experiments**: various settings regarding the execution of experiments.
   * **Auto-run experiments when they are launched**: see [this page](LaunchingExperiments#Running_Experiments_Automatically).
@@ -150,7 +150,7 @@ This pane gathers all the preferences related to the execution of experiments, m
 
 ## Displays
 
-![Displays pane in Preferences.](resources/images/preferences/pref_displays.png)
+![Displays pane in Preferences.](https://github.com/gama-platform/gama/assets/55246822/70e7a338-b6a5-4f4a-9103-2b974ebb2aa8)
 
 * **Presentation and Behavior of Graphical Display Views**
   * **Default layout of display views**: among [None, stacked, Split, Horizontal, Vertical]. When an experiment defines several displays, they are by default (layout None) opened in the same View. This preference can set automatically this layout. A `layout` statement can also be used in `experiment` to redefine programmatically the layout of display views.
@@ -195,7 +195,7 @@ This pane gathers all the preferences related to the execution of experiments, m
 
 These preferences pertain to the use of external libraries or data with GAMA.
 
-![The Data and Operators pane in Preferences.](resources/images/preferences/pref_data_and_operators.png)
+![The Data and Operators pane in Preferences.](https://github.com/gama-platform/gama/assets/55246822/6ede50c7-3fa0-4932-9814-f3814db02683)
 
 * **Http connections**
   * **Connection timeout (in ms)**: set the connection timeout when the model tries to access a resource on the web. This value is used to decide when to give up the connection try to an HTTP server in case of response absence.
@@ -211,8 +211,6 @@ These preferences pertain to the use of external libraries or data with GAMA.
   * **Optimize the path computation operators and goto action (but with possible 'jump' issues)**: when an agent is not already on a path, simplifies its choice of the closest segment to choose and makes it jump directly on it rather than letting it move towards the segment. 
   * **Tolerance for the comparison of points**: depending on the way they are computed, 2 points who should be the same, could not be equal. This preference allows to be more tolerant in the way points are compared.   
   * **In-memory shapefile mapping (optimizes access to shapefile data in exchange for increased memory usage)** 
-
-
 * **GIS Coordinate Reference Systems (http://spatialreference.org/ref/epsg/ for EPSG codes)**: settings about CRS to use when loading or saving GIS files
   * **Let GAMA decide which CRS to use to project GIS data**: if true, GAMA will decide which CRS, based on input, should be used to project GIS data. Default is `true` (i.e. GAMA will always try to find the relevant CRS, and, if none can be found, will fall back one the one provided below)
   * **...or use the following CRS (EPSG code)**: choose a CRS that will be applied to all GIS data when projected in the models. Please refer to http://spatialreference.org/ref/epsg/ for a list of EPSG codes. If the option above is `false`, then the use of this CRS will be enforced in all models.Otherwise, GAMA will first try to find the most relevant CRS and then fall back on this one. 
@@ -230,6 +228,12 @@ These preferences pertain to the use of external libraries or data with GAMA.
   * **Default time step of models**: define the default duration of a simulation step, i.e. the value of the variable `step` ([by default, it is set to 1s](ManipulateDates#definition-of-the-step-and-use-of-temporal-unity-values)).
 
 ## Experimental 
+
+These features have not been fully tested. Enable them at your own risks.
+
+![The Experimental pane in Preferences.](https://github.com/gama-platform/gama/assets/55246822/e83bd9a4-bc49-4e91-9173-3198fe918d67)
+
+
 * **Automatically add the plugins required to compile and run a model when editing it**
 * **Verify that the required plugins are present before compiling a model**
 * **Optimize spatial queries: add agents only when necessary in the quadtree (still experimental)**
