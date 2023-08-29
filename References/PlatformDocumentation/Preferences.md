@@ -40,7 +40,7 @@ The last way to customize preferences attached to Gama is to use `tags`. Those a
 
 The Interface pane gathers all the preferences related to the appearance and behavior of the elements of the Graphical User Interface of GAMA.
 
-![Interface pane in Preferences.](resources/images/preferences/pref_interface.png)
+![Interface pane in Preferences.](https://github.com/gama-platform/gama/assets/55246822/1ecbd99c-2ad2-4352-a33f-68a52f1c7e46)
 
 * **Startup**
   * **Display welcome page**: if true, and if no editors are opened, the [welcome page](Launching#Welcome_Page) is displayed when opening GAMA.
