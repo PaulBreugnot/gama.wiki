@@ -89,15 +89,18 @@ Most of the settings and preferences regarding editors can also be found in the 
   * **Drag files and resources as references in GAML files**: a GAML model file is dropped in another file as an import and other resources as the definition of a variable accessing to this resource. 
   * **Ask before saving each file**
 * **Edition**
-  * **Close curly brackets ({)**
-  * **Close square brackets (])**
-  * **Close parentheses**
+  * **Automatically close single quotes '..'**
+  * **Automatically close double quotes ".."**
+  * **Automatically close curly brackets {..}**
+  * **Automatically close square brackets [..]**
+  * **Automatically close parentheses (..)**
   * **Turn on colorization of code sections**: if true, it activates the colorization of code blocks in order to improve the visual understanding of the code structure.
   * **Font of editors**
   * **Background color of editors**
   * **Mark occurrences of symbols**: if true, when a symbol is selected, all its other occurrences are also highlighted.
-* **Syntax coloring**: this section allows the modeler to set the font and color of each GAML keyword kind in the syntax coloring (in any GAMA editor).
-  
+  * **Always display experiments as a menu bar rather than button**: if true, all experiment will be displayed in a single menu bar rather than having a button for each experiment
+  * **Display experiments as a menu bar when the combined width of the buttons exceed the width of the toolbar**: if true, display a menu bar instead of having a button for each experiment when the total width of the buttons exceed the width of the toolbar.
+
 
 ## Execution
 
