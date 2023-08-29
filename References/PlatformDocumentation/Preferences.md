@@ -64,11 +64,12 @@ The Interface pane gathers all the preferences related to the appearance and beh
   * **Append the name of simulations to their outputs**: if true, the name of the simulation is added after the name of the display or monitor (interesting in case of multi-simulations).
   * **Color of Simulation X in the UI (console, view tabs)**: each simulation has a specific color. This is particularly interesting in case of a multi-simulations experiment to identify the displays of each simulation and its console messages.
 * **Appearance**
+  * **Follow OS theme** : If true, GAMA theme will match the OS theme.
+  * **Light theme** : If true, GAMA theme will be Light.
   * **Highlight in yellow the title of value editors when they change**
   * **Shapefile viewer fill color**
   * **Shapefile viewer line color**
   * **Image viewer background color**: Background color for the image viewer (when you select an image from the model explorer for example)
-  * **Font of buttons and dialogs**
   * **Display metadata in navigator**: if true, GAMA provides some metadata (orange, in parenthesis) after the name of files in the navigator: for a GAML model, it is the number of experiments; for data files, it depends on the kind of data: (for shapefiles) number of objects, CRS and dimensions of the bounding box, (for csv) the dimensions of the table, the delimiter, the data type ...
 
 ## Editors
