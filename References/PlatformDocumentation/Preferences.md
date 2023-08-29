@@ -162,8 +162,9 @@ This pane gathers all the preferences related to the execution of experiments, m
   * **Display 'flat' histograms**: if false, the histograms are displayed in a 3D style.
   * **Keep values in memory (to save them as csv)**
   * **Display grid lines**: in charts (and in particular [`series`](DefiningCharts)), if true, a grid is displayed in background.
+  * **Resolution of the charts (from 0, small but fast, to 1, best but resource consuming)**
 * **Default Rendering Properties**: various properties of displays
-  * **Default rendering method (JavaED fro 2D, OpenGL for 3D)**: use either 'Java2D' or 'OpenGL' if nothing is specified in the [declaration of a display](DefiningDisplaysGeneralities).
+  * **Default rendering method (Java2D for 2D, OpenGL for 3D)**: use either 'Java2D' or 'OpenGL' if nothing is specified in the [declaration of a display](DefiningDisplaysGeneralities).
   * **Apply antialiasing**: if true, displays are drawn using antialiasing, which is slower but renders a better quality of image and text (this setting can be changed on an individual basis dynamically [here](Displays)).
   * **Default background color**: indicates which color to use when none is specified in the [declaration of a display](DefiningDisplaysGeneralities).
   * **Default highlight color**: indicates which color to use for highlighting agents in the displays.
@@ -171,20 +172,23 @@ This pane gathers all the preferences related to the execution of experiments, m
   * **Default size of agents**: what size to use. This expression must be constant.
   * **Default color of agents**: what color to use.
   * **Default font to use in 'draw'**
-* **Advanced**:
-  * **Only display visible agents (faster, may create visual oddities)**
-  * **Disable acceleration for Java2D (necessary on some configurations)**
 * **OpenGL Rendering Properties**: various properties specific to OpenGL-based displays
+  * **Only display visible agents (faster, may create visual oddities)**
   * **Draw 3D axes**: if true, the shape of the world and the 3 axes are drawn
   * **Draw rotation axes**: if true, a sphere appears when rotating the scene to illustrate the rotations.
   * **Default line width (facet `width` of `draw`)**: the value is used in [`draw` statement](Statements#draw) that draws a line without specifying the `width` facet.
   * **Number of slices of circular geometries**: when a circular geometry (circle, sphere, cylinder) is displayed, it needs to be discretized in a given number of slices.
+  * **Add a small increment to the z ordinate of objects to fight visual artefacts**: if true, add a small increment to objects to prevent visual artifacts to form when two or more objects have the same z ordinate.
+  * **Orient the textures according to the geometry on which they are displayed (may create visual oddities)**: if true, the textures will be displayed following the orientation of the geometry they are displayed on.
   * **Set the zoom factor (0 for slow, 1 fast)**: this determines the speed of the zoom (in and out), and thus its precision.
-  * **Max. number of frames per second**
-  * **Forces textures dimension to a power of 2 (e.g. 16x16. Necessary on some configurations)**
-  * **Use OpenGL tesselator (false is more precise, but more CPU intensive)**
+  * **Set the sensitivity of the keyboard movements (0 for slow, 1 fast)**: this determines the speed of the keyboard movement, and thus its precision.
+  * **Set the sensitivity of mouse/trackpad (0 for slow, 1 fast)**: this determines the speed of the mouse/trackpad movement, and thus their precision.
+  * **Limit the number of frames per second**
+      * **Max. number of frames per second**
   * **Use Numeric Keypad (2,4,6,8) for camera interaction**: use these numeric keys to [make quick rotations](Displays#arcball-camera-commands).
-
+  * **Default camera when none is specified**: choose the camera to be used when none are specified.
+  * **Use GAMA image cache when building textures in OpenGL (potentially faster when running several simulations, but uses more memory)**
+  * **Set the default intensity of the ambient and default lights (from 0, completely dark, to 255, completely light)**
 
 ## Data and Operators
 
