@@ -1,28 +1,28 @@
-# Advanced Driving Skill
+# Driving Skill
 [//]: # (keyword|concept_transport)
 [//]: # (keyword|concept_skill)
 [//]: # (keyword|skill_driving)
 
 
-This page aims at presenting how to use the advanced driving skill in models.
+This page aims at presenting how to use the driving skill in models.
 
-The use of the advanced driving skill requires to use 3 skills:
+The use of the driving skill requires to use 3 skills:
 
-* **Advanced driving skill**: dedicated to the definition of the driver species. It provides the driver agents with variables and actions allowing to move an agent on a graph network and to tune its behavior.
-* **Road skill**: dedicated to the definition of roads. It provides the road agents with variables and actions allowing to registers agents on the road.
-* **Road node skill**: dedicated to the definition of nodes. It provides the node agents with variables allowing to take into account the intersection of roads and the traffic signals.
+* **driving skill**: dedicated to the definition of the driver species. It provides the driver agents with variables and actions allowing to move an agent on a graph network and to tune its behavior.
+* **road skill**: dedicated to the definition of roads. It provides the road agents with variables and actions allowing to registers agents on the road.
+* **intersection skill**: dedicated to the definition of nodes. It provides the node agents with variables allowing to take into account the intersection of roads and the traffic signals.
 
 ## Table of contents 
 
-* [Advanced Driving Skill](#advanced-driving-skill)
+* [Driving Skill](#driving-skill)
   * [Structure of the network: road and road node skills](#structure-of-the-network-road-and-road-node-skills)
-  * [Advanced driving skill](#advanced-driving-skill)
+  * [Driving skill](#driving-skill)
   * [Application example](#application-example)
 
 
 ## Structure of the network: road and road_node skills
 
-The advanced driving skill is versatile enough to be usable with most of classic road GIS data, in particular, OSM data. We use a classic format for the roads and nodes. Each road is a polyline composed of road sections (segments). Each road has a target node and a source node. Each node knows all its input and output roads. A road is considered as directed. For bidirectional roads, 2 roads have to be defined corresponding to both directions. Each road will be the **`linked_road`** of the other. Note that for some GIS data, only one road is defined for bidirectional roads, and the nodes are not explicitly defined. In this case, it is very easy, using the GAML language, to create the reverse roads and the corresponding nodes (it only requires a few lines of GAML).
+The driving skill is versatile enough to be usable with most of classic road GIS data, in particular, OSM data. We use a classic format for the roads and intersections. Each road is a polyline composed of road sections (segments). Each road has a target intersection and a source intersection. Each intersection knows all its input and output roads. A road is considered as directed. For bidirectional roads, 2 roads have to be defined corresponding to both directions. Each road will be the **`linked_road`** of the other. Note that for some GIS data, only one road is defined for bidirectional roads, and the intersections are not explicitly defined. In this case, it is very easy, using the GAML language, to create the reverse roads and the corresponding intersections (it only requires a few lines of GAML).
 
 
 ![Road structure in the Driving Skill](resources/images/recipes/roads_structure.PNG) 
@@ -32,13 +32,13 @@ A road can be composed of several lanes and the vehicles will be able to change 
 
 ![Roads representation in the driving skill.](resources/images/recipes/roads.PNG) 
 
-The **road skill** (`skill_road`) provides the road agents with several variables that will define the road properties:
+The **road skill** (`road_skill`) provides the road agents with several variables that will define the road properties:
 
 * **`num_lanes`**: integer, number of lanes.
 * **`maxspeed`**: float; maximal authorized speed on the road.
 * **`linked_road`**: road agent; reverse road (if there is one).
-* **`source_node`**: node agent; source node of the road.
-* **`target_node`**: node agent; target node of the road.
+* **`source_node`**: intersection agent; source intersection of the road.
+* **`target_node`**: intersection agent; target intersection of the road.
 
 
 It provides as well the road agents with read-only variables:
@@ -47,7 +47,7 @@ It provides as well the road agents with read-only variables:
 * **`all_agents`**: list (of driver agents): the list of agents on the road.
 
 
-The **road node skill** (`skill_road_node`) provides the road node agents with several variables that will define the road node properties:
+The **intersection skill** (`intersection_skill`) provides the road node agents with several variables that will define the road node properties:
 
 * **`roads_in`**: list of road agents; the list of road agents that have this node for target node.
 * **`roads_out`**: list of road agents; the list of road agents that have this node for source node.
@@ -59,13 +59,13 @@ It provides as well the road agents with one read-only variable:
 * **`block`**: map: key: driver agent, value: list of road agents; the list of driver agents blocking the node, and for each agent, the list of concerned roads.
 
 
-## Advanced driving skill
+## Driving skill
 
 A vehicle is first characterized by its location, a 3D-point (coordinate) that represents the centroid of the vehicle. The actual geometry of the vehicle is not taken into account. However, the size of a vehicle is determined by two attributes: `vehicle_length` and `num_lanes_occupied`. Indeed, if we go back to our Vietnamese example where the lanes are defined according to the size of the motorcycles, we can consider that a motorcycle will occupy one lane, but that a car, which is much wider, will occupy two.
 
 Each vehicle agent has also a planned trajectory that consists of a succession of edges. When the vehicle agent enters a new edge, it first chooses its lane according to the traffic density, with a bias for the rightmost lane. The movement on an edge is inspired by the Intelligent Driver Model. The drivers have the possibility to change their lane at any time (and not only when entering a new edge). The lane-changing model is inspired from the MOBIL model.
 
-The **advanced driving skill** (`advanced_driving `) provides the driver agents with several variables that will define the car properties and the personality of the driver:
+The **driving skill** (`driving`) provides the driver agents with several variables that will define the car properties and the personality of the driver:
 
 * **`final_target`**: point; final location that the agent wants to reach (its goal).
 * **`vehicle_length`**: float; length of the vehicle.
@@ -112,7 +112,7 @@ It provides as well the driver agents with several read-only variables:
 
 Of course, the values of these variables can be modified at any time during the simulation. For example, the probability to take a reverse road (**proba\_use\_linked\_road**) can be increased if the driver is stuck for several minutes behind a slow vehicle.
 
-In addition, the advanced driving skill provides driver agents with several actions:
+In addition, the driving skill provides driver agents with several actions:
 
 * **`compute_path`**: arguments: a graph and a target node. This action computes from a graph the shortest path to reach a given node.
 * **`drive`**: no argument. This action moves the driver on its current path according to the traffic condition and the driver properties (vehicle properties and driver personality). The **`drive_random`** make the agent drives on a road and chooses randomly a new road at each intersection.
@@ -128,4 +128,4 @@ Concerning the movement of the driver agents on the current road, the agent move
 
 The computation of the maximal distance an agent can move on a road section consists of computing for each possible lane the maximal distance the agent can move. First, if there is a lower lane, the agent tests the probability to change its lane to a lower one. If it decides to test the lower lane, the agent computes the distance to the next vehicle on this lane and memorizes it. If this distance corresponds to the maximal distance it can travel, it chooses this lane; otherwise, it computes the distance to the next vehicle on its current lane and memorizes it if it is higher than the current memorized maximal distance. Then if the memorized distance is lower than the maximal distance the agent can travel and if there is an upper lane, the agents test the probability to change its lane to an upper one. If it decides to test the upper lane, the agent computes the distance to the next vehicle on this lane and memorizes it if it is higher than the current memorized maximal distance. At last, if the memorized distance is still lower than the maximal distance it can travel if the agent is on the highest lane and if there is a reverse road, the agent tests the probability to use the reverse road (linked road). If it decides to use the reverse road, the agent computes the distance to the next vehicle on the lane 0 of this road and memorizes the distance if it is higher than the current memorized maximal distance.
 
-More details about the driving skill can be found [here](http://agents.fel.cvut.cz/att2014/att2014_paper_3.pdf)
+More details about the driving skill can be found [here](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0281658)
