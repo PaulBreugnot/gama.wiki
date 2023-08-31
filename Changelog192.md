@@ -6,8 +6,8 @@
 
 This release of GAMA contains new features and fixes, including:
 
-* 2D displays can now also be locked
-* A new event has been introduced: `mouse_drag`, an example is available in the library model: [msi.gama.models/models/Visualization and User Interaction/User Interaction/models/Mouse Drag.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.9.2/msi.gama.models/models/Visualization%20and%20User%20Interaction/User%20Interaction/models/Mouse%20Drag.gaml)
+* 2D displays can now also be locked (only from the user interface currently)
+* A new event has been introduced: `mouse_drag`, an example is available in the model library: [msi.gama.models/models/Visualization and User Interaction/User Interaction/models/Mouse Drag.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.9.2/msi.gama.models/models/Visualization%20and%20User%20Interaction/User%20Interaction/models/Mouse%20Drag.gaml)
 * Fixes potential issues with `user_location` on touch screens
 * Fixes many issues on keyboard events (see issue [#3770](https://github.com/gama-platform/gama/issues/3770), and [this commit](https://github.com/gama-platform/gama/commit/48973746ba47191f0aac92fff1908a950ae07d3c))
 * Fixes control buttons not updating while in fullscreen ([#3769](https://github.com/gama-platform/gama/issues/3769))
@@ -41,6 +41,12 @@ This release of GAMA contains new features and fixes, including:
 * Fixing issues in the script `gama-headless.sh` used in macOS ([#3766](https://github.com/gama-platform/gama/issues/3766) and this [commit](https://github.com/gama-platform/gama/commit/1f0436ea9f668283f4824aefba5d0f1b13274318))
 * Multiple fixes on the `moran` operator (see this [issue](https://github.com/gama-platform/gama/issues/3848), this [commit](https://github.com/gama-platform/gama/commit/a4f3aad5d4dc9dfa56d5b5e4a9a8dda671f249b5) and [this one](https://github.com/gama-platform/gama/commit/01fa686a905bb2e37314496ab14a2b4a24d8ea07))
 * Fixing the shortcut for code suggestion in macOS ([#3852](https://github.com/gama-platform/gama/issues/3852))
+* ASC file using dx/dy format can now be read too
+* Big memory leaks have been fixed for operations on images
+* Miscellaneous internal/architecture improvements
+* Fixes exceptions raised in tabu searches in some cases
+* Fixes the `copy` operator on `shape` variables
+* New splash screen
 
 
 ***
