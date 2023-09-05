@@ -47,6 +47,12 @@ This release of GAMA contains new features and fixes, including:
 * Fixes exceptions raised in tabu searches in some cases
 * Fixes the `copy` operator on `shape` variables
 * New splash screen
+* Improves the navigation in the parameter by not refreshing it completely when one parameter changes (for example in batch mode)
+* Fixes the initialisation order for experiment parameters
+* Various general fixes in the display of svg
+* All the geometries defined in an svg file are now accessible separately (allowing to draw only some of them, or to have different color for each for example)
+* Adds a parameter to set an automatic `z` increment in between layers in opengl
+ 
 
 
 ***
@@ -97,7 +103,9 @@ You can also check the complete list of the closed issues on the [github reposit
 ## Added models
 The library of models has undergone some changes. Besides making sure all the models compile and run fine under the new version of GAMA, it also brings some new models, which are listed below:
 
+* A model to showcase the use of SVG files: [ummisco.gaml.extensions.image/models/Images/models/SVG Manipulation.gaml](https://github.com/gama-platform/gama/blob/cfda0e49894472cd1475b055f886715d056222f4/ummisco.gaml.extensions.image/models/Images/models/SVG%20Manipulation.gaml)
 * An example model to test the new `mouse_drag` event: [msi.gama.models/models/Visualization and User Interaction/User Interaction/models/Mouse Drag.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.9.2/msi.gama.models/models/Visualization%20and%20User%20Interaction/User%20Interaction/models/Mouse%20Drag.gaml)
 * Pedestrian movement following Mehdi Moussaid's model: [msi.gama.models/models/Toy Models/Pedestrian/models/Moussaid model.gaml](https://github.com/gama-platform/gama/blob/3192728f30e9ee89245ca89b1cfad4bd5e75f8ce/msi.gama.models/models/Toy%20Models/Pedestrian/models/Moussaid%20model.gaml) 
+* A new example of data importation to get a mapbox image as a background of the simulation: [msi.gama.models/models/Data/Data Importation/models/MapBox Image Import As Background Image.gaml](https://github.com/gama-platform/gama/blob/cfda0e49894472cd1475b055f886715d056222f4/msi.gama.models/models/Data/Data%20Importation/models/MapBox%20Image%20Import%20As%20Background%20Image.gaml)
 
 ### --- 
